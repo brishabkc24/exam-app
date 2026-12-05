@@ -1,0 +1,1218 @@
+[
+  {
+    "subject": "physics",
+    "topic": "Electrons",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Cathode rays consist of",
+    "options": [
+      "fast-moving electrons",
+      "positively charged gas ions",
+      "neutral atoms of the gas",
+      "electromagnetic waves of very short wavelength"
+    ],
+    "answer": 0,
+    "explanation": "Cathode rays are streams of electrons that leave the cathode of a discharge tube and are accelerated towards the anode. They carry negative charge, which is why electric and magnetic fields deflect them."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrons",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An electron moves in a circle at right angles to a uniform magnetic field, at a speed much less than that of light. If its speed is doubled, its period of revolution",
+    "options": [
+      "remains the same",
+      "is doubled",
+      "is halved",
+      "becomes four times as long"
+    ],
+    "answer": 0,
+    "explanation": "$evB = \\frac{mv^2}{r}$ gives $r = \\frac{mv}{eB}$, so the period is $T = \\frac{2\\pi r}{v} = \\frac{2\\pi m}{eB}$. It does not contain $v$: the radius doubles, but the period stays the same."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrons",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A charged oil drop of weight $9.6 \\times 10^{-15}$ N is held at rest between two horizontal plates by a vertical electric field of $2.0 \\times 10^{4}$ V/m. Neglecting the upthrust of the air and taking $e = 1.6 \\times 10^{-19}$ C, the number of excess electrons on the drop is",
+    "options": [
+      "3",
+      "2",
+      "4",
+      "6"
+    ],
+    "answer": 0,
+    "explanation": "For balance, $qE = W$, so $q = \\frac{9.6 \\times 10^{-15}}{2.0 \\times 10^{4}} = 4.8 \\times 10^{-19}$ C. The number of electrons is $\\frac{4.8 \\times 10^{-19}}{1.6 \\times 10^{-19}} = 3$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrons",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The most important result of Millikan's oil-drop experiment was to show that",
+    "options": [
+      "electric charge occurs only in whole-number multiples of a smallest charge $e$",
+      "the electron behaves as a wave",
+      "the atom has a small, dense nucleus",
+      "cathode rays travel in straight lines"
+    ],
+    "answer": 0,
+    "explanation": "The charge on every drop was found to be a whole-number multiple of $1.6 \\times 10^{-19}$ C. This showed that charge is quantised and gave the value of the electronic charge $e$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrons",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The specific charge of the electron is $1.76 \\times 10^{11}\\ \\mathrm{C\\,kg^{-1}}$. An electron accelerated from rest through a potential difference of 182 V reaches a speed of about",
+    "options": [
+      "$5.7 \\times 10^{6}$ m/s",
+      "$8.0 \\times 10^{6}$ m/s",
+      "$1.6 \\times 10^{7}$ m/s",
+      "$4.0 \\times 10^{6}$ m/s"
+    ],
+    "answer": 1,
+    "explanation": "$eV = \\frac{1}{2}mv^2$, so $v = \\sqrt{2\\frac{e}{m}V} = \\sqrt{2 \\times 1.76 \\times 10^{11} \\times 182} = \\sqrt{6.4 \\times 10^{13}} \\approx 8.0 \\times 10^{6}$ m/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrons",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An electron moving at $1.6 \\times 10^{7}$ m/s enters a uniform magnetic field of $9.1 \\times 10^{-4}$ T at right angles to the field. If $m = 9.1 \\times 10^{-31}$ kg and $e = 1.6 \\times 10^{-19}$ C, the radius of its circular path is",
+    "options": [
+      "1 cm",
+      "5 cm",
+      "10 cm",
+      "20 cm"
+    ],
+    "answer": 2,
+    "explanation": "The magnetic force provides the centripetal force: $evB = \\frac{mv^2}{r}$. So $r = \\frac{mv}{eB} = \\frac{9.1 \\times 10^{-31} \\times 1.6 \\times 10^{7}}{1.6 \\times 10^{-19} \\times 9.1 \\times 10^{-4}} = 0.10$ m $= 10$ cm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrons",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In an experiment of the kind J. J. Thomson used, electrons accelerated from rest through 1000 V pass undeflected through crossed electric and magnetic fields of $3.0 \\times 10^{4}$ V/m and $1.6 \\times 10^{-3}$ T. The specific charge of the electron given by these readings is about",
+    "options": [
+      "$3.52 \\times 10^{11}\\ \\mathrm{C\\,kg^{-1}}$",
+      "$8.8 \\times 10^{10}\\ \\mathrm{C\\,kg^{-1}}$",
+      "$9.4 \\times 10^{3}\\ \\mathrm{C\\,kg^{-1}}$",
+      "$1.76 \\times 10^{11}\\ \\mathrm{C\\,kg^{-1}}$"
+    ],
+    "answer": 3,
+    "explanation": "Undeflected means $eE = evB$, so $v = \\frac{E}{B} = \\frac{3.0 \\times 10^{4}}{1.6 \\times 10^{-3}} = 1.875 \\times 10^{7}$ m/s. From $eV = \\frac{1}{2}mv^2$, $\\frac{e}{m} = \\frac{v^2}{2V} = \\frac{(1.875 \\times 10^{7})^2}{2 \\times 1000} \\approx 1.76 \\times 10^{11}\\ \\mathrm{C\\,kg^{-1}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrons",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "An electron travelling horizontally at $1.0 \\times 10^{7}$ m/s enters a uniform vertical electric field of 91 V/m that extends over a horizontal length of 5.0 cm. Taking $e = 1.6 \\times 10^{-19}$ C and $m = 9.1 \\times 10^{-31}$ kg and neglecting gravity, its vertical deflection on leaving the field is",
+    "options": [
+      "0.40 mm",
+      "0.10 mm",
+      "0.20 mm",
+      "2.0 mm"
+    ],
+    "answer": 2,
+    "explanation": "Acceleration $a = \\frac{eE}{m} = \\frac{1.6 \\times 10^{-19} \\times 91}{9.1 \\times 10^{-31}} = 1.6 \\times 10^{13}\\ \\mathrm{m/s^2}$, and the time in the field is $t = \\frac{0.05}{1.0 \\times 10^{7}} = 5 \\times 10^{-9}$ s. Deflection $y = \\frac{1}{2}at^2 = \\frac{1}{2} \\times 1.6 \\times 10^{13} \\times (5 \\times 10^{-9})^2 = 2.0 \\times 10^{-4}$ m $= 0.20$ mm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Photoelectric Effect",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Taking $hc = 1240$ eV nm, the energy of a photon of light of wavelength 620 nm is",
+    "options": [
+      "0.5 eV",
+      "1.24 eV",
+      "6.2 eV",
+      "2.0 eV"
+    ],
+    "answer": 3,
+    "explanation": "$E = \\frac{hc}{\\lambda} = \\frac{1240}{620} = 2.0$ eV."
+  },
+  {
+    "subject": "physics",
+    "topic": "Photoelectric Effect",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Red light, however bright, ejects no electrons from a clean zinc plate, but even faint ultraviolet light does. This is because",
+    "options": [
+      "a photon of red light has less energy than the work function of zinc",
+      "red light has a higher frequency than ultraviolet light",
+      "bright red light carries less energy per second than faint ultraviolet light",
+      "ultraviolet light travels faster than red light in vacuum"
+    ],
+    "answer": 0,
+    "explanation": "An electron is ejected only by a single photon whose energy $hf$ is at least equal to the work function. Red light is below the threshold frequency of zinc, so no number of red photons can eject an electron, while each ultraviolet photon can."
+  },
+  {
+    "subject": "physics",
+    "topic": "Photoelectric Effect",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Light of a fixed frequency, above the threshold frequency, falls on a metal surface. If the intensity of the light is doubled, then",
+    "options": [
+      "the number of photoelectrons emitted per second doubles and their maximum kinetic energy stays the same",
+      "the maximum kinetic energy of the photoelectrons doubles and the number emitted per second stays the same",
+      "both the number emitted per second and their maximum kinetic energy double",
+      "neither the number emitted per second nor their maximum kinetic energy changes"
+    ],
+    "answer": 0,
+    "explanation": "Doubling the intensity doubles the number of photons arriving per second, so twice as many electrons are emitted. Each photon still has energy $hf$, so $K_{max} = hf - \\phi$ does not change."
+  },
+  {
+    "subject": "physics",
+    "topic": "Photoelectric Effect",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a photoelectric experiment the stopping potential is plotted against the frequency of the incident light. If $h$ is the Planck constant, $e$ the electronic charge and $\\phi$ the work function of the metal, the slope of the straight-line graph is",
+    "options": [
+      "$\\frac{h}{e}$",
+      "$h$",
+      "$\\frac{e}{h}$",
+      "$\\frac{\\phi}{e}$"
+    ],
+    "answer": 0,
+    "explanation": "Einstein's equation $eV_s = hf - \\phi$ gives $V_s = \\frac{h}{e}f - \\frac{\\phi}{e}$. This is a straight line of slope $\\frac{h}{e}$, the same for every metal."
+  },
+  {
+    "subject": "physics",
+    "topic": "Photoelectric Effect",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The work function of a metal is $3.3 \\times 10^{-19}$ J. Taking $h = 6.6 \\times 10^{-34}$ J s, its threshold frequency is",
+    "options": [
+      "$2.0 \\times 10^{15}$ Hz",
+      "$5.0 \\times 10^{14}$ Hz",
+      "$5.0 \\times 10^{15}$ Hz",
+      "$2.2 \\times 10^{14}$ Hz"
+    ],
+    "answer": 1,
+    "explanation": "At the threshold, $hf_0 = \\phi$. So $f_0 = \\frac{\\phi}{h} = \\frac{3.3 \\times 10^{-19}}{6.6 \\times 10^{-34}} = 5.0 \\times 10^{14}$ Hz."
+  },
+  {
+    "subject": "physics",
+    "topic": "Photoelectric Effect",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Photons of energy 5.0 eV eject photoelectrons from a metal with twice the maximum kinetic energy of those ejected by photons of energy 3.5 eV. The work function of the metal is",
+    "options": [
+      "1.5 eV",
+      "2.0 eV",
+      "2.5 eV",
+      "3.0 eV"
+    ],
+    "answer": 1,
+    "explanation": "$5.0 - \\phi = 2(3.5 - \\phi)$, so $\\phi = 7.0 - 5.0 = 2.0$ eV. Check: the maximum kinetic energies are then 3.0 eV and 1.5 eV."
+  },
+  {
+    "subject": "physics",
+    "topic": "Photoelectric Effect",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A lamp emits 3.3 W of light of wavelength 600 nm. Taking $h = 6.6 \\times 10^{-34}$ J s and $c = 3 \\times 10^{8}$ m/s, the number of photons it emits per second is",
+    "options": [
+      "$1.0 \\times 10^{18}$",
+      "$3.3 \\times 10^{19}$",
+      "$1.0 \\times 10^{19}$",
+      "$1.0 \\times 10^{20}$"
+    ],
+    "answer": 2,
+    "explanation": "Energy of one photon $= \\frac{hc}{\\lambda} = \\frac{6.6 \\times 10^{-34} \\times 3 \\times 10^{8}}{600 \\times 10^{-9}} = 3.3 \\times 10^{-19}$ J. Number per second $= \\frac{3.3}{3.3 \\times 10^{-19}} = 1.0 \\times 10^{19}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Photoelectric Effect",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A particle of mass $3.3 \\times 10^{-27}$ kg moves at $2.0 \\times 10^{3}$ m/s. Taking $h = 6.6 \\times 10^{-34}$ J s, its de Broglie wavelength is",
+    "options": [
+      "$1.0 \\times 10^{-7}$ m",
+      "$6.6 \\times 10^{-24}$ m",
+      "$1.0 \\times 10^{-10}$ m",
+      "$1.0 \\times 10^{-13}$ m"
+    ],
+    "answer": 2,
+    "explanation": "$\\lambda = \\frac{h}{mv} = \\frac{6.6 \\times 10^{-34}}{3.3 \\times 10^{-27} \\times 2.0 \\times 10^{3}} = 1.0 \\times 10^{-10}$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Photoelectric Effect",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The kinetic energy of a slow-moving (non-relativistic) electron is increased to four times its value. Its de Broglie wavelength becomes",
+    "options": [
+      "one-quarter of its original value",
+      "half its original value",
+      "twice its original value",
+      "four times its original value"
+    ],
+    "answer": 1,
+    "explanation": "$\\lambda = \\frac{h}{p} = \\frac{h}{\\sqrt{2mK}}$, so $\\lambda \\propto \\frac{1}{\\sqrt{K}}$. Making $K$ four times as large makes $\\lambda$ half as long."
+  },
+  {
+    "subject": "physics",
+    "topic": "Photoelectric Effect",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A proton and an alpha particle are accelerated from rest through the same potential difference. Taking the alpha particle to have four times the mass and twice the charge of the proton, the ratio of the de Broglie wavelength of the proton to that of the alpha particle is",
+    "options": [
+      "$1 : 2\\sqrt{2}$",
+      "$2 : 1$",
+      "$\\sqrt{2} : 1$",
+      "$2\\sqrt{2} : 1$"
+    ],
+    "answer": 3,
+    "explanation": "After acceleration through $V$ the momentum is $p = \\sqrt{2mqV}$, so $\\lambda = \\frac{h}{\\sqrt{2mqV}}$. Then $\\frac{\\lambda_p}{\\lambda_\\alpha} = \\sqrt{\\frac{m_\\alpha q_\\alpha}{m_p q_p}} = \\sqrt{4 \\times 2} = 2\\sqrt{2}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Photoelectric Effect",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Light of wavelength 248 nm ejects photoelectrons of maximum kinetic energy 1.9 eV from a metal. Taking $hc = 1240$ eV nm, the threshold wavelength of the metal is",
+    "options": [
+      "653 nm",
+      "310 nm",
+      "400 nm",
+      "496 nm"
+    ],
+    "answer": 2,
+    "explanation": "Photon energy $= \\frac{1240}{248} = 5.0$ eV, so the work function is $5.0 - 1.9 = 3.1$ eV. Threshold wavelength $= \\frac{1240}{3.1} = 400$ nm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Photoelectric Effect",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Compared with a photon of red light, a photon of blue light travelling in vacuum has",
+    "options": [
+      "greater energy and greater speed",
+      "greater energy and the same speed",
+      "less energy and the same speed",
+      "the same energy and greater speed"
+    ],
+    "answer": 1,
+    "explanation": "All photons travel at the speed $c$ in vacuum. Blue light has the higher frequency, so by $E = hf$ each of its photons carries more energy."
+  },
+  {
+    "subject": "physics",
+    "topic": "Atomic Models",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In Rutherford's alpha-scattering experiment, most of the alpha particles passed through the gold foil almost undeflected. This shows that",
+    "options": [
+      "most of the volume of an atom is empty space",
+      "the nucleus carries a negative charge",
+      "alpha particles are attracted by the nucleus",
+      "electrons are much heavier than alpha particles"
+    ],
+    "answer": 0,
+    "explanation": "Only a very few alpha particles came close enough to a nucleus to be turned through a large angle. So the positive charge and nearly all the mass sit in a tiny nucleus, and the rest of the atom is almost empty."
+  },
+  {
+    "subject": "physics",
+    "topic": "Atomic Models",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "According to classical electromagnetic theory, the electron revolving round the nucleus in Rutherford's model of the atom should",
+    "options": [
+      "radiate energy continuously and spiral into the nucleus",
+      "stay in the same orbit for ever without radiating",
+      "emit light of only a few sharp frequencies",
+      "gain energy and move away from the nucleus"
+    ],
+    "answer": 0,
+    "explanation": "An orbiting electron is accelerating, and classically an accelerating charge radiates energy. It would spiral inwards giving a continuous spectrum, so Rutherford's model could explain neither the stability of atoms nor their line spectra."
+  },
+  {
+    "subject": "physics",
+    "topic": "Atomic Models",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "According to Bohr's postulate, the angular momentum of the electron in the $n$th permitted orbit of a hydrogen atom is",
+    "options": [
+      "$\\frac{nh}{2\\pi}$",
+      "$nh$",
+      "$\\frac{h}{2\\pi n}$",
+      "$\\frac{n^2h}{2\\pi}$"
+    ],
+    "answer": 0,
+    "explanation": "Bohr assumed that only those orbits are allowed in which the angular momentum is a whole-number multiple of $\\frac{h}{2\\pi}$, that is, $mvr = \\frac{nh}{2\\pi}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Atomic Models",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The energy of the electron in the ground state of a hydrogen atom is $-13.6$ eV. Its energy in the $n = 3$ level is",
+    "options": [
+      "$-4.53$ eV",
+      "$-3.40$ eV",
+      "$-1.51$ eV",
+      "$-0.85$ eV"
+    ],
+    "answer": 2,
+    "explanation": "$E_n = \\frac{-13.6}{n^2}$ eV, so $E_3 = \\frac{-13.6}{9} = -1.51$ eV."
+  },
+  {
+    "subject": "physics",
+    "topic": "Atomic Models",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The energy levels of hydrogen are given by $E_n = -\\frac{13.6}{n^2}$ eV. The energy of the photon emitted when the electron falls from $n = 4$ to $n = 2$ is",
+    "options": [
+      "1.89 eV",
+      "0.85 eV",
+      "2.55 eV",
+      "10.2 eV"
+    ],
+    "answer": 2,
+    "explanation": "$E = 13.6\\left(\\frac{1}{2^2} - \\frac{1}{4^2}\\right) = 13.6 \\times \\frac{3}{16} = 2.55$ eV."
+  },
+  {
+    "subject": "physics",
+    "topic": "Atomic Models",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The line of longest wavelength in the Balmer series of hydrogen is emitted in the transition",
+    "options": [
+      "$n = 2$ to $n = 1$",
+      "$n = \\infty$ to $n = 2$",
+      "$n = 3$ to $n = 2$",
+      "$n = 4$ to $n = 3$"
+    ],
+    "answer": 2,
+    "explanation": "Every Balmer line ends on $n = 2$. The longest wavelength means the smallest photon energy, which comes from the smallest jump down to $n = 2$: from $n = 3$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Atomic Models",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A large number of hydrogen atoms are excited to the $n = 4$ level. The greatest number of different spectral lines they can emit in returning to the ground state is",
+    "options": [
+      "6",
+      "3",
+      "4",
+      "10"
+    ],
+    "answer": 0,
+    "explanation": "From level $n$ the number of possible lines is $\\frac{n(n-1)}{2} = \\frac{4 \\times 3}{2} = 6$ (4 to 3, 4 to 2, 4 to 1, 3 to 2, 3 to 1 and 2 to 1)."
+  },
+  {
+    "subject": "physics",
+    "topic": "Atomic Models",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The ionisation energy of a hydrogen atom is 13.6 eV. The energy needed to raise the electron of a singly ionised helium ion ($\\mathrm{He^+}$, $Z = 2$) from $n = 1$ to $n = 2$ is",
+    "options": [
+      "10.2 eV",
+      "20.4 eV",
+      "40.8 eV",
+      "54.4 eV"
+    ],
+    "answer": 2,
+    "explanation": "For a one-electron ion, $E_n = -\\frac{13.6Z^2}{n^2}$ eV. With $Z = 2$, $E_1 = -54.4$ eV and $E_2 = -13.6$ eV, so the energy needed is $54.4 - 13.6 = 40.8$ eV."
+  },
+  {
+    "subject": "physics",
+    "topic": "Atomic Models",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The total energy of the electron in the ground state of a hydrogen atom is $-13.6$ eV. Its kinetic energy and potential energy are, respectively,",
+    "options": [
+      "$+27.2$ eV and $-13.6$ eV",
+      "$+13.6$ eV and $-27.2$ eV",
+      "$-13.6$ eV and $+27.2$ eV",
+      "$+6.8$ eV and $-20.4$ eV"
+    ],
+    "answer": 1,
+    "explanation": "For a circular orbit under an inverse-square force, the kinetic energy is $K = -E$ and the potential energy is $U = 2E$. So $K = +13.6$ eV and $U = -27.2$ eV, which add up to $-13.6$ eV."
+  },
+  {
+    "subject": "physics",
+    "topic": "Atomic Models",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The ionisation energy of hydrogen is 13.6 eV. Taking $hc = 1240$ eV nm, the shortest wavelength in the Lyman series is about",
+    "options": [
+      "91 nm",
+      "122 nm",
+      "365 nm",
+      "656 nm"
+    ],
+    "answer": 0,
+    "explanation": "The series limit is the jump from $n = \\infty$ to $n = 1$, which gives a photon of energy 13.6 eV. $\\lambda = \\frac{1240}{13.6} \\approx 91$ nm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Atomic Models",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For hydrogen, the ratio of the wavelength of the first line of the Lyman series to that of the first line of the Balmer series is",
+    "options": [
+      "$27 : 5$",
+      "$5 : 27$",
+      "$1 : 4$",
+      "$4 : 9$"
+    ],
+    "answer": 1,
+    "explanation": "Lyman: $\\frac{1}{\\lambda_L} = R\\left(1 - \\frac{1}{4}\\right) = \\frac{3R}{4}$. Balmer: $\\frac{1}{\\lambda_B} = R\\left(\\frac{1}{4} - \\frac{1}{9}\\right) = \\frac{5R}{36}$. So $\\frac{\\lambda_L}{\\lambda_B} = \\frac{5}{36} \\times \\frac{4}{3} = \\frac{5}{27}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Atomic Models",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Electrons of kinetic energy 12.5 eV collide with hydrogen atoms in the ground state. Taking $E_n = -\\frac{13.6}{n^2}$ eV, the highest level to which an atom can be raised is",
+    "options": [
+      "$n = 2$",
+      "$n = 3$",
+      "$n = 4$",
+      "$n = 5$"
+    ],
+    "answer": 1,
+    "explanation": "Raising the atom to $n = 3$ needs $13.6\\left(1 - \\frac{1}{9}\\right) = 12.09$ eV, which a 12.5 eV electron can supply. Reaching $n = 4$ needs $13.6\\left(1 - \\frac{1}{16}\\right) = 12.75$ eV, which is more than 12.5 eV."
+  },
+  {
+    "subject": "physics",
+    "topic": "X-Rays",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "X-rays are produced when",
+    "options": [
+      "light of high frequency falls on a metal surface",
+      "fast-moving electrons are stopped by a metal target of high atomic number",
+      "a metal filament is heated to a high temperature",
+      "slow neutrons are absorbed by heavy nuclei"
+    ],
+    "answer": 1,
+    "explanation": "In an X-ray tube, electrons accelerated through a high voltage strike a heavy-metal target such as tungsten. A small part of their kinetic energy is given out as X-rays and the rest becomes heat."
+  },
+  {
+    "subject": "physics",
+    "topic": "X-Rays",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "X-rays are not deflected by electric or magnetic fields because they",
+    "options": [
+      "travel too fast for the fields to act on them",
+      "have a very large mass",
+      "are electromagnetic waves and carry no charge",
+      "consist of equal numbers of positive and negative particles"
+    ],
+    "answer": 2,
+    "explanation": "X-rays are electromagnetic waves of very short wavelength, of the order of $10^{-10}$ m. They carry no charge, so electric and magnetic fields exert no force on them."
+  },
+  {
+    "subject": "physics",
+    "topic": "X-Rays",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An X-ray tube operates at 31 kV. Taking $hc = 1240$ eV nm, the minimum wavelength of the X-rays produced is",
+    "options": [
+      "0.4 nm",
+      "0.025 nm",
+      "0.004 nm",
+      "0.04 nm"
+    ],
+    "answer": 3,
+    "explanation": "The most energetic photon takes the whole energy $eV = 31000$ eV of one electron. So $\\lambda_{min} = \\frac{hc}{eV} = \\frac{1240}{31000} = 0.04$ nm."
+  },
+  {
+    "subject": "physics",
+    "topic": "X-Rays",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a Coolidge X-ray tube, the filament current is increased while the tube voltage is kept constant. The X-rays produced now have",
+    "options": [
+      "greater intensity and a shorter minimum wavelength",
+      "the same intensity and a shorter minimum wavelength",
+      "the same intensity and a longer minimum wavelength",
+      "greater intensity and the same minimum wavelength"
+    ],
+    "answer": 3,
+    "explanation": "A hotter filament emits more electrons per second, so more X-ray photons are produced and the intensity rises. The minimum wavelength $\\frac{hc}{eV}$ depends only on the tube voltage, which has not changed."
+  },
+  {
+    "subject": "physics",
+    "topic": "X-Rays",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "X-rays are reflected from a set of crystal planes 0.20 nm apart. The first-order Bragg reflection occurs at a glancing angle of 30°. The wavelength of the X-rays is",
+    "options": [
+      "0.20 nm",
+      "0.10 nm",
+      "0.40 nm",
+      "0.35 nm"
+    ],
+    "answer": 0,
+    "explanation": "Bragg's law is $2d\\sin\\theta = n\\lambda$. With $n = 1$, $\\lambda = 2 \\times 0.20 \\times \\sin 30^\\circ = 0.20$ nm."
+  },
+  {
+    "subject": "physics",
+    "topic": "X-Rays",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The voltage across an X-ray tube is raised from 20 kV to 50 kV. Taking $hc = 1240$ eV nm, the minimum wavelength of the X-rays",
+    "options": [
+      "decreases by about 0.037 nm",
+      "increases by about 0.037 nm",
+      "decreases by about 0.025 nm",
+      "decreases by about 0.062 nm"
+    ],
+    "answer": 0,
+    "explanation": "$\\lambda_{min} = \\frac{1240}{V}$ nm with $V$ in volts: $\\frac{1240}{20000} = 0.062$ nm and $\\frac{1240}{50000} = 0.0248$ nm. It decreases by $0.062 - 0.0248 \\approx 0.037$ nm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Nuclear Physics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Isotopes of an element are atoms whose nuclei have",
+    "options": [
+      "the same number of neutrons but different numbers of protons",
+      "the same mass number but different atomic numbers",
+      "the same number of protons and the same number of neutrons",
+      "the same number of protons but different numbers of neutrons"
+    ],
+    "answer": 3,
+    "explanation": "Isotopes have the same atomic number, so they are the same element, but different mass numbers because the number of neutrons differs. For example, $^{12}_{6}\\mathrm{C}$ and $^{14}_{6}\\mathrm{C}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Nuclear Physics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The number of neutrons in a nucleus of $^{238}_{92}\\mathrm{U}$ is",
+    "options": [
+      "92",
+      "146",
+      "238",
+      "330"
+    ],
+    "answer": 1,
+    "explanation": "Number of neutrons $= A - Z = 238 - 92 = 146$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Nuclear Physics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The radius of a nucleus of mass number $A$ is $R = R_0A^{1/3}$. The ratio of the radius of a nucleus of mass number 64 to that of a nucleus of mass number 27 is",
+    "options": [
+      "$64 : 27$",
+      "$4 : 3$",
+      "$16 : 9$",
+      "$8 : 3\\sqrt{3}$"
+    ],
+    "answer": 1,
+    "explanation": "$\\frac{R_1}{R_2} = \\left(\\frac{64}{27}\\right)^{1/3} = \\frac{4}{3}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Nuclear Physics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "As the mass number $A$ increases from one nucleus to another, the density of nuclear matter",
+    "options": [
+      "increases in proportion to $A$",
+      "stays nearly the same for all nuclei",
+      "increases in proportion to $A^{1/3}$",
+      "decreases in inverse proportion to $A$"
+    ],
+    "answer": 1,
+    "explanation": "The volume of a nucleus, $\\frac{4}{3}\\pi R_0^3A$, is proportional to $A$, and so is its mass. Their ratio, the density, is therefore about the same (roughly $2 \\times 10^{17}\\ \\mathrm{kg\\,m^{-3}}$) for every nucleus."
+  },
+  {
+    "subject": "physics",
+    "topic": "Nuclear Physics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A reactor produces 3.2 MW of power from the fission of uranium-235. If each fission releases 200 MeV and $1\\ \\mathrm{eV} = 1.6 \\times 10^{-19}$ J, the number of fissions per second is",
+    "options": [
+      "$1.0 \\times 10^{17}$",
+      "$1.0 \\times 10^{11}$",
+      "$1.0 \\times 10^{23}$",
+      "$1.6 \\times 10^{16}$"
+    ],
+    "answer": 0,
+    "explanation": "Energy per fission $= 200 \\times 10^{6} \\times 1.6 \\times 10^{-19} = 3.2 \\times 10^{-11}$ J. Fissions per second $= \\frac{3.2 \\times 10^{6}}{3.2 \\times 10^{-11}} = 1.0 \\times 10^{17}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Nuclear Physics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The masses of a proton, a neutron and a helium-4 nucleus are 1.0073 u, 1.0087 u and 4.0015 u. Taking 1 u = 931 MeV, the binding energy per nucleon of helium-4 is about",
+    "options": [
+      "28.4 MeV",
+      "14.2 MeV",
+      "3.5 MeV",
+      "7.1 MeV"
+    ],
+    "answer": 3,
+    "explanation": "Mass defect $= 2(1.0073) + 2(1.0087) - 4.0015 = 0.0305$ u, so the binding energy is $0.0305 \\times 931 \\approx 28.4$ MeV. Per nucleon this is $\\frac{28.4}{4} \\approx 7.1$ MeV."
+  },
+  {
+    "subject": "physics",
+    "topic": "Nuclear Physics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The binding energy per nucleon is greatest for nuclei with mass numbers close to",
+    "options": [
+      "56",
+      "2",
+      "150",
+      "238"
+    ],
+    "answer": 0,
+    "explanation": "The curve of binding energy per nucleon against mass number peaks at about 8.8 MeV near iron ($A \\approx 56$). These are the most stable nuclei."
+  },
+  {
+    "subject": "physics",
+    "topic": "Nuclear Physics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Energy is released both when a heavy nucleus undergoes fission and when light nuclei undergo fusion because, in each case, the products have",
+    "options": [
+      "a smaller binding energy per nucleon than the original nuclei",
+      "a greater binding energy per nucleon than the original nuclei",
+      "a greater total number of nucleons than the original nuclei",
+      "a greater total mass than the original nuclei"
+    ],
+    "answer": 1,
+    "explanation": "A higher binding energy per nucleon means a lower mass per nucleon. Both processes move the nucleons towards the peak of the binding-energy curve, and the mass that disappears is released as energy."
+  },
+  {
+    "subject": "physics",
+    "topic": "Nuclear Physics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a thermal nuclear reactor, the moderator and the control rods, respectively,",
+    "options": [
+      "absorb neutrons, and slow down the fission neutrons",
+      "slow down the fission neutrons, and carry heat away from the core",
+      "slow down the fission neutrons, and absorb neutrons",
+      "speed up the fission neutrons, and absorb neutrons"
+    ],
+    "answer": 2,
+    "explanation": "The moderator (water, heavy water or graphite) slows the fast fission neutrons so that they can cause further fission of uranium-235. The control rods (cadmium or boron) absorb neutrons to control the rate of the chain reaction."
+  },
+  {
+    "subject": "physics",
+    "topic": "Nuclear Physics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In the fission reaction ${}^{235}_{92}\\mathrm{U} + {}^{1}_{0}\\mathrm{n} \\rightarrow {}^{144}_{56}\\mathrm{Ba} + {}^{89}_{36}\\mathrm{Kr} + x\\,{}^{1}_{0}\\mathrm{n}$, the value of $x$ is",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 2,
+    "explanation": "The mass numbers must balance: $235 + 1 = 144 + 89 + x$, so $x = 3$. The atomic numbers already balance, since $92 = 56 + 36$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Nuclear Physics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A nucleus of mass number 240 and binding energy per nucleon 7.6 MeV splits into two fragments, each of mass number 120 and binding energy per nucleon 8.5 MeV. The energy released is",
+    "options": [
+      "108 MeV",
+      "0.9 MeV",
+      "216 MeV",
+      "432 MeV"
+    ],
+    "answer": 2,
+    "explanation": "Total binding energy after fission $= 2 \\times 120 \\times 8.5 = 2040$ MeV; before fission $= 240 \\times 7.6 = 1824$ MeV. Energy released $= 2040 - 1824 = 216$ MeV."
+  },
+  {
+    "subject": "physics",
+    "topic": "Nuclear Physics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Nuclear fusion takes place only at temperatures of millions of kelvin because the nuclei",
+    "options": [
+      "must first be split into separate protons and neutrons",
+      "must be slowed down by collisions before they can fuse",
+      "attract one another electrically only when they are hot",
+      "need high kinetic energy to overcome their electrostatic repulsion"
+    ],
+    "answer": 3,
+    "explanation": "Nuclei are positively charged and repel one another strongly. Only at very high temperatures do they move fast enough to come within the very short range of the attractive nuclear force and fuse."
+  },
+  {
+    "subject": "physics",
+    "topic": "Radioactivity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of the following radiations has the greatest ionising power and the least penetrating power?",
+    "options": [
+      "Beta particles",
+      "Gamma rays",
+      "Alpha particles",
+      "X-rays"
+    ],
+    "answer": 2,
+    "explanation": "Alpha particles are heavy, doubly charged and relatively slow, so they ionise strongly and lose their energy quickly. A sheet of paper or a few centimetres of air stops them."
+  },
+  {
+    "subject": "physics",
+    "topic": "Radioactivity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "When a nucleus emits a gamma-ray photon, its",
+    "options": [
+      "atomic number falls by 1 and its mass number stays the same",
+      "atomic number rises by 1 and its mass number stays the same",
+      "atomic number falls by 2 and its mass number falls by 4",
+      "atomic number and mass number both stay the same"
+    ],
+    "answer": 3,
+    "explanation": "A gamma-ray photon has no charge and no rest mass. The nucleus only drops from an excited state to a state of lower energy, so $Z$ and $A$ do not change."
+  },
+  {
+    "subject": "physics",
+    "topic": "Radioactivity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A nucleus of $^{238}_{92}\\mathrm{U}$ emits one alpha particle and then two beta-minus particles. The nucleus finally formed has",
+    "options": [
+      "atomic number 90 and mass number 234",
+      "atomic number 88 and mass number 234",
+      "atomic number 92 and mass number 236",
+      "atomic number 92 and mass number 234"
+    ],
+    "answer": 3,
+    "explanation": "Alpha emission gives $Z = 92 - 2 = 90$ and $A = 238 - 4 = 234$. Each beta-minus emission raises $Z$ by 1 without changing $A$, so finally $Z = 92$ and $A = 234$, an isotope of uranium."
+  },
+  {
+    "subject": "physics",
+    "topic": "Radioactivity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In the decay series that changes $^{232}_{90}\\mathrm{Th}$ into $^{208}_{82}\\mathrm{Pb}$, the numbers of alpha and beta-minus particles emitted are",
+    "options": [
+      "4 alpha and 6 beta",
+      "6 alpha and 2 beta",
+      "8 alpha and 4 beta",
+      "6 alpha and 4 beta"
+    ],
+    "answer": 3,
+    "explanation": "Only alpha decay changes the mass number, so there are $\\frac{232 - 208}{4} = 6$ alpha particles, which lower $Z$ by 12 to 78. To end at $Z = 82$, $82 - 78 = 4$ beta-minus particles are needed."
+  },
+  {
+    "subject": "physics",
+    "topic": "Radioactivity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The decay constant of a radioactive nuclide is $6.93 \\times 10^{-3}\\ \\mathrm{s^{-1}}$. Taking $\\ln 2 = 0.693$, its half-life is",
+    "options": [
+      "144 s",
+      "100 s",
+      "69.3 s",
+      "10 s"
+    ],
+    "answer": 1,
+    "explanation": "$T_{1/2} = \\frac{\\ln 2}{\\lambda} = \\frac{0.693}{6.93 \\times 10^{-3}} = 100$ s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Radioactivity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A sample contains $1.0 \\times 10^{20}$ atoms of a radioactive nuclide of half-life $6.93 \\times 10^{3}$ s. Taking $\\ln 2 = 0.693$, its activity is",
+    "options": [
+      "$6.93 \\times 10^{23}$ Bq",
+      "$1.44 \\times 10^{16}$ Bq",
+      "$1.0 \\times 10^{16}$ Bq",
+      "$6.93 \\times 10^{16}$ Bq"
+    ],
+    "answer": 2,
+    "explanation": "$\\lambda = \\frac{0.693}{6.93 \\times 10^{3}} = 1.0 \\times 10^{-4}\\ \\mathrm{s^{-1}}$. Activity $= \\lambda N = 1.0 \\times 10^{-4} \\times 1.0 \\times 10^{20} = 1.0 \\times 10^{16}$ Bq."
+  },
+  {
+    "subject": "physics",
+    "topic": "Radioactivity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The carbon-14 activity of an old piece of wood is one-quarter of that of an equal mass of freshly cut wood. If the half-life of carbon-14 is 5730 years, the age of the old wood is about",
+    "options": [
+      "1430 years",
+      "2865 years",
+      "11460 years",
+      "22920 years"
+    ],
+    "answer": 2,
+    "explanation": "The activity has fallen to $\\frac{1}{4} = \\left(\\frac{1}{2}\\right)^2$ of its first value, so two half-lives have passed. Age $= 2 \\times 5730 = 11460$ years."
+  },
+  {
+    "subject": "physics",
+    "topic": "Radioactivity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two radioactive samples X and Y have half-lives of 2 hours and 4 hours, and they start with equal numbers of undecayed nuclei. After 8 hours, the ratio of the number of undecayed nuclei of X to that of Y is",
+    "options": [
+      "$1 : 2$",
+      "$4 : 1$",
+      "$1 : 16$",
+      "$1 : 4$"
+    ],
+    "answer": 3,
+    "explanation": "X passes through $\\frac{8}{2} = 4$ half-lives and keeps $\\frac{1}{16}$ of its nuclei. Y passes through $\\frac{8}{4} = 2$ half-lives and keeps $\\frac{1}{4}$. The ratio is $\\frac{1}{16} : \\frac{1}{4} = 1 : 4$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Radioactivity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "One curie is an activity of",
+    "options": [
+      "1 disintegration per second",
+      "$10^{6}$ disintegrations per second",
+      "$3.7 \\times 10^{7}$ disintegrations per second",
+      "$3.7 \\times 10^{10}$ disintegrations per second"
+    ],
+    "answer": 3,
+    "explanation": "1 Ci $= 3.7 \\times 10^{10}$ Bq, roughly the activity of 1 g of radium. One disintegration per second is 1 becquerel, and $10^{6}$ per second is 1 rutherford."
+  },
+  {
+    "subject": "physics",
+    "topic": "Radioactivity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The electron emitted in beta-minus decay comes from",
+    "options": [
+      "the innermost electron shell of the atom",
+      "a proton in the nucleus changing into a neutron",
+      "electrons that were already present in the nucleus",
+      "a neutron in the nucleus changing into a proton"
+    ],
+    "answer": 3,
+    "explanation": "In beta-minus decay a neutron in the nucleus changes into a proton, an electron and an antineutrino. The electron is created in the decay and thrown out at once; it is not an orbital electron and was not in the nucleus beforehand."
+  },
+  {
+    "subject": "physics",
+    "topic": "Radioactivity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A radioactive nuclide has a half-life of 20 minutes. Taking $\\sqrt{2} = 1.414$, the percentage of a sample that decays in the first 10 minutes is about",
+    "options": [
+      "25%",
+      "50%",
+      "71%",
+      "29%"
+    ],
+    "answer": 3,
+    "explanation": "The fraction remaining after time $t$ is $\\left(\\frac{1}{2}\\right)^{t/T} = \\left(\\frac{1}{2}\\right)^{1/2} = 0.707$. So about $1 - 0.707 = 0.293$, that is 29%, has decayed. Decay is not linear, so the answer is not 25%."
+  },
+  {
+    "subject": "physics",
+    "topic": "Radioactivity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For a radioactive sample, the graph of the natural logarithm of its activity against time is",
+    "options": [
+      "a straight line with a negative slope",
+      "a straight line with a positive slope",
+      "a curve that falls steeply at first and then levels off",
+      "a horizontal straight line"
+    ],
+    "answer": 0,
+    "explanation": "$A = A_0e^{-\\lambda t}$ gives $\\ln A = \\ln A_0 - \\lambda t$. This is a straight line of slope $-\\lambda$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Semiconductors and Electronics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "At absolute zero, a pure (intrinsic) semiconductor behaves as",
+    "options": [
+      "a good conductor",
+      "an insulator",
+      "a superconductor",
+      "a p-type semiconductor"
+    ],
+    "answer": 1,
+    "explanation": "At 0 K the valence band is completely full and the conduction band is completely empty, so there are no free charge carriers and no current can flow."
+  },
+  {
+    "subject": "physics",
+    "topic": "Semiconductors and Electronics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "To make an n-type semiconductor, pure silicon is doped with",
+    "options": [
+      "boron",
+      "phosphorus",
+      "aluminium",
+      "indium"
+    ],
+    "answer": 1,
+    "explanation": "Phosphorus has five valence electrons. Four form bonds with neighbouring silicon atoms and the fifth is free to conduct, giving n-type material. Boron, aluminium and indium have three valence electrons and give p-type material."
+  },
+  {
+    "subject": "physics",
+    "topic": "Semiconductors and Electronics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A p-type semiconductor is",
+    "options": [
+      "positively charged, with holes as the majority carriers",
+      "negatively charged, with electrons as the majority carriers",
+      "electrically neutral, with holes as the majority carriers",
+      "electrically neutral, with electrons as the majority carriers"
+    ],
+    "answer": 2,
+    "explanation": "Each trivalent impurity atom creates a hole, so holes are the majority carriers. The crystal as a whole stays neutral because every atom added is itself neutral."
+  },
+  {
+    "subject": "physics",
+    "topic": "Semiconductors and Electronics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "When a p-n junction diode is reverse biased,",
+    "options": [
+      "the depletion layer narrows and the potential barrier falls",
+      "the depletion layer widens and the potential barrier falls",
+      "the depletion layer narrows and the potential barrier rises",
+      "the depletion layer widens and the potential barrier rises"
+    ],
+    "answer": 3,
+    "explanation": "Reverse bias pulls the holes and the electrons away from the junction, so the depletion layer widens and the potential barrier rises. Only a very small current due to minority carriers flows."
+  },
+  {
+    "subject": "physics",
+    "topic": "Semiconductors and Electronics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A full-wave rectifier is supplied from 50 Hz a.c. mains. The frequency of the ripple in its output is",
+    "options": [
+      "25 Hz",
+      "100 Hz",
+      "50 Hz",
+      "200 Hz"
+    ],
+    "answer": 1,
+    "explanation": "A full-wave rectifier turns both half-cycles into output pulses, so there are two pulses in each cycle of the supply. Ripple frequency $= 2 \\times 50 = 100$ Hz."
+  },
+  {
+    "subject": "physics",
+    "topic": "Semiconductors and Electronics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A 6 V Zener diode, used as a voltage regulator, is connected in series with a 200 $\\Omega$ resistor across a 10 V d.c. supply, and a load of 1.2 k$\\Omega$ is connected across the diode. The current through the Zener diode is",
+    "options": [
+      "20 mA",
+      "5 mA",
+      "25 mA",
+      "15 mA"
+    ],
+    "answer": 3,
+    "explanation": "The Zener diode holds 6 V across the load. Current in the series resistor $= \\frac{10 - 6}{200} = 20$ mA, and the load current $= \\frac{6}{1200} = 5$ mA. Zener current $= 20 - 5 = 15$ mA."
+  },
+  {
+    "subject": "physics",
+    "topic": "Semiconductors and Electronics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a transistor, the emitter current is 5.0 mA and the base current is 0.05 mA. Its current gain $\\beta = \\frac{I_C}{I_B}$ is",
+    "options": [
+      "100",
+      "101",
+      "99",
+      "0.99"
+    ],
+    "answer": 2,
+    "explanation": "$I_C = I_E - I_B = 5.0 - 0.05 = 4.95$ mA. So $\\beta = \\frac{4.95}{0.05} = 99$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Semiconductors and Electronics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For an n-p-n transistor to work as an amplifier,",
+    "options": [
+      "both junctions are forward biased",
+      "both junctions are reverse biased",
+      "the emitter-base junction is forward biased and the collector-base junction is reverse biased",
+      "the emitter-base junction is reverse biased and the collector-base junction is forward biased"
+    ],
+    "answer": 2,
+    "explanation": "The emitter-base junction is forward biased so that the emitter sends charge carriers into the base. The collector-base junction is reverse biased so that the collector sweeps up the carriers that cross the thin base."
+  },
+  {
+    "subject": "physics",
+    "topic": "Semiconductors and Electronics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The two inputs of a NAND gate are joined together and a signal $A$ is applied to them. The output is",
+    "options": [
+      "$\\overline{A}$",
+      "$A$",
+      "always 1",
+      "always 0"
+    ],
+    "answer": 0,
+    "explanation": "A NAND gate gives $\\overline{A \\cdot B}$. With $B = A$, the output is $\\overline{A \\cdot A} = \\overline{A}$, so the gate acts as a NOT gate."
+  },
+  {
+    "subject": "physics",
+    "topic": "Semiconductors and Electronics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A two-input logic gate gives an output of 1 only when both of its inputs are 0. The gate is",
+    "options": [
+      "a NAND gate",
+      "an OR gate",
+      "an AND gate",
+      "a NOR gate"
+    ],
+    "answer": 3,
+    "explanation": "A NOR gate is an OR gate followed by a NOT gate. The OR gate gives 0 only when both inputs are 0, so the NOR gate gives 1 only for that pair of inputs."
+  },
+  {
+    "subject": "physics",
+    "topic": "Universe and Particle Physics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An up quark has a charge of $+\\frac{2}{3}e$ and a down quark has a charge of $-\\frac{1}{3}e$. A particle made of one up quark and two down quarks is",
+    "options": [
+      "a proton",
+      "an electron",
+      "an alpha particle",
+      "a neutron"
+    ],
+    "answer": 3,
+    "explanation": "Total charge $= \\frac{2}{3}e - \\frac{1}{3}e - \\frac{1}{3}e = 0$. The neutral particle made of one up quark and two down quarks is the neutron; a proton is two up quarks and one down quark."
+  },
+  {
+    "subject": "physics",
+    "topic": "Universe and Particle Physics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of the following particles is a lepton?",
+    "options": [
+      "Proton",
+      "Electron",
+      "Neutron",
+      "Photon"
+    ],
+    "answer": 1,
+    "explanation": "Leptons are fundamental particles that do not feel the strong nuclear force: the electron, the muon, the tau and their neutrinos. Protons and neutrons are made of quarks, and the photon is the carrier of the electromagnetic force."
+  },
+  {
+    "subject": "physics",
+    "topic": "Universe and Particle Physics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Taking the Hubble constant as 70 km/s per megaparsec, the speed at which a galaxy 200 megaparsecs away is moving away from us is",
+    "options": [
+      "14000 km/s",
+      "2.9 km/s",
+      "0.35 km/s",
+      "1400 km/s"
+    ],
+    "answer": 0,
+    "explanation": "Hubble's law says that the speed of recession is proportional to the distance: $v = H_0d = 70 \\times 200 = 14000$ km/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Universe and Particle Physics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The cosmic microwave background radiation, which reaches the Earth almost equally from all directions, is taken as evidence that",
+    "options": [
+      "the universe has always looked the same and had no beginning",
+      "the universe began in a hot, dense state, as the Big Bang theory says",
+      "the Earth lies at the centre of the universe",
+      "all the galaxies are at rest relative to one another"
+    ],
+    "answer": 1,
+    "explanation": "This radiation is what remains of the radiation that filled the hot, dense early universe. As the universe expanded, its wavelength was stretched into the microwave region, and it now corresponds to a temperature of about 2.7 K."
+  }
+]

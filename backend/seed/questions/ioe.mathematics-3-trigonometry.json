@@ -1,0 +1,1026 @@
+[
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The value of $\\tan 15^\\circ$ is",
+    "options": [
+      "$2 + \\sqrt{3}$",
+      "$\\sqrt{3} - 1$",
+      "$\\frac{\\sqrt{3} - 1}{2}$",
+      "$2 - \\sqrt{3}$"
+    ],
+    "answer": 3,
+    "explanation": "$\\tan 15^\\circ = \\tan(45^\\circ - 30^\\circ) = \\frac{1 - \\frac{1}{\\sqrt{3}}}{1 + \\frac{1}{\\sqrt{3}}} = \\frac{\\sqrt{3} - 1}{\\sqrt{3} + 1} = 2 - \\sqrt{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The value of $\\sec^2 60^\\circ - \\tan^2 45^\\circ$ is",
+    "options": [
+      "1",
+      "3",
+      "2",
+      "5"
+    ],
+    "answer": 1,
+    "explanation": "$\\sec 60^\\circ = 2$ and $\\tan 45^\\circ = 1$, so the value is $4 - 1 = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $\\sin\\theta = \\frac{3}{5}$ and $\\theta$ lies in the second quadrant, then $\\tan\\theta$ equals",
+    "options": [
+      "$\\frac{3}{4}$",
+      "$-\\frac{3}{4}$",
+      "$-\\frac{4}{3}$",
+      "$\\frac{4}{3}$"
+    ],
+    "answer": 1,
+    "explanation": "In the second quadrant $\\cos\\theta = -\\sqrt{1 - \\frac{9}{25}} = -\\frac{4}{5}$, so $\\tan\\theta = \\frac{3/5}{-4/5} = -\\frac{3}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $\\tan A = 3$ and $\\tan B = \\frac{1}{2}$, then $\\tan(A - B)$ equals",
+    "options": [
+      "$-7$",
+      "7",
+      "1",
+      "$\\frac{5}{7}$"
+    ],
+    "answer": 2,
+    "explanation": "$\\tan(A - B) = \\frac{\\tan A - \\tan B}{1 + \\tan A\\tan B} = \\frac{3 - \\frac{1}{2}}{1 + \\frac{3}{2}} = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $A$ and $B$ are acute angles with $\\cos A = \\frac{4}{5}$ and $\\cos B = \\frac{12}{13}$, then $\\sin(A + B)$ equals",
+    "options": [
+      "$\\frac{16}{65}$",
+      "$\\frac{33}{65}$",
+      "$\\frac{56}{65}$",
+      "$\\frac{63}{65}$"
+    ],
+    "answer": 2,
+    "explanation": "$\\sin A = \\frac{3}{5}$ and $\\sin B = \\frac{5}{13}$, so $\\sin(A + B) = \\frac{3}{5}\\cdot\\frac{12}{13} + \\frac{4}{5}\\cdot\\frac{5}{13} = \\frac{56}{65}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $\\sin\\theta = \\frac{1}{3}$, then $\\cos 2\\theta$ equals",
+    "options": [
+      "$-\\frac{7}{9}$",
+      "$\\frac{8}{9}$",
+      "$\\frac{2}{3}$",
+      "$\\frac{7}{9}$"
+    ],
+    "answer": 3,
+    "explanation": "$\\cos 2\\theta = 1 - 2\\sin^2\\theta = 1 - \\frac{2}{9} = \\frac{7}{9}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $\\tan\\theta = \\frac{1}{2}$, then $\\sin 2\\theta$ equals",
+    "options": [
+      "$\\frac{3}{5}$",
+      "$\\frac{4}{3}$",
+      "$\\frac{2}{5}$",
+      "$\\frac{4}{5}$"
+    ],
+    "answer": 3,
+    "explanation": "$\\sin 2\\theta = \\frac{2\\tan\\theta}{1 + \\tan^2\\theta} = \\frac{1}{1 + \\frac{1}{4}} = \\frac{4}{5}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $\\sin\\theta = \\frac{1}{4}$, then $\\sin 3\\theta$ equals",
+    "options": [
+      "$\\frac{11}{16}$",
+      "$\\frac{13}{16}$",
+      "$\\frac{3}{4}$",
+      "$\\frac{9}{16}$"
+    ],
+    "answer": 0,
+    "explanation": "$\\sin 3\\theta = 3\\sin\\theta - 4\\sin^3\\theta = \\frac{3}{4} - \\frac{4}{64} = \\frac{11}{16}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The value of $\\cos 36^\\circ - \\sin 18^\\circ$ is",
+    "options": [
+      "$\\frac{1}{2}$",
+      "$\\frac{1}{4}$",
+      "$\\frac{\\sqrt{5}}{2}$",
+      "$\\frac{\\sqrt{5}}{4}$"
+    ],
+    "answer": 0,
+    "explanation": "$\\cos 36^\\circ = \\frac{\\sqrt{5} + 1}{4}$ and $\\sin 18^\\circ = \\frac{\\sqrt{5} - 1}{4}$, so the difference is $\\frac{2}{4} = \\frac{1}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The value of $\\frac{\\sin 75^\\circ - \\sin 15^\\circ}{\\cos 75^\\circ + \\cos 15^\\circ}$ is",
+    "options": [
+      "$\\frac{1}{\\sqrt{3}}$",
+      "$\\sqrt{3}$",
+      "1",
+      "$\\frac{1}{2}$"
+    ],
+    "answer": 0,
+    "explanation": "The numerator is $2\\cos 45^\\circ\\sin 30^\\circ$ and the denominator is $2\\cos 45^\\circ\\cos 30^\\circ$, so the value is $\\tan 30^\\circ = \\frac{1}{\\sqrt{3}}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The value of $\\sin 20^\\circ + \\sin 40^\\circ - \\cos 10^\\circ$ is",
+    "options": [
+      "0",
+      "$\\frac{1}{2}$",
+      "1",
+      "$\\frac{\\sqrt{3}}{2}$"
+    ],
+    "answer": 0,
+    "explanation": "$\\sin 20^\\circ + \\sin 40^\\circ = 2\\sin 30^\\circ\\cos 10^\\circ = \\cos 10^\\circ$, so the value is $0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The value of $\\tan 20^\\circ \\tan 40^\\circ \\tan 80^\\circ$ is",
+    "options": [
+      "1",
+      "$\\frac{1}{\\sqrt{3}}$",
+      "3",
+      "$\\sqrt{3}$"
+    ],
+    "answer": 3,
+    "explanation": "Using $\\tan\\theta\\tan(60^\\circ - \\theta)\\tan(60^\\circ + \\theta) = \\tan 3\\theta$ with $\\theta = 20^\\circ$, the product is $\\tan 60^\\circ = \\sqrt{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The period of the function $f(x) = \\tan\\frac{x}{2}$ is",
+    "options": [
+      "$\\pi$",
+      "$2\\pi$",
+      "$\\frac{\\pi}{2}$",
+      "$4\\pi$"
+    ],
+    "answer": 1,
+    "explanation": "The period of $\\tan kx$ is $\\frac{\\pi}{k}$; with $k = \\frac{1}{2}$ it is $2\\pi$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The smallest positive period of the function $f(x) = \\sin 2x + \\cos 3x$ is",
+    "options": [
+      "$\\pi$",
+      "$2\\pi$",
+      "$6\\pi$",
+      "$\\frac{2\\pi}{3}$"
+    ],
+    "answer": 1,
+    "explanation": "$\\sin 2x$ has period $\\pi$ and $\\cos 3x$ has period $\\frac{2\\pi}{3}$; the smallest length that is a whole multiple of both is $2\\pi$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The greatest value of $5\\sin x - 12\\cos x$ for real $x$ is",
+    "options": [
+      "17",
+      "7",
+      "12",
+      "13"
+    ],
+    "answer": 3,
+    "explanation": "$a\\sin x + b\\cos x$ lies between $-\\sqrt{a^2 + b^2}$ and $\\sqrt{a^2 + b^2}$, so the greatest value is $\\sqrt{25 + 144} = 13$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The greatest value of $6\\sin x\\cos x + 4\\cos 2x$ for real $x$ is",
+    "options": [
+      "7",
+      "5",
+      "10",
+      "4"
+    ],
+    "answer": 1,
+    "explanation": "The expression equals $3\\sin 2x + 4\\cos 2x$, whose greatest value is $\\sqrt{3^2 + 4^2} = 5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The greatest value of $\\cos 2x + 2\\sin x$ for real $x$ is",
+    "options": [
+      "3",
+      "2",
+      "$\\frac{3}{2}$",
+      "1"
+    ],
+    "answer": 2,
+    "explanation": "With $s = \\sin x$ the expression is $1 + 2s - 2s^2 = \\frac{3}{2} - 2\\left(s - \\frac{1}{2}\\right)^2$, which is greatest when $s = \\frac{1}{2}$, giving $\\frac{3}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $\\sin\\theta + \\cos\\theta = \\frac{1}{2}$, then $\\sin 2\\theta$ equals",
+    "options": [
+      "$\\frac{3}{4}$",
+      "$-\\frac{3}{4}$",
+      "$-\\frac{1}{4}$",
+      "$\\frac{1}{4}$"
+    ],
+    "answer": 1,
+    "explanation": "Squaring, $1 + \\sin 2\\theta = \\frac{1}{4}$, so $\\sin 2\\theta = -\\frac{3}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $\\tan\\theta + \\cot\\theta = 4$, then $\\sin 2\\theta$ equals",
+    "options": [
+      "$\\frac{1}{4}$",
+      "$\\frac{\\sqrt{3}}{2}$",
+      "$\\frac{1}{8}$",
+      "$\\frac{1}{2}$"
+    ],
+    "answer": 3,
+    "explanation": "$\\tan\\theta + \\cot\\theta = \\frac{1}{\\sin\\theta\\cos\\theta} = \\frac{2}{\\sin 2\\theta}$, so $\\sin 2\\theta = \\frac{2}{4} = \\frac{1}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The value of $(1 + \\tan 20^\\circ)(1 + \\tan 25^\\circ)$ is",
+    "options": [
+      "1",
+      "2",
+      "$\\sqrt{2}$",
+      "$1 + \\sqrt{2}$"
+    ],
+    "answer": 1,
+    "explanation": "Since $20^\\circ + 25^\\circ = 45^\\circ$, $\\tan 20^\\circ + \\tan 25^\\circ = 1 - \\tan 20^\\circ\\tan 25^\\circ$. So the product $1 + \\tan 20^\\circ + \\tan 25^\\circ + \\tan 20^\\circ\\tan 25^\\circ$ equals $2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $\\cos\\theta = \\frac{7}{25}$ and $0 < \\theta < \\frac{\\pi}{2}$, then $\\sin\\frac{\\theta}{2}$ equals",
+    "options": [
+      "$\\frac{4}{5}$",
+      "$\\frac{3}{4}$",
+      "$\\frac{3}{5}$",
+      "$\\frac{9}{25}$"
+    ],
+    "answer": 2,
+    "explanation": "$\\sin^2\\frac{\\theta}{2} = \\frac{1 - \\cos\\theta}{2} = \\frac{9}{25}$, and $\\frac{\\theta}{2}$ is acute, so $\\sin\\frac{\\theta}{2} = \\frac{3}{5}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $\\sin 2\\theta = \\frac{1}{2}$, then $\\sin^4\\theta + \\cos^4\\theta$ equals",
+    "options": [
+      "$\\frac{3}{4}$",
+      "$\\frac{13}{16}$",
+      "$\\frac{7}{8}$",
+      "$\\frac{1}{8}$"
+    ],
+    "answer": 2,
+    "explanation": "$\\sin^4\\theta + \\cos^4\\theta = 1 - 2\\sin^2\\theta\\cos^2\\theta = 1 - \\frac{1}{2}\\sin^2 2\\theta = 1 - \\frac{1}{8} = \\frac{7}{8}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The general solution of $\\tan x = -1$ is ($n$ is any integer)",
+    "options": [
+      "$n\\pi + \\frac{\\pi}{4}$",
+      "$2n\\pi - \\frac{\\pi}{4}$",
+      "$n\\pi - \\frac{\\pi}{4}$",
+      "$2n\\pi \\pm \\frac{\\pi}{4}$"
+    ],
+    "answer": 2,
+    "explanation": "$\\tan x = \\tan\\left(-\\frac{\\pi}{4}\\right)$ and the tangent has period $\\pi$, so $x = n\\pi - \\frac{\\pi}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The general solution of $2\\cos x + 1 = 0$ is ($n$ is any integer)",
+    "options": [
+      "$2n\\pi \\pm \\frac{\\pi}{3}$",
+      "$2n\\pi \\pm \\frac{2\\pi}{3}$",
+      "$n\\pi \\pm \\frac{2\\pi}{3}$",
+      "$n\\pi + (-1)^n \\frac{2\\pi}{3}$"
+    ],
+    "answer": 1,
+    "explanation": "$\\cos x = -\\frac{1}{2} = \\cos\\frac{2\\pi}{3}$, and $\\cos x = \\cos\\alpha$ gives $x = 2n\\pi \\pm \\alpha$, so $x = 2n\\pi \\pm \\frac{2\\pi}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The general solution of $4\\sin^2 x = 1$ is ($n$ is any integer)",
+    "options": [
+      "$n\\pi \\pm \\frac{\\pi}{6}$",
+      "$2n\\pi \\pm \\frac{\\pi}{6}$",
+      "$n\\pi \\pm \\frac{\\pi}{3}$",
+      "$n\\pi + (-1)^n \\frac{\\pi}{6}$"
+    ],
+    "answer": 0,
+    "explanation": "$\\sin^2 x = \\frac{1}{4} = \\sin^2\\frac{\\pi}{6}$, and $\\sin^2 x = \\sin^2\\alpha$ gives $x = n\\pi \\pm \\alpha$, so $x = n\\pi \\pm \\frac{\\pi}{6}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The general solution of $\\sin x + \\cos x = 1$ is ($n$ is any integer)",
+    "options": [
+      "$n\\pi$ or $n\\pi + \\frac{\\pi}{2}$",
+      "$2n\\pi$ or $2n\\pi - \\frac{\\pi}{2}$",
+      "$2n\\pi \\pm \\frac{\\pi}{4}$",
+      "$2n\\pi$ or $2n\\pi + \\frac{\\pi}{2}$"
+    ],
+    "answer": 3,
+    "explanation": "Writing the equation as $\\sqrt{2}\\cos\\left(x - \\frac{\\pi}{4}\\right) = 1$ gives $x - \\frac{\\pi}{4} = 2n\\pi \\pm \\frac{\\pi}{4}$, so $x = 2n\\pi$ or $x = 2n\\pi + \\frac{\\pi}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The number of solutions of $2\\sin^2 x - 3\\sin x + 1 = 0$ in the interval $[0, 2\\pi]$ is",
+    "options": [
+      "3",
+      "2",
+      "4",
+      "1"
+    ],
+    "answer": 0,
+    "explanation": "$(2\\sin x - 1)(\\sin x - 1) = 0$ gives $\\sin x = \\frac{1}{2}$ or $\\sin x = 1$, that is $x = \\frac{\\pi}{6}, \\frac{5\\pi}{6}$ or $\\frac{\\pi}{2}$: three solutions."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The number of solutions of $\\sin 2x = \\cos x$ in the interval $[0, 2\\pi]$ is",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "6"
+    ],
+    "answer": 2,
+    "explanation": "$\\cos x(2\\sin x - 1) = 0$ gives $\\cos x = 0$ ($x = \\frac{\\pi}{2}, \\frac{3\\pi}{2}$) or $\\sin x = \\frac{1}{2}$ ($x = \\frac{\\pi}{6}, \\frac{5\\pi}{6}$): four solutions."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The number of solutions of $\\cos 3x = \\frac{1}{2}$ in the interval $[0, 2\\pi]$ is",
+    "options": [
+      "2",
+      "6",
+      "3",
+      "4"
+    ],
+    "answer": 1,
+    "explanation": "As $x$ runs over $[0, 2\\pi]$, $3x$ runs over $[0, 6\\pi]$, three full periods of the cosine, and $\\cos t = \\frac{1}{2}$ has two solutions in each period, so there are $6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The smallest positive value of $x$ that satisfies $\\sin 3x = \\cos x$ is",
+    "options": [
+      "$\\frac{\\pi}{4}$",
+      "$\\frac{\\pi}{6}$",
+      "$\\frac{\\pi}{12}$",
+      "$\\frac{\\pi}{8}$"
+    ],
+    "answer": 3,
+    "explanation": "$\\sin 3x = \\sin\\left(\\frac{\\pi}{2} - x\\right)$ gives $3x = \\frac{\\pi}{2} - x + 2n\\pi$ or $3x = \\frac{\\pi}{2} + x + 2n\\pi$, that is $x = \\frac{\\pi}{8} + \\frac{n\\pi}{2}$ or $x = \\frac{\\pi}{4} + n\\pi$. The smallest positive value is $\\frac{\\pi}{8}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The general solution of $\\cos 2x = \\cos x$ is ($n$ is any integer)",
+    "options": [
+      "$\\frac{2n\\pi}{3}$",
+      "$2n\\pi \\pm \\frac{\\pi}{3}$",
+      "$\\frac{n\\pi}{3}$",
+      "$2n\\pi \\pm \\frac{2\\pi}{3}$"
+    ],
+    "answer": 0,
+    "explanation": "$2x = 2n\\pi \\pm x$ gives $x = 2n\\pi$ or $x = \\frac{2n\\pi}{3}$, and the second family contains the first, so $x = \\frac{2n\\pi}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The solutions of $2\\sin x = \\sqrt{3}$ in the interval $[0, 2\\pi]$ are",
+    "options": [
+      "$\\frac{\\pi}{6}$ and $\\frac{5\\pi}{6}$",
+      "$\\frac{\\pi}{3}$ and $\\frac{2\\pi}{3}$",
+      "$\\frac{\\pi}{3}$ and $\\frac{5\\pi}{3}$",
+      "$\\frac{2\\pi}{3}$ and $\\frac{4\\pi}{3}$"
+    ],
+    "answer": 1,
+    "explanation": "$\\sin x = \\frac{\\sqrt{3}}{2}$ is positive, so $x$ is in the first or second quadrant: $x = \\frac{\\pi}{3}$ or $x = \\pi - \\frac{\\pi}{3} = \\frac{2\\pi}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The general solution of $\\tan 2x = \\sqrt{3}$ is ($n$ is any integer)",
+    "options": [
+      "$n\\pi + \\frac{\\pi}{6}$",
+      "$\\frac{n\\pi}{2} + \\frac{\\pi}{6}$",
+      "$\\frac{n\\pi}{2} + \\frac{\\pi}{3}$",
+      "$2n\\pi + \\frac{2\\pi}{3}$"
+    ],
+    "answer": 1,
+    "explanation": "$2x = n\\pi + \\frac{\\pi}{3}$, so $x = \\frac{n\\pi}{2} + \\frac{\\pi}{6}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The number of solutions of $\\sin x + \\sin 2x + \\sin 3x = 0$ in the interval $[0, \\pi]$ is",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": 2,
+    "explanation": "$\\sin x + \\sin 3x = 2\\sin 2x\\cos x$, so the equation is $\\sin 2x(2\\cos x + 1) = 0$. In $[0, \\pi]$, $\\sin 2x = 0$ gives $x = 0, \\frac{\\pi}{2}, \\pi$ and $\\cos x = -\\frac{1}{2}$ gives $x = \\frac{2\\pi}{3}$: four solutions."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Inverse Trigonometric Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The principal value of $\\cos^{-1}\\left(-\\frac{1}{2}\\right)$ is",
+    "options": [
+      "$-\\frac{\\pi}{3}$",
+      "$\\frac{\\pi}{3}$",
+      "$\\frac{4\\pi}{3}$",
+      "$\\frac{2\\pi}{3}$"
+    ],
+    "answer": 3,
+    "explanation": "The principal value of $\\cos^{-1}$ lies in $[0, \\pi]$, and $\\cos\\frac{2\\pi}{3} = -\\frac{1}{2}$, so the value is $\\frac{2\\pi}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Inverse Trigonometric Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Using principal values, $\\sin^{-1}\\left(\\frac{\\sqrt{3}}{2}\\right) + \\cos^{-1}\\left(-\\frac{\\sqrt{3}}{2}\\right) + \\tan^{-1}(-1)$ equals",
+    "options": [
+      "$\\frac{\\pi}{4}$",
+      "$\\frac{5\\pi}{12}$",
+      "$\\frac{11\\pi}{12}$",
+      "$\\frac{23\\pi}{12}$"
+    ],
+    "answer": 2,
+    "explanation": "The three principal values are $\\frac{\\pi}{3}$, $\\frac{5\\pi}{6}$ and $-\\frac{\\pi}{4}$, and $\\frac{4\\pi + 10\\pi - 3\\pi}{12} = \\frac{11\\pi}{12}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Inverse Trigonometric Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The value of $\\sin\\left(\\cos^{-1}\\frac{3}{5}\\right)$ is",
+    "options": [
+      "$\\frac{4}{5}$",
+      "$\\frac{3}{4}$",
+      "$\\frac{2}{5}$",
+      "$\\frac{3}{5}$"
+    ],
+    "answer": 0,
+    "explanation": "If $\\theta = \\cos^{-1}\\frac{3}{5}$, then $\\theta$ is acute with $\\cos\\theta = \\frac{3}{5}$, so $\\sin\\theta = \\sqrt{1 - \\frac{9}{25}} = \\frac{4}{5}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Inverse Trigonometric Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The principal value of $\\cos^{-1}\\left(\\cos\\frac{7\\pi}{6}\\right)$ is",
+    "options": [
+      "$\\frac{5\\pi}{6}$",
+      "$\\frac{7\\pi}{6}$",
+      "$\\frac{\\pi}{6}$",
+      "$-\\frac{\\pi}{6}$"
+    ],
+    "answer": 0,
+    "explanation": "$\\cos\\frac{7\\pi}{6} = -\\frac{\\sqrt{3}}{2}$, and the angle in $[0, \\pi]$ with this cosine is $\\frac{5\\pi}{6}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Inverse Trigonometric Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The value of $\\tan\\left(2\\tan^{-1}\\frac{1}{3}\\right)$ is",
+    "options": [
+      "$\\frac{3}{5}$",
+      "$\\frac{2}{3}$",
+      "$\\frac{3}{4}$",
+      "$\\frac{4}{5}$"
+    ],
+    "answer": 2,
+    "explanation": "With $\\theta = \\tan^{-1}\\frac{1}{3}$, $\\tan 2\\theta = \\frac{2\\tan\\theta}{1 - \\tan^2\\theta} = \\frac{2/3}{8/9} = \\frac{3}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Inverse Trigonometric Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Using principal values, $\\tan^{-1} 2 + \\tan^{-1} 3$ equals",
+    "options": [
+      "$-\\frac{\\pi}{4}$",
+      "$\\frac{\\pi}{4}$",
+      "$\\frac{\\pi}{2}$",
+      "$\\frac{3\\pi}{4}$"
+    ],
+    "answer": 3,
+    "explanation": "$\\tan(\\tan^{-1}2 + \\tan^{-1}3) = \\frac{2 + 3}{1 - 6} = -1$. Both angles lie between $\\frac{\\pi}{4}$ and $\\frac{\\pi}{2}$, so their sum lies between $\\frac{\\pi}{2}$ and $\\pi$ and equals $\\frac{3\\pi}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Inverse Trigonometric Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The value of $\\tan^{-1}\\frac{3}{4} + \\tan^{-1}\\frac{1}{7}$ is",
+    "options": [
+      "$\\frac{\\pi}{3}$",
+      "$\\frac{\\pi}{4}$",
+      "$\\frac{\\pi}{6}$",
+      "$\\frac{\\pi}{2}$"
+    ],
+    "answer": 1,
+    "explanation": "The tangent of the sum is $\\frac{\\frac{3}{4} + \\frac{1}{7}}{1 - \\frac{3}{28}} = \\frac{25/28}{25/28} = 1$, and the sum is an acute angle, so it equals $\\frac{\\pi}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Inverse Trigonometric Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $\\tan^{-1}x + \\tan^{-1}\\frac{1}{2} = \\frac{\\pi}{4}$, then $x$ equals",
+    "options": [
+      "$\\frac{1}{2}$",
+      "$\\frac{1}{3}$",
+      "$\\frac{2}{3}$",
+      "3"
+    ],
+    "answer": 1,
+    "explanation": "$x = \\tan\\left(\\frac{\\pi}{4} - \\tan^{-1}\\frac{1}{2}\\right) = \\frac{1 - \\frac{1}{2}}{1 + \\frac{1}{2}} = \\frac{1}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Inverse Trigonometric Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $2\\tan^{-1}x = \\sin^{-1}\\frac{4}{5}$ (principal values), then $x$ equals",
+    "options": [
+      "$\\frac{1}{2}$",
+      "2",
+      "$\\frac{1}{3}$",
+      "$\\frac{3}{4}$"
+    ],
+    "answer": 0,
+    "explanation": "Taking sines, $\\frac{2x}{1 + x^2} = \\frac{4}{5}$, so $2x^2 - 5x + 2 = 0$ and $x = \\frac{1}{2}$ or $2$. Since $\\sin^{-1}\\frac{4}{5} < \\frac{\\pi}{2}$, we need $\\tan^{-1}x < \\frac{\\pi}{4}$, so $x = \\frac{1}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Inverse Trigonometric Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $\\sin^{-1}x = \\frac{\\pi}{5}$, then $\\cos^{-1}x$ equals",
+    "options": [
+      "$\\frac{4\\pi}{5}$",
+      "$\\frac{\\pi}{5}$",
+      "$\\frac{7\\pi}{10}$",
+      "$\\frac{3\\pi}{10}$"
+    ],
+    "answer": 3,
+    "explanation": "$\\sin^{-1}x + \\cos^{-1}x = \\frac{\\pi}{2}$, so $\\cos^{-1}x = \\frac{\\pi}{2} - \\frac{\\pi}{5} = \\frac{3\\pi}{10}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Inverse Trigonometric Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The value of $\\tan\\left(\\sin^{-1}\\frac{4}{5} - \\tan^{-1}\\frac{1}{3}\\right)$ is",
+    "options": [
+      "$\\frac{9}{13}$",
+      "3",
+      "$\\frac{13}{9}$",
+      "1"
+    ],
+    "answer": 0,
+    "explanation": "$\\sin^{-1}\\frac{4}{5} = \\tan^{-1}\\frac{4}{3}$, so the value is $\\frac{\\frac{4}{3} - \\frac{1}{3}}{1 + \\frac{4}{9}} = \\frac{1}{13/9} = \\frac{9}{13}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Inverse Trigonometric Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The domain of the function $f(x) = \\sin^{-1}(2x - 1)$ is",
+    "options": [
+      "$[-1, 1]$",
+      "$[0, 1]$",
+      "$[-1, 0]$",
+      "$[0, 2]$"
+    ],
+    "answer": 1,
+    "explanation": "$\\sin^{-1}$ is defined only on $[-1, 1]$, so $-1 \\le 2x - 1 \\le 1$, which gives $0 \\le x \\le 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Properties of Triangles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In a triangle $ABC$, $A = 30^\\circ$, $B = 45^\\circ$ and $a = 4$. The length of side $b$ is",
+    "options": [
+      "$2\\sqrt{2}$",
+      "$4\\sqrt{3}$",
+      "8",
+      "$4\\sqrt{2}$"
+    ],
+    "answer": 3,
+    "explanation": "By the sine rule $\\frac{a}{\\sin A} = \\frac{b}{\\sin B}$, so $b = \\frac{4\\sin 45^\\circ}{\\sin 30^\\circ} = 4\\sqrt{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Properties of Triangles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a triangle $ABC$, $a = 7$, $b = 8$ and $c = 5$. The angle $A$ is",
+    "options": [
+      "$30^\\circ$",
+      "$45^\\circ$",
+      "$60^\\circ$",
+      "$120^\\circ$"
+    ],
+    "answer": 2,
+    "explanation": "$\\cos A = \\frac{b^2 + c^2 - a^2}{2bc} = \\frac{64 + 25 - 49}{80} = \\frac{1}{2}$, so $A = 60^\\circ$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Properties of Triangles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In a triangle $ABC$, $a = 6$, $b = 8$ and $C = 30^\\circ$. The area of the triangle is (in square units)",
+    "options": [
+      "12",
+      "24",
+      "$12\\sqrt{3}$",
+      "$24\\sqrt{3}$"
+    ],
+    "answer": 0,
+    "explanation": "Area $= \\frac{1}{2}ab\\sin C = \\frac{1}{2}\\cdot 6\\cdot 8\\cdot\\frac{1}{2} = 12$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Properties of Triangles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The area of a triangle whose sides are 7, 15 and 20 is (in square units)",
+    "options": [
+      "42",
+      "84",
+      "36",
+      "48"
+    ],
+    "answer": 0,
+    "explanation": "$s = 21$, so the area is $\\sqrt{21\\cdot 14\\cdot 6\\cdot 1} = \\sqrt{1764} = 42$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Properties of Triangles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a triangle $ABC$, $a = 2b$ and $A = 3B$. The angle $B$ is",
+    "options": [
+      "$45^\\circ$",
+      "$60^\\circ$",
+      "$30^\\circ$",
+      "$15^\\circ$"
+    ],
+    "answer": 2,
+    "explanation": "By the sine rule $\\sin A = 2\\sin B$, so $3\\sin B - 4\\sin^3 B = 2\\sin B$, giving $\\sin^2 B = \\frac{1}{4}$ and $B = 30^\\circ$ (then $A = 90^\\circ$)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Properties of Triangles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The radius of the circle inscribed in a triangle whose sides are 13, 14 and 15 is",
+    "options": [
+      "3",
+      "6",
+      "4",
+      "8"
+    ],
+    "answer": 2,
+    "explanation": "$s = 21$ and the area is $\\sqrt{21\\cdot 8\\cdot 7\\cdot 6} = 84$, so $r = \\frac{\\Delta}{s} = \\frac{84}{21} = 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Properties of Triangles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The circumradius of a triangle whose sides are 5, 5 and 6 is",
+    "options": [
+      "$\\frac{3}{2}$",
+      "$\\frac{25}{4}$",
+      "$\\frac{5}{2}$",
+      "$\\frac{25}{8}$"
+    ],
+    "answer": 3,
+    "explanation": "The height on the side 6 is $\\sqrt{25 - 9} = 4$, so the area is $12$ and $R = \\frac{abc}{4\\Delta} = \\frac{150}{48} = \\frac{25}{8}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Properties of Triangles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In a triangle $ABC$, $a = 5$, $b = 7$ and $c = 8$. The value of $a\\cos B + b\\cos A$ is",
+    "options": [
+      "5",
+      "7",
+      "10",
+      "8"
+    ],
+    "answer": 3,
+    "explanation": "By the projection rule $a\\cos B + b\\cos A = c$, so the value is $8$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Properties of Triangles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a triangle $ABC$, $a = 4$, $b = 5$ and $c = 6$. The value of $\\cos\\frac{C}{2}$ is",
+    "options": [
+      "$\\frac{1}{8}$",
+      "$\\frac{\\sqrt{7}}{4}$",
+      "$\\frac{3}{4}$",
+      "$\\frac{9}{16}$"
+    ],
+    "answer": 2,
+    "explanation": "$s = \\frac{15}{2}$ and $\\cos\\frac{C}{2} = \\sqrt{\\frac{s(s - c)}{ab}} = \\sqrt{\\frac{\\frac{15}{2}\\cdot\\frac{3}{2}}{20}} = \\sqrt{\\frac{9}{16}} = \\frac{3}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Properties of Triangles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The angles of a triangle are in the ratio $1 : 1 : 4$. Its longest side is how many times its shortest side?",
+    "options": [
+      "2",
+      "4",
+      "$\\sqrt{3}$",
+      "$\\sqrt{2}$"
+    ],
+    "answer": 2,
+    "explanation": "The angles are $30^\\circ$, $30^\\circ$ and $120^\\circ$. By the sine rule the ratio is $\\frac{\\sin 120^\\circ}{\\sin 30^\\circ} = \\sqrt{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Properties of Triangles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a triangle $ABC$, $(a + b + c)(b + c - a) = bc$. The angle $A$ is",
+    "options": [
+      "$60^\\circ$",
+      "$150^\\circ$",
+      "$120^\\circ$",
+      "$30^\\circ$"
+    ],
+    "answer": 2,
+    "explanation": "$(b + c)^2 - a^2 = bc$ gives $b^2 + c^2 - a^2 = -bc$, so $\\cos A = \\frac{b^2 + c^2 - a^2}{2bc} = -\\frac{1}{2}$ and $A = 120^\\circ$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Properties of Triangles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a triangle $ABC$, $A = 60^\\circ$, $b = 8$ and $c = 3$. The circumradius of the triangle is",
+    "options": [
+      "$\\frac{7}{2}$",
+      "$\\frac{14}{\\sqrt{3}}$",
+      "$7\\sqrt{3}$",
+      "$\\frac{7}{\\sqrt{3}}$"
+    ],
+    "answer": 3,
+    "explanation": "$a^2 = 64 + 9 - 2\\cdot 8\\cdot 3\\cos 60^\\circ = 49$, so $a = 7$ and $R = \\frac{a}{2\\sin A} = \\frac{7}{\\sqrt{3}}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Heights and Distances",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The angle of elevation of the top of a tower from a point on level ground 30 m from its foot is $60^\\circ$. The height of the tower is (in metres)",
+    "options": [
+      "$10\\sqrt{3}$",
+      "$30\\sqrt{3}$",
+      "$15\\sqrt{3}$",
+      "60"
+    ],
+    "answer": 1,
+    "explanation": "$\\tan 60^\\circ = \\frac{h}{30}$, so $h = 30\\sqrt{3}$ m."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Heights and Distances",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A kite is flying at the end of a straight string 80 m long that makes an angle of $30^\\circ$ with the level ground. The height of the kite above the ground is (in metres)",
+    "options": [
+      "$40\\sqrt{3}$",
+      "40",
+      "$\\frac{80}{\\sqrt{3}}$",
+      "20"
+    ],
+    "answer": 1,
+    "explanation": "The string is the hypotenuse, so $h = 80\\sin 30^\\circ = 40$ m."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Heights and Distances",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "From a point on level ground the angle of elevation of the top of a tower is $30^\\circ$. After walking 40 m straight towards the tower, the angle of elevation becomes $60^\\circ$. The height of the tower is (in metres)",
+    "options": [
+      "$20\\sqrt{3}$",
+      "$40\\sqrt{3}$",
+      "20",
+      "$\\frac{40}{\\sqrt{3}}$"
+    ],
+    "answer": 0,
+    "explanation": "If $h$ is the height, $h\\cot 30^\\circ - h\\cot 60^\\circ = 40$, so $h\\left(\\sqrt{3} - \\frac{1}{\\sqrt{3}}\\right) = 40$ and $h = 20\\sqrt{3}$ m."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Heights and Distances",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "From the top of a building 50 m high, the angles of depression of the top and the foot of a vertical pole standing on the same level ground are $30^\\circ$ and $60^\\circ$. The height of the pole is (in metres)",
+    "options": [
+      "$\\frac{100}{3}$",
+      "$\\frac{50}{3}$",
+      "25",
+      "$\\frac{50}{\\sqrt{3}}$"
+    ],
+    "answer": 0,
+    "explanation": "The horizontal distance is $50\\cot 60^\\circ = \\frac{50}{\\sqrt{3}}$ m. The top of the pole is $\\frac{50}{\\sqrt{3}}\\tan 30^\\circ = \\frac{50}{3}$ m below the top of the building, so the pole is $50 - \\frac{50}{3} = \\frac{100}{3}$ m high."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Heights and Distances",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "From the top of a lighthouse 75 m high, the angles of depression of two boats on opposite sides of it, in a straight line with its foot, are $30^\\circ$ and $45^\\circ$. The distance between the boats is (in metres)",
+    "options": [
+      "$75(\\sqrt{3} + 1)$",
+      "$75(\\sqrt{3} - 1)$",
+      "$75\\sqrt{3}$",
+      "150"
+    ],
+    "answer": 0,
+    "explanation": "The boats are $75\\cot 30^\\circ = 75\\sqrt{3}$ m and $75\\cot 45^\\circ = 75$ m from the foot, on opposite sides, so they are $75(\\sqrt{3} + 1)$ m apart."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Heights and Distances",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A flagstaff stands on the top of a tower 20 m high. From a point on level ground the angles of elevation of the bottom and the top of the flagstaff are $45^\\circ$ and $60^\\circ$. The length of the flagstaff is (in metres)",
+    "options": [
+      "$20(\\sqrt{3} + 1)$",
+      "$20\\sqrt{3}$",
+      "20",
+      "$20(\\sqrt{3} - 1)$"
+    ],
+    "answer": 3,
+    "explanation": "The point is $20\\cot 45^\\circ = 20$ m from the tower, so the top of the flagstaff is $20\\tan 60^\\circ = 20\\sqrt{3}$ m high and the flagstaff is $20(\\sqrt{3} - 1)$ m long."
+  }
+]

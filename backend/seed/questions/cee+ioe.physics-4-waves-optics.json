@@ -1,0 +1,1314 @@
+[
+  {
+    "subject": "physics",
+    "topic": "Wave Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A progressive wave travelling through a medium transports",
+    "options": [
+      "the particles of the medium, without any energy",
+      "energy together with the particles of the medium",
+      "neither energy nor the particles of the medium",
+      "energy, without any net transport of the medium"
+    ],
+    "answer": 3,
+    "explanation": "In a progressive wave each particle only oscillates about its mean position and passes the disturbance on to the next particle. So energy travels through the medium, but there is no net transfer of matter."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Transverse mechanical waves can travel through the body of a solid but not through a gas, because a gas has no",
+    "options": [
+      "density",
+      "rigidity (shear elasticity)",
+      "bulk modulus",
+      "inertia"
+    ],
+    "answer": 1,
+    "explanation": "A transverse wave needs a restoring force when layers of the medium slide past one another, that is, a shear modulus. A gas has density, inertia and a bulk modulus but no rigidity, so only longitudinal waves pass through it."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A wave is described by $y = A\\sin(\\omega t + kx)$, where $A$, $\\omega$ and $k$ are positive constants. The wave travels",
+    "options": [
+      "along the negative $x$-direction with speed $\\frac{\\omega}{k}$",
+      "along the positive $x$-direction with speed $\\frac{\\omega}{k}$",
+      "along the negative $x$-direction with speed $\\frac{k}{\\omega}$",
+      "along the positive $x$-direction with speed $\\frac{k}{\\omega}$"
+    ],
+    "answer": 0,
+    "explanation": "A point of constant phase keeps $\\omega t + kx$ constant, so its $x$ must decrease as $t$ increases: the wave moves towards negative $x$. The speed of that point is $\\frac{\\omega}{k}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A transverse pulse travelling along a stretched string is reflected at an end that is rigidly fixed. Compared with the incident pulse, the reflected pulse is",
+    "options": [
+      "the same way up, and travelling at the same speed",
+      "inverted, and travelling at a greater speed",
+      "inverted, and travelling at the same speed",
+      "the same way up, and travelling at a smaller speed"
+    ],
+    "answer": 2,
+    "explanation": "The fixed end cannot move, so it pulls back on the string with an equal and opposite force and the pulse returns inverted, a phase change of $\\pi$. The speed depends only on the tension and the mass per unit length, which have not changed."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A progressive wave is represented by $y = 0.05\\sin(100\\pi t - 2\\pi x)$, where $x$ and $y$ are in metres and $t$ is in seconds. The speed of the wave is",
+    "options": [
+      "100 m/s",
+      "50 m/s",
+      "25 m/s",
+      "0.02 m/s"
+    ],
+    "answer": 1,
+    "explanation": "Comparing with $y = A\\sin(\\omega t - kx)$ gives $\\omega = 100\\pi\\ \\mathrm{rad\\,s^{-1}}$ and $k = 2\\pi\\ \\mathrm{rad\\,m^{-1}}$. So $v = \\frac{\\omega}{k} = \\frac{100\\pi}{2\\pi} = 50$ m/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two points on a progressive wave of wavelength 0.8 m are 0.2 m apart along the direction in which the wave travels. The phase difference between their vibrations is",
+    "options": [
+      "$\\frac{\\pi}{4}$ rad",
+      "$\\pi$ rad",
+      "$2\\pi$ rad",
+      "$\\frac{\\pi}{2}$ rad"
+    ],
+    "answer": 3,
+    "explanation": "Phase difference $= \\frac{2\\pi}{\\lambda} \\times$ path difference $= \\frac{2\\pi}{0.8} \\times 0.2 = \\frac{\\pi}{2}$ rad."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A wave on a string is described by $y = 0.01\\sin(200t - 5x)$, where $x$ and $y$ are in metres and $t$ is in seconds. The maximum speed of a particle of the string is",
+    "options": [
+      "40 m/s",
+      "0.05 m/s",
+      "2 m/s",
+      "200 m/s"
+    ],
+    "answer": 2,
+    "explanation": "Each particle moves in simple harmonic motion with amplitude $A = 0.01$ m and angular frequency $\\omega = 200\\ \\mathrm{rad\\,s^{-1}}$, so its maximum speed is $A\\omega = 0.01 \\times 200 = 2$ m/s. The wave speed, $\\frac{\\omega}{k} = 40$ m/s, is a different quantity."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A string 2 m long has a mass of 20 g and is stretched with a tension of 100 N. The speed of a transverse wave along the string is",
+    "options": [
+      "71 m/s",
+      "100 m/s",
+      "10 m/s",
+      "3.2 m/s"
+    ],
+    "answer": 1,
+    "explanation": "Mass per unit length $\\mu = \\frac{0.020}{2} = 0.01\\ \\mathrm{kg\\,m^{-1}}$. So $v = \\sqrt{\\frac{T}{\\mu}} = \\sqrt{\\frac{100}{0.01}} = 100$ m/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two progressive waves of the same frequency and the same amplitude $A$ travel in the same direction and superpose at a point with a phase difference of $\\frac{2\\pi}{3}$. The amplitude of the resultant vibration at that point is",
+    "options": [
+      "$2A$",
+      "$A$",
+      "$\\sqrt{3}A$",
+      "$\\sqrt{2}A$"
+    ],
+    "answer": 1,
+    "explanation": "$R = \\sqrt{A^2 + A^2 + 2A^2\\cos\\phi}$. With $\\cos\\frac{2\\pi}{3} = -\\frac{1}{2}$, $R = \\sqrt{2A^2 - A^2} = A$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A sound wave has a wavelength of 0.7 m in air, where the speed of sound is 350 m/s. It passes into water, where the speed of sound is 1400 m/s. Its wavelength in water is",
+    "options": [
+      "2.8 m",
+      "0.7 m",
+      "0.175 m",
+      "1.4 m"
+    ],
+    "answer": 0,
+    "explanation": "The frequency does not change when a wave enters another medium: $f = \\frac{350}{0.7} = 500$ Hz. In water $\\lambda = \\frac{v}{f} = \\frac{1400}{500} = 2.8$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Sound",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Newton's formula gave too low a value for the speed of sound in air. Laplace corrected it by assuming that the compressions and rarefactions in a sound wave take place",
+    "options": [
+      "isothermally, at constant temperature",
+      "adiabatically, with no exchange of heat",
+      "at constant pressure",
+      "at constant volume"
+    ],
+    "answer": 1,
+    "explanation": "Newton assumed isothermal changes and obtained $v = \\sqrt{\\frac{P}{\\rho}}$, about 280 m/s in air at 0 °C. The changes are too rapid for heat to flow, so they are adiabatic and $v = \\sqrt{\\frac{\\gamma P}{\\rho}}$, about 332 m/s, which agrees with experiment."
+  },
+  {
+    "subject": "physics",
+    "topic": "Sound",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The pressure of a gas is doubled while its temperature is kept constant. The speed of sound in the gas",
+    "options": [
+      "is doubled",
+      "does not change",
+      "is halved",
+      "increases by a factor of $\\sqrt{2}$"
+    ],
+    "answer": 1,
+    "explanation": "$v = \\sqrt{\\frac{\\gamma P}{\\rho}}$, and at constant temperature the density $\\rho$ rises in proportion to $P$ (Boyle's law). So $\\frac{P}{\\rho}$, and with it the speed of sound, stays the same."
+  },
+  {
+    "subject": "physics",
+    "topic": "Sound",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The speed of sound in air is 340 m/s at 16 °C. Taking $T = (t + 273)$ K, its speed at 51 °C is",
+    "options": [
+      "381 m/s",
+      "607 m/s",
+      "1084 m/s",
+      "360 m/s"
+    ],
+    "answer": 3,
+    "explanation": "$v \\propto \\sqrt{T}$ with $T$ in kelvin, so $\\frac{v_2}{v_1} = \\sqrt{\\frac{51 + 273}{16 + 273}} = \\sqrt{\\frac{324}{289}} = \\frac{18}{17}$. Hence $v_2 = 340 \\times \\frac{18}{17} = 360$ m/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Sound",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "At the same temperature and pressure, sound travels faster in moist air than in dry air mainly because moist air",
+    "options": [
+      "is less dense than dry air",
+      "is denser than dry air",
+      "is at a higher pressure than dry air",
+      "has a much larger value of $\\gamma$ than dry air"
+    ],
+    "answer": 0,
+    "explanation": "Water vapour (molar mass 18) is lighter than the nitrogen and oxygen (average about 29) that it replaces, so moist air has the lower density. Since $v = \\sqrt{\\frac{\\gamma P}{\\rho}}$, a smaller $\\rho$ at the same pressure gives a greater speed."
+  },
+  {
+    "subject": "physics",
+    "topic": "Sound",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A source of sound and a listener move along the same straight line, in the same direction and with the same velocity, through still air. Compared with the frequency emitted, the frequency heard is",
+    "options": [
+      "higher",
+      "the same",
+      "lower",
+      "higher at first and then lower"
+    ],
+    "answer": 1,
+    "explanation": "There is no relative motion between the source and the listener, so there is no Doppler shift. In the formula, the factors for the moving listener and the moving source cancel, for example $f' = f\\,\\frac{v - u}{v - u} = f$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Sound",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A stretched string has a fundamental frequency of 200 Hz. If its tension is made four times as large and its vibrating length is doubled, the fundamental frequency becomes",
+    "options": [
+      "200 Hz",
+      "400 Hz",
+      "100 Hz",
+      "800 Hz"
+    ],
+    "answer": 0,
+    "explanation": "$f = \\frac{1}{2L}\\sqrt{\\frac{T}{\\mu}}$, so $f \\propto \\frac{\\sqrt{T}}{L}$. The new frequency is $200 \\times \\frac{\\sqrt{4}}{2} = 200$ Hz, the same as before."
+  },
+  {
+    "subject": "physics",
+    "topic": "Sound",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a stationary wave, all the particles between two adjacent nodes vibrate",
+    "options": [
+      "in phase with one another, but with different amplitudes",
+      "in phase with one another, with the same amplitude",
+      "out of phase with one another, with the same amplitude",
+      "with a phase that changes steadily from one node to the next"
+    ],
+    "answer": 0,
+    "explanation": "Between two neighbouring nodes every particle reaches its extreme position at the same instant, so all are in phase. The amplitude varies from zero at the nodes to a maximum at the antinode midway between them."
+  },
+  {
+    "subject": "physics",
+    "topic": "Sound",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An open organ pipe has a fundamental frequency of 300 Hz. If one end of the pipe is now closed, its fundamental frequency becomes (neglect end corrections)",
+    "options": [
+      "600 Hz",
+      "300 Hz",
+      "75 Hz",
+      "150 Hz"
+    ],
+    "answer": 3,
+    "explanation": "For an open pipe $f = \\frac{v}{2L}$, and for the same pipe closed at one end $f' = \\frac{v}{4L} = \\frac{f}{2}$. So $f' = \\frac{300}{2} = 150$ Hz."
+  },
+  {
+    "subject": "physics",
+    "topic": "Sound",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The overtones of an organ pipe closed at one end have frequencies that are",
+    "options": [
+      "even multiples of the fundamental frequency only",
+      "all the whole-number multiples of the fundamental frequency",
+      "odd multiples of the fundamental frequency only",
+      "not whole-number multiples of the fundamental frequency"
+    ],
+    "answer": 2,
+    "explanation": "A closed pipe has a node at the closed end and an antinode at the open end, so $L = (2n - 1)\\frac{\\lambda}{4}$. The frequencies are $f, 3f, 5f, \\dots$: only the odd harmonics are present."
+  },
+  {
+    "subject": "physics",
+    "topic": "Sound",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a resonance tube experiment with a tuning fork of frequency 500 Hz, the first two resonances occur when the air column is 17 cm and 52 cm long. The speed of sound in the air of the tube is",
+    "options": [
+      "175 m/s",
+      "260 m/s",
+      "520 m/s",
+      "350 m/s"
+    ],
+    "answer": 3,
+    "explanation": "Successive resonances are half a wavelength apart, which removes the end correction: $\\frac{\\lambda}{2} = 52 - 17 = 35$ cm, so $\\lambda = 0.70$ m. Then $v = f\\lambda = 500 \\times 0.70 = 350$ m/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Sound",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A tuning fork A of frequency 256 Hz gives 4 beats per second when sounded with a fork B. When a little wax is stuck on a prong of B, the number of beats per second falls to 2. The original frequency of B was",
+    "options": [
+      "252 Hz",
+      "258 Hz",
+      "260 Hz",
+      "254 Hz"
+    ],
+    "answer": 2,
+    "explanation": "B is at either $256 + 4 = 260$ Hz or $256 - 4 = 252$ Hz. Wax lowers the frequency of B: from 252 Hz the beats would become faster, so B was at 260 Hz, and the beats slowed as it moved closer to 256 Hz."
+  },
+  {
+    "subject": "physics",
+    "topic": "Sound",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A car moving at 20 m/s straight towards a tall cliff sounds a horn of frequency 640 Hz. If the speed of sound in air is 340 m/s, the frequency of the echo heard by the driver is",
+    "options": [
+      "680 Hz",
+      "640 Hz",
+      "720 Hz",
+      "569 Hz"
+    ],
+    "answer": 2,
+    "explanation": "The cliff receives $f_1 = f\\,\\frac{v}{v - u}$ because the source approaches it, and the driver moves towards the reflected sound, so $f' = f\\,\\frac{v + u}{v - u}$. Thus $f' = 640 \\times \\frac{340 + 20}{340 - 20} = 640 \\times \\frac{360}{320} = 720$ Hz."
+  },
+  {
+    "subject": "physics",
+    "topic": "Sound",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The intensity of a sound is increased to 1000 times its original value. The intensity level of the sound rises by",
+    "options": [
+      "3 dB",
+      "60 dB",
+      "30 dB",
+      "1000 dB"
+    ],
+    "answer": 2,
+    "explanation": "The rise in intensity level is $10\\log_{10}\\frac{I_2}{I_1} = 10\\log_{10}1000 = 10 \\times 3 = 30$ dB."
+  },
+  {
+    "subject": "physics",
+    "topic": "Sound",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A flute and a violin play notes of the same pitch and the same loudness, yet the two can be told apart. This is because the notes differ in",
+    "options": [
+      "the frequency of the fundamental",
+      "quality (timbre), which depends on the overtones present",
+      "intensity",
+      "the speed at which they travel in air"
+    ],
+    "answer": 1,
+    "explanation": "Pitch is fixed by the fundamental frequency and loudness by the intensity. The number and relative strength of the overtones give each instrument its own waveform, which is heard as its quality or timbre."
+  },
+  {
+    "subject": "physics",
+    "topic": "Reflection and Mirrors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The image of a real object formed by a plane mirror is",
+    "options": [
+      "real, erect and the same size as the object",
+      "virtual, erect and the same size as the object",
+      "virtual, inverted and the same size as the object",
+      "virtual, erect and smaller than the object"
+    ],
+    "answer": 1,
+    "explanation": "The reflected rays only appear to come from a point as far behind the mirror as the object is in front, so the image is virtual. It is erect, laterally inverted and equal in size to the object."
+  },
+  {
+    "subject": "physics",
+    "topic": "Reflection and Mirrors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A convex mirror is used as the rear-view mirror of a vehicle mainly because it",
+    "options": [
+      "gives an erect, magnified image of the traffic behind",
+      "gives a real image that can be seen from any position",
+      "gives an erect, diminished image and so a wide field of view",
+      "forms the image exactly as far behind the mirror as the object is in front"
+    ],
+    "answer": 2,
+    "explanation": "A convex mirror always forms a virtual, erect and diminished image of a real object. Because the image is small, a large region behind the vehicle fits into the mirror, which gives a wide field of view."
+  },
+  {
+    "subject": "physics",
+    "topic": "Reflection and Mirrors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Two plane mirrors are inclined to each other at an angle of 60°. The number of images of a small object placed between them is",
+    "options": [
+      "5",
+      "6",
+      "4",
+      "3"
+    ],
+    "answer": 0,
+    "explanation": "Here $\\frac{360^\\circ}{60^\\circ} = 6$, an even whole number, so the number of images is $6 - 1 = 5$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Reflection and Mirrors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An object is placed 18 cm in front of a concave mirror of radius of curvature 24 cm. The image is formed",
+    "options": [
+      "36 cm in front of the mirror",
+      "36 cm behind the mirror",
+      "7.2 cm in front of the mirror",
+      "7.2 cm behind the mirror"
+    ],
+    "answer": 0,
+    "explanation": "$f = \\frac{R}{2} = 12$ cm. With real distances positive, $\\frac{1}{v} = \\frac{1}{f} - \\frac{1}{u} = \\frac{1}{12} - \\frac{1}{18} = \\frac{1}{36}$, so $v = 36$ cm; the positive sign means a real image in front of the mirror."
+  },
+  {
+    "subject": "physics",
+    "topic": "Reflection and Mirrors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An object is placed 30 cm in front of a convex mirror of focal length 15 cm. The size of the image, compared with that of the object, is",
+    "options": [
+      "half as large",
+      "exactly the same",
+      "one-third as large",
+      "three times as large"
+    ],
+    "answer": 2,
+    "explanation": "With real distances positive, $f = -15$ cm for a convex mirror, so $\\frac{1}{v} = \\frac{1}{f} - \\frac{1}{u} = -\\frac{1}{15} - \\frac{1}{30} = -\\frac{1}{10}$ and $v = -10$ cm, a virtual image. The magnification in size is $\\frac{10}{30} = \\frac{1}{3}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Reflection and Mirrors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A concave mirror of focal length 20 cm forms an erect image twice the size of an object. The distance of the object from the mirror is",
+    "options": [
+      "30 cm",
+      "40 cm",
+      "10 cm",
+      "15 cm"
+    ],
+    "answer": 2,
+    "explanation": "An erect image in a concave mirror is virtual, so with real distances positive $v = -2u$. Then $\\frac{1}{u} - \\frac{1}{2u} = \\frac{1}{20}$, which gives $\\frac{1}{2u} = \\frac{1}{20}$ and $u = 10$ cm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Reflection and Mirrors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A concave mirror has a focal length of 20 cm in air. When it is completely immersed in water of refractive index $\\frac{4}{3}$, its focal length is",
+    "options": [
+      "15 cm",
+      "26.7 cm",
+      "80 cm",
+      "20 cm"
+    ],
+    "answer": 3,
+    "explanation": "A mirror forms its image by reflection, and the law of reflection does not involve the refractive index of the surrounding medium. So $f = \\frac{R}{2}$ is unchanged at 20 cm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Reflection and Mirrors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An object is placed between the principal focus and the centre of curvature of a concave mirror. Its image is",
+    "options": [
+      "real, inverted and diminished, between the focus and the centre of curvature",
+      "virtual, erect and magnified, behind the mirror",
+      "real, inverted and magnified, beyond the centre of curvature",
+      "real, inverted and the same size, at the centre of curvature"
+    ],
+    "answer": 2,
+    "explanation": "For $f < u < 2f$ the mirror formula gives $v > 2f$, so the image is real and lies beyond the centre of curvature. A real image is inverted, and since $v > u$ it is magnified."
+  },
+  {
+    "subject": "physics",
+    "topic": "Refraction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The Sun can be seen for a short time before it has actually risen above the horizon. This is due to",
+    "options": [
+      "refraction of sunlight by the Earth's atmosphere",
+      "scattering of sunlight by air molecules",
+      "diffraction of sunlight round the edge of the Earth",
+      "dispersion of sunlight into its colours"
+    ],
+    "answer": 0,
+    "explanation": "The density of the air, and with it the refractive index, increases towards the ground, so light from the Sun bends gradually downwards as it passes through the atmosphere. It therefore reaches the observer while the Sun is still slightly below the horizon."
+  },
+  {
+    "subject": "physics",
+    "topic": "Refraction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A ray of light travelling in air meets the surface of a liquid at an angle of incidence of 53° and is refracted at an angle of 37°. Taking $\\sin 53^\\circ = 0.8$ and $\\sin 37^\\circ = 0.6$, the refractive index of the liquid is",
+    "options": [
+      "0.75",
+      "1.33",
+      "1.43",
+      "1.50"
+    ],
+    "answer": 1,
+    "explanation": "By Snell's law, $n = \\frac{\\sin i}{\\sin r} = \\frac{0.8}{0.6} = 1.33$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Refraction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A coin lies at the bottom of a beaker filled with water to a depth of 20 cm. If the refractive index of water is $\\frac{4}{3}$, the coin, seen from vertically above, appears to be raised by",
+    "options": [
+      "15 cm",
+      "5 cm",
+      "6.7 cm",
+      "10 cm"
+    ],
+    "answer": 1,
+    "explanation": "Apparent depth $= \\frac{\\text{real depth}}{n} = 20 \\times \\frac{3}{4} = 15$ cm. The coin appears raised by $20 - 15 = 5$ cm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Refraction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Total internal reflection can take place only when light travels",
+    "options": [
+      "from an optically denser to a rarer medium, with the angle of incidence greater than the critical angle",
+      "from an optically rarer to a denser medium, with the angle of incidence greater than the critical angle",
+      "from an optically denser to a rarer medium, with the angle of incidence less than the critical angle",
+      "from an optically rarer to a denser medium, at normal incidence"
+    ],
+    "answer": 0,
+    "explanation": "Going from a denser to a rarer medium the ray bends away from the normal, and at the critical angle the refracted ray grazes the surface. For any larger angle of incidence no refracted ray is possible and all the light is reflected."
+  },
+  {
+    "subject": "physics",
+    "topic": "Refraction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A ray of light passes obliquely through a parallel-sided glass slab placed in air. The emergent ray is",
+    "options": [
+      "parallel to the incident ray but displaced sideways",
+      "along the same straight line as the incident ray",
+      "inclined to the incident ray at an angle that depends on the thickness of the slab",
+      "perpendicular to the faces of the slab"
+    ],
+    "answer": 0,
+    "explanation": "The two faces are parallel, so the bending towards the normal at the first face is exactly undone at the second, and the angle of emergence equals the angle of incidence. The ray leaves parallel to its original direction with a sideways (lateral) shift."
+  },
+  {
+    "subject": "physics",
+    "topic": "Refraction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "When monochromatic light passes from air into glass,",
+    "options": [
+      "its wavelength stays the same, while its speed and frequency decrease",
+      "its speed stays the same, while its frequency and wavelength decrease",
+      "its frequency, speed and wavelength all decrease",
+      "its frequency stays the same, while its speed and wavelength decrease"
+    ],
+    "answer": 3,
+    "explanation": "The frequency is fixed by the source and cannot change at a boundary. In glass the speed falls to $\\frac{c}{n}$, so the wavelength $\\lambda = \\frac{v}{f}$ falls in the same ratio."
+  },
+  {
+    "subject": "physics",
+    "topic": "Refraction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The angle of minimum deviation for a glass prism of refracting angle 60° is 30°. The refractive index of the glass is",
+    "options": [
+      "$\\sqrt{3}$",
+      "1.5",
+      "$\\sqrt{2}$",
+      "$\\frac{2}{\\sqrt{3}}$"
+    ],
+    "answer": 2,
+    "explanation": "$n = \\frac{\\sin\\frac{A + \\delta_m}{2}}{\\sin\\frac{A}{2}} = \\frac{\\sin 45^\\circ}{\\sin 30^\\circ} = \\frac{1/\\sqrt{2}}{1/2} = \\sqrt{2}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Refraction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A ray of light passes through a glass prism in air at minimum deviation. Which statement is correct?",
+    "options": [
+      "The angle of incidence is zero",
+      "The angle of incidence equals the angle of emergence",
+      "The angle of emergence is 90°",
+      "The angle of refraction at the first face is zero"
+    ],
+    "answer": 1,
+    "explanation": "The deviation is least when the ray passes symmetrically through the prism: the angles of incidence and emergence are equal and $r_1 = r_2 = \\frac{A}{2}$. In an equilateral or isosceles prism the ray inside is then parallel to the base."
+  },
+  {
+    "subject": "physics",
+    "topic": "Refraction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A glass prism deviates violet light more than red light because",
+    "options": [
+      "violet light has a longer wavelength than red light",
+      "glass has a larger refractive index for violet light than for red light",
+      "violet light travels faster in glass than red light",
+      "violet light has a lower frequency than red light"
+    ],
+    "answer": 1,
+    "explanation": "The refractive index of glass increases as the wavelength decreases, so it is largest for violet and smallest for red. The deviation increases with $n$ (for a thin prism $\\delta = (n - 1)A$), so violet is deviated most."
+  },
+  {
+    "subject": "physics",
+    "topic": "Refraction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For a certain glass the refractive indices for violet, yellow (mean) and red light are 1.66, 1.64 and 1.62. The dispersive power of the glass is",
+    "options": [
+      "0.0625",
+      "0.04",
+      "0.024",
+      "0.031"
+    ],
+    "answer": 0,
+    "explanation": "$\\omega = \\frac{n_v - n_r}{n_y - 1} = \\frac{1.66 - 1.62}{1.64 - 1} = \\frac{0.04}{0.64} = 0.0625$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Refraction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The refractive indices of glass and water are $\\frac{3}{2}$ and $\\frac{4}{3}$. For light going from glass into water, the sine of the critical angle is",
+    "options": [
+      "$\\frac{2}{3}$",
+      "$\\frac{3}{4}$",
+      "$\\frac{8}{9}$",
+      "$\\frac{1}{2}$"
+    ],
+    "answer": 2,
+    "explanation": "At the critical angle $n_g \\sin C = n_w \\sin 90^\\circ$, so $\\sin C = \\frac{n_w}{n_g} = \\frac{4/3}{3/2} = \\frac{8}{9}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Refraction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A ray of light falls normally on one face of a prism of refracting angle 30° and just emerges along the second face (grazing emergence). The refractive index of the material of the prism is",
+    "options": [
+      "$\\sqrt{2}$",
+      "$\\sqrt{3}$",
+      "$\\frac{2}{\\sqrt{3}}$",
+      "2"
+    ],
+    "answer": 3,
+    "explanation": "The ray enters undeviated and meets the second face at an angle of incidence equal to the prism angle, $30^\\circ$. Grazing emergence means that this is the critical angle, so $n = \\frac{1}{\\sin 30^\\circ} = 2$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Lenses",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A concave lens has a focal length of 40 cm. Its power is",
+    "options": [
+      "$+2.5$ D",
+      "$-0.025$ D",
+      "$-40$ D",
+      "$-2.5$ D"
+    ],
+    "answer": 3,
+    "explanation": "A concave (diverging) lens has a negative focal length, $f = -0.40$ m. So $P = \\frac{1}{f} = \\frac{1}{-0.40} = -2.5$ D."
+  },
+  {
+    "subject": "physics",
+    "topic": "Lenses",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Whatever the position of a real object, the image of it formed by a concave lens is",
+    "options": [
+      "virtual, erect and magnified",
+      "real, inverted and diminished",
+      "virtual, erect and diminished",
+      "real, inverted and magnified"
+    ],
+    "answer": 2,
+    "explanation": "A concave lens makes the rays from a real object diverge, so they only appear to come from a point between the lens and its focus on the object's side. The image is therefore always virtual, erect and smaller than the object."
+  },
+  {
+    "subject": "physics",
+    "topic": "Lenses",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A ray of light directed towards the optical centre of a thin lens",
+    "options": [
+      "passes through without deviation",
+      "emerges parallel to the principal axis",
+      "passes through the principal focus after refraction",
+      "is reflected back along its own path"
+    ],
+    "answer": 0,
+    "explanation": "Near the optical centre the two faces of a thin lens are effectively parallel, like a very thin slab. The ray emerges parallel to its original direction with a negligible sideways shift, so it is taken as undeviated."
+  },
+  {
+    "subject": "physics",
+    "topic": "Lenses",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The curved surface of a plano-convex lens has a radius of curvature of 15 cm, and the glass has a refractive index of 1.5. The focal length of the lens in air is",
+    "options": [
+      "15 cm",
+      "30 cm",
+      "7.5 cm",
+      "10 cm"
+    ],
+    "answer": 1,
+    "explanation": "One surface is flat, so its radius is infinite and the lens maker's formula reduces to $\\frac{1}{f} = (n - 1)\\frac{1}{R} = 0.5 \\times \\frac{1}{15} = \\frac{1}{30}$. Hence $f = 30$ cm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Lenses",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A convex lens of power $+5$ D is placed in contact with a concave lens of power $-3$ D. The combination behaves as a",
+    "options": [
+      "converging lens of focal length 50 cm",
+      "diverging lens of focal length 50 cm",
+      "converging lens of focal length 12.5 cm",
+      "diverging lens of focal length 12.5 cm"
+    ],
+    "answer": 0,
+    "explanation": "$P = P_1 + P_2 = 5 - 3 = +2$ D, so $f = \\frac{1}{P} = 0.5$ m $= 50$ cm. Because the power is positive, the combination is converging."
+  },
+  {
+    "subject": "physics",
+    "topic": "Lenses",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An object is placed 60 cm from a concave lens of focal length 30 cm. The image is formed",
+    "options": [
+      "20 cm from the lens, on the opposite side to the object",
+      "20 cm from the lens, on the same side as the object",
+      "60 cm from the lens, on the same side as the object",
+      "60 cm from the lens, on the opposite side to the object"
+    ],
+    "answer": 1,
+    "explanation": "With real distances positive, $f = -30$ cm, so $\\frac{1}{v} = \\frac{1}{f} - \\frac{1}{u} = -\\frac{1}{30} - \\frac{1}{60} = -\\frac{1}{20}$. Thus $v = -20$ cm: a virtual image 20 cm from the lens on the object's side."
+  },
+  {
+    "subject": "physics",
+    "topic": "Lenses",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A convex lens of focal length 20 cm is used to look at a small object placed 15 cm from it. The image formed is",
+    "options": [
+      "virtual, erect and four times the size of the object",
+      "real, inverted and four times the size of the object",
+      "virtual, erect and one-quarter the size of the object",
+      "real, inverted and one-quarter the size of the object"
+    ],
+    "answer": 0,
+    "explanation": "The object is inside the focal length, so the image is virtual and erect. With real distances positive, $\\frac{1}{v} = \\frac{1}{20} - \\frac{1}{15} = -\\frac{1}{60}$, so $v = -60$ cm and the magnification is $\\frac{60}{15} = 4$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Lenses",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The lower half of a convex lens is covered with black paper. The image of a distant object formed by the lens",
+    "options": [
+      "shows only the upper half of the object",
+      "shows only the lower half of the object",
+      "is complete but less bright",
+      "is complete and just as bright as before"
+    ],
+    "answer": 2,
+    "explanation": "Every part of a lens forms a complete image of the object at the same place. Covering half the lens only halves the light reaching the image, so the image is whole but dimmer."
+  },
+  {
+    "subject": "physics",
+    "topic": "Lenses",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A convex lens made of glass of refractive index 1.5 is immersed in a liquid of refractive index 1.6. In the liquid, the lens behaves as a",
+    "options": [
+      "converging lens of shorter focal length",
+      "converging lens of longer focal length",
+      "diverging lens",
+      "plane glass plate with no focusing effect"
+    ],
+    "answer": 2,
+    "explanation": "In the lens maker's formula the factor $(n - 1)$ becomes $\\frac{n_g}{n_l} - 1 = \\frac{1.5}{1.6} - 1$, which is negative. The sign of the focal length is reversed, so the convex lens now diverges light."
+  },
+  {
+    "subject": "physics",
+    "topic": "Lenses",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The least possible distance between a real object and its real image formed by a convex lens of focal length $f$ is",
+    "options": [
+      "$2f$",
+      "$f$",
+      "$3f$",
+      "$4f$"
+    ],
+    "answer": 3,
+    "explanation": "The distance $u + v$ is least in the symmetrical position $u = v = 2f$, where it equals $4f$. For every other position that gives a real image the separation is greater."
+  },
+  {
+    "subject": "physics",
+    "topic": "Lenses",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A convex lens made of glass of refractive index $\\frac{3}{2}$ has a focal length of 20 cm in air. Its focal length in water of refractive index $\\frac{4}{3}$ is",
+    "options": [
+      "40 cm",
+      "26.7 cm",
+      "15 cm",
+      "80 cm"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{f_w}{f_a} = \\frac{n_g - 1}{\\frac{n_g}{n_w} - 1} = \\frac{\\frac{3}{2} - 1}{\\frac{9}{8} - 1} = \\frac{1/2}{1/8} = 4$. So $f_w = 4 \\times 20 = 80$ cm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Lenses",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "An object and a screen are fixed 100 cm apart. A convex lens placed between them gives a sharp image on the screen in two positions that are 20 cm apart. The focal length of the lens is",
+    "options": [
+      "25 cm",
+      "20 cm",
+      "30 cm",
+      "24 cm"
+    ],
+    "answer": 3,
+    "explanation": "The two positions are conjugate: $u = \\frac{100 - 20}{2} = 40$ cm and $v = 60$ cm. Then $\\frac{1}{f} = \\frac{1}{40} + \\frac{1}{60} = \\frac{1}{24}$, so $f = 24$ cm, the same as $\\frac{D^2 - d^2}{4D}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Optical Instruments",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A person can see distant objects clearly but cannot see nearby objects distinctly. The defect, and the lens used to correct it, are",
+    "options": [
+      "long sight (hypermetropia), corrected with a convex lens",
+      "long sight (hypermetropia), corrected with a concave lens",
+      "short sight (myopia), corrected with a concave lens",
+      "short sight (myopia), corrected with a convex lens"
+    ],
+    "answer": 0,
+    "explanation": "In long sight the eye lens is too weak or the eyeball too short, so rays from a near object would come to a focus behind the retina. A convex lens adds converging power and brings the focus onto the retina."
+  },
+  {
+    "subject": "physics",
+    "topic": "Optical Instruments",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A person sees horizontal lines clearly, but vertical lines at the same distance look blurred. This defect of vision, astigmatism, is corrected with a",
+    "options": [
+      "concave spherical lens",
+      "convex spherical lens",
+      "cylindrical lens",
+      "bifocal lens"
+    ],
+    "answer": 2,
+    "explanation": "Astigmatism arises when the cornea or the eye lens has different curvatures in different planes, so lines in one direction are focused differently from lines in another. A cylindrical lens has power in one plane only and so corrects the faulty plane."
+  },
+  {
+    "subject": "physics",
+    "topic": "Optical Instruments",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A short-sighted person cannot see objects clearly beyond 2 m. To see very distant objects clearly, this person needs a lens of power",
+    "options": [
+      "$+0.5$ D",
+      "$-2$ D",
+      "$+2$ D",
+      "$-0.5$ D"
+    ],
+    "answer": 3,
+    "explanation": "The lens must form a virtual image of an object at infinity at the far point, 2 m away, so it is a concave lens with $f = -2$ m. $P = \\frac{1}{f} = \\frac{1}{-2} = -0.5$ D."
+  },
+  {
+    "subject": "physics",
+    "topic": "Optical Instruments",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The near point of a long-sighted person is 50 cm from the eye. To read a book held 25 cm from the eye, this person needs a lens of power",
+    "options": [
+      "$-2$ D",
+      "$+2$ D",
+      "$+6$ D",
+      "$+4$ D"
+    ],
+    "answer": 1,
+    "explanation": "The lens must form a virtual image at 50 cm of a book held at 25 cm. With real distances positive, $\\frac{1}{f} = \\frac{1}{25} - \\frac{1}{50} = \\frac{1}{50}$, so $f = 50$ cm $= 0.5$ m and $P = \\frac{1}{0.5} = +2$ D."
+  },
+  {
+    "subject": "physics",
+    "topic": "Optical Instruments",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A convex lens of focal length 10 cm is used as a simple microscope, with the final image at the least distance of distinct vision, 25 cm. Its magnifying power is",
+    "options": [
+      "3.5",
+      "2.5",
+      "1.4",
+      "1.5"
+    ],
+    "answer": 0,
+    "explanation": "With the image at the near point, $M = 1 + \\frac{D}{f} = 1 + \\frac{25}{10} = 3.5$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Optical Instruments",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An astronomical telescope in normal adjustment has an objective of focal length 100 cm and an eyepiece of focal length 5 cm. Its magnifying power and the distance between its two lenses are",
+    "options": [
+      "20 and 95 cm",
+      "500 and 105 cm",
+      "0.05 and 95 cm",
+      "20 and 105 cm"
+    ],
+    "answer": 3,
+    "explanation": "In normal adjustment the final image is at infinity, so $M = \\frac{f_o}{f_e} = \\frac{100}{5} = 20$. The lenses are $f_o + f_e = 100 + 5 = 105$ cm apart."
+  },
+  {
+    "subject": "physics",
+    "topic": "Optical Instruments",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The objective and the eyepiece of a compound microscope have focal lengths of 2 cm and 5 cm. An object is placed 3 cm from the objective, and the final image is formed at infinity. The distance between the two lenses is",
+    "options": [
+      "7 cm",
+      "11 cm",
+      "8 cm",
+      "31 cm"
+    ],
+    "answer": 1,
+    "explanation": "For the objective, $\\frac{1}{v} = \\frac{1}{2} - \\frac{1}{3} = \\frac{1}{6}$, so its real image is 6 cm away. For a final image at infinity this image must lie at the focus of the eyepiece, so the lenses are $6 + 5 = 11$ cm apart."
+  },
+  {
+    "subject": "physics",
+    "topic": "Optical Instruments",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The objective of an astronomical telescope is given a large aperture in order to",
+    "options": [
+      "increase the magnifying power",
+      "collect more light and improve the resolving power",
+      "remove chromatic aberration",
+      "make the telescope tube shorter"
+    ],
+    "answer": 1,
+    "explanation": "A wider objective gathers more light, so faint stars give brighter images, and its resolving power $\\frac{D}{1.22\\lambda}$ increases with the diameter $D$. The magnifying power depends only on the focal lengths, $\\frac{f_o}{f_e}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Optics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "According to Huygens' principle, every point on a wavefront",
+    "options": [
+      "sends out corpuscles of light that travel in straight lines",
+      "vibrates in opposite phase to the neighbouring points on the wavefront",
+      "acts as a source of secondary wavelets that spread out with the speed of the wave",
+      "reflects part of the wave back towards the source"
+    ],
+    "answer": 2,
+    "explanation": "Huygens treated each point of a wavefront as a new source of secondary wavelets travelling at the speed of the wave. The surface that touches these wavelets in the forward direction, their envelope, is the new wavefront."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Optics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The wavefronts of light spreading out from a long, narrow illuminated slit in a uniform medium are",
+    "options": [
+      "spherical",
+      "plane",
+      "cylindrical",
+      "elliptical"
+    ],
+    "answer": 2,
+    "explanation": "Every point of a line source sends out spherical wavelets, and their envelope is a cylinder with the slit as its axis. A point source gives spherical wavefronts, and a very distant source gives plane ones."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Optics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Two separate sodium lamps cannot produce a steady interference pattern on a screen because",
+    "options": [
+      "the phase difference between their waves changes rapidly and at random",
+      "the two lamps emit light of different colours",
+      "light waves are longitudinal",
+      "their intensities can never be made equal"
+    ],
+    "answer": 0,
+    "explanation": "Light from an ordinary source is emitted by many atoms acting independently, so two separate lamps have no fixed phase relation. The fringes shift far too quickly to be seen; steady fringes need coherent sources, usually derived from a single source."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Optics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In Young's double-slit experiment the monochromatic source is replaced by a source of white light. The pattern on the screen shows",
+    "options": [
+      "a dark central fringe with coloured fringes on either side",
+      "equally spaced white and dark fringes all over the screen",
+      "no fringes at all, only uniform white light",
+      "a white central fringe with a few coloured fringes on either side"
+    ],
+    "answer": 3,
+    "explanation": "At the centre the path difference is zero for every wavelength, so all the colours reinforce and the fringe is white. Away from the centre the fringe width $\\frac{\\lambda D}{d}$ differs for each colour, so a few coloured fringes are seen before they overlap into uniform light."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Optics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In an interference pattern, the light energy that is missing from the dark fringes",
+    "options": [
+      "is destroyed when the two waves cancel",
+      "is converted into heat at the dark fringes",
+      "is sent back towards the source",
+      "appears in the bright fringes, so the energy is only redistributed"
+    ],
+    "answer": 3,
+    "explanation": "Interference obeys the conservation of energy. For two equal sources each giving intensity $I$, the bright fringes have $4I$ and the dark fringes zero, an average of $2I$, exactly what the two sources supply."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Optics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The diffraction of light at a slit becomes clearly noticeable when the width of the slit is",
+    "options": [
+      "very large compared with the wavelength of the light",
+      "comparable with the wavelength of the light",
+      "equal to the distance between the slit and the screen",
+      "equal to the width of the source of light"
+    ],
+    "answer": 1,
+    "explanation": "The first minimum lies at $\\sin\\theta = \\frac{\\lambda}{a}$, so the light spreads through a large angle only when the slit width $a$ is of the order of $\\lambda$. For a wide slit the spreading is too small to notice, and light seems to travel in straight lines."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Optics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In the diffraction pattern of a single slit, the slit is made narrower while the wavelength and the distance to the screen stay the same. The central maximum becomes",
+    "options": [
+      "narrower and brighter",
+      "wider and brighter",
+      "narrower and less bright",
+      "wider and less bright"
+    ],
+    "answer": 3,
+    "explanation": "The width of the central maximum is $\\frac{2\\lambda D}{a}$, which increases as the slit width $a$ decreases. A narrower slit also lets less light through and spreads it over a larger region, so the maximum is dimmer."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Optics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of these phenomena shows that light waves are transverse?",
+    "options": [
+      "Interference",
+      "Diffraction",
+      "Reflection",
+      "Polarisation"
+    ],
+    "answer": 3,
+    "explanation": "Interference, diffraction and reflection occur for all waves, longitudinal as well as transverse. Only transverse waves can be polarised, that is, have their vibrations confined to one plane, so polarisation shows that light is transverse."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Optics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Foucault's rotating-mirror method showed that the speed of light in water is",
+    "options": [
+      "greater than its speed in air, as the corpuscular theory predicts",
+      "less than its speed in air, as the wave theory predicts",
+      "equal to its speed in air",
+      "less than its speed in air, as the corpuscular theory predicts"
+    ],
+    "answer": 1,
+    "explanation": "Newton's corpuscular theory required light to travel faster in a denser medium, while Huygens' wave theory gives $n = \\frac{c}{v}$ with $v$ smaller in water. Foucault found the speed in water to be less than in air, which supported the wave theory."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Optics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two coherent light waves whose intensities are in the ratio 9 : 1 interfere. The ratio of the maximum intensity to the minimum intensity in the pattern is",
+    "options": [
+      "9 : 1",
+      "4 : 1",
+      "3 : 1",
+      "5 : 4"
+    ],
+    "answer": 1,
+    "explanation": "Amplitude is proportional to $\\sqrt{I}$, so the amplitudes are in the ratio 3 : 1. Then $\\frac{I_{max}}{I_{min}} = \\frac{(3 + 1)^2}{(3 - 1)^2} = \\frac{16}{4} = 4$, that is, 4 : 1."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Optics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In Young's double-slit experiment with light of wavelength 500 nm, the path difference between the two waves that arrive at the second dark fringe from the centre is",
+    "options": [
+      "500 nm",
+      "1000 nm",
+      "1250 nm",
+      "750 nm"
+    ],
+    "answer": 3,
+    "explanation": "Dark fringes occur where the path difference is $(2n - 1)\\frac{\\lambda}{2}$. For the second dark fringe this is $\\frac{3\\lambda}{2} = \\frac{3 \\times 500}{2} = 750$ nm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Optics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a Young's double-slit experiment in air the fringe width is 2.0 mm. If the whole apparatus is immersed in water of refractive index $\\frac{4}{3}$, the fringe width becomes",
+    "options": [
+      "2.7 mm",
+      "2.0 mm",
+      "1.1 mm",
+      "1.5 mm"
+    ],
+    "answer": 3,
+    "explanation": "In water the wavelength becomes $\\frac{\\lambda}{n}$, and the fringe width $\\frac{\\lambda D}{d}$ falls in the same ratio. New fringe width $= 2.0 \\times \\frac{3}{4} = 1.5$ mm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Optics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In Young's double-slit experiment the fourth bright fringe for light of wavelength 600 nm falls at the same place as the fifth bright fringe for light of another wavelength. That wavelength is",
+    "options": [
+      "750 nm",
+      "540 nm",
+      "480 nm",
+      "500 nm"
+    ],
+    "answer": 2,
+    "explanation": "The $n$th bright fringe is at $\\frac{n\\lambda D}{d}$ from the centre, so the fringes coincide when $n_1\\lambda_1 = n_2\\lambda_2$. Then $\\lambda_2 = \\frac{4 \\times 600}{5} = 480$ nm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Optics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In Young's double-slit experiment with identical slits, the intensity at the centre of a bright fringe is $I_0$. At a point where the path difference between the two waves is $\\frac{\\lambda}{6}$, the intensity is",
+    "options": [
+      "$\\frac{3I_0}{4}$",
+      "$\\frac{I_0}{4}$",
+      "$\\frac{I_0}{2}$",
+      "$\\frac{\\sqrt{3}I_0}{2}$"
+    ],
+    "answer": 0,
+    "explanation": "The phase difference is $\\phi = \\frac{2\\pi}{\\lambda} \\times \\frac{\\lambda}{6} = \\frac{\\pi}{3}$. Since $I = I_0\\cos^2\\frac{\\phi}{2}$, the intensity is $I_0\\cos^2 30^\\circ = \\frac{3I_0}{4}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Optics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Light of wavelength 600 nm falls normally on a single slit of width $1.2 \\times 10^{-6}$ m. The first minimum of the diffraction pattern is formed at an angle of",
+    "options": [
+      "30°",
+      "60°",
+      "45°",
+      "15°"
+    ],
+    "answer": 0,
+    "explanation": "The first minimum satisfies $a\\sin\\theta = \\lambda$. So $\\sin\\theta = \\frac{600 \\times 10^{-9}}{1.2 \\times 10^{-6}} = 0.5$ and $\\theta = 30^\\circ$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Optics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A diffraction grating has 5000 lines per cm. When light of wavelength 600 nm falls on it normally, the highest order of spectrum that can be seen is",
+    "options": [
+      "4",
+      "2",
+      "3",
+      "5"
+    ],
+    "answer": 2,
+    "explanation": "The grating spacing is $d = \\frac{1}{5000}$ cm $= 2 \\times 10^{-6}$ m. From $d\\sin\\theta = n\\lambda$ with $\\sin\\theta \\le 1$, $n \\le \\frac{d}{\\lambda} = \\frac{2 \\times 10^{-6}}{600 \\times 10^{-9}} = 3.3$, so the highest order is 3."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Optics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The polarising angle for light going from air into a transparent medium is 60°. The refractive index of the medium is",
+    "options": [
+      "$\\sqrt{3}$",
+      "$\\frac{\\sqrt{3}}{2}$",
+      "$\\frac{1}{\\sqrt{3}}$",
+      "2"
+    ],
+    "answer": 0,
+    "explanation": "By Brewster's law, $n = \\tan i_p = \\tan 60^\\circ = \\sqrt{3} \\approx 1.73$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Optics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In Michelson's method, light reflected from one face of an eight-sided rotating mirror travels a total distance of 60 km to a distant mirror and back. It is received steadily when the mirror turns through one-eighth of a revolution in this time. Taking $c = 3 \\times 10^8$ m/s, the lowest such rate of rotation is",
+    "options": [
+      "625 revolutions per second",
+      "1250 revolutions per second",
+      "5000 revolutions per second",
+      "312.5 revolutions per second"
+    ],
+    "answer": 0,
+    "explanation": "The light takes $t = \\frac{6 \\times 10^4}{3 \\times 10^8} = 2 \\times 10^{-4}$ s for the journey. The mirror must make $\\frac{1}{8}$ of a revolution in this time, so the rate is $\\frac{1}{8t} = \\frac{1}{8 \\times 2 \\times 10^{-4}} = 625$ revolutions per second."
+  }
+]

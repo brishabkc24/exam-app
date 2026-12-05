@@ -1,0 +1,133 @@
+/**
+ * Interview cards: a question, then a model answer to hold your own against.
+ * Saying "I knew this" or "Need to work on it" moves the card to the back or
+ * keeps it at the front the next time.
+ */
+
+import { useState } from "react";
+import { Link, useParams } from "react-router-dom";
+
+import { SaveButton } from "../components/QuestionBlock";
+import { Rich } from "../components/Rich";
+import { FocusBar } from "../components/Shell";
+import { Empty, ErrorNote, Skeleton } from "../components/States";
+import { api, get } from "../lib/api";
+import { useCatalog, useLoad, useTitle } from "../lib/hooks";
+import type { Card } from "../lib/types";
+
+export function Cards() {
+  const { track = "", subject = "" } = useParams();
+  const [round, setRound] = useState(0);
+  const loaded = useLoad(
+    () => get<{ cards: Card[] }>(`/api/cards?track=${encodeURIComponent(track)}&subject=${encodeURIComponent(subject)}`),
+    [track, subject, round],
+  );
+  const catalog = useCatalog();
+  const exam = catalog.data?.tracks.find((item) => item.slug === track);
+  const title = exam?.subjects.find((item) => item.slug === subject)?.name ?? "Interview cards";
+  const back = `/exam/${track}`;
+  useTitle(title);
+
+  let body;
+  if (loaded.loading || (!loaded.data && !loaded.error)) body = <Skeleton rows={4} />;
+  else if (loaded.error || !loaded.data) body = <ErrorNote message={loaded.error ?? "Something went wrong."} onRetry={loaded.reload} />;
+  else if (!loaded.data.cards.length) {
+    body = (
+      <Empty title="No cards here yet." action={<Link className="btn" to={back}>Back to {exam?.name ?? "the exam"}</Link>}>
+        This subject is listed, but its cards have not been added.
+      </Empty>
+    );
+  } else {
+    return <Deck key={round} cards={loaded.data.cards} title={title} back={back} onAgain={() => setRound((n) => n + 1)} />;
+  }
+  return (
+    <div className="sitting">
+      <FocusBar back={back} title={title} />
+      <main className="container container--read sitting__body">{body}</main>
+    </div>
+  );
+}
+
+function Deck({ cards, title, back, onAgain }: { cards: Card[]; title: string; back: string; onAgain: () => void }) {
+  const [index, setIndex] = useState(0);
+  const [open, setOpen] = useState(false);
+  const [known, setKnown] = useState(0);
+  const card = cards[index];
+
+  const rate = (knew: boolean) => {
+    void api("POST", "/api/practice/answers", { answers: [{ question_id: card.id, knew }] }).catch(() => undefined);
+    if (knew) setKnown((n) => n + 1);
+    setOpen(false);
+    setIndex((n) => n + 1);
+    window.scrollTo(0, 0);
+  };
+
+  if (!card) {
+    return (
+      <div className="sitting">
+        <FocusBar back={back} title={title} />
+        <main className="container container--read sitting__body">
+          <h2 className="visually-hidden">Your result</h2>
+          <p className="score">
+            <span className="score__figure">{known}</span>
+            <span className="score__of">known out of {cards.length}</span>
+          </p>
+          <p>The ones you marked for more work come first next time.</p>
+          <div className="dialog__actions">
+            <button type="button" className="btn" onClick={onAgain}>
+              Go through them again
+            </button>
+            <Link className="btn btn--quiet" to={back}>
+              Back to the exam
+            </Link>
+          </div>
+        </main>
+      </div>
+    );
+  }
+
+  return (
+    <div className="sitting">
+      <FocusBar back={back} title={title} part={index} whole={cards.length}>
+        {index + 1} of {cards.length}
+      </FocusBar>
+      <main className="container container--read sitting__body">
+        <article className="question">
+          <div className="question__head">
+            <small className="muted">{card.topic}</small>
+            <SaveButton key={card.id} questionId={card.id} saved={card.saved} />
+          </div>
+          <h2 className="card__question">
+            <Rich text={card.text} />
+          </h2>
+          {open && (
+            <div className="well card__answer">
+              <h3>A model answer</h3>
+              <p>
+                <Rich text={card.explanation} />
+              </p>
+            </div>
+          )}
+        </article>
+      </main>
+      <footer className="actionbar">
+        <div className="container container--read actionbar__row">
+          {open ? (
+            <>
+              <button type="button" className="btn btn--quiet" onClick={() => rate(false)}>
+                Need to work on it
+              </button>
+              <button type="button" className="btn" onClick={() => rate(true)}>
+                I knew this
+              </button>
+            </>
+          ) : (
+            <button type="button" className="btn" onClick={() => setOpen(true)}>
+              Show the answer
+            </button>
+          )}
+        </div>
+      </footer>
+    </div>
+  );
+}

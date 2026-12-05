@@ -1,0 +1,143 @@
+"""The tables. SQLite on a laptop, Postgres on the host: the same models serve both."""
+
+from __future__ import annotations
+
+import time
+
+from sqlalchemy import JSON, Boolean, Float, ForeignKey, Index, Integer, String, Text, UniqueConstraint
+from sqlalchemy.orm import DeclarativeBase, Mapped, mapped_column
+
+
+class Base(DeclarativeBase):
+    pass
+
+
+class User(Base):
+    """A person. A guest has no email and no password until they sign up, and keeps
+    their progress when they do."""
+
+    __tablename__ = "users"
+
+    id: Mapped[int] = mapped_column(primary_key=True)
+    email: Mapped[str | None] = mapped_column(String(200), unique=True)
+    name: Mapped[str] = mapped_column(String(60))
+    password_hash: Mapped[str | None] = mapped_column(String(300))
+    track: Mapped[str | None] = mapped_column(String(40))  # the exam this person is preparing for
+    created_at: Mapped[float] = mapped_column(Float, default=time.time)
+    seen_at: Mapped[float] = mapped_column(Float, default=time.time)
+
+
+class AuthSession(Base):
+    __tablename__ = "sessions"
+
+    key: Mapped[str] = mapped_column(String(64), primary_key=True)  # sha256 of the token
+    user_id: Mapped[int] = mapped_column(ForeignKey("users.id", ondelete="CASCADE"), index=True)
+    expires_at: Mapped[float] = mapped_column(Float)
+
+
+class Track(Base):
+    """An exam people prepare for: IOE, CEE, Loksewa, interviews."""
+
+    __tablename__ = "tracks"
+
+    id: Mapped[int] = mapped_column(primary_key=True)
+    slug: Mapped[str] = mapped_column(String(40), unique=True)
+    name: Mapped[str] = mapped_column(String(80))
+    tagline: Mapped[str] = mapped_column(String(200), default="")
+    position: Mapped[int] = mapped_column(Integer, default=0)
+
+
+class Subject(Base):
+    __tablename__ = "subjects"
+    __table_args__ = (UniqueConstraint("track_id", "slug"),)
+
+    id: Mapped[int] = mapped_column(primary_key=True)
+    track_id: Mapped[int] = mapped_column(ForeignKey("tracks.id", ondelete="CASCADE"), index=True)
+    slug: Mapped[str] = mapped_column(String(40))
+    name: Mapped[str] = mapped_column(String(80))
+    position: Mapped[int] = mapped_column(Integer, default=0)
+
+
+class Question(Base):
+    """A multiple-choice question ("mcq") or a question-and-answer card ("qa").
+    A card has no options; its explanation is the model answer."""
+
+    __tablename__ = "questions"
+
+    id: Mapped[int] = mapped_column(primary_key=True)
+    uid: Mapped[str] = mapped_column(String(40), unique=True)  # made from the text, so loading a file twice adds nothing
+    subject_id: Mapped[int] = mapped_column(ForeignKey("subjects.id", ondelete="CASCADE"), index=True)
+    topic: Mapped[str] = mapped_column(String(80), default="")
+    kind: Mapped[str] = mapped_column(String(8), default="mcq")
+    lang: Mapped[str] = mapped_column(String(8), default="en")
+    difficulty: Mapped[int] = mapped_column(Integer, default=2)
+    text: Mapped[str] = mapped_column(Text)
+    options: Mapped[list] = mapped_column(JSON, default=list)
+    answer: Mapped[int | None] = mapped_column(Integer)
+    explanation: Mapped[str] = mapped_column(Text, default="")
+    active: Mapped[bool] = mapped_column(Boolean, default=True)  # a removed question is hidden, never deleted
+    created_at: Mapped[float] = mapped_column(Float, default=time.time)
+
+
+class Test(Base):
+    """A mock test: a time limit, a negative-marking rule and how many questions
+    to draw from each subject. Every attempt draws its own paper."""
+
+    __tablename__ = "tests"
+
+    id: Mapped[int] = mapped_column(primary_key=True)
+    track_id: Mapped[int] = mapped_column(ForeignKey("tracks.id", ondelete="CASCADE"), index=True)
+    slug: Mapped[str] = mapped_column(String(60), unique=True)
+    name: Mapped[str] = mapped_column(String(100))
+    description: Mapped[str] = mapped_column(String(300), default="")
+    minutes: Mapped[int] = mapped_column(Integer)
+    negative: Mapped[float] = mapped_column(Float, default=0.0)  # share of a question's marks lost for a wrong answer
+    sections: Mapped[list] = mapped_column(JSON, default=list)  # [{subject, label, count, marks, hard?}]
+    position: Mapped[int] = mapped_column(Integer, default=0)
+    active: Mapped[bool] = mapped_column(Boolean, default=True)
+
+
+class Attempt(Base):
+    """One sitting of a mock test. The paper drawn for it is kept in `items`."""
+
+    __tablename__ = "attempts"
+
+    id: Mapped[int] = mapped_column(primary_key=True)
+    user_id: Mapped[int] = mapped_column(ForeignKey("users.id", ondelete="CASCADE"), index=True)
+    test_id: Mapped[int] = mapped_column(ForeignKey("tests.id", ondelete="CASCADE"), index=True)
+    started_at: Mapped[float] = mapped_column(Float)
+    deadline_at: Mapped[float] = mapped_column(Float)
+    submitted_at: Mapped[float | None] = mapped_column(Float)
+    items: Mapped[list] = mapped_column(JSON, default=list)  # [{q, marks, section}] in paper order
+    answers: Mapped[dict] = mapped_column(JSON, default=dict)  # {"<question id>": option index}
+    marked: Mapped[list] = mapped_column(JSON, default=list)  # question ids marked for review
+    score: Mapped[float | None] = mapped_column(Float)
+    max_score: Mapped[float | None] = mapped_column(Float)
+    correct: Mapped[int | None] = mapped_column(Integer)
+    wrong: Mapped[int | None] = mapped_column(Integer)
+    skipped: Mapped[int | None] = mapped_column(Integer)
+    seconds_used: Mapped[int | None] = mapped_column(Integer)
+
+
+class Response(Base):
+    """One answer a person gave to one question, in practice or in a test.
+    Progress, mistakes and streaks are all read from these rows."""
+
+    __tablename__ = "responses"
+    __table_args__ = (Index("ix_responses_user_question", "user_id", "question_id"),)
+
+    id: Mapped[int] = mapped_column(primary_key=True)
+    user_id: Mapped[int] = mapped_column(ForeignKey("users.id", ondelete="CASCADE"))
+    question_id: Mapped[int] = mapped_column(ForeignKey("questions.id", ondelete="CASCADE"))
+    attempt_id: Mapped[int | None] = mapped_column(ForeignKey("attempts.id", ondelete="CASCADE"))
+    chosen: Mapped[int | None] = mapped_column(Integer)
+    correct: Mapped[bool] = mapped_column(Boolean)
+    created_at: Mapped[float] = mapped_column(Float, default=time.time, index=True)
+
+
+class Bookmark(Base):
+    __tablename__ = "bookmarks"
+
+    user_id: Mapped[int] = mapped_column(ForeignKey("users.id", ondelete="CASCADE"), primary_key=True)
+    question_id: Mapped[int] = mapped_column(ForeignKey("questions.id", ondelete="CASCADE"), primary_key=True)
+    created_at: Mapped[float] = mapped_column(Float, default=time.time)

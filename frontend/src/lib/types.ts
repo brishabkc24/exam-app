@@ -1,0 +1,130 @@
+/** The shapes the server sends. Kept in step with backend/app/routes_*.py. */
+
+export type User = { id: number; name: string; email: string | null; guest: boolean; track: string | null };
+
+export type Topic = { name: string; count: number };
+export type Subject = { slug: string; name: string; mcq: number; qa: number; topics: Topic[] };
+export type TestInfo = {
+  slug: string;
+  name: string;
+  description: string;
+  minutes: number;
+  negative: number;
+  questions: number;
+  marks: number;
+  sections: { label: string; questions: number; marks: number }[];
+};
+export type Track = { slug: string; name: string; tagline: string; subjects: Subject[]; tests: TestInfo[] };
+
+export type Question = {
+  id: number;
+  kind: "mcq" | "qa";
+  lang: "en" | "ne";
+  topic: string;
+  difficulty: number;
+  text: string;
+  options: string[];
+  saved: boolean;
+  answer?: number | null;
+  explanation?: string;
+};
+/** A practice question: the answer comes with it. */
+export type OpenQuestion = Question & { answer: number; explanation: string };
+export type Card = Question & { explanation: string; known: boolean | null };
+export type SavedQuestion = OpenQuestion & { subject: string; track: string };
+
+export type PaperQuestion = Question & { marks: number; section: string };
+export type ReviewQuestion = PaperQuestion & { answer: number; explanation: string; chosen: number | null };
+export type SectionResult = { label: string; score: number; max: number; correct: number; wrong: number; skipped: number };
+
+export type RunningAttempt = {
+  id: number;
+  state: "running";
+  test: TestInfo;
+  started_at: number;
+  deadline_at: number;
+  seconds_left: number;
+  questions: PaperQuestion[];
+  answers: Record<string, number>;
+  marked: number[];
+};
+export type FinishedAttempt = {
+  id: number;
+  state: "finished";
+  test: TestInfo;
+  submitted_at: number;
+  seconds_used: number;
+  score: number;
+  max: number;
+  correct: number;
+  wrong: number;
+  skipped: number;
+  sections: SectionResult[];
+  rank: number;
+  sittings: number;
+  review: ReviewQuestion[];
+};
+export type Attempt = RunningAttempt | FinishedAttempt;
+
+export type AttemptRow = {
+  id: number;
+  test: string;
+  slug: string;
+  track: string;
+  state: "running" | "finished";
+  started_at: number;
+  seconds_left: number;
+  score: number | null;
+  max: number | null;
+  correct: number | null;
+  wrong: number | null;
+  skipped: number | null;
+};
+
+export type SubjectProgress = { track: string; subject: string; name: string; total: number; seen: number; right: number };
+export type Stats = {
+  answered: number;
+  correct: number;
+  streak: number;
+  studied_today: boolean;
+  today: number;
+  tests: number;
+  mistakes: number;
+  mistakes_by_track: Record<string, number>;
+  saved: number;
+  subjects: SubjectProgress[];
+  days: { date: string; answered: number; correct: number }[];
+};
+
+export type Leaderboard = {
+  test: string;
+  max: number;
+  people: number;
+  top: { rank: number; name: string; score: number; you: boolean }[];
+  you: { score: number; rank: number } | null;
+};
+
+export type AdminQuestion = {
+  id: number;
+  subject: string;
+  topic: string;
+  kind: "mcq" | "qa";
+  lang: "en" | "ne";
+  difficulty: number;
+  text: string;
+  options: string[];
+  answer: number | null;
+  explanation: string;
+  active: boolean;
+};
+export type AdminOverview = {
+  people: { total: number; accounts: number; active_today: number; new_this_week: number };
+  answers: number;
+  tests_taken: number;
+  tracks: {
+    slug: string;
+    name: string;
+    subjects: { slug: string; name: string; mcq: number; qa: number; hidden: number }[];
+    tests: { slug: string; name: string; ready: boolean; short: { subject: string; have: number; need: number }[] }[];
+  }[];
+};

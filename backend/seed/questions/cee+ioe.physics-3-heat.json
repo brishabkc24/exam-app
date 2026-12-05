@@ -1,0 +1,1314 @@
+[
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The temperature at which the Celsius and Fahrenheit scales show the same reading is",
+    "options": [
+      "$40^\\circ$",
+      "$-32^\\circ$",
+      "$-273^\\circ$",
+      "$-40^\\circ$"
+    ],
+    "answer": 3,
+    "explanation": "Put $F = C = x$ in $F = \\frac{9}{5}C + 32$. Then $x = \\frac{9}{5}x + 32$, so $-\\frac{4}{5}x = 32$ and $x = -40$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A thermometer with a uniform scale reads $-5^\\circ$ in melting ice and $115^\\circ$ in steam at standard atmospheric pressure. When it reads $55^\\circ$, the correct temperature is",
+    "options": [
+      "50 °C",
+      "46 °C",
+      "55 °C",
+      "60 °C"
+    ],
+    "answer": 0,
+    "explanation": "The scale has $115 - (-5) = 120$ divisions between the fixed points. Correct temperature $= \\frac{55 - (-5)}{120} \\times 100 = \\frac{60}{120} \\times 100 = 50$ °C."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The temperature of a body rises by 45 °C. The rise in its temperature on the Fahrenheit scale is",
+    "options": [
+      "81 °F",
+      "113 °F",
+      "25 °F",
+      "77 °F"
+    ],
+    "answer": 0,
+    "explanation": "A change of 1 °C equals a change of $\\frac{9}{5}$ °F; the 32 is not added to a difference. So the rise is $45 \\times \\frac{9}{5} = 81$ °F."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A steel rail is 20 m long at 10 °C. If the linear expansivity of steel is $1.2 \\times 10^{-5}$ per °C, the increase in its length when it is heated to 50 °C is",
+    "options": [
+      "12 mm",
+      "9.6 mm",
+      "4.8 mm",
+      "0.96 mm"
+    ],
+    "answer": 1,
+    "explanation": "$\\Delta L = L\\alpha\\,\\Delta\\theta = 20 \\times 1.2 \\times 10^{-5} \\times (50 - 10) = 9.6 \\times 10^{-3}$ m $= 9.6$ mm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For an isotropic solid, the coefficients of linear expansion ($\\alpha$), superficial expansion ($\\beta$) and cubical expansion ($\\gamma$) are in the ratio $\\alpha : \\beta : \\gamma$ equal to",
+    "options": [
+      "3 : 2 : 1",
+      "1 : 4 : 9",
+      "1 : 2 : 3",
+      "1 : 1 : 1"
+    ],
+    "answer": 2,
+    "explanation": "For small expansions $\\beta = 2\\alpha$ and $\\gamma = 3\\alpha$, so $\\alpha : \\beta : \\gamma = 1 : 2 : 3$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The linear expansivity of a metal is $2 \\times 10^{-5}$ per °C. When a solid cube of this metal is heated through 100 °C, its volume increases by about",
+    "options": [
+      "0.2%",
+      "0.4%",
+      "0.06%",
+      "0.6%"
+    ],
+    "answer": 3,
+    "explanation": "The cubical expansivity is $\\gamma = 3\\alpha = 6 \\times 10^{-5}$ per °C. So $\\frac{\\Delta V}{V} = \\gamma\\,\\Delta\\theta = 6 \\times 10^{-5} \\times 100 = 0.006$, that is, 0.6%."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A glass flask is filled to the brim with 1000 $\\mathrm{cm^3}$ of mercury at 20 °C. The cubical expansivity of mercury is $1.8 \\times 10^{-4}$ per °C and that of glass is $3 \\times 10^{-5}$ per °C. When the flask is heated to 100 °C, the volume of mercury that overflows is",
+    "options": [
+      "12 $\\mathrm{cm^3}$",
+      "14.4 $\\mathrm{cm^3}$",
+      "2.4 $\\mathrm{cm^3}$",
+      "16.8 $\\mathrm{cm^3}$"
+    ],
+    "answer": 0,
+    "explanation": "The apparent expansivity of mercury in glass is $1.8 \\times 10^{-4} - 3 \\times 10^{-5} = 1.5 \\times 10^{-4}$ per °C. Overflow $= 1000 \\times 1.5 \\times 10^{-4} \\times (100 - 20) = 12\\ \\mathrm{cm^3}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Pure water at atmospheric pressure has its maximum density at about",
+    "options": [
+      "4 °C",
+      "0 °C",
+      "$-4$ °C",
+      "100 °C"
+    ],
+    "answer": 0,
+    "explanation": "Water contracts when heated from 0 °C to 4 °C and expands above 4 °C, so its density is greatest at about 4 °C."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A straight bimetallic strip is made of a brass strip and an iron strip riveted together. Brass has the larger linear expansivity. When the strip is heated, it",
+    "options": [
+      "bends with the brass on the inner (concave) side",
+      "stays straight and only becomes longer",
+      "twists about its length without bending",
+      "bends with the brass on the outer (convex) side"
+    ],
+    "answer": 3,
+    "explanation": "For the same rise in temperature the brass becomes longer than the iron. The two can stay joined only if the strip bends with the longer brass on the outer arc."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A metal plate with a circular hole at its centre is heated uniformly. The diameter of the hole",
+    "options": [
+      "increases",
+      "decreases",
+      "remains unchanged",
+      "first decreases and then increases"
+    ],
+    "answer": 0,
+    "explanation": "On uniform heating every linear dimension of the plate grows in the same proportion, including the diameter of the hole, exactly as if the hole were filled with the same metal."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A pendulum clock with a brass rod keeps correct time at 20 °C. The linear expansivity of brass is $2 \\times 10^{-5}$ per °C. At 45 °C, the error in the time shown by the clock after one day (86400 s) is about",
+    "options": [
+      "43.2 s",
+      "21.6 s",
+      "10.8 s",
+      "2.16 s"
+    ],
+    "answer": 1,
+    "explanation": "Since $T \\propto \\sqrt{L}$, the period increases by the fraction $\\frac{1}{2}\\alpha\\,\\Delta\\theta = \\frac{1}{2} \\times 2 \\times 10^{-5} \\times 25 = 2.5 \\times 10^{-4}$. The clock runs slow and loses $2.5 \\times 10^{-4} \\times 86400 = 21.6$ s in a day."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A liquid is heated in a glass vessel. If $\\gamma_a$ is the apparent cubical expansivity of the liquid and $\\gamma_g$ is the cubical expansivity of glass, the real cubical expansivity of the liquid is",
+    "options": [
+      "$\\gamma_a - \\gamma_g$",
+      "$\\gamma_g - \\gamma_a$",
+      "$\\gamma_a + \\gamma_g$",
+      "$\\frac{\\gamma_a}{\\gamma_g}$"
+    ],
+    "answer": 2,
+    "explanation": "The vessel expands too, which hides part of the expansion of the liquid. So the real expansivity is the apparent expansivity plus the cubical expansivity of the vessel: $\\gamma_r = \\gamma_a + \\gamma_g$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A metal block has a mass of 0.5 kg and a specific heat capacity of 400 $\\mathrm{J\\,kg^{-1}\\,K^{-1}}$. Its heat capacity is",
+    "options": [
+      "800 $\\mathrm{J\\,K^{-1}}$",
+      "400 $\\mathrm{J\\,K^{-1}}$",
+      "200 $\\mathrm{J\\,K^{-1}}$",
+      "20 $\\mathrm{J\\,K^{-1}}$"
+    ],
+    "answer": 2,
+    "explanation": "Heat capacity $= mc = 0.5 \\times 400 = 200\\ \\mathrm{J\\,K^{-1}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The SI unit of specific latent heat is",
+    "options": [
+      "$\\mathrm{J\\,kg^{-1}}$",
+      "$\\mathrm{J\\,kg^{-1}\\,K^{-1}}$",
+      "$\\mathrm{J\\,K^{-1}}$",
+      "$\\mathrm{J\\,mol^{-1}\\,K^{-1}}$"
+    ],
+    "answer": 0,
+    "explanation": "Specific latent heat is the heat needed to change the state of unit mass at constant temperature, $L = \\frac{Q}{m}$, so its unit is $\\mathrm{J\\,kg^{-1}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "How much heat is needed to change 5 g of ice at $-10$ °C into water at 20 °C? (Specific heat capacity of ice = 0.5 cal per g per °C, specific heat capacity of water = 1 cal per g per °C, latent heat of fusion of ice = 80 cal per g.)",
+    "options": [
+      "500 cal",
+      "525 cal",
+      "125 cal",
+      "550 cal"
+    ],
+    "answer": 1,
+    "explanation": "Warming the ice to 0 °C takes $5 \\times 0.5 \\times 10 = 25$ cal, melting it takes $5 \\times 80 = 400$ cal, and warming the water to 20 °C takes $5 \\times 1 \\times 20 = 100$ cal. Total $= 25 + 400 + 100 = 525$ cal."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "While a pure crystalline solid is melting at constant pressure, the heat supplied to it",
+    "options": [
+      "increases the potential energy of its molecules without changing the temperature",
+      "increases the kinetic energy of its molecules and raises the temperature",
+      "decreases the potential energy of its molecules without changing the temperature",
+      "is passed on entirely to the surroundings"
+    ],
+    "answer": 0,
+    "explanation": "The temperature stays constant during melting, so the mean kinetic energy of the molecules does not change. The latent heat does work against the forces holding the molecules in place, which raises their potential energy."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "100 g of ice at 0 °C is dropped into 300 g of water at 40 °C in an insulated vessel of negligible heat capacity. Taking the latent heat of fusion of ice as 80 cal per g and the specific heat capacity of water as 1 cal per g per °C, the final temperature is",
+    "options": [
+      "0 °C",
+      "30 °C",
+      "20 °C",
+      "10 °C"
+    ],
+    "answer": 3,
+    "explanation": "Melting the ice needs $100 \\times 80 = 8000$ cal, less than the $300 \\times 40 = 12000$ cal the water can give, so all the ice melts. Then $300(40 - \\theta) = 8000 + 100\\theta$, which gives $\\theta = 10$ °C."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Steam at 100 °C is passed into 290 g of water at 20 °C until the temperature of the water rises to 60 °C. Taking the latent heat of vaporisation of water as 540 cal per g and the specific heat capacity of water as 1 cal per g per °C, and neglecting heat losses, the mass of steam condensed is",
+    "options": [
+      "21.5 g",
+      "20 g",
+      "29 g",
+      "10 g"
+    ],
+    "answer": 1,
+    "explanation": "Each gram of steam gives out $540 + 1 \\times (100 - 60) = 580$ cal in condensing and then cooling to 60 °C. The water gains $290 \\times 1 \\times (60 - 20) = 11600$ cal, so the mass of steam is $\\frac{11600}{580} = 20$ g."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A 200 g metal block at 100 °C is dropped into 100 g of water at 20 °C in a container of negligible heat capacity. The final temperature is 30 °C. If the specific heat capacity of water is 4200 $\\mathrm{J\\,kg^{-1}\\,K^{-1}}$, that of the metal is",
+    "options": [
+      "600 $\\mathrm{J\\,kg^{-1}\\,K^{-1}}$",
+      "300 $\\mathrm{J\\,kg^{-1}\\,K^{-1}}$",
+      "420 $\\mathrm{J\\,kg^{-1}\\,K^{-1}}$",
+      "2100 $\\mathrm{J\\,kg^{-1}\\,K^{-1}}$"
+    ],
+    "answer": 1,
+    "explanation": "Heat lost by the metal = heat gained by the water: $0.2 \\times c \\times (100 - 30) = 0.1 \\times 4200 \\times (30 - 20)$. So $14c = 4200$ and $c = 300\\ \\mathrm{J\\,kg^{-1}\\,K^{-1}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An 840 W electric heater is embedded in a large block of ice at 0 °C. If the specific latent heat of fusion of ice is $3.36 \\times 10^5\\ \\mathrm{J\\,kg^{-1}}$ and all the heat goes into melting ice, the mass of ice melted in 200 s is",
+    "options": [
+      "2 kg",
+      "0.25 kg",
+      "1 kg",
+      "0.5 kg"
+    ],
+    "answer": 3,
+    "explanation": "Heat supplied $= Pt = 840 \\times 200 = 1.68 \\times 10^5$ J. Mass melted $= \\frac{Q}{L} = \\frac{1.68 \\times 10^5}{3.36 \\times 10^5} = 0.5$ kg."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The water equivalent of a calorimeter is 20 g. This means that the calorimeter",
+    "options": [
+      "can hold at most 20 g of water",
+      "has the same heat capacity as 20 g of water",
+      "has a mass of 20 g",
+      "has the same specific heat capacity as water"
+    ],
+    "answer": 1,
+    "explanation": "The water equivalent of a body is the mass of water that needs the same heat as the body for the same rise in temperature, that is, the mass of water with the same heat capacity."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An increase in the external pressure",
+    "options": [
+      "raises the melting point of ice and lowers the boiling point of water",
+      "raises both the melting point of ice and the boiling point of water",
+      "lowers both the melting point of ice and the boiling point of water",
+      "lowers the melting point of ice and raises the boiling point of water"
+    ],
+    "answer": 3,
+    "explanation": "Ice contracts on melting, so extra pressure helps it melt and its melting point falls (regelation). Water expands greatly on boiling, so extra pressure raises its boiling point, as in a pressure cooker."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Steam at 100 °C causes more severe burns than the same mass of boiling water at 100 °C because steam",
+    "options": [
+      "gives out its latent heat of vaporisation when it condenses",
+      "is at a higher temperature than the boiling water",
+      "has a higher specific heat capacity than water",
+      "is a better conductor of heat than water"
+    ],
+    "answer": 0,
+    "explanation": "Both are at 100 °C, but steam first condenses on the skin and gives out its latent heat of vaporisation, and only then cools like hot water."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Water is used as the coolant in car radiators mainly because it has a",
+    "options": [
+      "low specific heat capacity",
+      "low latent heat of vaporisation",
+      "high specific heat capacity",
+      "low freezing point"
+    ],
+    "answer": 2,
+    "explanation": "Because of its high specific heat capacity, water takes a large amount of heat from the engine for only a small rise in its own temperature."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A copper rod 0.5 m long has a cross-sectional area of $2 \\times 10^{-4}\\ \\mathrm{m^2}$. Its ends are kept at 100 °C and 0 °C and its sides are lagged. If the thermal conductivity of copper is 400 $\\mathrm{W\\,m^{-1}\\,K^{-1}}$, the rate of flow of heat along the rod in the steady state is",
+    "options": [
+      "4 W",
+      "8 W",
+      "16 W",
+      "32 W"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{Q}{t} = \\frac{kA(\\theta_1 - \\theta_2)}{l} = \\frac{400 \\times 2 \\times 10^{-4} \\times 100}{0.5} = 16$ W."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The SI unit of thermal conductivity is",
+    "options": [
+      "$\\mathrm{W\\,m^{-2}\\,K^{-1}}$",
+      "$\\mathrm{J\\,kg^{-1}\\,K^{-1}}$",
+      "$\\mathrm{W\\,m^{-2}\\,K^{-4}}$",
+      "$\\mathrm{W\\,m^{-1}\\,K^{-1}}$"
+    ],
+    "answer": 3,
+    "explanation": "From $\\frac{Q}{t} = \\frac{kA\\,\\Delta\\theta}{l}$, $k = \\frac{(Q/t)\\,l}{A\\,\\Delta\\theta}$, whose unit is $\\mathrm{\\frac{W \\times m}{m^2 \\times K} = W\\,m^{-1}\\,K^{-1}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A wall is made of two layers of equal thickness and equal area in contact. The thermal conductivity of the first layer is $K$ and that of the second is $3K$. The outer face of the first layer is kept at 100 °C and the outer face of the second at 20 °C. In the steady state, the temperature of the interface is",
+    "options": [
+      "80 °C",
+      "60 °C",
+      "40 °C",
+      "50 °C"
+    ],
+    "answer": 2,
+    "explanation": "In the steady state the same heat per second crosses both layers: $K(100 - \\theta) = 3K(\\theta - 20)$. So $100 - \\theta = 3\\theta - 60$ and $\\theta = 40$ °C."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A uniform metal bar is perfectly lagged along its sides, and its ends are kept at 100 °C and 0 °C. In the steady state, the temperature along the bar",
+    "options": [
+      "is the same at every point",
+      "falls quickly near the hot end and slowly near the cold end",
+      "falls uniformly from the hot end to the cold end",
+      "falls slowly near the hot end and quickly near the cold end"
+    ],
+    "answer": 2,
+    "explanation": "With no heat escaping from the sides, the same heat per second crosses every section of the uniform bar. The temperature gradient is therefore constant and the temperature falls linearly."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A rod of length $L$ and radius $r$ conducts heat at a rate $H$ when a certain temperature difference is kept between its ends. A second rod of the same material, of length $2L$ and radius $2r$, with the same temperature difference between its ends, conducts heat at a rate",
+    "options": [
+      "$H$",
+      "$2H$",
+      "$4H$",
+      "$8H$"
+    ],
+    "answer": 1,
+    "explanation": "$H = \\frac{k\\pi r^2\\,\\Delta\\theta}{L}$. Doubling the radius makes the area 4 times as large, and doubling the length halves the rate, so the new rate is $\\frac{4}{2}H = 2H$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "On a sunny day near the coast, a sea breeze blows from the sea towards the land mainly because",
+    "options": [
+      "the sea warms faster than the land, so the air over the sea rises and cooler air from the land moves in",
+      "the land loses heat by radiation faster than it gains heat from the Sun",
+      "the land warms faster than the sea, so the air over the land rises and cooler air from the sea moves in",
+      "water is a better conductor of heat than the land"
+    ],
+    "answer": 2,
+    "explanation": "Land has a much smaller specific heat capacity than water, so it heats up faster in the day. The warm air above it rises and cooler air from over the sea flows in to take its place: a convection current."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The glass walls of a vacuum flask are silvered mainly to reduce the transfer of heat by",
+    "options": [
+      "radiation",
+      "conduction",
+      "convection",
+      "evaporation"
+    ],
+    "answer": 0,
+    "explanation": "Shiny silvered surfaces are poor emitters and good reflectors of thermal radiation. Conduction and convection are cut down by the vacuum between the walls, not by the silvering."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A perfectly black body is one that",
+    "options": [
+      "reflects all the radiation falling on it",
+      "transmits all the radiation falling on it",
+      "does not emit radiation at any temperature",
+      "absorbs all the radiation falling on it, whatever its wavelength"
+    ],
+    "answer": 3,
+    "explanation": "A perfectly black body has an absorptance of 1 for every wavelength. At a given temperature it is also the best possible emitter of radiation."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A surface that is a good absorber of thermal radiation is also a",
+    "options": [
+      "good reflector of radiation",
+      "good emitter of radiation",
+      "poor emitter of radiation",
+      "good transmitter of radiation"
+    ],
+    "answer": 1,
+    "explanation": "By Kirchhoff's law, a body that absorbs radiation of a given wavelength well also emits it well at the same temperature. Dull black surfaces are both good absorbers and good emitters."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A black body at 27 °C radiates energy at a rate $P$. When its temperature is raised to 327 °C, it radiates energy at a rate",
+    "options": [
+      "$16P$",
+      "$2P$",
+      "$4P$",
+      "$12P$"
+    ],
+    "answer": 0,
+    "explanation": "By Stefan's law $P \\propto T^4$, with $T$ in kelvin. The temperature rises from 300 K to 600 K, that is, it doubles, so the rate becomes $2^4 P = 16P$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A black body at 400 K in surroundings at 200 K loses heat by radiation at a net rate $P$. If the body is at 600 K in the same surroundings, the net rate of loss of heat is",
+    "options": [
+      "$\\frac{81}{16}P$",
+      "$2P$",
+      "$16P$",
+      "$\\frac{16}{3}P$"
+    ],
+    "answer": 3,
+    "explanation": "The net rate is proportional to $T^4 - T_0^4$. The ratio is $\\frac{600^4 - 200^4}{400^4 - 200^4} = \\frac{6^4 - 2^4}{4^4 - 2^4} = \\frac{1280}{240} = \\frac{16}{3}$, so the new rate is $\\frac{16}{3}P$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Wien's displacement constant is $2.9 \\times 10^{-3}$ m K. The wavelength at which a black body at 5800 K radiates most strongly is",
+    "options": [
+      "290 nm",
+      "500 nm",
+      "580 nm",
+      "2000 nm"
+    ],
+    "answer": 1,
+    "explanation": "By Wien's law $\\lambda_m T = b$, so $\\lambda_m = \\frac{2.9 \\times 10^{-3}}{5800} = 5 \\times 10^{-7}$ m $= 500$ nm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Three stars appear red, yellow and blue-white. Treating them as black bodies, which statement is correct?",
+    "options": [
+      "The blue-white star has the highest surface temperature",
+      "The red star has the highest surface temperature",
+      "The yellow star has the highest surface temperature",
+      "All three stars have the same surface temperature"
+    ],
+    "answer": 0,
+    "explanation": "By Wien's law $\\lambda_m T$ is constant, so a hotter body gives out its strongest radiation at a shorter wavelength. Blue light has the shortest wavelength of the three colours, so the blue-white star is the hottest."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A body cools from 80 °C to 50 °C in 5 minutes in a room at 20 °C. If Newton's law of cooling holds, its temperature after a further 5 minutes will be",
+    "options": [
+      "35 °C",
+      "20 °C",
+      "30 °C",
+      "40 °C"
+    ],
+    "answer": 0,
+    "explanation": "By Newton's law the excess temperature falls by the same factor in equal times. It fell from 60 °C to 30 °C, that is, it halved, in 5 minutes. In the next 5 minutes it halves again to 15 °C, so the temperature is $20 + 15 = 35$ °C."
+  },
+  {
+    "subject": "physics",
+    "topic": "Gas Laws",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A fixed mass of gas occupies 600 $\\mathrm{cm^3}$ at a pressure of 100 kPa. If the temperature is kept constant, its volume at 150 kPa is",
+    "options": [
+      "900 $\\mathrm{cm^3}$",
+      "450 $\\mathrm{cm^3}$",
+      "250 $\\mathrm{cm^3}$",
+      "400 $\\mathrm{cm^3}$"
+    ],
+    "answer": 3,
+    "explanation": "By Boyle's law $P_1V_1 = P_2V_2$, so $V_2 = \\frac{100 \\times 600}{150} = 400\\ \\mathrm{cm^3}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Gas Laws",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For a fixed mass of an ideal gas at constant temperature, the graph of pressure $P$ against $\\frac{1}{V}$ is",
+    "options": [
+      "a straight line passing through the origin",
+      "a rectangular hyperbola",
+      "a straight line parallel to the $\\frac{1}{V}$ axis",
+      "a parabola"
+    ],
+    "answer": 0,
+    "explanation": "By Boyle's law $PV$ is constant, so $P \\propto \\frac{1}{V}$ and the graph is a straight line through the origin. The rectangular hyperbola is the graph of $P$ against $V$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Gas Laws",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A balloon filled with an ideal gas has a volume of 3.0 L at 27 °C. If it is cooled to $-73$ °C at constant pressure, its volume becomes",
+    "options": [
+      "4.5 L",
+      "2.0 L",
+      "1.1 L",
+      "2.5 L"
+    ],
+    "answer": 1,
+    "explanation": "By Charles's law $\\frac{V_1}{T_1} = \\frac{V_2}{T_2}$ with the temperatures in kelvin (300 K and 200 K). So $V_2 = 3.0 \\times \\frac{200}{300} = 2.0$ L."
+  },
+  {
+    "subject": "physics",
+    "topic": "Gas Laws",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For a fixed mass of an ideal gas at constant pressure, the graph of volume against temperature in °C is a straight line. Produced backwards, it meets the temperature axis, where the volume would be zero, at",
+    "options": [
+      "0 °C",
+      "$-273.15$ °C",
+      "$-100$ °C",
+      "273.15 °C"
+    ],
+    "answer": 1,
+    "explanation": "By Charles's law the volume is proportional to the kelvin temperature, so it would become zero at 0 K, which is $-273.15$ °C (absolute zero)."
+  },
+  {
+    "subject": "physics",
+    "topic": "Gas Laws",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A fixed mass of an ideal gas is kept at constant volume. The graph of its pressure against its temperature in °C is",
+    "options": [
+      "a straight line passing through the origin",
+      "a straight line that does not pass through the origin",
+      "a rectangular hyperbola",
+      "a straight line parallel to the temperature axis"
+    ],
+    "answer": 1,
+    "explanation": "The pressure is proportional to the kelvin temperature, so in terms of the Celsius temperature $\\theta$ it is $P = P_0\\left(1 + \\frac{\\theta}{273}\\right)$. This is a straight line that cuts the pressure axis at $P_0$; it passes through the origin only on the kelvin scale."
+  },
+  {
+    "subject": "physics",
+    "topic": "Gas Laws",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A cylinder of volume 0.01 $\\mathrm{m^3}$ contains 2 mol of an ideal gas at 300 K. Taking $R = 8.3\\ \\mathrm{J\\,mol^{-1}\\,K^{-1}}$, the pressure of the gas is",
+    "options": [
+      "$2.49 \\times 10^5$ Pa",
+      "$4.98 \\times 10^3$ Pa",
+      "$9.96 \\times 10^5$ Pa",
+      "$4.98 \\times 10^5$ Pa"
+    ],
+    "answer": 3,
+    "explanation": "$P = \\frac{nRT}{V} = \\frac{2 \\times 8.3 \\times 300}{0.01} = 4.98 \\times 10^5$ Pa."
+  },
+  {
+    "subject": "physics",
+    "topic": "Gas Laws",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For one mole of an ideal gas, the value of $\\frac{PV}{T}$ is",
+    "options": [
+      "greater for a gas of greater molar mass",
+      "smaller for a gas of greater molar mass",
+      "different at different temperatures",
+      "the same for all gases"
+    ],
+    "answer": 3,
+    "explanation": "For one mole $PV = RT$, so $\\frac{PV}{T} = R$, the universal gas constant (about $8.31\\ \\mathrm{J\\,mol^{-1}\\,K^{-1}}$), whatever the gas and whatever its state."
+  },
+  {
+    "subject": "physics",
+    "topic": "Gas Laws",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A real gas behaves most nearly like an ideal gas at",
+    "options": [
+      "high pressure and low temperature",
+      "high pressure and high temperature",
+      "low pressure and high temperature",
+      "low pressure and low temperature"
+    ],
+    "answer": 2,
+    "explanation": "At low pressure the molecules are far apart, and at high temperature they move fast. The size of the molecules and the forces between them then matter least, as the ideal gas model assumes."
+  },
+  {
+    "subject": "physics",
+    "topic": "Gas Laws",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The density of an ideal gas at pressure $P$ and absolute temperature $T$ is $\\rho$. Its density at pressure $2P$ and absolute temperature $\\frac{T}{2}$ is",
+    "options": [
+      "$\\rho$",
+      "$2\\rho$",
+      "$\\frac{\\rho}{4}$",
+      "$4\\rho$"
+    ],
+    "answer": 3,
+    "explanation": "From $PV = nRT$, $\\rho = \\frac{PM}{RT}$, so $\\rho \\propto \\frac{P}{T}$. The pressure is doubled and the temperature halved, so the density becomes $\\frac{2}{1/2}\\rho = 4\\rho$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Gas Laws",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A vessel contains 2 mol of helium and 3 mol of nitrogen, both behaving as ideal gases, at a total pressure of 100 kPa. The partial pressure of the helium is",
+    "options": [
+      "60 kPa",
+      "20 kPa",
+      "40 kPa",
+      "50 kPa"
+    ],
+    "answer": 2,
+    "explanation": "By Dalton's law each gas contributes to the pressure in proportion to its number of moles: $p_{\\mathrm{He}} = \\frac{2}{2 + 3} \\times 100 = 40$ kPa."
+  },
+  {
+    "subject": "physics",
+    "topic": "Gas Laws",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A 2 L vessel containing an ideal gas at 3 atm is connected by a narrow tube to a 4 L vessel containing a different ideal gas at 1.5 atm. The gases do not react and the temperature stays constant. The final pressure of the mixture is",
+    "options": [
+      "4.5 atm",
+      "2 atm",
+      "2.25 atm",
+      "1 atm"
+    ],
+    "answer": 1,
+    "explanation": "At constant temperature the total number of moles, and so the total $PV$, is unchanged: $P(2 + 4) = 3 \\times 2 + 1.5 \\times 4 = 12$. So $P = 2$ atm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Gas Laws",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "An air bubble rises from the bottom of a lake 20 m deep to the surface, the temperature of the water being the same throughout. If the atmospheric pressure is $1.0 \\times 10^5$ Pa, the density of water is 1000 $\\mathrm{kg\\,m^{-3}}$ and $g = 10\\ \\mathrm{m\\,s^{-2}}$, the volume of the bubble at the surface is",
+    "options": [
+      "2 times its volume at the bottom",
+      "4 times its volume at the bottom",
+      "3 times its volume at the bottom",
+      "20 times its volume at the bottom"
+    ],
+    "answer": 2,
+    "explanation": "The pressure at the bottom is $1.0 \\times 10^5 + 1000 \\times 10 \\times 20 = 3.0 \\times 10^5$ Pa. By Boyle's law the volume increases in the ratio $\\frac{3.0 \\times 10^5}{1.0 \\times 10^5} = 3$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinetic Theory of Gases",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of the following is NOT an assumption of the kinetic theory of an ideal gas?",
+    "options": [
+      "The collisions of the molecules are perfectly elastic",
+      "The volume of the molecules is negligible compared with the volume of the gas",
+      "The molecules attract one another strongly at all times",
+      "The molecules are in continuous random motion"
+    ],
+    "answer": 2,
+    "explanation": "The theory assumes that the molecules exert no forces on one another except during collisions. The other three statements are standard assumptions of the theory."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinetic Theory of Gases",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "According to the kinetic theory, the pressure exerted by a gas on the walls of its container is due to",
+    "options": [
+      "the collisions of the molecules with one another",
+      "the weight of the gas pressing on the walls",
+      "the change of momentum of the molecules when they collide with the walls",
+      "the attraction between the molecules and the walls"
+    ],
+    "answer": 2,
+    "explanation": "Each molecule that rebounds from a wall has its momentum changed, so it exerts a force on the wall. The total force per unit area from all such collisions is the pressure of the gas."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinetic Theory of Gases",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A gas at a pressure of $1.2 \\times 10^5$ Pa has a density of 1.0 $\\mathrm{kg\\,m^{-3}}$. The rms speed of its molecules is",
+    "options": [
+      "346 m/s",
+      "490 m/s",
+      "600 m/s",
+      "360 m/s"
+    ],
+    "answer": 2,
+    "explanation": "From $P = \\frac{1}{3}\\rho c^2$, $c_{rms} = \\sqrt{\\frac{3P}{\\rho}} = \\sqrt{\\frac{3 \\times 1.2 \\times 10^5}{1.0}} = \\sqrt{3.6 \\times 10^5} = 600$ m/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinetic Theory of Gases",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Three gas molecules have speeds of 1 m/s, 5 m/s and 7 m/s. Their root mean square speed is",
+    "options": [
+      "4.33 m/s",
+      "8.66 m/s",
+      "25 m/s",
+      "5 m/s"
+    ],
+    "answer": 3,
+    "explanation": "$c_{rms} = \\sqrt{\\frac{1^2 + 5^2 + 7^2}{3}} = \\sqrt{\\frac{75}{3}} = \\sqrt{25} = 5$ m/s. The mean speed, 4.33 m/s, is smaller."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinetic Theory of Gases",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For the molecules of a gas at a given temperature, the most probable speed $v_p$, the mean speed $\\bar{v}$ and the rms speed $v_{rms}$ are in the order",
+    "options": [
+      "$v_{rms} < \\bar{v} < v_p$",
+      "$\\bar{v} < v_p < v_{rms}$",
+      "$v_p < \\bar{v} < v_{rms}$",
+      "$v_p < v_{rms} < \\bar{v}$"
+    ],
+    "answer": 2,
+    "explanation": "$v_p = \\sqrt{\\frac{2RT}{M}}$, $\\bar{v} = \\sqrt{\\frac{8RT}{\\pi M}}$ and $v_{rms} = \\sqrt{\\frac{3RT}{M}}$. Since $2 < \\frac{8}{\\pi} < 3$, the order is $v_p < \\bar{v} < v_{rms}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinetic Theory of Gases",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Taking the Boltzmann constant as $1.38 \\times 10^{-23}\\ \\mathrm{J\\,K^{-1}}$, the mean translational kinetic energy of a molecule of an ideal gas at 300 K is",
+    "options": [
+      "$4.14 \\times 10^{-21}$ J",
+      "$2.07 \\times 10^{-21}$ J",
+      "$6.21 \\times 10^{-21}$ J",
+      "$1.24 \\times 10^{-20}$ J"
+    ],
+    "answer": 2,
+    "explanation": "Mean translational kinetic energy $= \\frac{3}{2}kT = \\frac{3}{2} \\times 1.38 \\times 10^{-23} \\times 300 = 6.21 \\times 10^{-21}$ J."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinetic Theory of Gases",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Hydrogen and oxygen are at the same temperature. Compared with an oxygen molecule, a hydrogen molecule has, on average,",
+    "options": [
+      "the same translational kinetic energy and a greater rms speed",
+      "a greater translational kinetic energy and a greater rms speed",
+      "the same translational kinetic energy and the same rms speed",
+      "a smaller translational kinetic energy and the same rms speed"
+    ],
+    "answer": 0,
+    "explanation": "The mean translational kinetic energy of a molecule, $\\frac{3}{2}kT$, depends only on the temperature, so it is the same for both gases. With the same $\\frac{1}{2}mc^2$, the lighter hydrogen molecule must move faster."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinetic Theory of Gases",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "At ordinary temperatures, when vibration can be ignored, the number of degrees of freedom of a molecule of a diatomic gas is",
+    "options": [
+      "3",
+      "6",
+      "5",
+      "7"
+    ],
+    "answer": 2,
+    "explanation": "A diatomic molecule has 3 translational degrees of freedom and 2 rotational ones, about the two axes at right angles to the line joining the atoms. That makes 5."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinetic Theory of Gases",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "According to the law of equipartition of energy, the mean energy of a gas molecule for each degree of freedom at absolute temperature $T$ is ($k$ is the Boltzmann constant)",
+    "options": [
+      "$kT$",
+      "$\\frac{1}{2}kT$",
+      "$\\frac{3}{2}kT$",
+      "$3kT$"
+    ],
+    "answer": 1,
+    "explanation": "Equipartition gives every degree of freedom a mean energy of $\\frac{1}{2}kT$ per molecule. The three translational degrees of freedom together give the familiar $\\frac{3}{2}kT$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinetic Theory of Gases",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Taking $R = 8.3\\ \\mathrm{J\\,mol^{-1}\\,K^{-1}}$, the internal energy of 1 mol of an ideal diatomic gas at 300 K, each molecule having 5 degrees of freedom, is",
+    "options": [
+      "6225 J",
+      "3735 J",
+      "7470 J",
+      "2490 J"
+    ],
+    "answer": 0,
+    "explanation": "Each degree of freedom contributes $\\frac{1}{2}RT$ per mole, so $U = \\frac{5}{2}RT = \\frac{5}{2} \\times 8.3 \\times 300 = 6225$ J."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinetic Theory of Gases",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The pressure of an ideal gas is $2 \\times 10^5$ Pa. The total translational kinetic energy of the molecules in 1 $\\mathrm{m^3}$ of the gas is",
+    "options": [
+      "$2 \\times 10^5$ J",
+      "$1.33 \\times 10^5$ J",
+      "$6 \\times 10^5$ J",
+      "$3 \\times 10^5$ J"
+    ],
+    "answer": 3,
+    "explanation": "From $P = \\frac{1}{3}\\rho c^2$, the translational kinetic energy per unit volume is $\\frac{1}{2}\\rho c^2 = \\frac{3}{2}P$. For 1 $\\mathrm{m^3}$ this is $\\frac{3}{2} \\times 2 \\times 10^5 = 3 \\times 10^5$ J."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinetic Theory of Gases",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The rms speed of the molecules of a diatomic gas at absolute temperature $T$ is $v$. The gas is heated to absolute temperature $2T$, at which all its molecules have dissociated into atoms. The rms speed of the atoms is",
+    "options": [
+      "$v$",
+      "$\\sqrt{2}\\,v$",
+      "$4v$",
+      "$2v$"
+    ],
+    "answer": 3,
+    "explanation": "$c_{rms} = \\sqrt{\\frac{3RT}{M}}$. The temperature doubles and the molar mass halves, so $\\frac{T}{M}$ becomes 4 times as large and the speed becomes $\\sqrt{4}\\,v = 2v$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A gas absorbs 500 J of heat and does 200 J of work on its surroundings. The change in its internal energy is",
+    "options": [
+      "an increase of 700 J",
+      "a decrease of 300 J",
+      "a decrease of 700 J",
+      "an increase of 300 J"
+    ],
+    "answer": 3,
+    "explanation": "By the first law $\\Delta U = Q - W = 500 - 200 = +300$ J, an increase of 300 J."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The area under the curve on a pressure-volume diagram of a gas represents the",
+    "options": [
+      "heat absorbed by the gas",
+      "work done by or on the gas",
+      "change in the internal energy of the gas",
+      "change in the temperature of the gas"
+    ],
+    "answer": 1,
+    "explanation": "The work done in a small change of volume is $P\\,dV$, the area of a thin strip under the curve. Adding the strips gives $W = \\int P\\,dV$, the area under the $P$-$V$ curve."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A gas expands from 2 L to 5 L against a constant pressure of $2 \\times 10^5$ Pa. The work done by the gas is",
+    "options": [
+      "$6 \\times 10^5$ J",
+      "600 J",
+      "1000 J",
+      "400 J"
+    ],
+    "answer": 1,
+    "explanation": "$W = P\\,\\Delta V = 2 \\times 10^5 \\times (5 - 2) \\times 10^{-3} = 600$ J, since 1 L $= 10^{-3}\\ \\mathrm{m^3}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "When an ideal gas expands isothermally,",
+    "options": [
+      "the heat it absorbs is equal to the work it does",
+      "it exchanges no heat with its surroundings",
+      "its internal energy increases",
+      "it does no work"
+    ],
+    "answer": 0,
+    "explanation": "The internal energy of an ideal gas depends only on its temperature, so $\\Delta U = 0$ in an isothermal change. By the first law $Q = W$: all the heat absorbed is used in doing work."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "2 mol of an ideal gas expands isothermally at 300 K until its volume is doubled. Taking $R = 8.3\\ \\mathrm{J\\,mol^{-1}\\,K^{-1}}$ and $\\ln 2 = 0.693$, the work done by the gas is about",
+    "options": [
+      "3.45 kJ",
+      "4.98 kJ",
+      "1.73 kJ",
+      "9.96 kJ"
+    ],
+    "answer": 0,
+    "explanation": "$W = nRT\\ln\\frac{V_2}{V_1} = 2 \\times 8.3 \\times 300 \\times 0.693 \\approx 3451$ J $\\approx 3.45$ kJ."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Air in a well-insulated cylinder is compressed suddenly by pushing the piston in. Its temperature rises because",
+    "options": [
+      "heat flows into the air from the surroundings",
+      "the work done on the air increases its internal energy",
+      "the collisions between its molecules become inelastic",
+      "the number of molecules in the cylinder increases"
+    ],
+    "answer": 1,
+    "explanation": "The compression is adiabatic, so $Q = 0$ and the first law gives $\\Delta U$ equal to the work done on the air. Its internal energy, and so its temperature, rises."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An ideal monatomic gas ($\\gamma = \\frac{5}{3}$) is compressed adiabatically to $\\frac{1}{8}$ of its original volume. Its pressure becomes",
+    "options": [
+      "32 times its original value",
+      "8 times its original value",
+      "4 times its original value",
+      "16 times its original value"
+    ],
+    "answer": 0,
+    "explanation": "For an adiabatic change $PV^\\gamma$ is constant, so $\\frac{P_2}{P_1} = \\left(\\frac{V_1}{V_2}\\right)^\\gamma = 8^{5/3} = 2^5 = 32$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "1 mol of an ideal monatomic gas expands adiabatically, and its temperature falls from 400 K to 300 K. Taking $R = 8.3\\ \\mathrm{J\\,mol^{-1}\\,K^{-1}}$, the work done by the gas is",
+    "options": [
+      "2075 J",
+      "830 J",
+      "415 J",
+      "1245 J"
+    ],
+    "answer": 3,
+    "explanation": "In an adiabatic change $Q = 0$, so the work is done at the cost of internal energy: $W = nC_v(T_1 - T_2) = 1 \\times \\frac{3}{2} \\times 8.3 \\times (400 - 300) = 1245$ J."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The molar heat capacity of a gas at constant pressure is greater than that at constant volume because, at constant pressure,",
+    "options": [
+      "the molecules have more degrees of freedom",
+      "the gas also does work as it expands",
+      "the internal energy rises more for each kelvin",
+      "no heat is lost to the surroundings"
+    ],
+    "answer": 1,
+    "explanation": "At constant volume all the heat supplied goes to raise the internal energy. At constant pressure the gas expands, so extra heat is needed for the work it does; for one mole of an ideal gas $C_p - C_v = R$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The molar heat capacity of an ideal gas at constant volume is $\\frac{5}{2}R$. The ratio $\\gamma = \\frac{C_p}{C_v}$ for this gas is",
+    "options": [
+      "1.40",
+      "1.67",
+      "1.33",
+      "1.50"
+    ],
+    "answer": 0,
+    "explanation": "$C_p = C_v + R = \\frac{7}{2}R$, so $\\gamma = \\frac{7/2}{5/2} = \\frac{7}{5} = 1.40$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "140 J of heat is supplied to an ideal diatomic gas ($\\gamma = 1.4$) at constant pressure. The work done by the gas is",
+    "options": [
+      "100 J",
+      "56 J",
+      "40 J",
+      "140 J"
+    ],
+    "answer": 2,
+    "explanation": "At constant pressure $Q = nC_p\\,\\Delta T$, while $\\Delta U = nC_v\\,\\Delta T = \\frac{Q}{\\gamma} = \\frac{140}{1.4} = 100$ J. So $W = Q - \\Delta U = 140 - 100 = 40$ J."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "An ideal gas in a thermally insulated vessel expands into an evacuated space when a partition is removed. During this free expansion, the temperature of the gas",
+    "options": [
+      "falls",
+      "remains the same",
+      "rises",
+      "falls at first and then rises"
+    ],
+    "answer": 1,
+    "explanation": "No heat is exchanged ($Q = 0$) and no work is done against a vacuum ($W = 0$), so $\\Delta U = 0$. The internal energy of an ideal gas depends only on its temperature, so the temperature does not change."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of the following statements agrees with the second law of thermodynamics?",
+    "options": [
+      "A heat engine can convert all the heat it absorbs into work in a cycle",
+      "Energy can be created in a cyclic process",
+      "Heat cannot by itself flow from a colder body to a hotter body",
+      "An engine can be more efficient than a Carnot engine working between the same two temperatures"
+    ],
+    "answer": 2,
+    "explanation": "This is the Clausius statement of the second law. Moving heat from a cold body to a hot one needs external work, as in a refrigerator, and no engine working in a cycle can turn heat completely into work."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In each cycle a heat engine takes in 600 J of heat from its source and rejects 450 J to its sink. Its efficiency is",
+    "options": [
+      "75%",
+      "33%",
+      "20%",
+      "25%"
+    ],
+    "answer": 3,
+    "explanation": "Work done in each cycle $= 600 - 450 = 150$ J, so the efficiency is $\\frac{150}{600} = 0.25$, that is, 25%."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A Carnot cycle consists of",
+    "options": [
+      "two isothermal and two adiabatic processes",
+      "two isothermal and two isochoric processes",
+      "two isobaric and two adiabatic processes",
+      "two isobaric and two isochoric processes"
+    ],
+    "answer": 0,
+    "explanation": "The working substance takes in heat in an isothermal expansion, expands adiabatically, gives out heat in an isothermal compression, and is compressed adiabatically back to its starting state."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A Carnot engine takes in heat from a source at 600 K and has an efficiency of 30%. The temperature of its sink is",
+    "options": [
+      "180 K",
+      "420 K",
+      "200 K",
+      "462 K"
+    ],
+    "answer": 1,
+    "explanation": "$\\eta = 1 - \\frac{T_2}{T_1}$, so $T_2 = T_1(1 - \\eta) = 600 \\times (1 - 0.30) = 420$ K."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A Carnot engine with its source at 800 K has an efficiency of 50%. If the source temperature is not changed, to raise the efficiency to 60% the temperature of the sink must be lowered by",
+    "options": [
+      "40 K",
+      "160 K",
+      "320 K",
+      "80 K"
+    ],
+    "answer": 3,
+    "explanation": "$T_2 = T_1(1 - \\eta)$. At 50% the sink is at $800 \\times 0.5 = 400$ K, and at 60% it must be at $800 \\times 0.4 = 320$ K. So it must be lowered by $400 - 320 = 80$ K."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "An ideal (Carnot) refrigerator keeps its inside at 270 K when the room is at 300 K. The work needed to remove 900 J of heat from its inside is",
+    "options": [
+      "90 J",
+      "810 J",
+      "100 J",
+      "1000 J"
+    ],
+    "answer": 2,
+    "explanation": "For a Carnot refrigerator $\\frac{Q_2}{W} = \\frac{T_2}{T_1 - T_2} = \\frac{270}{300 - 270} = 9$. So $W = \\frac{900}{9} = 100$ J."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A system absorbs 600 J of heat reversibly while its temperature stays constant at 27 °C. The increase in its entropy is",
+    "options": [
+      "22.2 $\\mathrm{J\\,K^{-1}}$",
+      "2 $\\mathrm{J\\,K^{-1}}$",
+      "0.5 $\\mathrm{J\\,K^{-1}}$",
+      "0.045 $\\mathrm{J\\,K^{-1}}$"
+    ],
+    "answer": 1,
+    "explanation": "$\\Delta S = \\frac{Q}{T}$ with $T$ in kelvin: $\\Delta S = \\frac{600}{27 + 273} = \\frac{600}{300} = 2\\ \\mathrm{J\\,K^{-1}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "When an irreversible process takes place in an isolated system, the entropy of the system",
+    "options": [
+      "increases",
+      "decreases",
+      "remains constant",
+      "becomes zero"
+    ],
+    "answer": 0,
+    "explanation": "By the second law the entropy of an isolated system never decreases. It stays constant only in a reversible process and increases in every real, irreversible one."
+  }
+]

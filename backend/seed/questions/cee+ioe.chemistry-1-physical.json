@@ -1,0 +1,1314 @@
+[
+  {
+    "subject": "chemistry",
+    "topic": "Atomic Structure",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of the following particles has the highest charge-to-mass ratio ($e/m$)?",
+    "options": [
+      "Electron",
+      "Proton",
+      "Neutron",
+      "Alpha particle"
+    ],
+    "answer": 0,
+    "explanation": "The electron has the same magnitude of charge as the proton but is about 1836 times lighter, so its $e/m$ is by far the largest. The neutron has no charge, and the alpha particle (charge 2, mass 4) has half the ratio of the proton."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Atomic Structure",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The numbers of protons, neutrons and electrons in the ion ${}^{27}_{13}\\mathrm{Al}^{3+}$ are respectively",
+    "options": [
+      "13, 14, 13",
+      "13, 14, 10",
+      "13, 27, 10",
+      "10, 14, 13"
+    ],
+    "answer": 1,
+    "explanation": "Protons = atomic number = 13 and neutrons $= 27 - 13 = 14$. The 3+ charge means three electrons have been lost, so electrons $= 13 - 3 = 10$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Atomic Structure",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In Rutherford's alpha-scattering experiment most of the alpha particles passed straight through the gold foil. This shows that",
+    "options": [
+      "the positive charge is spread evenly through the atom",
+      "most of the space inside an atom is empty",
+      "electrons move only in fixed energy levels",
+      "the nucleus contains neutrons"
+    ],
+    "answer": 1,
+    "explanation": "Alpha particles are deflected only when they pass close to the tiny, dense, positively charged nucleus. Since nearly all of them went through undeflected, most of the atom must be empty space."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Atomic Structure",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The radius of the first Bohr orbit of hydrogen is 0.529 Å. The radius of the second orbit of the $\\mathrm{He^+}$ ion is",
+    "options": [
+      "0.2645 Å",
+      "0.529 Å",
+      "1.058 Å",
+      "2.116 Å"
+    ],
+    "answer": 2,
+    "explanation": "$r_n = 0.529 \\times \\frac{n^2}{Z}$ Å. For $\\mathrm{He^+}$, $Z = 2$ and $n = 2$, so $r = 0.529 \\times \\frac{4}{2} = 1.058$ Å."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Atomic Structure",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The energy of the electron in a hydrogen-like species is $E_n = -13.6\\,\\frac{Z^2}{n^2}$ eV. The energy needed to remove the electron from the first excited state of $\\mathrm{He^+}$ is",
+    "options": [
+      "3.4 eV",
+      "13.6 eV",
+      "27.2 eV",
+      "54.4 eV"
+    ],
+    "answer": 1,
+    "explanation": "The first excited state is $n = 2$. For $\\mathrm{He^+}$ ($Z = 2$), $E_2 = -13.6 \\times \\frac{4}{4} = -13.6$ eV, so 13.6 eV is needed to free the electron."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Atomic Structure",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Electrons in a sample of hydrogen atoms are excited to the $n = 5$ level. The maximum number of spectral lines emitted as they return to the ground state is",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "10"
+    ],
+    "answer": 3,
+    "explanation": "From level $n$ down to the ground state the number of possible lines is $\\frac{n(n-1)}{2}$. For $n = 5$ this is $\\frac{5 \\times 4}{2} = 10$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Atomic Structure",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $R$ is the Rydberg constant, the wave number of the first line of the Balmer series of hydrogen is",
+    "options": [
+      "$\\frac{5R}{36}$",
+      "$\\frac{3R}{4}$",
+      "$\\frac{R}{4}$",
+      "$\\frac{8R}{9}$"
+    ],
+    "answer": 0,
+    "explanation": "The first Balmer line is the transition $n = 3 \\to n = 2$. Wave number $= R\\left(\\frac{1}{2^2} - \\frac{1}{3^2}\\right) = R\\left(\\frac{1}{4} - \\frac{1}{9}\\right) = \\frac{5R}{36}$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Atomic Structure",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The quantum number that gives the orientation of an orbital in space is the",
+    "options": [
+      "principal quantum number",
+      "azimuthal quantum number",
+      "spin quantum number",
+      "magnetic quantum number"
+    ],
+    "answer": 3,
+    "explanation": "The magnetic quantum number $m$ takes the values $-l$ to $+l$ and tells how an orbital is oriented in space. The principal quantum number gives its size and energy, and the azimuthal quantum number its shape."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Atomic Structure",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of the following sets of quantum numbers $(n, l, m, s)$ is not allowed?",
+    "options": [
+      "$(3, 2, -2, +\\frac{1}{2})$",
+      "$(2, 1, 0, -\\frac{1}{2})$",
+      "$(4, 0, 0, +\\frac{1}{2})$",
+      "$(3, 3, 0, -\\frac{1}{2})$"
+    ],
+    "answer": 3,
+    "explanation": "For a given $n$, the azimuthal quantum number $l$ can only take the values 0 to $n - 1$. With $n = 3$ the largest possible $l$ is 2, so $l = 3$ is not allowed."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Atomic Structure",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The maximum number of electrons in an atom that can have the quantum numbers $n = 4$ and $l = 3$ is",
+    "options": [
+      "7",
+      "10",
+      "14",
+      "32"
+    ],
+    "answer": 2,
+    "explanation": "$n = 4$, $l = 3$ is the 4f subshell. It has $2l + 1 = 7$ orbitals with 2 electrons each, so it holds 14 electrons."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Atomic Structure",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which quantum number does not come from the solution of the Schrödinger wave equation?",
+    "options": [
+      "Principal quantum number",
+      "Azimuthal quantum number",
+      "Magnetic quantum number",
+      "Spin quantum number"
+    ],
+    "answer": 3,
+    "explanation": "Solving the Schrödinger equation for the hydrogen atom gives the three quantum numbers $n$, $l$ and $m$. The spin quantum number was added separately to account for the spin of the electron."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Atomic Structure",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The ground-state electronic configuration of chromium ($Z = 24$) is",
+    "options": [
+      "$[\\mathrm{Ar}]\\,3d^4\\,4s^2$",
+      "$[\\mathrm{Ar}]\\,3d^5\\,4s^1$",
+      "$[\\mathrm{Ar}]\\,3d^6$",
+      "$[\\mathrm{Ar}]\\,3d^3\\,4s^2\\,4p^1$"
+    ],
+    "answer": 1,
+    "explanation": "A half-filled 3d subshell is extra stable, so one 4s electron goes into 3d. Chromium is therefore $[\\mathrm{Ar}]\\,3d^5\\,4s^1$ and not $[\\mathrm{Ar}]\\,3d^4\\,4s^2$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Atomic Structure",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The electronic configuration of the $\\mathrm{Fe^{2+}}$ ion ($Z = 26$) is",
+    "options": [
+      "$[\\mathrm{Ar}]\\,3d^4\\,4s^2$",
+      "$[\\mathrm{Ar}]\\,3d^5\\,4s^1$",
+      "$[\\mathrm{Ar}]\\,3d^6$",
+      "$[\\mathrm{Ar}]\\,3d^6\\,4s^2$"
+    ],
+    "answer": 2,
+    "explanation": "The iron atom is $[\\mathrm{Ar}]\\,3d^6\\,4s^2$. On ionisation the outermost 4s electrons are lost first, leaving $[\\mathrm{Ar}]\\,3d^6$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Atomic Structure",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "An orbital can hold at most two electrons, and these must have opposite spins. This follows from",
+    "options": [
+      "Hund's rule",
+      "the Aufbau principle",
+      "Heisenberg's uncertainty principle",
+      "Pauli's exclusion principle"
+    ],
+    "answer": 3,
+    "explanation": "Pauli's exclusion principle says that no two electrons in an atom can have all four quantum numbers the same. Two electrons in one orbital share $n$, $l$ and $m$, so their spin quantum numbers must differ."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Atomic Structure",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The number of unpaired electrons in a ground-state sulphur atom ($Z = 16$) is",
+    "options": [
+      "0",
+      "2",
+      "4",
+      "6"
+    ],
+    "answer": 1,
+    "explanation": "Sulphur is $1s^2\\,2s^2\\,2p^6\\,3s^2\\,3p^4$. By Hund's rule the four 3p electrons occupy the three 3p orbitals as one pair and two single electrons, so two are unpaired."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Atomic Structure",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "According to the $(n + l)$ rule, the correct order of increasing energy of the orbitals is",
+    "options": [
+      "$4s < 3d < 4p < 5s$",
+      "$3d < 4s < 4p < 5s$",
+      "$4s < 4p < 3d < 5s$",
+      "$4s < 3d < 5s < 4p$"
+    ],
+    "answer": 0,
+    "explanation": "$n + l$ is 4 for 4s and 5 for 3d, 4p and 5s, and the lower sum fills first. For equal sums the orbital with the lower $n$ comes first, so $4s < 3d < 4p < 5s$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Atomic Structure",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The de Broglie wavelength of a ball of mass 0.2 kg moving at 33 m/s is ($h = 6.6 \\times 10^{-34}$ J s)",
+    "options": [
+      "$1.0 \\times 10^{-34}$ m",
+      "$3.3 \\times 10^{-33}$ m",
+      "$4.4 \\times 10^{-33}$ m",
+      "$1.1 \\times 10^{-31}$ m"
+    ],
+    "answer": 0,
+    "explanation": "$\\lambda = \\frac{h}{mv} = \\frac{6.6 \\times 10^{-34}}{0.2 \\times 33} = \\frac{6.6 \\times 10^{-34}}{6.6} = 1.0 \\times 10^{-34}$ m."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Atomic Structure",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The uncertainty in the position of an electron is $1.0 \\times 10^{-10}$ m. The minimum uncertainty in its velocity is about (mass of electron $= 9.1 \\times 10^{-31}$ kg, $\\frac{h}{4\\pi} = 5.27 \\times 10^{-35}$ J s)",
+    "options": [
+      "$5.3 \\times 10^{-25}$ m/s",
+      "$5.8 \\times 10^{3}$ m/s",
+      "$5.8 \\times 10^{5}$ m/s",
+      "$5.8 \\times 10^{7}$ m/s"
+    ],
+    "answer": 2,
+    "explanation": "$\\Delta x \\cdot m\\,\\Delta v \\ge \\frac{h}{4\\pi}$, so $\\Delta v = \\frac{5.27 \\times 10^{-35}}{9.1 \\times 10^{-31} \\times 1.0 \\times 10^{-10}} \\approx 5.8 \\times 10^{5}$ m/s."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Mole Concept",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Carbon forms two oxides, CO and $\\mathrm{CO_2}$. The masses of oxygen that combine with a fixed mass of carbon in them are in the ratio 1 : 2. This illustrates the law of",
+    "options": [
+      "multiple proportions",
+      "definite proportions",
+      "conservation of mass",
+      "reciprocal proportions"
+    ],
+    "answer": 0,
+    "explanation": "When two elements form more than one compound, the masses of one that combine with a fixed mass of the other are in a simple whole-number ratio. Here 12 g of carbon combines with 16 g and with 32 g of oxygen, a ratio of 1 : 2."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Mole Concept",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "One volume of hydrogen combines with one volume of chlorine to give two volumes of hydrogen chloride, all measured at the same temperature and pressure. This illustrates",
+    "options": [
+      "the law of conservation of mass",
+      "Gay-Lussac's law of gaseous volumes",
+      "the law of multiple proportions",
+      "Dalton's law of partial pressures"
+    ],
+    "answer": 1,
+    "explanation": "Gay-Lussac's law says that gases react in volumes that bear a simple whole-number ratio to one another and to the volumes of the gaseous products, at the same temperature and pressure. Here the ratio is 1 : 1 : 2."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Mole Concept",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The number of moles in 5.3 g of $\\mathrm{Na_2CO_3}$ is (Na = 23, C = 12, O = 16)",
+    "options": [
+      "0.05",
+      "0.1",
+      "0.2",
+      "0.5"
+    ],
+    "answer": 0,
+    "explanation": "Molar mass of $\\mathrm{Na_2CO_3} = 46 + 12 + 48 = 106$ g/mol. Moles $= \\frac{5.3}{106} = 0.05$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Mole Concept",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The total number of atoms in 8.5 g of ammonia, $\\mathrm{NH_3}$, is (N = 14, H = 1; $N_A = 6.02 \\times 10^{23}\\ \\mathrm{mol^{-1}}$)",
+    "options": [
+      "$1.505 \\times 10^{23}$",
+      "$3.01 \\times 10^{23}$",
+      "$6.02 \\times 10^{23}$",
+      "$1.204 \\times 10^{24}$"
+    ],
+    "answer": 3,
+    "explanation": "Moles of $\\mathrm{NH_3} = \\frac{8.5}{17} = 0.5$. Each molecule has 4 atoms, so the number of atoms $= 0.5 \\times 4 \\times 6.02 \\times 10^{23} = 1.204 \\times 10^{24}$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Mole Concept",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The equivalent weight of an element is the number of parts by mass of it that combine with or displace",
+    "options": [
+      "8 parts by mass of oxygen",
+      "16 parts by mass of oxygen",
+      "2 parts by mass of hydrogen",
+      "71 parts by mass of chlorine"
+    ],
+    "answer": 0,
+    "explanation": "Equivalent weight is defined against 1.008 parts by mass of hydrogen, 8 parts of oxygen or 35.5 parts of chlorine. For example, 12 parts of magnesium combine with 8 parts of oxygen, so the equivalent weight of magnesium is 12."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Mole Concept",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of the following samples contains the largest number of molecules? (H = 1, C = 12, N = 14, O = 16)",
+    "options": [
+      "44 g of $\\mathrm{CO_2}$",
+      "35 g of $\\mathrm{N_2}$",
+      "32 g of $\\mathrm{O_2}$",
+      "3 g of $\\mathrm{H_2}$"
+    ],
+    "answer": 3,
+    "explanation": "Moles: $\\mathrm{CO_2}$ $\\frac{44}{44} = 1$, $\\mathrm{N_2}$ $\\frac{35}{28} = 1.25$, $\\mathrm{O_2}$ $\\frac{32}{32} = 1$, $\\mathrm{H_2}$ $\\frac{3}{2} = 1.5$. The sample with the most moles, 3 g of hydrogen, has the most molecules."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Mole Concept",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The percentage by mass of water of crystallisation in blue vitriol, $\\mathrm{CuSO_4 \\cdot 5H_2O}$, is about (Cu = 63.5, S = 32, O = 16, H = 1)",
+    "options": [
+      "7.2%",
+      "25.5%",
+      "36.1%",
+      "63.9%"
+    ],
+    "answer": 2,
+    "explanation": "Molar mass $= 63.5 + 32 + 64 + 5 \\times 18 = 249.5$ g/mol. Water $= \\frac{90}{249.5} \\times 100 \\approx 36.1\\%$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Mole Concept",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A hydrocarbon contains 80% carbon and 20% hydrogen by mass. Its empirical formula is (C = 12, H = 1)",
+    "options": [
+      "$\\mathrm{CH}$",
+      "$\\mathrm{CH_2}$",
+      "$\\mathrm{CH_3}$",
+      "$\\mathrm{CH_4}$"
+    ],
+    "answer": 2,
+    "explanation": "Moles of C $= \\frac{80}{12} = 6.67$ and moles of H $= \\frac{20}{1} = 20$. The ratio C : H is $1 : 3$, so the empirical formula is $\\mathrm{CH_3}$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Mole Concept",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A hydrocarbon has the empirical formula $\\mathrm{CH_2}$ and a vapour density of 28. Its molecular formula is (C = 12, H = 1)",
+    "options": [
+      "$\\mathrm{C_2H_4}$",
+      "$\\mathrm{C_4H_8}$",
+      "$\\mathrm{C_6H_{12}}$",
+      "$\\mathrm{C_8H_{16}}$"
+    ],
+    "answer": 1,
+    "explanation": "Molar mass $= 2 \\times$ vapour density $= 56$ g/mol. The empirical formula mass of $\\mathrm{CH_2}$ is 14, so $n = \\frac{56}{14} = 4$ and the molecular formula is $\\mathrm{C_4H_8}$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Mole Concept",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What mass of $\\mathrm{KClO_3}$ must be decomposed completely to obtain 9.6 g of oxygen? $\\mathrm{2KClO_3 \\to 2KCl + 3O_2}$ (K = 39, Cl = 35.5, O = 16)",
+    "options": [
+      "24.5 g",
+      "36.75 g",
+      "49 g",
+      "73.5 g"
+    ],
+    "answer": 0,
+    "explanation": "Moles of $\\mathrm{O_2} = \\frac{9.6}{32} = 0.3$, so moles of $\\mathrm{KClO_3} = 0.3 \\times \\frac{2}{3} = 0.2$. Mass $= 0.2 \\times 122.5 = 24.5$ g."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Mole Concept",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "28 g of nitrogen is mixed with 10 g of hydrogen and they react completely: $\\mathrm{N_2 + 3H_2 \\to 2NH_3}$. The maximum mass of ammonia formed is (N = 14, H = 1)",
+    "options": [
+      "17 g",
+      "34 g",
+      "38 g",
+      "56.7 g"
+    ],
+    "answer": 1,
+    "explanation": "Moles: $\\mathrm{N_2} = 1$ and $\\mathrm{H_2} = 5$. One mole of $\\mathrm{N_2}$ needs only 3 mol of $\\mathrm{H_2}$, so nitrogen is the limiting reagent and gives 2 mol of $\\mathrm{NH_3}$, which is $2 \\times 17 = 34$ g."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Mole Concept",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "0.3 mol of aluminium is heated with 0.3 mol of chlorine: $\\mathrm{2Al + 3Cl_2 \\to 2AlCl_3}$. The reactant left over and its amount are",
+    "options": [
+      "Al, 0.1 mol",
+      "Al, 0.2 mol",
+      "$\\mathrm{Cl_2}$, 0.1 mol",
+      "$\\mathrm{Cl_2}$, 0.15 mol"
+    ],
+    "answer": 0,
+    "explanation": "0.3 mol of Al would need $0.3 \\times \\frac{3}{2} = 0.45$ mol of $\\mathrm{Cl_2}$, but only 0.3 mol is present, so chlorine is the limiting reagent. It uses up $0.3 \\times \\frac{2}{3} = 0.2$ mol of Al, leaving 0.1 mol of Al."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Mole Concept",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The equivalent weight of $\\mathrm{H_3PO_4}$ when it is completely neutralised to $\\mathrm{Na_3PO_4}$ is (H = 1, P = 31, O = 16)",
+    "options": [
+      "24.5",
+      "32.67",
+      "49",
+      "98"
+    ],
+    "answer": 1,
+    "explanation": "Molar mass $= 3 + 31 + 64 = 98$ g/mol. All three hydrogen atoms are replaced, so the basicity is 3 and the equivalent weight $= \\frac{98}{3} = 32.67$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Mole Concept",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "0.6 g of a metal displaces 560 mL of hydrogen, measured at STP, from a dilute acid. The equivalent weight of the metal is (one equivalent of hydrogen occupies 11200 mL at STP)",
+    "options": [
+      "3",
+      "6",
+      "12",
+      "24"
+    ],
+    "answer": 2,
+    "explanation": "The equivalent weight is the mass of metal that displaces 11200 mL of hydrogen at STP: $\\frac{0.6 \\times 11200}{560} = 12$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Mole Concept",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A metal oxide contains 80% of the metal by mass. The equivalent weight of the metal is (equivalent weight of oxygen = 8)",
+    "options": [
+      "4",
+      "8",
+      "16",
+      "32"
+    ],
+    "answer": 3,
+    "explanation": "80 g of the metal combines with 20 g of oxygen. Equivalent weight $= \\frac{80}{20} \\times 8 = 32$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Mole Concept",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "20 mL of ethene is burned completely: $\\mathrm{C_2H_4 + 3O_2 \\to 2CO_2 + 2H_2O}$. The volume of oxygen needed, measured at the same temperature and pressure, is",
+    "options": [
+      "20 mL",
+      "40 mL",
+      "60 mL",
+      "80 mL"
+    ],
+    "answer": 2,
+    "explanation": "Gases react in the ratio of their coefficients by volume. One volume of ethene needs 3 volumes of oxygen, so 20 mL needs $3 \\times 20 = 60$ mL."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Mole Concept",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "An element X forms an oxide $\\mathrm{X_2O_3}$ that contains 30% oxygen by mass. The atomic mass of X is (O = 16)",
+    "options": [
+      "27",
+      "56",
+      "70",
+      "112"
+    ],
+    "answer": 1,
+    "explanation": "The 48 g of oxygen in one mole of $\\mathrm{X_2O_3}$ is 30% of its molar mass, so the molar mass is $\\frac{48}{0.30} = 160$ g/mol. Then $2X = 160 - 48 = 112$ and $X = 56$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Mole Concept",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "13 g of a zinc sample that is 50% pure by mass is treated with excess dilute $\\mathrm{H_2SO_4}$; the impurities do not react. The volume of hydrogen liberated at STP is (Zn = 65; molar volume at STP = 22.4 L)",
+    "options": [
+      "0.56 L",
+      "1.12 L",
+      "2.24 L",
+      "4.48 L"
+    ],
+    "answer": 2,
+    "explanation": "Pure zinc $= 13 \\times 0.50 = 6.5$ g $= 0.1$ mol. $\\mathrm{Zn + H_2SO_4 \\to ZnSO_4 + H_2}$ gives 0.1 mol of $\\mathrm{H_2}$, which is $0.1 \\times 22.4 = 2.24$ L."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "States of Matter",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A gas occupies 600 mL at a pressure of 2 atm. At the same temperature, its volume at 3 atm is",
+    "options": [
+      "400 mL",
+      "900 mL",
+      "1200 mL",
+      "1800 mL"
+    ],
+    "answer": 0,
+    "explanation": "By Boyle's law $P_1V_1 = P_2V_2$, so $V_2 = \\frac{2 \\times 600}{3} = 400$ mL."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "States of Matter",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A gas at 27 °C is heated at constant pressure until its volume is doubled. The final temperature of the gas is",
+    "options": [
+      "54 °C",
+      "300 °C",
+      "327 °C",
+      "600 °C"
+    ],
+    "answer": 2,
+    "explanation": "Charles' law uses kelvin: $T_1 = 27 + 273 = 300$ K, so $T_2 = 2 \\times 300 = 600$ K. In Celsius this is $600 - 273 = 327$ °C."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "States of Matter",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A gas occupies 380 mL at 27 °C and 700 mmHg. Its volume at STP (273 K and 760 mmHg) is",
+    "options": [
+      "318.5 mL",
+      "350.0 mL",
+      "384.6 mL",
+      "453.4 mL"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{P_1V_1}{T_1} = \\frac{P_2V_2}{T_2}$ with $T_1 = 300$ K, so $V_2 = \\frac{700 \\times 380 \\times 273}{300 \\times 760} = 318.5$ mL."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "States of Matter",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The pressure exerted by 2 mol of an ideal gas in a 24.63 L vessel at 300 K is ($R = 0.0821$ L atm $\\mathrm{mol^{-1}\\,K^{-1}}$)",
+    "options": [
+      "1 atm",
+      "2 atm",
+      "4 atm",
+      "8 atm"
+    ],
+    "answer": 1,
+    "explanation": "$P = \\frac{nRT}{V} = \\frac{2 \\times 0.0821 \\times 300}{24.63} = \\frac{49.26}{24.63} = 2$ atm."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "States of Matter",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A gas has a density of 1.1 g/L at 400 K and 0.821 atm. Its molar mass is ($R = 0.0821$ L atm $\\mathrm{mol^{-1}\\,K^{-1}}$)",
+    "options": [
+      "11 g/mol",
+      "22 g/mol",
+      "28 g/mol",
+      "44 g/mol"
+    ],
+    "answer": 3,
+    "explanation": "From $PM = dRT$, $M = \\frac{dRT}{P} = \\frac{1.1 \\times 0.0821 \\times 400}{0.821} = 44$ g/mol."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "States of Matter",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A real gas behaves most nearly like an ideal gas at",
+    "options": [
+      "low temperature and high pressure",
+      "high temperature and low pressure",
+      "low temperature and low pressure",
+      "high temperature and high pressure"
+    ],
+    "answer": 1,
+    "explanation": "At high temperature and low pressure the molecules are far apart and fast-moving, so the attractions between them and their own volume become negligible. These are the two things the ideal gas model ignores."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "States of Matter",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Under identical conditions a gas X diffuses at half the rate of methane (molar mass 16 g/mol). The molar mass of X is",
+    "options": [
+      "4 g/mol",
+      "8 g/mol",
+      "32 g/mol",
+      "64 g/mol"
+    ],
+    "answer": 3,
+    "explanation": "By Graham's law $\\frac{r_X}{r_{\\mathrm{CH_4}}} = \\sqrt{\\frac{16}{M_X}} = \\frac{1}{2}$. Squaring gives $\\frac{16}{M_X} = \\frac{1}{4}$, so $M_X = 64$ g/mol."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "States of Matter",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "According to the kinetic theory of gases, the average kinetic energy of the molecules of an ideal gas depends only on",
+    "options": [
+      "the pressure of the gas",
+      "the volume of the gas",
+      "the absolute temperature",
+      "the molar mass of the gas"
+    ],
+    "answer": 2,
+    "explanation": "The average kinetic energy of a gas molecule is $\\frac{3}{2}kT$. It depends only on the absolute temperature and is the same for every gas at that temperature."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "States of Matter",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A vessel contains 4 g of hydrogen and 32 g of oxygen at a total pressure of 3 atm. The partial pressure of hydrogen is (H = 1, O = 16)",
+    "options": [
+      "0.33 atm",
+      "1 atm",
+      "1.5 atm",
+      "2 atm"
+    ],
+    "answer": 3,
+    "explanation": "Moles of $\\mathrm{H_2} = \\frac{4}{2} = 2$ and of $\\mathrm{O_2} = \\frac{32}{32} = 1$, so the mole fraction of $\\mathrm{H_2}$ is $\\frac{2}{3}$. Its partial pressure $= \\frac{2}{3} \\times 3 = 2$ atm."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "States of Matter",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The vapour pressure of a pure liquid in a closed container depends on",
+    "options": [
+      "the temperature of the liquid",
+      "the amount of liquid present",
+      "the surface area of the liquid",
+      "the volume of the container"
+    ],
+    "answer": 0,
+    "explanation": "Vapour pressure is the pressure of the vapour in equilibrium with its liquid. For a given liquid it changes only with temperature, not with the amount of liquid, its surface area or the size of the container."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "States of Matter",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "When water is warmed from 20 °C to 60 °C, its viscosity and surface tension",
+    "options": [
+      "both increase",
+      "both decrease",
+      "increase and decrease respectively",
+      "decrease and increase respectively"
+    ],
+    "answer": 1,
+    "explanation": "Heating gives the molecules more kinetic energy, so the attractions between them hold them less effectively. The water then flows more easily and its surface film is weaker, so both viscosity and surface tension decrease."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "States of Matter",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of the following substances is efflorescent, that is, loses water of crystallisation on exposure to air?",
+    "options": [
+      "$\\mathrm{NaOH}$",
+      "Anhydrous $\\mathrm{CaCl_2}$",
+      "$\\mathrm{Na_2CO_3 \\cdot 10H_2O}$",
+      "Concentrated $\\mathrm{H_2SO_4}$"
+    ],
+    "answer": 2,
+    "explanation": "Washing soda crystals give up water of crystallisation to the air and crumble to a powder, which is efflorescence. NaOH and anhydrous $\\mathrm{CaCl_2}$ are deliquescent, and concentrated $\\mathrm{H_2SO_4}$ is hygroscopic."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "States of Matter",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of the following is a covalent (network) solid?",
+    "options": [
+      "Dry ice",
+      "Quartz ($\\mathrm{SiO_2}$)",
+      "Sodium chloride",
+      "Copper"
+    ],
+    "answer": 1,
+    "explanation": "In quartz every silicon atom is joined to four oxygen atoms by covalent bonds in a giant three-dimensional network. Dry ice is a molecular solid, sodium chloride an ionic solid and copper a metallic solid."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "States of Matter",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The number of atoms per unit cell in a face-centred cubic (fcc) lattice is",
+    "options": [
+      "1",
+      "2",
+      "4",
+      "14"
+    ],
+    "answer": 2,
+    "explanation": "Each of the 8 corner atoms is shared by 8 unit cells and each of the 6 face-centre atoms by 2. Atoms per unit cell $= 8 \\times \\frac{1}{8} + 6 \\times \\frac{1}{2} = 4$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Periodic Table",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "According to the modern periodic law, the properties of the elements are a periodic function of their",
+    "options": [
+      "atomic masses",
+      "atomic numbers",
+      "mass numbers",
+      "neutron numbers"
+    ],
+    "answer": 1,
+    "explanation": "Moseley showed that the atomic number, not the atomic mass, is the fundamental property of an element. The modern periodic law therefore arranges the elements in order of increasing atomic number."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Periodic Table",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The element with atomic number 33 belongs to",
+    "options": [
+      "period 3, group 15",
+      "period 4, group 13",
+      "period 4, group 15",
+      "period 5, group 15"
+    ],
+    "answer": 2,
+    "explanation": "Its configuration is $[\\mathrm{Ar}]\\,3d^{10}\\,4s^2\\,4p^3$. The outermost shell is $n = 4$, so it is in period 4, and with five electrons in that shell it is in group $10 + 5 = 15$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Periodic Table",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Elements in which the last electron enters the $(n-2)f$ subshell are called",
+    "options": [
+      "representative elements",
+      "noble gases",
+      "transition elements",
+      "inner transition elements"
+    ],
+    "answer": 3,
+    "explanation": "The f-block elements (lanthanides and actinides) fill the $(n-2)f$ subshell and are called inner transition elements. Transition elements fill the $(n-1)d$ subshell."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Periodic Table",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Sulphur has atomic number 16. The atomic number of the element just below it in the same group is",
+    "options": [
+      "24",
+      "32",
+      "34",
+      "52"
+    ],
+    "answer": 2,
+    "explanation": "Sulphur is in period 3, and period 4 has 18 elements. The element below it therefore has atomic number $16 + 18 = 34$ (selenium)."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Periodic Table",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The number of elements in the fourth period of the modern periodic table is",
+    "options": [
+      "8",
+      "10",
+      "18",
+      "32"
+    ],
+    "answer": 2,
+    "explanation": "In the fourth period the 4s, 3d and 4p subshells are filled. Together they hold $2 + 10 + 6 = 18$ electrons, so the period has 18 elements, from K to Kr."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Periodic Table",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Atomic radius decreases from left to right across a period mainly because",
+    "options": [
+      "the number of electron shells decreases",
+      "the nuclear charge increases while electrons are added to the same shell",
+      "the shielding by inner electrons increases sharply",
+      "the number of neutrons in the nucleus increases"
+    ],
+    "answer": 1,
+    "explanation": "Across a period each new electron enters the same shell, so the shielding hardly changes while the nuclear charge rises by one each time. The stronger pull draws the electron cloud closer to the nucleus."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Periodic Table",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of the following ions has the smallest radius?",
+    "options": [
+      "$\\mathrm{O^{2-}}$",
+      "$\\mathrm{F^-}$",
+      "$\\mathrm{Na^+}$",
+      "$\\mathrm{Mg^{2+}}$"
+    ],
+    "answer": 3,
+    "explanation": "All four ions have 10 electrons. In such an isoelectronic series the ion with the greatest nuclear charge pulls the electrons in most strongly, so $\\mathrm{Mg^{2+}}$ ($Z = 12$) is the smallest."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Periodic Table",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The first ionisation energy of nitrogen is higher than that of oxygen because",
+    "options": [
+      "nitrogen has a half-filled 2p subshell, which is extra stable",
+      "nitrogen has a larger nuclear charge than oxygen",
+      "nitrogen is more electronegative than oxygen",
+      "nitrogen has a smaller atomic radius than oxygen"
+    ],
+    "answer": 0,
+    "explanation": "Nitrogen is $2s^2\\,2p^3$, with an exactly half-filled 2p subshell that is extra stable. Oxygen ($2p^4$) has one paired 2p electron, which is easier to remove because of the repulsion between the two electrons in that orbital."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Periodic Table",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The correct order of first ionisation energy is",
+    "options": [
+      "$\\mathrm{Na < Mg < Al < Si}$",
+      "$\\mathrm{Na < Al < Mg < Si}$",
+      "$\\mathrm{Al < Na < Mg < Si}$",
+      "$\\mathrm{Na < Al < Si < Mg}$"
+    ],
+    "answer": 1,
+    "explanation": "Ionisation energy rises across the period, but Mg ($3s^2$, a filled subshell) is higher than Al, whose single 3p electron is easier to remove. The values are Na 496, Al 578, Mg 738 and Si 786 kJ/mol."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Periodic Table",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The first four ionisation energies of an element are 578, 1817, 2745 and 11578 kJ/mol. The element most probably belongs to group",
+    "options": [
+      "1",
+      "2",
+      "13",
+      "14"
+    ],
+    "answer": 2,
+    "explanation": "The very large jump comes after the third electron ($2745 \\to 11578$ kJ/mol), so the atom has three valence electrons and the fourth comes from a noble-gas core. Three valence electrons means group 13."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Periodic Table",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which of the following elements has the highest second ionisation energy?",
+    "options": [
+      "Na",
+      "Mg",
+      "Al",
+      "Si"
+    ],
+    "answer": 0,
+    "explanation": "After losing one electron, $\\mathrm{Na^+}$ has the noble-gas configuration of neon, so its second electron must come from a filled inner shell. The second ionisation energy of Na (about 4562 kJ/mol) is far above those of Mg, Al and Si."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Periodic Table",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Among the halogens, the element that releases the most energy on gaining an electron (highest electron affinity) is",
+    "options": [
+      "Fluorine",
+      "Chlorine",
+      "Bromine",
+      "Iodine"
+    ],
+    "answer": 1,
+    "explanation": "Electron affinity generally falls down a group, but fluorine is an exception: its 2p subshell is so small that the incoming electron is strongly repelled. Chlorine (349 kJ/mol) therefore releases more energy than fluorine (328 kJ/mol)."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Periodic Table",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The tendency of an atom in a molecule to attract the shared pair of electrons towards itself is called",
+    "options": [
+      "electron affinity",
+      "ionisation energy",
+      "electropositivity",
+      "electronegativity"
+    ],
+    "answer": 3,
+    "explanation": "Electronegativity is the power of a bonded atom to pull the shared electron pair towards itself. Ionisation energy and electron affinity are energy changes of an isolated gaseous atom that loses or gains an electron."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Periodic Table",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "On moving down group 1 from lithium to caesium, which of the following increases?",
+    "options": [
+      "Atomic radius",
+      "First ionisation energy",
+      "Electronegativity",
+      "Melting point"
+    ],
+    "answer": 0,
+    "explanation": "Each step down the group adds a new electron shell, so the atomic radius increases. The outer electron is then held less strongly, so ionisation energy and electronegativity fall, and the weaker metallic bonding lowers the melting point."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Periodic Table",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of the following elements has the greatest metallic character?",
+    "options": [
+      "Na",
+      "Mg",
+      "Al",
+      "K"
+    ],
+    "answer": 3,
+    "explanation": "Metallic character increases down a group and decreases across a period. Potassium lies below sodium in group 1 and to the left of magnesium and aluminium, so it loses its valence electron most easily."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Periodic Table",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Lithium shows a diagonal relationship with",
+    "options": [
+      "sodium",
+      "beryllium",
+      "aluminium",
+      "magnesium"
+    ],
+    "answer": 3,
+    "explanation": "Lithium resembles magnesium, the element diagonally below it in group 2. The two have similar polarising power (charge-to-size ratio of their ions), so many of their properties are alike."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Bonding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of the following compounds contains ionic, covalent and coordinate bonds?",
+    "options": [
+      "$\\mathrm{NH_4Cl}$",
+      "$\\mathrm{NaOH}$",
+      "$\\mathrm{CaCl_2}$",
+      "$\\mathrm{H_2O}$"
+    ],
+    "answer": 0,
+    "explanation": "In $\\mathrm{NH_4Cl}$ the $\\mathrm{NH_4^+}$ and $\\mathrm{Cl^-}$ ions are held together by an ionic bond. Inside $\\mathrm{NH_4^+}$ three N–H bonds are ordinary covalent bonds and the fourth is a coordinate bond formed by the lone pair of nitrogen."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Bonding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The formation of an ionic bond between a metal and a non-metal is favoured by",
+    "options": [
+      "a high ionisation energy of the metal",
+      "a low electron affinity of the non-metal",
+      "a low ionisation energy of the metal",
+      "a low lattice energy of the compound"
+    ],
+    "answer": 2,
+    "explanation": "An ionic bond forms easily when the metal loses electrons readily (low ionisation energy), the non-metal gains them readily (high electron affinity) and much energy is released when the ions pack into a crystal (high lattice energy)."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Bonding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "According to Fajans' rules, which of the following chlorides has the greatest covalent character?",
+    "options": [
+      "$\\mathrm{LiCl}$",
+      "$\\mathrm{NaCl}$",
+      "$\\mathrm{KCl}$",
+      "$\\mathrm{CsCl}$"
+    ],
+    "answer": 0,
+    "explanation": "For the same anion and the same charge, the smaller cation has the greater polarising power. $\\mathrm{Li^+}$ is the smallest of the four cations, so it distorts the chloride ion most and LiCl is the most covalent."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Bonding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In the formation of the hydronium ion, $\\mathrm{H_2O + H^+ \\to H_3O^+}$, the new O–H bond is a coordinate bond because",
+    "options": [
+      "oxygen supplies both electrons of the shared pair",
+      "$\\mathrm{H^+}$ supplies both electrons of the shared pair",
+      "oxygen and hydrogen supply one electron each",
+      "an electron is transferred completely from hydrogen to oxygen"
+    ],
+    "answer": 0,
+    "explanation": "$\\mathrm{H^+}$ has no electrons, so both electrons of the new bond come from a lone pair on the oxygen atom of water. A bond in which one atom provides the whole shared pair is a coordinate (dative) bond."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Bonding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Water ($\\mathrm{H_2O}$) boils at a much higher temperature than hydrogen sulphide ($\\mathrm{H_2S}$) because water has",
+    "options": [
+      "a higher molar mass",
+      "ionic bonds between its molecules",
+      "intermolecular hydrogen bonding",
+      "a linear shape"
+    ],
+    "answer": 2,
+    "explanation": "Oxygen is small and highly electronegative, so water molecules are linked to one another by hydrogen bonds, which need extra energy to break. Sulphur is less electronegative and larger, so $\\mathrm{H_2S}$ has no such hydrogen bonding."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Bonding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of the following compounds shows intramolecular hydrogen bonding?",
+    "options": [
+      "Water",
+      "Hydrogen fluoride",
+      "p-Nitrophenol",
+      "o-Nitrophenol"
+    ],
+    "answer": 3,
+    "explanation": "In o-nitrophenol the –OH and $\\mathrm{-NO_2}$ groups are on neighbouring carbon atoms, so the hydrogen of –OH bonds to an oxygen of the nitro group within the same molecule. The other three form hydrogen bonds between different molecules."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Bonding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "According to VSEPR theory, the shape of the $\\mathrm{PCl_5}$ molecule is",
+    "options": [
+      "square pyramidal",
+      "trigonal bipyramidal",
+      "octahedral",
+      "tetrahedral"
+    ],
+    "answer": 1,
+    "explanation": "Phosphorus in $\\mathrm{PCl_5}$ has five bond pairs and no lone pair. Five electron pairs are farthest apart in a trigonal bipyramidal arrangement."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Bonding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of the following molecules has the smallest bond angle?",
+    "options": [
+      "$\\mathrm{BF_3}$",
+      "$\\mathrm{CH_4}$",
+      "$\\mathrm{NH_3}$",
+      "$\\mathrm{H_2O}$"
+    ],
+    "answer": 3,
+    "explanation": "The bond angles are 120° in $\\mathrm{BF_3}$, 109.5° in $\\mathrm{CH_4}$, about 107° in $\\mathrm{NH_3}$ and about 104.5° in $\\mathrm{H_2O}$. The two lone pairs on oxygen repel the bond pairs most strongly, so water has the smallest angle."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Bonding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The hybridisation of sulphur in $\\mathrm{SF_6}$ is",
+    "options": [
+      "$sp^3$",
+      "$sp^3d$",
+      "$sp^3d^2$",
+      "$sp^3d^3$"
+    ],
+    "answer": 2,
+    "explanation": "Sulphur forms six S–F sigma bonds and has no lone pair, so it needs six hybrid orbitals. These are $sp^3d^2$ hybrids, which give an octahedral molecule."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Bonding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The hybridisation of the three carbon atoms in propyne, $\\mathrm{CH_3-C \\equiv CH}$, taken from left to right, is",
+    "options": [
+      "$sp^3,\\ sp^2,\\ sp^2$",
+      "$sp^3,\\ sp,\\ sp$",
+      "$sp^2,\\ sp,\\ sp$",
+      "$sp^3,\\ sp^2,\\ sp$"
+    ],
+    "answer": 1,
+    "explanation": "The $\\mathrm{CH_3}$ carbon forms four sigma bonds, so it is $sp^3$. Each carbon of the triple bond forms two sigma bonds and two pi bonds, so both are $sp$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Bonding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The numbers of sigma and pi bonds in buta-1,3-diene, $\\mathrm{CH_2=CH-CH=CH_2}$, are respectively",
+    "options": [
+      "7 and 2",
+      "9 and 2",
+      "9 and 4",
+      "11 and 2"
+    ],
+    "answer": 1,
+    "explanation": "There are six C–H sigma bonds and three C–C sigma bonds, 9 in all. Each of the two double bonds also has one pi bond, giving 2 pi bonds."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Bonding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "According to molecular orbital theory, which of the following species has the highest bond order?",
+    "options": [
+      "$\\mathrm{O_2^{2-}}$",
+      "$\\mathrm{O_2^-}$",
+      "$\\mathrm{O_2}$",
+      "$\\mathrm{O_2^+}$"
+    ],
+    "answer": 3,
+    "explanation": "Bond order $= \\frac{1}{2}(N_b - N_a)$. $\\mathrm{O_2}$ has bond order 2, with two electrons in antibonding $\\pi^*$ orbitals. Removing one of them gives $\\mathrm{O_2^+}$ a bond order of 2.5, while adding electrons lowers it to 1.5 in $\\mathrm{O_2^-}$ and 1 in $\\mathrm{O_2^{2-}}$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Bonding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "According to molecular orbital theory, which of the following species has a bond order of zero and so does not exist as a stable molecule?",
+    "options": [
+      "$\\mathrm{He_2}$",
+      "$\\mathrm{H_2^+}$",
+      "$\\mathrm{He_2^+}$",
+      "$\\mathrm{Li_2}$"
+    ],
+    "answer": 0,
+    "explanation": "$\\mathrm{He_2}$ has four electrons: two in the bonding $\\sigma 1s$ orbital and two in the antibonding $\\sigma^* 1s$ orbital, so its bond order is $\\frac{1}{2}(2 - 2) = 0$. The bond orders of $\\mathrm{H_2^+}$, $\\mathrm{He_2^+}$ and $\\mathrm{Li_2}$ are 0.5, 0.5 and 1."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Bonding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of the following bonds is the most polar?",
+    "options": [
+      "H–F",
+      "H–Cl",
+      "H–Br",
+      "H–I"
+    ],
+    "answer": 0,
+    "explanation": "The polarity of a bond grows with the electronegativity difference between the two atoms. Fluorine is the most electronegative of the halogens, so the H–F bond is the most polar."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Bonding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "$\\mathrm{NH_3}$ has a much larger dipole moment than $\\mathrm{NF_3}$, although both molecules are pyramidal. This is because",
+    "options": [
+      "nitrogen is more electronegative than fluorine",
+      "the N–F bonds are non-polar while the N–H bonds are polar",
+      "$\\mathrm{NF_3}$ has no lone pair on its nitrogen atom",
+      "the lone-pair moment adds to the bond moments in $\\mathrm{NH_3}$ but opposes them in $\\mathrm{NF_3}$"
+    ],
+    "answer": 3,
+    "explanation": "In $\\mathrm{NH_3}$ the N–H bond moments point towards nitrogen, the same way as the lone-pair moment, so they add up (1.47 D). In $\\mathrm{NF_3}$ the N–F bond moments point towards fluorine, against the lone-pair moment, so they largely cancel (0.23 D)."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Bonding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In the Lewis structure of ozone, $\\mathrm{O_3}$, the formal charge on the central oxygen atom is",
+    "options": [
+      "$-1$",
+      "0",
+      "$+1$",
+      "$+2$"
+    ],
+    "answer": 2,
+    "explanation": "The central oxygen has one lone pair (2 electrons) and shares 6 electrons in one double and one single bond. Formal charge $= 6 - 2 - \\frac{6}{2} = +1$."
+  }
+]

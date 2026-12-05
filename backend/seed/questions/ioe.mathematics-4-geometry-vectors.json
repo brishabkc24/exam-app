@@ -1,0 +1,1282 @@
+[
+  {
+    "subject": "mathematics",
+    "topic": "Straight Lines",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The distance between the points $(3, -2)$ and $(-5, 4)$ is",
+    "options": [
+      "10",
+      "$2 \\sqrt{7}$",
+      "8",
+      "14"
+    ],
+    "answer": 0,
+    "explanation": "$\\sqrt{(-5 - 3)^2 + (4 + 2)^2} = \\sqrt{64 + 36} = 10$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Straight Lines",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The point that divides the line segment joining $A(1, -3)$ and $B(6, 7)$ internally in the ratio $2 : 3$ is",
+    "options": [
+      "$(3, 1)$",
+      "$(2, -1)$",
+      "$(\\frac{7}{2}, 2)$",
+      "$(4, 3)$"
+    ],
+    "answer": 0,
+    "explanation": "$x = \\frac{2(6) + 3(1)}{5} = 3$ and $y = \\frac{2(7) + 3(-3)}{5} = 1$, so the point is $(3, 1)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Straight Lines",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If the points $(1, 2)$, $(3, 6)$ and $(k, 10)$ lie on one straight line, then $k$ equals",
+    "options": [
+      "7",
+      "5",
+      "4",
+      "6"
+    ],
+    "answer": 1,
+    "explanation": "The slope of the line is $\\frac{6 - 2}{3 - 1} = 2$, so $\\frac{10 - 6}{k - 3} = 2$, which gives $k = 5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Straight Lines",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The equation of the straight line that makes intercepts $3$ and $-2$ on the $x$-axis and the $y$-axis respectively is",
+    "options": [
+      "$3x - 2y - 6 = 0$",
+      "$2x - 3y + 6 = 0$",
+      "$2x + 3y - 6 = 0$",
+      "$2x - 3y - 6 = 0$"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{x}{3} + \\frac{y}{-2} = 1$; multiplying by $6$ gives $2x - 3y = 6$, that is $2x - 3y - 6 = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Straight Lines",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The equation of the line through $(2, 3)$ parallel to the line $3x - 4y + 7 = 0$ is",
+    "options": [
+      "$3x - 4y - 6 = 0$",
+      "$4x + 3y - 17 = 0$",
+      "$3x + 4y - 18 = 0$",
+      "$3x - 4y + 6 = 0$"
+    ],
+    "answer": 3,
+    "explanation": "A parallel line is $3x - 4y + c = 0$. Through $(2, 3)$: $6 - 12 + c = 0$, so $c = 6$ and the line is $3x - 4y + 6 = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Straight Lines",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The equation of the perpendicular bisector of the line segment joining $(1, 2)$ and $(5, -4)$ is",
+    "options": [
+      "$2x - 3y + 9 = 0$",
+      "$3x + 2y - 7 = 0$",
+      "$2x - 3y - 9 = 0$",
+      "$2x + 3y - 3 = 0$"
+    ],
+    "answer": 2,
+    "explanation": "The midpoint is $(3, -1)$ and the slope of the segment is $\\frac{-4 - 2}{5 - 1} = -\\frac{3}{2}$, so the bisector has slope $\\frac{2}{3}$: $y + 1 = \\frac{2}{3}(x - 3)$, that is $2x - 3y - 9 = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Straight Lines",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The perpendicular distance of the point $(2, -1)$ from the line $5x - 12y + 4 = 0$ is",
+    "options": [
+      "2",
+      "26",
+      "$\\frac{2}{13}$",
+      "$\\frac{22}{13}$"
+    ],
+    "answer": 0,
+    "explanation": "$d = \\frac{|5(2) - 12(-1) + 4|}{\\sqrt{5^2 + 12^2}} = \\frac{26}{13} = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Straight Lines",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The distance between the parallel lines $3x + 4y - 5 = 0$ and $6x + 8y + 15 = 0$ is",
+    "options": [
+      "$\\frac{5}{2}$",
+      "2",
+      "$\\frac{1}{2}$",
+      "4"
+    ],
+    "answer": 0,
+    "explanation": "The second line is $3x + 4y + \\frac{15}{2} = 0$, so $d = \\frac{|\\frac{15}{2} + 5|}{\\sqrt{3^2 + 4^2}} = \\frac{25}{2 \\cdot 5} = \\frac{5}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Straight Lines",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The acute angle between the lines $2x - y + 3 = 0$ and $x - 3y + 1 = 0$ is",
+    "options": [
+      "$90^\\circ$",
+      "$45^\\circ$",
+      "$30^\\circ$",
+      "$60^\\circ$"
+    ],
+    "answer": 1,
+    "explanation": "The slopes are $2$ and $\\frac{1}{3}$, so $\\tan\\theta = \\frac{2 - \\frac{1}{3}}{1 + 2 \\cdot \\frac{1}{3}} = 1$ and $\\theta = 45^\\circ$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Straight Lines",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The area of the triangle with vertices $(1, 2)$, $(4, 6)$ and $(-2, 5)$ is (in square units)",
+    "options": [
+      "$\\frac{27}{2}$",
+      "$\\frac{11}{2}$",
+      "21",
+      "$\\frac{21}{2}$"
+    ],
+    "answer": 3,
+    "explanation": "Area $= \\frac{1}{2}|1(6 - 5) + 4(5 - 2) + (-2)(2 - 6)| = \\frac{1}{2}(1 + 12 + 8) = \\frac{21}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Straight Lines",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The lines $2x + ky - 3 = 0$ and $3x - 6y + 5 = 0$ are parallel when $k$ equals",
+    "options": [
+      "$-9$",
+      "4",
+      "$-4$",
+      "1"
+    ],
+    "answer": 2,
+    "explanation": "Parallel lines have proportional coefficients of $x$ and $y$: $\\frac{2}{3} = \\frac{k}{-6}$, so $k = -4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Straight Lines",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The equation of the line through the origin and the point of intersection of the lines $2x + 3y = 7$ and $3x - y = 5$ is",
+    "options": [
+      "$2x + y = 0$",
+      "$2x - y = 0$",
+      "$x + 2y = 0$",
+      "$x - 2y = 0$"
+    ],
+    "answer": 3,
+    "explanation": "Solving the two equations gives $x = 2$, $y = 1$. The line through $(0, 0)$ and $(2, 1)$ is $y = \\frac{x}{2}$, that is $x - 2y = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Straight Lines",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The image (reflection) of the point $(2, 1)$ in the line $3x - 4y + 23 = 0$ is",
+    "options": [
+      "$(5, -3)$",
+      "$(-4, 9)$",
+      "$(8, -7)$",
+      "$(-1, 5)$"
+    ],
+    "answer": 1,
+    "explanation": "The foot of the perpendicular is $(2, 1) - \\frac{3(2) - 4(1) + 23}{3^2 + 4^2}(3, -4) = (-1, 5)$. It is the midpoint of the point and its image, so the image is $(2(-1) - 2, 2(5) - 1) = (-4, 9)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Straight Lines",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The acute angle between the pair of straight lines represented by $x^2 - 4xy + y^2 = 0$ is",
+    "options": [
+      "$45^\\circ$",
+      "$30^\\circ$",
+      "$60^\\circ$",
+      "$75^\\circ$"
+    ],
+    "answer": 2,
+    "explanation": "Here $a = 1$, $b = 1$ and $h = -2$, so $\\tan\\theta = \\frac{2\\sqrt{h^2 - ab}}{|a + b|} = \\frac{2\\sqrt{3}}{2} = \\sqrt{3}$ and $\\theta = 60^\\circ$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Straight Lines",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The equation $2x^2 + 5xy + 2y^2 + 3x + 3y + k = 0$ represents a pair of straight lines when $k$ equals",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "$-1$"
+    ],
+    "answer": 0,
+    "explanation": "The condition $abc + 2fgh - af^2 - bg^2 - ch^2 = 0$ with $a = b = 2$, $h = \\frac{5}{2}$, $g = f = \\frac{3}{2}$ and $c = k$ gives $\\frac{9}{4} - \\frac{9k}{4} = 0$, so $k = 1$. The equation is then $(2x + y + 1)(x + 2y + 1) = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Straight Lines",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The two straight lines represented by $3x^2 + 8xy - 3y^2 = 0$ are",
+    "options": [
+      "perpendicular to each other",
+      "coincident",
+      "inclined at $60^\\circ$ to each other",
+      "inclined at $45^\\circ$ to each other"
+    ],
+    "answer": 0,
+    "explanation": "The lines $ax^2 + 2hxy + by^2 = 0$ are perpendicular when $a + b = 0$. Here $a + b = 3 - 3 = 0$; the lines are $3x - y = 0$ and $x + 3y = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Circle",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The centre of the circle $x^2 + y^2 + 8x - 10y + 5 = 0$ is",
+    "options": [
+      "$(-4, 5)$",
+      "$(4, -5)$",
+      "$(8, -10)$",
+      "$(-8, 10)$"
+    ],
+    "answer": 0,
+    "explanation": "Completing the squares, $(x + 4)^2 + (y - 5)^2 = 36$, so the centre is $(-4, 5)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Circle",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The equation of the circle with centre $(2, -3)$ and radius $4$ is",
+    "options": [
+      "$x^2 + y^2 - 4x + 6y + 9 = 0$",
+      "$x^2 + y^2 - 4x + 6y - 16 = 0$",
+      "$x^2 + y^2 - 4x + 6y - 3 = 0$",
+      "$x^2 + y^2 + 4x - 6y - 3 = 0$"
+    ],
+    "answer": 2,
+    "explanation": "$(x - 2)^2 + (y + 3)^2 = 16$ expands to $x^2 + y^2 - 4x + 6y + 13 - 16 = 0$, that is $x^2 + y^2 - 4x + 6y - 3 = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Circle",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The equation of the circle having the points $(-1, 3)$ and $(5, 1)$ as the ends of a diameter is",
+    "options": [
+      "$x^2 + y^2 - 4x - 4y + 2 = 0$",
+      "$x^2 + y^2 + 4x + 4y - 2 = 0$",
+      "$x^2 + y^2 - 4x - 4y - 2 = 0$",
+      "$x^2 + y^2 - 4x - 4y - 8 = 0$"
+    ],
+    "answer": 2,
+    "explanation": "$(x + 1)(x - 5) + (y - 3)(y - 1) = 0$ gives $x^2 + y^2 - 4x - 4y - 2 = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Circle",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The length of the tangent drawn from the point $(5, 4)$ to the circle $x^2 + y^2 - 2x + 2y - 3 = 0$ is",
+    "options": [
+      "$\\sqrt{46}$",
+      "6",
+      "36",
+      "$\\sqrt{41}$"
+    ],
+    "answer": 1,
+    "explanation": "Length $= \\sqrt{S_1} = \\sqrt{25 + 16 - 10 + 8 - 3} = \\sqrt{36} = 6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Circle",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The equation of the tangent to the circle $x^2 + y^2 = 25$ at the point $(3, -4)$ is",
+    "options": [
+      "$4x + 3y = 0$",
+      "$3x - 4y + 25 = 0$",
+      "$3x + 4y - 25 = 0$",
+      "$3x - 4y - 25 = 0$"
+    ],
+    "answer": 3,
+    "explanation": "The tangent at $(x_1, y_1)$ is $xx_1 + yy_1 = 25$, so it is $3x - 4y = 25$, that is $3x - 4y - 25 = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Circle",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If the line $3x + 4y + k = 0$ touches the circle $x^2 + y^2 - 2x - 4y - 4 = 0$ and $k > 0$, then $k$ equals",
+    "options": [
+      "9",
+      "4",
+      "15",
+      "26"
+    ],
+    "answer": 1,
+    "explanation": "The centre is $(1, 2)$ and the radius is $\\sqrt{1 + 4 + 4} = 3$. Tangency needs $\\frac{|3 + 8 + k|}{5} = 3$, so $k = 4$ or $k = -26$; since $k > 0$, $k = 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Circle",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "With respect to the circle $x^2 + y^2 - 4x - 6y + 9 = 0$, the point $(3, 4)$",
+    "options": [
+      "is the centre of the circle",
+      "lies inside the circle but is not its centre",
+      "lies on the circle",
+      "lies outside the circle"
+    ],
+    "answer": 1,
+    "explanation": "Substituting the point, $S_1 = 9 + 16 - 12 - 24 + 9 = -2 < 0$, so it lies inside the circle. The centre is $(2, 3)$, not $(3, 4)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Circle",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A circle with centre $(3, -1)$ touches the line $3x - 4y + 2 = 0$. Its radius is",
+    "options": [
+      "5",
+      "$\\frac{7}{5}$",
+      "15",
+      "3"
+    ],
+    "answer": 3,
+    "explanation": "The radius equals the distance of the centre from the tangent: $\\frac{|3(3) - 4(-1) + 2|}{\\sqrt{3^2 + 4^2}} = \\frac{15}{5} = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Circle",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A circle of radius $3$ lies in the first quadrant and touches both coordinate axes. Its equation is",
+    "options": [
+      "$x^2 + y^2 - 6x - 6y = 0$",
+      "$x^2 + y^2 + 6x + 6y + 9 = 0$",
+      "$x^2 + y^2 - 6x - 6y - 9 = 0$",
+      "$x^2 + y^2 - 6x - 6y + 9 = 0$"
+    ],
+    "answer": 3,
+    "explanation": "The centre is $(3, 3)$ and the radius is $3$: $(x - 3)^2 + (y - 3)^2 = 9$, that is $x^2 + y^2 - 6x - 6y + 9 = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Circle",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The length of the chord that the circle $x^2 + y^2 - 2x - 4y - 20 = 0$ cuts off on the line $3x + 4y + 4 = 0$ is",
+    "options": [
+      "10",
+      "4",
+      "8",
+      "6"
+    ],
+    "answer": 2,
+    "explanation": "The centre is $(1, 2)$ and the radius is $5$. The distance of the centre from the line is $\\frac{|3 + 8 + 4|}{5} = 3$, so the chord is $2\\sqrt{5^2 - 3^2} = 8$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Circle",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The centre of the circle passing through the points $(0, 0)$, $(4, 0)$ and $(0, 6)$ is",
+    "options": [
+      "$(2, 3)$",
+      "$(4, 6)$",
+      "$(3, 2)$",
+      "$(\\frac{4}{3}, 2)$"
+    ],
+    "answer": 0,
+    "explanation": "The angle at $(0, 0)$ is a right angle, so the segment joining $(4, 0)$ and $(0, 6)$ is a diameter and the centre is its midpoint $(2, 3)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Circle",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The equation of the normal to the circle $x^2 + y^2 - 4x + 6y - 12 = 0$ at the point $(5, 1)$ is",
+    "options": [
+      "$3x - 4y - 11 = 0$",
+      "$4x - 3y - 17 = 0$",
+      "$3x + 4y - 19 = 0$",
+      "$4x + 3y - 23 = 0$"
+    ],
+    "answer": 1,
+    "explanation": "The centre is $(2, -3)$. The normal passes through the centre and $(5, 1)$, so its slope is $\\frac{1 + 3}{5 - 2} = \\frac{4}{3}$: $y - 1 = \\frac{4}{3}(x - 5)$, that is $4x - 3y - 17 = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Circle",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If the circle $x^2 + y^2 - 10x - 6y + k = 0$ touches the $x$-axis, then $k$ equals",
+    "options": [
+      "16",
+      "9",
+      "34",
+      "25"
+    ],
+    "answer": 3,
+    "explanation": "The centre is $(5, 3)$, and touching the $x$-axis means the radius equals $3$: $25 + 9 - k = 9$, so $k = 25$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Circle",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The circles $x^2 + y^2 = 4$ and $x^2 + y^2 - 6x - 8y + k = 0$ touch each other externally. Then $k$ equals",
+    "options": [
+      "9",
+      "21",
+      "$-24$",
+      "16"
+    ],
+    "answer": 3,
+    "explanation": "The centres $(0, 0)$ and $(3, 4)$ are $5$ apart, so the radii satisfy $2 + r = 5$ and $r = 3$. Then $9 + 16 - k = 9$, so $k = 16$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The focus of the parabola $y^2 = 20x$ is",
+    "options": [
+      "$(-5, 0)$",
+      "$(20, 0)$",
+      "$(0, 5)$",
+      "$(5, 0)$"
+    ],
+    "answer": 3,
+    "explanation": "Comparing with $y^2 = 4ax$ gives $4a = 20$, so $a = 5$ and the focus is $(a, 0) = (5, 0)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The equation of the directrix of the parabola $x^2 = -12y$ is",
+    "options": [
+      "$y = 3$",
+      "$x = 3$",
+      "$x = -3$",
+      "$y = -3$"
+    ],
+    "answer": 0,
+    "explanation": "Comparing with $x^2 = -4ay$ gives $a = 3$. The parabola opens downward, so the directrix is $y = a$, that is $y = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The vertex of the parabola $y^2 - 4y - 8x + 20 = 0$ is",
+    "options": [
+      "$(2, 2)$",
+      "$(2, -2)$",
+      "$(4, 2)$",
+      "$(-2, 2)$"
+    ],
+    "answer": 0,
+    "explanation": "$(y - 2)^2 = 8x - 16 = 8(x - 2)$, so the vertex is $(2, 2)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A parabola has its vertex at the origin and its axis along the $x$-axis, and it passes through the point $(2, -4)$. The length of its latus rectum is",
+    "options": [
+      "4",
+      "8",
+      "2",
+      "16"
+    ],
+    "answer": 1,
+    "explanation": "Let the parabola be $y^2 = 4ax$. Then $16 = 4a(2)$, so $a = 2$ and the latus rectum is $4a = 8$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The focal distance of the point on the parabola $y^2 = 16x$ whose ordinate is $12$ is",
+    "options": [
+      "13",
+      "15",
+      "9",
+      "5"
+    ],
+    "answer": 0,
+    "explanation": "$x = \\frac{144}{16} = 9$ and $a = 4$, so the focal distance is $x + a = 13$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The line $y = 2x + c$ is a tangent to the parabola $y^2 = 8x$ when $c$ equals",
+    "options": [
+      "2",
+      "4",
+      "1",
+      "$\\frac{1}{2}$"
+    ],
+    "answer": 2,
+    "explanation": "The line $y = mx + c$ touches $y^2 = 4ax$ when $c = \\frac{a}{m}$. Here $a = 2$ and $m = 2$, so $c = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The length of the major axis of the ellipse $\\frac{x^2}{16} + \\frac{y^2}{49} = 1$ is",
+    "options": [
+      "7",
+      "8",
+      "49",
+      "14"
+    ],
+    "answer": 3,
+    "explanation": "Here $b^2 = 49 > a^2 = 16$, so the major axis lies along the $y$-axis and its length is $2b = 14$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The foci of the ellipse $\\frac{x^2}{169} + \\frac{y^2}{144} = 1$ are",
+    "options": [
+      "$(\\pm 12, 0)$",
+      "$(0, \\pm 5)$",
+      "$(\\pm 13, 0)$",
+      "$(\\pm 5, 0)$"
+    ],
+    "answer": 3,
+    "explanation": "$c^2 = a^2 - b^2 = 169 - 144 = 25$, so $c = 5$. The major axis is along the $x$-axis, so the foci are $(\\pm 5, 0)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The length of the latus rectum of the ellipse $4x^2 + 9y^2 = 36$ is",
+    "options": [
+      "4",
+      "$\\frac{8}{3}$",
+      "$\\frac{4}{3}$",
+      "$\\frac{9}{2}$"
+    ],
+    "answer": 1,
+    "explanation": "The ellipse is $\\frac{x^2}{9} + \\frac{y^2}{4} = 1$, so $a = 3$, $b^2 = 4$ and the latus rectum is $\\frac{2b^2}{a} = \\frac{8}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If the latus rectum of an ellipse is equal to half of its major axis, then its eccentricity is",
+    "options": [
+      "$\\frac{1}{\\sqrt{3}}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{\\sqrt{3}}{2}$",
+      "$\\frac{1}{\\sqrt{2}}$"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{2b^2}{a} = a$ gives $b^2 = \\frac{a^2}{2}$, so $e = \\sqrt{1 - \\frac{b^2}{a^2}} = \\sqrt{\\frac{1}{2}} = \\frac{1}{\\sqrt{2}}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The equation of the ellipse with foci $(\\pm 3, 0)$ and major axis of length $10$ is",
+    "options": [
+      "$\\frac{x^2}{25} + \\frac{y^2}{16} = 1$",
+      "$\\frac{x^2}{100} + \\frac{y^2}{91} = 1$",
+      "$\\frac{x^2}{25} + \\frac{y^2}{9} = 1$",
+      "$\\frac{x^2}{16} + \\frac{y^2}{25} = 1$"
+    ],
+    "answer": 0,
+    "explanation": "$2a = 10$ gives $a = 5$, and $c = 3$, so $b^2 = a^2 - c^2 = 16$. The equation is $\\frac{x^2}{25} + \\frac{y^2}{16} = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The distance between the two directrices of the ellipse $\\frac{x^2}{36} + \\frac{y^2}{20} = 1$ is",
+    "options": [
+      "18",
+      "12",
+      "8",
+      "9"
+    ],
+    "answer": 0,
+    "explanation": "$e = \\sqrt{1 - \\frac{20}{36}} = \\frac{2}{3}$, and the directrices are $x = \\pm\\frac{a}{e} = \\pm 9$, so they are $18$ apart."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The eccentricity of the hyperbola $\\frac{x^2}{16} - \\frac{y^2}{9} = 1$ is",
+    "options": [
+      "$\\frac{5}{3}$",
+      "$\\frac{5}{4}$",
+      "$\\frac{4}{5}$",
+      "$\\frac{\\sqrt{7}}{4}$"
+    ],
+    "answer": 1,
+    "explanation": "$e = \\sqrt{1 + \\frac{b^2}{a^2}} = \\sqrt{1 + \\frac{9}{16}} = \\frac{5}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The length of the latus rectum of the hyperbola $3x^2 - y^2 = 12$ is",
+    "options": [
+      "4",
+      "24",
+      "12",
+      "6"
+    ],
+    "answer": 2,
+    "explanation": "The hyperbola is $\\frac{x^2}{4} - \\frac{y^2}{12} = 1$, so $a = 2$, $b^2 = 12$ and the latus rectum is $\\frac{2b^2}{a} = 12$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The equation of the hyperbola with foci $(\\pm 5, 0)$ and transverse axis of length $6$ is",
+    "options": [
+      "$\\frac{x^2}{16} - \\frac{y^2}{9} = 1$",
+      "$\\frac{x^2}{9} - \\frac{y^2}{16} = 1$",
+      "$\\frac{x^2}{36} - \\frac{y^2}{64} = 1$",
+      "$\\frac{x^2}{9} - \\frac{y^2}{25} = 1$"
+    ],
+    "answer": 1,
+    "explanation": "$2a = 6$ gives $a = 3$, and $c = 5$, so $b^2 = c^2 - a^2 = 16$. The equation is $\\frac{x^2}{9} - \\frac{y^2}{16} = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The eccentricity of a hyperbola whose transverse and conjugate axes are equal in length is",
+    "options": [
+      "$\\sqrt{3}$",
+      "$\\frac{1}{\\sqrt{2}}$",
+      "2",
+      "$\\sqrt{2}$"
+    ],
+    "answer": 3,
+    "explanation": "With $a = b$, $e = \\sqrt{1 + \\frac{b^2}{a^2}} = \\sqrt{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The distance between the foci of a hyperbola is $16$ and its eccentricity is $\\sqrt{2}$. If its centre is the origin and its transverse axis lies along the $x$-axis, its equation is",
+    "options": [
+      "$x^2 - y^2 = 8$",
+      "$x^2 - y^2 = 32$",
+      "$x^2 - y^2 = 64$",
+      "$x^2 - y^2 = 16$"
+    ],
+    "answer": 1,
+    "explanation": "$2ae = 16$ gives $a = \\frac{8}{\\sqrt{2}} = 4\\sqrt{2}$, so $a^2 = 32$ and $b^2 = a^2(e^2 - 1) = 32$. The equation is $x^2 - y^2 = 32$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A point moves so that its distance from the point $(4, 0)$ is always half of its distance from the line $x = 16$. The equation of its locus is",
+    "options": [
+      "$\\frac{x^2}{64} + \\frac{y^2}{48} = 1$",
+      "$\\frac{x^2}{64} + \\frac{y^2}{16} = 1$",
+      "$\\frac{x^2}{16} + \\frac{y^2}{12} = 1$",
+      "$\\frac{x^2}{48} + \\frac{y^2}{64} = 1$"
+    ],
+    "answer": 0,
+    "explanation": "$\\sqrt{(x - 4)^2 + y^2} = \\frac{1}{2}|x - 16|$; squaring gives $4(x - 4)^2 + 4y^2 = (x - 16)^2$, that is $3x^2 + 4y^2 = 192$, or $\\frac{x^2}{64} + \\frac{y^2}{48} = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The distance between the points $(1, -2, 3)$ and $(4, 2, -9)$ is",
+    "options": [
+      "11",
+      "$\\sqrt{61}$",
+      "13",
+      "19"
+    ],
+    "answer": 2,
+    "explanation": "$\\sqrt{3^2 + 4^2 + (-12)^2} = \\sqrt{169} = 13$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The direction ratios of a line are $2, -3, 6$. Its direction cosines are",
+    "options": [
+      "$\\frac{2}{5}, -\\frac{3}{5}, \\frac{6}{5}$",
+      "$\\frac{2}{11}, -\\frac{3}{11}, \\frac{6}{11}$",
+      "$\\frac{2}{7}, -\\frac{3}{7}, \\frac{6}{7}$",
+      "$\\frac{2}{49}, -\\frac{3}{49}, \\frac{6}{49}$"
+    ],
+    "answer": 2,
+    "explanation": "$\\sqrt{2^2 + (-3)^2 + 6^2} = 7$, so the direction cosines are $\\frac{2}{7}, -\\frac{3}{7}, \\frac{6}{7}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A line makes angles of $60^\\circ$ and $45^\\circ$ with the positive $x$-axis and $y$-axis respectively. The acute angle it makes with the $z$-axis is",
+    "options": [
+      "$30^\\circ$",
+      "$45^\\circ$",
+      "$60^\\circ$",
+      "$75^\\circ$"
+    ],
+    "answer": 2,
+    "explanation": "$\\cos^2\\gamma = 1 - \\cos^2 60^\\circ - \\cos^2 45^\\circ = 1 - \\frac{1}{4} - \\frac{1}{2} = \\frac{1}{4}$, so $\\cos\\gamma = \\frac{1}{2}$ and $\\gamma = 60^\\circ$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $\\theta$ is the angle between two lines whose direction ratios are $2, 3, 6$ and $1, 2, 2$, then $\\cos\\theta$ equals",
+    "options": [
+      "$\\frac{20}{21}$",
+      "$\\frac{4}{21}$",
+      "$\\frac{10}{21}$",
+      "$\\frac{20}{63}$"
+    ],
+    "answer": 0,
+    "explanation": "$\\cos\\theta = \\frac{2(1) + 3(2) + 6(2)}{\\sqrt{49}\\sqrt{9}} = \\frac{20}{21}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The $xy$-plane divides the line segment joining the points $(2, 3, -4)$ and $(5, -1, 8)$ in the ratio",
+    "options": [
+      "$2 : 1$ externally",
+      "$1 : 2$ internally",
+      "$2 : 1$ internally",
+      "$1 : 2$ externally"
+    ],
+    "answer": 1,
+    "explanation": "If the ratio is $k : 1$, the $z$-coordinate $\\frac{8k - 4}{k + 1}$ of the point of division must be $0$, so $k = \\frac{1}{2}$: the ratio is $1 : 2$ internally."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The equation of the plane that makes intercepts $2$, $3$ and $-6$ on the $x$-axis, $y$-axis and $z$-axis respectively is",
+    "options": [
+      "$3x + 2y + z - 6 = 0$",
+      "$2x + 3y - 6z - 1 = 0$",
+      "$3x + 2y - z + 6 = 0$",
+      "$3x + 2y - z - 6 = 0$"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{x}{2} + \\frac{y}{3} + \\frac{z}{-6} = 1$; multiplying by $6$ gives $3x + 2y - z = 6$, that is $3x + 2y - z - 6 = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The perpendicular distance of the point $(2, -1, 3)$ from the plane $2x - 2y + z + 3 = 0$ is",
+    "options": [
+      "4",
+      "$\\frac{4}{3}$",
+      "12",
+      "3"
+    ],
+    "answer": 0,
+    "explanation": "$d = \\frac{|2(2) - 2(-1) + 3 + 3|}{\\sqrt{4 + 4 + 1}} = \\frac{12}{3} = 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The angle between the planes $2x - y + z = 6$ and $x + y + 2z = 3$ is",
+    "options": [
+      "$30^\\circ$",
+      "$45^\\circ$",
+      "$60^\\circ$",
+      "$90^\\circ$"
+    ],
+    "answer": 2,
+    "explanation": "The normals are $(2, -1, 1)$ and $(1, 1, 2)$, so $\\cos\\theta = \\frac{2 - 1 + 2}{\\sqrt{6}\\sqrt{6}} = \\frac{1}{2}$ and $\\theta = 60^\\circ$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The equation of the plane passing through the points $(1, 1, 0)$, $(1, 2, 1)$ and $(-2, 2, -1)$ is",
+    "options": [
+      "$2x - 3y + 3z + 1 = 0$",
+      "$2x + 3y - 3z - 5 = 0$",
+      "$2x + 3y + 3z - 5 = 0$",
+      "$3x + 2y - 3z - 5 = 0$"
+    ],
+    "answer": 1,
+    "explanation": "Two vectors in the plane are $(0, 1, 1)$ and $(-3, 1, -1)$; their cross product $(-2, -3, 3)$ is normal to the plane. So $-2(x - 1) - 3(y - 1) + 3z = 0$, that is $2x + 3y - 3z - 5 = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The distance between the parallel planes $2x - y + 2z + 3 = 0$ and $4x - 2y + 4z - 6 = 0$ is",
+    "options": [
+      "3",
+      "2",
+      "$\\frac{3}{2}$",
+      "1"
+    ],
+    "answer": 1,
+    "explanation": "The second plane is $2x - y + 2z - 3 = 0$, so $d = \\frac{|3 - (-3)|}{\\sqrt{4 + 1 + 4}} = \\frac{6}{3} = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The foot of the perpendicular drawn from the origin to the plane $x + 2y - 2z = 18$ is",
+    "options": [
+      "$(-2, -4, 4)$",
+      "$(2, 4, -4)$",
+      "$(6, 12, -12)$",
+      "$(1, 2, -2)$"
+    ],
+    "answer": 1,
+    "explanation": "The foot is $(t, 2t, -2t)$ for some $t$. On the plane, $t + 4t + 4t = 18$, so $t = 2$ and the foot is $(2, 4, -4)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A line makes equal acute angles with the three coordinate axes. Each of its direction cosines is",
+    "options": [
+      "$\\frac{1}{\\sqrt{2}}$",
+      "$\\frac{1}{\\sqrt{3}}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{1}{3}$"
+    ],
+    "answer": 1,
+    "explanation": "$l^2 + m^2 + n^2 = 1$ with $l = m = n$ gives $3l^2 = 1$, so $l = \\frac{1}{\\sqrt{3}}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The planes $2x + ky - z = 5$ and $3x - 2y + 4z = 1$ are perpendicular to each other when $k$ equals",
+    "options": [
+      "1",
+      "$-1$",
+      "2",
+      "5"
+    ],
+    "answer": 0,
+    "explanation": "The normals must be perpendicular: $2(3) + k(-2) + (-1)(4) = 0$, so $2 - 2k = 0$ and $k = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The equation of the plane through the point $(2, -1, 1)$ and perpendicular to the line joining the points $(1, 2, 3)$ and $(3, 5, 4)$ is",
+    "options": [
+      "$2x + 3y + z + 2 = 0$",
+      "$2x - y + z - 6 = 0$",
+      "$2x + 3y + z - 2 = 0$",
+      "$2x + 3y + z - 11 = 0$"
+    ],
+    "answer": 2,
+    "explanation": "The line has direction ratios $2, 3, 1$, which give the normal of the plane: $2(x - 2) + 3(y + 1) + (z - 1) = 0$, that is $2x + 3y + z - 2 = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The unit vector in the direction of $\\vec{a} = 2\\hat{i} - \\hat{j} + 2\\hat{k}$ is",
+    "options": [
+      "$\\frac{1}{3}(2\\hat{i} - \\hat{j} + 2\\hat{k})$",
+      "$\\frac{1}{9}(2\\hat{i} - \\hat{j} + 2\\hat{k})$",
+      "$\\frac{1}{5}(2\\hat{i} - \\hat{j} + 2\\hat{k})$",
+      "$\\frac{1}{\\sqrt{5}}(2\\hat{i} - \\hat{j} + 2\\hat{k})$"
+    ],
+    "answer": 0,
+    "explanation": "$|\\vec{a}| = \\sqrt{4 + 1 + 4} = 3$, so the unit vector is $\\frac{\\vec{a}}{|\\vec{a}|} = \\frac{1}{3}(2\\hat{i} - \\hat{j} + 2\\hat{k})$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $\\vec{a} = 3\\hat{i} - 2\\hat{j} + \\hat{k}$ and $\\vec{b} = \\hat{i} + 4\\hat{j} - 2\\hat{k}$, then $\\vec{a} \\cdot \\vec{b}$ equals",
+    "options": [
+      "13",
+      "7",
+      "$-7$",
+      "$-3$"
+    ],
+    "answer": 2,
+    "explanation": "$\\vec{a} \\cdot \\vec{b} = 3(1) + (-2)(4) + 1(-2) = 3 - 8 - 2 = -7$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The vectors $2\\hat{i} + \\lambda\\hat{j} + \\hat{k}$ and $\\hat{i} - 2\\hat{j} + 4\\hat{k}$ are perpendicular when $\\lambda$ equals",
+    "options": [
+      "$-3$",
+      "1",
+      "6",
+      "3"
+    ],
+    "answer": 3,
+    "explanation": "The dot product must be zero: $2 - 2\\lambda + 4 = 0$, so $\\lambda = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The scalar projection of $\\vec{a} = 3\\hat{i} + \\hat{j} + 4\\hat{k}$ on $\\vec{b} = 2\\hat{i} - 2\\hat{j} + \\hat{k}$ is",
+    "options": [
+      "$\\frac{4 \\sqrt{26}}{13}$",
+      "$\\frac{8}{9}$",
+      "$\\frac{8}{3}$",
+      "8"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{\\vec{a} \\cdot \\vec{b}}{|\\vec{b}|} = \\frac{6 - 2 + 4}{\\sqrt{4 + 4 + 1}} = \\frac{8}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $\\vec{a} = \\hat{i} + 2\\hat{j} - \\hat{k}$ and $\\vec{b} = 2\\hat{i} - \\hat{j} + 3\\hat{k}$, then $\\vec{a} \\times \\vec{b}$ equals",
+    "options": [
+      "$5\\hat{i} - 5\\hat{j} + 5\\hat{k}$",
+      "$5\\hat{i} + 5\\hat{j} - 5\\hat{k}$",
+      "$5\\hat{i} - 5\\hat{j} - 5\\hat{k}$",
+      "$-5\\hat{i} + 5\\hat{j} + 5\\hat{k}$"
+    ],
+    "answer": 2,
+    "explanation": "$\\vec{a} \\times \\vec{b} = (2 \\cdot 3 - (-1)(-1))\\hat{i} - (1 \\cdot 3 - (-1)(2))\\hat{j} + (1(-1) - 2 \\cdot 2)\\hat{k} = 5\\hat{i} - 5\\hat{j} - 5\\hat{k}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The area of the triangle with vertices $A(1, 0, 0)$, $B(0, 2, 0)$ and $C(0, 0, 3)$ is (in square units)",
+    "options": [
+      "$\\frac{7}{2}$",
+      "$\\frac{49}{2}$",
+      "7",
+      "3"
+    ],
+    "answer": 0,
+    "explanation": "$\\vec{AB} = (-1, 2, 0)$ and $\\vec{AC} = (-1, 0, 3)$, so $\\vec{AB} \\times \\vec{AC} = (6, 3, 2)$, whose magnitude is $7$. The area is half of this, $\\frac{7}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The volume of the parallelepiped whose coterminous edges are $\\vec{a} = 2\\hat{i} + \\hat{j}$, $\\vec{b} = 3\\hat{j} + \\hat{k}$ and $\\vec{c} = \\hat{i} + 2\\hat{k}$ is (in cubic units)",
+    "options": [
+      "6",
+      "12",
+      "11",
+      "13"
+    ],
+    "answer": 3,
+    "explanation": "Volume $= |\\vec{a} \\cdot (\\vec{b} \\times \\vec{c})|$. Here $\\vec{b} \\times \\vec{c} = 6\\hat{i} + \\hat{j} - 3\\hat{k}$, so the volume is $2(6) + 1(1) + 0(-3) = 13$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The vectors $\\hat{i} + 2\\hat{j} + 3\\hat{k}$, $2\\hat{i} - \\hat{j} + \\hat{k}$ and $3\\hat{i} + \\hat{j} + \\lambda\\hat{k}$ are coplanar when $\\lambda$ equals",
+    "options": [
+      "2",
+      "4",
+      "$-4$",
+      "5"
+    ],
+    "answer": 1,
+    "explanation": "Coplanar vectors have scalar triple product zero: $1(-\\lambda - 1) - 2(2\\lambda - 3) + 3(2 + 3) = 20 - 5\\lambda = 0$, so $\\lambda = 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The vectors $2\\hat{i} - 3\\hat{j} + 4\\hat{k}$ and $\\lambda\\hat{i} + 6\\hat{j} - 8\\hat{k}$ are collinear when $\\lambda$ equals",
+    "options": [
+      "$-1$",
+      "4",
+      "25",
+      "$-4$"
+    ],
+    "answer": 3,
+    "explanation": "Collinear vectors have proportional components: $\\frac{\\lambda}{2} = \\frac{6}{-3} = \\frac{-8}{4} = -2$, so $\\lambda = -4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $|\\vec{a}| = 5$, $|\\vec{b}| = 8$ and $|\\vec{a} - \\vec{b}| = 7$, then the angle between $\\vec{a}$ and $\\vec{b}$ is",
+    "options": [
+      "$120^\\circ$",
+      "$45^\\circ$",
+      "$60^\\circ$",
+      "$30^\\circ$"
+    ],
+    "answer": 2,
+    "explanation": "$|\\vec{a} - \\vec{b}|^2 = |\\vec{a}|^2 + |\\vec{b}|^2 - 2\\vec{a} \\cdot \\vec{b}$ gives $49 = 89 - 2\\vec{a} \\cdot \\vec{b}$, so $\\vec{a} \\cdot \\vec{b} = 20$. Then $\\cos\\theta = \\frac{20}{5 \\cdot 8} = \\frac{1}{2}$ and $\\theta = 60^\\circ$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $|\\vec{a}| = 2$, $|\\vec{b}| = 5$ and $\\vec{a} \\cdot \\vec{b} = 6$, then $|\\vec{a} \\times \\vec{b}|$ equals",
+    "options": [
+      "8",
+      "4",
+      "10",
+      "$2 \\sqrt{34}$"
+    ],
+    "answer": 0,
+    "explanation": "$|\\vec{a} \\times \\vec{b}|^2 = |\\vec{a}|^2|\\vec{b}|^2 - (\\vec{a} \\cdot \\vec{b})^2 = 100 - 36 = 64$, so $|\\vec{a} \\times \\vec{b}| = 8$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A unit vector perpendicular to both $\\vec{a} = \\hat{i} - \\hat{j}$ and $\\vec{b} = \\hat{i} + \\hat{k}$ is",
+    "options": [
+      "$\\frac{1}{\\sqrt{3}}(\\hat{i} - \\hat{j} + \\hat{k})$",
+      "$\\frac{1}{\\sqrt{3}}(\\hat{i} + \\hat{j} + \\hat{k})$",
+      "$\\frac{1}{\\sqrt{2}}(\\hat{i} + \\hat{j})$",
+      "$\\frac{1}{\\sqrt{3}}(\\hat{i} + \\hat{j} - \\hat{k})$"
+    ],
+    "answer": 3,
+    "explanation": "$\\vec{a} \\times \\vec{b} = -\\hat{i} - \\hat{j} + \\hat{k}$, of magnitude $\\sqrt{3}$. So $\\frac{1}{\\sqrt{3}}(\\hat{i} + \\hat{j} - \\hat{k})$, a unit vector along this line, is perpendicular to both."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $\\vec{a} = \\hat{i} - 2\\hat{j} + 3\\hat{k}$ and $\\vec{b} = 2\\hat{i} + \\hat{j} - \\hat{k}$, then $2\\vec{a} - 3\\vec{b}$ equals",
+    "options": [
+      "$-\\hat{i} - 3\\hat{j} + 4\\hat{k}$",
+      "$8\\hat{i} - \\hat{j} + 3\\hat{k}$",
+      "$-4\\hat{i} - \\hat{j} + 9\\hat{k}$",
+      "$-4\\hat{i} - 7\\hat{j} + 9\\hat{k}$"
+    ],
+    "answer": 3,
+    "explanation": "$2\\vec{a} - 3\\vec{b} = (2 - 6)\\hat{i} + (-4 - 3)\\hat{j} + (6 + 3)\\hat{k} = -4\\hat{i} - 7\\hat{j} + 9\\hat{k}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $\\vec{a} + \\vec{b} + \\vec{c} = \\vec{0}$ with $|\\vec{a}| = 3$, $|\\vec{b}| = 4$ and $|\\vec{c}| = 5$, then $\\vec{a} \\cdot \\vec{b} + \\vec{b} \\cdot \\vec{c} + \\vec{c} \\cdot \\vec{a}$ equals",
+    "options": [
+      "$-50$",
+      "$-25$",
+      "0",
+      "25"
+    ],
+    "answer": 1,
+    "explanation": "$|\\vec{a} + \\vec{b} + \\vec{c}|^2 = 0$ gives $9 + 16 + 25 + 2(\\vec{a} \\cdot \\vec{b} + \\vec{b} \\cdot \\vec{c} + \\vec{c} \\cdot \\vec{a}) = 0$, so the sum is $-25$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The diagonals of a parallelogram are given by the vectors $\\vec{d_1} = 3\\hat{i} + \\hat{j} - 2\\hat{k}$ and $\\vec{d_2} = \\hat{i} - 3\\hat{j} + 4\\hat{k}$. Its area is (in square units)",
+    "options": [
+      "$\\frac{5 \\sqrt{3}}{2}$",
+      "$20 \\sqrt{3}$",
+      "$5 \\sqrt{3}$",
+      "$10 \\sqrt{3}$"
+    ],
+    "answer": 2,
+    "explanation": "Area $= \\frac{1}{2}|\\vec{d_1} \\times \\vec{d_2}|$. Here $\\vec{d_1} \\times \\vec{d_2} = -2\\hat{i} - 14\\hat{j} - 10\\hat{k}$, of magnitude $\\sqrt{300} = 10\\sqrt{3}$, so the area is $5\\sqrt{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The position vectors of the points $A$ and $B$ are $\\hat{i} + 2\\hat{j} - \\hat{k}$ and $4\\hat{i} - \\hat{j} + 5\\hat{k}$. The position vector of the point that divides $AB$ internally in the ratio $2 : 1$ is",
+    "options": [
+      "$2\\hat{i} + \\hat{j} + \\hat{k}$",
+      "$3\\hat{i} + 3\\hat{k}$",
+      "$5\\hat{i} + \\hat{j} + 4\\hat{k}$",
+      "$7\\hat{i} - 4\\hat{j} + 11\\hat{k}$"
+    ],
+    "answer": 1,
+    "explanation": "$\\frac{2\\vec{b} + \\vec{a}}{3} = \\frac{(8 + 1)\\hat{i} + (-2 + 2)\\hat{j} + (10 - 1)\\hat{k}}{3} = 3\\hat{i} + 3\\hat{k}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $\\vec{a}$, $\\vec{b}$ and $\\vec{c}$ are mutually perpendicular unit vectors, then $|\\vec{a} + \\vec{b} + \\vec{c}|$ equals",
+    "options": [
+      "$\\sqrt{2}$",
+      "1",
+      "$\\sqrt{3}$",
+      "3"
+    ],
+    "answer": 2,
+    "explanation": "$|\\vec{a} + \\vec{b} + \\vec{c}|^2 = 1 + 1 + 1 + 2(0 + 0 + 0) = 3$, so the magnitude is $\\sqrt{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For any vector $\\vec{a}$, the value of $|\\vec{a} \\times \\hat{i}|^2 + |\\vec{a} \\times \\hat{j}|^2 + |\\vec{a} \\times \\hat{k}|^2$ is",
+    "options": [
+      "$4|\\vec{a}|^2$",
+      "$|\\vec{a}|^2$",
+      "$2|\\vec{a}|^2$",
+      "$3|\\vec{a}|^2$"
+    ],
+    "answer": 2,
+    "explanation": "With $\\vec{a} = a_1\\hat{i} + a_2\\hat{j} + a_3\\hat{k}$, $|\\vec{a} \\times \\hat{i}|^2 = a_2^2 + a_3^2$, and similarly for the other two. The sum is $2(a_1^2 + a_2^2 + a_3^2) = 2|\\vec{a}|^2$."
+  }
+]

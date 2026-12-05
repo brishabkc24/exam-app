@@ -1,0 +1,585 @@
+/**
+ * Mock tests: the page that explains a test, the sitting itself, and the result.
+ *
+ * During a sitting the answer sheet is saved to the server a moment after every
+ * change and again when the app is put away, so a closed tab or a dead battery
+ * loses nothing. The clock is the server's: when it runs out the paper is
+ * marked as it stands.
+ */
+
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { Link, Navigate, useNavigate, useParams, useSearchParams } from "react-router-dom";
+
+import { ClockIcon, CrossIcon, FlagIcon, SheetIcon } from "../components/Icons";
+import { Explanation, QuestionBlock, SaveButton } from "../components/QuestionBlock";
+import { Bar, Empty, ErrorNote, Load, Skeleton } from "../components/States";
+import { ApiError, api, get, messageOf, saveSheetOnLeave } from "../lib/api";
+import { clock, dayMonth, marks, negativeRule, plural } from "../lib/format";
+import { useCatalog, useLoad, useTitle } from "../lib/hooks";
+import { optionOrder } from "../lib/shuffle";
+import type { Attempt, AttemptRow, FinishedAttempt, Leaderboard, RunningAttempt, TestInfo } from "../lib/types";
+
+const IN_ORDER = [0, 1, 2, 3];
+
+// ---------------------------------------------------------------- before the test
+
+export function TestIntro() {
+  const { slug = "" } = useParams();
+  const catalog = useCatalog();
+  return (
+    <Load from={catalog} rows={5}>
+      {({ tracks }) => {
+        const track = tracks.find((item) => item.tests.some((test) => test.slug === slug));
+        const test = track?.tests.find((item) => item.slug === slug);
+        return test && track ? (
+          <Intro test={test} trackSlug={track.slug} trackName={track.name} />
+        ) : (
+          <Empty title="There is no such test." action={<Link className="btn" to="/exams">See the exams</Link>} />
+        );
+      }}
+    </Load>
+  );
+}
+
+function Intro({ test, trackSlug, trackName }: { test: TestInfo; trackSlug: string; trackName: string }) {
+  const navigate = useNavigate();
+  const [starting, setStarting] = useState(false);
+  const [error, setError] = useState<string>();
+  const board = useLoad(() => get<Leaderboard>(`/api/tests/${test.slug}/leaderboard`), [test.slug]);
+  const attempts = useLoad(() => get<{ attempts: AttemptRow[] }>("/api/attempts"), []);
+  const running = attempts.data?.attempts.find((row) => row.state === "running" && row.slug === test.slug);
+  useTitle(test.name);
+
+  const start = async () => {
+    setStarting(true);
+    setError(undefined);
+    try {
+      const attempt = await api<RunningAttempt>("POST", `/api/tests/${test.slug}/start`);
+      navigate(`/attempt/${attempt.id}`);
+    } catch (problem) {
+      setError(messageOf(problem));
+      setStarting(false);
+    }
+  };
+
+  return (
+    <>
+      <header className="head">
+        <h1>{test.name}</h1>
+        <p className="lead">{test.description}</p>
+      </header>
+      <dl className="stats">
+        <div>
+          <dt>Questions</dt>
+          <dd>{test.questions}</dd>
+        </div>
+        <div>
+          <dt>Marks</dt>
+          <dd>{marks(test.marks)}</dd>
+        </div>
+        <div>
+          <dt>Minutes</dt>
+          <dd>{test.minutes}</dd>
+        </div>
+      </dl>
+      <div className="stack opens">
+        <p>
+          {negativeRule(test.negative)} A question left blank costs nothing. Your answers are saved as you go, and when
+          the time is up the paper is marked as it stands.
+        </p>
+        <div className="head__actions">
+          <button type="button" className="btn" onClick={() => void start()} disabled={starting} aria-busy={starting}>
+            {running ? `Carry on, ${clock(running.seconds_left)} left` : "Start the test"}
+          </button>
+          <Link className="linkbtn" to={`/exam/${trackSlug}`}>
+            Back to {trackName}
+          </Link>
+        </div>
+        {error && <p className="help help--error" role="alert">{error}</p>}
+      </div>
+
+      <section className="opens">
+        <h2>What is on the paper</h2>
+        <div className="table-wrap">
+          <table className="table">
+            <thead>
+              <tr>
+                <th>Section</th>
+                <th className="num">Questions</th>
+                <th className="num">Marks</th>
+              </tr>
+            </thead>
+            <tbody>
+              {test.sections.map((section) => (
+                <tr key={section.label}>
+                  <td>{section.label}</td>
+                  <td className="num">{section.questions}</td>
+                  <td className="num">{marks(section.marks)}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section className="opens">
+        <h2>Best scores</h2>
+        <Load from={board} rows={3}>
+          {(data) =>
+            data.top.length ? (
+              <>
+                <div className="table-wrap">
+                  <table className="table">
+                    <thead>
+                      <tr>
+                        <th>Rank</th>
+                        <th>Name</th>
+                        <th className="num">Score</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      {data.top.map((row) => (
+                        <tr key={row.rank} className={row.you ? "is-you" : undefined}>
+                          <td className="num">{row.rank}</td>
+                          <td className="table__main">{row.you ? `${row.name} (you)` : row.name}</td>
+                          <td className="num">{marks(row.score)}</td>
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+                {data.you && !data.top.some((row) => row.you) && (
+                  <p className="ui muted">
+                    Your best is {marks(data.you.score)}, rank {data.you.rank} of {data.people}.
+                  </p>
+                )}
+              </>
+            ) : (
+              <Empty title="Nobody has sat this test yet.">Finish it and your score opens the board.</Empty>
+            )
+          }
+        </Load>
+      </section>
+    </>
+  );
+}
+
+// ---------------------------------------------------------------- the sitting
+
+export function AttemptPage() {
+  const { id = "" } = useParams();
+  const loaded = useLoad(() => get<Attempt>(`/api/attempts/${id}`), [id]);
+  const navigate = useNavigate();
+  const done = useCallback(() => navigate(`/result/${id}`, { replace: true }), [id, navigate]);
+
+  if (loaded.data?.state === "finished") return <Navigate to={`/result/${id}`} replace />;
+  if (loaded.data?.state === "running") return <Sitting key={loaded.data.id} attempt={loaded.data} onDone={done} />;
+  return (
+    <main className="container container--read sitting__body">
+      {loaded.error ? <ErrorNote message={loaded.error} onRetry={loaded.reload} /> : <Skeleton rows={5} />}
+    </main>
+  );
+}
+
+function Sitting({ attempt, onDone }: { attempt: RunningAttempt; onDone: () => void }) {
+  const questions = attempt.questions;
+  const [answers, setAnswers] = useState<Record<string, number>>(attempt.answers);
+  const [marked, setMarked] = useState<number[]>(attempt.marked);
+  const [index, setIndex] = useState(0);
+  const [left, setLeft] = useState(attempt.seconds_left);
+  const [handing, setHanding] = useState(false);
+  const [error, setError] = useState<string>();
+  useTitle(attempt.test.name);
+
+  // The phone's clock may be wrong, so the end is counted from the seconds the server said were left.
+  const endsAt = useRef(Date.now() + attempt.seconds_left * 1000);
+  const sheet = useRef({ answers, marked });
+  sheet.current = { answers, marked };
+  const unsaved = useRef(false);
+  const handed = useRef(false);
+  const sheetDialog = useRef<HTMLDialogElement>(null);
+  const handInDialog = useRef<HTMLDialogElement>(null);
+
+  const orders = useMemo(
+    () => new Map(questions.map((q) => [q.id, optionOrder(attempt.id * 7919 + q.id)])),
+    [attempt.id, questions],
+  );
+
+  const handIn = useCallback(async () => {
+    handed.current = true;
+    setHanding(true);
+    setError(undefined);
+    handInDialog.current?.close();
+    try {
+      await api("POST", `/api/attempts/${attempt.id}/submit`, sheet.current);
+      onDone();
+    } catch (problem) {
+      setError(`${messageOf(problem)} Your saved answers are safe.`);
+      setHanding(false);
+    }
+  }, [attempt.id, onDone]);
+
+  useEffect(() => {
+    const tick = () => setLeft(Math.max(0, Math.ceil((endsAt.current - Date.now()) / 1000)));
+    const timer = window.setInterval(tick, 500);
+    return () => window.clearInterval(timer);
+  }, []);
+
+  useEffect(() => {
+    if (left === 0 && !handed.current) void handIn();
+  }, [left, handIn]);
+
+  // Save a moment after each change.
+  useEffect(() => {
+    if (!unsaved.current) return;
+    const timer = window.setTimeout(() => {
+      unsaved.current = false;
+      api("PUT", `/api/attempts/${attempt.id}/answers`, sheet.current).catch((problem) => {
+        if (problem instanceof ApiError && problem.status === 409) onDone(); // the server has closed the paper
+        else unsaved.current = true;
+      });
+    }, 900);
+    return () => window.clearTimeout(timer);
+  }, [answers, marked, attempt.id, onDone]);
+
+  // Save at once when the app is put away.
+  useEffect(() => {
+    const onHide = () => {
+      if (document.visibilityState === "hidden" && unsaved.current && !handed.current) {
+        saveSheetOnLeave(attempt.id, sheet.current);
+      }
+    };
+    document.addEventListener("visibilitychange", onHide);
+    return () => document.removeEventListener("visibilitychange", onHide);
+  }, [attempt.id]);
+
+  const question = questions[index];
+  const chosen = answers[String(question.id)];
+  const isMarked = marked.includes(question.id);
+  const answered = questions.filter((q) => answers[String(q.id)] !== undefined).length;
+
+  const choose = (option: number) => {
+    unsaved.current = true;
+    setAnswers((before) => {
+      const after = { ...before };
+      if (after[String(question.id)] === option) delete after[String(question.id)];
+      else after[String(question.id)] = option;
+      return after;
+    });
+  };
+  const clear = () => {
+    unsaved.current = true;
+    setAnswers((before) => {
+      const after = { ...before };
+      delete after[String(question.id)];
+      return after;
+    });
+  };
+  const toggleMark = () => {
+    unsaved.current = true;
+    setMarked((before) => (before.includes(question.id) ? before.filter((qid) => qid !== question.id) : [...before, question.id]));
+  };
+  const go = (to: number) => {
+    setIndex(Math.min(questions.length - 1, Math.max(0, to)));
+    sheetDialog.current?.close();
+    window.scrollTo(0, 0);
+  };
+
+  const parts = useMemo(() => {
+    const grouped = new Map<string, number[]>();
+    questions.forEach((q, place) => grouped.set(q.section, [...(grouped.get(q.section) ?? []), place]));
+    return [...grouped.entries()];
+  }, [questions]);
+
+  return (
+    <div className="sitting">
+      <header className="focusbar">
+        <div className="container container--read focusbar__row">
+          <Link className="iconbtn" to={`/test/${attempt.test.slug}`} aria-label="Leave the test. The clock keeps running.">
+            <CrossIcon />
+          </Link>
+          <h1 className="focusbar__title">{attempt.test.name}</h1>
+          <div className="focusbar__side">
+            <span className={left <= 60 ? "timer timer--late" : "timer"} role="timer" aria-label={`${clock(left)} left`}>
+              <ClockIcon />
+              {clock(left)}
+            </span>
+            <button type="button" className="iconbtn" aria-label="Open the answer sheet" onClick={() => sheetDialog.current?.showModal()}>
+              <SheetIcon />
+            </button>
+          </div>
+        </div>
+        <Bar part={answered} whole={questions.length} />
+      </header>
+      <p className="visually-hidden" role="status">
+        {left <= 60 && left > 0 ? "One minute left." : ""}
+      </p>
+
+      <main className="container container--read sitting__body">
+        {error && <ErrorNote message={error} onRetry={() => void handIn()} />}
+        <QuestionBlock
+          key={question.id}
+          question={question}
+          order={orders.get(question.id) ?? IN_ORDER}
+          chosen={chosen}
+          onChoose={handing ? undefined : choose}
+          number={index + 1}
+          label={`${question.section}, ${plural(question.marks, "mark")}`}
+          tools={
+            <button
+              type="button"
+              className="iconbtn"
+              aria-pressed={isMarked}
+              aria-label={isMarked ? "Remove the review mark" : "Mark to review later"}
+              onClick={toggleMark}
+            >
+              <FlagIcon filled={isMarked} />
+            </button>
+          }
+        >
+          <div className="question__tools">
+            <button type="button" className="linkbtn" onClick={clear} disabled={chosen === undefined || handing}>
+              Clear my answer
+            </button>
+          </div>
+        </QuestionBlock>
+      </main>
+
+      <footer className="actionbar">
+        <div className="container container--read actionbar__row">
+          <button type="button" className="btn btn--quiet" onClick={() => go(index - 1)} disabled={index === 0}>
+            Previous
+          </button>
+          <small>
+            {index + 1} of {questions.length}
+          </small>
+          {index < questions.length - 1 ? (
+            <button type="button" className="btn" onClick={() => go(index + 1)}>
+              Next
+            </button>
+          ) : (
+            <button type="button" className="btn" onClick={() => handInDialog.current?.showModal()} disabled={handing} aria-busy={handing}>
+              Hand in
+            </button>
+          )}
+        </div>
+      </footer>
+
+      <dialog className="dialog" ref={sheetDialog} aria-labelledby="sheet-title">
+        <div className="dialog__head">
+          <h2 id="sheet-title">Answer sheet</h2>
+          <button type="button" className="iconbtn" aria-label="Close the answer sheet" onClick={() => sheetDialog.current?.close()}>
+            <CrossIcon />
+          </button>
+        </div>
+        <p className="ui muted">
+          {answered} of {questions.length} answered, {clock(left)} left
+        </p>
+        {parts.map(([label, places]) => (
+          <section className="sheet__part" key={label}>
+            <h3>{label}</h3>
+            <ol className="sheet__grid">
+              {places.map((place) => {
+                const q = questions[place];
+                const filled = answers[String(q.id)] !== undefined;
+                const flagged = marked.includes(q.id);
+                return (
+                  <li key={q.id}>
+                    <button
+                      type="button"
+                      className={`sheet__cell${filled ? " is-answered" : ""}${flagged ? " is-marked" : ""}`}
+                      aria-current={place === index ? "true" : undefined}
+                      aria-label={`Question ${place + 1}, ${filled ? "answered" : "blank"}${flagged ? ", marked to review" : ""}`}
+                      onClick={() => go(place)}
+                    >
+                      {place + 1}
+                    </button>
+                  </li>
+                );
+              })}
+            </ol>
+          </section>
+        ))}
+        <ul className="sheet__key" aria-label="What the squares mean">
+          <li>
+            <span className="sheet__cell is-answered" /> Answered
+          </li>
+          <li>
+            <span className="sheet__cell" /> Blank
+          </li>
+          <li>
+            <span className="sheet__cell is-marked" /> Marked to review
+          </li>
+        </ul>
+        <div className="dialog__actions">
+          <button
+            type="button"
+            className="btn"
+            onClick={() => {
+              sheetDialog.current?.close();
+              handInDialog.current?.showModal();
+            }}
+          >
+            Hand in the paper
+          </button>
+        </div>
+      </dialog>
+
+      <dialog className="dialog" ref={handInDialog} aria-labelledby="handin-title">
+        <h2 id="handin-title">Hand in the paper?</h2>
+        <p>
+          You have answered {answered} of {questions.length} with {clock(left)} left. Answers cannot be changed after
+          this.
+        </p>
+        <div className="dialog__actions">
+          <button type="button" className="btn" onClick={() => void handIn()}>
+            Hand it in
+          </button>
+          <button type="button" className="btn btn--quiet" onClick={() => handInDialog.current?.close()}>
+            Keep working
+          </button>
+        </div>
+      </dialog>
+    </div>
+  );
+}
+
+// ---------------------------------------------------------------- the result
+
+const SHOWS = [
+  { key: "all", label: "All" },
+  { key: "wrong", label: "Wrong" },
+  { key: "blank", label: "Left blank" },
+];
+
+export function ResultPage() {
+  const { id = "" } = useParams();
+  const loaded = useLoad(() => get<Attempt>(`/api/attempts/${id}`), [id]);
+  if (loaded.data?.state === "running") return <Navigate to={`/attempt/${id}`} replace />;
+  return (
+    <Load from={loaded} rows={6}>
+      {(attempt) => (attempt.state === "finished" ? <Result result={attempt} /> : null)}
+    </Load>
+  );
+}
+
+function Result({ result }: { result: FinishedAttempt }) {
+  const [search] = useSearchParams();
+  const show = search.get("show") ?? "all";
+  useTitle(`${result.test.name} result`);
+
+  const numbered = result.review.map((question, place) => ({ question, number: place + 1 }));
+  const listed = numbered.filter(({ question }) =>
+    show === "wrong"
+      ? question.chosen !== null && question.chosen !== question.answer
+      : show === "blank"
+        ? question.chosen === null
+        : true,
+  );
+
+  return (
+    <>
+      <header className="head">
+        <h1>{result.test.name}</h1>
+        <p className="score">
+          <span className="score__figure">{marks(result.score)}</span>
+          <span className="score__of">out of {marks(result.max)}</span>
+        </p>
+      </header>
+      <dl className="stats stats--four">
+        <div>
+          <dt>Right</dt>
+          <dd>{result.correct}</dd>
+        </div>
+        <div>
+          <dt>Wrong</dt>
+          <dd>{result.wrong}</dd>
+        </div>
+        <div>
+          <dt>Left blank</dt>
+          <dd>{result.skipped}</dd>
+        </div>
+        <div>
+          <dt>Time used</dt>
+          <dd>{clock(result.seconds_used)}</dd>
+        </div>
+      </dl>
+      <div className="stack opens">
+        <p>
+          Rank {result.rank} of {plural(result.sittings, "sitting")} on {dayMonth(result.submitted_at)}.{" "}
+          {negativeRule(result.test.negative)}
+        </p>
+        <div className="head__actions">
+          <Link className="btn" to={`/test/${result.test.slug}`}>
+            Sit it again
+          </Link>
+          <Link className="linkbtn" to="/progress">
+            See my progress
+          </Link>
+        </div>
+      </div>
+
+      <section className="opens">
+        <h2>By section</h2>
+        <div className="table-wrap">
+          <table className="table">
+            <thead>
+              <tr>
+                <th>Section</th>
+                <th className="num">Right</th>
+                <th className="num">Wrong</th>
+                <th className="num">Blank</th>
+                <th className="num">Score</th>
+              </tr>
+            </thead>
+            <tbody>
+              {result.sections.map((section) => (
+                <tr key={section.label}>
+                  <td className="table__main">{section.label}</td>
+                  <td className="num">{section.correct}</td>
+                  <td className="num">{section.wrong}</td>
+                  <td className="num">{section.skipped}</td>
+                  <td className="num">
+                    {marks(section.score)} of {marks(section.max)}
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section className="opens">
+        <h2>Every question</h2>
+        <nav className="tabs" aria-label="Which questions to show">
+          {SHOWS.map((item) => (
+            <Link key={item.key} to={item.key === "all" ? "?" : `?show=${item.key}`} replace aria-current={show === item.key ? "page" : undefined}>
+              {item.label}
+            </Link>
+          ))}
+        </nav>
+        {listed.length ? (
+          <ol className="review">
+            {listed.map(({ question, number }) => (
+              <li key={question.id}>
+                <QuestionBlock
+                  question={question}
+                  order={IN_ORDER}
+                  chosen={question.chosen}
+                  answer={question.answer}
+                  number={number}
+                  label={`${question.section}, ${plural(question.marks, "mark")}${question.chosen === null ? ", left blank" : ""}`}
+                  tools={<SaveButton questionId={question.id} saved={question.saved} />}
+                >
+                  <Explanation text={question.explanation} lang={question.lang} />
+                </QuestionBlock>
+              </li>
+            ))}
+          </ol>
+        ) : (
+          <Empty title={show === "wrong" ? "No wrong answers." : "Nothing left blank."} />
+        )}
+      </section>
+    </>
+  );
+}

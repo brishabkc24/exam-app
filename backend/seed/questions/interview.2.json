@@ -1,0 +1,1380 @@
+[
+  {
+    "subject": "hr",
+    "topic": "Handling Criticism",
+    "kind": "qa",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "How do you react when a senior criticises your work?",
+    "options": [],
+    "answer": null,
+    "explanation": "The interviewer wants to see that you can hear feedback without becoming defensive and that you act on it. A good structure is: listen fully, ask a question to understand the exact problem, fix it, and check back later. Example: In my final-year project my supervisor said my report was hard to follow. I asked which sections confused him, rewrote them with clearer headings and a short summary at the start, and showed him the new draft a week later. Say honestly that criticism can sting at first, but that you have learned to treat it as information about how to improve."
+  },
+  {
+    "subject": "hr",
+    "topic": "Changing Field",
+    "kind": "qa",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Your degree is in a different field. Why are you applying for this role?",
+    "options": [],
+    "answer": null,
+    "explanation": "The interviewer wants to know that the change is a considered decision, not a random application, and that you have already taken steps towards the new field. Structure it as: what drew you to the new area, what you have done about it (courses, self-study, a project), and which skills from your degree still carry over. Example: I studied civil engineering, but my favourite part of it was writing small scripts to automate calculations. Over the last year I completed an online programming course and built two small web projects, which I can show you. My engineering degree also taught me to work carefully with numbers and deadlines, which applies here too. Avoid speaking badly about your old field."
+  },
+  {
+    "subject": "hr",
+    "topic": "Commitment",
+    "kind": "qa",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Many graduates plan to go abroad. How long do you plan to stay with us?",
+    "options": [],
+    "answer": null,
+    "explanation": "The interviewer is worried about training someone who leaves in a few months, so answer honestly and show that you are thinking about growth here. Do not promise something you do not intend to keep. Example: My plan right now is to build my career here, because I want solid work experience and this role offers the kind of learning I am looking for. I would like to stay long enough to become fully productive and take on more responsibility, and I see that as at least a few years. If you are genuinely unsure, focus on what you will contribute while you are there rather than giving a false guarantee."
+  },
+  {
+    "subject": "hr",
+    "topic": "Prioritising Work",
+    "kind": "qa",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If you are given several tasks at once, how do you decide what to do first?",
+    "options": [],
+    "answer": null,
+    "explanation": "The interviewer wants evidence of a simple, sensible method rather than a promise to work very hard. A practical answer: list the tasks, check each one's deadline and how much it matters to others, do the urgent and important ones first, and tell your manager early if two deadlines clash. Example: During exams I also had a group project due. I wrote everything down with dates, agreed with my group to finish my part two days early, and kept the evenings for revision. Mention that you would ask your manager which task matters most if the priorities are not clear, because guessing can waste a whole day."
+  },
+  {
+    "subject": "hr",
+    "topic": "Taking Initiative",
+    "kind": "qa",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Tell me about a time you did something without being asked.",
+    "options": [],
+    "answer": null,
+    "explanation": "The interviewer wants to see that you notice problems and act on them sensibly. Use a short situation, action and result structure. Example: In our college club, members kept missing events because notices were scattered across several chat groups. I suggested a single shared calendar, set it up and showed the committee how to add events. Attendance at the next few events went up, and the club still uses it. Choose an example where the result can be seen, and show that you checked with the right people before changing something that affected others."
+  },
+  {
+    "subject": "hr",
+    "topic": "Learning New Skills",
+    "kind": "qa",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "How do you keep your skills up to date?",
+    "options": [],
+    "answer": null,
+    "explanation": "The interviewer wants to know that you will keep learning after college without being pushed. Give specific habits, not a vague statement. Example: I set aside a few hours each week for learning. Right now I am working through an online course on databases, and I practise by building a small project with what I learn, because reading alone does not stick for me. I also read the documentation of the tools I use and follow a few experienced developers to see how they solve problems. Be ready to name the last thing you learned and what you built with it, since that is often the follow-up question."
+  },
+  {
+    "subject": "hr",
+    "topic": "Unfamiliar Tasks",
+    "kind": "qa",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What would you do if you were given a task you did not know how to do?",
+    "options": [],
+    "answer": null,
+    "explanation": "The interviewer is checking that you will neither freeze nor pretend to understand. A good answer shows a sequence: make sure you understand the goal, try to find out on your own for a reasonable time, then ask a colleague with a clear, specific question. Example: In my internship I was asked to prepare a report from a database I had never used. I read the table descriptions, wrote a few test queries, and after an hour I asked a colleague to check whether I was joining the right tables. That saved me from a wrong result and I finished the report on time. Mention that you would also note what you learned so you do not need to ask twice."
+  },
+  {
+    "subject": "hr",
+    "topic": "Other Offers",
+    "kind": "qa",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Are you interviewing with other companies?",
+    "options": [],
+    "answer": null,
+    "explanation": "The interviewer wants to know your situation and how interested you really are, so be honest without giving every detail. It is normal for a fresh graduate to apply to several places, and saying so is not a weakness. Example: Yes, I have applied to a few companies, which I think is normal at this stage. This role is one of my top choices because the work matches what I studied and I like how your team develops new staff. If I receive an offer from another company before I hear from you, I will let you know. Do not invent offers to put pressure on the interviewer, as this can easily backfire."
+  },
+  {
+    "subject": "cs-fundamentals",
+    "topic": "Data Structures",
+    "kind": "qa",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "How does a hash map store data, and how does it handle collisions?",
+    "options": [],
+    "answer": null,
+    "explanation": "A hash map passes each key through a hash function to get an index into an array of buckets, so a lookup goes straight to one bucket instead of searching everything. A collision happens when two keys map to the same bucket. Chaining handles it by keeping a small list (or tree) of entries in each bucket, while open addressing probes for another free slot in the array. With a good hash function and resizing when the table gets full, insert and lookup take O(1) time on average."
+  },
+  {
+    "subject": "cs-fundamentals",
+    "topic": "Data Structures",
+    "kind": "qa",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is a binary search tree, and what is the cost of searching in it?",
+    "options": [],
+    "answer": null,
+    "explanation": "A binary search tree is a tree where every node has at most two children, all keys in the left subtree are smaller than the node and all keys in the right subtree are larger. Searching starts at the root and moves left or right at each step, so it takes time proportional to the height of the tree. A balanced tree has height O(log n), but if keys are inserted in sorted order the tree can become a chain with height O(n). Self-balancing trees such as AVL or red-black trees keep the height at O(log n)."
+  },
+  {
+    "subject": "cs-fundamentals",
+    "topic": "Data Structures",
+    "kind": "qa",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is a heap, and what is it used for?",
+    "options": [],
+    "answer": null,
+    "explanation": "A heap is a complete binary tree, usually stored in an array, where each parent is smaller than its children (a min-heap) or larger (a max-heap). This means the smallest or largest item is always at the root and can be read in O(1) time. Inserting an item or removing the root takes O(log n) because the tree is repaired along one path. Heaps are used to build priority queues, for heap sort, and in algorithms such as Dijkstra's shortest path."
+  },
+  {
+    "subject": "cs-fundamentals",
+    "topic": "Data Structures",
+    "kind": "qa",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "What is the difference between a tree and a graph?",
+    "options": [],
+    "answer": null,
+    "explanation": "A graph is a set of nodes connected by edges, and it may contain cycles, be disconnected and have edges with directions or weights. A tree is a special kind of graph that is connected and has no cycles, so there is exactly one path between any two nodes and a tree with n nodes has n - 1 edges. Trees are often given a root, which creates parent and child relationships. Graphs model networks such as roads or friendships, while trees model hierarchies such as folders or an organisation chart."
+  },
+  {
+    "subject": "cs-fundamentals",
+    "topic": "Data Structures",
+    "kind": "qa",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "How can a dynamic array (such as a Python list) add items in O(1) time when it sometimes has to copy everything?",
+    "options": [],
+    "answer": null,
+    "explanation": "A dynamic array keeps spare capacity, so most appends just write into the next free slot in O(1) time. When it is full it allocates a larger block, usually a constant factor bigger such as double, and copies all items across, which costs O(n). Because the capacity grows geometrically, these expensive copies become rarer as the array grows, and the total copying over n appends is O(n). Spread over all appends, the amortised cost per append is therefore O(1)."
+  },
+  {
+    "subject": "cs-fundamentals",
+    "topic": "Data Structures",
+    "kind": "qa",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "When would you use a set instead of a list?",
+    "options": [],
+    "answer": null,
+    "explanation": "Use a set when you only care whether an item is present and duplicates should not be stored. A hash-based set checks membership in O(1) time on average, while searching a list takes O(n) because it may compare every element. A list keeps the order of insertion, allows duplicates and lets you access items by position, which a set does not. For example, a set suits tracking which user IDs have already been seen, while a list suits a sequence of steps in order."
+  },
+  {
+    "subject": "cs-fundamentals",
+    "topic": "Algorithms",
+    "kind": "qa",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Compare merge sort and quick sort.",
+    "options": [],
+    "answer": null,
+    "explanation": "Both are divide-and-conquer sorting algorithms with O(n log n) average time. Merge sort splits the array in half, sorts each half and merges them; it is always O(n log n), is stable, but needs O(n) extra memory for merging. Quick sort picks a pivot, partitions the items around it and sorts each side; it sorts in place and is usually fast in practice, but a consistently bad pivot gives O(n^2) in the worst case. Choosing the pivot at random makes that worst case very unlikely."
+  },
+  {
+    "subject": "cs-fundamentals",
+    "topic": "Algorithms",
+    "kind": "qa",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is the difference between breadth-first search and depth-first search?",
+    "options": [],
+    "answer": null,
+    "explanation": "Breadth-first search visits all neighbours of the start node first, then their neighbours, level by level, using a queue. Depth-first search follows one path as far as possible before backtracking, using a stack or recursion. Both take O(V + E) time on a graph with V vertices and E edges. BFS finds the shortest path in an unweighted graph, while DFS is handy for tasks such as detecting cycles, topological sorting and exploring all possibilities."
+  },
+  {
+    "subject": "cs-fundamentals",
+    "topic": "Algorithms",
+    "kind": "qa",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "What is recursion, and why does a recursive function need a base case?",
+    "options": [],
+    "answer": null,
+    "explanation": "Recursion is when a function solves a problem by calling itself on a smaller version of the same problem, such as factorial(n) = n * factorial(n - 1). The base case is the smallest input that is answered directly without another call, such as factorial(0) = 1. Without a base case, or if the input never shrinks towards it, the calls never stop. Each call uses memory on the call stack, so the program eventually fails with a stack overflow."
+  },
+  {
+    "subject": "cs-fundamentals",
+    "topic": "Algorithms",
+    "kind": "qa",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "What is dynamic programming, and when can it be used?",
+    "options": [],
+    "answer": null,
+    "explanation": "Dynamic programming solves a problem by breaking it into smaller subproblems, solving each subproblem once and storing the result for reuse. It works when the problem has overlapping subproblems (the same smaller problem appears many times) and optimal substructure (the best answer is built from best answers to subproblems). It can be written top-down with memoisation or bottom-up by filling a table. For example, computing Fibonacci numbers naively takes exponential time, but storing earlier values brings it down to O(n)."
+  },
+  {
+    "subject": "cs-fundamentals",
+    "topic": "Algorithms",
+    "kind": "qa",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What does it mean for a sorting algorithm to be stable?",
+    "options": [],
+    "answer": null,
+    "explanation": "A stable sort keeps items with equal keys in the same relative order they had before sorting. This matters when you sort by one field after another: for example, sort employees by name and then stably by department, and within each department they stay in name order. Merge sort and insertion sort are stable, while the usual in-place versions of quick sort and heap sort are not. Stability does not change which items end up where by key, only the order among equal keys."
+  },
+  {
+    "subject": "cs-fundamentals",
+    "topic": "OOP",
+    "kind": "qa",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is the difference between an abstract class and an interface?",
+    "options": [],
+    "answer": null,
+    "explanation": "Both define behaviour that other classes must provide and neither can be created directly. An abstract class can hold state (fields), constructors and some fully written methods alongside abstract ones, and a class usually inherits from only one of them. An interface describes a set of methods a class promises to provide, and a class can implement many interfaces. Use an abstract class to share common code among closely related classes, and an interface to describe a capability that unrelated classes can have."
+  },
+  {
+    "subject": "cs-fundamentals",
+    "topic": "OOP",
+    "kind": "qa",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "What is the difference between method overloading and method overriding?",
+    "options": [],
+    "answer": null,
+    "explanation": "Overloading means several methods in the same class share a name but have different parameter lists, and the compiler picks one based on the arguments, so it is resolved at compile time. Overriding means a subclass provides its own version of a method that already exists in its parent class with the same signature. The version that runs is chosen at run time from the actual type of the object, which is how runtime polymorphism works. For example, area() overridden in Circle and Square gives each shape its own formula."
+  },
+  {
+    "subject": "cs-fundamentals",
+    "topic": "OOP",
+    "kind": "qa",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Why is composition often preferred over inheritance?",
+    "options": [],
+    "answer": null,
+    "explanation": "Inheritance models an is-a relationship and ties the child class tightly to the parent, so a change in the parent can break every subclass. Composition models a has-a relationship: a class holds other objects and delegates work to them, such as a Car having an Engine. This keeps classes smaller and lets you swap parts, even at run time, without building deep class hierarchies. Inheritance is still the right choice when the subclass really is a specialised version of the parent and can be used anywhere the parent is expected."
+  },
+  {
+    "subject": "cs-fundamentals",
+    "topic": "OOP",
+    "kind": "qa",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "What is the difference between a static member and an instance member of a class?",
+    "options": [],
+    "answer": null,
+    "explanation": "An instance member (field or method) belongs to each object, so every object has its own copy of instance fields and instance methods work on that object's data. A static member belongs to the class itself and is shared by all objects; it can be used without creating any object. A static method cannot directly use instance fields because it is not tied to a particular object. A counter of how many objects have been created is a typical static field, while each object's name is an instance field."
+  },
+  {
+    "subject": "cs-fundamentals",
+    "topic": "OOP",
+    "kind": "qa",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is the Single Responsibility Principle?",
+    "options": [],
+    "answer": null,
+    "explanation": "The Single Responsibility Principle says a class should have only one reason to change, meaning it should take care of one job. For example, a class that calculates salaries, saves them to the database and prints payslips mixes three concerns, so a change to the payslip layout risks breaking the calculation. Splitting it into separate classes makes each one smaller, easier to test and safer to change. It is the first of the SOLID principles of object-oriented design."
+  },
+  {
+    "subject": "cs-fundamentals",
+    "topic": "Databases",
+    "kind": "qa",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What does a database index do, and what does it cost?",
+    "options": [],
+    "answer": null,
+    "explanation": "An index is a separate data structure, usually a B-tree, that keeps the values of one or more columns in sorted order with pointers to the matching rows. It lets the database find rows by those columns without scanning the whole table, which speeds up searches, joins and sorting. The cost is extra storage and slower inserts, updates and deletes, because every index on the table must be updated too. So indexes are added to columns that are searched or joined often, not to every column."
+  },
+  {
+    "subject": "cs-fundamentals",
+    "topic": "Databases",
+    "kind": "qa",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What are the ACID properties of a transaction?",
+    "options": [],
+    "answer": null,
+    "explanation": "Atomicity means all the steps of a transaction happen or none do, so a failed money transfer does not debit one account without crediting the other. Consistency means a transaction moves the database from one valid state to another, respecting all rules and constraints. Isolation means transactions running at the same time do not see each other's unfinished changes. Durability means that once a transaction is committed, its changes survive a crash or power failure."
+  },
+  {
+    "subject": "cs-fundamentals",
+    "topic": "Databases",
+    "kind": "qa",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is the difference between SQL and NoSQL databases?",
+    "options": [],
+    "answer": null,
+    "explanation": "SQL (relational) databases store data in tables with a fixed schema, link tables through keys and joins, and are queried with SQL; they suit structured data that needs strong consistency, such as banking records. NoSQL is a broad name for non-relational databases such as document, key-value, column-family and graph stores. They usually have flexible schemas and are designed to scale across many servers, which suits large or loosely structured data. The right choice depends on the shape of the data and the consistency and scaling needs, not on one being better overall."
+  },
+  {
+    "subject": "cs-fundamentals",
+    "topic": "Databases",
+    "kind": "qa",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is the difference between WHERE and HAVING in SQL?",
+    "options": [],
+    "answer": null,
+    "explanation": "WHERE filters individual rows before they are grouped, so it cannot use aggregate functions such as COUNT or SUM. HAVING filters the groups produced by GROUP BY, after the aggregates are calculated. For example, WHERE salary > 30000 keeps only those employees, and HAVING COUNT(*) > 5 then keeps only departments with more than five of them. A query can use both at once."
+  },
+  {
+    "subject": "cs-fundamentals",
+    "topic": "Databases",
+    "kind": "qa",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "What is SQL injection, and how do you prevent it?",
+    "options": [],
+    "answer": null,
+    "explanation": "SQL injection is an attack where user input is pasted directly into an SQL statement, so specially crafted input changes the meaning of the query. For example, typing ' OR '1'='1 into a login form could make a badly built query return every user. The main defence is to use parameterised queries (prepared statements), where the query text and the user's values are sent separately and the values are never treated as SQL. Validating input and giving the application's database account only the permissions it needs add further protection."
+  },
+  {
+    "subject": "cs-fundamentals",
+    "topic": "Operating Systems",
+    "kind": "qa",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is virtual memory?",
+    "options": [],
+    "answer": null,
+    "explanation": "Virtual memory gives each process its own address space that looks like one large, continuous block of memory, separate from the physical RAM. The operating system and the hardware map these virtual addresses to physical memory in fixed-size pages, using page tables. Pages that are not in use can be kept on disk and loaded when needed, which lets programs use more memory than is physically present. It also isolates processes, because one process cannot reach another's memory through its own addresses."
+  },
+  {
+    "subject": "cs-fundamentals",
+    "topic": "Operating Systems",
+    "kind": "qa",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is the difference between a mutex and a semaphore?",
+    "options": [],
+    "answer": null,
+    "explanation": "A mutex is a lock that allows only one thread at a time into a critical section, and only the thread that locked it should unlock it. A semaphore holds a counter: a thread waits if the counter is zero and decrements it otherwise, and signalling increments it. A counting semaphore can therefore let a fixed number of threads use a resource at once, such as five database connections. A binary semaphore behaves much like a lock but does not have the idea of an owner."
+  },
+  {
+    "subject": "cs-fundamentals",
+    "topic": "Operating Systems",
+    "kind": "qa",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is a context switch?",
+    "options": [],
+    "answer": null,
+    "explanation": "A context switch is when the CPU stops running one process or thread and starts running another. The operating system saves the state of the current one, such as its registers and program counter, and loads the saved state of the next one so it can continue where it left off. It happens on timer interrupts, when a task waits for input or output, or when a higher-priority task becomes ready. Context switches are pure overhead, so too many of them slow a system down."
+  },
+  {
+    "subject": "cs-fundamentals",
+    "topic": "Operating Systems",
+    "kind": "qa",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is a race condition, and how can it be avoided?",
+    "options": [],
+    "answer": null,
+    "explanation": "A race condition happens when two or more threads access shared data at the same time and at least one of them writes, so the result depends on the exact timing. For example, two threads each reading a counter of 10, adding 1 and writing back can leave it at 11 instead of 12. It is avoided by making the critical section run by one thread at a time, using locks such as a mutex, atomic operations, or by not sharing mutable data at all. Race conditions are hard to find because they may appear only occasionally."
+  },
+  {
+    "subject": "cs-fundamentals",
+    "topic": "Networking",
+    "kind": "qa",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "What does DNS do?",
+    "options": [],
+    "answer": null,
+    "explanation": "DNS, the Domain Name System, translates human-readable names such as example.com into the IP addresses that computers use to connect. When you visit a site, your computer asks a DNS resolver, which looks up the answer through the hierarchy of root, top-level domain and authoritative name servers. Answers are cached for a set time so that repeated lookups are fast. Without DNS, users would have to remember numeric addresses for every site."
+  },
+  {
+    "subject": "cs-fundamentals",
+    "topic": "Networking",
+    "kind": "qa",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is the difference between an IP address and a MAC address?",
+    "options": [],
+    "answer": null,
+    "explanation": "A MAC address is a hardware address assigned to a network interface and is used to deliver frames within the same local network. An IP address is a logical address assigned to a device on a network and is used to route packets between networks across the internet. A device's IP address can change when it joins a different network, while its MAC address normally stays the same. Within a local network, ARP is used to find the MAC address that belongs to a given IPv4 address."
+  },
+  {
+    "subject": "cs-fundamentals",
+    "topic": "Networking",
+    "kind": "qa",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "How is HTTPS different from HTTP?",
+    "options": [],
+    "answer": null,
+    "explanation": "HTTPS is HTTP sent over an encrypted TLS connection. Before any data is exchanged, the server proves its identity with a certificate signed by a trusted certificate authority, and both sides agree on encryption keys. This keeps the data private from anyone on the network, protects it from being changed in transit, and confirms that you are talking to the real site. Plain HTTP sends everything as readable text, so passwords or personal data can be intercepted."
+  },
+  {
+    "subject": "cs-fundamentals",
+    "topic": "Web",
+    "kind": "qa",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What does REST mean in the context of web APIs?",
+    "options": [],
+    "answer": null,
+    "explanation": "REST (Representational State Transfer) is a style for designing web APIs around resources, each identified by a URL such as /students/42. Clients act on resources with standard HTTP methods: GET to read, POST to create, PUT or PATCH to update and DELETE to remove. Each request is stateless, meaning it carries everything the server needs, so the server does not remember earlier requests. Responses are usually JSON and use standard status codes to report the result."
+  },
+  {
+    "subject": "cs-fundamentals",
+    "topic": "Web",
+    "kind": "qa",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "What do HTTP status codes in the 2xx, 4xx and 5xx ranges mean?",
+    "options": [],
+    "answer": null,
+    "explanation": "2xx codes mean the request succeeded, for example 200 OK or 201 Created. 4xx codes mean the client made a mistake, such as 400 Bad Request, 401 Unauthorized, 403 Forbidden or 404 Not Found, so repeating the same request will fail again. 5xx codes mean the server failed while handling a valid request, such as 500 Internal Server Error or 503 Service Unavailable. Using the correct code lets clients decide whether to fix their request or retry later."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Percentages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "What is 35% of 640?",
+    "options": [
+      "234",
+      "244",
+      "224",
+      "214"
+    ],
+    "answer": 2,
+    "explanation": "35% of 640 = 0.35 x 640 = 224."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Percentages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "After a rise of 25%, a hostel's monthly fee is Rs. 450. What was the fee before the rise?",
+    "options": [
+      "Rs. 350",
+      "Rs. 360",
+      "Rs. 375",
+      "Rs. 337.50"
+    ],
+    "answer": 1,
+    "explanation": "The new fee is 125% of the old one, so the old fee = 450 / 1.25 = Rs. 360. Taking 25% off 450 (Rs. 337.50) is the common mistake."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Percentages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The price of cooking gas goes up by 20%. By what percentage must a family cut its use of gas so that its spending on gas stays the same?",
+    "options": [
+      "16 2/3%",
+      "15%",
+      "20%",
+      "18 1/3%"
+    ],
+    "answer": 0,
+    "explanation": "Use must fall in the ratio 100 : 120, a cut of 20/120 x 100 = 16 2/3%."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Percentages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a two-candidate election, 4% of the votes cast were invalid. The winner received 58% of the valid votes and won by 2,400 votes. How many votes were cast in all?",
+    "options": [
+      "15,000",
+      "15,625",
+      "14,400",
+      "16,000"
+    ],
+    "answer": 1,
+    "explanation": "The margin is 58% - 42% = 16% of valid votes, so valid votes = 2400 / 0.16 = 15,000. These are 96% of all votes, so votes cast = 15,000 / 0.96 = 15,625."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Percentages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Sunita earns 25% more than Ramesh. By what percentage is Ramesh's income less than Sunita's?",
+    "options": [
+      "20%",
+      "22.5%",
+      "15%",
+      "25%"
+    ],
+    "answer": 0,
+    "explanation": "If Ramesh earns 100, Sunita earns 125. The difference of 25 as a share of 125 is 25/125 x 100 = 20%."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Percentages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a class test, 70% of students passed English, 65% passed Maths and 45% passed both. If 120 students failed both subjects, how many students took the test?",
+    "options": [
+      "1,200",
+      "1,000",
+      "1,500",
+      "800"
+    ],
+    "answer": 0,
+    "explanation": "Students passing at least one subject = 70 + 65 - 45 = 90%, so 10% failed both. 10% = 120 gives a total of 1,200."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Profit and Loss",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A second-hand bicycle is sold for Rs. 1,150 at a loss of 8%. What did it cost?",
+    "options": [
+      "Rs. 1,300",
+      "Rs. 1,242",
+      "Rs. 1,200",
+      "Rs. 1,250"
+    ],
+    "answer": 3,
+    "explanation": "Selling price is 92% of cost, so cost = 1150 / 0.92 = Rs. 1,250."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Profit and Loss",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The cost price of 15 pens equals the selling price of 12 pens. What is the gain percentage?",
+    "options": [
+      "30%",
+      "3%",
+      "20%",
+      "25%"
+    ],
+    "answer": 3,
+    "explanation": "Let one pen cost Re. 1: 12 pens cost 12 and sell for 15, a gain of 3 on 12, which is 3/12 x 100 = 25%."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Profit and Loss",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A dealer sells two phones for Rs. 9,600 each, making a 20% profit on one and a 20% loss on the other. What is the overall result?",
+    "options": [
+      "4% loss",
+      "2% loss",
+      "4% gain",
+      "No profit, no loss"
+    ],
+    "answer": 0,
+    "explanation": "Costs are 9600/1.2 = Rs. 8,000 and 9600/0.8 = Rs. 12,000, total Rs. 20,000. Sales total Rs. 19,200, a loss of Rs. 800, which is 800/20000 = 4%."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Profit and Loss",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A grocer claims to sell rice at cost price but gives only 900 g when he charges for 1 kg. What is his real gain percentage?",
+    "options": [
+      "9 1/11%",
+      "11 1/9%",
+      "11%",
+      "10%"
+    ],
+    "answer": 1,
+    "explanation": "He gains 100 g on every 900 g he actually gives, so gain = 100/900 x 100 = 11 1/9%."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Profit and Loss",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A jacket marked at Rs. 2,500 is sold after two successive discounts of 10% and 5%. What is the selling price?",
+    "options": [
+      "Rs. 2,150",
+      "Rs. 2,125",
+      "Rs. 2,137.50",
+      "Rs. 2,162.50"
+    ],
+    "answer": 2,
+    "explanation": "After 10% off the price is 2500 x 0.9 = Rs. 2,250; after a further 5% off it is 2250 x 0.95 = Rs. 2,137.50."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Profit and Loss",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Selling a table for Rs. 1,680 gives a carpenter a 12% gain. What should the selling price be for a gain of 20%?",
+    "options": [
+      "Rs. 1,850",
+      "Rs. 1,814",
+      "Rs. 1,764",
+      "Rs. 1,800"
+    ],
+    "answer": 3,
+    "explanation": "Cost = 1680 / 1.12 = Rs. 1,500, and a 20% gain needs 1500 x 1.2 = Rs. 1,800."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ratio and Proportion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Rs. 5,400 is shared among Hari, Gita and Kamal in the ratio 2 : 3 : 4. How much does Kamal get?",
+    "options": [
+      "Rs. 2,700",
+      "Rs. 1,800",
+      "Rs. 1,200",
+      "Rs. 2,400"
+    ],
+    "answer": 3,
+    "explanation": "Kamal gets 4 of 2 + 3 + 4 = 9 parts: 5400 x 4/9 = Rs. 2,400."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ratio and Proportion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If a : b = 2 : 3 and b : c = 4 : 5, what is a : b : c?",
+    "options": [
+      "8 : 12 : 15",
+      "8 : 15 : 12",
+      "2 : 3 : 5",
+      "4 : 6 : 5"
+    ],
+    "answer": 0,
+    "explanation": "Make b the same in both: a : b = 8 : 12 and b : c = 12 : 15, so a : b : c = 8 : 12 : 15."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ratio and Proportion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "What is the fourth proportional to 6, 9 and 14?",
+    "options": [
+      "20",
+      "24",
+      "21",
+      "18"
+    ],
+    "answer": 2,
+    "explanation": "If 6 : 9 = 14 : x, then x = 9 x 14 / 6 = 21."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ratio and Proportion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A 60-litre mixture contains milk and water in the ratio 7 : 3. How many litres of water must be added to make the ratio 7 : 5?",
+    "options": [
+      "10 litres",
+      "12 litres",
+      "8 litres",
+      "15 litres"
+    ],
+    "answer": 1,
+    "explanation": "The mixture has 42 L milk and 18 L water. For 7 : 5 the water must be 42 x 5/7 = 30 L, so 30 - 18 = 12 L is added."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ratio and Proportion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two numbers are in the ratio 5 : 7. When 6 is added to each, the ratio becomes 3 : 4. What is the larger number?",
+    "options": [
+      "28",
+      "35",
+      "49",
+      "42"
+    ],
+    "answer": 3,
+    "explanation": "Let the numbers be 5k and 7k: 4(5k + 6) = 3(7k + 6) gives k = 6, so the numbers are 30 and 42."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Time and Work",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Bikash can paint a room in 10 days and Nabin can paint it in 15 days. How long will they take working together?",
+    "options": [
+      "5 days",
+      "8 days",
+      "6 days",
+      "12.5 days"
+    ],
+    "answer": 2,
+    "explanation": "Together they paint 1/10 + 1/15 = 1/6 of the room a day, so they need 6 days."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Time and Work",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Twelve masons build a wall in 18 days. How many days would 27 masons take, working at the same rate?",
+    "options": [
+      "8 days",
+      "12 days",
+      "10 days",
+      "9 days"
+    ],
+    "answer": 0,
+    "explanation": "The job needs 12 x 18 = 216 mason-days, so 27 masons need 216 / 27 = 8 days."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Time and Work",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A can finish a task in 20 days and B in 30 days. They work together for 6 days, after which A leaves. How many more days does B need to finish?",
+    "options": [
+      "18 days",
+      "12 days",
+      "15 days",
+      "10 days"
+    ],
+    "answer": 2,
+    "explanation": "In 6 days they do 6 x (1/20 + 1/30) = 1/2 of the task. B finishes the other half in 30 x 1/2 = 15 days."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Time and Work",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An inlet pipe fills a tank in 8 hours and an outlet pipe empties the full tank in 12 hours. If both are opened on an empty tank, when will it be full?",
+    "options": [
+      "20 hours",
+      "10 hours",
+      "24 hours",
+      "4.8 hours"
+    ],
+    "answer": 2,
+    "explanation": "The net filling rate is 1/8 - 1/12 = 1/24 of the tank per hour, so it fills in 24 hours."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Time and Work",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A works twice as fast as B. Working together, they complete a project in 14 days. How long would A alone take?",
+    "options": [
+      "18 days",
+      "28 days",
+      "21 days",
+      "42 days"
+    ],
+    "answer": 2,
+    "explanation": "If B does x per day, A does 2x and 3x = 1/14, so x = 1/42. A's rate is 2/42 = 1/21, so A needs 21 days."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Time and Work",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "8 workers complete an order in 15 days working 6 hours a day. How many days will 10 workers take if they work 8 hours a day?",
+    "options": [
+      "9 days",
+      "8 days",
+      "12 days",
+      "10 days"
+    ],
+    "answer": 0,
+    "explanation": "The order needs 8 x 15 x 6 = 720 worker-hours. 10 workers at 8 hours a day give 80 per day, so 720 / 80 = 9 days."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Speed, Distance and Time",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Express a speed of 72 km/h in metres per second.",
+    "options": [
+      "25 m/s",
+      "18 m/s",
+      "20 m/s",
+      "22 m/s"
+    ],
+    "answer": 2,
+    "explanation": "Multiply by 5/18: 72 x 5/18 = 20 m/s."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Speed, Distance and Time",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A train 180 m long passes a signal post in 12 seconds. What is its speed in km/h?",
+    "options": [
+      "50 km/h",
+      "60 km/h",
+      "15 km/h",
+      "54 km/h"
+    ],
+    "answer": 3,
+    "explanation": "Speed = 180/12 = 15 m/s, and 15 x 18/5 = 54 km/h."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Speed, Distance and Time",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "How long does a 240 m train running at 54 km/h take to cross a bridge 360 m long?",
+    "options": [
+      "40 seconds",
+      "24 seconds",
+      "16 seconds",
+      "44 seconds"
+    ],
+    "answer": 0,
+    "explanation": "It must cover 240 + 360 = 600 m at 54 x 5/18 = 15 m/s, which takes 600/15 = 40 s."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Speed, Distance and Time",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Trains of length 150 m and 100 m run on parallel tracks towards each other at 50 km/h and 40 km/h. How long do they take to pass each other completely?",
+    "options": [
+      "12 seconds",
+      "15 seconds",
+      "10 seconds",
+      "90 seconds"
+    ],
+    "answer": 2,
+    "explanation": "Relative speed = 50 + 40 = 90 km/h = 25 m/s, and the distance is 150 + 100 = 250 m, so the time is 250/25 = 10 s."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Speed, Distance and Time",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A boat moves at 15 km/h in still water, and the river flows at 3 km/h. How long does a 36 km trip downstream and back take?",
+    "options": [
+      "4.8 hours",
+      "6 hours",
+      "4.5 hours",
+      "5 hours"
+    ],
+    "answer": 3,
+    "explanation": "Downstream: 36/18 = 2 h. Upstream: 36/12 = 3 h. Total 5 hours."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Speed, Distance and Time",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Walking at four-fifths of his normal speed, a clerk reaches the office 12 minutes late. How long does his usual walk take?",
+    "options": [
+      "36 minutes",
+      "48 minutes",
+      "60 minutes",
+      "40 minutes"
+    ],
+    "answer": 1,
+    "explanation": "At 4/5 of the speed the time becomes 5/4 of normal, so the extra quarter of the usual time is 12 minutes, giving 48 minutes."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Simple Interest",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Rs. 6,000 grows to Rs. 7,440 in 3 years at simple interest. What is the yearly rate?",
+    "options": [
+      "9%",
+      "6%",
+      "7.5%",
+      "8%"
+    ],
+    "answer": 3,
+    "explanation": "Interest = 1,440, so rate = 1440 x 100 / (6000 x 3) = 8% per annum."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Simple Interest",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "At what rate of simple interest does a sum of money double itself in 8 years?",
+    "options": [
+      "8%",
+      "12%",
+      "12.5%",
+      "10%"
+    ],
+    "answer": 2,
+    "explanation": "Doubling means the interest equals the principal, so 8 years x R% = 100% and R = 100/8 = 12.5%."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Simple Interest",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Rs. 12,000 is split into two loans, one at 6% and the other at 9% simple interest a year. The total interest for one year is Rs. 960. How much was lent at 9%?",
+    "options": [
+      "Rs. 4,000",
+      "Rs. 7,000",
+      "Rs. 8,000",
+      "Rs. 6,000"
+    ],
+    "answer": 2,
+    "explanation": "If x is lent at 9%: 0.09x + 0.06(12000 - x) = 960, so 0.03x = 240 and x = Rs. 8,000."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Compound Interest",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "What will Rs. 10,000 amount to in 2 years at 10% per annum, compounded annually?",
+    "options": [
+      "Rs. 11,000",
+      "Rs. 12,100",
+      "Rs. 12,200",
+      "Rs. 12,000"
+    ],
+    "answer": 1,
+    "explanation": "Amount = 10000 x 1.1 x 1.1 = Rs. 12,100."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Compound Interest",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Find the compound interest on Rs. 8,000 for 1 year at 10% per annum when interest is compounded every six months.",
+    "options": [
+      "Rs. 840",
+      "Rs. 820",
+      "Rs. 800",
+      "Rs. 810"
+    ],
+    "answer": 1,
+    "explanation": "Half-yearly gives 5% for each of 2 periods: 8000 x 1.05 x 1.05 = Rs. 8,820, so the interest is Rs. 820."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Compound Interest",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A deposit grows to Rs. 13,310 in 3 years at 10% per annum compound interest. What was the amount deposited?",
+    "options": [
+      "Rs. 9,900",
+      "Rs. 10,000",
+      "Rs. 11,000",
+      "Rs. 10,500"
+    ],
+    "answer": 1,
+    "explanation": "The amount is P x 1.1^3 = 1.331P, so P = 13310 / 1.331 = Rs. 10,000."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Averages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "What is the average of the first ten natural numbers?",
+    "options": [
+      "6",
+      "55",
+      "5",
+      "5.5"
+    ],
+    "answer": 3,
+    "explanation": "Their sum is 1 + 2 + ... + 10 = 55, and 55 / 10 = 5.5."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Averages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The average age of 30 students is 14 years. When the teacher's age is included, the average rises to 15 years. How old is the teacher?",
+    "options": [
+      "46 years",
+      "30 years",
+      "44 years",
+      "45 years"
+    ],
+    "answer": 3,
+    "explanation": "Total with teacher = 31 x 15 = 465 and without = 30 x 14 = 420, so the teacher is 465 - 420 = 45 years old."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Averages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A cricketer's average after 10 innings is 32 runs. How many runs must he score in the 11th innings to lift his average to 35?",
+    "options": [
+      "68",
+      "62",
+      "65",
+      "35"
+    ],
+    "answer": 2,
+    "explanation": "He needs 11 x 35 = 385 runs in total and has 10 x 32 = 320, so he must score 385 - 320 = 65."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Averages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The average of 11 observations is 50. The first six average 49 and the last six average 52. What is the sixth observation?",
+    "options": [
+      "58",
+      "56",
+      "50",
+      "54"
+    ],
+    "answer": 1,
+    "explanation": "The sixth value is counted in both groups: 6 x 49 + 6 x 52 - 11 x 50 = 294 + 312 - 550 = 56."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Find the next term: 3, 7, 11, 15, 19, ...",
+    "options": [
+      "21",
+      "23",
+      "22",
+      "25"
+    ],
+    "answer": 1,
+    "explanation": "Each term is 4 more than the one before, so the next term is 19 + 4 = 23."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which number comes next in 2, 6, 18, 54, ...?",
+    "options": [
+      "162",
+      "108",
+      "216",
+      "156"
+    ],
+    "answer": 0,
+    "explanation": "Each term is three times the previous one, so the next is 54 x 3 = 162."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Complete the series: 0, 7, 26, 63, 124, ...",
+    "options": [
+      "185",
+      "215",
+      "217",
+      "216"
+    ],
+    "answer": 1,
+    "explanation": "The terms are n cubed minus 1 for n = 1, 2, 3, ...: the next is 6^3 - 1 = 216 - 1 = 215."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "What is the next term of 3, 5, 8, 13, 21, ...?",
+    "options": [
+      "34",
+      "35",
+      "29",
+      "31"
+    ],
+    "answer": 0,
+    "explanation": "Each term is the sum of the two before it, so the next is 13 + 21 = 34."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which term does not fit the series 5, 10, 17, 26, 37, 52, 65?",
+    "options": [
+      "37",
+      "65",
+      "26",
+      "52"
+    ],
+    "answer": 3,
+    "explanation": "The terms follow n^2 + 1 for n = 2 to 8, giving 5, 10, 17, 26, 37, 50, 65, so 52 should be 50."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Find the missing term: 4, 6, 12, 30, 90, ?",
+    "options": [
+      "300",
+      "315",
+      "270",
+      "360"
+    ],
+    "answer": 1,
+    "explanation": "The multipliers are 1.5, 2, 2.5 and 3, rising by 0.5 each time, so the next is 90 x 3.5 = 315."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Logical Reasoning",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In a certain code, CAT is written as DBU. How is DOG written in that code?",
+    "options": [
+      "CNF",
+      "EPG",
+      "DPH",
+      "EPH"
+    ],
+    "answer": 3,
+    "explanation": "Each letter moves one place forward in the alphabet: D to E, O to P, G to H, giving EPH."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Logical Reasoning",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Pointing to a young man, Sita says, \"His mother is the only daughter of my mother.\" How is the young man related to Sita?",
+    "options": [
+      "Brother",
+      "Son",
+      "Cousin",
+      "Nephew"
+    ],
+    "answer": 1,
+    "explanation": "The only daughter of Sita's mother is Sita herself, so Sita is the young man's mother and he is her son."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Logical Reasoning",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Ram walks 6 km north, then turns right and walks 8 km. How far is he now from his starting point in a straight line?",
+    "options": [
+      "2 km",
+      "14 km",
+      "10 km",
+      "12 km"
+    ],
+    "answer": 2,
+    "explanation": "Turning right from north means walking east, so the two walks form a right angle and the distance is the square root of 6^2 + 8^2 = 100, which is 10 km."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Logical Reasoning",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Statements: All engineers are graduates. Some graduates are teachers. Which conclusion definitely follows?",
+    "options": [
+      "No engineer is a teacher",
+      "All teachers are graduates",
+      "Some engineers are teachers",
+      "Some graduates are engineers"
+    ],
+    "answer": 3,
+    "explanation": "Since every engineer is a graduate, some graduates must be engineers. The statements say nothing certain about engineers and teachers, or about all teachers."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Logical Reasoning",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a year that is not a leap year, 1 January falls on a Monday. On which day of the week does 1 March fall?",
+    "options": [
+      "Thursday",
+      "Friday",
+      "Wednesday",
+      "Tuesday"
+    ],
+    "answer": 0,
+    "explanation": "1 March is 31 + 28 = 59 days after 1 January, and 59 = 8 x 7 + 3, so it is 3 days after Monday, which is Thursday."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Logical Reasoning",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "What is the smaller angle between the hour hand and the minute hand of a clock at 3:40?",
+    "options": [
+      "130 degrees",
+      "140 degrees",
+      "120 degrees",
+      "125 degrees"
+    ],
+    "answer": 0,
+    "explanation": "The angle is |30 x 3 - 5.5 x 40| = |90 - 220| = 130 degrees. The hour hand has moved 20 degrees past 3, which is why 120 is wrong."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A fair die is rolled once. What is the probability of getting a number greater than 4?",
+    "options": [
+      "$\\frac{1}{2}$",
+      "$\\frac{1}{3}$",
+      "$\\frac{1}{6}$",
+      "$\\frac{2}{3}$"
+    ],
+    "answer": 1,
+    "explanation": "Only 5 and 6 are greater than 4, so the probability is 2/6 = 1/3."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two fair coins are tossed together. What is the probability of getting at least one head?",
+    "options": [
+      "$\\frac{3}{4}$",
+      "$\\frac{2}{3}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{1}{4}$"
+    ],
+    "answer": 0,
+    "explanation": "Of the four equally likely outcomes HH, HT, TH and TT, only TT has no head, so the probability is 1 - 1/4 = 3/4."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two dice are thrown. What is the probability that the total shown is 8?",
+    "options": [
+      "$\\frac{5}{36}$",
+      "$\\frac{1}{6}$",
+      "$\\frac{7}{36}$",
+      "$\\frac{1}{9}$"
+    ],
+    "answer": 0,
+    "explanation": "The totals of 8 come from (2,6), (3,5), (4,4), (5,3) and (6,2): 5 of 36 outcomes, so 5/36."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A box holds 6 working bulbs and 4 faulty ones. Two bulbs are taken out together at random. What is the probability that both work?",
+    "options": [
+      "$\\frac{1}{5}$",
+      "$\\frac{2}{5}$",
+      "$\\frac{9}{25}$",
+      "$\\frac{1}{3}$"
+    ],
+    "answer": 3,
+    "explanation": "P = (6/10) x (5/9) = 30/90 = 1/3. Using 6/10 x 6/10 = 9/25 wrongly assumes the first bulb is put back."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In how many different orders can the letters of the word PLANT be arranged?",
+    "options": [
+      "720",
+      "120",
+      "60",
+      "25"
+    ],
+    "answer": 1,
+    "explanation": "PLANT has 5 different letters, so there are 5! = 5 x 4 x 3 x 2 x 1 = 120 arrangements."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A committee of 3 is chosen from 5 men and 4 women. In how many ways can it include exactly 2 women?",
+    "options": [
+      "60",
+      "40",
+      "84",
+      "30"
+    ],
+    "answer": 3,
+    "explanation": "Choose 2 of the 4 women in C(4,2) = 6 ways and 1 of the 5 men in 5 ways: 6 x 5 = 30."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "How many distinct arrangements can be made from all the letters of the word LEVEL?",
+    "options": [
+      "20",
+      "120",
+      "30",
+      "60"
+    ],
+    "answer": 2,
+    "explanation": "There are 5 letters with L twice and E twice, so the count is 5! / (2! x 2!) = 120 / 4 = 30."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A college has these numbers of students by faculty: Engineering 240, Science 180, Management 300, Humanities 120, Education 160. Engineering and Science students together make up what percentage of all students?",
+    "options": [
+      "40%",
+      "45%",
+      "42%",
+      "38%"
+    ],
+    "answer": 2,
+    "explanation": "Total = 240 + 180 + 300 + 120 + 160 = 1,000. Engineering and Science have 420, which is 420/1000 = 42%."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A company's revenue and expenses (in Rs. lakh) were: Year 1 revenue 50, expenses 40; Year 2 revenue 60, expenses 45; Year 3 revenue 72, expenses 56. In which year was profit as a percentage of revenue the highest?",
+    "options": [
+      "Year 2",
+      "Year 3",
+      "Equal in all three years",
+      "Year 1"
+    ],
+    "answer": 0,
+    "explanation": "Profit margins are 10/50 = 20%, 15/60 = 25% and 16/72 = about 22.2%, so Year 2 is highest even though Year 3 has the largest profit."
+  }
+]

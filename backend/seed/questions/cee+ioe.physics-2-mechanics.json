@@ -1,0 +1,1314 @@
+[
+  {
+    "subject": "physics",
+    "topic": "Circular Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A particle moves in a circle of radius 0.5 m at a constant speed of 4 m/s. Its centripetal acceleration is",
+    "options": [
+      "4 $\\mathrm{m/s^2}$",
+      "8 $\\mathrm{m/s^2}$",
+      "16 $\\mathrm{m/s^2}$",
+      "32 $\\mathrm{m/s^2}$"
+    ],
+    "answer": 3,
+    "explanation": "$a = \\frac{v^2}{r} = \\frac{4^2}{0.5} = 32\\ \\mathrm{m/s^2}$, directed towards the centre of the circle."
+  },
+  {
+    "subject": "physics",
+    "topic": "Circular Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For a particle in uniform circular motion, which of the following does not stay constant?",
+    "options": [
+      "Velocity",
+      "Speed",
+      "Kinetic energy",
+      "Angular speed"
+    ],
+    "answer": 0,
+    "explanation": "The direction of motion changes all the time, so the velocity changes even though its magnitude, the speed, does not. With the speed constant, the kinetic energy $\\frac{1}{2}mv^2$ and the angular speed $\\omega = \\frac{v}{r}$ are constant too."
+  },
+  {
+    "subject": "physics",
+    "topic": "Circular Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A stone tied to a string is whirled in a horizontal circle. If the string suddenly breaks, the stone flies off",
+    "options": [
+      "radially outwards, away from the centre",
+      "along the tangent to the circle at the point of release",
+      "radially inwards, towards the centre",
+      "along the circle for some time"
+    ],
+    "answer": 1,
+    "explanation": "Once the tension is gone there is no centripetal force. By inertia the stone keeps the velocity it had at that instant, which is along the tangent."
+  },
+  {
+    "subject": "physics",
+    "topic": "Circular Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The angular speed of the second hand of a clock is",
+    "options": [
+      "$\\frac{\\pi}{1800}$ rad/s",
+      "$\\frac{\\pi}{60}$ rad/s",
+      "$\\frac{\\pi}{30}$ rad/s",
+      "$2\\pi$ rad/s"
+    ],
+    "answer": 2,
+    "explanation": "The second hand turns through $2\\pi$ rad in 60 s, so $\\omega = \\frac{2\\pi}{60} = \\frac{\\pi}{30}$ rad/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Circular Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A car of mass 1000 kg travels at 10 m/s over the top of a convex bridge whose radius of curvature is 50 m. The normal reaction of the bridge on the car at the top is (take $g = 10\\ \\mathrm{m/s^2}$)",
+    "options": [
+      "2000 N",
+      "8000 N",
+      "10000 N",
+      "12000 N"
+    ],
+    "answer": 1,
+    "explanation": "At the top, $mg - N = \\frac{mv^2}{r}$, so $N = m\\left(g - \\frac{v^2}{r}\\right) = 1000\\left(10 - \\frac{100}{50}\\right) = 8000$ N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Circular Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A curved road of radius 40 m is banked so that a car moving at 20 m/s needs no friction to take the turn. The angle of banking is (take $g = 10\\ \\mathrm{m/s^2}$)",
+    "options": [
+      "30°",
+      "45°",
+      "60°",
+      "75°"
+    ],
+    "answer": 1,
+    "explanation": "$\\tan\\theta = \\frac{v^2}{rg} = \\frac{20^2}{40 \\times 10} = 1$, so $\\theta = 45^\\circ$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Circular Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A stone of mass $m$ tied to a string of length $r$ is whirled in a vertical circle with the least speed needed to complete the circle. At the highest point,",
+    "options": [
+      "the tension is zero and the speed is zero",
+      "the tension is zero and the speed is $\\sqrt{gr}$",
+      "the tension is $mg$ and the speed is $\\sqrt{gr}$",
+      "the tension is zero and the speed is $\\sqrt{5gr}$"
+    ],
+    "answer": 1,
+    "explanation": "At the least speed the string just goes slack at the top, so gravity alone supplies the centripetal force: $mg = \\frac{mv^2}{r}$, giving $v = \\sqrt{gr}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Circular Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The bob of a conical pendulum moves in a horizontal circle, its string of length $L$ making an angle $\\theta$ with the vertical. Its time period is",
+    "options": [
+      "$2\\pi\\sqrt{\\frac{L\\cos\\theta}{g}}$",
+      "$2\\pi\\sqrt{\\frac{L\\sin\\theta}{g}}$",
+      "$2\\pi\\sqrt{\\frac{L}{g\\cos\\theta}}$",
+      "$2\\pi\\sqrt{\\frac{L\\tan\\theta}{g}}$"
+    ],
+    "answer": 0,
+    "explanation": "If $F$ is the tension, $F\\cos\\theta = mg$ and $F\\sin\\theta = m\\omega^2 L\\sin\\theta$. These give $\\omega^2 = \\frac{g}{L\\cos\\theta}$, so the period is $\\frac{2\\pi}{\\omega} = 2\\pi\\sqrt{\\frac{L\\cos\\theta}{g}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Circular Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The bob of a conical pendulum has mass 0.1 kg and its string makes an angle of 60° with the vertical. The tension in the string is (take $g = 10\\ \\mathrm{m/s^2}$)",
+    "options": [
+      "0.5 N",
+      "1 N",
+      "1.73 N",
+      "2 N"
+    ],
+    "answer": 3,
+    "explanation": "The vertical component of the tension balances the weight: $T\\cos 60^\\circ = mg$, so $T = \\frac{0.1 \\times 10}{0.5} = 2$ N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Circular Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A curved road is banked so that a car needs no friction to take the turn at a speed $v$. For a truck four times as massive as the car, the corresponding speed is",
+    "options": [
+      "$2v$",
+      "$\\frac{v}{2}$",
+      "$v$",
+      "$4v$"
+    ],
+    "answer": 2,
+    "explanation": "$N\\sin\\theta = \\frac{mv^2}{r}$ and $N\\cos\\theta = mg$ give $v = \\sqrt{rg\\tan\\theta}$. The mass cancels, so the speed is the same for every vehicle."
+  },
+  {
+    "subject": "physics",
+    "topic": "Circular Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A circular road of radius 30 m is banked at 45°. If the coefficient of friction between the tyres and the road is 0.5, the greatest speed at which a car can take the turn without skidding is (take $g = 10\\ \\mathrm{m/s^2}$)",
+    "options": [
+      "12.2 m/s",
+      "17.3 m/s",
+      "21.2 m/s",
+      "30 m/s"
+    ],
+    "answer": 3,
+    "explanation": "$v_{\\max}^2 = rg\\,\\frac{\\mu + \\tan\\theta}{1 - \\mu\\tan\\theta} = 30 \\times 10 \\times \\frac{0.5 + 1}{1 - 0.5} = 900$, so $v_{\\max} = 30$ m/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Circular Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A stone of mass 0.2 kg tied to a string is whirled in a vertical circle. Neglecting air resistance, the difference between the tensions in the string at the lowest and the highest points is (take $g = 10\\ \\mathrm{m/s^2}$)",
+    "options": [
+      "2 N",
+      "4 N",
+      "8 N",
+      "12 N"
+    ],
+    "answer": 3,
+    "explanation": "$T_1 - mg = \\frac{mv_1^2}{r}$ at the lowest point and $T_2 + mg = \\frac{mv_2^2}{r}$ at the highest, with $v_1^2 = v_2^2 + 4gr$ from energy conservation. Subtracting, $T_1 - T_2 = 6mg = 6 \\times 0.2 \\times 10 = 12$ N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Gravitation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Two bodies kept in air attract each other with a gravitational force $F$. If the same bodies are placed in water at the same separation, the gravitational force between them is",
+    "options": [
+      "less than $F$",
+      "greater than $F$",
+      "zero",
+      "$F$"
+    ],
+    "answer": 3,
+    "explanation": "The gravitational force $F = \\frac{Gm_1m_2}{r^2}$ depends only on the two masses and their separation. It does not depend on the medium between them."
+  },
+  {
+    "subject": "physics",
+    "topic": "Gravitation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The escape velocity of a body from the surface of the Earth does not depend on",
+    "options": [
+      "the mass of the Earth",
+      "the radius of the Earth",
+      "the mass of the body",
+      "the acceleration due to gravity at the surface"
+    ],
+    "answer": 2,
+    "explanation": "$v_e = \\sqrt{\\frac{2GM}{R}} = \\sqrt{2gR}$ contains the mass $M$ and radius $R$ of the Earth, but the mass of the projected body does not appear."
+  },
+  {
+    "subject": "physics",
+    "topic": "Gravitation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Kepler's second law, that the line joining a planet to the Sun sweeps out equal areas in equal times, follows from the conservation of",
+    "options": [
+      "linear momentum",
+      "kinetic energy",
+      "potential energy",
+      "angular momentum"
+    ],
+    "answer": 3,
+    "explanation": "The areal velocity is $\\frac{dA}{dt} = \\frac{L}{2m}$. The Sun's pull is a central force and exerts no torque on the planet, so $L$, and with it the areal velocity, stays constant."
+  },
+  {
+    "subject": "physics",
+    "topic": "Gravitation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Two particles attract each other with a gravitational force $F$. If the mass of each particle is doubled and the distance between them is also doubled, the force becomes",
+    "options": [
+      "$\\frac{F}{4}$",
+      "$F$",
+      "$2F$",
+      "$4F$"
+    ],
+    "answer": 1,
+    "explanation": "$F \\propto \\frac{m_1m_2}{r^2}$, so the new force is $\\frac{2 \\times 2}{2^2}F = F$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Gravitation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A planet moves round the Sun in a circular orbit whose radius is 4 times that of the Earth's orbit. Its period of revolution is",
+    "options": [
+      "8 years",
+      "16 years",
+      "32 years",
+      "64 years"
+    ],
+    "answer": 0,
+    "explanation": "By Kepler's third law $T^2 \\propto r^3$. The Earth's period is 1 year, so the planet's is $4^{3/2} = 8$ years."
+  },
+  {
+    "subject": "physics",
+    "topic": "Gravitation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Taking the Earth to be a uniform sphere of radius 6400 km with $g = 10\\ \\mathrm{m/s^2}$ at its surface, the acceleration due to gravity at a depth of 1600 km is",
+    "options": [
+      "2.5 $\\mathrm{m/s^2}$",
+      "5.6 $\\mathrm{m/s^2}$",
+      "6.4 $\\mathrm{m/s^2}$",
+      "7.5 $\\mathrm{m/s^2}$"
+    ],
+    "answer": 3,
+    "explanation": "$g_d = g\\left(1 - \\frac{d}{R}\\right) = 10\\left(1 - \\frac{1600}{6400}\\right) = 7.5\\ \\mathrm{m/s^2}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Gravitation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The escape velocity from the Earth's surface is 11.2 km/s. The escape velocity from a planet having 8 times the mass and 2 times the radius of the Earth is",
+    "options": [
+      "5.6 km/s",
+      "11.2 km/s",
+      "22.4 km/s",
+      "44.8 km/s"
+    ],
+    "answer": 2,
+    "explanation": "$v_e = \\sqrt{\\frac{2GM}{R}} \\propto \\sqrt{\\frac{M}{R}}$, so $v = 11.2 \\times \\sqrt{\\frac{8}{2}} = 22.4$ km/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Gravitation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A planet's distance from the Sun at aphelion is 3 times its distance at perihelion. If its speed at perihelion is 30 km/s, its speed at aphelion is",
+    "options": [
+      "10 km/s",
+      "17.3 km/s",
+      "30 km/s",
+      "90 km/s"
+    ],
+    "answer": 0,
+    "explanation": "Angular momentum is conserved, and at both points the velocity is perpendicular to the line from the Sun. So $v_ar_a = v_pr_p$ and $v_a = \\frac{30}{3} = 10$ km/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Gravitation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If the Earth stopped rotating about its axis, the acceleration due to gravity would",
+    "options": [
+      "decrease at the equator and stay the same at the poles",
+      "increase at the equator and stay the same at the poles",
+      "increase at the poles and stay the same at the equator",
+      "increase by the same amount everywhere"
+    ],
+    "answer": 1,
+    "explanation": "At latitude $\\lambda$ the effective value is $g' = g - R\\omega^2\\cos^2\\lambda$. With $\\omega = 0$ this reduction disappears; it was greatest at the equator and zero at the poles."
+  },
+  {
+    "subject": "physics",
+    "topic": "Gravitation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A satellite in a circular orbit round the Earth has kinetic energy $K$. Taking the potential energy to be zero at infinity, its total energy is",
+    "options": [
+      "$-K$",
+      "$-2K$",
+      "$K$",
+      "$-\\frac{K}{2}$"
+    ],
+    "answer": 0,
+    "explanation": "For a circular orbit $K = \\frac{GMm}{2r}$ and the potential energy is $U = -\\frac{GMm}{r} = -2K$. The total energy is $K + U = -K$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Gravitation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about a geostationary satellite is correct?",
+    "options": [
+      "It revolves in the equatorial plane from west to east with a period of 24 hours.",
+      "It revolves in the equatorial plane from east to west with a period of 24 hours.",
+      "It revolves in a polar orbit with a period of 24 hours.",
+      "It stays at rest because no net force acts on it."
+    ],
+    "answer": 0,
+    "explanation": "A geostationary satellite stays above one point of the equator. For that it must move in the equatorial plane in the Earth's own sense of rotation, west to east, with the Earth's rotation period of 24 hours."
+  },
+  {
+    "subject": "physics",
+    "topic": "Gravitation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A body is projected vertically upwards from the Earth's surface with half the escape speed. Neglecting air resistance, the maximum height it reaches above the surface is ($R$ is the radius of the Earth)",
+    "options": [
+      "$\\frac{R}{4}$",
+      "$\\frac{R}{3}$",
+      "$\\frac{R}{2}$",
+      "$R$"
+    ],
+    "answer": 1,
+    "explanation": "$\\frac{1}{2}mv^2 - \\frac{GMm}{R} = -\\frac{GMm}{R + h}$ with $v^2 = \\frac{1}{4} \\times \\frac{2GM}{R}$ gives $\\frac{1}{R + h} = \\frac{3}{4R}$, so $h = \\frac{R}{3}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Gravitation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A satellite revolves just above the surface of a planet of uniform density $\\rho$. Its period of revolution is proportional to",
+    "options": [
+      "$\\rho^{-1/2}$",
+      "$\\rho^{1/2}$",
+      "$\\rho^{-1}$",
+      "$\\rho^{-3/2}$"
+    ],
+    "answer": 0,
+    "explanation": "$T = 2\\pi\\sqrt{\\frac{R^3}{GM}}$ with $M = \\frac{4}{3}\\pi R^3\\rho$ gives $T = \\sqrt{\\frac{3\\pi}{G\\rho}}$. The radius cancels and $T \\propto \\rho^{-1/2}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Gravitation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A satellite of mass $m$ moves in a circular orbit at a height $R$ above the Earth's surface, where $R$ is the radius of the Earth and $g$ is the acceleration due to gravity at the surface. The least energy needed to remove it from this orbit to infinity is",
+    "options": [
+      "$\\frac{mgR}{4}$",
+      "$\\frac{mgR}{2}$",
+      "$mgR$",
+      "$2mgR$"
+    ],
+    "answer": 0,
+    "explanation": "The orbit radius is $2R$, so the total energy is $-\\frac{GMm}{2(2R)} = -\\frac{GMm}{4R}$. With $GM = gR^2$ this is $-\\frac{mgR}{4}$, so an energy $\\frac{mgR}{4}$ must be supplied."
+  },
+  {
+    "subject": "physics",
+    "topic": "Rotational Dynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The moment of inertia of a rigid body does not depend on",
+    "options": [
+      "the mass of the body",
+      "the angular velocity of the body",
+      "the position of the axis of rotation",
+      "the distribution of mass about the axis"
+    ],
+    "answer": 1,
+    "explanation": "$I = \\sum mr^2$ is fixed by the mass and by how that mass is spread about the chosen axis. How fast the body spins does not enter."
+  },
+  {
+    "subject": "physics",
+    "topic": "Rotational Dynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The angular momentum of a system of particles stays constant when",
+    "options": [
+      "the net external force on it is zero",
+      "its moment of inertia stays constant",
+      "its kinetic energy stays constant",
+      "the net external torque on it is zero"
+    ],
+    "answer": 3,
+    "explanation": "Since $\\tau = \\frac{dL}{dt}$, the angular momentum $L$ cannot change when the net external torque $\\tau$ is zero."
+  },
+  {
+    "subject": "physics",
+    "topic": "Rotational Dynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The moment of inertia of a uniform disc of mass 2 kg and radius 0.2 m about the axis through its centre perpendicular to its plane is",
+    "options": [
+      "0.04 $\\mathrm{kg\\,m^2}$",
+      "0.08 $\\mathrm{kg\\,m^2}$",
+      "0.2 $\\mathrm{kg\\,m^2}$",
+      "0.4 $\\mathrm{kg\\,m^2}$"
+    ],
+    "answer": 0,
+    "explanation": "$I = \\frac{1}{2}MR^2 = \\frac{1}{2} \\times 2 \\times (0.2)^2 = 0.04\\ \\mathrm{kg\\,m^2}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Rotational Dynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Two equal and opposite parallel forces whose lines of action do not coincide act on a rigid body that is free to move. They produce",
+    "options": [
+      "translation without rotation",
+      "rotation without translation",
+      "both translation and rotation",
+      "neither translation nor rotation"
+    ],
+    "answer": 1,
+    "explanation": "Such a pair of forces is a couple. The net force is zero, so the centre of mass is not accelerated, but the net torque is not zero, so the body is set rotating."
+  },
+  {
+    "subject": "physics",
+    "topic": "Rotational Dynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A uniform rod of mass 3 kg and length 2 m rotates about an axis through one end perpendicular to its length. Its moment of inertia about this axis is",
+    "options": [
+      "1 $\\mathrm{kg\\,m^2}$",
+      "2 $\\mathrm{kg\\,m^2}$",
+      "4 $\\mathrm{kg\\,m^2}$",
+      "12 $\\mathrm{kg\\,m^2}$"
+    ],
+    "answer": 2,
+    "explanation": "By the parallel axis theorem $I = \\frac{ML^2}{12} + M\\left(\\frac{L}{2}\\right)^2 = \\frac{ML^2}{3} = \\frac{3 \\times 2^2}{3} = 4\\ \\mathrm{kg\\,m^2}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Rotational Dynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A wheel of moment of inertia 2 $\\mathrm{kg\\,m^2}$ is at rest. A constant torque of 10 N m then acts on it for 4 s. Its angular velocity at the end of this time is",
+    "options": [
+      "2.5 rad/s",
+      "5 rad/s",
+      "10 rad/s",
+      "20 rad/s"
+    ],
+    "answer": 3,
+    "explanation": "$\\alpha = \\frac{\\tau}{I} = \\frac{10}{2} = 5\\ \\mathrm{rad/s^2}$, so $\\omega = \\alpha t = 5 \\times 4 = 20$ rad/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Rotational Dynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A solid sphere rolls without slipping on a horizontal surface. The fraction of its total kinetic energy that is rotational is",
+    "options": [
+      "$\\frac{2}{7}$",
+      "$\\frac{2}{5}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{5}{7}$"
+    ],
+    "answer": 0,
+    "explanation": "With $I = \\frac{2}{5}mr^2$ and $v = r\\omega$, the rotational energy is $\\frac{1}{2}I\\omega^2 = \\frac{1}{5}mv^2$ and the total is $\\frac{1}{2}mv^2 + \\frac{1}{5}mv^2 = \\frac{7}{10}mv^2$. The fraction is $\\frac{2}{7}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Rotational Dynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A solid sphere, a disc and a ring, all of the same mass and radius, are released together from rest at the top of an incline and roll down without slipping. The first to reach the bottom is",
+    "options": [
+      "the disc",
+      "the ring",
+      "the solid sphere",
+      "all three together"
+    ],
+    "answer": 2,
+    "explanation": "$a = \\frac{g\\sin\\theta}{1 + k^2/r^2}$, where $k^2/r^2$ is $\\frac{2}{5}$ for the solid sphere, $\\frac{1}{2}$ for the disc and 1 for the ring. The sphere has the largest acceleration, so it arrives first."
+  },
+  {
+    "subject": "physics",
+    "topic": "Rotational Dynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The moment of inertia of a thin uniform ring of mass $M$ and radius $R$ about a diameter is",
+    "options": [
+      "$MR^2$",
+      "$\\frac{1}{2}MR^2$",
+      "$\\frac{1}{4}MR^2$",
+      "$2MR^2$"
+    ],
+    "answer": 1,
+    "explanation": "About the axis through the centre perpendicular to its plane, $I = MR^2$. By the perpendicular axis theorem two perpendicular diameters give $I_d + I_d = MR^2$, so $I_d = \\frac{1}{2}MR^2$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Rotational Dynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A skater spinning on ice with arms stretched out pulls the arms in close to the body. Neglecting friction, the rotational kinetic energy of the skater",
+    "options": [
+      "stays the same, because no external torque acts",
+      "increases, because the skater does work in pulling the arms in",
+      "decreases, because the moment of inertia decreases",
+      "stays the same, because angular momentum is conserved"
+    ],
+    "answer": 1,
+    "explanation": "Angular momentum $L = I\\omega$ is conserved, so $K = \\frac{L^2}{2I}$ rises as $I$ falls. The extra energy comes from the work done by the skater's muscles."
+  },
+  {
+    "subject": "physics",
+    "topic": "Rotational Dynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A wheel rolls without slipping on a level road with its centre moving at speed $v$. The speed of the topmost point of the wheel relative to the road is",
+    "options": [
+      "$v$",
+      "zero",
+      "$2v$",
+      "$\\sqrt{2}v$"
+    ],
+    "answer": 2,
+    "explanation": "Each point has the velocity $v$ of the centre plus a rotational velocity of magnitude $r\\omega = v$. At the top the two are parallel and add up to $2v$; at the point of contact they cancel."
+  },
+  {
+    "subject": "physics",
+    "topic": "Rotational Dynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A disc of moment of inertia 4 $\\mathrm{kg\\,m^2}$ spins freely at 30 rad/s. A second disc of moment of inertia 2 $\\mathrm{kg\\,m^2}$, initially at rest, is dropped on it along the same axis and the two come to rotate together. The kinetic energy lost is",
+    "options": [
+      "600 J",
+      "900 J",
+      "1200 J",
+      "1800 J"
+    ],
+    "answer": 0,
+    "explanation": "Angular momentum is conserved: $4 \\times 30 = (4 + 2)\\omega$, so $\\omega = 20$ rad/s. The loss is $\\frac{1}{2}(4)(30)^2 - \\frac{1}{2}(6)(20)^2 = 1800 - 1200 = 600$ J."
+  },
+  {
+    "subject": "physics",
+    "topic": "Rotational Dynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A light string wound round a uniform solid cylinder of mass 2 kg, which is free to turn about its fixed horizontal axis, carries a block of mass 1 kg at its free end. When the block is released, its acceleration is (take $g = 10\\ \\mathrm{m/s^2}$)",
+    "options": [
+      "2.5 $\\mathrm{m/s^2}$",
+      "3.3 $\\mathrm{m/s^2}$",
+      "5 $\\mathrm{m/s^2}$",
+      "10 $\\mathrm{m/s^2}$"
+    ],
+    "answer": 2,
+    "explanation": "For the block, $mg - T = ma$. For the cylinder, $TR = \\frac{1}{2}MR^2 \\times \\frac{a}{R}$, so $T = \\frac{1}{2}Ma$. Hence $a = \\frac{mg}{m + M/2} = \\frac{1 \\times 10}{1 + 1} = 5\\ \\mathrm{m/s^2}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Rotational Dynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A uniform solid cylinder rolls without slipping down a plane inclined at an angle $\\theta$ to the horizontal, where $\\sin\\theta = 0.6$. Its linear acceleration is (take $g = 10\\ \\mathrm{m/s^2}$)",
+    "options": [
+      "3 $\\mathrm{m/s^2}$",
+      "4 $\\mathrm{m/s^2}$",
+      "4.3 $\\mathrm{m/s^2}$",
+      "6 $\\mathrm{m/s^2}$"
+    ],
+    "answer": 1,
+    "explanation": "For rolling, $a = \\frac{g\\sin\\theta}{1 + I/mr^2}$. A solid cylinder has $I = \\frac{1}{2}mr^2$, so $a = \\frac{10 \\times 0.6}{1.5} = 4\\ \\mathrm{m/s^2}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For a particle executing simple harmonic motion, the acceleration is",
+    "options": [
+      "proportional to the displacement and directed away from the mean position",
+      "constant in magnitude and directed towards the mean position",
+      "proportional to the velocity and directed opposite to it",
+      "proportional to the displacement and directed towards the mean position"
+    ],
+    "answer": 3,
+    "explanation": "Simple harmonic motion is defined by $a = -\\omega^2x$: the acceleration is proportional to the displacement from the mean position and always points back towards it."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For small oscillations, the time period of a simple pendulum does not depend on",
+    "options": [
+      "the length of the pendulum",
+      "the acceleration due to gravity",
+      "the mass of the bob",
+      "the altitude of the place"
+    ],
+    "answer": 2,
+    "explanation": "$T = 2\\pi\\sqrt{\\frac{L}{g}}$ contains only the length and $g$, and $g$ changes with altitude. The mass of the bob cancels out."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A body of mass 0.5 kg hangs from a light spring of force constant 200 N/m. Its period of vertical oscillation is",
+    "options": [
+      "$\\frac{\\pi}{20}$ s",
+      "$\\frac{\\pi}{10}$ s",
+      "$\\frac{\\pi}{5}$ s",
+      "$40\\pi$ s"
+    ],
+    "answer": 1,
+    "explanation": "$T = 2\\pi\\sqrt{\\frac{m}{k}} = 2\\pi\\sqrt{\\frac{0.5}{200}} = 2\\pi \\times 0.05 = \\frac{\\pi}{10}$ s, which is about 0.31 s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For a particle executing simple harmonic motion, at the mean position",
+    "options": [
+      "the speed is zero and the acceleration is maximum",
+      "the speed is maximum and the acceleration is zero",
+      "both the speed and the acceleration are maximum",
+      "both the speed and the acceleration are zero"
+    ],
+    "answer": 1,
+    "explanation": "$v = \\omega\\sqrt{A^2 - x^2}$ is greatest at $x = 0$, while $a = -\\omega^2x$ is zero there."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The displacement of a particle in simple harmonic motion is $x = 0.1\\sin(5t)$, where $x$ is in metres and $t$ in seconds. Its maximum acceleration is",
+    "options": [
+      "0.5 $\\mathrm{m/s^2}$",
+      "2.5 $\\mathrm{m/s^2}$",
+      "5 $\\mathrm{m/s^2}$",
+      "25 $\\mathrm{m/s^2}$"
+    ],
+    "answer": 1,
+    "explanation": "Here $A = 0.1$ m and $\\omega = 5$ rad/s, so $a_{\\max} = \\omega^2A = 25 \\times 0.1 = 2.5\\ \\mathrm{m/s^2}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A particle executes simple harmonic motion of amplitude $A$. Its kinetic energy equals its potential energy when its displacement from the mean position is",
+    "options": [
+      "$\\frac{A}{4}$",
+      "$\\frac{A}{2}$",
+      "$\\frac{A}{\\sqrt{2}}$",
+      "$\\frac{\\sqrt{3}A}{2}$"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{1}{2}k(A^2 - x^2) = \\frac{1}{2}kx^2$ gives $x^2 = \\frac{A^2}{2}$, so $x = \\frac{A}{\\sqrt{2}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If the length of a simple pendulum is increased by 44%, its time period increases by",
+    "options": [
+      "12%",
+      "20%",
+      "22%",
+      "44%"
+    ],
+    "answer": 1,
+    "explanation": "$T \\propto \\sqrt{L}$, so $\\frac{T'}{T} = \\sqrt{1.44} = 1.2$. The period increases by 20%."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A load hung from a light spring stretches it by 25 cm at equilibrium. If the load is pulled down a little and released, its period of oscillation is (take $g = \\pi^2\\ \\mathrm{m/s^2}$)",
+    "options": [
+      "1 s",
+      "2 s",
+      "$\\pi$ s",
+      "$2\\pi$ s"
+    ],
+    "answer": 0,
+    "explanation": "At equilibrium $mg = ke$, so $\\frac{m}{k} = \\frac{e}{g}$ and $T = 2\\pi\\sqrt{\\frac{e}{g}} = 2\\pi\\sqrt{\\frac{0.25}{\\pi^2}} = 1$ s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A simple pendulum hangs from the ceiling of a lift. Compared with its period when the lift is at rest, its period when the lift accelerates upwards is",
+    "options": [
+      "larger",
+      "the same",
+      "smaller",
+      "infinite"
+    ],
+    "answer": 2,
+    "explanation": "In a lift accelerating upwards with acceleration $a$ the effective gravity is $g + a$, so the period $2\\pi\\sqrt{\\frac{L}{g + a}}$ is smaller than $2\\pi\\sqrt{\\frac{L}{g}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In simple harmonic motion, the phase difference between the velocity and the acceleration of the particle is",
+    "options": [
+      "zero",
+      "$\\frac{\\pi}{4}$",
+      "$\\frac{\\pi}{2}$",
+      "$\\pi$"
+    ],
+    "answer": 2,
+    "explanation": "If $x = A\\sin\\omega t$, then $v = A\\omega\\cos\\omega t$ and $a = -A\\omega^2\\sin\\omega t = A\\omega^2\\cos\\left(\\omega t + \\frac{\\pi}{2}\\right)$. The acceleration leads the velocity by $\\frac{\\pi}{2}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A mass hanging from a light spring oscillates vertically with period $T$ on the Earth. On the Moon, where the acceleration due to gravity is one-sixth as large, its period would be",
+    "options": [
+      "$\\sqrt{6}\\,T$",
+      "$\\frac{T}{\\sqrt{6}}$",
+      "$T$",
+      "$6T$"
+    ],
+    "answer": 2,
+    "explanation": "$T = 2\\pi\\sqrt{\\frac{m}{k}}$ depends only on the mass and the force constant of the spring, not on $g$. The period is unchanged."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A particle executes simple harmonic motion with a period of 6 s. The least time it takes to move from the mean position to a point at half the amplitude is",
+    "options": [
+      "0.5 s",
+      "0.75 s",
+      "1 s",
+      "1.5 s"
+    ],
+    "answer": 0,
+    "explanation": "Starting from the mean position, $x = A\\sin\\omega t$. Setting $x = \\frac{A}{2}$ gives $\\omega t = \\frac{\\pi}{6}$, so $t = \\frac{T}{12} = \\frac{6}{12} = 0.5$ s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A particle in simple harmonic motion of amplitude 5 cm has a speed of 8 cm/s when it is 3 cm from the mean position. Its time period is",
+    "options": [
+      "$\\pi$ s",
+      "$2\\pi$ s",
+      "$4\\pi$ s",
+      "$8\\pi$ s"
+    ],
+    "answer": 0,
+    "explanation": "$v = \\omega\\sqrt{A^2 - x^2}$ gives $8 = \\omega\\sqrt{5^2 - 3^2} = 4\\omega$, so $\\omega = 2$ rad/s and $T = \\frac{2\\pi}{\\omega} = \\pi$ s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A particle executes simple harmonic motion with frequency $f$. Its kinetic energy varies periodically with frequency",
+    "options": [
+      "$f$",
+      "$\\frac{f}{2}$",
+      "$4f$",
+      "$2f$"
+    ],
+    "answer": 3,
+    "explanation": "$K = \\frac{1}{2}m\\omega^2A^2\\cos^2\\omega t = \\frac{1}{4}m\\omega^2A^2(1 + \\cos 2\\omega t)$. This repeats at angular frequency $2\\omega$, that is, at frequency $2f$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In physics, steel is said to be more elastic than rubber because, under the same stress, steel",
+    "options": [
+      "undergoes a larger strain",
+      "breaks more easily",
+      "undergoes a smaller strain",
+      "gets permanently deformed"
+    ],
+    "answer": 2,
+    "explanation": "Elasticity is measured by the modulus, stress $\\div$ strain. Steel has a far larger Young's modulus than rubber, so the same stress produces a much smaller strain in it."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The reciprocal of the bulk modulus of a material is called its",
+    "options": [
+      "compressibility",
+      "rigidity",
+      "Poisson's ratio",
+      "elastic limit"
+    ],
+    "answer": 0,
+    "explanation": "Compressibility is defined as $\\frac{1}{B}$, where $B$ is the bulk modulus. It is the fractional decrease in volume per unit increase in pressure."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of the following has the same SI unit as Young's modulus?",
+    "options": [
+      "Pressure",
+      "Strain",
+      "Force",
+      "Surface tension"
+    ],
+    "answer": 0,
+    "explanation": "Young's modulus is stress $\\div$ strain. Strain has no unit, so the modulus has the unit of stress, $\\mathrm{N/m^2}$ (pascal), which is also the unit of pressure."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A steel wire of length 2 m and cross-sectional area $1\\ \\mathrm{mm^2}$ is stretched by a force of 100 N. If Young's modulus of steel is $2 \\times 10^{11}\\ \\mathrm{N/m^2}$, the extension of the wire is",
+    "options": [
+      "0.1 mm",
+      "0.5 mm",
+      "1 mm",
+      "2 mm"
+    ],
+    "answer": 2,
+    "explanation": "$\\Delta L = \\frac{FL}{AY} = \\frac{100 \\times 2}{10^{-6} \\times 2 \\times 10^{11}} = 10^{-3}$ m $= 1$ mm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A wire is stretched by 2 mm when a force of 200 N is applied to it within the elastic limit. The elastic potential energy stored in the wire is",
+    "options": [
+      "0.1 J",
+      "0.2 J",
+      "0.4 J",
+      "2 J"
+    ],
+    "answer": 1,
+    "explanation": "The energy stored is $\\frac{1}{2}F\\,\\Delta L = \\frac{1}{2} \\times 200 \\times 2 \\times 10^{-3} = 0.2$ J."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Taking the bulk modulus of water as $2 \\times 10^{9}\\ \\mathrm{N/m^2}$, the percentage decrease in the volume of a sample of water when the pressure on it is increased by $2 \\times 10^{7}\\ \\mathrm{N/m^2}$ is",
+    "options": [
+      "0.001%",
+      "0.01%",
+      "0.1%",
+      "1%"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{\\Delta V}{V} = \\frac{\\Delta P}{B} = \\frac{2 \\times 10^{7}}{2 \\times 10^{9}} = 0.01$, which is 1%."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The elastic potential energy stored per unit volume of a stretched wire is",
+    "options": [
+      "$\\text{stress} \\times \\text{strain}$",
+      "$\\frac{1}{2} \\times \\text{stress} \\times \\text{strain}$",
+      "$\\frac{1}{2} \\times \\text{stress} \\times (\\text{strain})^2$",
+      "$\\frac{1}{2} \\times \\text{Young's modulus} \\times \\text{strain}$"
+    ],
+    "answer": 1,
+    "explanation": "The energy stored is $\\frac{1}{2}F\\,\\Delta L$. Dividing by the volume $AL$ gives $\\frac{1}{2} \\times \\frac{F}{A} \\times \\frac{\\Delta L}{L}$, which is $\\frac{1}{2} \\times$ stress $\\times$ strain."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A uniform wire can support a maximum load $W$ without breaking. If the wire is cut into two equal halves, the maximum load that each half can support is",
+    "options": [
+      "$\\frac{W}{2}$",
+      "$2W$",
+      "$\\frac{W}{4}$",
+      "$W$"
+    ],
+    "answer": 3,
+    "explanation": "Breaking load $=$ breaking stress $\\times$ area of cross-section. Cutting the wire changes its length but not its material or its cross-section, so each half still supports $W$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A metal wire has a breaking stress of $8 \\times 10^{8}\\ \\mathrm{N/m^2}$ and a density of $8000\\ \\mathrm{kg/m^3}$. The greatest length of this wire that can hang vertically without breaking under its own weight is (take $g = 10\\ \\mathrm{m/s^2}$)",
+    "options": [
+      "10 km",
+      "80 km",
+      "100 km",
+      "1000 km"
+    ],
+    "answer": 0,
+    "explanation": "The stress at the top is $\\frac{\\rho ALg}{A} = \\rho gL$. Equating it to the breaking stress, $L = \\frac{8 \\times 10^{8}}{8000 \\times 10} = 10^{4}$ m $= 10$ km."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A wire stretches by 1 mm under a certain load. A second wire of the same material, with twice the length and half the diameter, is put under the same load. It stretches by",
+    "options": [
+      "1 mm",
+      "2 mm",
+      "4 mm",
+      "8 mm"
+    ],
+    "answer": 3,
+    "explanation": "$\\Delta L = \\frac{FL}{AY} \\propto \\frac{L}{d^2}$. Doubling $L$ and halving $d$ multiplies the extension by $2 \\times 4 = 8$, giving 8 mm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The pressure exerted by a column of water 10 m high is (density of water $= 1000\\ \\mathrm{kg/m^3}$, $g = 10\\ \\mathrm{m/s^2}$)",
+    "options": [
+      "$10^{2}$ Pa",
+      "$10^{3}$ Pa",
+      "$10^{4}$ Pa",
+      "$10^{5}$ Pa"
+    ],
+    "answer": 3,
+    "explanation": "$P = h\\rho g = 10 \\times 1000 \\times 10 = 10^{5}$ Pa, which is roughly one atmosphere."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The working of a hydraulic lift is based on",
+    "options": [
+      "Archimedes' principle",
+      "Bernoulli's principle",
+      "Stokes' law",
+      "Pascal's law"
+    ],
+    "answer": 3,
+    "explanation": "Pascal's law says that pressure applied to an enclosed liquid is transmitted undiminished to every part of it. A small force on a small piston therefore gives a large force on a large piston."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Small drops of a liquid are spherical because of",
+    "options": [
+      "surface tension",
+      "viscosity",
+      "atmospheric pressure",
+      "gravity"
+    ],
+    "answer": 0,
+    "explanation": "Surface tension makes a liquid surface shrink to the least possible area, and for a given volume the sphere has the smallest surface area."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Bernoulli's theorem for a flowing fluid is a statement of the conservation of",
+    "options": [
+      "energy",
+      "mass",
+      "linear momentum",
+      "angular momentum"
+    ],
+    "answer": 0,
+    "explanation": "Bernoulli's equation $P + \\frac{1}{2}\\rho v^2 + \\rho gh = $ constant says that the pressure energy, kinetic energy and potential energy per unit volume add up to the same total all along a streamline."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A liquid rises in a glass capillary tube dipped in it when the angle of contact between the liquid and the glass is",
+    "options": [
+      "a right angle",
+      "obtuse",
+      "180°",
+      "acute"
+    ],
+    "answer": 3,
+    "explanation": "The rise is $h = \\frac{2T\\cos\\theta}{r\\rho g}$, which is positive only when $\\cos\\theta > 0$, that is, for an acute angle of contact. For an obtuse angle, as with mercury, the liquid is pushed down instead."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A vessel is filled with a liquid to a height $h$. The pressure exerted by the liquid at the bottom of the vessel does not depend on",
+    "options": [
+      "the height $h$ of the liquid",
+      "the density of the liquid",
+      "the area of the base of the vessel",
+      "the acceleration due to gravity"
+    ],
+    "answer": 2,
+    "explanation": "The pressure of a liquid at depth $h$ is $P = h\\rho g$. It depends on the depth, the density and $g$, but not on the shape of the vessel or the area of its base."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A solid weighs 50 N in air and 30 N when fully immersed in water. The relative density of the solid is",
+    "options": [
+      "0.6",
+      "1.5",
+      "1.67",
+      "2.5"
+    ],
+    "answer": 3,
+    "explanation": "Relative density $= \\frac{\\text{weight in air}}{\\text{loss of weight in water}} = \\frac{50}{50 - 30} = 2.5$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The surface tension of a soap solution is 0.03 N/m. The excess pressure inside a soap bubble of radius 1 cm blown from it is",
+    "options": [
+      "3 Pa",
+      "6 Pa",
+      "12 Pa",
+      "24 Pa"
+    ],
+    "answer": 2,
+    "explanation": "A soap bubble has two free surfaces, so the excess pressure is $\\frac{4T}{r} = \\frac{4 \\times 0.03}{0.01} = 12$ Pa."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Water of surface tension 0.07 N/m and density $1000\\ \\mathrm{kg/m^3}$ rises in a glass capillary tube of radius 0.5 mm. Taking the angle of contact as zero and $g = 10\\ \\mathrm{m/s^2}$, the height of the rise is",
+    "options": [
+      "1.4 cm",
+      "2.8 cm",
+      "5.6 cm",
+      "28 cm"
+    ],
+    "answer": 1,
+    "explanation": "$h = \\frac{2T\\cos\\theta}{r\\rho g} = \\frac{2 \\times 0.07 \\times 1}{5 \\times 10^{-4} \\times 1000 \\times 10} = 0.028$ m $= 2.8$ cm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Water flows at 2 m/s through a pipe of diameter 4 cm. If the pipe narrows to a diameter of 2 cm, the speed of the water in the narrow part is",
+    "options": [
+      "1 m/s",
+      "4 m/s",
+      "8 m/s",
+      "16 m/s"
+    ],
+    "answer": 2,
+    "explanation": "By the equation of continuity $A_1v_1 = A_2v_2$. Halving the diameter cuts the area to one quarter, so $v_2 = 4 \\times 2 = 8$ m/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A large open tank has a small hole in its side 5 m below the water surface. The speed with which water flows out of the hole is (take $g = 10\\ \\mathrm{m/s^2}$)",
+    "options": [
+      "10 m/s",
+      "14.1 m/s",
+      "50 m/s",
+      "100 m/s"
+    ],
+    "answer": 0,
+    "explanation": "By Torricelli's theorem $v = \\sqrt{2gh} = \\sqrt{2 \\times 10 \\times 5} = 10$ m/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An ice cube floats in a glass of water. When the ice melts completely, the level of water in the glass",
+    "options": [
+      "stays the same",
+      "rises",
+      "falls",
+      "first rises and then falls"
+    ],
+    "answer": 0,
+    "explanation": "The floating ice displaces a weight of water equal to its own weight. On melting it turns into exactly that much water, which just fills the space the ice took up below the surface, so the level does not change."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "When the temperature rises, the viscosity of",
+    "options": [
+      "liquids increases and that of gases decreases",
+      "both liquids and gases decreases",
+      "both liquids and gases increases",
+      "liquids decreases and that of gases increases"
+    ],
+    "answer": 3,
+    "explanation": "In a liquid, viscosity comes from the attraction between molecules, which weakens on heating. In a gas it comes from molecules carrying momentum between layers, which grows as they move faster."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Surface tension has the same dimensions as",
+    "options": [
+      "pressure",
+      "coefficient of viscosity",
+      "energy",
+      "spring constant"
+    ],
+    "answer": 3,
+    "explanation": "Surface tension is force per unit length, $[MT^{-2}]$. Spring constant is also force per unit length, so the two have the same dimensions."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two soap bubbles of different radii are connected by a narrow tube. Air flows",
+    "options": [
+      "from the larger bubble to the smaller one",
+      "from the smaller bubble to the larger one",
+      "in neither direction",
+      "first one way and then the other"
+    ],
+    "answer": 1,
+    "explanation": "The excess pressure inside a soap bubble is $\\frac{4T}{r}$, so the smaller bubble is at the higher pressure. Air therefore flows from the smaller bubble into the larger one."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Water flows steadily through a horizontal pipe whose cross-sectional area halves from the wide part to the narrow part. If the speed in the wide part is 2 m/s, the pressure difference between the two parts is (density of water $= 1000\\ \\mathrm{kg/m^3}$)",
+    "options": [
+      "2000 Pa",
+      "4000 Pa",
+      "6000 Pa",
+      "8000 Pa"
+    ],
+    "answer": 2,
+    "explanation": "Continuity gives $v_2 = 2v_1 = 4$ m/s. By Bernoulli's equation $P_1 - P_2 = \\frac{1}{2}\\rho(v_2^2 - v_1^2) = \\frac{1}{2} \\times 1000 \\times (16 - 4) = 6000$ Pa."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Eight identical raindrops, each falling with a terminal velocity of 5 cm/s, merge into a single drop. The terminal velocity of the big drop is",
+    "options": [
+      "5 cm/s",
+      "10 cm/s",
+      "20 cm/s",
+      "40 cm/s"
+    ],
+    "answer": 2,
+    "explanation": "Volume is conserved, so $R^3 = 8r^3$ and $R = 2r$. By Stokes' law the terminal velocity varies as the square of the radius, so it becomes $2^2 \\times 5 = 20$ cm/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A cube of wood of side 10 cm and density $800\\ \\mathrm{kg/m^3}$ floats in water of density $1000\\ \\mathrm{kg/m^3}$. The least mass that must be placed on top of it to push it down until its top face is level with the water surface is",
+    "options": [
+      "100 g",
+      "200 g",
+      "800 g",
+      "1000 g"
+    ],
+    "answer": 1,
+    "explanation": "When the cube is just fully submerged, it displaces $10^{-3}\\ \\mathrm{m^3}$ of water, of mass $1000 \\times 10^{-3} = 1$ kg. The cube itself has mass $800 \\times 10^{-3} = 0.8$ kg, so the extra mass needed is $1 - 0.8 = 0.2$ kg $= 200$ g."
+  }
+]

@@ -1,0 +1,24 @@
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+
+# Local data and settings
+backend/data/
+backend/.env
+
+# Frontend
+node_modules/
+dist/
+frontend/.env.local
+frontend/.env.*.local
+
+# Android build output
+frontend/android/.gradle/
+frontend/android/build/
+frontend/android/app/build/
+frontend/android/local.properties
+frontend/android/app/src/main/assets/public/
+
+# Design-run notes
+.hallmark/

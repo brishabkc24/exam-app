@@ -1,0 +1,914 @@
+[
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In a class of 60 students, 35 like tea, 30 like coffee and 10 like neither. The number of students who like both tea and coffee is",
+    "options": [
+      "15",
+      "20",
+      "25",
+      "35"
+    ],
+    "answer": 0,
+    "explanation": "Students who like at least one of the two drinks number $60 - 10 = 50$. So the number who like both is $35 + 30 - 50 = 15$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The range of the function $f(x) = x^2 - 4x + 7$, where $x$ is any real number, is",
+    "options": [
+      "$[7, \\infty)$",
+      "$[2, \\infty)$",
+      "$(-\\infty, 3]$",
+      "$[3, \\infty)$"
+    ],
+    "answer": 3,
+    "explanation": "Completing the square, $f(x) = (x - 2)^2 + 3 \\ge 3$, with the least value 3 at $x = 2$. So the range is $[3, \\infty)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The value of $(1 + i)^8$, where $i = \\sqrt{-1}$, is",
+    "options": [
+      "$-16$",
+      "$16$",
+      "$16i$",
+      "$-16i$"
+    ],
+    "answer": 1,
+    "explanation": "$(1 + i)^2 = 1 + 2i + i^2 = 2i$, so $(1 + i)^8 = (2i)^4 = 16i^4 = 16$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The sum of the first $n$ terms of an arithmetic progression is $3n^2 + 2n$. Its fifth term is",
+    "options": [
+      "23",
+      "29",
+      "35",
+      "85"
+    ],
+    "answer": 1,
+    "explanation": "The fifth term is $S_5 - S_4 = (75 + 10) - (48 + 8) = 85 - 56 = 29$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $A$ is a square matrix of order 3 and $|A| = 4$, then $|2A|$ equals",
+    "options": [
+      "8",
+      "16",
+      "32",
+      "64"
+    ],
+    "answer": 2,
+    "explanation": "For a square matrix of order $n$, $|kA| = k^n |A|$. So $|2A| = 2^3 \\times 4 = 32$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The number of ways in which the letters of the word NEPAL can be arranged so that the two vowels always come together is",
+    "options": [
+      "24",
+      "48",
+      "72",
+      "120"
+    ],
+    "answer": 1,
+    "explanation": "Treat the vowels E and A as one unit, giving 4 units that can be arranged in $4! = 24$ ways. The two vowels can be arranged inside the unit in $2! = 2$ ways, so the total is $24 \\times 2 = 48$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The term independent of $x$ in the expansion of $(x^2 + \\frac{1}{x})^9$ is",
+    "options": [
+      "9",
+      "36",
+      "72",
+      "84"
+    ],
+    "answer": 3,
+    "explanation": "The general term is $C(9, r) x^{18 - 3r}$, which is free of $x$ when $r = 6$. Its value is $C(9, 6) = 84$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The value of $\\cos 15^\\circ \\cos 75^\\circ$ is",
+    "options": [
+      "$\\frac{1}{4}$",
+      "$\\frac{\\sqrt{3}}{4}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{\\sqrt{3}}{2}$"
+    ],
+    "answer": 0,
+    "explanation": "Since $\\cos 75^\\circ = \\sin 15^\\circ$, the product is $\\sin 15^\\circ \\cos 15^\\circ = \\frac{1}{2} \\sin 30^\\circ = \\frac{1}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Properties of Triangles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a triangle $ABC$, $a = 3$, $b = 5$ and $C = 120^\\circ$. The length of side $c$ is",
+    "options": [
+      "$\\sqrt{19}$",
+      "$\\sqrt{34}$",
+      "$7$",
+      "$8$"
+    ],
+    "answer": 2,
+    "explanation": "By the cosine law, $c^2 = a^2 + b^2 - 2ab \\cos C = 9 + 25 - 30 \\times (-\\frac{1}{2}) = 49$, so $c = 7$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The period of the function $f(x) = \\sin 3x$ is",
+    "options": [
+      "$\\frac{\\pi}{3}$",
+      "$\\frac{2\\pi}{3}$",
+      "$3\\pi$",
+      "$6\\pi$"
+    ],
+    "answer": 1,
+    "explanation": "The period of $\\sin kx$ is $\\frac{2\\pi}{k}$. With $k = 3$ the period is $\\frac{2\\pi}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Straight Lines",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The slope of a line perpendicular to the line $2x - 3y + 5 = 0$ is",
+    "options": [
+      "$\\frac{2}{3}$",
+      "$-\\frac{2}{3}$",
+      "$\\frac{3}{2}$",
+      "$-\\frac{3}{2}$"
+    ],
+    "answer": 3,
+    "explanation": "The given line has slope $\\frac{2}{3}$. The slopes of perpendicular lines multiply to $-1$, so the required slope is $-\\frac{3}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Circle",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The radius of the circle $x^2 + y^2 - 6x + 4y - 12 = 0$ is",
+    "options": [
+      "$\\sqrt{13}$",
+      "$5$",
+      "$12$",
+      "$25$"
+    ],
+    "answer": 1,
+    "explanation": "Completing the squares gives $(x - 3)^2 + (y + 2)^2 = 9 + 4 + 12 = 25$, so the radius is $\\sqrt{25} = 5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The eccentricity of the ellipse $9x^2 + 25y^2 = 225$ is",
+    "options": [
+      "$\\frac{4}{5}$",
+      "$\\frac{3}{5}$",
+      "$\\frac{5}{4}$",
+      "$\\frac{16}{25}$"
+    ],
+    "answer": 0,
+    "explanation": "Dividing by 225 gives $\\frac{x^2}{25} + \\frac{y^2}{9} = 1$, so $a^2 = 25$ and $b^2 = 9$. Then $e = \\sqrt{1 - \\frac{b^2}{a^2}} = \\sqrt{\\frac{16}{25}} = \\frac{4}{5}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The angle between the vectors $\\vec{a} = \\hat{i} + \\hat{j}$ and $\\vec{b} = \\hat{j} + \\hat{k}$ is",
+    "options": [
+      "$30^\\circ$",
+      "$45^\\circ$",
+      "$60^\\circ$",
+      "$90^\\circ$"
+    ],
+    "answer": 2,
+    "explanation": "$\\cos\\theta = \\frac{\\vec{a} \\cdot \\vec{b}}{|\\vec{a}| |\\vec{b}|} = \\frac{1}{\\sqrt{2} \\times \\sqrt{2}} = \\frac{1}{2}$, so $\\theta = 60^\\circ$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The area of the parallelogram whose adjacent sides are $\\vec{a} = \\hat{i} + 2\\hat{j} + 3\\hat{k}$ and $\\vec{b} = 3\\hat{i} - 2\\hat{j} + \\hat{k}$ is (in square units)",
+    "options": [
+      "$2$",
+      "$4\\sqrt{3}$",
+      "$8\\sqrt{2}$",
+      "$8\\sqrt{3}$"
+    ],
+    "answer": 3,
+    "explanation": "$\\vec{a} \\times \\vec{b} = 8\\hat{i} + 8\\hat{j} - 8\\hat{k}$. The area is $|\\vec{a} \\times \\vec{b}| = \\sqrt{64 + 64 + 64} = 8\\sqrt{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The value of $\\lim_{x \\to 0} \\frac{1 - \\cos 4x}{x^2}$ is",
+    "options": [
+      "2",
+      "4",
+      "8",
+      "16"
+    ],
+    "answer": 2,
+    "explanation": "Since $1 - \\cos 4x = 2\\sin^2 2x$, the expression equals $2 (\\frac{\\sin 2x}{x})^2$. As $x \\to 0$, $\\frac{\\sin 2x}{x} \\to 2$, so the limit is $2 \\times 4 = 8$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $y = \\sin(x^2)$, then $\\frac{dy}{dx}$ equals",
+    "options": [
+      "$2x \\cos(x^2)$",
+      "$\\cos(x^2)$",
+      "$-2x \\cos(x^2)$",
+      "$2x \\sin(x^2)$"
+    ],
+    "answer": 0,
+    "explanation": "By the chain rule, $\\frac{dy}{dx} = \\cos(x^2) \\times \\frac{d}{dx}(x^2) = 2x \\cos(x^2)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The value of $\\int_0^1 x e^x dx$ is",
+    "options": [
+      "$1$",
+      "$e - 1$",
+      "$e$",
+      "$2e - 1$"
+    ],
+    "answer": 0,
+    "explanation": "Integrating by parts, $\\int x e^x dx = (x - 1)e^x$. Between the limits 0 and 1 this gives $0 - (-1) = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The local maximum value of the function $f(x) = 2x^3 - 9x^2 + 12x + 1$ is",
+    "options": [
+      "1",
+      "5",
+      "6",
+      "12"
+    ],
+    "answer": 2,
+    "explanation": "$f'(x) = 6x^2 - 18x + 12 = 6(x - 1)(x - 2)$ is zero at $x = 1$ and $x = 2$. Since $f''(x) = 12x - 18$ is negative at $x = 1$, the local maximum value is $f(1) = 2 - 9 + 12 + 1 = 6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The area of the region enclosed between the parabola $y^2 = 4x$ and the line $y = x$ is (in square units)",
+    "options": [
+      "$\\frac{32}{3}$",
+      "$8$",
+      "$\\frac{16}{3}$",
+      "$\\frac{8}{3}$"
+    ],
+    "answer": 3,
+    "explanation": "The curves meet at $x = 0$ and $x = 4$. The area is $\\int_0^4 (2\\sqrt{x} - x) dx = \\frac{32}{3} - 8 = \\frac{8}{3}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A ball is thrown vertically upward with a speed of 20 m/s. Taking $g = 10\\ \\mathrm{m/s^2}$ and neglecting air resistance, the maximum height it reaches is",
+    "options": [
+      "10 m",
+      "20 m",
+      "40 m",
+      "200 m"
+    ],
+    "answer": 1,
+    "explanation": "At the highest point the velocity is zero, so $h = \\frac{u^2}{2g} = \\frac{400}{20} = 20$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Friction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A block of mass 2 kg lies on a rough horizontal surface for which the coefficient of friction is 0.2. A horizontal force of 10 N is applied to it. Taking $g = 10\\ \\mathrm{m/s^2}$, the acceleration of the block is",
+    "options": [
+      "$3\\ \\mathrm{m/s^2}$",
+      "$4\\ \\mathrm{m/s^2}$",
+      "$5\\ \\mathrm{m/s^2}$",
+      "$7\\ \\mathrm{m/s^2}$"
+    ],
+    "answer": 0,
+    "explanation": "Friction $= \\mu mg = 0.2 \\times 2 \\times 10 = 4$ N. The net force is $10 - 4 = 6$ N, so $a = \\frac{6}{2} = 3\\ \\mathrm{m/s^2}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Collisions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A bullet of mass 10 g moving horizontally at 400 m/s strikes and gets embedded in a wooden block of mass 1.99 kg hanging at rest from a long string. Taking $g = 10\\ \\mathrm{m/s^2}$, the maximum height through which the block rises is",
+    "options": [
+      "5 cm",
+      "10 cm",
+      "20 cm",
+      "40 cm"
+    ],
+    "answer": 2,
+    "explanation": "By conservation of momentum, $0.01 \\times 400 = 2.00 \\times v$, so $v = 2$ m/s. Then by conservation of energy, $h = \\frac{v^2}{2g} = \\frac{4}{20} = 0.2$ m, that is 20 cm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Gravitation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "At what height above the Earth's surface does the acceleration due to gravity fall to one-fourth of its value at the surface? ($R$ is the radius of the Earth.)",
+    "options": [
+      "$R$",
+      "$2R$",
+      "$3R$",
+      "$4R$"
+    ],
+    "answer": 0,
+    "explanation": "$g_h = g \\frac{R^2}{(R + h)^2} = \\frac{g}{4}$ gives $R + h = 2R$, so $h = R$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "200 g of water at 90 °C is mixed with 300 g of water at 20 °C in an insulated vessel of negligible heat capacity. The final temperature of the mixture is",
+    "options": [
+      "41 °C",
+      "48 °C",
+      "55 °C",
+      "62 °C"
+    ],
+    "answer": 1,
+    "explanation": "Heat lost equals heat gained: $200(90 - T) = 300(T - 20)$, so $500T = 24000$ and $T = 48$ °C."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A Carnot engine works between a source at 500 K and a sink at 300 K. Its efficiency is",
+    "options": [
+      "30%",
+      "40%",
+      "60%",
+      "67%"
+    ],
+    "answer": 1,
+    "explanation": "$\\eta = 1 - \\frac{T_2}{T_1} = 1 - \\frac{300}{500} = 0.4$, that is 40%."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinetic Theory of Gases",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The rms speed of the molecules of an ideal gas at 27 °C is $v$. The temperature at which their rms speed becomes $2v$ is",
+    "options": [
+      "54 °C",
+      "108 °C",
+      "327 °C",
+      "927 °C"
+    ],
+    "answer": 3,
+    "explanation": "The rms speed is proportional to $\\sqrt{T}$ with $T$ in kelvin, so $T$ must become $4 \\times 300 = 1200$ K. This is $1200 - 273 = 927$ °C."
+  },
+  {
+    "subject": "physics",
+    "topic": "Sound",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An organ pipe closed at one end is 0.85 m long. If the speed of sound in air is 340 m/s and the end correction is neglected, its fundamental frequency is",
+    "options": [
+      "100 Hz",
+      "200 Hz",
+      "289 Hz",
+      "400 Hz"
+    ],
+    "answer": 0,
+    "explanation": "For a pipe closed at one end, $f = \\frac{v}{4L} = \\frac{340}{4 \\times 0.85} = 100$ Hz."
+  },
+  {
+    "subject": "physics",
+    "topic": "Lenses",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A convex lens of focal length 15 cm forms a real image three times the size of the object. The distance of the object from the lens is",
+    "options": [
+      "10 cm",
+      "15 cm",
+      "20 cm",
+      "60 cm"
+    ],
+    "answer": 2,
+    "explanation": "For a real image three times the size of the object, the image distance is $3u$. Then $\\frac{1}{u} + \\frac{1}{3u} = \\frac{1}{15}$, so $\\frac{4}{3u} = \\frac{1}{15}$ and $u = 20$ cm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Optics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In Young's double-slit experiment the slits are 0.5 mm apart, the screen is 1 m from the slits and light of wavelength 600 nm is used. The fringe width is",
+    "options": [
+      "0.12 mm",
+      "0.3 mm",
+      "0.6 mm",
+      "1.2 mm"
+    ],
+    "answer": 3,
+    "explanation": "$\\beta = \\frac{\\lambda D}{d} = \\frac{600 \\times 10^{-9} \\times 1}{0.5 \\times 10^{-3}} = 1.2 \\times 10^{-3}$ m, that is 1.2 mm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A cell of emf 12 V and internal resistance 1 $\\Omega$ is connected across a resistor of 5 $\\Omega$. The potential difference across the terminals of the cell is",
+    "options": [
+      "2 V",
+      "10 V",
+      "11 V",
+      "12 V"
+    ],
+    "answer": 1,
+    "explanation": "The current is $I = \\frac{E}{R + r} = \\frac{12}{6} = 2$ A. The terminal potential difference is $V = IR = 2 \\times 5 = 10$ V."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetic Effect of Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A straight wire 0.5 m long carrying a current of 4 A is placed at right angles to a uniform magnetic field of 0.2 T. The force on the wire is",
+    "options": [
+      "0.4 N",
+      "1.6 N",
+      "2.5 N",
+      "4 N"
+    ],
+    "answer": 0,
+    "explanation": "$F = BIL \\sin 90^\\circ = 0.2 \\times 4 \\times 0.5 = 0.4$ N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Alternating Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a series LCR circuit, $R = 30\\ \\Omega$, the inductive reactance is $80\\ \\Omega$ and the capacitive reactance is $40\\ \\Omega$. When the circuit is connected to a 200 V (rms) a.c. source, the rms current is",
+    "options": [
+      "1.33 A",
+      "2.5 A",
+      "4 A",
+      "5 A"
+    ],
+    "answer": 2,
+    "explanation": "$Z = \\sqrt{R^2 + (X_L - X_C)^2} = \\sqrt{30^2 + 40^2} = 50\\ \\Omega$. So $I = \\frac{V}{Z} = \\frac{200}{50} = 4$ A."
+  },
+  {
+    "subject": "physics",
+    "topic": "Photoelectric Effect",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Light of wavelength 310 nm falls on a metal surface whose work function is 2.0 eV. Taking $hc = 1240$ eV nm, the stopping potential is",
+    "options": [
+      "0.5 V",
+      "1.0 V",
+      "2.0 V",
+      "4.0 V"
+    ],
+    "answer": 2,
+    "explanation": "The photon energy is $\\frac{1240}{310} = 4.0$ eV, so the maximum kinetic energy of the photoelectrons is $4.0 - 2.0 = 2.0$ eV. The stopping potential is therefore 2.0 V."
+  },
+  {
+    "subject": "physics",
+    "topic": "Radioactivity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A radioactive sample has a half-life of 10 days. The fraction of the original nuclei that remains undecayed after 30 days is",
+    "options": [
+      "$\\frac{1}{3}$",
+      "$\\frac{1}{4}$",
+      "$\\frac{1}{6}$",
+      "$\\frac{1}{8}$"
+    ],
+    "answer": 3,
+    "explanation": "30 days is 3 half-lives, so the fraction left is $(\\frac{1}{2})^3 = \\frac{1}{8}$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Mole Concept",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "25 g of $\\mathrm{CaCO_3}$ (molar mass 100 g/mol) is decomposed completely by heating. The volume of $\\mathrm{CO_2}$ obtained at STP (molar volume 22.4 L) is",
+    "options": [
+      "2.8 L",
+      "5.6 L",
+      "11.2 L",
+      "22.4 L"
+    ],
+    "answer": 1,
+    "explanation": "$\\mathrm{CaCO_3 \\to CaO + CO_2}$, so 0.25 mol of $\\mathrm{CaCO_3}$ gives 0.25 mol of $\\mathrm{CO_2}$. Its volume at STP is $0.25 \\times 22.4 = 5.6$ L."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Ionic Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The pH of a 0.001 M solution of HCl at 25 °C is",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "11"
+    ],
+    "answer": 2,
+    "explanation": "HCl is a strong acid and ionises completely, so $[\\mathrm{H^+}] = 10^{-3}$ M. Therefore pH $= -\\log(10^{-3}) = 3$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Electrochemistry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A current of 2 A is passed through aqueous $\\mathrm{CuSO_4}$ for 965 s. The mass of copper deposited at the cathode is (atomic mass of Cu = 63.5, 1 F = 96500 C/mol)",
+    "options": [
+      "0.3175 g",
+      "0.635 g",
+      "1.27 g",
+      "6.35 g"
+    ],
+    "answer": 1,
+    "explanation": "Charge $= 2 \\times 965 = 1930$ C, which is 0.02 F. Since $\\mathrm{Cu^{2+} + 2e^- \\to Cu}$, this deposits 0.01 mol of copper, that is $0.01 \\times 63.5 = 0.635$ g."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Kinetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The rate constant of a first-order reaction is $0.0693\\ \\mathrm{min^{-1}}$. Its half-life is",
+    "options": [
+      "0.1 min",
+      "1 min",
+      "6.93 min",
+      "10 min"
+    ],
+    "answer": 3,
+    "explanation": "For a first-order reaction, $t_{1/2} = \\frac{0.693}{k} = \\frac{0.693}{0.0693} = 10$ min."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Metallurgy",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The chief ore of aluminium is",
+    "options": [
+      "Bauxite",
+      "Haematite",
+      "Galena",
+      "Cinnabar"
+    ],
+    "answer": 0,
+    "explanation": "Bauxite, a hydrated oxide of aluminium, is the main ore from which aluminium is extracted. Haematite, galena and cinnabar are ores of iron, lead and mercury respectively."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Redox Reactions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The oxidation number of chromium in $\\mathrm{K_2Cr_2O_7}$ is",
+    "options": [
+      "+6",
+      "+3",
+      "+7",
+      "+12"
+    ],
+    "answer": 0,
+    "explanation": "Taking K as +1 and O as -2, $2(+1) + 2x + 7(-2) = 0$, so $2x = 12$ and $x = +6$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Transition Metals",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of the following ions is colourless in aqueous solution?",
+    "options": [
+      "$\\mathrm{Cu^{2+}}$",
+      "$\\mathrm{Ni^{2+}}$",
+      "$\\mathrm{Cr^{3+}}$",
+      "$\\mathrm{Zn^{2+}}$"
+    ],
+    "answer": 3,
+    "explanation": "$\\mathrm{Zn^{2+}}$ has a completely filled $3d^{10}$ configuration, so no d-d transition is possible and it is colourless. The other three ions have partly filled $3d$ orbitals and are coloured."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Transition Metals",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The spin-only magnetic moment of a free $\\mathrm{Fe^{3+}}$ ion (atomic number of Fe = 26) is about",
+    "options": [
+      "1.73 BM",
+      "3.87 BM",
+      "4.90 BM",
+      "5.92 BM"
+    ],
+    "answer": 3,
+    "explanation": "$\\mathrm{Fe^{3+}}$ has the configuration $3d^5$ with $n = 5$ unpaired electrons. So $\\mu = \\sqrt{n(n + 2)} = \\sqrt{35}$, which is about 5.92 BM."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Organic Nomenclature",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The IUPAC name of $\\mathrm{CH_3CH(OH)CH_3}$ is",
+    "options": [
+      "Propan-1-ol",
+      "Propanal",
+      "Propan-2-ol",
+      "Propanone"
+    ],
+    "answer": 2,
+    "explanation": "The chain has three carbon atoms and the -OH group is on the second carbon, so the compound is propan-2-ol."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Organic Fundamentals",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The number of structural isomers having the molecular formula $\\mathrm{C_5H_{12}}$ is",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": 1,
+    "explanation": "There are three: pentane, 2-methylbutane and 2,2-dimethylpropane."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Hydrocarbons",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The major product formed when propene reacts with HBr in the absence of peroxide is",
+    "options": [
+      "2-Bromopropane",
+      "1-Bromopropane",
+      "1,2-Dibromopropane",
+      "3-Bromopropene"
+    ],
+    "answer": 0,
+    "explanation": "By Markovnikov's rule the hydrogen adds to the carbon of the double bond that already carries more hydrogen atoms. Bromine therefore goes to the middle carbon, giving 2-bromopropane."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Alcohols and Phenols",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of the following alcohols gives a positive iodoform test?",
+    "options": [
+      "Methanol",
+      "Propan-1-ol",
+      "Ethanol",
+      "2-Methylpropan-2-ol"
+    ],
+    "answer": 2,
+    "explanation": "Among alcohols, the iodoform test is given by those that contain the $\\mathrm{CH_3CH(OH)}$ group. Of the four, only ethanol ($\\mathrm{CH_3CH_2OH}$) has it."
+  },
+  {
+    "subject": "english",
+    "topic": "Tense",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Choose the correct option to complete the sentence: By the time we reached the station, the train ____.",
+    "options": [
+      "has already left",
+      "had already left",
+      "already leaves",
+      "will already leave"
+    ],
+    "answer": 1,
+    "explanation": "An action completed before another past action takes the past perfect tense, so \"had already left\" is correct."
+  },
+  {
+    "subject": "english",
+    "topic": "Subject-Verb Agreement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Choose the correct verb: The quality of these apples ____ not good.",
+    "options": [
+      "are",
+      "were",
+      "is",
+      "have been"
+    ],
+    "answer": 2,
+    "explanation": "The subject is the singular noun \"quality\", not \"apples\", so it takes the singular verb \"is\"."
+  },
+  {
+    "subject": "english",
+    "topic": "Prepositions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Choose the correct preposition: The clerk was accused ____ stealing money from the office.",
+    "options": [
+      "for",
+      "with",
+      "of",
+      "about"
+    ],
+    "answer": 2,
+    "explanation": "The verb \"accuse\" is followed by the preposition \"of\": a person is accused of doing something."
+  },
+  {
+    "subject": "english",
+    "topic": "Voice",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The passive form of the sentence \"Someone has stolen my bicycle.\" is",
+    "options": [
+      "My bicycle was stolen.",
+      "My bicycle had been stolen.",
+      "My bicycle is being stolen.",
+      "My bicycle has been stolen."
+    ],
+    "answer": 3,
+    "explanation": "The present perfect active \"has stolen\" becomes \"has been stolen\" in the passive, and the unknown doer \"someone\" is left out."
+  },
+  {
+    "subject": "english",
+    "topic": "Reported Speech",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Choose the correct reported form: She said to me, \"Where did you go yesterday?\"",
+    "options": [
+      "She asked me where I had gone the previous day.",
+      "She asked me where had I gone the previous day.",
+      "She asked me where did I go yesterday.",
+      "She asked me where I have gone the previous day."
+    ],
+    "answer": 0,
+    "explanation": "A reported question uses statement word order, the past simple shifts to the past perfect, and \"yesterday\" becomes \"the previous day\"."
+  },
+  {
+    "subject": "english",
+    "topic": "Conditionals",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Choose the correct option to complete the sentence: If she had studied harder, she ____ the exam.",
+    "options": [
+      "would pass",
+      "will pass",
+      "had passed",
+      "would have passed"
+    ],
+    "answer": 3,
+    "explanation": "This is the third conditional, an unreal condition in the past: \"if\" + past perfect is followed by \"would have\" + past participle."
+  },
+  {
+    "subject": "english",
+    "topic": "Tense",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Choose the correct option to complete the sentence: She ____ in this school since 2018.",
+    "options": [
+      "is teaching",
+      "has been teaching",
+      "teaches",
+      "was teaching"
+    ],
+    "answer": 1,
+    "explanation": "An action that began in the past and still continues, marked here by \"since\", takes the present perfect continuous tense."
+  },
+  {
+    "subject": "english",
+    "topic": "Synonyms",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Choose the word closest in meaning to CANDID.",
+    "options": [
+      "Frank",
+      "Secretive",
+      "Clever",
+      "Rude"
+    ],
+    "answer": 0,
+    "explanation": "\"Candid\" means open and honest in what one says, which is also the meaning of \"frank\"."
+  },
+  {
+    "subject": "english",
+    "topic": "Antonyms",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Choose the word opposite in meaning to EXPAND.",
+    "options": [
+      "Enlarge",
+      "Extend",
+      "Contract",
+      "Stretch"
+    ],
+    "answer": 2,
+    "explanation": "\"Expand\" means to become larger, while \"contract\" means to become smaller. The other three words are close in meaning to \"expand\"."
+  },
+  {
+    "subject": "english",
+    "topic": "Sentence Completion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Choose the pair of words that best completes the sentence: Although the evidence against him was ____, the jury remained ____ and asked for more proof.",
+    "options": [
+      "weak ... doubtful",
+      "strong ... satisfied",
+      "little ... certain",
+      "overwhelming ... unconvinced"
+    ],
+    "answer": 3,
+    "explanation": "\"Although\" signals a contrast, and asking for more proof shows that the jury was not persuaded. Only \"overwhelming ... unconvinced\" gives both the contrast and that meaning."
+  }
+]

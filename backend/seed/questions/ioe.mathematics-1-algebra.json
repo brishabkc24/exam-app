@@ -1,0 +1,1218 @@
+[
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $A = \\{1, 2, 3, 4, 5\\}$ and $B = \\{4, 5, 6, 7\\}$, then $A - B$ is",
+    "options": [
+      "$\\{6, 7\\}$",
+      "$\\{4, 5\\}$",
+      "$\\{1, 2, 3\\}$",
+      "$\\{1, 2, 3, 6, 7\\}$"
+    ],
+    "answer": 2,
+    "explanation": "$A - B$ contains the elements of $A$ that are not in $B$. Removing 4 and 5 from $A$ leaves $\\{1, 2, 3\\}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The number of proper subsets of a set that has 5 elements is",
+    "options": [
+      "32",
+      "30",
+      "25",
+      "31"
+    ],
+    "answer": 3,
+    "explanation": "A set with $n$ elements has $2^n$ subsets, and all of them except the set itself are proper. So the number is $2^5 - 1 = 31$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $n(A) = 3$ and $n(B) = 4$, the number of relations from $A$ to $B$ is",
+    "options": [
+      "$2^7$",
+      "$2^{12}$",
+      "$3^4$",
+      "$4^3$"
+    ],
+    "answer": 1,
+    "explanation": "$A \\times B$ has $3 \\times 4 = 12$ ordered pairs, and every subset of $A \\times B$ is a relation from $A$ to $B$. So there are $2^{12}$ relations."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The number of one-one functions from a set of 3 elements to a set of 5 elements is",
+    "options": [
+      "125",
+      "243",
+      "10",
+      "60"
+    ],
+    "answer": 3,
+    "explanation": "The first element can be mapped in 5 ways, the second in 4 and the third in 3, so the number is $5 \\times 4 \\times 3 = 60$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The number of onto functions from a set of 4 elements to a set of 3 elements is",
+    "options": [
+      "36",
+      "81",
+      "24",
+      "64"
+    ],
+    "answer": 0,
+    "explanation": "Of the $3^4 = 81$ functions, those that miss at least one element of the codomain number $3 \\cdot 2^4 - 3 \\cdot 1^4 = 45$. So $81 - 45 = 36$ are onto."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a group of 80 students, 40 play football, 35 play cricket and 30 play volleyball. Also, 15 play football and cricket, 12 play cricket and volleyball, 10 play football and volleyball, and 5 play all three. The number of students who play none of these games is",
+    "options": [
+      "5",
+      "12",
+      "7",
+      "17"
+    ],
+    "answer": 2,
+    "explanation": "$n(F \\cup C \\cup V) = 40 + 35 + 30 - 15 - 12 - 10 + 5 = 73$. So $80 - 73 = 7$ students play none of the games."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $n(A) = 20$, $n(B) = 15$ and $n(A \\cup B) = 28$, then the number of elements that belong to exactly one of the sets $A$ and $B$ is",
+    "options": [
+      "21",
+      "7",
+      "13",
+      "35"
+    ],
+    "answer": 0,
+    "explanation": "$n(A \\cap B) = 20 + 15 - 28 = 7$. The elements in exactly one of the sets number $n(A \\cup B) - n(A \\cap B) = 28 - 7 = 21$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The domain of the real function $f(x) = \\frac{\\sqrt{x - 2}}{x - 5}$ is",
+    "options": [
+      "$(2, \\infty)$",
+      "$[2, \\infty)$",
+      "$[2, 5) \\cup (5, \\infty)$",
+      "$(-\\infty, 5) \\cup (5, \\infty)$"
+    ],
+    "answer": 2,
+    "explanation": "The square root needs $x - 2 \\ge 0$, so $x \\ge 2$, and the denominator needs $x \\ne 5$. Hence the domain is $[2, 5) \\cup (5, \\infty)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The domain of the real function $f(x) = \\sqrt{\\frac{x - 1}{4 - x}}$ is",
+    "options": [
+      "$[1, 4]$",
+      "$[1, 4)$",
+      "$(1, 4)$",
+      "$(-\\infty, 1] \\cup (4, \\infty)$"
+    ],
+    "answer": 1,
+    "explanation": "We need $\\frac{x - 1}{4 - x} \\ge 0$ with $x \\ne 4$. The fraction is non-negative only for $1 \\le x < 4$, so the domain is $[1, 4)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The range of the function $f(x) = \\frac{x}{1 + x^2}$, where $x$ is any real number, is",
+    "options": [
+      "$[-1, 1]$",
+      "$\\left(-\\frac{1}{2}, \\frac{1}{2}\\right)$",
+      "$\\left[0, \\frac{1}{2}\\right]$",
+      "$\\left[-\\frac{1}{2}, \\frac{1}{2}\\right]$"
+    ],
+    "answer": 3,
+    "explanation": "Let $y = \\frac{x}{1 + x^2}$, so $yx^2 - x + y = 0$. For real $x$ the discriminant $1 - 4y^2 \\ge 0$, which gives $-\\frac{1}{2} \\le y \\le \\frac{1}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $A = [1, 5]$ and $B = (3, 8)$ are intervals of real numbers, then $A \\cap B$ is",
+    "options": [
+      "$(3, 5]$",
+      "$[3, 5]$",
+      "$(3, 5)$",
+      "$[1, 8)$"
+    ],
+    "answer": 0,
+    "explanation": "$A \\cap B$ contains the numbers with $1 \\le x \\le 5$ and $3 < x < 8$, that is $3 < x \\le 5$, which is $(3, 5]$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $f(x) = 2x + 3$ and $g(x) = x^2$, then $(f \\circ g)(2)$ equals",
+    "options": [
+      "49",
+      "28",
+      "11",
+      "19"
+    ],
+    "answer": 2,
+    "explanation": "$(f \\circ g)(2) = f(g(2)) = f(4) = 2 \\times 4 + 3 = 11$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $f(x) = \\frac{2x + 3}{x - 1}$ for $x \\ne 1$, then $f^{-1}(x)$ equals",
+    "options": [
+      "$\\frac{x + 3}{x - 2}$",
+      "$\\frac{x - 3}{x + 2}$",
+      "$\\frac{x - 1}{2x + 3}$",
+      "$\\frac{2x - 3}{x + 1}$"
+    ],
+    "answer": 0,
+    "explanation": "Let $y = \\frac{2x + 3}{x - 1}$. Then $xy - y = 2x + 3$, so $x(y - 2) = y + 3$ and $x = \\frac{y + 3}{y - 2}$. Hence $f^{-1}(x) = \\frac{x + 3}{x - 2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Let $A = \\{-2, -1, 0, 1, 2\\}$ and $B = \\{0, 1, 4\\}$. The function $f: A \\to B$ defined by $f(x) = x^2$ is",
+    "options": [
+      "one-one but not onto",
+      "both one-one and onto",
+      "onto but not one-one",
+      "neither one-one nor onto"
+    ],
+    "answer": 2,
+    "explanation": "$f(-2) = f(2) = 4$, so $f$ is not one-one. The values taken are 0, 1 and 4, which is all of $B$, so $f$ is onto."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The function $f: \\mathbb{N} \\to \\mathbb{N}$ defined by $f(n) = 2n + 3$, where $\\mathbb{N}$ is the set of natural numbers, is",
+    "options": [
+      "onto but not one-one",
+      "both one-one and onto",
+      "one-one but not onto",
+      "neither one-one nor onto"
+    ],
+    "answer": 2,
+    "explanation": "If $2a + 3 = 2b + 3$ then $a = b$, so $f$ is one-one. Every value $2n + 3$ is at least 5, so numbers such as 1 have no pre-image and $f$ is not onto."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of the following is an odd function of the real variable $x$?",
+    "options": [
+      "$x^2 + 1$",
+      "$x^3 + 1$",
+      "$x^3 - 2x$",
+      "$|x|$"
+    ],
+    "answer": 2,
+    "explanation": "A function is odd if $f(-x) = -f(x)$. For $f(x) = x^3 - 2x$, $f(-x) = -x^3 + 2x = -f(x)$; $x^2 + 1$ and $|x|$ are even, and $x^3 + 1$ is neither."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For real $x$, let $[x]$ denote the greatest integer not exceeding $x$. The fundamental period (the smallest positive period) of the function $f(x) = x - [x]$ is",
+    "options": [
+      "$2$",
+      "$1$",
+      "$\\frac{1}{2}$",
+      "$3$"
+    ],
+    "answer": 1,
+    "explanation": "$f(x + 1) = x + 1 - [x + 1] = x + 1 - [x] - 1 = f(x)$, and no smaller positive number works because $f$ rises from 0 towards 1 on $[0, 1)$. So the period is 1."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A function $f$ satisfies $f(x + 3) = f(x)$ for all real $x$, and $f(x) = x^2$ for $0 \\le x < 3$. The value of $f(10)$ is",
+    "options": [
+      "100",
+      "4",
+      "9",
+      "1"
+    ],
+    "answer": 3,
+    "explanation": "Because the period is 3, $f(10) = f(7) = f(4) = f(1)$. Since $0 \\le 1 < 3$, $f(1) = 1^2 = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $f(x) + 2f\\left(\\frac{1}{x}\\right) = 3x$ for all $x \\ne 0$, then $f(2)$ equals",
+    "options": [
+      "$-1$",
+      "$1$",
+      "$2$",
+      "$-2$"
+    ],
+    "answer": 0,
+    "explanation": "Putting $x = 2$ and $x = \\frac{1}{2}$ gives $f(2) + 2f\\left(\\frac{1}{2}\\right) = 6$ and $f\\left(\\frac{1}{2}\\right) + 2f(2) = \\frac{3}{2}$. Twice the second minus the first gives $3f(2) = 3 - 6 = -3$, so $f(2) = -1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "On the set $A = \\{1, 2, 3\\}$, the relation $R = \\{(1,1), (2,2), (3,3), (1,2), (2,1), (2,3), (3,2)\\}$ is",
+    "options": [
+      "an equivalence relation",
+      "reflexive and transitive but not symmetric",
+      "reflexive and symmetric but not transitive",
+      "symmetric and transitive but not reflexive"
+    ],
+    "answer": 2,
+    "explanation": "Every pair $(a, a)$ is present, so $R$ is reflexive, and each pair appears with its reverse, so it is symmetric. But $(1, 2)$ and $(2, 3)$ are in $R$ while $(1, 3)$ is not, so it is not transitive."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For any two sets $A$ and $B$, the set $A - (A - B)$ is equal to",
+    "options": [
+      "$A \\cap B$",
+      "$A \\cup B$",
+      "$B - A$",
+      "$A - B$"
+    ],
+    "answer": 0,
+    "explanation": "$A - B$ is the part of $A$ that lies outside $B$. Removing that part from $A$ leaves the part of $A$ inside $B$, which is $A \\cap B$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $f(x) = \\frac{x - 1}{x + 1}$ for $x \\ne -1$, then $f(f(x))$, wherever it is defined, equals",
+    "options": [
+      "$\\frac{1}{x}$",
+      "$x$",
+      "$-x$",
+      "$-\\frac{1}{x}$"
+    ],
+    "answer": 3,
+    "explanation": "$f(f(x)) = \\frac{\\frac{x - 1}{x + 1} - 1}{\\frac{x - 1}{x + 1} + 1} = \\frac{(x - 1) - (x + 1)}{(x - 1) + (x + 1)} = \\frac{-2}{2x} = -\\frac{1}{x}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $\\alpha$ and $\\beta$ are the roots of $2x^2 - 7x + 3 = 0$, then $\\alpha + \\beta + \\alpha\\beta$ equals",
+    "options": [
+      "$5$",
+      "$2$",
+      "$\\frac{7}{2}$",
+      "$10$"
+    ],
+    "answer": 0,
+    "explanation": "$\\alpha + \\beta = \\frac{7}{2}$ and $\\alpha\\beta = \\frac{3}{2}$, so the value is $\\frac{7}{2} + \\frac{3}{2} = 5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $\\alpha$ and $\\beta$ are the roots of $x^2 - 5x + 3 = 0$, then $\\alpha^2 + \\beta^2$ equals",
+    "options": [
+      "25",
+      "19",
+      "31",
+      "22"
+    ],
+    "answer": 1,
+    "explanation": "$\\alpha + \\beta = 5$ and $\\alpha\\beta = 3$. So $\\alpha^2 + \\beta^2 = (\\alpha + \\beta)^2 - 2\\alpha\\beta = 25 - 6 = 19$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The roots of the equation $x^2 - 6x + 4 = 0$ are $\\alpha$ and $\\beta$. The value of $\\frac{\\alpha}{\\beta} + \\frac{\\beta}{\\alpha}$ is",
+    "options": [
+      "7",
+      "9",
+      "5",
+      "8"
+    ],
+    "answer": 0,
+    "explanation": "$\\alpha + \\beta = 6$ and $\\alpha\\beta = 4$. So $\\frac{\\alpha}{\\beta} + \\frac{\\beta}{\\alpha} = \\frac{(\\alpha + \\beta)^2 - 2\\alpha\\beta}{\\alpha\\beta} = \\frac{36 - 8}{4} = 7$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The roots of the equation $2x^2 - 5x + 4 = 0$ are",
+    "options": [
+      "non-real (imaginary) and unequal",
+      "real and equal",
+      "real, rational and unequal",
+      "real, irrational and unequal"
+    ],
+    "answer": 0,
+    "explanation": "The discriminant is $b^2 - 4ac = 25 - 32 = -7 < 0$, so the roots are non-real and unequal (a conjugate pair)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If the equation $x^2 - 2(k + 1)x + k + 7 = 0$ has equal roots and $k > 0$, then $k$ equals",
+    "options": [
+      "3",
+      "6",
+      "1",
+      "2"
+    ],
+    "answer": 3,
+    "explanation": "Equal roots need $4(k + 1)^2 - 4(k + 7) = 0$, that is $k^2 + k - 6 = 0$, so $(k + 3)(k - 2) = 0$. Since $k > 0$, $k = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The quadratic equation with rational coefficients, one of whose roots is $3 - \\sqrt{2}$, is",
+    "options": [
+      "$x^2 + 6x + 7 = 0$",
+      "$x^2 - 6x + 11 = 0$",
+      "$x^2 - 6x - 7 = 0$",
+      "$x^2 - 6x + 7 = 0$"
+    ],
+    "answer": 3,
+    "explanation": "With rational coefficients the other root is $3 + \\sqrt{2}$. The sum of the roots is 6 and the product is $9 - 2 = 7$, so the equation is $x^2 - 6x + 7 = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $\\alpha$ and $\\beta$ are the roots of $x^2 - 4x + 2 = 0$, the equation whose roots are $\\alpha^2$ and $\\beta^2$ is",
+    "options": [
+      "$x^2 - 16x + 4 = 0$",
+      "$x^2 - 12x + 2 = 0$",
+      "$x^2 + 12x + 4 = 0$",
+      "$x^2 - 12x + 4 = 0$"
+    ],
+    "answer": 3,
+    "explanation": "$\\alpha + \\beta = 4$ and $\\alpha\\beta = 2$. So $\\alpha^2 + \\beta^2 = 16 - 4 = 12$ and $\\alpha^2\\beta^2 = 4$, which gives $x^2 - 12x + 4 = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If one root of $x^2 - 6x + k = 0$ is twice the other, then $k$ equals",
+    "options": [
+      "9",
+      "12",
+      "8",
+      "4"
+    ],
+    "answer": 2,
+    "explanation": "Let the roots be $r$ and $2r$. Then $3r = 6$, so $r = 2$, and $k = r \\cdot 2r = 8$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If the roots of $3x^2 + 7x + (k - 2) = 0$ are reciprocals of each other, then $k$ equals",
+    "options": [
+      "$3$",
+      "$1$",
+      "$-1$",
+      "$5$"
+    ],
+    "answer": 3,
+    "explanation": "Reciprocal roots have product 1, so $\\frac{k - 2}{3} = 1$ and $k = 5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The equations $x^2 - 5x + 6 = 0$ and $x^2 - 7x + k = 0$ have a common root. The sum of all possible values of $k$ is",
+    "options": [
+      "10",
+      "22",
+      "12",
+      "24"
+    ],
+    "answer": 1,
+    "explanation": "The roots of $x^2 - 5x + 6 = 0$ are 2 and 3. If 2 is common, $4 - 14 + k = 0$ gives $k = 10$; if 3 is common, $9 - 21 + k = 0$ gives $k = 12$. The sum is 22."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The solution set of the inequality $x^2 - x - 12 \\le 0$, for real $x$, is",
+    "options": [
+      "$(-\\infty, -3] \\cup [4, \\infty)$",
+      "$[-4, 3]$",
+      "$(-3, 4)$",
+      "$[-3, 4]$"
+    ],
+    "answer": 3,
+    "explanation": "$x^2 - x - 12 = (x - 4)(x + 3) \\le 0$ holds between the roots, so $-3 \\le x \\le 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The number of integers $x$ that satisfy $x^2 - 7x + 6 < 0$ is",
+    "options": [
+      "5",
+      "4",
+      "6",
+      "3"
+    ],
+    "answer": 1,
+    "explanation": "$(x - 1)(x - 6) < 0$ gives $1 < x < 6$. The integers are 2, 3, 4 and 5, so there are 4."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The solution set of the inequality $\\frac{x - 1}{x + 2} > 2$, for real $x$, is",
+    "options": [
+      "$(-5, -2)$",
+      "$(-\\infty, -5)$",
+      "$(-\\infty, -5) \\cup (-2, \\infty)$",
+      "$(-2, \\infty)$"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{x - 1}{x + 2} - 2 = \\frac{-x - 5}{x + 2} > 0$ means $\\frac{x + 5}{x + 2} < 0$, which holds for $-5 < x < -2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The set of all real values of $k$ for which the equation $x^2 + kx + 9 = 0$ has no real root is",
+    "options": [
+      "$[-6, 6]$",
+      "$(-\\infty, -6) \\cup (6, \\infty)$",
+      "$(-3, 3)$",
+      "$(-6, 6)$"
+    ],
+    "answer": 3,
+    "explanation": "No real root means the discriminant is negative: $k^2 - 36 < 0$, so $-6 < k < 6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The roots of the equation $x^2 - px + 15 = 0$ differ by 2. If $p > 0$, then $p$ equals",
+    "options": [
+      "8",
+      "6",
+      "16",
+      "4"
+    ],
+    "answer": 0,
+    "explanation": "$(\\alpha - \\beta)^2 = (\\alpha + \\beta)^2 - 4\\alpha\\beta = p^2 - 60 = 4$, so $p^2 = 64$ and, as $p > 0$, $p = 8$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $2 + 3i$ is a root of $x^2 + px + q = 0$, where $p$ and $q$ are real, then $p + q$ equals",
+    "options": [
+      "$17$",
+      "$-9$",
+      "$9$",
+      "$13$"
+    ],
+    "answer": 2,
+    "explanation": "With real coefficients the other root is $2 - 3i$. The sum of the roots is $4 = -p$, so $p = -4$; the product is $4 + 9 = 13 = q$. Hence $p + q = 9$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The value of $i^{35}$, where $i = \\sqrt{-1}$, is",
+    "options": [
+      "$i$",
+      "$-i$",
+      "$1$",
+      "$-1$"
+    ],
+    "answer": 1,
+    "explanation": "$i^{35} = (i^4)^8 \\cdot i^3 = i^3 = -i$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The product $(2 + 3i)(1 - 2i)$ equals",
+    "options": [
+      "$8 + i$",
+      "$8 - i$",
+      "$-4 - i$",
+      "$2 - 6i$"
+    ],
+    "answer": 1,
+    "explanation": "$(2 + 3i)(1 - 2i) = 2 - 4i + 3i - 6i^2 = 2 - i + 6 = 8 - i$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The value of $\\frac{3 + 4i}{1 - 2i}$, written in the form $a + ib$, is",
+    "options": [
+      "$1 + 2i$",
+      "$-1 - 2i$",
+      "$-1 + 2i$",
+      "$\\frac{11}{5} - \\frac{2}{5}i$"
+    ],
+    "answer": 2,
+    "explanation": "Multiply top and bottom by $1 + 2i$: $\\frac{(3 + 4i)(1 + 2i)}{1 + 4} = \\frac{3 + 10i - 8}{5} = \\frac{-5 + 10i}{5} = -1 + 2i$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The modulus of the complex number $\\frac{(1 + i)(2 + i)}{3 - i}$ is",
+    "options": [
+      "$\\sqrt{2}$",
+      "$1$",
+      "$\\frac{1}{2}$",
+      "$2$"
+    ],
+    "answer": 1,
+    "explanation": "The modulus of a product or quotient is the product or quotient of the moduli: $\\frac{\\sqrt{2} \\cdot \\sqrt{5}}{\\sqrt{10}} = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The principal argument of the complex number $-1 + i\\sqrt{3}$ is",
+    "options": [
+      "$\\frac{2\\pi}{3}$",
+      "$\\frac{\\pi}{3}$",
+      "$-\\frac{\\pi}{3}$",
+      "$\\frac{5\\pi}{6}$"
+    ],
+    "answer": 0,
+    "explanation": "The point $(-1, \\sqrt{3})$ lies in the second quadrant and $\\tan^{-1}\\sqrt{3} = \\frac{\\pi}{3}$, so the argument is $\\pi - \\frac{\\pi}{3} = \\frac{2\\pi}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $z = 2 + 5i$, then $z - \\bar{z}$ equals",
+    "options": [
+      "$10i$",
+      "$-10i$",
+      "$4$",
+      "$10$"
+    ],
+    "answer": 0,
+    "explanation": "$\\bar{z} = 2 - 5i$, so $z - \\bar{z} = (2 + 5i) - (2 - 5i) = 10i$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The polar form of the complex number $-\\sqrt{3} + i$ is",
+    "options": [
+      "$2\\left(\\cos\\frac{\\pi}{6} + i\\sin\\frac{\\pi}{6}\\right)$",
+      "$2\\left(\\cos\\frac{2\\pi}{3} + i\\sin\\frac{2\\pi}{3}\\right)$",
+      "$2\\left(\\cos\\frac{5\\pi}{6} + i\\sin\\frac{5\\pi}{6}\\right)$",
+      "$2\\left(\\cos\\frac{\\pi}{6} - i\\sin\\frac{\\pi}{6}\\right)$"
+    ],
+    "answer": 2,
+    "explanation": "$r = \\sqrt{3 + 1} = 2$. The point $(-\\sqrt{3}, 1)$ is in the second quadrant with $\\tan\\theta = -\\frac{1}{\\sqrt{3}}$, so $\\theta = \\frac{5\\pi}{6}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The value of $\\left(\\cos\\frac{\\pi}{12} + i\\sin\\frac{\\pi}{12}\\right)^8$ is",
+    "options": [
+      "$\\frac{1}{2} + \\frac{\\sqrt{3}}{2}i$",
+      "$-\\frac{1}{2} - \\frac{\\sqrt{3}}{2}i$",
+      "$\\frac{\\sqrt{3}}{2} + \\frac{1}{2}i$",
+      "$-\\frac{1}{2} + \\frac{\\sqrt{3}}{2}i$"
+    ],
+    "answer": 3,
+    "explanation": "By De Moivre's theorem the value is $\\cos\\frac{8\\pi}{12} + i\\sin\\frac{8\\pi}{12} = \\cos\\frac{2\\pi}{3} + i\\sin\\frac{2\\pi}{3} = -\\frac{1}{2} + \\frac{\\sqrt{3}}{2}i$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The value of $\\frac{(1 + i)^6}{(1 - i)^4}$ is",
+    "options": [
+      "$2i$",
+      "$-2i$",
+      "$2$",
+      "$-2$"
+    ],
+    "answer": 0,
+    "explanation": "$(1 + i)^2 = 2i$, so $(1 + i)^6 = (2i)^3 = -8i$. $(1 - i)^2 = -2i$, so $(1 - i)^4 = (-2i)^2 = -4$. The quotient is $\\frac{-8i}{-4} = 2i$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The square roots of the complex number $-8 - 6i$ are",
+    "options": [
+      "$\\pm(1 + 3i)$",
+      "$\\pm(1 - 3i)$",
+      "$\\pm(3 - i)$",
+      "$\\pm(3 + i)$"
+    ],
+    "answer": 1,
+    "explanation": "$(1 - 3i)^2 = 1 - 6i + 9i^2 = -8 - 6i$, so the square roots are $\\pm(1 - 3i)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $\\omega$ is a non-real cube root of unity, then $\\omega^{10} + \\omega^{20}$ equals",
+    "options": [
+      "$-1$",
+      "$0$",
+      "$1$",
+      "$2$"
+    ],
+    "answer": 0,
+    "explanation": "Since $\\omega^3 = 1$, $\\omega^{10} = \\omega$ and $\\omega^{20} = \\omega^2$. Then $\\omega + \\omega^2 = -1$ because $1 + \\omega + \\omega^2 = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $\\omega$ is a non-real cube root of unity, then $(3 + 5\\omega + 3\\omega^2)^3$ equals",
+    "options": [
+      "$-8$",
+      "$8\\omega$",
+      "$8\\omega^2$",
+      "$8$"
+    ],
+    "answer": 3,
+    "explanation": "$3 + 5\\omega + 3\\omega^2 = 3(1 + \\omega + \\omega^2) + 2\\omega = 2\\omega$. So the value is $(2\\omega)^3 = 8\\omega^3 = 8$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $\\omega$ is a non-real cube root of unity, then $\\frac{1}{1 + \\omega} + \\frac{1}{1 + \\omega^2}$ equals",
+    "options": [
+      "$-1$",
+      "$1$",
+      "$0$",
+      "$2$"
+    ],
+    "answer": 1,
+    "explanation": "$1 + \\omega = -\\omega^2$ and $1 + \\omega^2 = -\\omega$. The sum is $-\\frac{1}{\\omega^2} - \\frac{1}{\\omega} = -\\frac{\\omega + \\omega^2}{\\omega^3} = -\\frac{-1}{1} = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $z = x + iy$, where $x$ and $y$ are real, satisfies $|z - 2| = |z + 2i|$, then",
+    "options": [
+      "$x + y = 0$",
+      "$x - y = 0$",
+      "$x + y = 2$",
+      "$x - y = 2$"
+    ],
+    "answer": 0,
+    "explanation": "Squaring, $(x - 2)^2 + y^2 = x^2 + (y + 2)^2$ gives $-4x + 4 = 4y + 4$, so $x + y = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $x$ and $y$ are real and $(x + iy)(2 - 3i) = 4 + 7i$, then $x + y$ equals",
+    "options": [
+      "$1$",
+      "$-1$",
+      "$3$",
+      "$-3$"
+    ],
+    "answer": 0,
+    "explanation": "$x + iy = \\frac{4 + 7i}{2 - 3i} = \\frac{(4 + 7i)(2 + 3i)}{13} = \\frac{-13 + 26i}{13} = -1 + 2i$. So $x + y = -1 + 2 = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $z = 2 - 3i$, then the value of $z^3 - 4z^2 + 13z + 5$ is",
+    "options": [
+      "$0$",
+      "$13$",
+      "$5$",
+      "$18$"
+    ],
+    "answer": 2,
+    "explanation": "$z - 2 = -3i$ gives $(z - 2)^2 = -9$, so $z^2 - 4z + 13 = 0$. Then $z^3 - 4z^2 + 13z + 5 = z(z^2 - 4z + 13) + 5 = 5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The multiplicative inverse of the complex number $3 - 4i$ is",
+    "options": [
+      "$\\frac{3 - 4i}{25}$",
+      "$\\frac{-3 + 4i}{25}$",
+      "$3 + 4i$",
+      "$\\frac{3 + 4i}{25}$"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{1}{3 - 4i} = \\frac{3 + 4i}{(3 - 4i)(3 + 4i)} = \\frac{3 + 4i}{25}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The smallest positive integer $n$ for which $(\\sqrt{3} + i)^n$ is a real number is",
+    "options": [
+      "3",
+      "12",
+      "6",
+      "4"
+    ],
+    "answer": 2,
+    "explanation": "$\\sqrt{3} + i = 2\\left(\\cos\\frac{\\pi}{6} + i\\sin\\frac{\\pi}{6}\\right)$, so the $n$th power has argument $\\frac{n\\pi}{6}$. It is real when $\\sin\\frac{n\\pi}{6} = 0$, which first happens at $n = 6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which term of the arithmetic progression $5, 9, 13, \\ldots$ is 101?",
+    "options": [
+      "24th",
+      "26th",
+      "23rd",
+      "25th"
+    ],
+    "answer": 3,
+    "explanation": "$t_n = 5 + (n - 1) \\cdot 4 = 101$ gives $n - 1 = 24$, so $n = 25$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The 5th term of an arithmetic progression is 17 and its 9th term is 33. Its 20th term is",
+    "options": [
+      "81",
+      "77",
+      "73",
+      "80"
+    ],
+    "answer": 1,
+    "explanation": "$a + 4d = 17$ and $a + 8d = 33$ give $d = 4$ and $a = 1$. So $t_{20} = 1 + 19 \\times 4 = 77$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The sum of all two-digit natural numbers that are divisible by 7 is",
+    "options": [
+      "735",
+      "721",
+      "728",
+      "742"
+    ],
+    "answer": 2,
+    "explanation": "The numbers are $14, 21, \\ldots, 98$, an arithmetic progression of 13 terms. The sum is $\\frac{13}{2}(14 + 98) = 728$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Five arithmetic means are inserted between 8 and 26. The fourth of these means is",
+    "options": [
+      "17",
+      "20",
+      "23",
+      "22"
+    ],
+    "answer": 1,
+    "explanation": "With the 5 means there are 7 terms, so $26 = 8 + 6d$ and $d = 3$. The fourth mean is $8 + 4 \\times 3 = 20$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The 6th term of the geometric progression $2, 6, 18, \\ldots$ is",
+    "options": [
+      "162",
+      "1458",
+      "486",
+      "243"
+    ],
+    "answer": 2,
+    "explanation": "$a = 2$ and $r = 3$, so $t_6 = 2 \\cdot 3^5 = 486$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The 3rd term of a geometric progression of real numbers is 12 and its 6th term is 96. Its 9th term is",
+    "options": [
+      "384",
+      "1536",
+      "576",
+      "768"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{t_6}{t_3} = r^3 = 8$, so $r = 2$. Then $t_9 = t_6 \\cdot r^3 = 96 \\times 8 = 768$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The sum of the first 8 terms of the geometric progression $3, 6, 12, \\ldots$ is",
+    "options": [
+      "768",
+      "765",
+      "381",
+      "762"
+    ],
+    "answer": 1,
+    "explanation": "$S_8 = \\frac{a(r^8 - 1)}{r - 1} = \\frac{3(256 - 1)}{2 - 1} = 765$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The sum to infinity of the geometric series $9 + 3 + 1 + \\frac{1}{3} + \\cdots$ is",
+    "options": [
+      "$27$",
+      "$13$",
+      "$12$",
+      "$\\frac{27}{2}$"
+    ],
+    "answer": 3,
+    "explanation": "$a = 9$ and $r = \\frac{1}{3}$, so $S_\\infty = \\frac{a}{1 - r} = \\frac{9}{2/3} = \\frac{27}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The first term of an infinite geometric series is 6 and its sum to infinity is 9. Its common ratio is",
+    "options": [
+      "$\\frac{2}{3}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{1}{3}$",
+      "$\\frac{3}{2}$"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{6}{1 - r} = 9$ gives $1 - r = \\frac{2}{3}$, so $r = \\frac{1}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The recurring decimal $0.2777\\ldots$, in which the digit 7 repeats for ever, is equal to",
+    "options": [
+      "$\\frac{3}{11}$",
+      "$\\frac{5}{18}$",
+      "$\\frac{7}{25}$",
+      "$\\frac{2}{7}$"
+    ],
+    "answer": 1,
+    "explanation": "$0.2777\\ldots = \\frac{2}{10} + \\frac{7}{100} + \\frac{7}{1000} + \\cdots = \\frac{2}{10} + \\frac{7/100}{1 - 1/10} = \\frac{2}{10} + \\frac{7}{90} = \\frac{5}{18}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The arithmetic mean of two positive numbers is 10 and their geometric mean is 8. The larger of the two numbers is",
+    "options": [
+      "12",
+      "16",
+      "18",
+      "14"
+    ],
+    "answer": 1,
+    "explanation": "The numbers satisfy $a + b = 20$ and $ab = 64$, so they are the roots of $x^2 - 20x + 64 = 0$, namely 4 and 16. The larger is 16."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The 2nd term of a harmonic progression is $\\frac{1}{5}$ and its 5th term is $\\frac{1}{14}$. Its 8th term is",
+    "options": [
+      "$\\frac{1}{20}$",
+      "$\\frac{1}{26}$",
+      "$\\frac{1}{17}$",
+      "$\\frac{1}{23}$"
+    ],
+    "answer": 3,
+    "explanation": "The reciprocals form an arithmetic progression with $a + d = 5$ and $a + 4d = 14$, so $d = 3$ and $a = 2$. Its 8th term is $2 + 7 \\times 3 = 23$, so the 8th term of the harmonic progression is $\\frac{1}{23}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The harmonic mean of 6 and 30 is",
+    "options": [
+      "$18$",
+      "$10$",
+      "$6\\sqrt{5}$",
+      "$12$"
+    ],
+    "answer": 1,
+    "explanation": "The harmonic mean is $\\frac{2ab}{a + b} = \\frac{2 \\times 6 \\times 30}{36} = 10$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The value of $11^2 + 12^2 + 13^2 + \\cdots + 20^2$ is",
+    "options": [
+      "2870",
+      "2364",
+      "2585",
+      "2485"
+    ],
+    "answer": 3,
+    "explanation": "Using $\\sum n^2 = \\frac{n(n + 1)(2n + 1)}{6}$, the sum up to 20 is 2870 and the sum up to 10 is 385. The difference is $2870 - 385 = 2485$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $1^3 + 2^3 + 3^3 + \\cdots + n^3 = 3025$, then $n$ equals",
+    "options": [
+      "10",
+      "9",
+      "11",
+      "12"
+    ],
+    "answer": 0,
+    "explanation": "$\\left[\\frac{n(n + 1)}{2}\\right]^2 = 3025 = 55^2$, so $n(n + 1) = 110$ and $n = 10$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The sum of the first 10 terms of the series $1 \\cdot 3 + 2 \\cdot 5 + 3 \\cdot 7 + \\cdots$ is",
+    "options": [
+      "770",
+      "880",
+      "825",
+      "715"
+    ],
+    "answer": 2,
+    "explanation": "The $k$th term is $k(2k + 1) = 2k^2 + k$. The sum is $2 \\cdot \\frac{10 \\cdot 11 \\cdot 21}{6} + \\frac{10 \\cdot 11}{2} = 770 + 55 = 825$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The sum of the squares of the first $n$ natural numbers is 5 times the sum of the first $n$ natural numbers. The value of $n$ is",
+    "options": [
+      "5",
+      "7",
+      "8",
+      "15"
+    ],
+    "answer": 1,
+    "explanation": "$\\frac{n(n + 1)(2n + 1)}{6} = 5 \\cdot \\frac{n(n + 1)}{2}$ gives $2n + 1 = 15$, so $n = 7$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The sum of the first 10 terms of an arithmetic progression is 155 and the sum of its first 20 terms is 610. The sum of its first 30 terms is",
+    "options": [
+      "765",
+      "1065",
+      "1365",
+      "1220"
+    ],
+    "answer": 2,
+    "explanation": "$10a + 45d = 155$ and $20a + 190d = 610$ give $d = 3$ and $a = 2$. So $S_{30} = 15(2 \\times 2 + 29 \\times 3) = 15 \\times 91 = 1365$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The sum to infinity of a geometric series is 12, and the sum to infinity of the squares of its terms is 48. The first term of the series is",
+    "options": [
+      "6",
+      "4",
+      "8",
+      "3"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{a}{1 - r} = 12$ and $\\frac{a^2}{1 - r^2} = 48$; dividing gives $\\frac{a}{1 + r} = 4$. So $12(1 - r) = 4(1 + r)$, which gives $r = \\frac{1}{2}$ and $a = 6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The value of $\\frac{1}{1 \\cdot 2} + \\frac{1}{2 \\cdot 3} + \\frac{1}{3 \\cdot 4} + \\cdots + \\frac{1}{19 \\cdot 20}$ is",
+    "options": [
+      "$\\frac{1}{20}$",
+      "$\\frac{19}{20}$",
+      "$\\frac{20}{21}$",
+      "$\\frac{18}{19}$"
+    ],
+    "answer": 1,
+    "explanation": "Each term is $\\frac{1}{k(k + 1)} = \\frac{1}{k} - \\frac{1}{k + 1}$, so the sum telescopes to $1 - \\frac{1}{20} = \\frac{19}{20}$."
+  }
+]

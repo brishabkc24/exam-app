@@ -1,0 +1,1522 @@
+[
+  {
+    "subject": "mat",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "What number comes next? 7, 12, 19, 28, 39, ?",
+    "options": [
+      "50",
+      "52",
+      "54",
+      "56"
+    ],
+    "answer": 1,
+    "explanation": "The differences are 5, 7, 9 and 11, each 2 more than the one before. The next difference is 13, and $39 + 13 = 52$."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which number comes next in the series 2, 6, 18, 54, 162?",
+    "options": [
+      "216",
+      "324",
+      "468",
+      "486"
+    ],
+    "answer": 3,
+    "explanation": "Each term is 3 times the term before it, so the next term is $162 \\times 3 = 486$."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The series 11, 13, 17, 19, 23, 29, ... follows one simple rule. Its next term is",
+    "options": [
+      "31",
+      "33",
+      "35",
+      "37"
+    ],
+    "answer": 0,
+    "explanation": "These are the prime numbers in order, starting from 11. The next prime after 29 is 31, because 30 is even."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In the series 1, 4, 5, 9, 14, 23, ? the number that replaces the question mark is",
+    "options": [
+      "32",
+      "37",
+      "39",
+      "46"
+    ],
+    "answer": 1,
+    "explanation": "From the third term on, each term is the sum of the two before it: $1 + 4 = 5$, $4 + 5 = 9$, $5 + 9 = 14$, $9 + 14 = 23$. So the next term is $14 + 23 = 37$."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "One term of the series 31, 37, 41, 43, 47, 51, 59 does not fit the rule that the others follow. Which one is it?",
+    "options": [
+      "37",
+      "43",
+      "47",
+      "51"
+    ],
+    "answer": 3,
+    "explanation": "The terms are prime numbers in order, but $51 = 3 \\times 17$ is not prime. The term in its place should be 53."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The series 1, 8, 9, 64, 25, 216, 49, ? is completed by",
+    "options": [
+      "64",
+      "81",
+      "343",
+      "512"
+    ],
+    "answer": 3,
+    "explanation": "Two patterns alternate. The 1st, 3rd, 5th and 7th terms are $1^2$, $3^2$, $5^2$, $7^2$, and the 2nd, 4th and 6th terms are $2^3$, $4^3$, $6^3$. The 8th term is therefore $8^3 = 512$."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Find the term that follows: 3, 7, 15, 31, 63, ?",
+    "options": [
+      "125",
+      "127",
+      "128",
+      "129"
+    ],
+    "answer": 1,
+    "explanation": "Each term is double the term before it, plus 1: $2 \\times 63 + 1 = 127$. The differences 4, 8, 16, 32 also double each time, and $63 + 64 = 127$."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which number should replace the question mark? 5, 40, 8, 36, 11, 32, 14, ?",
+    "options": [
+      "17",
+      "24",
+      "26",
+      "28"
+    ],
+    "answer": 3,
+    "explanation": "Two series alternate. The 1st, 3rd, 5th and 7th terms are 5, 8, 11, 14 (each 3 more), and the 2nd, 4th and 6th terms are 40, 36, 32 (each 4 less). The 8th term is $32 - 4 = 28$."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which term of the series 2, 5, 10, 17, 26, 38, 50 is wrong?",
+    "options": [
+      "17",
+      "26",
+      "38",
+      "50"
+    ],
+    "answer": 2,
+    "explanation": "The differences should be the odd numbers 3, 5, 7, 9, 11, 13, since the terms are $1^2 + 1$, $2^2 + 1$, $3^2 + 1$ and so on. After 26 the term should be $26 + 11 = 37$, not 38."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Find the missing term: 1, 2, 6, 24, ?, 720",
+    "options": [
+      "120",
+      "144",
+      "240",
+      "360"
+    ],
+    "answer": 0,
+    "explanation": "The terms are multiplied by 2, 3, 4, 5, 6 in turn. The missing term is $24 \\times 5 = 120$, and $120 \\times 6 = 720$ confirms it."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The next number in the series 100, 96, 87, 71, 46, ? is",
+    "options": [
+      "10",
+      "12",
+      "15",
+      "21"
+    ],
+    "answer": 0,
+    "explanation": "The terms fall by 4, 9, 16 and 25, the squares of 2, 3, 4 and 5. The next fall is $6^2 = 36$, and $46 - 36 = 10$."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which number completes the pattern 4, 9, 25, 49, 121, ?",
+    "options": [
+      "143",
+      "144",
+      "169",
+      "196"
+    ],
+    "answer": 2,
+    "explanation": "The terms are the squares of the prime numbers 2, 3, 5, 7 and 11. The next prime is 13, and $13^2 = 169$."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Complete the series: 4, 8, 6, 12, 10, 20, 18, ?",
+    "options": [
+      "16",
+      "36",
+      "38",
+      "40"
+    ],
+    "answer": 1,
+    "explanation": "The steps alternate between multiplying by 2 and subtracting 2: $4 \\times 2 = 8$, $8 - 2 = 6$, $6 \\times 2 = 12$, and so on. After $20 - 2 = 18$ comes $18 \\times 2 = 36$."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is the next term of the series 720, 360, 120, 30, 6, ?",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "3"
+    ],
+    "answer": 1,
+    "explanation": "The terms are divided by 2, 3, 4 and 5 in turn ($720 \\div 2 = 360$, $360 \\div 3 = 120$, and so on). The next step is $6 \\div 6 = 1$."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Find the next number: 1, 2, 6, 21, 88, ?",
+    "options": [
+      "440",
+      "445",
+      "450",
+      "528"
+    ],
+    "answer": 1,
+    "explanation": "Each term is multiplied by 1, 2, 3, 4 in turn and the same number is added: $1 \\times 1 + 1 = 2$, $2 \\times 2 + 2 = 6$, $6 \\times 3 + 3 = 21$, $21 \\times 4 + 4 = 88$. The next term is $88 \\times 5 + 5 = 445$."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The series 4, 6, 9, 14, 21, 32, ? continues with",
+    "options": [
+      "43",
+      "44",
+      "45",
+      "47"
+    ],
+    "answer": 2,
+    "explanation": "The differences are 2, 3, 5, 7 and 11, the prime numbers in order. The next prime is 13, so the next term is $32 + 13 = 45$."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Find the missing number in 2, 9, 28, 65, ?, 217.",
+    "options": [
+      "126",
+      "128",
+      "130",
+      "141"
+    ],
+    "answer": 0,
+    "explanation": "Each term is one more than a cube: $1^3 + 1 = 2$, $2^3 + 1 = 9$, $3^3 + 1 = 28$, $4^3 + 1 = 65$. The fifth term is $5^3 + 1 = 126$, and $6^3 + 1 = 217$ confirms the rule."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which number continues the series 16, 24, 36, 54, ... ?",
+    "options": [
+      "81",
+      "84",
+      "90",
+      "108"
+    ],
+    "answer": 0,
+    "explanation": "Each term is $\\frac{3}{2}$ times the term before it: $16 \\times \\frac{3}{2} = 24$, $24 \\times \\frac{3}{2} = 36$, $36 \\times \\frac{3}{2} = 54$. The next term is $54 \\times \\frac{3}{2} = 81$."
+  },
+  {
+    "subject": "mat",
+    "topic": "Arithmetic Reasoning",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Rita is 4 years older than Gita, and their ages add up to 30 years. How old is Gita?",
+    "options": [
+      "11 years",
+      "12 years",
+      "13 years",
+      "14 years"
+    ],
+    "answer": 2,
+    "explanation": "If Gita is $x$ years old, Rita is $x + 4$, so $2x + 4 = 30$ and $x = 13$. Rita is then 17, and $13 + 17 = 30$."
+  },
+  {
+    "subject": "mat",
+    "topic": "Arithmetic Reasoning",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The ages of Aarav and Bibek are in the ratio 4 : 5. Eight years from now the ratio will be 5 : 6. Aarav's present age is",
+    "options": [
+      "24 years",
+      "28 years",
+      "32 years",
+      "36 years"
+    ],
+    "answer": 2,
+    "explanation": "Let the ages be $4k$ and $5k$. Then $6(4k + 8) = 5(5k + 8)$, so $24k + 48 = 25k + 40$ and $k = 8$. Aarav is $4 \\times 8 = 32$ years old; Bibek is 40, and in eight years $40 : 48 = 5 : 6$."
+  },
+  {
+    "subject": "mat",
+    "topic": "Arithmetic Reasoning",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student scores 432 marks out of 600. Her score as a percentage is",
+    "options": [
+      "72%",
+      "74%",
+      "75%",
+      "76%"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{432}{600} \\times 100 = 72$, so her score is 72%."
+  },
+  {
+    "subject": "mat",
+    "topic": "Arithmetic Reasoning",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The price of a book is raised by 20%, and the new price is then cut by 20%. Compared with the original price, the final price is",
+    "options": [
+      "4% lower",
+      "4% higher",
+      "unchanged",
+      "2% lower"
+    ],
+    "answer": 0,
+    "explanation": "Take the original price as Rs. 100. After the rise it is Rs. 120, and 20% of 120 is 24, so the final price is Rs. 96. That is 4% lower than the original price."
+  },
+  {
+    "subject": "mat",
+    "topic": "Arithmetic Reasoning",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two candidates stood in an election. The winner got 60% of the valid votes and won by 1,200 votes. How many valid votes were cast?",
+    "options": [
+      "2,400",
+      "3,000",
+      "4,800",
+      "6,000"
+    ],
+    "answer": 3,
+    "explanation": "The loser got 40% of the valid votes, so the winning margin was 20% of them. If 20% of the votes is 1,200, all the votes are $1200 \\times 5 = 6000$."
+  },
+  {
+    "subject": "mat",
+    "topic": "Arithmetic Reasoning",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The price of sugar goes up by 25%. By what percentage must a family cut the amount of sugar it buys so that it spends the same money on sugar as before?",
+    "options": [
+      "20%",
+      "25%",
+      "30%",
+      "40%"
+    ],
+    "answer": 0,
+    "explanation": "If the old price is Rs. 100 per kg, the new price is Rs. 125. To spend the same money the family can buy only $\\frac{100}{125} = \\frac{4}{5}$ of the old amount, a cut of $\\frac{1}{5}$, which is 20%."
+  },
+  {
+    "subject": "mat",
+    "topic": "Arithmetic Reasoning",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Rs. 720 is shared among A, B and C in the ratio 2 : 3 : 4. B's share is",
+    "options": [
+      "Rs. 80",
+      "Rs. 160",
+      "Rs. 180",
+      "Rs. 240"
+    ],
+    "answer": 3,
+    "explanation": "The ratio has $2 + 3 + 4 = 9$ parts, so one part is $720 \\div 9 = 80$ rupees. B gets 3 parts, which is $3 \\times 80 = 240$ rupees."
+  },
+  {
+    "subject": "mat",
+    "topic": "Arithmetic Reasoning",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A 40-litre mixture contains milk and water in the ratio 3 : 1. How much water must be added to make the ratio of milk to water 2 : 1?",
+    "options": [
+      "5 litres",
+      "8 litres",
+      "10 litres",
+      "15 litres"
+    ],
+    "answer": 0,
+    "explanation": "The mixture holds 30 litres of milk and 10 litres of water. For a ratio of 2 : 1 with 30 litres of milk, the water must be 15 litres, so $15 - 10 = 5$ litres are added."
+  },
+  {
+    "subject": "mat",
+    "topic": "Arithmetic Reasoning",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The average of five numbers is 18. When one of them is removed, the average of the other four is 16. Which number was removed?",
+    "options": [
+      "20",
+      "26",
+      "28",
+      "34"
+    ],
+    "answer": 1,
+    "explanation": "The five numbers add up to $5 \\times 18 = 90$ and the remaining four to $4 \\times 16 = 64$. The removed number is $90 - 64 = 26$."
+  },
+  {
+    "subject": "mat",
+    "topic": "Arithmetic Reasoning",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The average weight of 8 students is 45 kg. A ninth student joins them and the average rises to 46 kg. The weight of the new student is",
+    "options": [
+      "46 kg",
+      "54 kg",
+      "56 kg",
+      "58 kg"
+    ],
+    "answer": 1,
+    "explanation": "The total weight goes from $8 \\times 45 = 360$ kg to $9 \\times 46 = 414$ kg. The new student weighs $414 - 360 = 54$ kg."
+  },
+  {
+    "subject": "mat",
+    "topic": "Arithmetic Reasoning",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A bus goes from one town to another at 40 km/h and returns by the same road at 60 km/h. Its average speed for the whole journey is",
+    "options": [
+      "45 km/h",
+      "46 km/h",
+      "48 km/h",
+      "50 km/h"
+    ],
+    "answer": 2,
+    "explanation": "Take the distance each way as 120 km. Going takes 3 hours and returning takes 2 hours, so 240 km is covered in 5 hours: $240 \\div 5 = 48$ km/h. It is less than 50 km/h because more time is spent at the lower speed."
+  },
+  {
+    "subject": "mat",
+    "topic": "Arithmetic Reasoning",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "12 workers can build a wall in 15 days. Working at the same rate, how many days will 20 workers take?",
+    "options": [
+      "8 days",
+      "9 days",
+      "10 days",
+      "12 days"
+    ],
+    "answer": 1,
+    "explanation": "The job needs $12 \\times 15 = 180$ worker-days. With 20 workers it takes $180 \\div 20 = 9$ days."
+  },
+  {
+    "subject": "mat",
+    "topic": "Arithmetic Reasoning",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A and B together can finish a job in 12 days, B and C together in 15 days, and A and C together in 20 days. If all three work together, the job takes",
+    "options": [
+      "8 days",
+      "9 days",
+      "10 days",
+      "12 days"
+    ],
+    "answer": 2,
+    "explanation": "Adding the three rates counts every person twice: $\\frac{1}{12} + \\frac{1}{15} + \\frac{1}{20} = \\frac{12}{60} = \\frac{1}{5}$. So all three together do $\\frac{1}{10}$ of the job in a day and need 10 days."
+  },
+  {
+    "subject": "mat",
+    "topic": "Arithmetic Reasoning",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A tap fills an empty tank in 6 hours, and a leak at the bottom would empty the full tank in 9 hours. With the tap open and the leak running, the empty tank fills in",
+    "options": [
+      "3 hours",
+      "12 hours",
+      "15 hours",
+      "18 hours"
+    ],
+    "answer": 3,
+    "explanation": "In one hour the tap fills $\\frac{1}{6}$ of the tank and the leak drains $\\frac{1}{9}$, a net gain of $\\frac{1}{6} - \\frac{1}{9} = \\frac{1}{18}$. So the tank fills in 18 hours."
+  },
+  {
+    "subject": "mat",
+    "topic": "Arithmetic Reasoning",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A can finish a job in 20 days and B in 30 days. They work together for 6 days, and then A leaves. How many more days does B need to finish the job?",
+    "options": [
+      "15 days",
+      "18 days",
+      "20 days",
+      "24 days"
+    ],
+    "answer": 0,
+    "explanation": "Together they do $\\frac{1}{20} + \\frac{1}{30} = \\frac{1}{12}$ of the job in a day, so in 6 days half the job is done. B does the other half at $\\frac{1}{30}$ a day, which takes 15 days."
+  },
+  {
+    "subject": "mat",
+    "topic": "Arithmetic Reasoning",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A train 150 m long passes a signal pole in 10 seconds. Its speed is",
+    "options": [
+      "15 km/h",
+      "36 km/h",
+      "45 km/h",
+      "54 km/h"
+    ],
+    "answer": 3,
+    "explanation": "The train covers its own length, 150 m, in 10 s, so its speed is 15 m/s. In km/h that is $15 \\times \\frac{18}{5} = 54$ km/h."
+  },
+  {
+    "subject": "mat",
+    "topic": "Arithmetic Reasoning",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A train 200 m long runs at 72 km/h. How long does it take to cross a bridge 300 m long completely?",
+    "options": [
+      "10 seconds",
+      "15 seconds",
+      "25 seconds",
+      "30 seconds"
+    ],
+    "answer": 2,
+    "explanation": "72 km/h is $72 \\times \\frac{5}{18} = 20$ m/s. To clear the bridge the train must cover $200 + 300 = 500$ m, which takes $500 \\div 20 = 25$ seconds."
+  },
+  {
+    "subject": "mat",
+    "topic": "Arithmetic Reasoning",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Walking at 4 km/h, a student reaches school 5 minutes late. Walking at 5 km/h, she reaches 4 minutes early. How far is the school from her home?",
+    "options": [
+      "2 km",
+      "3 km",
+      "4 km",
+      "5 km"
+    ],
+    "answer": 1,
+    "explanation": "The two walking times differ by $5 + 4 = 9$ minutes, which is $\\frac{9}{60}$ of an hour. So $\\frac{d}{4} - \\frac{d}{5} = \\frac{9}{60}$, which gives $\\frac{d}{20} = \\frac{3}{20}$ and $d = 3$ km."
+  },
+  {
+    "subject": "mat",
+    "topic": "Arithmetic Reasoning",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A boat goes 24 km downstream in 2 hours and comes back the same 24 km upstream in 3 hours. The speed of the current is",
+    "options": [
+      "2 km/h",
+      "3 km/h",
+      "4 km/h",
+      "5 km/h"
+    ],
+    "answer": 0,
+    "explanation": "The speed downstream is $24 \\div 2 = 12$ km/h and upstream it is $24 \\div 3 = 8$ km/h. The current is half the difference: $(12 - 8) \\div 2 = 2$ km/h."
+  },
+  {
+    "subject": "mat",
+    "topic": "Arithmetic Reasoning",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A farmer keeps only hens and goats. Together they have 30 heads and 86 legs. How many goats are there?",
+    "options": [
+      "11",
+      "12",
+      "13",
+      "17"
+    ],
+    "answer": 2,
+    "explanation": "If all 30 were hens there would be 60 legs. The extra $86 - 60 = 26$ legs belong to goats, 2 extra legs each, so there are 13 goats (and 17 hens)."
+  },
+  {
+    "subject": "mat",
+    "topic": "Arithmetic Reasoning",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A box holds 40 coins, some of Rs. 1 and the rest of Rs. 2, worth Rs. 65 in all. How many Rs. 2 coins are in the box?",
+    "options": [
+      "15",
+      "25",
+      "30",
+      "35"
+    ],
+    "answer": 1,
+    "explanation": "If all 40 were Rs. 1 coins the box would hold Rs. 40. Each Rs. 2 coin adds one rupee more, and the extra is $65 - 40 = 25$ rupees, so there are 25 coins of Rs. 2 (and 15 of Rs. 1)."
+  },
+  {
+    "subject": "mat",
+    "topic": "Arithmetic Reasoning",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a test, each correct answer earns 4 marks and each wrong answer loses 1 mark. Sunita answers all 60 questions and scores 140 marks. How many did she get right?",
+    "options": [
+      "35",
+      "36",
+      "40",
+      "45"
+    ],
+    "answer": 2,
+    "explanation": "If she gets $r$ right, she gets $60 - r$ wrong, so $4r - (60 - r) = 140$. Then $5r = 200$ and $r = 40$."
+  },
+  {
+    "subject": "mat",
+    "topic": "Arithmetic Reasoning",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A frog sits at the bottom of a well 12 m deep. Each day it climbs 3 m, and each night it slips back 2 m. On which day does it climb out of the well?",
+    "options": [
+      "4th day",
+      "9th day",
+      "10th day",
+      "12th day"
+    ],
+    "answer": 2,
+    "explanation": "The frog gains 1 m in each full day and night, so after 9 days and nights it is 9 m up. On the 10th day it climbs 3 m, reaches the top at 12 m and is out before it can slip back."
+  },
+  {
+    "subject": "mat",
+    "topic": "Arithmetic Reasoning",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A carpenter saws a 12 m log into pieces 2 m long. Each cut takes 3 minutes. How long does the whole job take?",
+    "options": [
+      "9 minutes",
+      "12 minutes",
+      "15 minutes",
+      "18 minutes"
+    ],
+    "answer": 2,
+    "explanation": "A 12 m log gives $12 \\div 2 = 6$ pieces, and 6 pieces need only 5 cuts, because the last cut makes two pieces. The time is $5 \\times 3 = 15$ minutes."
+  },
+  {
+    "subject": "mat",
+    "topic": "Calendar and Clock",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of these years is a leap year?",
+    "options": [
+      "1700",
+      "1800",
+      "1900",
+      "2000"
+    ],
+    "answer": 3,
+    "explanation": "A year ending in 00 is a leap year only if it can be divided by 400. $2000 = 400 \\times 5$ is a leap year; the other three years cannot be divided by 400, so they are not."
+  },
+  {
+    "subject": "mat",
+    "topic": "Calendar and Clock",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "How many days are there from 1 January 2023 to 31 March 2023, counting both of these dates?",
+    "options": [
+      "87",
+      "88",
+      "89",
+      "90"
+    ],
+    "answer": 3,
+    "explanation": "2023 is not a leap year, so January has 31 days, February 28 and March 31: $31 + 28 + 31 = 90$ days."
+  },
+  {
+    "subject": "mat",
+    "topic": "Calendar and Clock",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If today is Wednesday, what day of the week will it be 100 days from today?",
+    "options": [
+      "Monday",
+      "Wednesday",
+      "Thursday",
+      "Friday"
+    ],
+    "answer": 3,
+    "explanation": "$100 = 14 \\times 7 + 2$, so 100 days is 14 full weeks and 2 days more. Two days after Wednesday is Friday."
+  },
+  {
+    "subject": "mat",
+    "topic": "Calendar and Clock",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "1 January 2024 was a Monday. What day of the week was 1 January 2025?",
+    "options": [
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday"
+    ],
+    "answer": 1,
+    "explanation": "2024 was a leap year with 366 days, which is 52 weeks and 2 days. So the day moves forward by two, from Monday to Wednesday."
+  },
+  {
+    "subject": "mat",
+    "topic": "Calendar and Clock",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "10 March 2023 was a Friday. What day of the week was 10 June 2023?",
+    "options": [
+      "Monday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "answer": 2,
+    "explanation": "From 10 March to 10 June there are $21 + 30 + 31 + 10 = 92$ days: the rest of March, all of April and May, and 10 days of June. $92 = 13 \\times 7 + 1$, so the day is one after Friday, which is Saturday."
+  },
+  {
+    "subject": "mat",
+    "topic": "Calendar and Clock",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "How many days after 15 February 2024 is 15 April 2024?",
+    "options": [
+      "57",
+      "58",
+      "59",
+      "60"
+    ],
+    "answer": 3,
+    "explanation": "2024 is a leap year, so February has 29 days and 14 of them come after the 15th. March has 31 days and April adds 15 more: $14 + 31 + 15 = 60$ days."
+  },
+  {
+    "subject": "mat",
+    "topic": "Calendar and Clock",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "29 February 2012 was a Wednesday. What day of the week was 29 February 2016?",
+    "options": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Sunday"
+    ],
+    "answer": 0,
+    "explanation": "The four years between the two dates hold $4 \\times 365 + 1 = 1461$ days, the extra one being the leap day. $1461 = 208 \\times 7 + 5$, so the day moves 5 forward from Wednesday, which gives Monday."
+  },
+  {
+    "subject": "mat",
+    "topic": "Calendar and Clock",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is the angle between the hour hand and the minute hand of a clock at 7:20?",
+    "options": [
+      "$80^\\circ$",
+      "$90^\\circ$",
+      "$95^\\circ$",
+      "$100^\\circ$"
+    ],
+    "answer": 3,
+    "explanation": "Measured from 12, the minute hand is at $20 \\times 6 = 120^\\circ$. The hour hand is at $7 \\times 30 + 20 \\times \\frac{1}{2} = 220^\\circ$. The angle between them is $220^\\circ - 120^\\circ = 100^\\circ$."
+  },
+  {
+    "subject": "mat",
+    "topic": "Calendar and Clock",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "At what time between 4 o'clock and 5 o'clock is the minute hand of a clock exactly over the hour hand?",
+    "options": [
+      "20 minutes past 4",
+      "$21\\frac{9}{11}$ minutes past 4",
+      "22 minutes past 4",
+      "$22\\frac{2}{11}$ minutes past 4"
+    ],
+    "answer": 1,
+    "explanation": "At 4 o'clock the hour hand is 20 minute-spaces ahead of the minute hand. The minute hand gains 55 minute-spaces in 60 minutes, so it catches up in $20 \\times \\frac{60}{55} = \\frac{240}{11} = 21\\frac{9}{11}$ minutes after 4."
+  },
+  {
+    "subject": "mat",
+    "topic": "Calendar and Clock",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "How many times are the hour hand and the minute hand of a clock at right angles to each other in 12 hours?",
+    "options": [
+      "11",
+      "12",
+      "20",
+      "22"
+    ],
+    "answer": 3,
+    "explanation": "In 12 hours the minute hand gains 11 full turns on the hour hand. During each of these turns the hands are at right angles twice, so it happens $11 \\times 2 = 22$ times."
+  },
+  {
+    "subject": "mat",
+    "topic": "Calendar and Clock",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A wall clock shows 3:40. What time does it seem to show when it is seen in a mirror?",
+    "options": [
+      "4:20",
+      "8:20",
+      "8:40",
+      "9:20"
+    ],
+    "answer": 1,
+    "explanation": "A mirror swaps left and right, so the time seen is 12 hours minus the real time. Writing 12:00 as 11:60, $11{:}60 - 3{:}40 = 8{:}20$."
+  },
+  {
+    "subject": "mat",
+    "topic": "Calendar and Clock",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A faulty clock gains 5 minutes every hour. It is set right at 8 a.m. What time does it show when the correct time is 8 p.m. on the same day?",
+    "options": [
+      "8:05 p.m.",
+      "9:00 p.m.",
+      "9:05 p.m.",
+      "10:00 p.m."
+    ],
+    "answer": 1,
+    "explanation": "From 8 a.m. to 8 p.m. is 12 hours, so the clock gains $12 \\times 5 = 60$ minutes. It shows 9:00 p.m."
+  },
+  {
+    "subject": "mat",
+    "topic": "Cubes and Dice",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A wooden cube painted red on all six faces is cut into 27 equal small cubes. How many of the small cubes have exactly three red faces?",
+    "options": [
+      "6",
+      "8",
+      "9",
+      "12"
+    ],
+    "answer": 1,
+    "explanation": "Only the small cubes at the corners of the big cube carry three painted faces, and a cube has 8 corners."
+  },
+  {
+    "subject": "mat",
+    "topic": "Cubes and Dice",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A cube is painted blue on all its faces and then cut into 64 equal small cubes. How many small cubes have exactly two blue faces?",
+    "options": [
+      "8",
+      "12",
+      "24",
+      "32"
+    ],
+    "answer": 2,
+    "explanation": "The cube is cut 4 by 4 by 4. Cubes with two painted faces lie along the edges but not at the corners: $4 - 2 = 2$ on each of the 12 edges, so $12 \\times 2 = 24$."
+  },
+  {
+    "subject": "mat",
+    "topic": "Cubes and Dice",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A cube painted on all faces is cut into 216 equal small cubes. How many of them have paint on exactly one face?",
+    "options": [
+      "48",
+      "64",
+      "96",
+      "108"
+    ],
+    "answer": 2,
+    "explanation": "$216 = 6^3$, so each edge is cut into 6. On each face the cubes with one painted face form the inner $4 \\times 4 = 16$, and there are 6 faces: $6 \\times 16 = 96$."
+  },
+  {
+    "subject": "mat",
+    "topic": "Cubes and Dice",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A painted cube is cut into equal small cubes, and exactly 27 of them have no paint at all. Into how many small cubes was the cube cut?",
+    "options": [
+      "64",
+      "81",
+      "100",
+      "125"
+    ],
+    "answer": 3,
+    "explanation": "The unpainted cubes form an inner cube of $27 = 3^3$, so 3 of them lie along each inner edge. With one painted cube at each end there are $3 + 2 = 5$ along each edge, and $5^3 = 125$."
+  },
+  {
+    "subject": "mat",
+    "topic": "Cubes and Dice",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A block measuring 5 cm by 4 cm by 3 cm is painted on all its faces and then cut into cubes of side 1 cm. How many of these cubes have exactly one painted face?",
+    "options": [
+      "22",
+      "24",
+      "26",
+      "36"
+    ],
+    "answer": 0,
+    "explanation": "On each face the cubes with one painted face are those not on its border: $3 \\times 2 = 6$ on a 5 by 4 face, $3 \\times 1 = 3$ on a 5 by 3 face and $2 \\times 1 = 2$ on a 4 by 3 face. Each kind of face comes twice, so the total is $2(6 + 3 + 2) = 22$."
+  },
+  {
+    "subject": "mat",
+    "topic": "Cubes and Dice",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A cube of side 3 cm is painted only on its top and bottom faces and then cut into 27 cubes of side 1 cm. How many of the small cubes have no paint on them?",
+    "options": [
+      "1",
+      "9",
+      "12",
+      "18"
+    ],
+    "answer": 1,
+    "explanation": "The paint reaches only the top layer and the bottom layer, 9 small cubes each. The 9 cubes of the middle layer have no paint."
+  },
+  {
+    "subject": "mat",
+    "topic": "Cubes and Dice",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "On a standard die the numbers on opposite faces add up to 7. If the die lies on a table with 3 on top, which number is on the face touching the table?",
+    "options": [
+      "1",
+      "2",
+      "4",
+      "5"
+    ],
+    "answer": 2,
+    "explanation": "The face touching the table is opposite the top face. Opposite faces add up to 7, so it shows $7 - 3 = 4$."
+  },
+  {
+    "subject": "mat",
+    "topic": "Cubes and Dice",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A cube has its faces numbered 1 to 6 in some order. In one position the faces 1, 2 and 3 can be seen; in another position the faces 1, 5 and 6 can be seen. Which number is on the face opposite 1?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": 2,
+    "explanation": "Faces that can be seen together meet at a corner, so they are next to each other. The face 1 is next to 2, 3, 5 and 6, which leaves only 4 to be opposite it."
+  },
+  {
+    "subject": "mat",
+    "topic": "Cubes and Dice",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The faces of a cube are numbered 1 to 6 in some order. One view of the cube shows the faces 1, 4 and 6 meeting at a corner, and another view shows the faces 1, 4 and 3. Which number is opposite 6?",
+    "options": [
+      "1",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": 1,
+    "explanation": "The faces 1 and 4 appear in both views, so the two views show the two ends of the edge that 1 and 4 share. The third faces at those two corners, 6 and 3, lie on opposite sides of the cube."
+  },
+  {
+    "subject": "mat",
+    "topic": "Cubes and Dice",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Three views of a cube whose faces are numbered 1 to 6 show the faces 1, 2, 4; then 1, 3, 6; then 2, 5, 6. Which number is on the face opposite 4?",
+    "options": [
+      "2",
+      "3",
+      "5",
+      "6"
+    ],
+    "answer": 3,
+    "explanation": "Faces seen together are neighbours. The face 1 is next to 2, 4, 3 and 6, so 1 is opposite 5. The face 2 is next to 1, 4, 5 and 6, so 2 is opposite 3. That leaves 4 opposite 6."
+  },
+  {
+    "subject": "mat",
+    "topic": "Cubes and Dice",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The six faces of a cube are painted red, black, blue, green, white and yellow, one colour on each face. Red is opposite black. The blue face shares an edge with the green face and with the white face. Which colour is opposite blue?",
+    "options": [
+      "Yellow",
+      "Green",
+      "Red",
+      "White"
+    ],
+    "answer": 0,
+    "explanation": "Blue cannot be opposite red or black, because those two are opposite each other. It cannot be opposite green or white, because it shares an edge with them. Only yellow is left to be opposite blue."
+  },
+  {
+    "subject": "mat",
+    "topic": "Cubes and Dice",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Six equal squares are joined into a cross-shaped sheet: squares 1, 2, 3 and 4 lie in one column from top to bottom, square 5 is joined to the left side of square 2 and square 6 to the right side of square 2. The sheet is folded into a cube. Which square ends up opposite square 1?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": 1,
+    "explanation": "When a straight strip of four squares wraps round a cube, squares two apart land on opposite faces: 1 opposite 3, and 2 opposite 4. Squares 5 and 6, on either side of square 2, close the two remaining faces."
+  },
+  {
+    "subject": "mat",
+    "topic": "Counting and Patterns",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "At a party, 10 people each shake hands once with every other person. How many handshakes take place?",
+    "options": [
+      "45",
+      "50",
+      "55",
+      "90"
+    ],
+    "answer": 0,
+    "explanation": "Each of the 10 people shakes hands with 9 others, which counts every handshake twice: $\\frac{10 \\times 9}{2} = 45$."
+  },
+  {
+    "subject": "mat",
+    "topic": "Counting and Patterns",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Everyone at a meeting shook hands once with everyone else, and 66 handshakes took place. How many people were at the meeting?",
+    "options": [
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "answer": 3,
+    "explanation": "With $n$ people there are $\\frac{n(n-1)}{2}$ handshakes, so $n(n-1) = 132 = 12 \\times 11$ and $n = 12$."
+  },
+  {
+    "subject": "mat",
+    "topic": "Counting and Patterns",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "64 players enter a knockout tournament, in which the loser of every match is out. How many matches are needed to find the champion?",
+    "options": [
+      "6",
+      "32",
+      "62",
+      "63"
+    ],
+    "answer": 3,
+    "explanation": "Every match knocks out exactly one player, and 63 players must be knocked out to leave one champion. So 63 matches are played: $32 + 16 + 8 + 4 + 2 + 1$."
+  },
+  {
+    "subject": "mat",
+    "topic": "Counting and Patterns",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a league, 8 teams each play every other team twice, once at home and once away. How many matches are played in all?",
+    "options": [
+      "16",
+      "28",
+      "56",
+      "64"
+    ],
+    "answer": 2,
+    "explanation": "There are $\\frac{8 \\times 7}{2} = 28$ different pairs of teams, and each pair plays twice: $28 \\times 2 = 56$ matches."
+  },
+  {
+    "subject": "mat",
+    "topic": "Counting and Patterns",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A square board is divided into 4 rows and 4 columns of equal small squares. How many squares of all sizes can be found on it?",
+    "options": [
+      "30",
+      "32",
+      "36",
+      "40"
+    ],
+    "answer": 0,
+    "explanation": "There are $4^2 = 16$ squares of side 1, $3^2 = 9$ of side 2, $2^2 = 4$ of side 3 and 1 of side 4: $16 + 9 + 4 + 1 = 30$."
+  },
+  {
+    "subject": "mat",
+    "topic": "Counting and Patterns",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A rectangle is divided by lines into 3 rows and 4 columns of equal small squares. How many rectangles of all sizes, squares included, can be found in it?",
+    "options": [
+      "12",
+      "36",
+      "48",
+      "60"
+    ],
+    "answer": 3,
+    "explanation": "The grid has 4 horizontal lines and 5 vertical lines. A rectangle is fixed by choosing 2 of each, in 6 ways and 10 ways, so there are $6 \\times 10 = 60$ rectangles."
+  },
+  {
+    "subject": "mat",
+    "topic": "Counting and Patterns",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "How many diagonals does an octagon, a polygon with 8 sides, have?",
+    "options": [
+      "20",
+      "24",
+      "28",
+      "40"
+    ],
+    "answer": 0,
+    "explanation": "From each of the 8 corners a diagonal can be drawn to 5 others (not to itself or to its 2 neighbours). That counts every diagonal twice, so there are $\\frac{8 \\times 5}{2} = 20$."
+  },
+  {
+    "subject": "mat",
+    "topic": "Counting and Patterns",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A polygon has 35 diagonals. How many sides does it have?",
+    "options": [
+      "10",
+      "11",
+      "12",
+      "14"
+    ],
+    "answer": 0,
+    "explanation": "A polygon with $n$ sides has $\\frac{n(n-3)}{2}$ diagonals. Setting this equal to 35 gives $n(n-3) = 70 = 10 \\times 7$, so $n = 10$."
+  },
+  {
+    "subject": "mat",
+    "topic": "Counting and Patterns",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The pages of a book are numbered from 1 to 150. How many digits are printed in all to number them?",
+    "options": [
+      "339",
+      "342",
+      "345",
+      "450"
+    ],
+    "answer": 1,
+    "explanation": "Pages 1 to 9 use 9 digits, pages 10 to 99 use $90 \\times 2 = 180$ digits, and pages 100 to 150 use $51 \\times 3 = 153$ digits. The total is $9 + 180 + 153 = 342$."
+  },
+  {
+    "subject": "mat",
+    "topic": "Counting and Patterns",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "How many times is the digit 7 written when all the whole numbers from 1 to 100 are written out?",
+    "options": [
+      "20",
+      "21",
+      "22",
+      "25"
+    ],
+    "answer": 0,
+    "explanation": "The digit 7 stands in the ones place 10 times (7, 17, ..., 97) and in the tens place 10 times (70 to 79). That makes 20, with the two 7s of 77 counted separately."
+  },
+  {
+    "subject": "mat",
+    "topic": "Counting and Patterns",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Matchsticks are laid to make a row of triangles, each new triangle sharing one side with the one before it. One triangle takes 3 sticks, two take 5 and three take 7. How many sticks are needed for 20 triangles?",
+    "options": [
+      "38",
+      "39",
+      "40",
+      "41"
+    ],
+    "answer": 3,
+    "explanation": "The first triangle needs 3 sticks and every further triangle needs only 2 more. For 20 triangles that is $3 + 19 \\times 2 = 41$ sticks."
+  },
+  {
+    "subject": "mat",
+    "topic": "Counting and Patterns",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "How many two-digit numbers can be divided exactly by 7?",
+    "options": [
+      "12",
+      "13",
+      "14",
+      "15"
+    ],
+    "answer": 1,
+    "explanation": "The two-digit multiples of 7 run from $14 = 7 \\times 2$ to $98 = 7 \\times 14$. That is $14 - 2 + 1 = 13$ numbers."
+  },
+  {
+    "subject": "mat",
+    "topic": "Venn and Logic Puzzles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In a class of 40 students, 25 play football, 20 play cricket and 10 play both games. How many students play neither game?",
+    "options": [
+      "5",
+      "8",
+      "10",
+      "15"
+    ],
+    "answer": 0,
+    "explanation": "The number who play at least one game is $25 + 20 - 10 = 35$. So $40 - 35 = 5$ students play neither."
+  },
+  {
+    "subject": "mat",
+    "topic": "Venn and Logic Puzzles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Of 70 children, 40 like mangoes, 35 like apples and 15 like both fruits. How many like apples but not mangoes?",
+    "options": [
+      "20",
+      "25",
+      "30",
+      "35"
+    ],
+    "answer": 0,
+    "explanation": "The 35 children who like apples include the 15 who like both fruits. So $35 - 15 = 20$ like apples but not mangoes."
+  },
+  {
+    "subject": "mat",
+    "topic": "Venn and Logic Puzzles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Of 100 students who sat an exam, 60 passed in English, 70 passed in Mathematics and 10 failed in both. How many passed in both subjects?",
+    "options": [
+      "20",
+      "30",
+      "40",
+      "50"
+    ],
+    "answer": 2,
+    "explanation": "Since 10 failed in both, $100 - 10 = 90$ passed in at least one subject. Then $60 + 70 - 90 = 40$ passed in both."
+  },
+  {
+    "subject": "mat",
+    "topic": "Venn and Logic Puzzles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Each of the 50 members of a club plays chess or carrom, or both. 30 play chess and 28 play carrom. How many members play exactly one of the two games?",
+    "options": [
+      "8",
+      "42",
+      "44",
+      "46"
+    ],
+    "answer": 1,
+    "explanation": "The number who play both is $30 + 28 - 50 = 8$. The other $50 - 8 = 42$ members play exactly one game (22 only chess and 20 only carrom)."
+  },
+  {
+    "subject": "mat",
+    "topic": "Venn and Logic Puzzles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a survey of 100 students, 50 read newspaper A, 40 read B and 30 read C. 15 read both A and B, 10 read both B and C, 12 read both A and C, and 5 read all three. How many read none of the three?",
+    "options": [
+      "12",
+      "15",
+      "17",
+      "20"
+    ],
+    "answer": 0,
+    "explanation": "The number who read at least one paper is $50 + 40 + 30 - 15 - 10 - 12 + 5 = 88$. So $100 - 88 = 12$ students read none."
+  },
+  {
+    "subject": "mat",
+    "topic": "Venn and Logic Puzzles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Five friends, Anil, Bina, Chandra, Dipak and Elina, sit in a row facing north. Anil sits at the left end and Chandra sits exactly in the middle. Elina sits next to Anil, and Bina does not sit next to Chandra. Who sits at the right end?",
+    "options": [
+      "Dipak",
+      "Elina",
+      "Bina",
+      "Chandra"
+    ],
+    "answer": 2,
+    "explanation": "Counting from the left, Anil is in seat 1 and Chandra in seat 3, and Elina, next to Anil, is in seat 2. Seats 4 and 5 are left for Bina and Dipak. Bina cannot take seat 4 beside Chandra, so Bina sits at the right end."
+  },
+  {
+    "subject": "mat",
+    "topic": "Venn and Logic Puzzles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Six friends, Asha, Bimal, Chetan, Dolma, Esha and Farhan, sit at equal gaps around a round table. Asha sits opposite Dolma. Bimal sits next to Asha. Chetan does not sit next to Dolma. Esha sits next to Bimal. Who sits opposite Bimal?",
+    "options": [
+      "Chetan",
+      "Esha",
+      "Farhan",
+      "Dolma"
+    ],
+    "answer": 2,
+    "explanation": "Number the seats 1 to 6 round the table, with Asha in seat 1, Dolma opposite in seat 4 and Bimal beside Asha in seat 2. Chetan cannot sit in seats 3 or 5, beside Dolma, so he takes seat 6. Esha must be beside Bimal in seat 3, which leaves seat 5, opposite Bimal, for Farhan."
+  },
+  {
+    "subject": "mat",
+    "topic": "Venn and Logic Puzzles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Kiran, Laxmi, Manoj and Nisha are a doctor, a teacher, an engineer and a pilot, though not in that order. Manoj is the engineer. Kiran is neither the doctor nor the pilot. Laxmi is not the doctor. What is Laxmi's profession?",
+    "options": [
+      "Teacher",
+      "Pilot",
+      "Doctor",
+      "Engineer"
+    ],
+    "answer": 1,
+    "explanation": "With Manoj the engineer, Kiran, who is neither the doctor nor the pilot, must be the teacher. Laxmi is not the doctor, so only pilot is left for her, and Nisha is the doctor."
+  },
+  {
+    "subject": "mat",
+    "topic": "Venn and Logic Puzzles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Pema, Qasim, Rina and Suman live on the four floors of a building, one on each floor, numbered 1 at the bottom to 4 at the top. Pema lives on the floor just above Rina. Suman lives neither on floor 1 nor on floor 4. Qasim lives below Suman. Who lives on floor 3?",
+    "options": [
+      "Pema",
+      "Suman",
+      "Qasim",
+      "Rina"
+    ],
+    "answer": 3,
+    "explanation": "Suman is on floor 2 or 3, with Qasim below. If Suman were on floor 3, the two floors left for Rina and Pema would not be next to each other. So Suman is on floor 2 and Qasim on floor 1, which puts Rina on floor 3 and Pema just above her on floor 4."
+  },
+  {
+    "subject": "mat",
+    "topic": "Mirror and Water Images",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of these capital letters looks exactly the same in a mirror held upright beside it?",
+    "options": [
+      "N",
+      "S",
+      "M",
+      "Z"
+    ],
+    "answer": 2,
+    "explanation": "A mirror swaps left and right, so a letter is unchanged only if its left half matches its right half. M has that symmetry; N, S and Z come out reversed."
+  },
+  {
+    "subject": "mat",
+    "topic": "Mirror and Water Images",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The water image of an object is its reflection in still water below it. Which of these capital letters has a water image that looks the same as the letter itself?",
+    "options": [
+      "E",
+      "A",
+      "T",
+      "V"
+    ],
+    "answer": 0,
+    "explanation": "A water image is turned upside down, so a letter is unchanged only if its top half matches its bottom half. E has that symmetry; A, T and V do not."
+  },
+  {
+    "subject": "mat",
+    "topic": "Mirror and Water Images",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of these digits looks the same in a mirror held upright beside it?",
+    "options": [
+      "2",
+      "5",
+      "6",
+      "8"
+    ],
+    "answer": 3,
+    "explanation": "A mirror swaps left and right. The left half of 8 matches its right half, so 8 is unchanged, while the other three digits come out reversed."
+  },
+  {
+    "subject": "mat",
+    "topic": "Mirror and Water Images",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of these words, written in capital letters, reads exactly the same in a mirror held upright beside it?",
+    "options": [
+      "NOON",
+      "DEED",
+      "TOOT",
+      "TOMATO"
+    ],
+    "answer": 2,
+    "explanation": "A mirror reverses the order of the letters and flips each one left to right. So the word must read the same backwards and use only letters such as A, H, I, M, O, T, U, V, W, X and Y. TOOT passes both tests; NOON and DEED contain letters that flip (N, D, E), and TOMATO becomes OTAMOT."
+  },
+  {
+    "subject": "mat",
+    "topic": "Mirror and Water Images",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The string TR4A9Q is written on a card and seen in a plane mirror. Reading the image in the mirror from left to right, which character comes third?",
+    "options": [
+      "A",
+      "4",
+      "9",
+      "R"
+    ],
+    "answer": 0,
+    "explanation": "A mirror reverses the order of the characters as well as flipping each one, so the image reads Q, 9, A, 4, R, T from left to right. The third character is A."
+  },
+  {
+    "subject": "mat",
+    "topic": "Mirror and Water Images",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Seen in a mirror, a clock appears to show 4:25. What is the actual time?",
+    "options": [
+      "7:25",
+      "7:35",
+      "8:25",
+      "8:35"
+    ],
+    "answer": 1,
+    "explanation": "The actual time and the time seen in the mirror add up to 12 hours. Writing 12:00 as 11:60, $11{:}60 - 4{:}25 = 7{:}35$."
+  },
+  {
+    "subject": "mat",
+    "topic": "Mirror and Water Images",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The face of a clock has plain marks instead of numbers. At which of these times does it look exactly the same in a mirror?",
+    "options": [
+      "12:30",
+      "3:00",
+      "6:00",
+      "9:00"
+    ],
+    "answer": 2,
+    "explanation": "The time seen in a mirror is 12 hours minus the actual time, so the clock looks the same only when that gives the time back: $12{:}00 - 6{:}00 = 6{:}00$. At 6:00 one hand points straight up and the other straight down, which swapping left and right does not change."
+  },
+  {
+    "subject": "mat",
+    "topic": "Mirror and Water Images",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which of these groups of capital letters looks the same both in a mirror held upright beside it and in its water image, the reflection in still water below it?",
+    "options": [
+      "MOM",
+      "BOB",
+      "DID",
+      "OHO"
+    ],
+    "answer": 3,
+    "explanation": "The mirror needs a group that reads the same backwards, made of letters whose left and right halves match; the water image needs letters whose top and bottom halves match. O and H pass both tests, so OHO is unchanged. MOM fails in water, where M turns upside down, and BOB and DID fail in the mirror, where B and D are reversed."
+  }
+]
