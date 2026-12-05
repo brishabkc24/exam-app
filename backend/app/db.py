@@ -38,6 +38,16 @@ def open_database(value: str | None) -> tuple[Engine, sessionmaker[Session]]:
 
     else:
         # A free hosted Postgres drops idle connections, so each one is checked before use.
-        engine = create_engine(url, pool_pre_ping=True, pool_recycle=300, pool_size=5, max_overflow=5)
+        # Hosts such as Neon hand out a pooled address (PgBouncer in transaction mode), where a
+        # statement prepared on one server connection may be run on another, so psycopg's
+        # automatic prepared statements are switched off.
+        engine = create_engine(
+            url,
+            pool_pre_ping=True,
+            pool_recycle=300,
+            pool_size=5,
+            max_overflow=5,
+            connect_args={"prepare_threshold": None},
+        )
     Base.metadata.create_all(engine)
     return engine, sessionmaker(engine, expire_on_commit=False)

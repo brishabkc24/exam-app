@@ -4,6 +4,9 @@ Exam practice for Nepal: IOE engineering entrance, CEE medical entrance, Loksewa
 first paper and job interviews. One codebase gives a website, an installable web
 app, and an Android app.
 
+**Live: https://exam-app-83g1.onrender.com** (free hosting, so the first visit
+after a quiet spell takes up to a minute to wake).
+
 The app's name, "Exam", is set in `frontend/src/lib/brand.ts`,
 `frontend/src/lib/hooks.tsx` (tab titles), `frontend/index.html`,
 `frontend/public/manifest.webmanifest`, `frontend/capacitor.config.ts` and the
@@ -97,6 +100,12 @@ cd frontend && npm run build
 address, and `render.yaml` describes it for Render's free plan. It needs two
 settings: `DATABASE_URL` (a Postgres address, since the free plan keeps no disk)
 and `EXAMAPP_ADMIN_PASSWORD`.
+
+The live site runs this way: a Render web service built from `render.yaml`,
+with its data in a Neon Postgres database. Use Neon's pooled address (the host
+name contains `-pooler`) for `DATABASE_URL`. `neon.ts` declares what the Neon
+project provides (Postgres only); with the Neon CLI, `neon deploy` applies it
+and writes the addresses to a local `.env.local`, which git ignores.
 
 ## The Android app
 
