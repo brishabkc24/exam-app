@@ -96,7 +96,12 @@ def create_app(
     def health() -> dict:
         with sessions() as db:
             total = db.scalar(select(func.count()).select_from(Question).where(Question.active)) or 0
-        return {"ok": True, "questions": total}
+        body: dict = {"ok": True, "questions": total}
+        # On Render this says which commit is running, so a deploy can be checked from outside.
+        commit = os.environ.get("RENDER_GIT_COMMIT", "")
+        if commit:
+            body["build"] = commit[:7]
+        return body
 
     app.include_router(routes_auth.router)
     app.include_router(routes_study.router)
