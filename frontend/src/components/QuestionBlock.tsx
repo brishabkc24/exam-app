@@ -3,7 +3,8 @@
  * options each with a lettered box. A chosen box is filled in ink, as on an
  * answer sheet. Once the right answer may be shown, its box turns green and a
  * wrong choice turns red, each with a word beside it so colour is never the
- * only sign.
+ * only sign. The right box then shows a tick and a wrong one a cross; the
+ * letter stays in the box, hidden, so it is still read out.
  */
 
 import { useState } from "react";
@@ -51,7 +52,7 @@ export function QuestionBlock({ question, order, chosen, answer, onChoose, numbe
       <p className="question__text">
         <Rich text={question.text} />
       </p>
-      <ol className="options">
+      <ol className={shown ? "options is-shown" : "options"}>
         {order.map((option, place) => {
           const isChosen = chosen === option;
           const isRight = shown && option === answer;
@@ -60,9 +61,20 @@ export function QuestionBlock({ question, order, chosen, answer, onChoose, numbe
           const inside = (
             <>
               <span className="option__box" lang="en">
-                {LETTERS[place]}
+                <span className="option__letter">{LETTERS[place]}</span>
+                {isRight && (
+                  <svg className="option__mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path pathLength={1} d="m5.5 12.5 4.2 4.2L18.5 7.5" />
+                  </svg>
+                )}
+                {isWrong && (
+                  <svg className="option__mark" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                    <path pathLength={1} d="m7.5 7.5 9 9" />
+                    <path pathLength={1} d="m16.5 7.5-9 9" />
+                  </svg>
+                )}
               </span>
-              <span>
+              <span className="option__text">
                 <Rich text={question.options[option]} />
               </span>
               {isRight && (

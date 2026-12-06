@@ -1,0 +1,169 @@
+/* ============================================================ one exam's own page
+   The band in the exam's colours (also used by a mock test's opening page),
+   how far you have come, the subjects with their topics, the cards and tests. */
+
+@keyframes exam-chip-in { from { opacity: 0; transform: translateY(8px) scale(0.96); } to { opacity: 1; transform: none; } }
+@keyframes exam-orbit { to { transform: rotate(360deg); } }
+@keyframes exam-drift { 0%, 100% { transform: translate(0, 0) scale(1); } 50% { transform: translate(-14px, 10px) scale(1.06); } }
+
+/* ------------------------------------------------------------ the band */
+
+.banner {
+  position: relative; isolation: isolate; overflow: hidden;
+  display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: var(--space-md) var(--space-lg);
+  padding: var(--space-lg); border-radius: 28px; color: white;
+  background:
+    radial-gradient(120% 95% at 8% 0%, oklch(100% 0 0 / 0.26), transparent 55%),
+    radial-gradient(85% 80% at 100% 100%, oklch(16% 0.08 285 / 0.38), transparent 62%),
+    var(--gradient-tone);
+  box-shadow: var(--shadow-glow), inset 0 1px 0 oklch(100% 0 0 / 0.28), inset 0 0 0 1px oklch(100% 0 0 / 0.08);
+}
+/* A fine grid of dots that fades out away from the sign. */
+.banner::before {
+  content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
+  background-image: radial-gradient(oklch(100% 0 0 / 0.38) 1px, transparent 1.5px); background-size: 18px 18px;
+  -webkit-mask-image: radial-gradient(ellipse 60% 85% at 88% 30%, black, transparent 70%);
+  mask-image: radial-gradient(ellipse 60% 85% at 88% 30%, black, transparent 70%);
+  opacity: 0.55;
+}
+/* A large soft shape drifting slowly in the top corner. */
+.banner::after {
+  content: ""; position: absolute; z-index: -1; pointer-events: none;
+  width: 18rem; height: 18rem; right: -6rem; top: -9rem; border-radius: 50%;
+  background: radial-gradient(circle at 35% 35%, oklch(100% 0 0 / 0.26), oklch(100% 0 0 / 0.04) 70%);
+  animation: exam-drift 14s var(--ease-in-out) infinite;
+}
+
+/* Orbit rings and a bubble, behind everything (only on the exam's own page). */
+.exam-band__deco { position: absolute; inset: 0; z-index: -1; pointer-events: none; animation: fade 1.2s 200ms var(--ease-out) both; }
+.exam-band__orbit { position: absolute; top: 50%; border-radius: 50%; border: 1px solid oklch(100% 0 0 / 0.22); }
+.exam-band__orbit::before { content: ""; position: absolute; top: -4px; left: 50%; width: 8px; height: 8px; margin-left: -4px; border-radius: 50%; background: white; box-shadow: 0 0 12px oklch(100% 0 0 / 0.9); }
+.exam-band__orbit--1 { width: 22rem; height: 22rem; right: -6.5rem; margin-top: -11rem; animation: exam-orbit 38s linear infinite; }
+.exam-band__orbit--2 { width: 13rem; height: 13rem; right: -2rem; margin-top: -6.5rem; border-style: dashed; border-color: oklch(100% 0 0 / 0.2); animation: exam-orbit 26s linear infinite reverse; }
+.exam-band__orbit--2::before { width: 6px; height: 6px; margin-left: -3px; top: -3px; opacity: 0.8; }
+.exam-band__bubble { position: absolute; left: 38%; bottom: -5rem; width: 10rem; height: 10rem; border-radius: 50%; background: radial-gradient(circle at 40% 30%, oklch(100% 0 0 / 0.18), transparent 70%); animation: exam-drift 11s 1s var(--ease-in-out) infinite; }
+
+.banner .head { position: relative; min-width: 0; grid-column: 1; grid-row: 1; }
+.banner h1 { max-width: 16ch; color: white; text-shadow: 0 2px 22px oklch(16% 0.08 285 / 0.22); overflow-wrap: break-word; }
+.banner .lead { max-width: 46ch; color: oklch(100% 0 0 / 0.9); animation: rise var(--dur-long) 220ms var(--ease-out) both; }
+.banner .head__actions { animation: rise var(--dur-long) 320ms var(--ease-out) both; }
+
+/* The sign on a tile of frosted glass that floats. */
+.banner > .glyph--big {
+  grid-column: 2; grid-row: 1; position: relative;
+  width: 104px; height: 104px; border-radius: 30px;
+  background: linear-gradient(150deg, oklch(100% 0 0 / 0.32), oklch(100% 0 0 / 0.1));
+  border: 1px solid oklch(100% 0 0 / 0.38); color: white;
+  box-shadow: inset 0 1px 0 oklch(100% 0 0 / 0.5), 0 22px 44px -18px oklch(16% 0.08 285 / 0.55);
+  -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
+  animation: pop-in 700ms 120ms var(--ease-snap) both, float 6s 900ms var(--ease-in-out) infinite;
+}
+.banner > .glyph--big svg { width: 66px; height: 66px; }
+
+/* Links and controls that sit on the colour. */
+.banner .linkbtn { display: inline-flex; align-items: center; min-height: var(--control); color: white; text-decoration: underline; text-decoration-color: oklch(100% 0 0 / 0.55); text-underline-offset: 4px; transition: text-decoration-color var(--dur-short) var(--ease-out); }
+.banner .tag { display: inline-flex; align-items: center; gap: var(--space-2xs); padding: 4px 12px; border: 1px solid oklch(100% 0 0 / 0.35); border-radius: var(--radius-pill); background: oklch(100% 0 0 / 0.2); color: white; -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); }
+.banner .btn--quiet { border-color: transparent; background: white; color: color-mix(in oklab, var(--tone-a) 85%, black); box-shadow: 0 10px 24px -12px oklch(16% 0.08 285 / 0.5); transition: transform var(--dur-short) var(--ease-spring), box-shadow var(--dur-short) var(--ease-out); }
+.banner .help--error { justify-self: start; margin: 0; padding: var(--space-xs) var(--space-sm); border-radius: var(--radius-control); background: oklch(100% 0 0 / 0.95); color: var(--color-error); font-weight: 600; }
+@media (hover: hover) {
+  .banner .linkbtn:hover { text-decoration-color: white; }
+  .banner .btn--quiet:hover:not(:disabled) { transform: translateY(-2px); box-shadow: 0 16px 30px -14px oklch(16% 0.08 285 / 0.6); }
+}
+
+/* How far you have come, under the title inside the band. Its place is kept while it loads. */
+.exam-progress {
+  grid-column: 1 / -1; position: relative; display: grid; gap: var(--space-xs);
+  padding-top: var(--space-md); border-top: 1px solid oklch(100% 0 0 / 0.22);
+  opacity: 0; transition: opacity 500ms var(--ease-out);
+}
+.exam-progress--in { opacity: 1; }
+.exam-progress__text { margin: 0; color: oklch(100% 0 0 / 0.88); font: 600 var(--text-sm)/1.4 var(--font-body); font-variant-numeric: lining-nums tabular-nums; }
+.exam-progress__text strong { color: white; font-weight: 800; }
+.exam-progress__right { color: oklch(100% 0 0 / 0.78); }
+.exam-progress__bar { display: block; height: 6px; border-radius: var(--radius-pill); background: oklch(100% 0 0 / 0.22); overflow: hidden; }
+.exam-progress__fill {
+  display: block; width: 100%; height: 100%; border-radius: inherit; background: white;
+  box-shadow: 0 0 12px oklch(100% 0 0 / 0.7);
+  transform-origin: 0 50%; transform: scaleX(var(--share, 0));
+  animation: grow-x 1200ms 250ms var(--ease-out) both;
+}
+
+@media (max-width: 34rem) {
+  .banner { gap: var(--space-sm) var(--space-md); padding: var(--space-md) calc(var(--space-md) + 4px) calc(var(--space-md) + 4px); border-radius: 24px; }
+  .banner h1 { font-size: var(--text-3xl); }
+  .banner .lead { font-size: var(--text-md); }
+  .banner > .glyph--big { align-self: start; width: 64px; height: 64px; border-radius: 20px; }
+  .banner > .glyph--big svg { width: 42px; height: 42px; }
+  .exam-band__orbit--1 { width: 15rem; height: 15rem; right: -6rem; top: 0; margin-top: -6rem; }
+  .exam-band__orbit--2 { width: 9rem; height: 9rem; right: -2.5rem; top: 0; margin-top: -2.5rem; }
+  .banner::after { width: 12rem; height: 12rem; right: -5rem; top: -6rem; }
+}
+@media (min-width: 52rem) {
+  .banner { padding: var(--space-xl); column-gap: var(--space-xl); }
+  .banner > .glyph--big { width: 124px; height: 124px; border-radius: 34px; margin-right: var(--space-md); }
+  .banner > .glyph--big svg { width: 78px; height: 78px; }
+}
+
+/* ------------------------------------------------------------ day figures while they load */
+
+.exam-tiles-wait { margin-top: var(--space-lg); animation: fade var(--dur-short) var(--ease-out) both; }
+.exam-tiles-wait .skeleton { margin: 0; }
+
+/* ------------------------------------------------------------ section headings */
+
+.exam-h2 { max-width: none; display: flex; align-items: baseline; justify-content: space-between; gap: var(--space-md); }
+.exam-h2__count {
+  flex-shrink: 0; min-width: 2em; padding: 2px 10px; border-radius: var(--radius-pill);
+  background: var(--color-paper-2); color: var(--color-muted); text-align: center;
+  font: 700 var(--text-xs)/1.5 var(--font-body); font-variant-numeric: lining-nums tabular-nums; letter-spacing: 0;
+}
+
+/* ------------------------------------------------------------ subjects */
+
+.exam-subject__meta { font-variant-numeric: lining-nums tabular-nums; }
+.exam-subject__meta strong { color: var(--color-ink-2); font-weight: 700; }
+.exam-left { color: var(--color-error); font-weight: 700; font-variant-numeric: lining-nums tabular-nums; white-space: nowrap; }
+
+/* "Pick a topic": a quiet strip along the foot of the subject card that opens into chips. */
+.topics { border-top: var(--rule-hair) solid var(--color-rule); }
+.topics summary {
+  display: flex; align-items: center; justify-content: space-between; gap: var(--space-sm);
+  min-height: var(--control); padding: 0 var(--space-lg); border-radius: 0 0 18px 18px;
+  color: color-mix(in oklab, var(--tone-a) 88%, black); font: 700 var(--text-sm)/1.4 var(--font-body);
+  list-style: none; cursor: pointer; -webkit-user-select: none; user-select: none;
+  transition: background-color var(--dur-short) var(--ease-out);
+}
+.topics summary::-webkit-details-marker { display: none; }
+.topics summary::marker { content: ""; }
+.topics summary:focus-visible { outline: 2px solid var(--color-focus); outline-offset: -2px; }
+.topics[open] summary { border-radius: 0; }
+.topics__chevron { flex-shrink: 0; transition: transform var(--dur-short) var(--ease-spring); }
+.topics[open] .topics__chevron { transform: rotate(180deg); }
+.topics ul {
+  display: flex; flex-wrap: wrap; align-content: flex-start; gap: var(--space-xs);
+  max-height: 14rem; margin: 0; padding: var(--space-2xs) var(--space-lg) var(--space-md);
+  overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; list-style: none;
+}
+.topics[open] li { animation: exam-chip-in 420ms var(--ease-out) both; animation-delay: calc(var(--i, 0) * 45ms); }
+.topics .btn { gap: var(--space-xs); max-width: 100%; text-align: left; }
+.topics__n { color: var(--color-muted); font-size: var(--text-xs); font-weight: 700; font-variant-numeric: lining-nums tabular-nums; }
+@media (hover: hover) { .topics summary:hover { background: var(--tone-soft); } }
+@media (pointer: coarse) { .topics .btn { min-height: var(--control); } }
+@media (max-width: 40rem) { .topics summary, .topics ul { padding-inline: var(--space-md); } }
+
+/* ------------------------------------------------------------ mock tests */
+
+.exam-test { display: grid; gap: 6px; }
+.exam-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.exam-chip {
+  display: inline-flex; align-items: center; min-height: 24px; padding: 0 10px; border-radius: var(--radius-pill);
+  background: var(--tone-soft); color: color-mix(in oklab, var(--tone-a) 80%, black);
+  font: 700 var(--text-xs)/1 var(--font-body); font-variant-numeric: lining-nums tabular-nums; white-space: nowrap;
+}
+.exam-test__about { display: block; }
+
+/* ------------------------------------------------------------ less motion */
+
+@media (prefers-reduced-motion: reduce) {
+  .banner::after, .exam-band__orbit, .exam-band__bubble, .banner > .glyph--big { animation: none; }
+}

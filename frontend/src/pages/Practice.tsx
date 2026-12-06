@@ -5,12 +5,15 @@
  */
 
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import type { CSSProperties } from "react";
 import { Link, useParams, useSearchParams } from "react-router-dom";
 
-import { CountUp, Ring, confetti, confettiFrom } from "../components/Motion";
+import { CountUp, Flame, confetti, confettiFrom } from "../components/Motion";
 import { Explanation, QuestionBlock, SaveButton } from "../components/QuestionBlock";
+import { ResultHero } from "../components/ResultHero";
 import { Rich, withoutFigures } from "../components/Rich";
 import { FocusBar } from "../components/Shell";
+import type { Pip } from "../components/Shell";
 import { Empty, ErrorNote, Skeleton } from "../components/States";
 import { api, get } from "../lib/api";
 import { useCatalog, useLoad, useTitle } from "../lib/hooks";
@@ -58,14 +61,14 @@ export function Practice() {
       <div className="sitting" data-exam={track}>
         <FocusBar back={back} title={title} part={0} />
         <main className="container container--read sitting__body">
-          <Skeleton rows={5} />
+          <Skeleton shape="question" />
         </main>
       </div>
     );
   }
   if (loaded.error || !loaded.data) {
     return (
-      <div className="sitting">
+      <div className="sitting" data-exam={track}>
         <FocusBar back={back} title={title} />
         <main className="container container--read sitting__body">
           <ErrorNote message={loaded.error ?? "Something went wrong."} onRetry={loaded.reload} />
@@ -76,7 +79,7 @@ export function Practice() {
   if (!loaded.data.questions.length) {
     const nothing = NOTHING[mode] ?? NOTHING.mix;
     return (
-      <div className="sitting">
+      <div className="sitting" data-exam={track}>
         <FocusBar back={back} title={title} />
         <main className="container container--read sitting__body">
           <Empty title={nothing.title} action={<Link className="btn" to={back}>Back to {exam?.name ?? "the exam"}</Link>}>
@@ -106,6 +109,21 @@ function PracticeSet({ exam, questions, title, back, backName, onAgain }: SetPro
   const answered = chosen !== undefined;
   const last = index === questions.length - 1;
   const right = questions.filter((q) => picks[q.id] === q.answer).length;
+
+  // One mark a question for the bar at the top: how each answered one went, and where you are.
+  const pips: Pip[] = questions.map((q, place) => {
+    const pick = picks[q.id];
+    if (pick !== undefined) return pick === q.answer ? "right" : "wrong";
+    if (place === index && !done) return "now";
+    return place < index || done ? "skipped" : "todo";
+  });
+
+  // Right answers in a row, counted back from the latest one; a wrong one or a skip ends the run.
+  let streak = 0;
+  for (let place = answered ? index : index - 1; place >= 0; place--) {
+    if (picks[questions[place].id] !== questions[place].answer) break;
+    streak++;
+  }
 
   const send = useCallback(() => {
     const batch = unsent.current;
@@ -156,29 +174,32 @@ function PracticeSet({ exam, questions, title, back, backName, onAgain }: SetPro
     const tried = questions.filter((q) => picks[q.id] !== undefined).length;
     return (
       <div className="sitting" data-exam={exam}>
-        <FocusBar back={back} title={title} />
+        <FocusBar back={back} title={title} pips={pips} />
         <main className="container container--read sitting__body page-enter">
           <h2 className="visually-hidden">Your result</h2>
-          <div className="scorecard">
-            <Ring share={right / questions.length} size={148} stroke={14}>
-              <span>
-                <CountUp value={right} />
-              </span>
-              <small>of {questions.length}</small>
-            </Ring>
-            <div className="scorecard__text">
-              <p className="scorecard__praise">{PRAISE[Math.min(PRAISE.length - 1, Math.floor((right / questions.length) * (PRAISE.length - 1) + 0.001))]}</p>
-              <p className="muted">
+          <ResultHero
+            share={right / questions.length}
+            figure={<CountUp value={right} />}
+            of={`of ${questions.length}`}
+            praise={PRAISE[Math.min(PRAISE.length - 1, Math.floor((right / questions.length) * (PRAISE.length - 1) + 0.001))]}
+            detail={
+              <>
                 {right} right out of {questions.length}
                 {tried < questions.length ? `, ${questions.length - tried} skipped` : ""}
-              </p>
-            </div>
-          </div>
-          <ol className="rows">
+              </>
+            }
+            tally={[
+              { label: "Right", value: right, tone: "right" },
+              { label: "Wrong", value: tried - right, tone: "wrong" },
+              { label: "Skipped", value: questions.length - tried, tone: "plain" },
+            ]}
+            win={right >= questions.length * 0.7}
+          />
+          <ol className="rows sitting__list">
             {questions.map((q, place) => {
               const pick = picks[q.id];
               return (
-                <li key={q.id}>
+                <li key={q.id} style={{ "--i": place } as CSSProperties}>
                   <div className="row" lang={q.lang === "ne" ? "ne" : undefined}>
                     <span className="row__text clip">
                       {place + 1}. <Rich text={withoutFigures(q.text)} />
@@ -193,7 +214,7 @@ function PracticeSet({ exam, questions, title, back, backName, onAgain }: SetPro
               );
             })}
           </ol>
-          <div className="dialog__actions">
+          <div className="dialog__actions sitting__actions">
             <button type="button" className="btn" onClick={onAgain}>
               Ten more
             </button>
@@ -208,8 +229,18 @@ function PracticeSet({ exam, questions, title, back, backName, onAgain }: SetPro
 
   return (
     <div className="sitting" data-exam={exam}>
-      <FocusBar back={back} title={title} part={index + (answered ? 1 : 0)} whole={questions.length}>
-        {index + 1} of {questions.length}
+      <FocusBar back={back} title={title} part={index + (answered ? 1 : 0)} whole={questions.length} pips={pips}>
+        {streak >= 2 && (
+          // Keyed on the count, so the chip pops again each time the run grows.
+          <span key={streak} className="streak">
+            <Flame />
+            <b>{streak}</b>
+            <span className="streak__words"> in a row</span>
+          </span>
+        )}
+        <span className="focusbar__count">
+          {index + 1} of {questions.length}
+        </span>
       </FocusBar>
       <main className="container container--read sitting__body">
         <QuestionBlock
@@ -228,7 +259,7 @@ function PracticeSet({ exam, questions, title, back, backName, onAgain }: SetPro
       </main>
       <footer className="actionbar">
         <div className="container container--read actionbar__row">
-          <button type="button" className={answered ? "btn" : "btn btn--quiet"} onClick={next}>
+          <button key={answered ? "go" : "skip"} type="button" className={answered ? "btn actionbar__go" : "btn btn--quiet"} onClick={next}>
             {answered ? (last ? "See the result" : "Next question") : last ? "Skip and finish" : "Skip"}
           </button>
         </div>

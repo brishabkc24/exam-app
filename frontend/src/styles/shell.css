@@ -1,0 +1,91 @@
+/* ------------------------------------------------------------ the frame */
+
+@keyframes shell-rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+@keyframes shell-bar-in { from { opacity: 0; transform: translateY(28px) scale(0.96); } to { opacity: 1; transform: none; } }
+@keyframes shell-top-in { from { opacity: 0; transform: translateY(-8px); } to { opacity: 1; transform: none; } }
+@keyframes backdrop-drift-1 { 0%, 100% { transform: translate3d(0, 0, 0) scale(1); } 50% { transform: translate3d(7vw, 5vh, 0) scale(1.12); } }
+@keyframes backdrop-drift-2 { 0%, 100% { transform: translate3d(0, 0, 0) scale(1.06); } 50% { transform: translate3d(-6vw, 8vh, 0) scale(0.94); } }
+@keyframes backdrop-drift-3 { 0%, 100% { transform: translate3d(0, 0, 0) scale(1); } 50% { transform: translate3d(5vw, -7vh, 0) scale(1.16); } }
+@keyframes backdrop-drift-4 { 0%, 100% { transform: translate3d(0, 0, 0) scale(0.96); } 50% { transform: translate3d(-4vw, -5vh, 0) scale(1.08); } }
+
+.shell { display: flex; flex-direction: column; min-height: 100dvh; }
+.skip { position: absolute; left: var(--space-md); top: calc(-1 * var(--space-3xl)); z-index: var(--z-toast); padding: var(--space-xs) var(--space-md); border-radius: var(--radius-control); background: var(--color-ink); color: var(--color-paper); }
+.skip:focus-visible { top: var(--space-md); }
+
+/* The bar at the top: frosted paper, with a hairline that only shows once the page has moved. */
+.top { position: sticky; top: 0; z-index: var(--z-sticky-nav); background: color-mix(in oklab, var(--color-paper) 70%, transparent); -webkit-backdrop-filter: blur(16px) saturate(1.5); backdrop-filter: blur(16px) saturate(1.5); }
+.top::after { content: ""; position: absolute; inset-inline: 0; bottom: 0; height: var(--rule-hair); background: color-mix(in oklab, var(--color-rule-2) 70%, transparent); box-shadow: 0 10px 24px -14px oklch(35% 0.12 285 / 0.28); opacity: 0; transition: opacity var(--dur-short) var(--ease-out); pointer-events: none; }
+.top[data-scrolled]::after { opacity: 1; }
+.top__row { display: flex; align-items: center; justify-content: space-between; gap: var(--space-lg); height: var(--bar); animation: shell-top-in var(--dur-long) var(--ease-out) both; }
+
+.wordmark { display: inline-flex; align-items: center; gap: var(--space-sm); min-width: 0; color: var(--color-ink); font: 800 var(--text-xl)/1 var(--font-display); letter-spacing: var(--tracking-display); text-decoration: none; }
+.wordmark__mark { display: grid; place-items: center; flex-shrink: 0; width: 36px; height: 36px; border-radius: 11px; background: var(--gradient-brand); background-size: 200% 200%; color: white; box-shadow: 0 1px 0 oklch(100% 0 0 / 0.35) inset, 0 10px 22px -12px color-mix(in oklab, var(--brand-1) 70%, transparent); animation: hue 8s var(--ease-in-out) infinite; transition: transform var(--dur-short) var(--ease-spring); }
+.wordmark__mark path { stroke-dasharray: 30; --len: 30; animation: draw 900ms 300ms var(--ease-out) both; }
+@media (hover: hover) { .wordmark:hover .wordmark__mark { transform: rotate(-8deg) scale(1.08); } }
+.wordmark:active .wordmark__mark { transform: scale(0.94); }
+
+/*
+ * The four places. One pill sits behind the current place and slides to the
+ * next when the address changes; --at (0 to 3) is set on the nav from the
+ * address, and data-none hides the pill on a page that is none of the four.
+ */
+.places { position: relative; display: none; grid-template-columns: repeat(4, minmax(0, 1fr)); padding: var(--space-2xs); }
+.places::before { content: ""; position: absolute; top: var(--space-2xs); bottom: var(--space-2xs); left: var(--space-2xs); width: calc((100% - 2 * var(--space-2xs)) / 4); border-radius: inherit; transform: translateX(calc(var(--at, 0) * 100%)); transition: transform 420ms var(--ease-snap), opacity var(--dur-short) var(--ease-out); pointer-events: none; }
+.places[data-none]::before { opacity: 0; }
+.places__link { position: relative; z-index: 1; display: flex; align-items: center; justify-content: center; min-width: 0; color: var(--color-muted); text-decoration: none; white-space: nowrap; -webkit-tap-highlight-color: transparent; transition: color var(--dur-short) var(--ease-out), transform var(--dur-micro) var(--ease-out); }
+.places__link[aria-current="page"] { color: var(--brand-1); }
+.places__link:active { transform: scale(0.94); }
+@media (hover: hover) { .places__link:not([aria-current="page"]):hover { color: var(--color-ink); } }
+
+/* On a wide screen: a segmented pill beside the name. */
+.places--top { border: var(--rule-hair) solid color-mix(in oklab, var(--color-rule) 80%, transparent); border-radius: var(--radius-pill); background: color-mix(in oklab, var(--color-paper-2) 70%, transparent); }
+.places--top::before { background: var(--color-card); box-shadow: 0 1px 2px oklch(22% 0.06 285 / 0.06), 0 6px 16px -8px oklch(35% 0.14 288 / 0.3); }
+.places--top .places__link { min-width: 6.25rem; min-height: 38px; padding: 0 var(--space-md); border-radius: var(--radius-pill); font-size: var(--text-sm); }
+
+/* On a phone: a floating bar under the thumb, icon over label. */
+.places--bottom { position: fixed; inset-inline: var(--space-sm); bottom: calc(var(--space-sm) + env(safe-area-inset-bottom)); z-index: var(--z-sticky-nav); display: grid; max-width: 28rem; margin-inline: auto; border: var(--rule-hair) solid color-mix(in oklab, var(--color-rule) 85%, transparent); border-radius: 24px; background: color-mix(in oklab, white 80%, transparent); -webkit-backdrop-filter: blur(18px) saturate(1.5); backdrop-filter: blur(18px) saturate(1.5); box-shadow: var(--shadow-lift); animation: shell-bar-in var(--dur-long) 120ms var(--ease-out) both; }
+.places--bottom::before { border-radius: 20px; background: color-mix(in oklab, var(--brand-1) 11%, white); box-shadow: 0 0 0 var(--rule-hair) color-mix(in oklab, var(--brand-1) 14%, transparent) inset; }
+.places--bottom .places__link { flex-direction: column; gap: var(--space-3xs); min-height: 56px; border-radius: 20px; font-size: var(--text-xs); }
+.places--bottom .places__link .icon { transition: transform var(--dur-short) var(--ease-spring); }
+.places--bottom .places__link[aria-current="page"] .icon { animation: pop-in var(--dur-long) var(--ease-spring) both; }
+
+@media (min-width: 60rem) {
+  .places--top { display: grid; }
+  .places--bottom { display: none; }
+}
+
+/* ------------------------------------------------------------ the page */
+
+/* On a phone the page stops short of the floating bar, so nothing hides under it. */
+.page { flex: 1; padding-block: var(--space-lg) calc(56px + 2 * var(--space-2xs) + var(--space-sm) + var(--space-3xl) + env(safe-area-inset-bottom)); }
+@media (min-width: 60rem) { .page { padding-block: var(--space-xl) var(--space-3xl); } }
+
+/* A new screen: its parts rise into place one after another. */
+.page-enter > * { animation: shell-rise 560ms var(--ease-out) both; }
+.page-enter > :nth-child(2) { animation-delay: 60ms; }
+.page-enter > :nth-child(3) { animation-delay: 120ms; }
+.page-enter > :nth-child(4) { animation-delay: 180ms; }
+.page-enter > :nth-child(5) { animation-delay: 240ms; }
+.page-enter > :nth-child(6) { animation-delay: 300ms; }
+.page-enter > :nth-child(n + 7) { animation-delay: 340ms; }
+.page-enter > .page-enter { animation: none; }
+
+/* ------------------------------------------------------------ the backdrop */
+
+/* Clean paper with a hint of colour: soft fields drift slowly and slide a little as the page scrolls. */
+.backdrop { position: fixed; inset: 0; z-index: -1; overflow: hidden; pointer-events: none; background: var(--color-paper); }
+.backdrop__layer { position: absolute; inset: 0; }
+.backdrop__layer--far { transform: translate3d(0, calc(var(--scroll, 0) * -0.04px), 0); }
+.backdrop__layer--near { transform: translate3d(0, calc(var(--scroll, 0) * -0.09px), 0); }
+.backdrop__field { position: absolute; width: 60vmax; height: 60vmax; border-radius: 50%; will-change: transform; }
+.backdrop__field--1 { top: -24vmax; left: -18vmax; background: radial-gradient(closest-side, color-mix(in oklab, var(--brand-1) 20%, transparent), transparent); animation: backdrop-drift-1 26s var(--ease-in-out) infinite; }
+.backdrop__field--2 { top: 4vmax; right: -28vmax; background: radial-gradient(closest-side, color-mix(in oklab, var(--brand-2) 15%, transparent), transparent); animation: backdrop-drift-2 31s var(--ease-in-out) infinite; }
+.backdrop__field--3 { bottom: -30vmax; left: 16vw; background: radial-gradient(closest-side, color-mix(in oklab, var(--brand-3) 16%, transparent), transparent); animation: backdrop-drift-3 34s var(--ease-in-out) infinite; }
+.backdrop__field--4 { top: 38vh; left: -26vmax; width: 44vmax; height: 44vmax; background: radial-gradient(closest-side, color-mix(in oklab, var(--brand-2) 10%, transparent), transparent); animation: backdrop-drift-4 22s var(--ease-in-out) infinite; }
+/* A very faint dot grid, strongest at the top and gone by the middle of the screen. */
+.backdrop__grid { position: absolute; inset: 0; background-image: radial-gradient(color-mix(in oklab, var(--color-rule-2) 55%, transparent) 1px, transparent 1.4px); background-size: 22px 22px; -webkit-mask-image: linear-gradient(to bottom, black, transparent 55%); mask-image: linear-gradient(to bottom, black, transparent 55%); opacity: 0.6; }
+
+@media (prefers-reduced-motion: reduce) {
+  .backdrop__field, .wordmark__mark { animation: none; }
+  .backdrop__layer { transform: none; }
+}

@@ -3,7 +3,8 @@
 import type { CSSProperties } from "react";
 import { Link } from "react-router-dom";
 
-import { CountText, CountUp, Flame } from "../components/Motion";
+import { CheckIcon, ClockIcon } from "../components/Icons";
+import { CountText, CountUp, Flame, GoIcon, Ring } from "../components/Motion";
 import { Empty, Load } from "../components/States";
 import { get } from "../lib/api";
 import { clock, dayMonth, marks, percent, plural, weekday } from "../lib/format";
@@ -22,7 +23,7 @@ export function Progress() {
       <header className="head">
         <h1>Progress</h1>
       </header>
-      <Load from={stats} rows={6}>
+      <Load from={stats} shape="tiles" rows={3}>
         {(data) => {
           if (!data.answered) {
             return (
@@ -70,51 +71,57 @@ export function Progress() {
                   {data.streak > 1 && !data.studied_today ? "Answer one question to keep your streak." : ""}
                 </p>
                 <ol className="days" aria-label="Answers given each day">
-                  {data.days.map((day, place) => (
-                    <li key={day.date} className={place === data.days.length - 1 ? "is-today" : undefined} style={{ "--i": place } as CSSProperties}>
-                      <span className="days__track" aria-hidden="true">
-                        <span className="days__bar" style={{ transform: `scaleY(${day.answered / most})` }} />
-                      </span>
-                      <span>
-                        <span aria-hidden="true">{weekday(day.date).slice(0, 2)}</span>
-                        <span className="visually-hidden">
-                          {weekday(day.date)}: {plural(day.answered, "answer")}, {day.correct} right
+                  {data.days.map((day, place) => {
+                    const name = weekday(day.date);
+                    return (
+                      <li
+                        key={day.date}
+                        className={[place === data.days.length - 1 ? "is-today" : "", day.answered ? "" : "is-empty"].join(" ").trim() || undefined}
+                        style={{ "--i": place, "--h": day.answered / most } as CSSProperties}
+                      >
+                        <span className="days__track" aria-hidden="true">
+                          {day.answered > 0 && <span className="days__count">{day.answered}</span>}
+                          <span className="days__bar" style={{ transform: `scaleY(${day.answered / most})` }} />
                         </span>
-                      </span>
-                    </li>
-                  ))}
+                        <span className="days__day">
+                          <span aria-hidden="true">
+                            {name.slice(0, 1)}
+                            <span className="days__more">{name.slice(1, 2)}</span>
+                          </span>
+                          <span className="visually-hidden">
+                            {name}: {plural(day.answered, "answer")}, {day.correct} right
+                          </span>
+                        </span>
+                      </li>
+                    );
+                  })}
                 </ol>
               </section>
 
               <section className="opens">
                 <h2>By subject</h2>
                 <p>How much of each subject you have seen, and how much of that you had right at the last try.</p>
-                <div className="table-wrap">
-                  <table className="table">
-                    <thead>
-                      <tr>
-                        <th>Subject</th>
-                        <th className="num">Seen</th>
-                        <th className="num">Right</th>
-                      </tr>
-                    </thead>
-                    <tbody>
-                      {started.map((row) => (
-                        <tr key={`${row.track}/${row.subject}`}>
-                          <td className="table__main">
-                            <Link to={`/exam/${row.track}`}>{row.name}</Link>
-                            <br />
-                            <small className="muted">{examName(row.track)}</small>
-                          </td>
-                          <td className="num">
-                            {row.seen} of {row.total}
-                          </td>
-                          <td className="num">{percent(row.right, row.seen)}</td>
-                        </tr>
-                      ))}
-                    </tbody>
-                  </table>
-                </div>
+                <ul className="subjects">
+                  {started.map((row, place) => (
+                    <li key={`${row.track}/${row.subject}`} data-exam={row.track} style={{ "--i": Math.min(place, 8) } as CSSProperties}>
+                      <Link className="subject" to={`/exam/${row.track}`}>
+                        <Ring share={row.seen > 0 ? row.right / row.seen : 0} size={56} stroke={6}>
+                          <span className="subject__percent">{percent(row.right, row.seen)}</span>
+                        </Ring>
+                        <span className="subject__body">
+                          <span className="subject__name">{row.name}</span>
+                          <span className="subject__exam">{examName(row.track)}</span>
+                          <span className="bar" aria-hidden="true">
+                            <span className="bar__fill" style={{ transform: `scaleX(${row.total > 0 ? Math.min(1, row.seen / row.total) : 0})` }} />
+                          </span>
+                          <span className="subject__seen">
+                            Seen {row.seen} of {row.total}, {percent(row.right, row.seen)} right
+                          </span>
+                        </span>
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
               </section>
             </>
           );
@@ -126,30 +133,27 @@ export function Progress() {
         <Load from={attempts} rows={3}>
           {({ attempts: rows }) =>
             rows.length ? (
-              <div className="table-wrap">
-                <table className="table">
-                  <thead>
-                    <tr>
-                      <th>Test</th>
-                      <th>Date</th>
-                      <th className="num">Score</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    {rows.map((row) => (
-                      <tr key={row.id}>
-                        <td className="table__main">
-                          <Link to={row.state === "running" ? `/attempt/${row.id}` : `/result/${row.id}`}>{row.test}</Link>
-                        </td>
-                        <td>{dayMonth(row.started_at)}</td>
-                        <td className="num">
+              <ul className="rows">
+                {rows.map((row) => (
+                  <li key={row.id} data-exam={row.track}>
+                    <Link className="row row--lead" to={row.state === "running" ? `/attempt/${row.id}` : `/result/${row.id}`}>
+                      <span className={row.state === "running" ? "row__lead row__icon row__icon--live" : "row__lead row__icon"} aria-hidden="true">
+                        {row.state === "running" ? <ClockIcon /> : <CheckIcon />}
+                      </span>
+                      <span className="row__title row__title--small">{row.test}</span>
+                      <span className="row__text">{dayMonth(row.started_at)}</span>
+                      <span className="row__side">
+                        <span className={row.state === "running" ? "score-pill score-pill--live" : "score-pill"}>
                           {row.state === "running" ? `Running, ${clock(row.seconds_left)} left` : `${marks(row.score)} of ${marks(row.max)}`}
-                        </td>
-                      </tr>
-                    ))}
-                  </tbody>
-                </table>
-              </div>
+                        </span>
+                        <span className="examcard__go" aria-hidden="true">
+                          <GoIcon />
+                        </span>
+                      </span>
+                    </Link>
+                  </li>
+                ))}
+              </ul>
             ) : (
               <Empty title="No mock test sat yet." action={<Link className="btn btn--quiet" to="/">Find a test</Link>}>
                 Each test you finish is kept here with its score and every answer.

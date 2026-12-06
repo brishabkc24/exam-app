@@ -5,7 +5,7 @@
  * has asked their device for less motion.
  */
 
-import { useEffect, useId, useState } from "react";
+import { Fragment, useEffect, useId, useRef, useState } from "react";
 import type { CSSProperties, ReactNode } from "react";
 
 export function lessMotion(): boolean {
@@ -18,14 +18,63 @@ export function examOfTest(slug: string): string {
   return slug.split("-")[0];
 }
 
-/** Soft colour drifting behind every screen. */
-export function Aurora() {
+/**
+ * Lets things marked `data-glow` inside an element know where the pointer is:
+ * `--mx`/`--my` in pixels from the thing's corner (a light that follows the
+ * pointer) and `--px`/`--py` from -1 to 1 (for a picture that leans a little).
+ * Only where there is a real pointer, and never for someone who asked for less motion.
+ */
+export function usePointerGlow<T extends HTMLElement>() {
+  const ref = useRef<T>(null);
+  useEffect(() => {
+    const root = ref.current;
+    if (!root || lessMotion() || !window.matchMedia("(hover: hover)").matches) return;
+    let frame = 0;
+    let last: PointerEvent | null = null;
+    const place = () => {
+      frame = 0;
+      const target = last?.target instanceof Element ? last.target.closest<HTMLElement>("[data-glow]") : null;
+      if (!target || !last) return;
+      const box = target.getBoundingClientRect();
+      const x = last.clientX - box.left;
+      const y = last.clientY - box.top;
+      target.style.setProperty("--mx", `${x.toFixed(0)}px`);
+      target.style.setProperty("--my", `${y.toFixed(0)}px`);
+      target.style.setProperty("--px", ((x / box.width) * 2 - 1).toFixed(3));
+      target.style.setProperty("--py", ((y / box.height) * 2 - 1).toFixed(3));
+    };
+    const onMove = (event: PointerEvent) => {
+      last = event;
+      if (!frame) frame = requestAnimationFrame(place);
+    };
+    root.addEventListener("pointermove", onMove, { passive: true });
+    return () => {
+      root.removeEventListener("pointermove", onMove);
+      cancelAnimationFrame(frame);
+    };
+  }, []);
+  return ref;
+}
+
+/**
+ * A line of words that rise into place one after another. The last `accent`
+ * words wear the brand's colours.
+ */
+export function Words({ text, accent = 0 }: { text: string; accent?: number }) {
+  const words = text.split(" ");
   return (
-    <div className="aurora" aria-hidden="true">
-      <span className="aurora__blob aurora__blob--1" />
-      <span className="aurora__blob aurora__blob--2" />
-      <span className="aurora__blob aurora__blob--3" />
-    </div>
+    <>
+      {words.map((word, index) => (
+        <Fragment key={index}>
+          <span className="word">
+            <span className={index >= words.length - accent ? "word__in grad" : "word__in"} style={{ "--i": index } as CSSProperties}>
+              {word}
+            </span>
+          </span>
+          {index < words.length - 1 ? " " : ""}
+        </Fragment>
+      ))}
+    </>
   );
 }
 
@@ -54,7 +103,8 @@ export function CountUp({ value, decimals = 0, ms = 1000 }: { value: number; dec
       window.clearTimeout(sure);
     };
   }, [value, ms]);
-  return <>{shown.toFixed(decimals)}</>;
+  // Thousands are set apart, so a long figure reads at a glance.
+  return <>{Number(shown.toFixed(decimals)).toLocaleString("en-IN", { minimumFractionDigits: decimals, maximumFractionDigits: decimals })}</>;
 }
 
 /** Counts up the number a piece of text starts with ("72%", "12.5"); any other text is shown as it is. */
@@ -251,6 +301,13 @@ const STARS: [number, number, number][] = [
 export function HeroScene() {
   return (
     <svg className="scene" viewBox="0 0 440 360" role="img" aria-label="Symbols from maths, science, Nepali and interviews circling a tick">
+      <defs>
+        <linearGradient id="scene-core" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" style={{ stopColor: "var(--brand-1)" }} />
+          <stop offset="0.6" style={{ stopColor: "var(--brand-2)" }} />
+          <stop offset="1" style={{ stopColor: "var(--brand-3)" }} />
+        </linearGradient>
+      </defs>
       {STARS.map(([x, y, size], index) => (
         <path
           key={index}
@@ -265,15 +322,18 @@ export function HeroScene() {
       <circle className="scene__orbit" cx="220" cy="180" r="168" />
 
       <g className="scene__spin" style={{ "--t": "26s" } as CSSProperties}>
+        <circle className="scene__dot" cx="220" cy="102" r="4" />
         <Chip angle={20} radius={78}>π</Chip>
         <Chip angle={200} radius={78}>∑</Chip>
       </g>
       <g className="scene__spin scene__spin--back" style={{ "--t": "38s" } as CSSProperties}>
+        <circle className="scene__dot" cx="96" cy="180" r="5" />
         <Chip angle={80} radius={124} ne>क</Chip>
         <Chip angle={200} radius={124}>√x</Chip>
         <Chip angle={320} radius={124}>H₂O</Chip>
       </g>
       <g className="scene__spin" style={{ "--t": "54s" } as CSSProperties}>
+        <circle className="scene__dot" cx="220" cy="348" r="4" />
         <Chip angle={-30} radius={168}>A+</Chip>
         <Chip angle={95} radius={168}>?</Chip>
         <Chip angle={150} radius={168}>∫</Chip>
@@ -284,7 +344,7 @@ export function HeroScene() {
       <circle className="scene__ripple scene__ripple--2" cx="220" cy="180" r="44" />
       <g className="scene__core">
         <rect x="176" y="136" width="88" height="88" rx="28" fill="oklch(100% 0 0 / 0.22)" />
-        <rect x="184" y="144" width="72" height="72" rx="22" fill="oklch(24% 0.09 288)" />
+        <rect x="184" y="144" width="72" height="72" rx="22" fill="url(#scene-core)" />
         <path className="scene__check" d="M202 182 215 195 240 166" />
       </g>
     </svg>

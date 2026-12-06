@@ -6,6 +6,12 @@ import "@fontsource-variable/bricolage-grotesque/standard.css";
 import "@fontsource-variable/plus-jakarta-sans/index.css";
 import "@fontsource-variable/noto-sans-devanagari/index.css";
 import "./styles/app.css";
+import "./styles/core.css";
+import "./styles/shell.css";
+import "./styles/home.css";
+import "./styles/exam.css";
+import "./styles/sitting.css";
+import "./styles/results.css";
 
 import { App } from "./App";
 

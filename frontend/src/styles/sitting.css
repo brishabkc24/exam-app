@@ -1,0 +1,247 @@
+/* Focused screens: practice, a sitting, cards, and the top of a result. */
+
+/* ------------------------------------------------------------ motion of its own */
+
+/* A colour that fills a row from the left, as ink runs along a line. */
+@keyframes sitting-fill { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+/* A box that lands with a little bounce. */
+@keyframes sitting-land { 0% { transform: scale(0.5) rotate(-12deg); } 60% { transform: scale(1.18) rotate(4deg); } 100% { transform: none; } }
+/* One ring that spreads out from a box and fades. */
+@keyframes sitting-pulse { 0% { opacity: 0.6; transform: scale(0.9); } 100% { opacity: 0; transform: scale(1.75); } }
+/* The explanation unfolds downwards from under the options. */
+@keyframes sitting-unfold { from { opacity: 0; transform: translateY(-10px) scaleY(0.94); } to { opacity: 1; transform: none; } }
+/* A pip that has just been answered. */
+@keyframes sitting-pip { 0% { transform: scaleY(1); } 40% { transform: scaleY(2.2) scaleX(1.06); } 100% { transform: none; } }
+/* The pip you are on breathes. */
+@keyframes sitting-now { 0%, 100% { opacity: 1; } 50% { opacity: 0.55; } }
+/* A card dealt onto the table from the right. */
+@keyframes sitting-deal { from { opacity: 0; transform: translateX(56px) rotate(3deg) scale(0.97); } to { opacity: 1; transform: none; } }
+/* The model answer turns up from under the question, like a page turned toward you. */
+@keyframes sitting-flip { from { opacity: 0; transform: perspective(900px) rotateX(-14deg) translateY(-12px); } to { opacity: 1; transform: none; } }
+/* The halo behind a good result turns, slowly. */
+@keyframes sitting-turn { to { transform: rotate(360deg); } }
+/* The streak chip lands. */
+@keyframes sitting-chip { 0% { opacity: 0; transform: scale(0.4) rotate(-8deg); } 65% { opacity: 1; transform: scale(1.15) rotate(2deg); } 100% { opacity: 1; transform: none; } }
+
+/* ------------------------------------------------------------ the bars at the top and bottom */
+
+.focusbar { position: sticky; top: 0; z-index: var(--z-sticky-nav); border-bottom: var(--rule-hair) solid color-mix(in oklab, var(--color-rule) 80%, transparent); background: color-mix(in oklab, var(--color-card) 72%, transparent); -webkit-backdrop-filter: blur(16px) saturate(1.5); backdrop-filter: blur(16px) saturate(1.5); }
+.focusbar__row { display: flex; align-items: center; gap: var(--space-sm); min-height: var(--bar); }
+.focusbar__row > .iconbtn { flex: none; }
+.focusbar__title { flex: 1; min-width: 0; max-width: none; color: var(--color-ink); font-size: var(--text-lg); line-height: 1.15; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; text-wrap: nowrap; }
+.focusbar__side { display: flex; flex: none; align-items: center; gap: var(--space-xs); color: var(--color-ink); font-size: var(--text-sm); font-weight: 700; font-variant-numeric: lining-nums tabular-nums; white-space: nowrap; }
+.focusbar__count { display: inline-flex; align-items: center; min-height: 32px; padding: 0 var(--space-sm); border-radius: var(--radius-pill); background: var(--color-paper-2); color: var(--color-ink); }
+.focusbar .bar { display: block; height: 4px; border-radius: 0; background: color-mix(in oklab, var(--color-paper-3) 70%, transparent); }
+.focusbar .bar__fill { border-radius: 0 var(--radius-pill) var(--radius-pill) 0; animation: none; }
+
+.timer { display: inline-flex; align-items: center; gap: var(--space-xs); min-height: 36px; padding: 0 var(--space-sm); border: var(--rule-hair) solid var(--color-rule); border-radius: var(--radius-pill); background: var(--color-card); color: var(--color-ink); font: 800 var(--text-lg)/1 var(--font-display); font-variant-numeric: lining-nums tabular-nums; }
+.timer svg { width: 18px; height: 18px; color: var(--tone-a); }
+.timer--late { border-color: transparent; background: var(--color-error); color: white; animation: late 1s var(--ease-in-out) infinite; }
+.timer--late svg { color: white; }
+@media (prefers-reduced-motion: reduce) { .timer--late { animation: none; } }
+
+/* One mark a question: a short row of rounded segments under the title. */
+.pips { display: flex; gap: 4px; margin: 0 auto; padding-block: 0 var(--space-xs); list-style: none; }
+.pip { flex: 1 1 0; height: 6px; border-radius: var(--radius-pill); background: var(--color-paper-3); }
+.pip.is-now { flex-grow: 2; background: var(--gradient-tone); animation: sitting-now 1.6s var(--ease-in-out) infinite; }
+.pip.is-right { background: var(--color-success); animation: sitting-pip 480ms var(--ease-snap); }
+.pip.is-wrong { background: var(--color-error); animation: sitting-pip 480ms var(--ease-snap); }
+.pip.is-skipped { background: var(--color-rule-2); }
+@media (prefers-reduced-motion: reduce) { .pip.is-now { animation: none; } }
+
+/* A run of right answers, with a flame. */
+.streak { display: inline-flex; align-items: center; gap: 3px; min-height: 32px; padding: 0 var(--space-sm) 0 var(--space-xs); border-radius: var(--radius-pill); background: color-mix(in oklab, var(--color-gold) 22%, white); color: oklch(42% 0.12 60); animation: sitting-chip 520ms var(--ease-spring) both; }
+.streak b { font: 800 var(--text-md)/1 var(--font-display); }
+.streak .flame { width: 18px; height: 18px; }
+@media (max-width: 30rem) {
+  /* On a phone only the flame and the number show; the words are still read out. */
+  .streak__words { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+}
+
+.sitting { display: flex; flex-direction: column; min-height: 100dvh; }
+.sitting__body { flex: 1; width: 100%; padding-block: var(--space-lg) var(--space-xl); }
+
+.actionbar { position: sticky; bottom: 0; z-index: var(--z-sticky); padding-top: var(--space-sm); padding-bottom: max(var(--space-sm), env(safe-area-inset-bottom)); border-top: var(--rule-hair) solid color-mix(in oklab, var(--color-rule) 80%, transparent); background: color-mix(in oklab, var(--color-card) 72%, transparent); -webkit-backdrop-filter: blur(16px) saturate(1.5); backdrop-filter: blur(16px) saturate(1.5); }
+.actionbar__row { display: flex; align-items: center; justify-content: flex-end; gap: var(--space-sm); }
+.actionbar__row > small { margin-inline: auto; color: var(--color-muted); font-weight: 700; font-variant-numeric: lining-nums tabular-nums; white-space: nowrap; }
+.actionbar .btn { min-width: 8.5rem; min-height: var(--control-touch); }
+.actionbar__go { animation: pop-in 380ms var(--ease-spring) both; }
+@media (max-width: 30rem) {
+  .actionbar__row > .btn { flex: 1 1 0; min-width: 0; padding-inline: var(--space-sm); }
+  .actionbar__row > small { flex: none; margin-inline: 0; }
+}
+
+/* ------------------------------------------------------------ the question */
+
+.question { min-width: 0; animation: slide-in 460ms var(--ease-out) both; }
+.question__head { display: flex; align-items: center; justify-content: space-between; gap: var(--space-sm); min-height: var(--control); }
+.question__label { display: flex; align-items: center; gap: var(--space-sm); min-width: 0; }
+.question__label small { overflow-wrap: anywhere; }
+.question__number { display: grid; place-items: center; flex: none; min-width: 40px; height: 40px; padding: 0 var(--space-xs); border-radius: 12px; background: var(--tone-soft); color: var(--tone-a); font: 800 var(--text-lg)/1 var(--font-display); font-variant-numeric: lining-nums tabular-nums; }
+.question__text { max-width: none; margin-top: var(--space-md); color: var(--color-ink); font-size: var(--text-xl); font-weight: 650; line-height: 1.45; overflow-wrap: break-word; }
+.question:lang(ne) .question__text { line-height: 1.75; }
+@media (max-width: 30rem) { .question__text { font-size: var(--text-lg); } }
+
+/* Long formulas scroll inside their own line instead of pushing the page sideways. */
+.question .katex-display, .card__face .katex-display { max-width: 100%; overflow-x: auto; overflow-y: hidden; padding-block: var(--space-2xs); }
+
+.options { display: grid; gap: 10px; margin: var(--space-lg) 0 0; padding: 0; list-style: none; }
+.options > li { min-width: 0; animation: rise 460ms var(--ease-out) both; }
+.options > li:nth-child(1) { animation-delay: 90ms; } .options > li:nth-child(2) { animation-delay: 150ms; } .options > li:nth-child(3) { animation-delay: 210ms; } .options > li:nth-child(4) { animation-delay: 270ms; }
+
+.option { position: relative; isolation: isolate; display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: var(--space-md); width: 100%; min-height: 58px; padding: var(--space-sm) var(--space-md) var(--space-sm) var(--space-sm); border: var(--rule-hair) solid var(--color-rule); border-radius: 18px; background: var(--color-card); color: var(--color-ink-2); font: 500 var(--text-md)/1.45 var(--font-body); text-align: left; box-shadow: 0 1px 2px oklch(22% 0.06 285 / 0.04); transition: transform var(--dur-short) var(--ease-spring), opacity var(--dur-long) var(--ease-out), border-color var(--dur-short) var(--ease-out), box-shadow var(--dur-short) var(--ease-out); }
+.option:lang(ne) { line-height: 1.7; }
+/* The colour a verdict fills the row with; it sits under the text. */
+.option::before { content: ""; position: absolute; inset: 0; z-index: -1; border-radius: inherit; background: transparent; transform-origin: left center; pointer-events: none; }
+.option__text { min-width: 0; overflow-wrap: break-word; }
+
+button.option { cursor: pointer; -webkit-tap-highlight-color: transparent; }
+@media (hover: hover) {
+  button.option:hover { transform: translateY(-2px); border-color: color-mix(in oklab, var(--tone-a) 45%, white); box-shadow: var(--shadow-card); }
+  button.option:hover .option__box { border-color: color-mix(in oklab, var(--tone-a) 40%, white); background: var(--tone-soft); color: var(--tone-a); }
+}
+button.option:active { transform: scale(0.98); transition-duration: var(--dur-micro); }
+button.option:focus-visible { outline-offset: 3px; }
+
+.option__box { position: relative; display: grid; place-items: center; flex: none; width: 2.4rem; height: 2.4rem; border: var(--rule-hair) solid var(--color-rule-2); border-radius: 12px; background: var(--color-paper); color: var(--color-ink); font: 800 var(--text-md)/1 var(--font-display); transition: background-color var(--dur-short) var(--ease-out), border-color var(--dur-short) var(--ease-out), color var(--dur-short) var(--ease-out), transform var(--dur-short) var(--ease-spring); }
+.option__box > * { grid-area: 1 / 1; }
+/* The ring that spreads from a right box; quiet until then. */
+.option__box::after { content: ""; position: absolute; inset: -2px; border: 2px solid var(--color-success); border-radius: 14px; opacity: 0; pointer-events: none; }
+.option__letter { transition: opacity var(--dur-micro) var(--ease-out), transform var(--dur-short) var(--ease-out); }
+.option__mark { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+.option__mark path { stroke-dasharray: 1; --len: 1; animation: draw 380ms 180ms var(--ease-out) both; }
+.option__mark path + path { animation-delay: 300ms; }
+
+/* Chosen in a sitting, before any answer is shown. */
+.option.is-chosen { border-color: var(--tone-a); background: var(--tone-soft); color: var(--color-ink); box-shadow: 0 0 0 1px var(--tone-a); }
+.option.is-chosen .option__box { border-color: transparent; background: var(--tone-a); color: white; transform: scale(1.06); }
+
+/* The reveal. The right row fills with green from the left and its box turns to a tick. */
+.option.is-right { border-color: var(--color-success); color: var(--color-ink); box-shadow: 0 0 0 1px var(--color-success); animation: pop 520ms var(--ease-spring); }
+.option.is-right::before { background: var(--color-success-soft); animation: sitting-fill 520ms var(--ease-out) both; }
+.option.is-right .option__box { border-color: transparent; background: var(--color-success); color: white; animation: sitting-land 520ms 120ms var(--ease-snap) both; }
+.option.is-right .option__box::after { animation: sitting-pulse 700ms 260ms var(--ease-out) both; }
+.option.is-right .option__letter, .option.is-wrong .option__letter { opacity: 0; transform: scale(0.4); }
+
+/* A wrong pick shakes once and turns red, with a cross in its box. */
+.option.is-wrong { border-color: var(--color-error); background: var(--color-card); color: var(--color-ink); box-shadow: 0 0 0 1px var(--color-error); animation: shake 460ms var(--ease-out); }
+.option.is-wrong::before { background: var(--color-error-soft); animation: sitting-fill 420ms var(--ease-out) both; }
+.option.is-wrong .option__box { border-color: transparent; background: var(--color-error); color: white; transform: none; }
+
+/* The other options step back so the answer stands out. Each row is drawn afresh when the
+   answer shows, so this is an animation rather than a transition. */
+@keyframes sitting-dim { from { opacity: 1; transform: none; } to { opacity: 0.55; transform: scale(0.985); } }
+.options.is-shown .option:not(.is-right):not(.is-wrong) { opacity: 0.55; transform: scale(0.985); box-shadow: none; animation: sitting-dim 520ms 140ms var(--ease-out) both; }
+
+.option__verdict { display: inline-flex; align-items: center; gap: var(--space-2xs); padding: var(--space-2xs) var(--space-sm) var(--space-2xs) var(--space-xs); border-radius: var(--radius-pill); font: 700 var(--text-xs)/1.2 var(--font-body); white-space: nowrap; animation: pop-in 440ms 260ms var(--ease-spring) both; }
+.option__verdict svg { width: 14px; height: 14px; }
+.option.is-right .option__verdict { background: var(--color-success); color: white; }
+.option.is-wrong .option__verdict { background: var(--color-error); color: white; }
+@media (max-width: 30rem) {
+  .option { grid-template-columns: auto minmax(0, 1fr); gap: var(--space-sm) var(--space-md); }
+  .option__verdict { grid-column: 2; justify-self: start; }
+}
+
+/* Why: a soft panel under the options. */
+.well { padding: var(--space-md) var(--space-lg); border: var(--rule-hair) solid var(--color-rule); border-radius: 18px; background: color-mix(in oklab, var(--tone-soft) 55%, var(--color-card)); color: var(--color-ink-2); line-height: 1.65; overflow-wrap: break-word; }
+.well h3 { display: flex; align-items: center; gap: var(--space-xs); margin-bottom: var(--space-xs); color: var(--tone-a); font-size: var(--text-sm); letter-spacing: 0.02em; }
+.well h3::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--gradient-tone); }
+.well p { max-width: 65ch; }
+.well :lang(ne), .well:lang(ne), .well p:lang(ne) { line-height: 1.8; }
+.question .well { margin-top: var(--space-lg); transform-origin: top center; animation: sitting-unfold 480ms 320ms var(--ease-out) both; }
+@media (max-width: 30rem) { .well { padding: var(--space-md); } }
+
+.question__tools { display: flex; flex-wrap: wrap; gap: var(--space-sm) var(--space-lg); margin-top: var(--space-md); }
+
+/* ------------------------------------------------------------ the list of answered questions */
+
+.review { display: grid; gap: var(--space-md); margin: var(--space-md) 0 0; padding: 0; list-style: none; }
+.review > li { min-width: 0; padding: var(--space-lg); border: var(--rule-hair) solid var(--color-rule); border-radius: var(--radius-card); background: var(--color-card); box-shadow: var(--shadow-card); }
+.review .option { box-shadow: none; }
+.review .options.is-shown .option:not(.is-right):not(.is-wrong) { opacity: 0.72; transform: none; animation: none; }
+/* A list to read through stays still: nothing slides, shakes or draws itself. */
+.review .question, .review .options > li, .review .option, .review .option::before, .review .option__box, .review .option__box::after,
+.review .option__mark path, .review .option__verdict, .review .question .well,
+.review .option.is-right, .review .option.is-wrong, .review .option.is-right::before, .review .option.is-wrong::before,
+.review .option.is-right .option__box, .review .option.is-right .option__box::after { animation: none; }
+@media (max-width: 40rem) { .review > li { padding: var(--space-md); } }
+
+/* ------------------------------------------------------------ the result */
+
+.result { position: relative; display: grid; justify-items: center; gap: var(--space-sm); padding: var(--space-xl) var(--space-lg) var(--space-lg); border: var(--rule-hair) solid var(--color-rule); border-radius: 28px; background: var(--color-card); text-align: center; box-shadow: var(--shadow-card); overflow: hidden; animation: rise 520ms var(--ease-out) both; }
+.result__stage { position: relative; display: grid; place-items: center; width: 168px; height: 168px; margin-bottom: var(--space-sm); }
+.result__stage > .ring { position: relative; z-index: 1; }
+.result .ring__inside { gap: var(--space-2xs); font-size: var(--text-4xl); }
+.result .ring__inside small { font: 700 var(--text-sm)/1 var(--font-body); }
+.result__figure { line-height: 1; }
+
+/* A soft glow behind every ring; a good result gets turning rays. */
+.result__halo { position: absolute; inset: -44px; z-index: 0; border-radius: 50%; background: radial-gradient(closest-side, var(--tone-soft), transparent); pointer-events: none; }
+.result--win .result__halo { inset: -78px; background: repeating-conic-gradient(from 0deg, color-mix(in oklab, var(--tone-a) 16%, transparent) 0deg 9deg, transparent 9deg 30deg); -webkit-mask-image: radial-gradient(closest-side, black 35%, transparent); mask-image: radial-gradient(closest-side, black 35%, transparent); animation: fade 900ms var(--ease-out) both, sitting-turn 40s linear infinite; }
+.result--win .result__stage::before { content: ""; position: absolute; inset: -36px; z-index: 0; border-radius: 50%; background: radial-gradient(closest-side, color-mix(in oklab, var(--color-gold) 30%, white), transparent); pointer-events: none; }
+.result__spark { position: absolute; left: var(--x); top: var(--y); z-index: 2; width: var(--size); height: var(--size); margin: calc(var(--size) / -2); background: var(--color-gold); clip-path: polygon(50% 0, 62% 38%, 100% 50%, 62% 62%, 50% 100%, 38% 62%, 0 50%, 38% 38%); pointer-events: none; animation: twinkle 2.4s var(--ease-in-out) infinite; animation-delay: calc(var(--i, 0) * 380ms); }
+.result__spark:nth-of-type(even) { background: var(--tone-b); }
+
+.result__praise { max-width: 22ch; color: var(--color-ink); font: 800 var(--text-3xl)/1.05 var(--font-display); letter-spacing: var(--tracking-display); text-wrap: balance; }
+.result__detail { max-width: 46ch; color: var(--color-muted); font-size: var(--text-md); animation: fade 500ms 500ms var(--ease-out) both; }
+
+.result__tally { display: grid; grid-template-columns: repeat(auto-fit, minmax(5.5rem, 1fr)); gap: var(--space-xs); width: 100%; max-width: 26rem; margin: var(--space-sm) 0 0; }
+.result__tile { display: grid; gap: var(--space-3xs); padding: var(--space-sm) var(--space-xs); border: var(--rule-hair) solid var(--color-rule); border-radius: 16px; background: var(--color-paper); animation: rise 500ms var(--ease-out) both; animation-delay: calc(600ms + var(--i, 0) * 70ms); }
+.result__tile dt { order: 2; color: var(--color-muted); font: 700 var(--text-xs)/1.2 var(--font-body); letter-spacing: 0.04em; text-transform: uppercase; }
+.result__tile dd { order: 1; margin: 0; color: var(--color-ink); font: 800 var(--text-2xl)/1 var(--font-display); font-variant-numeric: lining-nums tabular-nums; }
+.result__tile.is-right { border-color: color-mix(in oklab, var(--color-success) 35%, white); background: var(--color-success-soft); }
+.result__tile.is-right dd { color: oklch(44% 0.15 152); }
+.result__tile.is-wrong { border-color: color-mix(in oklab, var(--color-error) 30%, white); background: var(--color-error-soft); }
+.result__tile.is-wrong dd { color: oklch(50% 0.2 25); }
+
+@media (max-width: 30rem) {
+  .result { padding: var(--space-lg) var(--space-md); }
+  .result__praise { font-size: var(--text-2xl); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .result--win .result__halo, .result__spark { animation: none; }
+}
+
+/* The questions of the set under the result, each with its verdict. */
+.result ~ .sitting__list { margin-top: var(--space-lg); }
+.result ~ .sitting__list > li { animation: rise 480ms var(--ease-out) both; animation-delay: calc(700ms + min(var(--i, 0), 10) * 60ms); }
+.row__verdict { display: inline-block; padding: var(--space-3xs) var(--space-sm); border-radius: var(--radius-pill); background: var(--color-paper-2); color: var(--color-muted); font-weight: 700; }
+.row__verdict.is-right { background: var(--color-success-soft); color: oklch(42% 0.14 152); }
+.row__verdict.is-wrong { background: var(--color-error-soft); color: oklch(48% 0.2 25); }
+.result ~ .sitting__list .row__verdict { animation: pop-in 420ms var(--ease-spring) both; animation-delay: calc(900ms + min(var(--i, 0), 10) * 60ms); }
+.sitting__actions { justify-content: center; }
+@media (max-width: 30rem) { .sitting__actions > .btn { flex: 1 1 100%; } }
+
+/* ------------------------------------------------------------ interview cards */
+
+/* A card on the table. The thin edges under it are the cards still to come. */
+.card__face { position: relative; min-width: 0; margin-bottom: var(--space-lg); padding: var(--space-lg) var(--space-lg) var(--space-xl); border: var(--rule-hair) solid var(--color-rule); border-radius: var(--radius-card); background: linear-gradient(180deg, color-mix(in oklab, var(--tone-soft) 70%, var(--color-card)), var(--color-card) 9rem); box-shadow: var(--shadow-lift); animation: sitting-deal 520ms var(--ease-out) both; }
+/* Edges peeking out under the card: the ones still to come. */
+.card__face--more { box-shadow: 0 9px 0 -5px var(--color-card), 0 9px 0 -4px var(--color-rule-2), 0 17px 0 -10px var(--color-card), 0 17px 0 -9px var(--color-rule), var(--shadow-lift); }
+.card__topic { display: inline-flex; align-items: center; min-height: 28px; padding: 0 var(--space-sm); border-radius: var(--radius-pill); background: var(--tone-soft); color: var(--tone-a); font-weight: 700; overflow-wrap: anywhere; }
+.card__question { max-width: 30ch; margin-top: var(--space-md); color: var(--color-ink); font-size: var(--text-2xl); line-height: 1.2; }
+.card__question:lang(ne), .card__face:lang(ne) .card__question { line-height: 1.6; }
+.card__hint { margin-top: var(--space-lg); padding: var(--space-md); border: 1.5px dashed var(--color-rule-2); border-radius: 16px; color: var(--color-muted); font-size: var(--text-sm); text-align: center; animation: fade 500ms 300ms var(--ease-out) both; }
+.card__answer { margin-top: var(--space-lg); transform-origin: top center; animation: sitting-flip 560ms var(--ease-out) both; }
+.card__answer p { max-width: 62ch; font-size: var(--text-lg); line-height: 1.65; }
+.card__answer p :lang(ne), .card__answer p:lang(ne) { line-height: 1.8; }
+@media (max-width: 30rem) {
+  .card__face { padding: var(--space-md) var(--space-md) var(--space-lg); }
+  .card__question { font-size: var(--text-xl); }
+  .card__answer p { font-size: var(--text-md); }
+}
+
+/* ------------------------------------------------------------ a drawing inside a question */
+
+.figure { display: block; width: min(100%, 16rem); height: auto; margin: var(--space-md) auto; padding: var(--space-sm); border: var(--rule-hair) solid var(--color-rule); border-radius: 18px; background: var(--color-card); box-shadow: var(--shadow-card); fill: none; stroke: var(--color-ink); stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+.figure > * { vector-effect: non-scaling-stroke; }
+.figure .figure__dot { fill: var(--tone-a); stroke: none; }
+.figure text { fill: var(--tone-a); stroke: none; font: 700 1rem/1 var(--font-body); text-anchor: middle; dominant-baseline: central; }
+.well .figure { background: transparent; box-shadow: none; }
+
+/* On a phone a tally of four goes two by two, so no tile is cut off at the card's edge. */
+.result__tally { min-width: 0; }
+@media (max-width: 30rem) {
+  .result__tally { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .result__tally:has(> :nth-child(3):last-child) { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}

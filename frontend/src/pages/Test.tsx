@@ -8,11 +8,13 @@
  */
 
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import type { CSSProperties } from "react";
 import { Link, Navigate, useNavigate, useParams, useSearchParams } from "react-router-dom";
 
-import { ClockIcon, CrossIcon, FlagIcon, SheetIcon } from "../components/Icons";
-import { CountText, CountUp, ExamGlyph, Ring, confetti, examOfTest } from "../components/Motion";
+import { CheckIcon, ClockIcon, CrossIcon, FlagIcon, SaveIcon, SheetIcon } from "../components/Icons";
+import { CountText, CountUp, ExamGlyph, GoIcon, confetti, examOfTest } from "../components/Motion";
 import { Explanation, QuestionBlock, SaveButton } from "../components/QuestionBlock";
+import { ResultHero } from "../components/ResultHero";
 import { Bar, Empty, ErrorNote, Load, Skeleton } from "../components/States";
 import { ApiError, api, get, messageOf, saveSheetOnLeave } from "../lib/api";
 import { clock, dayMonth, marks, negativeRule, plural } from "../lib/format";
@@ -28,7 +30,7 @@ export function TestIntro() {
   const { slug = "" } = useParams();
   const catalog = useCatalog();
   return (
-    <Load from={catalog} rows={5}>
+    <Load from={catalog} shape="tiles" rows={3}>
       {({ tracks }) => {
         const track = tracks.find((item) => item.tests.some((test) => test.slug === slug));
         const test = track?.tests.find((item) => item.slug === slug);
@@ -92,14 +94,38 @@ function Intro({ test, trackSlug, trackName }: { test: TestInfo; trackSlug: stri
           </dd>
         </div>
       </dl>
-      <div className="stack opens">
-        <p>
-          {negativeRule(test.negative)} A question left blank costs nothing. Your answers are saved as you go, and when
-          the time is up the paper is marked as it stands.
-        </p>
-        <div className="head__actions">
-          <button type="button" className="btn" onClick={() => void start()} disabled={starting} aria-busy={starting}>
+      <div className="paper__brief opens">
+        <h2 className="visually-hidden">The rules</h2>
+        <ul className="rules">
+          <li>
+            <span className="rules__icon rules__icon--minus" aria-hidden="true">
+              <CrossIcon />
+            </span>
+            {negativeRule(test.negative)}
+          </li>
+          <li>
+            <span className="rules__icon" aria-hidden="true">
+              <CheckIcon />
+            </span>
+            A question left blank costs nothing.
+          </li>
+          <li>
+            <span className="rules__icon" aria-hidden="true">
+              <SaveIcon />
+            </span>
+            Your answers are saved as you go.
+          </li>
+          <li>
+            <span className="rules__icon" aria-hidden="true">
+              <ClockIcon />
+            </span>
+            When the time is up the paper is marked as it stands.
+          </li>
+        </ul>
+        <div className="paper__actions">
+          <button type="button" className="btn paper__start" onClick={() => void start()} disabled={starting} aria-busy={starting}>
             {running ? `Carry on, ${clock(running.seconds_left)} left` : "Start the test"}
+            <GoIcon />
           </button>
           <Link className="linkbtn" to={`/exam/${trackSlug}`}>
             Back to {trackName}
@@ -110,26 +136,22 @@ function Intro({ test, trackSlug, trackName }: { test: TestInfo; trackSlug: stri
 
       <section className="opens">
         <h2>What is on the paper</h2>
-        <div className="table-wrap">
-          <table className="table">
-            <thead>
-              <tr>
-                <th>Section</th>
-                <th className="num">Questions</th>
-                <th className="num">Marks</th>
-              </tr>
-            </thead>
-            <tbody>
-              {test.sections.map((section) => (
-                <tr key={section.label}>
-                  <td>{section.label}</td>
-                  <td className="num">{section.questions}</td>
-                  <td className="num">{marks(section.marks)}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
+        <ol className="paper__parts">
+          {test.sections.map((section, place) => (
+            <li key={section.label} style={{ "--i": Math.min(place, 8) } as CSSProperties}>
+              <span className="paper__number" aria-hidden="true">
+                {place + 1}
+              </span>
+              <span className="paper__name">{section.label}</span>
+              <span className="paper__meta">
+                <span>{plural(section.questions, "question")}</span>
+                <span>
+                  {marks(section.marks)} {section.marks === 1 ? "mark" : "marks"}
+                </span>
+              </span>
+            </li>
+          ))}
+        </ol>
       </section>
 
       <section className="opens">
@@ -138,28 +160,27 @@ function Intro({ test, trackSlug, trackName }: { test: TestInfo; trackSlug: stri
           {(data) =>
             data.top.length ? (
               <>
-                <div className="table-wrap">
-                  <table className="table">
-                    <thead>
-                      <tr>
-                        <th>Rank</th>
-                        <th>Name</th>
-                        <th className="num">Score</th>
-                      </tr>
-                    </thead>
-                    <tbody>
-                      {data.top.map((row) => (
-                        <tr key={row.rank} className={row.you ? "is-you" : undefined}>
-                          <td className="num">{row.rank}</td>
-                          <td className="table__main">{row.you ? `${row.name} (you)` : row.name}</td>
-                          <td className="num">{marks(row.score)}</td>
-                        </tr>
-                      ))}
-                    </tbody>
-                  </table>
-                </div>
+                <ol className="board" aria-label="Best scores">
+                  {data.top.map((row, place) => (
+                    <li
+                      key={row.rank}
+                      className={row.you ? "board__row is-you" : "board__row"}
+                      style={{ "--i": Math.min(place, 8) } as CSSProperties}
+                    >
+                      <span className={`board__rank${row.rank <= 3 ? ` board__rank--${row.rank}` : ""}`}>
+                        <span className="visually-hidden">Rank </span>
+                        {row.rank}
+                      </span>
+                      <span className="board__name">
+                        {row.name}
+                        {row.you && <span className="board__you"> (you)</span>}
+                      </span>
+                      <span className="board__score">{marks(row.score)}</span>
+                    </li>
+                  ))}
+                </ol>
                 {data.you && !data.top.some((row) => row.you) && (
-                  <p className="ui muted">
+                  <p className="ui muted board__note">
                     Your best is {marks(data.you.score)}, rank {data.you.rank} of {data.people}.
                   </p>
                 )}
@@ -186,7 +207,7 @@ export function AttemptPage() {
   if (loaded.data?.state === "running") return <Sitting key={loaded.data.id} attempt={loaded.data} onDone={done} />;
   return (
     <main className="container container--read sitting__body">
-      {loaded.error ? <ErrorNote message={loaded.error} onRetry={loaded.reload} /> : <Skeleton rows={5} />}
+      {loaded.error ? <ErrorNote message={loaded.error} onRetry={loaded.reload} /> : <Skeleton shape="question" />}
     </main>
   );
 }
@@ -375,16 +396,18 @@ function Sitting({ attempt, onDone }: { attempt: RunningAttempt; onDone: () => v
         </div>
       </footer>
 
-      <dialog className="dialog" ref={sheetDialog} aria-labelledby="sheet-title">
+      <dialog className="dialog dialog--sheet" ref={sheetDialog} aria-labelledby="sheet-title">
+        <span className="dialog__grip" aria-hidden="true" />
         <div className="dialog__head">
           <h2 id="sheet-title">Answer sheet</h2>
           <button type="button" className="iconbtn" aria-label="Close the answer sheet" onClick={() => sheetDialog.current?.close()}>
             <CrossIcon />
           </button>
         </div>
-        <p className="ui muted">
+        <p className="ui muted sheet__summary">
           {answered} of {questions.length} answered, {clock(left)} left
         </p>
+        <Bar part={answered} whole={questions.length} />
         {parts.map(([label, places]) => (
           <section className="sheet__part" key={label}>
             <h3>{label}</h3>
@@ -394,7 +417,7 @@ function Sitting({ attempt, onDone }: { attempt: RunningAttempt; onDone: () => v
                 const filled = answers[String(q.id)] !== undefined;
                 const flagged = marked.includes(q.id);
                 return (
-                  <li key={q.id}>
+                  <li key={q.id} style={{ "--i": Math.min(place, 24) } as CSSProperties}>
                     <button
                       type="button"
                       className={`sheet__cell${filled ? " is-answered" : ""}${flagged ? " is-marked" : ""}`}
@@ -435,7 +458,11 @@ function Sitting({ attempt, onDone }: { attempt: RunningAttempt; onDone: () => v
         </div>
       </dialog>
 
-      <dialog className="dialog" ref={handInDialog} aria-labelledby="handin-title">
+      <dialog className="dialog dialog--confirm" ref={handInDialog} aria-labelledby="handin-title">
+        <span className="dialog__grip" aria-hidden="true" />
+        <span className="dialog__badge" aria-hidden="true">
+          <SheetIcon />
+        </span>
         <h2 id="handin-title">Hand in the paper?</h2>
         <p>
           You have answered {answered} of {questions.length} with {clock(left)} left. Answers cannot be changed after
@@ -467,7 +494,7 @@ export function ResultPage() {
   const loaded = useLoad(() => get<Attempt>(`/api/attempts/${id}`), [id]);
   if (loaded.data?.state === "running") return <Navigate to={`/attempt/${id}`} replace />;
   return (
-    <Load from={loaded} rows={6}>
+    <Load from={loaded} shape="result" rows={3}>
       {(attempt) => (attempt.state === "finished" ? <Result result={attempt} /> : null)}
     </Load>
   );
@@ -500,50 +527,23 @@ function Result({ result }: { result: FinishedAttempt }) {
     <div className="page-enter" data-exam={examOfTest(result.test.slug)}>
       <header className="head">
         <h1>{result.test.name}</h1>
-        <div className="scorecard">
-          <Ring share={share} size={156} stroke={14}>
-            <span>
-              <CountText text={marks(result.score)} />
-            </span>
-            <small>out of {marks(result.max)}</small>
-          </Ring>
-          <div className="scorecard__text">
-            <p className="scorecard__praise">{praise}</p>
-            <p className="muted">
-              {marks(result.score)} out of {marks(result.max)}, rank {result.rank} of {plural(result.sittings, "sitting")}.
-            </p>
-          </div>
-        </div>
       </header>
-      <dl className="stats stats--four">
-        <div>
-          <dt>Right</dt>
-          <dd>
-            <CountUp value={result.correct} />
-          </dd>
-        </div>
-        <div>
-          <dt>Wrong</dt>
-          <dd>
-            <CountUp value={result.wrong} />
-          </dd>
-        </div>
-        <div>
-          <dt>Left blank</dt>
-          <dd>
-            <CountUp value={result.skipped} />
-          </dd>
-        </div>
-        <div>
-          <dt>Time used</dt>
-          <dd>{clock(result.seconds_used)}</dd>
-        </div>
-      </dl>
+      <ResultHero
+        share={share}
+        figure={<CountText text={marks(result.score)} />}
+        of={`out of ${marks(result.max)}`}
+        praise={praise}
+        detail={`Rank ${result.rank} of ${plural(result.sittings, "sitting")} on ${dayMonth(result.submitted_at)}.`}
+        tally={[
+          { label: "Right", value: <CountUp value={result.correct} />, tone: "right" },
+          { label: "Wrong", value: <CountUp value={result.wrong} />, tone: "wrong" },
+          { label: "Left blank", value: <CountUp value={result.skipped} />, tone: "plain" },
+          { label: "Time used", value: clock(result.seconds_used), tone: "plain" },
+        ]}
+        win={share >= 0.5}
+      />
       <div className="stack opens">
-        <p>
-          Rank {result.rank} of {plural(result.sittings, "sitting")} on {dayMonth(result.submitted_at)}.{" "}
-          {negativeRule(result.test.negative)}
-        </p>
+        <p className="muted">{negativeRule(result.test.negative)}</p>
         <div className="head__actions">
           <Link className="btn" to={`/test/${result.test.slug}`}>
             Sit it again
@@ -556,32 +556,29 @@ function Result({ result }: { result: FinishedAttempt }) {
 
       <section className="opens">
         <h2>By section</h2>
-        <div className="table-wrap">
-          <table className="table">
-            <thead>
-              <tr>
-                <th>Section</th>
-                <th className="num">Right</th>
-                <th className="num">Wrong</th>
-                <th className="num">Blank</th>
-                <th className="num">Score</th>
-              </tr>
-            </thead>
-            <tbody>
-              {result.sections.map((section) => (
-                <tr key={section.label}>
-                  <td className="table__main">{section.label}</td>
-                  <td className="num">{section.correct}</td>
-                  <td className="num">{section.wrong}</td>
-                  <td className="num">{section.skipped}</td>
-                  <td className="num">
-                    {marks(section.score)} of {marks(section.max)}
-                  </td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
+        <ul className="split">
+          {result.sections.map((section, place) => {
+            const part = section.max > 0 ? Math.max(0, Math.min(1, section.score / section.max)) : 0;
+            return (
+              <li key={section.label} className="split__row" style={{ "--i": Math.min(place, 8) } as CSSProperties}>
+                <div className="split__top">
+                  <span className="split__name">{section.label}</span>
+                  <span className="split__score">
+                    {marks(section.score)} <small>of {marks(section.max)}</small>
+                  </span>
+                </div>
+                <span className="bar" aria-hidden="true">
+                  <span className="bar__fill" style={{ transform: `scaleX(${part})` }} />
+                </span>
+                <ul className="split__counts">
+                  <li className="is-right">{section.correct} right</li>
+                  <li className="is-wrong">{section.wrong} wrong</li>
+                  <li className="is-blank">{section.skipped} blank</li>
+                </ul>
+              </li>
+            );
+          })}
+        </ul>
       </section>
 
       <section className="opens">

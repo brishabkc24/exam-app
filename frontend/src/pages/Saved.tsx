@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 
+import { ExamGlyph, GoIcon } from "../components/Motion";
 import { Explanation, QuestionBlock, SaveButton } from "../components/QuestionBlock";
 import { Rich } from "../components/Rich";
 import { Empty, Load } from "../components/States";
@@ -38,6 +39,9 @@ export function Saved() {
 function SavedList() {
   const loaded = useLoad(() => get<{ questions: SavedQuestion[] }>("/api/bookmarks"), []);
   const [gone, setGone] = useState<number[]>([]);
+  const catalog = useCatalog();
+  // The list names each question's exam; its slug gives the question that exam's colours.
+  const slugOf = (name: string) => catalog.data?.tracks.find((track) => track.name === name)?.slug;
   return (
     <Load from={loaded} rows={4}>
       {({ questions }) => {
@@ -52,7 +56,7 @@ function SavedList() {
         return (
           <ol className="review">
             {kept.map((question) => (
-              <li key={question.id}>
+              <li key={question.id} data-exam={slugOf(question.track)}>
                 <SavedItem question={question} onRemove={() => setGone((before) => [...before, question.id])} />
               </li>
             ))}
@@ -134,13 +138,21 @@ function Mistakes() {
           );
         }
         return (
-          <ul className="rows">
+          <ul className="rows mistakes">
             {rows.map(({ track, count }) => (
-              <li key={track.slug}>
-                <Link className="row" to={`/practice/${track.slug}?mode=mistakes`}>
+              <li key={track.slug} data-exam={track.slug}>
+                <Link className="row row--lead" to={`/practice/${track.slug}?mode=mistakes`}>
+                  <span className="row__lead row__icon" aria-hidden="true">
+                    <ExamGlyph exam={track.slug} />
+                  </span>
                   <span className="row__title row__title--small">{track.name}</span>
                   <span className="row__text">Practise them until each one comes out right.</span>
-                  <span className="row__side">{plural(count, "question")}</span>
+                  <span className="row__side">
+                    <span className="score-pill">{plural(count, "question")}</span>
+                    <span className="examcard__go" aria-hidden="true">
+                      <GoIcon />
+                    </span>
+                  </span>
                 </Link>
               </li>
             ))}

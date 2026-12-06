@@ -1,7 +1,7 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState } from "react";
 import type { DependencyList, ReactNode } from "react";
 
-import { get, messageOf } from "./api";
+import { api, get, messageOf } from "./api";
 import type { Track, User } from "./types";
 
 // ---------------------------------------------------------------- loading something
@@ -63,6 +63,26 @@ export function useSession(): SessionValue {
   const value = useContext(SessionContext);
   if (!value) throw new Error("useSession needs a SessionProvider above it");
   return value;
+}
+
+/** Makes an exam the one the home screen opens on. */
+export function useMakeMine() {
+  const { setUser } = useSession();
+  const [error, setError] = useState<string>();
+  const [busy, setBusy] = useState<string>();
+  const makeMine = async (slug: string) => {
+    setBusy(slug);
+    setError(undefined);
+    try {
+      const changed = await api<{ user: User }>("PATCH", "/api/me", { track: slug });
+      setUser(changed.user);
+    } catch (problem) {
+      setError(messageOf(problem));
+    } finally {
+      setBusy(undefined);
+    }
+  };
+  return { makeMine, error, busy };
 }
 
 // ---------------------------------------------------------------- the exams

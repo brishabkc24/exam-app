@@ -74,42 +74,44 @@ function GuestAccount() {
           Log in
         </Link>
       </nav>
-      <form className="form" onSubmit={(event) => void submit(event)} noValidate>
-        {mode === "signup" && (
+      <section className="account" aria-label={mode === "signup" ? "Sign up" : "Log in"}>
+        <form key={mode} className="form account__form" onSubmit={(event) => void submit(event)} noValidate>
+          {mode === "signup" && (
+            <div className="field">
+              <label htmlFor="name">Your name</label>
+              <input className="input" id="name" name="name" type="text" autoComplete="name" maxLength={60} required value={name} onChange={(event) => setName(event.target.value)} />
+            </div>
+          )}
           <div className="field">
-            <label htmlFor="name">Your name</label>
-            <input className="input" id="name" name="name" type="text" autoComplete="name" maxLength={60} required value={name} onChange={(event) => setName(event.target.value)} />
+            <label htmlFor="email">Email</label>
+            <input className="input" id="email" name="email" type="email" inputMode="email" autoComplete="email" required value={email} onChange={(event) => setEmail(event.target.value)} />
           </div>
-        )}
-        <div className="field">
-          <label htmlFor="email">Email</label>
-          <input className="input" id="email" name="email" type="email" inputMode="email" autoComplete="email" required value={email} onChange={(event) => setEmail(event.target.value)} />
-        </div>
-        <div className="field">
-          <label htmlFor="password">Password</label>
-          <input
-            className="input"
-            id="password"
-            name="password"
-            type="password"
-            autoComplete={mode === "signup" ? "new-password" : "current-password"}
-            minLength={8}
-            required
-            aria-describedby="account-help"
-            aria-invalid={error ? "true" : undefined}
-            value={password}
-            onChange={(event) => setPassword(event.target.value)}
-          />
-          <p className={error ? "help help--error" : "help"} id="account-help" role={error ? "alert" : undefined}>
-            {error ?? (mode === "signup" ? "Eight characters or more." : "")}
-          </p>
-        </div>
-        <div>
-          <button type="submit" className="btn" disabled={busy} aria-busy={busy}>
-            {mode === "signup" ? "Create my account" : "Log in"}
-          </button>
-        </div>
-      </form>
+          <div className="field">
+            <label htmlFor="password">Password</label>
+            <input
+              className="input"
+              id="password"
+              name="password"
+              type="password"
+              autoComplete={mode === "signup" ? "new-password" : "current-password"}
+              minLength={8}
+              required
+              aria-describedby="account-help"
+              aria-invalid={error ? "true" : undefined}
+              value={password}
+              onChange={(event) => setPassword(event.target.value)}
+            />
+            <p className={error ? "help help--error" : "help"} id="account-help" role={error ? "alert" : undefined}>
+              {error ?? (mode === "signup" ? "Eight characters or more." : "")}
+            </p>
+          </div>
+          <div>
+            <button type="submit" className="btn btn--block" disabled={busy} aria-busy={busy}>
+              {mode === "signup" ? "Create my account" : "Log in"}
+            </button>
+          </div>
+        </form>
+      </section>
       <InstallRow />
     </>
   );
@@ -147,37 +149,44 @@ function MemberAccount({ user }: { user: User }) {
 
   return (
     <>
-      <header className="head">
-        <h1>{user.name}</h1>
-        <p className="lead">{user.email}</p>
-      </header>
-      <form className="form" onSubmit={(event) => void save(event)} noValidate>
-        <div className="field">
-          <label htmlFor="name">Your name</label>
-          <input className="input" id="name" name="name" type="text" autoComplete="name" maxLength={60} required value={name} onChange={(event) => setName(event.target.value)} />
-        </div>
-        <div className="field">
-          <label htmlFor="track">Your exam</label>
-          <select className="input" id="track" name="track" value={track} onChange={(event) => setTrack(event.target.value)}>
-            {!track && <option value="">Not chosen yet</option>}
-            {(catalog.data?.tracks ?? []).map((item) => (
-              <option key={item.slug} value={item.slug}>
-                {item.name}
-              </option>
-            ))}
-          </select>
-          <p className={note?.error ? "help help--error" : "help"} role="status">
-            {note?.text ?? ""}
-          </p>
-        </div>
+      <header className="head account__who">
+        <span className="account__avatar" aria-hidden="true">
+          {(user.name.trim()[0] ?? "?").toUpperCase()}
+        </span>
         <div>
-          <button type="submit" className="btn" disabled={busy} aria-busy={busy}>
-            Save changes
-          </button>
+          <h1>{user.name}</h1>
+          <p className="lead">{user.email}</p>
         </div>
-      </form>
+      </header>
+      <section className="account" aria-label="Your details">
+        <form className="form account__form" onSubmit={(event) => void save(event)} noValidate>
+          <div className="field">
+            <label htmlFor="name">Your name</label>
+            <input className="input" id="name" name="name" type="text" autoComplete="name" maxLength={60} required value={name} onChange={(event) => setName(event.target.value)} />
+          </div>
+          <div className="field">
+            <label htmlFor="track">Your exam</label>
+            <select className="input" id="track" name="track" value={track} onChange={(event) => setTrack(event.target.value)}>
+              {!track && <option value="">Not chosen yet</option>}
+              {(catalog.data?.tracks ?? []).map((item) => (
+                <option key={item.slug} value={item.slug}>
+                  {item.name}
+                </option>
+              ))}
+            </select>
+            <p className={note?.error ? "help help--error" : "help"} role="status">
+              {note?.text ?? ""}
+            </p>
+          </div>
+          <div>
+            <button type="submit" className="btn" disabled={busy} aria-busy={busy}>
+              Save changes
+            </button>
+          </div>
+        </form>
+      </section>
       <InstallRow />
-      <section className="opens">
+      <section className="opens account__leave">
         <h2>Log out</h2>
         <p>Your progress stays with your account. This device goes back to being a guest.</p>
         <div className="head__actions">

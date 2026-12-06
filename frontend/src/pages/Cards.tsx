@@ -1,13 +1,16 @@
 /**
  * Interview cards: a question, then a model answer to hold your own against.
  * Saying "I knew this" or "Need to work on it" moves the card to the back or
- * keeps it at the front the next time.
+ * keeps it at the front the next time. Each card is dealt in from the side,
+ * and the model answer unfolds under the question when asked for.
  */
 
 import { useState } from "react";
 import { Link, useParams } from "react-router-dom";
 
+import { CountUp } from "../components/Motion";
 import { SaveButton } from "../components/QuestionBlock";
+import { ResultHero } from "../components/ResultHero";
 import { Rich } from "../components/Rich";
 import { FocusBar } from "../components/Shell";
 import { Empty, ErrorNote, Skeleton } from "../components/States";
@@ -29,7 +32,7 @@ export function Cards() {
   useTitle(title);
 
   let body;
-  if (loaded.loading || (!loaded.data && !loaded.error)) body = <Skeleton rows={4} />;
+  if (loaded.loading || (!loaded.data && !loaded.error)) body = <Skeleton shape="question" />;
   else if (loaded.error || !loaded.data) body = <ErrorNote message={loaded.error ?? "Something went wrong."} onRetry={loaded.reload} />;
   else if (!loaded.data.cards.length) {
     body = (
@@ -41,7 +44,7 @@ export function Cards() {
     return <Deck key={round} cards={loaded.data.cards} title={title} back={back} onAgain={() => setRound((n) => n + 1)} />;
   }
   return (
-    <div className="sitting">
+    <div className="sitting" data-exam={track}>
       <FocusBar back={back} title={title} />
       <main className="container container--read sitting__body">{body}</main>
     </div>
@@ -62,18 +65,27 @@ function Deck({ cards, title, back, onAgain }: { cards: Card[]; title: string; b
     window.scrollTo(0, 0);
   };
 
+  const exam = back.split("/").pop();
+
   if (!card) {
     return (
-      <div className="sitting">
-        <FocusBar back={back} title={title} />
-        <main className="container container--read sitting__body">
+      <div className="sitting" data-exam={exam}>
+        <FocusBar back={back} title={title} part={1} whole={1} />
+        <main className="container container--read sitting__body page-enter">
           <h2 className="visually-hidden">Your result</h2>
-          <p className="score">
-            <span className="score__figure">{known}</span>
-            <span className="score__of">known out of {cards.length}</span>
-          </p>
-          <p>The ones you marked for more work come first next time.</p>
-          <div className="dialog__actions">
+          <ResultHero
+            share={cards.length ? known / cards.length : 0}
+            figure={<CountUp value={known} />}
+            of={`of ${cards.length}`}
+            praise={known === cards.length ? "Every card known" : "Deck done"}
+            detail="The ones you marked for more work come first next time."
+            tally={[
+              { label: "I knew", value: known, tone: "right" },
+              { label: "To work on", value: cards.length - known, tone: "wrong" },
+            ]}
+            win={known > cards.length / 2}
+          />
+          <div className="dialog__actions sitting__actions">
             <button type="button" className="btn" onClick={onAgain}>
               Go through them again
             </button>
@@ -86,27 +98,33 @@ function Deck({ cards, title, back, onAgain }: { cards: Card[]; title: string; b
     );
   }
 
+  const more = cards.length - index - 1;
   return (
-    <div className="sitting" data-exam={back.split("/").pop()}>
+    <div className="sitting" data-exam={exam}>
       <FocusBar back={back} title={title} part={index} whole={cards.length}>
-        {index + 1} of {cards.length}
+        <span className="focusbar__count">
+          {index + 1} of {cards.length}
+        </span>
       </FocusBar>
       <main className="container container--read sitting__body">
-        <article className="question">
+        {/* Keyed on the card, so each new one is dealt in. The edges behind it are the cards still to come. */}
+        <article key={card.id} className={more > 0 ? "card__face card__face--more" : "card__face"}>
           <div className="question__head">
-            <small className="muted">{card.topic}</small>
+            <small className="card__topic">{card.topic}</small>
             <SaveButton key={card.id} questionId={card.id} saved={card.saved} />
           </div>
           <h2 className="card__question">
             <Rich text={card.text} />
           </h2>
-          {open && (
+          {open ? (
             <div className="well card__answer">
               <h3>A model answer</h3>
               <p>
                 <Rich text={card.explanation} />
               </p>
             </div>
+          ) : (
+            <p className="card__hint">Answer it in your own words first, then show the model answer.</p>
           )}
         </article>
       </main>

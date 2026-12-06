@@ -33,9 +33,11 @@
   --control: 44px; --control-touch: 50px; --bar: 64px;
   --radius-card: 22px; --radius-control: 14px; --radius-pill: 999px;
   --rule-hair: 1px; --rule-heavy: 6px;
-  --shadow-card: 0 1px 2px oklch(22% 0.06 285 / 0.05), 0 10px 30px -12px oklch(40% 0.15 285 / 0.18);
-  --shadow-lift: 0 2px 4px oklch(22% 0.06 285 / 0.06), 0 24px 50px -18px oklch(45% 0.2 290 / 0.35);
-  --shadow-glow: 0 10px 30px -8px color-mix(in oklab, var(--tone-a) 55%, transparent);
+  --shadow-card: 0 1px 2px oklch(22% 0.06 285 / 0.04), 0 12px 28px -18px oklch(35% 0.12 285 / 0.22);
+  --shadow-lift: 0 2px 4px oklch(22% 0.06 285 / 0.05), 0 28px 56px -24px oklch(35% 0.16 288 / 0.4);
+  --shadow-glow: 0 12px 28px -12px color-mix(in oklab, var(--tone-a) 50%, transparent);
+  /* The deep ink the opening picture sits on, and a curve with a small overshoot for things that land. */
+  --color-deep: oklch(19% 0.075 285); --ease-snap: cubic-bezier(0.2, 0.9, 0.25, 1.15);
   --tracking-display: -0.025em; --display-weight: 800;
 }
 
@@ -47,5 +49,5 @@
 [data-exam] {
   --gradient-tone: linear-gradient(135deg, var(--tone-a), var(--tone-b));
   --tone-soft: color-mix(in oklab, var(--tone-a) 10%, white);
-  --shadow-glow: 0 10px 30px -8px color-mix(in oklab, var(--tone-a) 55%, transparent);
+  --shadow-glow: 0 12px 28px -12px color-mix(in oklab, var(--tone-a) 50%, transparent);
 }

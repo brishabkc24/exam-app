@@ -66,7 +66,7 @@ function SignIn({ onSignedIn }: { onSignedIn: () => void }) {
     }
   };
   return (
-    <form className="form" onSubmit={(event) => void submit(event)} noValidate>
+    <form className="form admin-card" onSubmit={(event) => void submit(event)} noValidate>
       <div className="field">
         <label htmlFor="admin-password">Admin password</label>
         <input
@@ -283,7 +283,7 @@ function Questions({ tracks }: { tracks: TrackInfo[] }) {
   return (
     <>
       <form
-        className="inline opens"
+        className="inline opens admin-card"
         onSubmit={(event) => {
           event.preventDefault();
           set({ q: typed.trim() });
@@ -442,7 +442,7 @@ function QuestionForm({ tracks, fixedTrack, question, onDone }: FormProps) {
   };
 
   return (
-    <form className="admin-form opens" onSubmit={(event) => void submit(event)} noValidate>
+    <form className="admin-form admin-card opens" onSubmit={(event) => void submit(event)} noValidate>
       <h2>{question ? "Edit the question" : "Add one question"}</h2>
       <div className="pair">
         {fixedTrack ? null : <TrackSelect tracks={tracks} value={trackSlug} onChange={setTrackSlug} />}
@@ -578,7 +578,7 @@ function Import({ tracks }: { tracks: TrackInfo[] }) {
   };
 
   return (
-    <form className="admin-form opens" onSubmit={(event) => void submit(event)} noValidate>
+    <form className="admin-form admin-card opens" onSubmit={(event) => void submit(event)} noValidate>
       <h2>Add many questions</h2>
       <p>
         Paste a JSON list in the format of the files in backend/seed/questions. Subjects for this exam:{" "}
