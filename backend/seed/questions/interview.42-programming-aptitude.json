@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "aptitude",
+    "topic": "Code Tracing",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Trace the pseudo-code: x = 4; y = x + 3; x = y * 2; y = x - y; print x + y. What is printed?",
+    "options": [
+      "21",
+      "18",
+      "14",
+      "28"
+    ],
+    "answer": 0,
+    "explanation": "y = 7, then x = 14, then y = 14 - 7 = 7, so x + y = 21."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Code Tracing",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Trace: s = 0; for i = 1 to 10 { if i mod 2 = 0 then s = s + i else s = s - i }; print s. (a loop 'for i = a to b' includes both a and b) What is printed?",
+    "options": [
+      "-5",
+      "30",
+      "5",
+      "0"
+    ],
+    "answer": 2,
+    "explanation": "The even numbers add 2 + 4 + ... + 10 = 30 and the odd ones subtract 1 + 3 + ... + 9 = 25, so s = 5."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Code Tracing",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Trace: p = 1; repeat 5 times { p = (p * 2) + 1 }; print p. What is printed?",
+    "options": [
+      "31",
+      "127",
+      "63",
+      "32"
+    ],
+    "answer": 2,
+    "explanation": "p goes 3, 7, 15, 31, 63: each step gives one less than the next power of 2."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Code Tracing",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Trace: n = 73914; s = 0; while n > 0 { d = n mod 10; if d mod 2 = 1 then s = s + d; n = n div 10 }; print s. Here div is whole-number division and mod gives the remainder. What is printed?",
+    "options": [
+      "20",
+      "24",
+      "14",
+      "11"
+    ],
+    "answer": 0,
+    "explanation": "The loop visits the digits 4, 1, 9, 3, 7 and adds only the odd ones: 1 + 9 + 3 + 7 = 20."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Code Tracing",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An array A holds 6, 9, 3, 9, 4 in positions 1 to 5. Trace: big = A[1]; pos = 1; for i = 2 to 5 { if A[i] >= big then { big = A[i]; pos = i } }; print pos. What is printed?",
+    "options": [
+      "2",
+      "4",
+      "9",
+      "5"
+    ],
+    "answer": 1,
+    "explanation": "Because the test is >=, the second 9 at position 4 also replaces the first one at position 2, so pos ends as 4."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Code Tracing",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Trace: count = 0; for i = 1 to 6 { for j = 1 to 6 { if (i + j) mod 3 = 0 then count = count + 1 } }; print count. (a loop 'for i = a to b' includes both a and b) What is printed?",
+    "options": [
+      "12",
+      "11",
+      "13",
+      "6"
+    ],
+    "answer": 0,
+    "explanation": "Of the 36 pairs (i, j), the sums 3, 6, 9 and 12 occur 2 + 5 + 4 + 1 = 12 times."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Code Tracing",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Trace: n = 100; k = 0; while n >= 1 { n = n div 3; k = k + 1 }; print k. Here div is whole-number division. What is printed?",
+    "options": [
+      "4",
+      "6",
+      "5",
+      "3"
+    ],
+    "answer": 2,
+    "explanation": "n becomes 33, 11, 3, 1 and then 0, so the body runs 5 times and k = 5."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Code Tracing",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Trace: n = 360; p = 2; c = 0; while n > 1 { if n mod p = 0 then { n = n div p; c = c + 1 } else p = p + 1 }; print c. Here div is whole-number division and mod gives the remainder. What is printed?",
+    "options": [
+      "6",
+      "3",
+      "5",
+      "24"
+    ],
+    "answer": 0,
+    "explanation": "The loop strips prime factors one at a time: 360 = 2 x 2 x 2 x 3 x 3 x 5, which is 6 factors, so c = 6."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Code Tracing",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "An array A holds 1, 2, 3, 4, 5, 6 in positions 1 to 6. Trace: for i = 1 to 3 { swap A[i] and A[7 - i] }; then for i = 1 to 3 { swap A[i] and A[i + 3] }. What does A hold at the end, from position 1 to 6?",
+    "options": [
+      "4, 5, 6, 1, 2, 3",
+      "6, 5, 4, 3, 2, 1",
+      "1, 2, 3, 4, 5, 6",
+      "3, 2, 1, 6, 5, 4"
+    ],
+    "answer": 3,
+    "explanation": "The first loop reverses A to 6, 5, 4, 3, 2, 1; the second swaps the two halves, giving 3, 2, 1, 6, 5, 4."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Code Tracing",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Trace: x = 0; for i = 1 to 4 { for j = 1 to i { x = x + j } }; print x. (a loop 'for i = a to b' includes both a and b) What is printed?",
+    "options": [
+      "10",
+      "20",
+      "30",
+      "16"
+    ],
+    "answer": 1,
+    "explanation": "For i = 1, 2, 3, 4 the inner loop adds 1, 3, 6 and 10, so x = 20."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Code Tracing",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Trace: i = 10; repeat { i = i + 5 } until i > 3; print i. In a repeat-until loop the body runs first and the condition is tested after it; the loop stops when the condition is true. What is printed?",
+    "options": [
+      "15",
+      "10",
+      "5",
+      "20"
+    ],
+    "answer": 0,
+    "explanation": "The body runs once before any test, making i = 15; then 15 > 3 is true and the loop stops."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Code Tracing",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Trace: c = 0; for d = 1 to 36 { if 36 mod d = 0 then c = c + 1 }; print c. (a loop 'for i = a to b' includes both a and b) What is printed?",
+    "options": [
+      "8",
+      "10",
+      "9",
+      "18"
+    ],
+    "answer": 2,
+    "explanation": "c counts the divisors of 36: 1, 2, 3, 4, 6, 9, 12, 18, 36, which is 9."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Code Tracing",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Trace: n = 1; s = 0; while s < 50 { s = s + (n * n); n = n + 1 }; print n. What is printed?",
+    "options": [
+      "5",
+      "7",
+      "6",
+      "55"
+    ],
+    "answer": 2,
+    "explanation": "s takes the values 1, 5, 14, 30, 55; after the fifth pass s = 55 is no longer below 50 and n has become 6."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Code Tracing",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A procedure inc(v) { v = v + 1 } receives its argument by value (it works on a copy). Trace: a = 5; inc(a); inc(a); print a. What is printed?",
+    "options": [
+      "7",
+      "5",
+      "6",
+      "4"
+    ],
+    "answer": 1,
+    "explanation": "Each call changes only its own copy of the value, so a in the caller stays 5."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Code Tracing",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A procedure twice(v) { v = v * 2 } receives its argument by reference, so it changes the caller's variable. Trace: a = 3; twice(a); a = a + 1; twice(a); print a. What is printed?",
+    "options": [
+      "8",
+      "13",
+      "7",
+      "14"
+    ],
+    "answer": 3,
+    "explanation": "a becomes 6, then 7, then 14, because each call doubles the caller's own variable."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Code Tracing",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Trace: i = 0; c = 0; while (i < 10) and (c < 3) { if i mod 2 = 0 then c = c + 1; i = i + 1 }; print i. What is printed?",
+    "options": [
+      "5",
+      "4",
+      "6",
+      "10"
+    ],
+    "answer": 0,
+    "explanation": "c rises at i = 0, 2 and 4; after the pass with i = 4, i becomes 5 and c = 3 ends the loop, so 5 is printed."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Code Tracing",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "How many times does the body of the loop 'for i = 2 to 50 step 4' run, if i starts at 2, rises by 4 each time and the body runs while i is at most 50?",
+    "options": [
+      "12",
+      "13",
+      "49",
+      "25"
+    ],
+    "answer": 1,
+    "explanation": "i takes the values 2, 6, 10, ..., 50, and (50 - 2) / 4 + 1 = 13."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Code Tracing",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Trace: n = 44; r = 0; while n > 0 { r = (r * 2) + (n mod 2); n = n div 2 }; print r. Here div is whole-number division and mod gives the remainder. What is printed?",
+    "options": [
+      "44",
+      "52",
+      "11",
+      "13"
+    ],
+    "answer": 3,
+    "explanation": "The loop reads the bits of 44 = 101100 from the right and builds them in reverse, giving 001101 = 13."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Code Tracing",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "An array A holds 8, 3, 11, 6, 3, 9 in positions 1 to 6. Trace: count = 0; for i = 1 to 6 { for j = i + 1 to 6 { if A[i] > A[j] then count = count + 1 } }; print count. (A loop whose start is past its end runs zero times.) What is printed?",
+    "options": [
+      "6",
+      "7",
+      "8",
+      "5"
+    ],
+    "answer": 1,
+    "explanation": "The pairs with a larger value first are: 8 before 3, 6, 3 (3 pairs); 11 before 6, 3, 9 (3); 6 before 3 (1); total 7. The equal pair 3, 3 does not count."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Code Tracing",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Let s = \"MISSISSIPPI\", with s[1] the first letter. Trace: c = 0; for i = 1 to 10 { if s[i] = s[i + 1] then c = c + 1 }; print c. What is printed?",
+    "options": [
+      "4",
+      "3",
+      "2",
+      "6"
+    ],
+    "answer": 1,
+    "explanation": "Neighbouring equal letters occur at SS, SS and PP, so c = 3."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Code Tracing",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "All entries L[1] to L[30] start at 0. Trace: for k = 1 to 30 { for j = k to 30 step k { L[j] = 1 - L[j] } }. How many entries equal 1 at the end?",
+    "options": [
+      "15",
+      "6",
+      "5",
+      "10"
+    ],
+    "answer": 2,
+    "explanation": "L[j] is flipped once for each divisor of j, so it ends at 1 only when j has an odd number of divisors, that is, when j is a perfect square: 1, 4, 9, 16, 25."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Code Tracing",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Trace: x = 1; for i = 1 to 4 { x = (x * i) + i }; print x. (a loop 'for i = a to b' includes both a and b) What is printed?",
+    "options": [
+      "21",
+      "88",
+      "66",
+      "105"
+    ],
+    "answer": 1,
+    "explanation": "x goes 1*1 + 1 = 2, then 2*2 + 2 = 6, then 6*3 + 3 = 21, then 21*4 + 4 = 88."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Time Complexity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "What is the worst-case time complexity of binary search on a sorted array of n elements?",
+    "options": [
+      "$O(n)$",
+      "$O(n \\log n)$",
+      "$O(1)$",
+      "$O(\\log n)$"
+    ],
+    "answer": 3,
+    "explanation": "Each comparison halves the part still to be searched, so at most about $\\log_2 n$ steps are needed."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Time Complexity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is the time complexity of this pseudo-code? for i = 1 to n { j = 1; while j < n { j = j * 2 } }",
+    "options": [
+      "$O(n^2)$",
+      "$O(n)$",
+      "$O(n \\log n)$",
+      "$O(\\log n)$"
+    ],
+    "answer": 2,
+    "explanation": "The outer loop runs n times and the inner loop doubles j, so it runs about $\\log_2 n$ times: $n \\log n$ in all."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Time Complexity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is the time complexity of this pseudo-code, as n grows? for i = 1 to n { for j = 1 to n { for k = 1 to 5 { x = x + 1 } } }",
+    "options": [
+      "$O(n^2)$",
+      "$O(n^3)$",
+      "$O(5n)$",
+      "$O(n)$"
+    ],
+    "answer": 0,
+    "explanation": "The innermost loop always runs 5 times, a constant, so the work is $5n^2$, which is $O(n^2)$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Time Complexity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is the time complexity of this pseudo-code? i = 1; while i * i <= n { i = i + 1 }",
+    "options": [
+      "$O(n)$",
+      "$O(\\sqrt{n})$",
+      "$O(\\log n)$",
+      "$O(n^2)$"
+    ],
+    "answer": 1,
+    "explanation": "The loop stops once i passes $\\sqrt{n}$, so it runs about $\\sqrt{n}$ times."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Time Complexity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In the pseudo-code below, j rises by i on each inner pass. What is its time complexity? for i = 1 to n { for j = 1 to n step i { x = x + 1 } }",
+    "options": [
+      "$O(n^2)$",
+      "$O(n)$",
+      "$O(n \\log n)$",
+      "$O(\\log n)$"
+    ],
+    "answer": 2,
+    "explanation": "The inner loop runs about n/i times, and $n(1 + \\frac{1}{2} + \\dots + \\frac{1}{n})$ grows like $n \\log n$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Time Complexity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about sorting algorithms is NOT correct?",
+    "options": [
+      "Merge sort takes $O(n \\log n)$ time in the worst case",
+      "Heap sort takes $O(n^2)$ time in the worst case",
+      "Quick sort takes $O(n^2)$ time in the worst case",
+      "Insertion sort takes $O(n)$ time on an already sorted array"
+    ],
+    "answer": 1,
+    "explanation": "Heap sort is $O(n \\log n)$ even in its worst case; the other three statements are correct."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Time Complexity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A program's running time is proportional to $n^2$. It takes 2 seconds when n = 1,000. About how long will it take when n = 3,000?",
+    "options": [
+      "18 s",
+      "6 s",
+      "9 s",
+      "54 s"
+    ],
+    "answer": 0,
+    "explanation": "Tripling n multiplies $n^2$ by 9, so the time becomes 2 x 9 = 18 s."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Time Complexity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "An algorithm's running time is exactly proportional to $n \\log_2 n$. It takes 1 second when $n = 2^{10}$. How long does it take when $n = 2^{20}$?",
+    "options": [
+      "1,024 s",
+      "2,048 s",
+      "4,096 s",
+      "1,048,576 s"
+    ],
+    "answer": 1,
+    "explanation": "The ratio is $\\frac{2^{20} \\times 20}{2^{10} \\times 10} = 2^{10} \\times 2 = 2048$, so it takes 2,048 s."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Time Complexity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Reading the element at a given index of an array, such as A[k], takes how much time?",
+    "options": [
+      "$O(n)$",
+      "$O(1)$",
+      "$O(\\log n)$",
+      "$O(k)$"
+    ],
+    "answer": 1,
+    "explanation": "An array element's address is found directly from the base address and the index, so the time does not depend on n or k."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Time Complexity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which list orders these growth rates from slowest-growing to fastest-growing, for large n?",
+    "options": [
+      "$\\log n$, $\\sqrt{n}$, $n \\log n$, $n^2$, $2^n$",
+      "$\\sqrt{n}$, $\\log n$, $n \\log n$, $n^2$, $2^n$",
+      "$\\log n$, $\\sqrt{n}$, $n^2$, $n \\log n$, $2^n$",
+      "$\\log n$, $\\sqrt{n}$, $n \\log n$, $2^n$, $n^2$"
+    ],
+    "answer": 0,
+    "explanation": "Logarithms grow slower than any power such as $\\sqrt{n}$, $n \\log n$ lies between n and $n^2$, and the exponential $2^n$ outgrows every power."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Time Complexity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A divide-and-conquer algorithm has the running time $T(n) = 2T(n/2) + n$. Its time complexity is",
+    "options": [
+      "$O(n)$",
+      "$O(n^2)$",
+      "$O(n \\log n)$",
+      "$O(\\log n)$"
+    ],
+    "answer": 2,
+    "explanation": "There are about $\\log_2 n$ levels of halving and each level does n work in all, as in merge sort."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Time Complexity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A recursive algorithm has the running time $T(n) = T(n - 1) + n$ with $T(1) = 1$. Its time complexity is",
+    "options": [
+      "$O(n)$",
+      "$O(n \\log n)$",
+      "$O(2^n)$",
+      "$O(n^2)$"
+    ],
+    "answer": 3,
+    "explanation": "Unrolling gives $T(n) = 1 + 2 + \\dots + n = \\frac{n(n+1)}{2}$, which is $O(n^2)$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Time Complexity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Standard top-down merge sort on an array copies elements into a temporary array while merging. How much extra memory does it need?",
+    "options": [
+      "$O(1)$",
+      "$O(\\log n)$",
+      "$O(n)$",
+      "$O(n^2)$"
+    ],
+    "answer": 2,
+    "explanation": "Merging two halves needs a temporary array as long as the part being merged, up to n elements."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Time Complexity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Binary search looks for a key in a sorted array of 1,000 elements, examining one middle element per step. At most how many elements must it examine?",
+    "options": [
+      "10",
+      "9",
+      "11",
+      "500"
+    ],
+    "answer": 0,
+    "explanation": "The worst case is $\\lfloor \\log_2 1000 \\rfloor + 1 = 9 + 1 = 10$ elements, since $2^{10} = 1024 > 1000$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Time Complexity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A basic bubble sort always makes 7 passes over 8 elements, and pass k compares 8 - k neighbouring pairs. How many comparisons does it make in all?",
+    "options": [
+      "28",
+      "64",
+      "56",
+      "7"
+    ],
+    "answer": 0,
+    "explanation": "It makes 7 + 6 + 5 + 4 + 3 + 2 + 1 = 28 comparisons, which is $\\frac{8 \\times 7}{2}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Time Complexity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A linear search checks the elements of an unsorted list of 99 items one by one from the start. If the key is certainly in the list and equally likely to be at any position, what is the average number of comparisons?",
+    "options": [
+      "99",
+      "49.5",
+      "49",
+      "50"
+    ],
+    "answer": 3,
+    "explanation": "The average position is $\\frac{1 + 2 + \\dots + 99}{99} = \\frac{99 + 1}{2} = 50$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Time Complexity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which statement about Big-O notation is NOT correct?",
+    "options": [
+      "$3n^2 + 100n$ is $O(n^2)$",
+      "$n$ is $O(n^2)$",
+      "$2^{n+1}$ is $O(2^n)$",
+      "$n^2$ is $O(n \\log n)$"
+    ],
+    "answer": 3,
+    "explanation": "$n^2$ grows faster than $n \\log n$, so it is not bounded by it; $2^{n+1} = 2 \\cdot 2^n$ is only a constant multiple of $2^n$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Time Complexity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Quick sort that always takes the first element of each part as the pivot meets its $O(n^2)$ worst case on which input?",
+    "options": [
+      "A randomly shuffled array of distinct values",
+      "An array where every chosen pivot turns out to be the median of its part",
+      "An array whose first element is its median value",
+      "An array already sorted in ascending order"
+    ],
+    "answer": 3,
+    "explanation": "On a sorted array the first element is the smallest, so each split leaves n - 1 elements on one side and nothing on the other."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Structures",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Starting with an empty stack, these operations are done: push 1, push 2, push 3, pop, push 4, pop, pop. In what order are the elements popped?",
+    "options": [
+      "3, 2, 1",
+      "1, 2, 4",
+      "4, 3, 2",
+      "3, 4, 2"
+    ],
+    "answer": 3,
+    "explanation": "Pop takes the newest element: 3 goes first, then 4 (just pushed), then 2."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Structures",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Starting with an empty queue: enqueue A, enqueue B, enqueue C, dequeue, enqueue D, dequeue. Which element is now at the front?",
+    "options": [
+      "C",
+      "D",
+      "B",
+      "A"
+    ],
+    "answer": 0,
+    "explanation": "A queue removes in arrival order: A and then B leave, so C is at the front, followed by D."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Structures",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Using a stack, evaluate the postfix expression: 6 2 3 + * 4 -",
+    "options": [
+      "11",
+      "26",
+      "20",
+      "30"
+    ],
+    "answer": 1,
+    "explanation": "2 3 + gives 5, then 6 5 * gives 30, then 30 4 - gives 26."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Structures",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is the postfix form of the infix expression (A + B) * C - D / E?",
+    "options": [
+      "A B C + * D E / -",
+      "A B + C * D E / -",
+      "A B + C D E / * -",
+      "A B + C * D - E /"
+    ],
+    "answer": 1,
+    "explanation": "(A + B) * C becomes A B + C *, D / E becomes D E /, and the final subtraction comes last."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Structures",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The numbers 1, 2, 3, 4 are pushed onto a stack in that order, and pops may be done at any time in between. Which output order of the pops is NOT possible?",
+    "options": [
+      "2 1 4 3",
+      "1 2 3 4",
+      "4 3 2 1",
+      "3 1 2 4"
+    ],
+    "answer": 3,
+    "explanation": "To pop 3 first, 1 and 2 must already be on the stack with 2 above 1, so 1 cannot come out before 2."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Structures",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A binary tree has root 8. The children of 8 are 3 (left) and 10 (right); the children of 3 are 1 (left) and 6 (right); 10 has only a right child, 14. What is its postorder traversal?",
+    "options": [
+      "8 3 1 6 10 14",
+      "1 3 6 8 10 14",
+      "1 6 3 14 10 8",
+      "1 6 14 3 10 8"
+    ],
+    "answer": 2,
+    "explanation": "Postorder visits left subtree, right subtree, then the node: 1 6 3 for the left part, 14 10 for the right, then 8."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Structures",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The keys 50, 30, 70, 20, 40, 60, 80, 35 are inserted in that order into an empty binary search tree. Which key is the parent of 35?",
+    "options": [
+      "30",
+      "40",
+      "20",
+      "50"
+    ],
+    "answer": 1,
+    "explanation": "35 is less than 50, more than 30 and less than 40, and 40 has no left child, so 35 becomes the left child of 40."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Structures",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Taking the height of a binary tree as the number of edges on the longest path from the root down (so a single node has height 0), what is the largest number of nodes a binary tree of height 4 can have?",
+    "options": [
+      "16",
+      "15",
+      "31",
+      "32"
+    ],
+    "answer": 2,
+    "explanation": "A full tree has 1 + 2 + 4 + 8 + 16 = $2^5 - 1 = 31$ nodes."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Structures",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a binary tree, every node has either 0 or 2 children. If it has 15 nodes with two children each, how many leaves does it have?",
+    "options": [
+      "16",
+      "15",
+      "30",
+      "14"
+    ],
+    "answer": 0,
+    "explanation": "In such a tree the leaves always number one more than the nodes with two children: 15 + 1 = 16."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Structures",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A min-heap is stored in an array as 2, 5, 3, 9, 6, 4, 8 (positions 1 to 7; the children of position i are at 2i and 2i + 1). The minimum is deleted in the usual way: the last element moves to the root and is sifted down. What does the array hold afterwards?",
+    "options": [
+      "8, 5, 3, 9, 6, 4",
+      "3, 5, 8, 9, 6, 4",
+      "5, 6, 3, 9, 8, 4",
+      "3, 5, 4, 9, 6, 8"
+    ],
+    "answer": 3,
+    "explanation": "8 goes to the root and swaps with its smaller child 3, then with its smaller child 4, giving 3, 5, 4, 9, 6, 8."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Structures",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A hash table has 7 slots (0 to 6), the hash function h(k) = k mod 7, and linear probing (on a clash, try the next slot). The keys 10, 17, 24, 3 are inserted in that order into the empty table. In which slot is 3 stored?",
+    "options": [
+      "3",
+      "4",
+      "6",
+      "0"
+    ],
+    "answer": 2,
+    "explanation": "10, 17, 24 and 3 all hash to slot 3; they fill slots 3, 4, 5, and 3 lands in slot 6."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Structures",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A hash table with 10 slots uses h(k) = k mod 10 and separate chaining (each slot keeps a linked list). After inserting 12, 22, 35, 42, 55 and 7, how long is the longest chain?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "6"
+    ],
+    "answer": 1,
+    "explanation": "12, 22 and 42 all go to slot 2, giving a chain of 3; slot 5 holds 2 keys and slot 7 one."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Structures",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Breadth-first search of a graph keeps the vertices waiting to be visited in which data structure?",
+    "options": [
+      "Stack",
+      "Binary search tree",
+      "Hash table",
+      "Queue"
+    ],
+    "answer": 3,
+    "explanation": "BFS visits vertices level by level, first in first out, which is exactly how a queue works."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Structures",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A singly linked list keeps only a pointer to its head node. Which operation takes $O(n)$ time for a list of n nodes?",
+    "options": [
+      "Inserting a new node at the head",
+      "Deleting the head node",
+      "Reading the data in the head node",
+      "Deleting the last node"
+    ],
+    "answer": 3,
+    "explanation": "To delete the last node, the list must be walked to the node before it; the other three need only the head pointer."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Structures",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A circular queue uses an array of 8 slots, numbered 0 to 7. Its front index (first element) is 6 and its rear index (last element) is 2, and it wraps from 7 back to 0. How many elements does it hold?",
+    "options": [
+      "4",
+      "5",
+      "3",
+      "6"
+    ],
+    "answer": 1,
+    "explanation": "The elements sit in slots 6, 7, 0, 1, 2, which is $(2 - 6 + 8) \\bmod 8 + 1 = 5$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Structures",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A simple undirected graph has 7 vertices, and every vertex has degree 4. How many edges does it have?",
+    "options": [
+      "28",
+      "14",
+      "7",
+      "21"
+    ],
+    "answer": 1,
+    "explanation": "The degrees add up to twice the number of edges: 7 x 4 = 28 = 2E, so E = 14."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Structures",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "An undirected graph has the edges A-B, A-C, B-D, B-E, C-F and E-F. A depth-first search starts at A and always tries neighbours in alphabetical order. In what order are the vertices visited?",
+    "options": [
+      "A B D E F C",
+      "A B C D E F",
+      "A C F E B D",
+      "A B E F C D"
+    ],
+    "answer": 0,
+    "explanation": "From A it goes to B, then D (dead end), back to B, then E, then F, and from F to C."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Structures",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A min-priority queue starts empty. The values 5, 1 and 4 are inserted, one value is removed, 2 is inserted, and one more value is removed. Which values were removed, in order?",
+    "options": [
+      "5 then 1",
+      "1 then 4",
+      "4 then 2",
+      "1 then 2"
+    ],
+    "answer": 3,
+    "explanation": "Each removal takes the smallest value present: first 1, then 2 (smaller than the remaining 4 and 5)."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Structures",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A binary tree has preorder traversal A B D E C F and inorder traversal D B E A F C. What is its postorder traversal?",
+    "options": [
+      "D B E F C A",
+      "D E F B C A",
+      "E D B F C A",
+      "D E B F C A"
+    ],
+    "answer": 3,
+    "explanation": "A is the root; D B E forms its left subtree (B with children D and E) and F C its right subtree (C with left child F), so postorder is D E B F C A."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Structures",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An integer array A[0..4][0..5] (5 rows, 6 columns) is stored in row-major order starting at address 1000, with 4 bytes per element. What is the address of A[3][2]?",
+    "options": [
+      "1052",
+      "1080",
+      "1056",
+      "1076"
+    ],
+    "answer": 1,
+    "explanation": "Elements before A[3][2] number 3 x 6 + 2 = 20, so the address is 1000 + 20 x 4 = 1080."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Recursion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A function is defined as f(n) = 1 if n <= 1, otherwise f(n) = f(n - 1) + f(n - 2), with no stored results. Counting the first call itself, how many calls to f are made in working out f(5)?",
+    "options": [
+      "8",
+      "15",
+      "9",
+      "31"
+    ],
+    "answer": 1,
+    "explanation": "Calls satisfy C(n) = 1 + C(n - 1) + C(n - 2) with C(0) = C(1) = 1, giving 3, 5, 9 and then C(5) = 15."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Recursion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A function is defined as g(a, b) = a if b = 0, otherwise g(a, b) = g(b, a mod b). What is g(252, 105)?",
+    "options": [
+      "7",
+      "63",
+      "1260",
+      "21"
+    ],
+    "answer": 3,
+    "explanation": "g(252, 105) = g(105, 42) = g(42, 21) = g(21, 0) = 21, the highest common factor."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Recursion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Procedure show(n) { if n > 0 { show(n - 1); print n } }. What does show(4) print?",
+    "options": [
+      "4 3 2 1",
+      "0 1 2 3 4",
+      "1 2 3",
+      "1 2 3 4"
+    ],
+    "answer": 3,
+    "explanation": "The print comes after the recursive call, so the smallest value is printed first: 1 2 3 4."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Recursion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Procedure p(n) { if n > 0 { print n; p(n - 2); print n } }. What does p(5) print?",
+    "options": [
+      "5 3 1",
+      "5 3 1 3 5",
+      "1 3 5 5 3 1",
+      "5 3 1 1 3 5"
+    ],
+    "answer": 3,
+    "explanation": "Each call prints n on the way down and again on the way back: 5 3 1, then 1 3 5."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Recursion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A function d(n) returns n if n < 10; otherwise it returns d(s), where s is the sum of the digits of n. What is d(98765)?",
+    "options": [
+      "35",
+      "5",
+      "7",
+      "8"
+    ],
+    "answer": 3,
+    "explanation": "The digits of 98765 add to 35, and 3 + 5 = 8, which is below 10."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Recursion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A function is defined as A(m, n) = n + 1 if m = 0; A(m, n) = A(m - 1, 1) if m > 0 and n = 0; otherwise A(m, n) = A(m - 1, A(m, n - 1)). What is A(2, 1)?",
+    "options": [
+      "5",
+      "4",
+      "3",
+      "6"
+    ],
+    "answer": 0,
+    "explanation": "A(1, n) = n + 2, so A(2, 0) = A(1, 1) = 3 and A(2, 1) = A(1, A(2, 0)) = A(1, 3) = 5."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Recursion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In the Tower of Hanoi, discs are moved one at a time and a larger disc may never sit on a smaller one. What is the least number of moves needed to shift a stack of 6 discs to another peg?",
+    "options": [
+      "64",
+      "32",
+      "63",
+      "36"
+    ],
+    "answer": 2,
+    "explanation": "The recursive solution needs $2^n - 1$ moves, and $2^6 - 1 = 63$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Recursion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A function is defined as f(1) = 0 and f(n) = f(n div 2) + 1 for n > 1, where div is whole-number division. What is f(100)?",
+    "options": [
+      "7",
+      "5",
+      "50",
+      "6"
+    ],
+    "answer": 3,
+    "explanation": "100 is halved to 50, 25, 12, 6, 3, 1: six steps, so f(100) = 6."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Recursion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Procedure b(n) { if n > 1 then b(n div 2); print n mod 2 }, where div is whole-number division and the digits print side by side. What does b(13) print?",
+    "options": [
+      "1011",
+      "1101",
+      "110",
+      "11010"
+    ],
+    "answer": 1,
+    "explanation": "The call goes down 13, 6, 3, 1 and prints on the way back up: 1, 1, 0, 1, which is 13 in binary."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Recursion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A function is defined as f(0) = 2 and f(n) = 3 f(n - 1) - 1 for n >= 1. What is f(4)?",
+    "options": [
+      "41",
+      "365",
+      "122",
+      "121"
+    ],
+    "answer": 2,
+    "explanation": "f(1) = 5, f(2) = 14, f(3) = 41 and f(4) = 3 x 41 - 1 = 122."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Recursion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A function is defined as m(a, b) = 0 if b = 0, otherwise m(a, b) = a + m(a, b - 1). For whole numbers a and b, what does m(a, b) compute?",
+    "options": [
+      "$a + b$",
+      "$a^b$",
+      "$a \\times b$",
+      "$b^a$"
+    ],
+    "answer": 2,
+    "explanation": "Each level adds one more a, and there are b levels, so the result is a added b times."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Recursion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A function is written as f(n) = n * f(n - 1), with no base case at all. What happens when f(3) is called?",
+    "options": [
+      "It keeps calling itself until the call stack overflows",
+      "It returns 6",
+      "It returns 0",
+      "It returns 3"
+    ],
+    "answer": 0,
+    "explanation": "Without a base case nothing stops the calls f(2), f(1), f(0), f(-1), ..., so the stack eventually runs out."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Recursion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A function is defined as c(m, n) = 1 if m = 0 or n = 0, otherwise c(m, n) = c(m - 1, n) + c(m, n - 1). What is c(2, 4)?",
+    "options": [
+      "8",
+      "6",
+      "20",
+      "15"
+    ],
+    "answer": 3,
+    "explanation": "c(1, n) = n + 1 and c(2, n) = c(2, n - 1) + n + 1, giving c(2, 4) = 1 + 2 + 3 + 4 + 5 = 15."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Recursion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Procedure t(n) { if n >= 1 { t(n - 1); t(n - 1); print n } }. How many numbers in all does t(4) print?",
+    "options": [
+      "4",
+      "15",
+      "8",
+      "16"
+    ],
+    "answer": 1,
+    "explanation": "If P(n) is the count, P(n) = 2P(n - 1) + 1 with P(0) = 0, giving 1, 3, 7, 15."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Recursion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A function r(s) returns s if s has at most one character; otherwise it returns r(s without its first character) followed by the first character. What is r(\"CODE\")?",
+    "options": [
+      "EDOC",
+      "CODE",
+      "ODEC",
+      "DOCE"
+    ],
+    "answer": 0,
+    "explanation": "Each call moves the first character to the end of the reversed rest, so the word comes out reversed."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Bit Operations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Working bit by bit on the binary forms of the numbers, what are 12 AND 10 and 12 XOR 10?",
+    "options": [
+      "8 and 14",
+      "14 and 6",
+      "8 and 6",
+      "2 and 6"
+    ],
+    "answer": 2,
+    "explanation": "12 = 1100 and 10 = 1010; AND keeps bits set in both (1000 = 8), XOR keeps bits set in exactly one (0110 = 6)."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Bit Operations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For a whole number, a left shift by one place doubles it (when no bits are lost). What is 7 << 3?",
+    "options": [
+      "56",
+      "21",
+      "14",
+      "112"
+    ],
+    "answer": 0,
+    "explanation": "Shifting left by 3 multiplies by $2^3 = 8$: 7 x 8 = 56."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Bit Operations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For a positive integer n, which condition is true exactly when n is a power of 2?",
+    "options": [
+      "n AND (n + 1) = 0",
+      "n OR (n - 1) = 0",
+      "n XOR 1 = 0",
+      "n AND (n - 1) = 0"
+    ],
+    "answer": 3,
+    "explanation": "A power of 2 has a single 1 bit; subtracting 1 turns it into 0 and all lower bits into 1, so the AND is 0. Any other n keeps its highest 1 bit."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Bit Operations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "How many bits are 1 in the binary form of the decimal number 237?",
+    "options": [
+      "6",
+      "5",
+      "7",
+      "4"
+    ],
+    "answer": 0,
+    "explanation": "237 = 128 + 64 + 32 + 8 + 4 + 1 = 11101101 in binary, which has six 1s."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Bit Operations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Trace: a = 9; b = 14; a = a XOR b; b = a XOR b; a = a XOR b. What are a and b at the end?",
+    "options": [
+      "a = 9, b = 14",
+      "a = 7, b = 9",
+      "a = 14, b = 9",
+      "a = 14, b = 7"
+    ],
+    "answer": 2,
+    "explanation": "First a = 9 XOR 14 = 7, then b = 7 XOR 14 = 9, then a = 7 XOR 9 = 14: the values are swapped."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Bit Operations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Bits are numbered from 0 at the right. What is 37 OR (1 << 3), which sets bit 3 of 37?",
+    "options": [
+      "37",
+      "45",
+      "40",
+      "296"
+    ],
+    "answer": 1,
+    "explanation": "1 << 3 = 8 = 001000, and 37 = 100101 has bit 3 clear, so the OR adds 8: 45."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Bit Operations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is 183 AND 15, which keeps only the lowest four bits of 183?",
+    "options": [
+      "11",
+      "15",
+      "7",
+      "3"
+    ],
+    "answer": 2,
+    "explanation": "183 = 1011 0111 in binary and 15 = 0000 1111, so the result is 0111 = 7."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Bit Operations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Integers are stored in two's complement. What is 88 AND (-88), which isolates the lowest 1 bit?",
+    "options": [
+      "88",
+      "16",
+      "8",
+      "1"
+    ],
+    "answer": 2,
+    "explanation": "88 = 1011000; in two's complement -88 keeps that lowest 1 bit and flips every bit above it, so the AND is 0001000 = 8."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Bit Operations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For a whole number n, which expression equals 1 exactly when n is odd?",
+    "options": [
+      "n OR 1",
+      "n XOR 1",
+      "n AND 1",
+      "n >> 1"
+    ],
+    "answer": 2,
+    "explanation": "The last bit of n is 1 for odd numbers and 0 for even ones, and AND with 1 picks out that bit."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Bit Operations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "What is 1 XOR 2 XOR 3 XOR ... XOR 10, the XOR of all the whole numbers from 1 to 10?",
+    "options": [
+      "11",
+      "0",
+      "1",
+      "55"
+    ],
+    "answer": 0,
+    "explanation": "The running XOR from 1 to n equals n + 1 when n mod 4 = 2, so up to 10 it is 11 (it is 7 at n = 7, then 15, 6 and finally 11)."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Bit Operations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Trace: r = 0; for each x in the list 4, 7, 4, 9, 7 { r = r XOR x }; print r. What is printed?",
+    "options": [
+      "9",
+      "0",
+      "31",
+      "7"
+    ],
+    "answer": 0,
+    "explanation": "XOR cancels each value that appears twice (x XOR x = 0), so only 9 is left."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Bit Operations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In 8-bit two's complement, -20 is 11101100. What is -20 >> 2 if >> is an arithmetic right shift (the sign bit is copied into the vacated places)?",
+    "options": [
+      "59",
+      "-80",
+      "-5",
+      "5"
+    ],
+    "answer": 2,
+    "explanation": "11101100 shifted right twice with the sign copied is 11111011, which is -5, the same as -20 / 4."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Bit Operations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For an 8-bit unsigned number, NOT flips every bit. What is NOT 53?",
+    "options": [
+      "-54",
+      "202",
+      "203",
+      "-53"
+    ],
+    "answer": 1,
+    "explanation": "53 = 00110101, so NOT 53 = 11001010 = 202, which is also 255 - 53."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Bit Operations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For a whole number x where no bits are lost, the expression (x << 2) + x equals",
+    "options": [
+      "$5x$",
+      "$4x$",
+      "$6x$",
+      "$3x$"
+    ],
+    "answer": 0,
+    "explanation": "x << 2 is 4x, and adding x gives 5x; compilers use such shifts to multiply quickly."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Bit Operations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Assertion: for every integer x, x XOR x XOR x equals x. Reason: x XOR x = 0, and 0 XOR x = x.",
+    "options": [
+      "Both are true, and the reason explains the assertion",
+      "Both are true, but the reason does not explain the assertion",
+      "The assertion is true, but the reason is false",
+      "The assertion is false, but the reason is true"
+    ],
+    "answer": 0,
+    "explanation": "Grouping the first two gives 0, and 0 XOR x = x, so the reason gives exactly why the assertion holds."
+  }
+]
