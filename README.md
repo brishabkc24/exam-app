@@ -4,7 +4,7 @@ Exam practice for Nepal: IOE engineering entrance, CEE medical entrance, Loksewa
 first paper and job interviews. One codebase gives a website, an installable web
 app, and an Android app.
 
-**Live: https://exam-app-83g1.onrender.com** (free hosting, so the first visit
+**Live: https://examnepal.onrender.com** (free hosting, so the first visit
 after a quiet spell takes up to a minute to wake).
 
 The app's name, "Exam", is set in `frontend/src/lib/brand.ts`,
