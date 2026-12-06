@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In an experiment on a wire 1 m long with a cross-sectional area of $0.5\\ \\mathrm{mm^2}$, the graph of load against extension is a straight line through the origin that passes through the point (20 N, 0.2 mm). The Young's modulus of the material of the wire is",
+    "options": [
+      "$1 \\times 10^{11}\\ \\mathrm{N\\,m^{-2}}$",
+      "$4 \\times 10^{11}\\ \\mathrm{N\\,m^{-2}}$",
+      "$2 \\times 10^{11}\\ \\mathrm{N\\,m^{-2}}$",
+      "$2 \\times 10^{8}\\ \\mathrm{N\\,m^{-2}}$"
+    ],
+    "answer": 2,
+    "explanation": "The slope gives $\\frac{F}{e} = \\frac{20}{0.2 \\times 10^{-3}} = 10^5\\ \\mathrm{N\\,m^{-1}}$, so $Y = \\frac{FL}{Ae} = \\frac{10^5 \\times 1}{0.5 \\times 10^{-6}} = 2 \\times 10^{11}\\ \\mathrm{N\\,m^{-2}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A steel wire and a copper wire of the same length and the same cross-sectional area are joined end to end, and the combination is hung from a support with a load at its lower end. Young's moduli of steel and copper are $2 \\times 10^{11}$ and $1 \\times 10^{11}\\ \\mathrm{N\\,m^{-2}}$. If the total extension is 3 mm, the extension of the steel wire is",
+    "options": [
+      "2 mm",
+      "1 mm",
+      "1.5 mm",
+      "0.5 mm"
+    ],
+    "answer": 1,
+    "explanation": "Both wires carry the same tension, so the extension is proportional to $\\frac{1}{Y}$: steel : copper = 1 : 2. The steel wire takes $\\frac{1}{3}$ of 3 mm = 1 mm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A solid metal sphere has a bulk modulus of $1 \\times 10^{11}\\ \\mathrm{N\\,m^{-2}}$. When the pressure on all sides of it is increased by $3 \\times 10^{7}\\ \\mathrm{N\\,m^{-2}}$, its radius decreases by",
+    "options": [
+      "0.01%",
+      "0.03%",
+      "0.003%",
+      "0.1%"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{\\Delta V}{V} = \\frac{\\Delta P}{B} = 3 \\times 10^{-4}$. Since $V \\propto r^3$, $\\frac{\\Delta r}{r} = \\frac{1}{3}\\frac{\\Delta V}{V} = 1 \\times 10^{-4} = 0.01\\%$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of the following statements is NOT correct?",
+    "options": [
+      "A liquid has a bulk modulus but no modulus of rigidity",
+      "The Young's modulus of a wire increases with the length of the wire",
+      "Stress has the same SI unit as pressure",
+      "Strain is a ratio and has no unit"
+    ],
+    "answer": 1,
+    "explanation": "Young's modulus is a property of the material only; a longer wire of the same material stretches more, but its Young's modulus is unchanged."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A wire is stretched within its elastic limit. If its volume is to stay unchanged during the stretching, the Poisson's ratio of its material must be",
+    "options": [
+      "0.25",
+      "0.5",
+      "1",
+      "0.33"
+    ],
+    "answer": 1,
+    "explanation": "For a longitudinal strain $\\varepsilon$, $\\frac{\\Delta V}{V} = \\varepsilon(1 - 2\\sigma)$. This is zero only when $\\sigma = 0.5$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A steel wire with Young's modulus $2 \\times 10^{11}\\ \\mathrm{N\\,m^{-2}}$ is under a tensile stress of $2 \\times 10^{8}\\ \\mathrm{N\\,m^{-2}}$. The elastic energy stored per unit volume of the wire is",
+    "options": [
+      "$2 \\times 10^{5}\\ \\mathrm{J\\,m^{-3}}$",
+      "$1 \\times 10^{5}\\ \\mathrm{J\\,m^{-3}}$",
+      "$5 \\times 10^{4}\\ \\mathrm{J\\,m^{-3}}$",
+      "$1 \\times 10^{-3}\\ \\mathrm{J\\,m^{-3}}$"
+    ],
+    "answer": 1,
+    "explanation": "Energy per unit volume $= \\frac{\\text{stress}^2}{2Y} = \\frac{(2 \\times 10^8)^2}{2 \\times 2 \\times 10^{11}} = 1 \\times 10^5\\ \\mathrm{J\\,m^{-3}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A wire is loaded beyond its elastic limit, and then the load is removed. The wire",
+    "options": [
+      "returns at once to its original length",
+      "returns to its original length after a short time",
+      "becomes shorter than its original length",
+      "does not return to its original length but keeps a permanent extension"
+    ],
+    "answer": 3,
+    "explanation": "Beyond the elastic limit part of the deformation is plastic, so the wire keeps a permanent set when the load is taken off."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A U-tube contains mercury of relative density 13.6. Water is poured into one arm until the water column above the mercury is 27.2 cm long. The difference between the mercury levels in the two arms is then",
+    "options": [
+      "1 cm",
+      "4 cm",
+      "2 cm",
+      "3.4 cm"
+    ],
+    "answer": 2,
+    "explanation": "Pressures balance at the level of the lower mercury surface: $27.2 \\times 1 = h \\times 13.6$, so $h = 2$ cm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "On a day when a mercury barometer reads 76 cm, a barometer made with water in place of mercury would read about (relative density of mercury = 13.6)",
+    "options": [
+      "7.6 m",
+      "1.03 m",
+      "13.6 m",
+      "10.3 m"
+    ],
+    "answer": 3,
+    "explanation": "The pressure is the same, so $h_w = 0.76 \\times 13.6 = 10.3$ m of water."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A block floats in water with three quarters of its volume submerged. In another liquid it floats with five sixths of its volume submerged. Taking the density of water as $1000\\ \\mathrm{kg\\,m^{-3}}$, the density of the liquid is",
+    "options": [
+      "$900\\ \\mathrm{kg\\,m^{-3}}$",
+      "$625\\ \\mathrm{kg\\,m^{-3}}$",
+      "$1111\\ \\mathrm{kg\\,m^{-3}}$",
+      "$800\\ \\mathrm{kg\\,m^{-3}}$"
+    ],
+    "answer": 0,
+    "explanation": "The block's density is $\\frac{3}{4} \\times 1000 = 750\\ \\mathrm{kg\\,m^{-3}}$. In the liquid, $750 = \\frac{5}{6}\\rho_l$, so $\\rho_l = 900\\ \\mathrm{kg\\,m^{-3}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Water flows at $3\\ \\mathrm{m\\,s^{-1}}$ through a pipe of cross-sectional area $20\\ \\mathrm{cm^2}$. The volume of water delivered by the pipe in one minute is",
+    "options": [
+      "$0.006\\ \\mathrm{m^3}$",
+      "$3.6\\ \\mathrm{m^3}$",
+      "$0.036\\ \\mathrm{m^3}$",
+      "$0.36\\ \\mathrm{m^3}$"
+    ],
+    "answer": 3,
+    "explanation": "Flow rate $= Av = 20 \\times 10^{-4} \\times 3 = 6 \\times 10^{-3}\\ \\mathrm{m^3\\,s^{-1}}$; in 60 s this is $0.36\\ \\mathrm{m^3}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Water rises 6 cm in a long vertical capillary tube. A long tube of the same glass with half the radius is dipped in water while held at 60° to the vertical. The length of the tube occupied by the water above the outside surface is",
+    "options": [
+      "12 cm",
+      "24 cm",
+      "6 cm",
+      "13.9 cm"
+    ],
+    "answer": 1,
+    "explanation": "Halving the radius doubles the vertical rise to 12 cm ($h \\propto \\frac{1}{r}$). Along a tube tilted at 60° to the vertical, the length is $\\frac{12}{\\cos 60^\\circ} = 24$ cm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "One thousand identical small water drops merge to form a single large drop. The total surface energy of the water decreases by",
+    "options": [
+      "10%",
+      "90%",
+      "99%",
+      "50%"
+    ],
+    "answer": 1,
+    "explanation": "Volume is conserved, so $R = 10r$. Surface area goes from $1000 \\times 4\\pi r^2$ to $4\\pi (10r)^2 = 100 \\times 4\\pi r^2$, a fall of $\\frac{900}{1000} = 90\\%$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A flat plate of area $0.1\\ \\mathrm{m^2}$ is pulled at a steady $0.2\\ \\mathrm{m\\,s^{-1}}$ over a layer of oil 2 mm thick resting on a fixed flat surface. If the viscosity of the oil is 0.5 Pa s, the force needed is",
+    "options": [
+      "0.05 N",
+      "5 N",
+      "0.5 N",
+      "50 N"
+    ],
+    "answer": 1,
+    "explanation": "$F = \\eta A \\frac{v}{d} = 0.5 \\times 0.1 \\times \\frac{0.2}{0.002} = 5$ N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of the following changes makes the flow of water through a pipe more likely to become turbulent?",
+    "options": [
+      "Increasing the viscosity of the liquid",
+      "Using a pipe of smaller diameter",
+      "Increasing the speed of flow",
+      "Using a liquid of lower density"
+    ],
+    "answer": 2,
+    "explanation": "Flow turns turbulent when the Reynolds number $\\frac{\\rho v D}{\\eta}$ is large, and it grows with the speed $v$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of the following statements about surface tension is NOT correct?",
+    "options": [
+      "Adding detergent to water lowers its surface tension",
+      "Surface tension acts along the liquid surface, tangential to it",
+      "The surface tension of a liquid increases as its temperature rises",
+      "Mercury forms a convex meniscus in a clean glass tube"
+    ],
+    "answer": 2,
+    "explanation": "The surface tension of a liquid falls as its temperature rises, becoming zero at the critical temperature."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A large open tank has a small hole of area $2\\ \\mathrm{cm^2}$ in its base, and the water above the hole is kept 1.8 m deep. Taking $g = 10\\ \\mathrm{m\\,s^{-2}}$, the volume of water flowing out each second is",
+    "options": [
+      "0.6 L",
+      "12 L",
+      "1.2 L",
+      "0.12 L"
+    ],
+    "answer": 2,
+    "explanation": "Efflux speed $v = \\sqrt{2gh} = \\sqrt{36} = 6\\ \\mathrm{m\\,s^{-1}}$; flow rate $= 2 \\times 10^{-4} \\times 6 = 1.2 \\times 10^{-3}\\ \\mathrm{m^3\\,s^{-1}} = 1.2$ L per second."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A platinum resistance thermometer has a resistance of 50 Ω in melting ice and 70 Ω in steam at standard pressure. Assuming the resistance varies linearly with temperature, when its resistance is 64 Ω the temperature is",
+    "options": [
+      "70 °C",
+      "64 °C",
+      "30 °C",
+      "91.4 °C"
+    ],
+    "answer": 0,
+    "explanation": "$\\theta = \\frac{64 - 50}{70 - 50} \\times 100 = 70$ °C."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A temperature difference of 25 °C is equal to a temperature difference of",
+    "options": [
+      "298 K",
+      "45 K",
+      "25 K",
+      "13.9 K"
+    ],
+    "answer": 2,
+    "explanation": "One kelvin and one degree Celsius are the same size, so a difference of 25 °C is a difference of 25 K. (298 K would be the temperature 25 °C itself.)"
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The Celsius temperature at which the Fahrenheit reading is exactly twice the Celsius reading is",
+    "options": [
+      "320 °C",
+      "80 °C",
+      "−40 °C",
+      "160 °C"
+    ],
+    "answer": 3,
+    "explanation": "$F = \\frac{9}{5}C + 32 = 2C$ gives $0.2C = 32$, so $C = 160$ °C (and $F = 320$ °F)."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A steel ring has an inner diameter of 5.000 cm at 20 °C. It is to be slipped onto a shaft of diameter 5.005 cm. Taking the linear expansivity of steel as $2 \\times 10^{-5}$ per °C, the ring must be heated to at least",
+    "options": [
+      "70 °C",
+      "50 °C",
+      "45 °C",
+      "25 °C"
+    ],
+    "answer": 0,
+    "explanation": "Required rise $\\Delta\\theta = \\frac{\\Delta d}{d\\alpha} = \\frac{0.005}{5 \\times 2 \\times 10^{-5}} = 50$ °C, so the ring must reach $20 + 50 = 70$ °C."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A uniform metal disc spins freely about its axis. Its linear expansivity is $2 \\times 10^{-5}$ per °C. When the disc is heated through 50 °C, its moment of inertia about the axis increases by",
+    "options": [
+      "0.2%",
+      "0.1%",
+      "0.3%",
+      "0.4%"
+    ],
+    "answer": 0,
+    "explanation": "$I = \\frac{1}{2}MR^2$ with $M$ fixed, so $\\frac{\\Delta I}{I} = 2\\alpha\\Delta\\theta = 2 \\times 2 \\times 10^{-5} \\times 50 = 2 \\times 10^{-3} = 0.2\\%$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A deep pond freezes over in a cold winter. Which statement about it is NOT correct?",
+    "options": [
+      "The water at the bottom of the pond is at 0 °C",
+      "Ice forms first at the surface",
+      "The layer of ice slows down further freezing because ice is a poor conductor of heat",
+      "Water is densest at about 4 °C, so the coldest water stays near the top"
+    ],
+    "answer": 0,
+    "explanation": "Because water is densest at about 4 °C, the water at the bottom of a deep frozen pond stays near 4 °C, not 0 °C."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The linear expansivity of a metal is $1.0 \\times 10^{-5}$ per °F. Its value per °C is",
+    "options": [
+      "$5.6 \\times 10^{-6}$",
+      "$1.0 \\times 10^{-5}$",
+      "$1.8 \\times 10^{-5}$",
+      "$3.3 \\times 10^{-5}$"
+    ],
+    "answer": 2,
+    "explanation": "A rise of 1 °C equals a rise of 1.8 °F, so the expansion per °C is 1.8 times that per °F: $1.8 \\times 10^{-5}$ per °C."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A 1 kW heater is immersed in 2 kg of a liquid. The temperature of the liquid rises steadily from 20 °C to 50 °C in 4 minutes. Neglecting heat losses, the specific heat capacity of the liquid is",
+    "options": [
+      "$2000\\ \\mathrm{J\\,kg^{-1}\\,K^{-1}}$",
+      "$8000\\ \\mathrm{J\\,kg^{-1}\\,K^{-1}}$",
+      "$4000\\ \\mathrm{J\\,kg^{-1}\\,K^{-1}}$",
+      "$67\\ \\mathrm{J\\,kg^{-1}\\,K^{-1}}$"
+    ],
+    "answer": 2,
+    "explanation": "$c = \\frac{Pt}{m\\Delta\\theta} = \\frac{1000 \\times 240}{2 \\times 30} = 4000\\ \\mathrm{J\\,kg^{-1}\\,K^{-1}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A calorimeter of water equivalent 20 g holds 100 g of water, both at 30 °C. 60 g of water at 90 °C is poured in. Neglecting losses, the final temperature is",
+    "options": [
+      "52.5 °C",
+      "60 °C",
+      "45 °C",
+      "50 °C"
+    ],
+    "answer": 3,
+    "explanation": "Heat lost = heat gained: $60(90 - T) = (100 + 20)(T - 30)$, so $180T = 9000$ and $T = 50$ °C."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Ice at 0 °C is added to 200 g of water at 60 °C in an insulated vessel of negligible heat capacity, and all of it melts, the final temperature being 20 °C. Taking the latent heat of fusion of ice as 80 cal per g and the specific heat capacity of water as 1 cal per g per °C, the mass of ice added is",
+    "options": [
+      "100 g",
+      "160 g",
+      "80 g",
+      "40 g"
+    ],
+    "answer": 2,
+    "explanation": "Heat given by the water $= 200 \\times 40 = 8000$ cal. Each gram of ice takes $80 + 20 = 100$ cal to melt and warm to 20 °C, so the mass is 80 g."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Evaporation of a liquid cools the liquid that is left behind because",
+    "options": [
+      "the slower molecules escape, taking the heat with them",
+      "the liquid absorbs heat from the vapour above it",
+      "the faster molecules escape, so the mean kinetic energy of the remaining molecules falls",
+      "the pressure on the liquid surface is reduced"
+    ],
+    "answer": 2,
+    "explanation": "Only the most energetic molecules can break free of the surface; their loss lowers the average kinetic energy, and hence the temperature, of the liquid left."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two solid spheres of the same material have radii in the ratio 1 : 2. Each is given the same quantity of heat. The ratio of their rises in temperature is",
+    "options": [
+      "2 : 1",
+      "4 : 1",
+      "8 : 1",
+      "1 : 8"
+    ],
+    "answer": 2,
+    "explanation": "$\\Delta\\theta = \\frac{Q}{mc}$ and $m \\propto r^3$, so the masses are 1 : 8 and the temperature rises are 8 : 1."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A 1.5 kW electric heater is placed in 0.5 kg of water already boiling at 100 °C. Taking the specific latent heat of vaporisation of water as $2.25 \\times 10^6\\ \\mathrm{J\\,kg^{-1}}$ and neglecting losses, the time needed to boil all the water away is",
+    "options": [
+      "12.5 minutes",
+      "25 minutes",
+      "6.25 minutes",
+      "37.5 minutes"
+    ],
+    "answer": 0,
+    "explanation": "$t = \\frac{mL}{P} = \\frac{0.5 \\times 2.25 \\times 10^6}{1500} = 750$ s = 12.5 minutes."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A 0.5 kg solid is heated by a 100 W heater with no heat losses. Its temperature rises from 20 °C to 80 °C in 2 minutes, then stays at 80 °C for the next 5 minutes, and then rises again. The specific latent heat of fusion of the solid is",
+    "options": [
+      "$2.4 \\times 10^{4}\\ \\mathrm{J\\,kg^{-1}}$",
+      "$1.2 \\times 10^{4}\\ \\mathrm{J\\,kg^{-1}}$",
+      "$3 \\times 10^{4}\\ \\mathrm{J\\,kg^{-1}}$",
+      "$6 \\times 10^{4}\\ \\mathrm{J\\,kg^{-1}}$"
+    ],
+    "answer": 3,
+    "explanation": "The flat part (5 min = 300 s) is melting: $L = \\frac{Pt}{m} = \\frac{100 \\times 300}{0.5} = 6 \\times 10^4\\ \\mathrm{J\\,kg^{-1}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Taking the latent heat of fusion of ice as 80 cal per g and the specific heat capacity of water as 1 cal per g per °C, the ratio of the heat needed to melt some ice at 0 °C to the heat then needed to warm the water formed from 0 °C to 100 °C is",
+    "options": [
+      "4 : 5",
+      "5 : 4",
+      "1 : 1",
+      "4 : 1"
+    ],
+    "answer": 0,
+    "explanation": "Per gram: melting takes 80 cal and warming takes $1 \\times 100 = 100$ cal, so the ratio is 80 : 100 = 4 : 5."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A uniform rod 80 cm long is lagged along its sides, with one end kept at 100 °C and the other at 0 °C. In the steady state, the temperature at a point 20 cm from the hot end is",
+    "options": [
+      "75 °C",
+      "25 °C",
+      "80 °C",
+      "20 °C"
+    ],
+    "answer": 0,
+    "explanation": "In the steady state the temperature falls uniformly: $100 - 100 \\times \\frac{20}{80} = 75$ °C."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A glass window has an area of $0.5\\ \\mathrm{m^2}$ and a thickness of 4 mm. The thermal conductivity of the glass is $0.8\\ \\mathrm{W\\,m^{-1}\\,K^{-1}}$. If the inner face is at 20 °C and the outer face at 10 °C, heat is conducted through the window at a rate of",
+    "options": [
+      "100 W",
+      "1000 W",
+      "10 W",
+      "2000 W"
+    ],
+    "answer": 1,
+    "explanation": "$H = \\frac{kA\\Delta\\theta}{d} = \\frac{0.8 \\times 0.5 \\times 10}{0.004} = 1000$ W."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "On a frozen lake, the time taken for the ice to grow from zero to a thickness $x$ is proportional to $x^2$, the air above staying at the same temperature. If the ice takes 1 hour to grow from zero to 1 cm, the time it takes to grow from 1 cm to 2 cm is",
+    "options": [
+      "3 hours",
+      "1 hour",
+      "2 hours",
+      "4 hours"
+    ],
+    "answer": 0,
+    "explanation": "Time to reach 2 cm $= 1 \\times 2^2 = 4$ h; time from 1 cm to 2 cm $= 4 - 1 = 3$ h."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A black sphere of radius $r$ at absolute temperature $T$ radiates power $P$. A black sphere of radius $2r$ at absolute temperature $\\frac{T}{2}$ radiates power",
+    "options": [
+      "$\\frac{P}{2}$",
+      "$\\frac{P}{8}$",
+      "$\\frac{P}{16}$",
+      "$\\frac{P}{4}$"
+    ],
+    "answer": 3,
+    "explanation": "$P \\propto r^2 T^4$, so the new power is $P \\times 2^2 \\times \\left(\\frac{1}{2}\\right)^4 = \\frac{P}{4}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A body takes 5 minutes to cool from 65 °C to 55 °C in a room at 20 °C. Using Newton's law of cooling with the average temperature over each interval, the time it takes to cool from 45 °C to 35 °C in the same room is",
+    "options": [
+      "10 minutes",
+      "5 minutes",
+      "2.5 minutes",
+      "7.5 minutes"
+    ],
+    "answer": 0,
+    "explanation": "The rate of cooling is proportional to (average temperature − 20 °C): 40 °C in the first interval, 20 °C in the second. The same 10 °C fall therefore takes twice as long, 10 minutes."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which mode of heat transfer cannot take place inside a solid?",
+    "options": [
+      "Convection",
+      "Conduction",
+      "Radiation through a transparent solid",
+      "Conduction by free electrons"
+    ],
+    "answer": 0,
+    "explanation": "Convection needs the bulk movement of the material, which happens only in fluids."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of the following statements about thermal radiation is NOT correct?",
+    "options": [
+      "A good absorber of radiation is also a good emitter",
+      "The spectrum of a black body is continuous",
+      "A highly polished silver surface is a good emitter of thermal radiation",
+      "The total power radiated by a black body is proportional to the fourth power of its absolute temperature"
+    ],
+    "answer": 2,
+    "explanation": "A polished silver surface reflects most radiation; being a poor absorber, it is also a poor emitter (Kirchhoff's law)."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The thermal conductivity of copper is 9 times that of a certain steel. A copper rod 45 cm long conducts heat at a certain rate when a given temperature difference is kept between its ends. A steel rod of the same cross-section will conduct heat at the same rate, with the same temperature difference, if its length is",
+    "options": [
+      "5 cm",
+      "405 cm",
+      "15 cm",
+      "45 cm"
+    ],
+    "answer": 0,
+    "explanation": "$H = \\frac{kA\\Delta\\theta}{l}$, so equal rates need $\\frac{k}{l}$ equal: $l_{steel} = \\frac{45}{9} = 5$ cm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Gas Laws",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A 20 L cylinder holds oxygen at a pressure of 15 atm. Some oxygen is drawn off until the pressure falls to 5 atm, the temperature staying the same. At 1 atm and the same temperature, the oxygen drawn off would occupy",
+    "options": [
+      "300 L",
+      "200 L",
+      "100 L",
+      "10 L"
+    ],
+    "answer": 1,
+    "explanation": "The gas removed corresponds to $20 \\times (15 - 5) = 200$ L atm, which at 1 atm is 200 L (Boyle's law)."
+  },
+  {
+    "subject": "physics",
+    "topic": "Gas Laws",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A narrow glass tube closed at one end holds a 20 cm column of air trapped by a 15 cm pellet of mercury when the tube is vertical with its open end up. The atmospheric pressure is 75 cm of mercury. When the tube is turned so that its open end points down, with no mercury spilling and the temperature unchanged, the length of the air column becomes",
+    "options": [
+      "30 cm",
+      "20 cm",
+      "13.3 cm",
+      "24 cm"
+    ],
+    "answer": 0,
+    "explanation": "Open end up: $P = 75 + 15 = 90$ cm Hg. Open end down: $P = 75 - 15 = 60$ cm Hg. Boyle's law: $90 \\times 20 = 60 \\times l$, so $l = 30$ cm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Gas Laws",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "An ideal gas occupies 8.3 L at a pressure of $1 \\times 10^5$ Pa and a temperature of 200 K. Taking $R = 8.3\\ \\mathrm{J\\,mol^{-1}\\,K^{-1}}$, the amount of gas is",
+    "options": [
+      "2 mol",
+      "0.05 mol",
+      "5 mol",
+      "0.5 mol"
+    ],
+    "answer": 3,
+    "explanation": "$n = \\frac{PV}{RT} = \\frac{10^5 \\times 8.3 \\times 10^{-3}}{8.3 \\times 200} = 0.5$ mol."
+  },
+  {
+    "subject": "physics",
+    "topic": "Gas Laws",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "An ideal gas has a density of $1.6\\ \\mathrm{kg\\,m^{-3}}$ at a pressure of $1.245 \\times 10^5$ Pa and a temperature of 300 K. Taking $R = 8.3\\ \\mathrm{J\\,mol^{-1}\\,K^{-1}}$, the molar mass of the gas is",
+    "options": [
+      "$32\\ \\mathrm{g\\,mol^{-1}}$",
+      "$16\\ \\mathrm{g\\,mol^{-1}}$",
+      "$64\\ \\mathrm{g\\,mol^{-1}}$",
+      "$3.2\\ \\mathrm{g\\,mol^{-1}}$"
+    ],
+    "answer": 0,
+    "explanation": "From $PM = \\rho RT$: $M = \\frac{1.6 \\times 8.3 \\times 300}{1.245 \\times 10^5} = 0.032\\ \\mathrm{kg\\,mol^{-1}} = 32\\ \\mathrm{g\\,mol^{-1}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Gas Laws",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For a fixed mass of an ideal gas kept at constant temperature, which of the following graphs is a horizontal straight line?",
+    "options": [
+      "$P$ against $V$",
+      "$PV$ against $P$",
+      "$V$ against $\\frac{1}{P}$",
+      "$P$ against $\\frac{1}{V}$"
+    ],
+    "answer": 1,
+    "explanation": "At constant temperature $PV$ is constant, so a graph of $PV$ against $P$ is horizontal. $P$ against $V$ is a hyperbola, and the other two are sloping lines through the origin."
+  },
+  {
+    "subject": "physics",
+    "topic": "Gas Laws",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A gas sealed in a rigid vessel is at 27 °C. To raise its pressure by 1%, its temperature must be raised by",
+    "options": [
+      "0.27 °C",
+      "3 °C",
+      "30 °C",
+      "2.7 °C"
+    ],
+    "answer": 1,
+    "explanation": "At constant volume $P \\propto T$, so a 1% rise in $P$ needs a 1% rise in absolute temperature: 1% of 300 K = 3 K, i.e. 3 °C."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinetic Theory of Gases",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The temperature of a gas is kept constant while its pressure is halved. If the gas is replaced by another whose molecules have twice the diameter, at this new pressure and the same temperature, the mean free path compared with its original value is",
+    "options": [
+      "twice as large",
+      "one quarter as large",
+      "eight times as large",
+      "half as large"
+    ],
+    "answer": 3,
+    "explanation": "$\\lambda = \\frac{kT}{\\sqrt{2}\\pi d^2 P}$. Halving $P$ doubles $\\lambda$; doubling $d$ divides it by 4. Overall $\\lambda$ becomes $\\frac{2}{4} = \\frac{1}{2}$ of its original value."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinetic Theory of Gases",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For a diatomic gas at room temperature (vibration neglected), the ratio of the mean translational kinetic energy of a molecule to its mean total kinetic energy is",
+    "options": [
+      "3 : 7",
+      "2 : 5",
+      "3 : 5",
+      "5 : 3"
+    ],
+    "answer": 2,
+    "explanation": "The molecule has 3 translational and 2 rotational degrees of freedom, each with $\\frac{1}{2}kT$, so the ratio is 3 : 5."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinetic Theory of Gases",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Equal masses of helium ($M = 4$ g/mol) and oxygen ($M = 32$ g/mol) are kept in the same vessel at the same temperature. The ratio of the total translational kinetic energy of the helium molecules to that of the oxygen molecules is",
+    "options": [
+      "8 : 1",
+      "1 : 8",
+      "1 : 1",
+      "$2\\sqrt{2}$ : 1"
+    ],
+    "answer": 0,
+    "explanation": "Each molecule has the same mean translational kinetic energy $\\frac{3}{2}kT$, so the totals go as the numbers of molecules, $\\frac{m}{4} : \\frac{m}{32} = 8 : 1$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinetic Theory of Gases",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Brownian motion of fine smoke particles seen under a microscope is evidence that",
+    "options": [
+      "the smoke particles are attracted by the air molecules",
+      "convection currents flow steadily through the air",
+      "the smoke particles are electrically charged",
+      "the molecules of the air are in constant random motion"
+    ],
+    "answer": 3,
+    "explanation": "The jerky, random movement arises from unequal bombardment of the particles by fast-moving air molecules."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinetic Theory of Gases",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For an ideal gas, $\\gamma = \\frac{C_p}{C_v} = \\frac{4}{3}$. Its molar heat capacity at constant volume is",
+    "options": [
+      "$4R$",
+      "$\\frac{R}{3}$",
+      "$\\frac{3R}{4}$",
+      "$3R$"
+    ],
+    "answer": 3,
+    "explanation": "From $C_p - C_v = R$ and $C_p = \\gamma C_v$: $C_v = \\frac{R}{\\gamma - 1} = \\frac{R}{1/3} = 3R$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinetic Theory of Gases",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The rms speed of the molecules of an ideal gas in a sealed rigid container is $400\\ \\mathrm{m\\,s^{-1}}$. The gas is heated until its pressure doubles. The rms speed becomes",
+    "options": [
+      "$800\\ \\mathrm{m\\,s^{-1}}$",
+      "$400\\ \\mathrm{m\\,s^{-1}}$",
+      "$400\\sqrt{2}\\ \\mathrm{m\\,s^{-1}}$",
+      "$200\\sqrt{2}\\ \\mathrm{m\\,s^{-1}}$"
+    ],
+    "answer": 2,
+    "explanation": "At constant volume, doubling $P$ doubles $T$. Since $v_{rms} \\propto \\sqrt{T}$, the speed becomes $400\\sqrt{2}\\ \\mathrm{m\\,s^{-1}}$ (about 566 m/s)."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinetic Theory of Gases",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of the following statements about an ideal gas is NOT correct?",
+    "options": [
+      "The mean translational kinetic energy of a molecule is proportional to the absolute temperature",
+      "At the same temperature, lighter molecules move faster on average than heavier ones",
+      "At a fixed temperature, the rms speed of its molecules increases with its pressure",
+      "Its pressure equals $\\frac{2}{3}$ of the translational kinetic energy per unit volume"
+    ],
+    "answer": 2,
+    "explanation": "$v_{rms} = \\sqrt{\\frac{3RT}{M}}$ depends only on temperature and molar mass, not on pressure."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An ideal gas is taken round a cycle A → B → C → A. A is at (1 L, $1 \\times 10^5$ Pa) and B at (3 L, $3 \\times 10^5$ Pa), joined by a straight line on the pressure–volume diagram; B → C is at constant volume down to $1 \\times 10^5$ Pa, and C → A is at constant pressure. The net work done by the gas in one cycle is",
+    "options": [
+      "200 J",
+      "400 J",
+      "600 J",
+      "100 J"
+    ],
+    "answer": 0,
+    "explanation": "The cycle is a triangle (clockwise, so net work is done by the gas) of area $\\frac{1}{2} \\times (2 \\times 10^{-3}) \\times (2 \\times 10^5) = 200$ J."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Heat is supplied to an ideal monatomic gas at constant pressure. The fraction of this heat that goes to increase its internal energy is",
+    "options": [
+      "40%",
+      "100%",
+      "67%",
+      "60%"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{\\Delta U}{Q} = \\frac{nC_v\\Delta T}{nC_p\\Delta T} = \\frac{\\frac{3}{2}R}{\\frac{5}{2}R} = \\frac{3}{5} = 60\\%$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Air ($\\gamma = 1.4$) at 300 K is compressed adiabatically to $\\frac{1}{32}$ of its original volume. Its temperature becomes",
+    "options": [
+      "9600 K",
+      "600 K",
+      "1200 K",
+      "4200 K"
+    ],
+    "answer": 2,
+    "explanation": "$TV^{\\gamma - 1}$ is constant, so $T_2 = 300 \\times 32^{0.4} = 300 \\times 4 = 1200$ K."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "200 J of work is done on a gas and its internal energy increases by 50 J. In this process the gas",
+    "options": [
+      "absorbs 250 J of heat",
+      "absorbs 150 J of heat",
+      "gives out 150 J of heat",
+      "gives out 250 J of heat"
+    ],
+    "answer": 2,
+    "explanation": "$Q = \\Delta U + W_{by} = 50 + (-200) = -150$ J; the negative sign means the gas gives out 150 J."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "When an ideal gas undergoes an isothermal process, which of the following is zero?",
+    "options": [
+      "The heat exchanged",
+      "The work done",
+      "The change in its pressure",
+      "The change in its internal energy"
+    ],
+    "answer": 3,
+    "explanation": "The internal energy of an ideal gas depends only on its temperature, which stays constant."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Four thermodynamic processes of an ideal gas are described below. Which description is NOT correct?",
+    "options": [
+      "No work is done by it in an isochoric process",
+      "Its temperature rises when it expands adiabatically",
+      "Its internal energy does not change in an isothermal process",
+      "No heat enters or leaves it in an adiabatic process"
+    ],
+    "answer": 1,
+    "explanation": "In an adiabatic expansion $Q = 0$, so the work done by the gas comes from its internal energy and its temperature falls."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A Carnot engine works between a source at 400 K and a sink at 300 K. Keeping the sink at 300 K, to double the efficiency of the engine the temperature of the source must be raised to",
+    "options": [
+      "800 K",
+      "600 K",
+      "500 K",
+      "450 K"
+    ],
+    "answer": 1,
+    "explanation": "Present efficiency $= 1 - \\frac{300}{400} = 25\\%$. For 50%, $\\frac{300}{T_1} = 0.5$, so $T_1 = 600$ K."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A refrigerator with a coefficient of performance of 5 removes 1000 J of heat from its inside. The heat it gives out to the room is",
+    "options": [
+      "200 J",
+      "1200 J",
+      "800 J",
+      "5000 J"
+    ],
+    "answer": 1,
+    "explanation": "Work needed $= \\frac{1000}{5} = 200$ J; heat given to the room $= 1000 + 200 = 1200$ J."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A Carnot engine works between 500 K and 300 K and delivers a mechanical power of 2 kW. The rate at which it takes heat from its source is",
+    "options": [
+      "3 kW",
+      "5 kW",
+      "0.8 kW",
+      "3.3 kW"
+    ],
+    "answer": 1,
+    "explanation": "$\\eta = 1 - \\frac{300}{500} = 0.4$, so heat input rate $= \\frac{2}{0.4} = 5$ kW (of which 3 kW is rejected)."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "0.546 kg of ice at 0 °C melts into water at 0 °C. Taking the specific latent heat of fusion of ice as $3.36 \\times 10^5\\ \\mathrm{J\\,kg^{-1}}$, the increase in its entropy is",
+    "options": [
+      "$336\\ \\mathrm{J\\,K^{-1}}$",
+      "$672\\ \\mathrm{J\\,K^{-1}}$",
+      "$1344\\ \\mathrm{J\\,K^{-1}}$",
+      "$6.72\\ \\mathrm{J\\,K^{-1}}$"
+    ],
+    "answer": 1,
+    "explanation": "$\\Delta S = \\frac{mL}{T} = \\frac{0.546 \\times 3.36 \\times 10^5}{273} = 672\\ \\mathrm{J\\,K^{-1}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For an ideal gas, the difference between its specific heat capacities $c_p - c_v$ is $260\\ \\mathrm{J\\,kg^{-1}\\,K^{-1}}$. Taking $R = 8.32\\ \\mathrm{J\\,mol^{-1}\\,K^{-1}}$, the molar mass of the gas is",
+    "options": [
+      "$16\\ \\mathrm{g\\,mol^{-1}}$",
+      "$28\\ \\mathrm{g\\,mol^{-1}}$",
+      "$32\\ \\mathrm{g\\,mol^{-1}}$",
+      "$2\\ \\mathrm{g\\,mol^{-1}}$"
+    ],
+    "answer": 2,
+    "explanation": "Per unit mass, $c_p - c_v = \\frac{R}{M}$, so $M = \\frac{8.32}{260} = 0.032\\ \\mathrm{kg\\,mol^{-1}} = 32\\ \\mathrm{g\\,mol^{-1}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two identical samples of an ideal gas start from the same state. One expands isothermally and the other adiabatically, both to the same final volume. Compared with the isothermal expansion, the adiabatic expansion ends at",
+    "options": [
+      "a lower pressure, and the gas does more work",
+      "a higher pressure, and the gas does more work",
+      "the same pressure, and the gas does the same work",
+      "a lower pressure, and the gas does less work"
+    ],
+    "answer": 3,
+    "explanation": "In the adiabatic expansion the temperature falls, so the final pressure is lower; its curve lies below the isothermal one throughout, so the area under it (the work) is smaller."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A wave is given by $y = 0.02\\sin 2\\pi\\left(50t - \\frac{x}{4}\\right)$, with $x$ and $y$ in metres and $t$ in seconds. The time a particle of the medium takes to move from its mean position to an extreme position is",
+    "options": [
+      "10 ms",
+      "20 ms",
+      "2.5 ms",
+      "5 ms"
+    ],
+    "answer": 3,
+    "explanation": "The frequency is 50 Hz, so $T = 20$ ms. Mean position to extreme is a quarter of a period, 5 ms."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A wave travelling along a string is described by $y = 0.01\\sin(100\\pi t - 0.5\\pi x)$, with $x$ and $y$ in metres and $t$ in seconds. The maximum acceleration of a particle of the string is",
+    "options": [
+      "$\\pi\\ \\mathrm{m\\,s^{-2}}$",
+      "$10\\pi^2\\ \\mathrm{m\\,s^{-2}}$",
+      "$100\\pi\\ \\mathrm{m\\,s^{-2}}$",
+      "$100\\pi^2\\ \\mathrm{m\\,s^{-2}}$"
+    ],
+    "answer": 3,
+    "explanation": "$a_{max} = \\omega^2 A = (100\\pi)^2 \\times 0.01 = 100\\pi^2\\ \\mathrm{m\\,s^{-2}}$ (about $987\\ \\mathrm{m\\,s^{-2}}$)."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Transverse waves travel at $80\\ \\mathrm{m\\,s^{-1}}$ along a string under a tension of 40 N. To make them travel at $120\\ \\mathrm{m\\,s^{-1}}$, the tension must be changed to",
+    "options": [
+      "60 N",
+      "90 N",
+      "160 N",
+      "45 N"
+    ],
+    "answer": 1,
+    "explanation": "$v \\propto \\sqrt{T}$, so $T_2 = 40 \\times \\left(\\frac{120}{80}\\right)^2 = 40 \\times 2.25 = 90$ N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of the following is a longitudinal wave?",
+    "options": [
+      "Sound travelling through air",
+      "Light travelling through glass",
+      "A ripple on a stretched string",
+      "A radio wave in space"
+    ],
+    "answer": 0,
+    "explanation": "In a sound wave in air the particles vibrate along the direction of travel; the others are transverse."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two coherent waves whose intensities are in the ratio 9 : 1 superpose. The ratio of the maximum to the minimum intensity of the resultant is",
+    "options": [
+      "4 : 1",
+      "9 : 1",
+      "3 : 1",
+      "81 : 1"
+    ],
+    "answer": 0,
+    "explanation": "Amplitudes are in the ratio $\\sqrt{9} : 1 = 3 : 1$. $\\frac{I_{max}}{I_{min}} = \\frac{(3 + 1)^2}{(3 - 1)^2} = \\frac{16}{4} = 4$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A boat at anchor makes 20 complete up-and-down oscillations in one minute as water waves pass it, and the crests of the waves are 6 m apart. The speed of the waves is",
+    "options": [
+      "$2\\ \\mathrm{m\\,s^{-1}}$",
+      "$120\\ \\mathrm{m\\,s^{-1}}$",
+      "$18\\ \\mathrm{m\\,s^{-1}}$",
+      "$3\\ \\mathrm{m\\,s^{-1}}$"
+    ],
+    "answer": 0,
+    "explanation": "$f = \\frac{20}{60} = \\frac{1}{3}$ Hz and $\\lambda = 6$ m, so $v = f\\lambda = 2\\ \\mathrm{m\\,s^{-1}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A uniform heavy rope 10 m long hangs freely from a ceiling. Taking $g = 10\\ \\mathrm{m\\,s^{-2}}$, the speed of a small transverse pulse at a point 2.5 m above the lower end of the rope is",
+    "options": [
+      "$25\\ \\mathrm{m\\,s^{-1}}$",
+      "$10\\ \\mathrm{m\\,s^{-1}}$",
+      "$2.5\\ \\mathrm{m\\,s^{-1}}$",
+      "$5\\ \\mathrm{m\\,s^{-1}}$"
+    ],
+    "answer": 3,
+    "explanation": "At height $x$ above the lower end the tension is $\\mu g x$, so $v = \\sqrt{\\frac{\\mu g x}{\\mu}} = \\sqrt{gx} = \\sqrt{25} = 5\\ \\mathrm{m\\,s^{-1}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of the following statements about a progressive mechanical wave is NOT correct?",
+    "options": [
+      "Its frequency is fixed by the source",
+      "The speed of a particle of the medium is generally different from the wave speed",
+      "Its speed along a string depends on the tension and the mass per unit length",
+      "Its speed in a given medium depends on its amplitude"
+    ],
+    "answer": 3,
+    "explanation": "For small amplitudes the wave speed depends only on the properties of the medium, not on the amplitude."
+  },
+  {
+    "subject": "physics",
+    "topic": "Sound",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A person standing between two parallel cliffs claps once and hears the first echo after 2 s and the second echo after 3 s. If the speed of sound is $340\\ \\mathrm{m\\,s^{-1}}$, the distance between the cliffs is",
+    "options": [
+      "850 m",
+      "1700 m",
+      "425 m",
+      "340 m"
+    ],
+    "answer": 0,
+    "explanation": "Distances to the cliffs are $\\frac{340 \\times 2}{2} = 340$ m and $\\frac{340 \\times 3}{2} = 510$ m, a total of 850 m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Sound",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Hydrogen ($M = 2$ g/mol) and oxygen ($M = 32$ g/mol), both diatomic, are at the same temperature. The ratio of the speed of sound in hydrogen to that in oxygen is",
+    "options": [
+      "1 : 4",
+      "4 : 1",
+      "16 : 1",
+      "2 : 1"
+    ],
+    "answer": 1,
+    "explanation": "$v = \\sqrt{\\frac{\\gamma RT}{M}}$ with the same $\\gamma$ and $T$, so $\\frac{v_H}{v_O} = \\sqrt{\\frac{32}{2}} = 4$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Sound",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A stationary siren gives out sound of frequency 680 Hz. A listener moves straight away from it at $34\\ \\mathrm{m\\,s^{-1}}$. If the speed of sound in air is $340\\ \\mathrm{m\\,s^{-1}}$, the frequency heard is",
+    "options": [
+      "748 Hz",
+      "618 Hz",
+      "612 Hz",
+      "680 Hz"
+    ],
+    "answer": 2,
+    "explanation": "For a receding listener, $f' = f\\frac{v - v_o}{v} = 680 \\times \\frac{306}{340} = 612$ Hz."
+  },
+  {
+    "subject": "physics",
+    "topic": "Sound",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A train sounds its whistle as it passes a person standing beside the track. The pitch heard while it approaches and the pitch heard while it moves away are in the ratio 6 : 5. If the speed of sound is $330\\ \\mathrm{m\\,s^{-1}}$, the speed of the train is",
+    "options": [
+      "$15\\ \\mathrm{m\\,s^{-1}}$",
+      "$60\\ \\mathrm{m\\,s^{-1}}$",
+      "$30\\ \\mathrm{m\\,s^{-1}}$",
+      "$33\\ \\mathrm{m\\,s^{-1}}$"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{f_1}{f_2} = \\frac{v + u}{v - u} = \\frac{6}{5}$ gives $5(330 + u) = 6(330 - u)$, so $11u = 330$ and $u = 30\\ \\mathrm{m\\,s^{-1}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Sound",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A small source sends sound out equally in all directions. When a listener moves from a point 10 m away to a point 20 m away, the sound intensity level falls by about",
+    "options": [
+      "3 dB",
+      "4 dB",
+      "12 dB",
+      "6 dB"
+    ],
+    "answer": 3,
+    "explanation": "Intensity falls as $\\frac{1}{r^2}$, so it drops by a factor of 4; the level falls by $10\\log_{10}4 \\approx 6$ dB."
+  },
+  {
+    "subject": "physics",
+    "topic": "Sound",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a resonance tube closed at one end and sounded with a fixed tuning fork, the first resonance is heard with an air column 15 cm long and the second with an air column 48 cm long. The end correction of the tube is",
+    "options": [
+      "3 cm",
+      "1.5 cm",
+      "0.5 cm",
+      "4.5 cm"
+    ],
+    "answer": 1,
+    "explanation": "$l_1 + e = \\frac{\\lambda}{4}$ and $l_2 + e = \\frac{3\\lambda}{4}$, so $l_2 + e = 3(l_1 + e)$, giving $e = \\frac{l_2 - 3l_1}{2} = \\frac{48 - 45}{2} = 1.5$ cm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Sound",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The pitch of a musical note depends mainly on its",
+    "options": [
+      "amplitude",
+      "speed",
+      "number of overtones",
+      "frequency"
+    ],
+    "answer": 3,
+    "explanation": "Pitch is how high or low a note sounds, which is set by its frequency."
+  },
+  {
+    "subject": "physics",
+    "topic": "Sound",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of the following statements about the speed of sound in a gas is NOT correct?",
+    "options": [
+      "It is directly proportional to the absolute temperature of the gas",
+      "It is greater in a gas of lower molar mass at the same temperature",
+      "It depends on the ratio of the principal specific heats of the gas",
+      "It does not change when the pressure changes at constant temperature"
+    ],
+    "answer": 0,
+    "explanation": "$v = \\sqrt{\\frac{\\gamma RT}{M}}$, so the speed is proportional to $\\sqrt{T}$, not to $T$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Sound",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Taking 0 °C as 273 K, the temperature at which the speed of sound in air is twice its value at 0 °C is",
+    "options": [
+      "273 °C",
+      "819 °C",
+      "546 °C",
+      "1092 °C"
+    ],
+    "answer": 1,
+    "explanation": "$v \\propto \\sqrt{T}$, so doubling $v$ needs $T = 4 \\times 273 = 1092$ K, which is $1092 - 273 = 819$ °C."
+  },
+  {
+    "subject": "physics",
+    "topic": "Stationary Waves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A pipe closed at one end is 25 cm long. If the speed of sound in air is $340\\ \\mathrm{m\\,s^{-1}}$ and the end correction is neglected, which of the following can NOT be one of its resonant frequencies?",
+    "options": [
+      "340 Hz",
+      "680 Hz",
+      "1020 Hz",
+      "1700 Hz"
+    ],
+    "answer": 1,
+    "explanation": "$f_1 = \\frac{v}{4L} = \\frac{340}{1} = 340$ Hz, and a closed pipe gives only odd harmonics: 340, 1020, 1700 Hz, ... An even multiple such as 680 Hz is missing."
+  },
+  {
+    "subject": "physics",
+    "topic": "Stationary Waves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Two identical waves of frequency 500 Hz travel in opposite directions along a string at $300\\ \\mathrm{m\\,s^{-1}}$ and form a stationary wave. The distance between adjacent nodes is",
+    "options": [
+      "60 cm",
+      "15 cm",
+      "120 cm",
+      "30 cm"
+    ],
+    "answer": 3,
+    "explanation": "$\\lambda = \\frac{300}{500} = 0.6$ m, and adjacent nodes are $\\frac{\\lambda}{2} = 30$ cm apart."
+  },
+  {
+    "subject": "physics",
+    "topic": "Stationary Waves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A sonometer wire with a vibrating length of 60 cm is in unison with a 256 Hz tuning fork. Keeping the tension the same, for the wire to be in unison with a 384 Hz fork its vibrating length must be",
+    "options": [
+      "90 cm",
+      "40 cm",
+      "45 cm",
+      "26.7 cm"
+    ],
+    "answer": 1,
+    "explanation": "$f \\propto \\frac{1}{l}$ at fixed tension, so $l = 60 \\times \\frac{256}{384} = 40$ cm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Stationary Waves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two wires A and B are made of the same material. A is twice as long as B, has twice its radius, and is under four times its tension. The ratio of the fundamental frequency of A to that of B is",
+    "options": [
+      "1 : 2",
+      "2 : 1",
+      "1 : 1",
+      "1 : 4"
+    ],
+    "answer": 0,
+    "explanation": "$f = \\frac{1}{2l}\\sqrt{\\frac{T}{\\pi r^2 \\rho}} \\propto \\frac{\\sqrt{T}}{l r}$, so $\\frac{f_A}{f_B} = \\frac{\\sqrt{4}}{2 \\times 2} = \\frac{1}{2}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Stationary Waves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a stationary wave, the antinodes vibrate with amplitude $2a$. The amplitude of vibration of a particle at a distance $\\frac{\\lambda}{8}$ from a node is",
+    "options": [
+      "$a$",
+      "$\\sqrt{2}\\,a$",
+      "$2a$",
+      "$\\frac{a}{\\sqrt{2}}$"
+    ],
+    "answer": 1,
+    "explanation": "The amplitude at distance $x$ from a node is $2a\\sin\\frac{2\\pi x}{\\lambda} = 2a\\sin\\frac{\\pi}{4} = \\sqrt{2}\\,a$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Stationary Waves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A stretched string 90 cm long has a fundamental frequency of 100 Hz. It is touched lightly at a point 30 cm from one end and bowed near that end. The lowest frequency at which it can now vibrate is",
+    "options": [
+      "100 Hz",
+      "200 Hz",
+      "450 Hz",
+      "300 Hz"
+    ],
+    "answer": 3,
+    "explanation": "The touched point must be a node. The lowest mode with a node at $\\frac{L}{3}$ is the third harmonic, $3 \\times 100 = 300$ Hz."
+  },
+  {
+    "subject": "physics",
+    "topic": "Stationary Waves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A stationary wave is described by $y = 5\\sin\\left(\\frac{\\pi x}{3}\\right)\\cos(40\\pi t)$, where $x$ and $y$ are in cm and $t$ is in seconds. The distance between two adjacent nodes is",
+    "options": [
+      "6 cm",
+      "1.5 cm",
+      "3 cm",
+      "12 cm"
+    ],
+    "answer": 2,
+    "explanation": "$k = \\frac{\\pi}{3}\\ \\mathrm{cm^{-1}}$, so $\\lambda = \\frac{2\\pi}{k} = 6$ cm; adjacent nodes are $\\frac{\\lambda}{2} = 3$ cm apart."
+  },
+  {
+    "subject": "physics",
+    "topic": "Stationary Waves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A pipe open at both ends is dipped vertically into water so that exactly half of its length is under water. Neglecting end corrections, compared with its fundamental frequency before, its fundamental frequency now",
+    "options": [
+      "is halved",
+      "is doubled",
+      "stays the same",
+      "becomes four times as large"
+    ],
+    "answer": 2,
+    "explanation": "It becomes a closed pipe of length $\\frac{L}{2}$: $f = \\frac{v}{4(L/2)} = \\frac{v}{2L}$, the same as the open pipe's fundamental."
+  }
+]

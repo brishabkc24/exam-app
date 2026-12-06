@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "botany",
+    "topic": "Cell Biology",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the plasma membrane is NOT correct?",
+    "options": [
+      "Some of its proteins span the whole thickness of the lipid bilayer",
+      "Carbohydrate chains are attached to its outer surface as glycoproteins and glycolipids",
+      "A phospholipid molecule only rarely flips from one layer of the bilayer to the other",
+      "Its lipid molecules cannot move sideways within their own layer"
+    ],
+    "answer": 3,
+    "explanation": "In the fluid mosaic model, lipids and many proteins move freely sideways (lateral diffusion) within a layer; only flip-flop between the two layers is rare."
+  },
+  {
+    "subject": "botany",
+    "topic": "Cell Biology",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which structure is correctly matched with its function?",
+    "options": [
+      "Plasmodesmata: cytoplasmic connections between neighbouring plant cells",
+      "Tonoplast: synthesis of ribosomal RNA",
+      "Cristae: site of the Calvin cycle",
+      "Dictyosome: site of glycolysis"
+    ],
+    "answer": 0,
+    "explanation": "Plasmodesmata are fine cytoplasmic strands passing through the walls of adjacent plant cells. rRNA is made in the nucleolus, the Calvin cycle runs in the chloroplast stroma and glycolysis in the cytoplasm."
+  },
+  {
+    "subject": "botany",
+    "topic": "Cell Biology",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Gland cells are given radioactive amino acids for a few minutes and then only unlabelled ones, and the label in a secretory protein is followed with time. In which order does the label appear in the cell structures?",
+    "options": [
+      "Golgi apparatus, rough ER, secretory vesicles, plasma membrane",
+      "Rough ER, secretory vesicles, Golgi apparatus, plasma membrane",
+      "Rough ER, Golgi apparatus, secretory vesicles, plasma membrane",
+      "Smooth ER, lysosomes, Golgi apparatus, plasma membrane"
+    ],
+    "answer": 2,
+    "explanation": "Such pulse-chase experiments show that secretory proteins are made on ribosomes of the rough ER, processed and packed in the Golgi apparatus, and carried in vesicles to the plasma membrane for release."
+  },
+  {
+    "subject": "botany",
+    "topic": "Cell Biology",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Treat two cells as cubes, one with a side of 2 µm and the other with a side of 4 µm. The surface area to volume ratio of the smaller cell is how many times that of the larger cell?",
+    "options": [
+      "2 times",
+      "4 times",
+      "8 times",
+      "1/2 times"
+    ],
+    "answer": 0,
+    "explanation": "For a cube, surface area/volume = $6a^2/a^3 = 6/a$. So the ratio is $(6/2) \\div (6/4) = 3 \\div 1.5 = 2$; smaller cells have relatively more surface."
+  },
+  {
+    "subject": "botany",
+    "topic": "Cell Biology",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The flagellum of a bacterium differs from the flagellum of a eukaryotic cell in that the bacterial flagellum",
+    "options": [
+      "is enclosed by an extension of the plasma membrane",
+      "is built of microtubules of tubulin arranged in the 9 + 2 pattern",
+      "is made of the protein flagellin and has no 9 + 2 arrangement of microtubules",
+      "bends by the sliding of dynein arms along its microtubules"
+    ],
+    "answer": 2,
+    "explanation": "A bacterial flagellum is a hollow, rigid filament of flagellin turned by a rotary motor at its base; the membrane-covered 9 + 2 axoneme with dynein arms belongs to eukaryotic flagella."
+  },
+  {
+    "subject": "botany",
+    "topic": "Cell Biology",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of the following is NOT found in the stroma of a chloroplast?",
+    "options": [
+      "The enzyme RuBisCO",
+      "Circular DNA",
+      "70S ribosomes",
+      "Photosystem II complexes"
+    ],
+    "answer": 3,
+    "explanation": "Photosystems are embedded in the thylakoid membranes. The stroma holds the Calvin cycle enzymes such as RuBisCO, the chloroplast's own circular DNA and its 70S ribosomes."
+  },
+  {
+    "subject": "botany",
+    "topic": "Cell Biology",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about the nuclear envelope is correct?",
+    "options": [
+      "Its outer membrane is continuous with the endoplasmic reticulum",
+      "It is a single membrane without any openings",
+      "Its pores let molecules of every size pass freely",
+      "It remains intact throughout mitosis in higher plants"
+    ],
+    "answer": 0,
+    "explanation": "The nuclear envelope is a double membrane pierced by regulated nuclear pores, and its outer membrane is continuous with the ER. It breaks down at late prophase in higher plants."
+  },
+  {
+    "subject": "botany",
+    "topic": "Cell Biology",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which observation supports the view that mitochondria evolved from bacteria that once lived inside other cells?",
+    "options": [
+      "They are bounded by a single membrane",
+      "They are formed by budding from the Golgi apparatus",
+      "They divide by fission and contain circular DNA and 70S ribosomes",
+      "Their DNA is wound around histones like nuclear DNA"
+    ],
+    "answer": 2,
+    "explanation": "Like bacteria, mitochondria have naked circular DNA, 70S ribosomes and multiply by fission; they have two membranes and arise only from pre-existing mitochondria."
+  },
+  {
+    "subject": "botany",
+    "topic": "Cell Biology",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Spherosomes (oleosomes), small single-membrane bodies in plant cells such as those of oil seeds, are concerned with the storage and synthesis of",
+    "options": [
+      "Proteins",
+      "Fats",
+      "Starch",
+      "Nucleic acids"
+    ],
+    "answer": 1,
+    "explanation": "Spherosomes are lipid-rich bodies bounded by a half-unit membrane; they store fats and contain enzymes for lipid synthesis."
+  },
+  {
+    "subject": "botany",
+    "topic": "Cell Biology",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In an electron micrograph taken at a magnification of ×10,000, a mitochondrion measures 15 mm in length. Its actual length is",
+    "options": [
+      "15 µm",
+      "0.15 µm",
+      "150 µm",
+      "1.5 µm"
+    ],
+    "answer": 3,
+    "explanation": "Actual size = image size / magnification = 15 mm / 10,000 = 0.0015 mm = 1.5 µm."
+  },
+  {
+    "subject": "botany",
+    "topic": "Cell Division",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which sequence gives the sub-stages of prophase I of meiosis in the correct order?",
+    "options": [
+      "Leptotene, zygotene, pachytene, diplotene, diakinesis",
+      "Zygotene, leptotene, pachytene, diakinesis, diplotene",
+      "Leptotene, pachytene, zygotene, diplotene, diakinesis",
+      "Leptotene, zygotene, diplotene, pachytene, diakinesis"
+    ],
+    "answer": 0,
+    "explanation": "Chromosomes condense (leptotene), pair (zygotene), cross over (pachytene), begin to separate at the chiasmata (diplotene) and finally terminalise (diakinesis)."
+  },
+  {
+    "subject": "botany",
+    "topic": "Cell Division",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a squash of an onion root tip, 50 of the 1,000 cells counted are in some stage of mitosis (M phase). If the cell cycle of these cells lasts 20 hours, the M phase lasts about",
+    "options": [
+      "1 hour",
+      "2 hours",
+      "5 hours",
+      "1/2 hour"
+    ],
+    "answer": 0,
+    "explanation": "The fraction of cells in a phase equals the fraction of the cycle spent in it: $(50/1000) \\times 20$ h $= 1$ h."
+  },
+  {
+    "subject": "botany",
+    "topic": "Cell Division",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about mitosis is NOT correct?",
+    "options": [
+      "The daughter cells receive the same chromosome number as the parent cell",
+      "Homologous chromosomes pair with each other during its prophase",
+      "Sister chromatids separate from each other at anaphase",
+      "It keeps the genetic make-up of somatic cells constant"
+    ],
+    "answer": 1,
+    "explanation": "Pairing (synapsis) of homologous chromosomes happens only in prophase I of meiosis. In mitosis each chromosome behaves independently."
+  },
+  {
+    "subject": "botany",
+    "topic": "Cell Division",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A plant has $2n = 20$. At anaphase II of meiosis, before the cell divides, each of the two cells contains",
+    "options": [
+      "10 chromosomes, each made of two chromatids",
+      "10 chromosomes, each made of a single chromatid",
+      "40 chromosomes, each made of a single chromatid",
+      "20 chromosomes, each made of a single chromatid"
+    ],
+    "answer": 3,
+    "explanation": "After meiosis I each cell has 10 chromosomes of two chromatids. At anaphase II the centromeres split, so for a time each cell holds $2 \\times 10 = 20$ single-chromatid chromosomes."
+  },
+  {
+    "subject": "botany",
+    "topic": "Cell Division",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A cell in $\\mathrm{G_1}$ phase is fused with a cell in S phase. Soon afterwards, the nucleus that came from the $\\mathrm{G_1}$ cell",
+    "options": [
+      "leaves the cycle and enters $\\mathrm{G_0}$",
+      "immediately condenses its chromosomes and enters mitosis",
+      "begins to replicate its DNA earlier than it normally would",
+      "stops DNA replication in the nucleus from the S-phase cell"
+    ],
+    "answer": 2,
+    "explanation": "Cell-fusion experiments showed that the S-phase cytoplasm contains factors that trigger DNA synthesis, so a $\\mathrm{G_1}$ nucleus placed in it starts replicating early."
+  },
+  {
+    "subject": "botany",
+    "topic": "Cell Division",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Repeated duplication of the chromosomes inside an intact nucleus, without division of the nucleus, so that the cell becomes polyploid, is called",
+    "options": [
+      "Amitosis",
+      "Endomitosis",
+      "Free-nuclear division",
+      "Cytokinesis"
+    ],
+    "answer": 1,
+    "explanation": "In endomitosis (endoreduplication) the chromosomes replicate but the nuclear envelope stays intact and no spindle forms, giving a polyploid nucleus."
+  },
+  {
+    "subject": "botany",
+    "topic": "Cell Division",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A plant has $2n = 8$. Considering only the random orientation of the bivalents at metaphase I (no crossing over), how many genetically different kinds of gametes can it form?",
+    "options": [
+      "8",
+      "4",
+      "16",
+      "64"
+    ],
+    "answer": 2,
+    "explanation": "With $n = 4$ pairs, each bivalent can face either pole independently, giving $2^4 = 16$ chromosome combinations in the gametes."
+  },
+  {
+    "subject": "botany",
+    "topic": "Cell Division",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which stage of meiosis is correctly matched with the event that takes place in it?",
+    "options": [
+      "Leptotene: exchange of segments between non-sister chromatids",
+      "Metaphase II: bivalents line up on the equatorial plate",
+      "Telophase I: splitting of the centromeres",
+      "Anaphase I: homologous chromosomes move to opposite poles"
+    ],
+    "answer": 3,
+    "explanation": "In anaphase I the homologues of each bivalent separate. Crossing over is in pachytene, bivalents occur at metaphase I, and centromeres split at anaphase II."
+  },
+  {
+    "subject": "botany",
+    "topic": "Biomolecules",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A sugar solution gives no change with Benedict's reagent. After it is boiled with dilute hydrochloric acid and then neutralised, it gives a brick-red precipitate with Benedict's reagent. The sugar is most likely",
+    "options": [
+      "Sucrose",
+      "Glucose",
+      "Maltose",
+      "Fructose"
+    ],
+    "answer": 0,
+    "explanation": "Sucrose is non-reducing because the reducing groups of glucose and fructose are tied up in its glycosidic bond; acid hydrolysis frees them, so the test becomes positive."
+  },
+  {
+    "subject": "botany",
+    "topic": "Biomolecules",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Starch gives a blue-black colour with iodine mainly because of its component",
+    "options": [
+      "Amylose, whose unbranched chains coil into helices that hold iodine",
+      "Amylopectin, whose many branches trap iodine",
+      "Cellulose, whose straight chains bind iodine",
+      "Glycogen, which forms long unbranched helices"
+    ],
+    "answer": 0,
+    "explanation": "Iodine fits inside the helical coils of the unbranched amylose chain, giving the blue-black complex; branched amylopectin and glycogen give only reddish-brown colours."
+  },
+  {
+    "subject": "botany",
+    "topic": "Biomolecules",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A straight-chain polysaccharide is formed from 300 glucose molecules ($\\mathrm{C_6H_{12}O_6}$) joined by glycosidic bonds. Its molecular formula is",
+    "options": [
+      "$\\mathrm{C_{1800}H_{3600}O_{1800}}$",
+      "$\\mathrm{C_{1800}H_{3002}O_{1501}}$",
+      "$\\mathrm{C_{1800}H_{3000}O_{1500}}$",
+      "$\\mathrm{C_{1800}H_{3300}O_{1500}}$"
+    ],
+    "answer": 1,
+    "explanation": "Joining 300 glucose units forms 299 glycosidic bonds and releases 299 molecules of water. So H = 3600 - 598 = 3002 and O = 1800 - 299 = 1501."
+  },
+  {
+    "subject": "botany",
+    "topic": "Biomolecules",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which coenzyme or prosthetic group is correctly matched with its source or role?",
+    "options": [
+      "FAD: a coenzyme made from vitamin C",
+      "Coenzyme A: a coenzyme made from vitamin K",
+      "NAD: a coenzyme made from the vitamin niacin",
+      "Haem: the prosthetic group of amylase"
+    ],
+    "answer": 2,
+    "explanation": "NAD is derived from niacin (nicotinic acid), FAD from riboflavin and coenzyme A from pantothenic acid; haem is the prosthetic group of cytochromes, catalase and haemoglobin, not amylase."
+  },
+  {
+    "subject": "botany",
+    "topic": "Biomolecules",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "An enzyme is working with a substrate concentration far above its $K_m$, so the enzyme is saturated. Which change will roughly double the rate of the reaction?",
+    "options": [
+      "Doubling the concentration of the substrate",
+      "Adding a small amount of a competitive inhibitor",
+      "Doubling the concentration of the enzyme",
+      "Lowering the temperature by 10 °C"
+    ],
+    "answer": 2,
+    "explanation": "At saturation every active site is busy, so more substrate has almost no effect, while doubling the enzyme doubles $V_{max}$ and hence the rate."
+  },
+  {
+    "subject": "botany",
+    "topic": "Biomolecules",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about lipids is NOT correct?",
+    "options": [
+      "Fats are polymers built of many repeating glycerol units",
+      "Waxes are esters of long-chain fatty acids with long-chain alcohols",
+      "A phospholipid has a hydrophilic phosphate head and hydrophobic tails",
+      "Steroids such as cholesterol have four fused carbon rings"
+    ],
+    "answer": 0,
+    "explanation": "A fat (triglyceride) is a single glycerol esterified with three fatty acids; it is not a polymer of repeating units."
+  },
+  {
+    "subject": "botany",
+    "topic": "Biomolecules",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The only covalent bond that commonly helps to hold the tertiary structure of a protein in shape is the",
+    "options": [
+      "Hydrogen bond between two peptide groups",
+      "Disulphide bond between two cysteine residues",
+      "Ionic bond between charged side chains",
+      "Hydrophobic interaction between non-polar side chains"
+    ],
+    "answer": 1,
+    "explanation": "Disulphide (-S-S-) bridges are covalent links formed by oxidation of the -SH groups of two cysteines; the other interactions are weak, non-covalent forces."
+  },
+  {
+    "subject": "botany",
+    "topic": "Biomolecules",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Enzymes that join two molecules together using energy from the breakdown of ATP, such as DNA ligase, belong to the class",
+    "options": [
+      "Ligases",
+      "Lyases",
+      "Hydrolases",
+      "Transferases"
+    ],
+    "answer": 0,
+    "explanation": "Ligases (synthetases) catalyse the joining of two molecules coupled with ATP hydrolysis. Lyases remove groups without hydrolysis, forming double bonds."
+  },
+  {
+    "subject": "botany",
+    "topic": "Molecular Biology",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Avery, MacLeod and McCarty treated an extract of heat-killed S-type pneumococci with different enzymes before mixing it with live R-type cells. Transformation of R cells into S cells failed only when the extract had been treated with",
+    "options": [
+      "Protease",
+      "Deoxyribonuclease (DNase)",
+      "Ribonuclease (RNase)",
+      "Lipase"
+    ],
+    "answer": 1,
+    "explanation": "Destroying the DNA abolished transformation, while removing protein or RNA did not, showing that DNA is the transforming principle."
+  },
+  {
+    "subject": "botany",
+    "topic": "Molecular Biology",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "E. coli with fully heavy (${}^{15}\\mathrm{N}$) DNA is grown for one generation in a medium with only ${}^{14}\\mathrm{N}$, and its DNA is spun in a caesium chloride gradient. If DNA replication were conservative rather than semiconservative, the result would be",
+    "options": [
+      "A single band of intermediate density",
+      "One heavy band and one light band, with no band of intermediate density",
+      "One intermediate band and one light band",
+      "A single light band"
+    ],
+    "answer": 1,
+    "explanation": "Conservative copying would keep the parent double helix (heavy) intact and make an entirely new light one. Meselson and Stahl instead found one intermediate band, ruling this model out."
+  },
+  {
+    "subject": "botany",
+    "topic": "Molecular Biology",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A circular bacterial chromosome of $4.8 \\times 10^6$ base pairs is replicated in both directions from a single origin, and each replication fork moves at 1,000 base pairs per second. The time needed to copy the whole chromosome is",
+    "options": [
+      "40 minutes",
+      "80 minutes",
+      "20 minutes",
+      "4 minutes"
+    ],
+    "answer": 0,
+    "explanation": "Two forks share the work: $4.8 \\times 10^6 / (2 \\times 1000)$ = 2400 s = 40 minutes."
+  },
+  {
+    "subject": "botany",
+    "topic": "Molecular Biology",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which sequence correctly orders the events in the expression of a protein-coding gene in a eukaryotic cell?",
+    "options": [
+      "Splicing, transcription, translation, export of mRNA to the cytoplasm",
+      "Transcription, capping, tailing and splicing, export of mRNA to the cytoplasm, translation",
+      "Transcription, export of mRNA to the cytoplasm, splicing, translation",
+      "Transcription, translation, splicing, export of protein to the cytoplasm"
+    ],
+    "answer": 1,
+    "explanation": "The primary transcript is processed (5' cap, poly-A tail, removal of introns) inside the nucleus before the mature mRNA leaves through the nuclear pores to be translated."
+  },
+  {
+    "subject": "botany",
+    "topic": "Molecular Biology",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about gene expression is NOT correct?",
+    "options": [
+      "In bacteria, translation may begin before transcription of the mRNA is finished",
+      "The nucleus of a eukaryotic cell has three different RNA polymerases",
+      "The sigma factor helps bacterial RNA polymerase to recognise the promoter",
+      "In bacteria, mRNA is usually monocistronic and must be spliced before translation"
+    ],
+    "answer": 3,
+    "explanation": "Bacterial mRNAs are often polycistronic and have no introns to splice; transcription and translation are coupled in the cytoplasm."
+  },
+  {
+    "subject": "botany",
+    "topic": "Molecular Biology",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In the lac operon of E. coli, the molecule that actually binds to the repressor and makes it release the operator is",
+    "options": [
+      "Allolactose",
+      "Glucose",
+      "Galactose",
+      "cyclic AMP"
+    ],
+    "answer": 0,
+    "explanation": "Lactose entering the cell is partly converted to allolactose, the natural inducer, which changes the shape of the repressor so that it leaves the operator."
+  },
+  {
+    "subject": "botany",
+    "topic": "Molecular Biology",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A eukaryotic gene has three exons of 300, 450 and 150 nucleotides and two introns of 500 and 400 nucleotides. The exon sequence, from the start codon to the stop codon inclusive, codes for the protein. How many amino acids does the polypeptide contain?",
+    "options": [
+      "300",
+      "599",
+      "299",
+      "600"
+    ],
+    "answer": 2,
+    "explanation": "Introns are spliced out, leaving 300 + 450 + 150 = 900 nucleotides = 300 codons. One of them is the stop codon, so 299 amino acids are joined."
+  },
+  {
+    "subject": "botany",
+    "topic": "Molecular Biology",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In eukaryotes, the precursors of messenger RNA (hnRNA) are transcribed by",
+    "options": [
+      "RNA polymerase II",
+      "RNA polymerase I",
+      "RNA polymerase III",
+      "Primase"
+    ],
+    "answer": 0,
+    "explanation": "RNA polymerase I makes most rRNA, polymerase II makes hnRNA (pre-mRNA) and polymerase III makes tRNA and 5S rRNA."
+  },
+  {
+    "subject": "botany",
+    "topic": "Molecular Biology",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The coding (non-template) strand of a short stretch of a gene reads 5'-ATGCGT-3'. The mRNA transcribed from this stretch reads",
+    "options": [
+      "5'-UACGCA-3'",
+      "3'-UACGCA-5'",
+      "5'-ACGCAU-3'",
+      "5'-AUGCGU-3'"
+    ],
+    "answer": 3,
+    "explanation": "The mRNA has the same sequence and direction as the coding strand, with U in place of T, because it is copied from the complementary template strand."
+  },
+  {
+    "subject": "botany",
+    "topic": "Molecular Biology",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The codons of an mRNA are read one after another without any gap or punctuation between them. This property of the genetic code is described as",
+    "options": [
+      "Commaless",
+      "Degenerate",
+      "Universal",
+      "Ambiguous"
+    ],
+    "answer": 0,
+    "explanation": "A commaless code has no spacer bases between codons; reading proceeds continuously from the start codon in a fixed frame."
+  },
+  {
+    "subject": "botany",
+    "topic": "Genetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In pea, round seed ($R$) is dominant over wrinkled ($r$) and yellow ($Y$) over green ($y$). A plant $RrYy$ is crossed with a plant $Rryy$. What fraction of the offspring is expected to have round, green seeds?",
+    "options": [
+      "3/16",
+      "1/8",
+      "3/8",
+      "9/16"
+    ],
+    "answer": 2,
+    "explanation": "Round: $Rr \\times Rr$ gives 3/4; green: $Yy \\times yy$ gives 1/2. So round green = $3/4 \\times 1/2 = 3/8$."
+  },
+  {
+    "subject": "botany",
+    "topic": "Genetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A plant heterozygous for three independently assorting genes ($AaBbCc$), each with complete dominance, is self-pollinated. What fraction of the offspring shows the dominant form of exactly two of the three characters?",
+    "options": [
+      "9/64",
+      "1/4",
+      "27/64",
+      "37/64"
+    ],
+    "answer": 2,
+    "explanation": "For any two chosen genes dominant and the third recessive: $(3/4)^2 \\times 1/4 = 9/64$. There are 3 ways to choose the recessive gene, so $3 \\times 9/64 = 27/64$."
+  },
+  {
+    "subject": "botany",
+    "topic": "Genetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In summer squash, the dominant allele $W$ gives white fruit whatever the second gene is. In $ww$ plants, the allele $Y$ gives yellow fruit and $yy$ gives green fruit. A $WwYy$ plant is self-pollinated. What fraction of the offspring bears yellow fruit?",
+    "options": [
+      "1/16",
+      "3/16",
+      "3/4",
+      "9/16"
+    ],
+    "answer": 1,
+    "explanation": "White = all plants with $W$ = 12/16. Of the $ww$ quarter, 3/4 have $Y$: $1/4 \\times 3/4 = 3/16$ yellow, leaving 1/16 green (ratio 12 : 3 : 1)."
+  },
+  {
+    "subject": "botany",
+    "topic": "Genetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a plant, gene C is needed for any pigment to form ($cc$ plants are white). In plants with C, the allele $P$ gives purple flowers and $pp$ gives red flowers. The F1 $CcPp$ is self-pollinated. The F2 ratio of purple : red : white is",
+    "options": [
+      "9 : 3 : 3 : 1",
+      "9 : 7",
+      "9 : 3 : 4",
+      "12 : 3 : 1"
+    ],
+    "answer": 2,
+    "explanation": "$C\\_P\\_$ = 9/16 purple, $C\\_pp$ = 3/16 red, and every $cc$ plant (3/16 + 1/16 = 4/16) is white: a case of recessive epistasis."
+  },
+  {
+    "subject": "botany",
+    "topic": "Genetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In shepherd's purse (Capsella), the fruit is triangular if at least one dominant allele of either of two genes, A or B, is present, and ovoid only in $aabb$ plants. When an $AaBb$ plant is self-pollinated, the ratio of triangular to ovoid fruits in the offspring is",
+    "options": [
+      "9 : 7",
+      "15 : 1",
+      "3 : 1",
+      "13 : 3"
+    ],
+    "answer": 1,
+    "explanation": "Only $aabb$ (1/16) is ovoid; all other 15/16 carry at least one dominant allele. This 15 : 1 ratio is typical of duplicate genes."
+  },
+  {
+    "subject": "botany",
+    "topic": "Genetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In pea, tall ($T$) is dominant over dwarf ($t$). Four seeds taken at random from a self-pollinated $Tt$ plant are sown. What is the probability that exactly two of them grow into dwarf plants?",
+    "options": [
+      "9/256",
+      "3/8",
+      "27/128",
+      "1/16"
+    ],
+    "answer": 2,
+    "explanation": "Each seed is dwarf with probability 1/4. $P = \\binom{4}{2} (1/4)^2 (3/4)^2 = 6 \\times 9/256 = 27/128$."
+  },
+  {
+    "subject": "botany",
+    "topic": "Genetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Genes A and B lie 20 map units apart on the same chromosome. A plant that received $Ab$ from one parent and $aB$ from the other is test-crossed with $aabb$. What percentage of the offspring is expected to be $AaBb$?",
+    "options": [
+      "40%",
+      "20%",
+      "10%",
+      "5%"
+    ],
+    "answer": 2,
+    "explanation": "In this repulsion phase $AB$ is a recombinant gamete. 20% of gametes are recombinant, shared equally between $AB$ and $ab$, so 10% of offspring are $AaBb$."
+  },
+  {
+    "subject": "botany",
+    "topic": "Genetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Gene B lies between genes A and C. A and B are 10 map units apart and B and C are 20 map units apart. In a three-point test cross, 1% of the offspring are double crossovers. The coefficient of coincidence is",
+    "options": [
+      "0.5",
+      "2",
+      "0.01",
+      "0.02"
+    ],
+    "answer": 0,
+    "explanation": "Expected double crossovers = $0.10 \\times 0.20 = 0.02$. Coefficient of coincidence = observed/expected = 0.01/0.02 = 0.5."
+  },
+  {
+    "subject": "botany",
+    "topic": "Genetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A man of blood group A with genotype $I^Ai$ marries a woman of blood group B with genotype $I^Bi$. How many different ABO blood groups are possible among their children?",
+    "options": [
+      "4",
+      "2",
+      "3",
+      "1"
+    ],
+    "answer": 0,
+    "explanation": "The children can be $I^AI^B$ (AB), $I^Ai$ (A), $I^Bi$ (B) or $ii$ (O), each with probability 1/4, so all four groups are possible."
+  },
+  {
+    "subject": "botany",
+    "topic": "Genetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A woman with normal vision whose father was colour-blind marries a man with normal vision. What is the probability that their next child will be a colour-blind son?",
+    "options": [
+      "1/2",
+      "1/4",
+      "1/8",
+      "0"
+    ],
+    "answer": 1,
+    "explanation": "She must be a carrier ($X^CX^c$). Half of her children get $X^c$ and half of the children are sons, so P(colour-blind son) = $1/2 \\times 1/2 = 1/4$."
+  },
+  {
+    "subject": "botany",
+    "topic": "Genetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In snapdragon, flower colour shows incomplete dominance ($RR$ red, $Rr$ pink, $rr$ white), while tall ($T$) is completely dominant over dwarf ($t$). How many different phenotypes are expected among the offspring of $RrTt \\times RrTt$?",
+    "options": [
+      "4",
+      "6",
+      "9",
+      "8"
+    ],
+    "answer": 1,
+    "explanation": "Colour gives 3 phenotypes (red, pink, white) and height gives 2 (tall, dwarf), so $3 \\times 2 = 6$ phenotypes, though there are 9 genotypes."
+  },
+  {
+    "subject": "botany",
+    "topic": "Genetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Correns crossed flowers borne on green, white and variegated branches of the four o'clock plant. The leaf colour of the offspring always followed that of the branch that bore the female flower, whatever the pollen used. This shows that the character is",
+    "options": [
+      "Controlled by a dominant gene on the X chromosome",
+      "Controlled by two genes showing incomplete dominance",
+      "Determined by the environment, not by heredity",
+      "Inherited through the plastids in the cytoplasm of the egg"
+    ],
+    "answer": 3,
+    "explanation": "Plastids pass to the zygote almost only through the egg cytoplasm, so reciprocal crosses differ and the offspring resemble the mother: maternal (extranuclear) inheritance."
+  },
+  {
+    "subject": "botany",
+    "topic": "Genetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "When a single gene affects two or more apparently unrelated characters of an organism, the phenomenon is called",
+    "options": [
+      "Polygenic inheritance",
+      "Epistasis",
+      "Pleiotropy",
+      "Multiple allelism"
+    ],
+    "answer": 2,
+    "explanation": "A pleiotropic gene has several phenotypic effects; polygenic inheritance is the reverse, one character controlled by many genes."
+  },
+  {
+    "subject": "botany",
+    "topic": "Genetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about dominant and recessive alleles is NOT correct?",
+    "options": [
+      "A dominant allele is always more common in a population than its recessive allele",
+      "A recessive character shows itself only in the homozygous condition",
+      "Under complete dominance the heterozygote looks like the dominant homozygote",
+      "Under incomplete dominance the heterozygote is intermediate between the two homozygotes"
+    ],
+    "answer": 0,
+    "explanation": "Dominance describes how alleles act in a heterozygote; it says nothing about how frequent an allele is. Many dominant alleles are rare."
+  },
+  {
+    "subject": "botany",
+    "topic": "Plant Anatomy",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which plant cell or tissue is correctly matched with its function?",
+    "options": [
+      "Collenchyma: conduction of water",
+      "Companion cell: controls the sieve tube element and helps load sugars into it",
+      "Tracheid: transport of food",
+      "Phellogen: formation of the epidermis"
+    ],
+    "answer": 1,
+    "explanation": "Companion cells, linked to sieve tube elements by many plasmodesmata, supply them and load sugars. Collenchyma gives support, tracheids carry water and phellogen forms cork."
+  },
+  {
+    "subject": "botany",
+    "topic": "Plant Anatomy",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A leafy shoot is cut under water and kept for some hours with its cut end in a red dye solution. When a transverse section of its stem is examined, the red colour is seen mainly in the",
+    "options": [
+      "Phloem",
+      "Cortex",
+      "Pith",
+      "Xylem"
+    ],
+    "answer": 3,
+    "explanation": "The dye is carried upward with the transpiration stream, which flows through the vessels and tracheids of the xylem."
+  },
+  {
+    "subject": "botany",
+    "topic": "Plant Anatomy",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The root of a bean plant is tetrarch. How many separate patches of primary phloem are present in its transverse section?",
+    "options": [
+      "2",
+      "8",
+      "1",
+      "4"
+    ],
+    "answer": 3,
+    "explanation": "In a root the xylem and phloem strands are radial and alternate one by one, so a tetrarch root (4 xylem strands) has 4 phloem patches."
+  },
+  {
+    "subject": "botany",
+    "topic": "Plant Anatomy",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which sequence gives the tissues of a young dicot root in the correct order, from the outside towards the centre?",
+    "options": [
+      "Epiblema, endodermis, cortex, pericycle, vascular strands",
+      "Epiblema, cortex, pericycle, endodermis, vascular strands",
+      "Epiblema, cortex, endodermis, pericycle, vascular strands",
+      "Cortex, epiblema, endodermis, pericycle, vascular strands"
+    ],
+    "answer": 2,
+    "explanation": "The piliferous epiblema surrounds a parenchymatous cortex; its innermost layer is the endodermis, inside which lies the pericycle and then the radial xylem and phloem."
+  },
+  {
+    "subject": "botany",
+    "topic": "Plant Anatomy",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the stem of a monocot such as maize is NOT correct?",
+    "options": [
+      "Its ground tissue is not divided into cortex, endodermis, pericycle and pith",
+      "A strip of cambium lies between the xylem and the phloem of each bundle, making it open",
+      "Each vascular bundle is surrounded by a sheath of sclerenchyma",
+      "Phloem parenchyma is absent from its vascular bundles"
+    ],
+    "answer": 1,
+    "explanation": "Monocot stem bundles are closed: they lack cambium, which is why such stems normally show no secondary growth."
+  },
+  {
+    "subject": "botany",
+    "topic": "Plant Anatomy",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In the leaf of Ficus, some large cells of the multiple epidermis contain grape-like masses called cystoliths. These masses are made of",
+    "options": [
+      "Calcium carbonate",
+      "Calcium oxalate",
+      "Silica",
+      "Starch"
+    ],
+    "answer": 0,
+    "explanation": "Cystoliths are deposits of calcium carbonate on a cellulose stalk inside enlarged epidermal cells (lithocysts); calcium oxalate forms raphides and druses instead."
+  },
+  {
+    "subject": "botany",
+    "topic": "Plant Anatomy",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Compared with autumn (late) wood, the spring (early) wood formed by the vascular cambium has",
+    "options": [
+      "Narrower vessels with thicker walls, so it is darker and denser",
+      "Wider vessels with thinner walls, so it is lighter in colour and less dense",
+      "No vessels at all, only fibres",
+      "Vessels blocked by tyloses, so it no longer conducts water"
+    ],
+    "answer": 1,
+    "explanation": "In spring the cambium is very active and many wide, thin-walled vessels are formed to carry water; in autumn fewer, narrow, thick-walled elements make darker, denser wood."
+  },
+  {
+    "subject": "botany",
+    "topic": "Plant Anatomy",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Mature cork cells, formed by the cork cambium, are",
+    "options": [
+      "Living, with thin cellulose walls that allow gas exchange",
+      "Dead, with walls thickened only at the corners with pectin",
+      "Living, with lignified walls that conduct water",
+      "Dead, with suberised walls that are almost impermeable to water and gases"
+    ],
+    "answer": 3,
+    "explanation": "Cork (phellem) cells lose their protoplasts at maturity; the suberin in their walls makes cork waterproof and protective."
+  },
+  {
+    "subject": "botany",
+    "topic": "Water Relations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Equal strips of potato are weighed, kept in sucrose solutions of different molarity for some hours and weighed again. They gain mass in 0.2 M, show no change in 0.3 M and lose mass in 0.4 M sucrose. This result shows that",
+    "options": [
+      "The solute potential of the cells is equal to that of 0.2 M sucrose",
+      "The potato cells are fully turgid in 0.4 M sucrose",
+      "Sucrose enters the potato cells in 0.2 M solution",
+      "The water potential of the potato cells is equal to that of 0.3 M sucrose"
+    ],
+    "answer": 3,
+    "explanation": "No net gain or loss of water means no water potential gradient, so the tissue's water potential equals that of the 0.3 M solution."
+  },
+  {
+    "subject": "botany",
+    "topic": "Water Relations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Using $\\psi_s = -iCRT$, the solute potential of a 0.2 M sodium chloride solution at 27 °C, taking NaCl as fully dissociated and $R = 0.0831$ L bar mol$^{-1}$ K$^{-1}$, is about",
+    "options": [
+      "$-0.5$ MPa",
+      "$-0.09$ MPa",
+      "$+1.0$ MPa",
+      "$-1.0$ MPa"
+    ],
+    "answer": 3,
+    "explanation": "$\\psi_s = -2 \\times 0.2 \\times 0.0831 \\times 300 = -9.97$ bar, which is about $-1.0$ MPa (10 bar = 1 MPa). NaCl gives two ions, so $i = 2$."
+  },
+  {
+    "subject": "botany",
+    "topic": "Water Relations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A turgid plant cell is placed in a strong salt solution. Which sequence of changes follows?",
+    "options": [
+      "Incipient plasmolysis, loss of turgor, evident plasmolysis",
+      "Evident plasmolysis, incipient plasmolysis, loss of turgor",
+      "Loss of turgor, evident plasmolysis, incipient plasmolysis",
+      "Loss of turgor, incipient plasmolysis, evident (full) plasmolysis"
+    ],
+    "answer": 3,
+    "explanation": "Water leaves by exosmosis, so turgor falls first; when turgor reaches zero the protoplast just begins to leave the wall (incipient plasmolysis) and then shrinks away fully."
+  },
+  {
+    "subject": "botany",
+    "topic": "Water Relations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Water moves from the soil through a plant into the air. Which set of water potentials (in MPa) allows this flow?",
+    "options": [
+      "Soil $-1.5$, root xylem $-0.6$, leaf $-0.3$, air $-95$",
+      "Soil $-0.3$, root xylem $-0.6$, leaf $-1.5$, air $-95$",
+      "Soil $-0.3$, root xylem $-1.5$, leaf $-0.6$, air $0$",
+      "Soil $-95$, root xylem $-1.5$, leaf $-0.6$, air $-0.3$"
+    ],
+    "answer": 1,
+    "explanation": "Water always moves towards a lower (more negative) water potential, so the values must fall steadily from soil to root to leaf to air."
+  },
+  {
+    "subject": "botany",
+    "topic": "Water Relations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "When the stem of a well-watered potted plant is cut a little above the soil, sap continues to ooze from the cut stump for some time. This shows",
+    "options": [
+      "Transpiration pull",
+      "Guttation from hydathodes",
+      "Root pressure",
+      "Imbibition by the stem"
+    ],
+    "answer": 2,
+    "explanation": "With the shoot removed there is no transpiration pull; the exudation is driven by root pressure built up by active uptake of ions into the root xylem."
+  },
+  {
+    "subject": "botany",
+    "topic": "Water Relations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The column of water in the xylem of a tall tree does not break while it is pulled upward, mainly because of",
+    "options": [
+      "The high osmotic pressure of the xylem sap",
+      "Cohesion between water molecules and their adhesion to the xylem walls",
+      "Imbibition of water by the cellulose of the phloem",
+      "The pumping action of living xylem vessels"
+    ],
+    "answer": 1,
+    "explanation": "Hydrogen bonding gives water great cohesive (tensile) strength, and adhesion to the lignified walls holds the thin columns in place under tension."
+  },
+  {
+    "subject": "botany",
+    "topic": "Water Relations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Water moving across a root through the cell walls (apoplast) has to enter the cytoplasm (symplast) at the endodermis because",
+    "options": [
+      "The endodermal cells are dead and have no cell walls",
+      "The pericycle pumps water out of the endodermis",
+      "The cortical cells have no intercellular spaces",
+      "The Casparian strips in the radial and transverse walls of the endodermis block the apoplast"
+    ],
+    "answer": 3,
+    "explanation": "Bands of suberin (Casparian strips) seal the walls of endodermal cells, so water and dissolved ions must pass through their plasma membranes, which control what enters the xylem."
+  },
+  {
+    "subject": "botany",
+    "topic": "Water Relations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about imbibition is NOT correct?",
+    "options": [
+      "Heat is released when a dry imbibant takes up water",
+      "Like osmosis, it needs a semipermeable membrane",
+      "Swelling seeds can produce a pressure large enough to crack rocks",
+      "The imbibant must have an affinity for the liquid absorbed"
+    ],
+    "answer": 1,
+    "explanation": "Imbibition is the uptake of water by hydrophilic colloids such as cellulose, pectin and proteins; no membrane is involved, unlike osmosis."
+  },
+  {
+    "subject": "botany",
+    "topic": "Photosynthesis",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In the non-cyclic flow of electrons in the light reaction, which sequence is correct?",
+    "options": [
+      "Water, photosystem I, ferredoxin, cytochrome $b_6f$, plastocyanin, photosystem II, $\\mathrm{NADP^+}$",
+      "Water, photosystem II, plastoquinone, cytochrome $b_6f$, plastocyanin, photosystem I, ferredoxin, $\\mathrm{NADP^+}$",
+      "Water, photosystem II, plastocyanin, cytochrome $b_6f$, plastoquinone, photosystem I, ferredoxin, $\\mathrm{NADP^+}$",
+      "$\\mathrm{NADP^+}$, ferredoxin, photosystem I, plastocyanin, cytochrome $b_6f$, plastoquinone, photosystem II, water"
+    ],
+    "answer": 1,
+    "explanation": "Electrons from water pass through PS II, the plastoquinone pool, the cytochrome $b_6f$ complex and plastocyanin to PS I, which re-energises them to reduce ferredoxin and then $\\mathrm{NADP^+}$."
+  },
+  {
+    "subject": "botany",
+    "topic": "Photosynthesis",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Van Niel studied purple and green sulphur bacteria, which photosynthesise using hydrogen sulphide instead of water and release sulphur instead of oxygen. From this he concluded that in green plants",
+    "options": [
+      "The oxygen released comes from carbon dioxide",
+      "The oxygen released comes from water, not from carbon dioxide",
+      "Sulphur is an essential part of chlorophyll",
+      "Carbon dioxide is reduced without any hydrogen donor"
+    ],
+    "answer": 1,
+    "explanation": "By analogy ($\\mathrm{H_2S}$ gives S, so $\\mathrm{H_2O}$ gives $\\mathrm{O_2}$), van Niel proposed that water is split to supply hydrogen; isotope studies with ${}^{18}\\mathrm{O}$ later confirmed it."
+  },
+  {
+    "subject": "botany",
+    "topic": "Photosynthesis",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A shoot of Hydrilla is lit by a small lamp placed 10 cm away and the oxygen bubbles are counted. The lamp is then moved to 20 cm. Treating the lamp as a point source, the light intensity reaching the shoot becomes",
+    "options": [
+      "1/4 of the first value",
+      "1/2 of the first value",
+      "2 times the first value",
+      "1/8 of the first value"
+    ],
+    "answer": 0,
+    "explanation": "Intensity varies as $1/d^2$: $(10/20)^2 = 1/4$, so doubling the distance gives one quarter of the light."
+  },
+  {
+    "subject": "botany",
+    "topic": "Photosynthesis",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A potted plant takes in 40 mg of carbon dioxide per hour in bright light and gives out 10 mg of carbon dioxide per hour in darkness at the same temperature. Its rate of gross (true) photosynthesis, in mg $\\mathrm{CO_2}$ per hour, is",
+    "options": [
+      "30",
+      "40",
+      "4",
+      "50"
+    ],
+    "answer": 3,
+    "explanation": "The uptake in light is net photosynthesis, after respiration has used part of the fixed $\\mathrm{CO_2}$. Gross = net + respiration = 40 + 10 = 50 mg per hour."
+  },
+  {
+    "subject": "botany",
+    "topic": "Photosynthesis",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about $\\mathrm{C_4}$ plants such as maize is NOT correct?",
+    "options": [
+      "Their leaves show Kranz anatomy",
+      "Their bundle sheath cells have a very high rate of photorespiration",
+      "PEP carboxylase fixes carbon dioxide in their mesophyll cells",
+      "They usually have a higher optimum temperature for photosynthesis than $\\mathrm{C_3}$ plants"
+    ],
+    "answer": 1,
+    "explanation": "Malate releases $\\mathrm{CO_2}$ inside the bundle sheath, keeping its concentration high around RuBisCO, so photorespiration is almost suppressed."
+  },
+  {
+    "subject": "botany",
+    "topic": "Photosynthesis",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which pigments act as accessory pigments and also protect chlorophyll from damage by strong light (photo-oxidation)?",
+    "options": [
+      "Carotenoids",
+      "Phycobilins",
+      "Anthocyanins",
+      "Cytochromes"
+    ],
+    "answer": 0,
+    "explanation": "Carotenes and xanthophylls pass absorbed energy to chlorophyll and quench excess energy, protecting it from photo-oxidation."
+  },
+  {
+    "subject": "botany",
+    "topic": "Photosynthesis",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In photorespiration, the two-carbon compound formed in the chloroplast that then passes into the peroxisome is",
+    "options": [
+      "Glycine",
+      "Serine",
+      "Glycolate",
+      "3-phosphoglycerate"
+    ],
+    "answer": 2,
+    "explanation": "Oxygenation of RuBP gives 2-phosphoglycolate, which is converted to glycolate and sent to the peroxisome; there it becomes glycine, which moves to the mitochondrion."
+  },
+  {
+    "subject": "botany",
+    "topic": "Photosynthesis",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Both $\\mathrm{C_4}$ and CAM plants fix carbon dioxide twice, first by PEP carboxylase and then by RuBisCO. $\\mathrm{C_4}$ plants separate these two steps in different cells, while CAM plants separate them",
+    "options": [
+      "In different organelles of the guard cells",
+      "Between roots and leaves",
+      "Between upper and lower epidermis",
+      "In time, between night and day"
+    ],
+    "answer": 3,
+    "explanation": "In CAM plants both fixations happen in the same mesophyll cell: $\\mathrm{CO_2}$ is stored as malic acid at night and released for the Calvin cycle during the day."
+  },
+  {
+    "subject": "botany",
+    "topic": "Photosynthesis",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Leaves look green because chlorophyll",
+    "options": [
+      "Absorbs mainly green light",
+      "Emits green light when it absorbs blue light",
+      "Absorbs mainly blue and red light and reflects or transmits green light",
+      "Absorbs all wavelengths equally"
+    ],
+    "answer": 2,
+    "explanation": "The absorption spectrum of chlorophyll has peaks in the blue and red regions and a trough in the green, so green light reaches our eyes."
+  },
+  {
+    "subject": "botany",
+    "topic": "Respiration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which sequence gives the intermediates of the Krebs cycle in the correct order?",
+    "options": [
+      "Citric acid, isocitric acid, $\\alpha$-ketoglutaric acid, succinyl CoA, succinic acid, fumaric acid, malic acid",
+      "Citric acid, $\\alpha$-ketoglutaric acid, isocitric acid, succinyl CoA, succinic acid, malic acid, fumaric acid",
+      "Citric acid, isocitric acid, succinyl CoA, $\\alpha$-ketoglutaric acid, fumaric acid, succinic acid, malic acid",
+      "Oxaloacetic acid, malic acid, fumaric acid, succinic acid, succinyl CoA, $\\alpha$-ketoglutaric acid, citric acid"
+    ],
+    "answer": 0,
+    "explanation": "Citrate isomerises to isocitrate, which is decarboxylated to $\\alpha$-ketoglutarate and then to succinyl CoA; succinate, fumarate and malate follow, and malate regenerates oxaloacetate."
+  },
+  {
+    "subject": "botany",
+    "topic": "Respiration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Palmitic acid ($\\mathrm{C_{16}H_{32}O_2}$) is completely oxidised to carbon dioxide and water. Its respiratory quotient is about",
+    "options": [
+      "1.00",
+      "0.80",
+      "1.33",
+      "0.70"
+    ],
+    "answer": 3,
+    "explanation": "$\\mathrm{C_{16}H_{32}O_2 + 23O_2 \\rightarrow 16CO_2 + 16H_2O}$, so RQ = 16/23 = 0.70. Fats are poor in oxygen and need much $\\mathrm{O_2}$."
+  },
+  {
+    "subject": "botany",
+    "topic": "Respiration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Taking the net yield of one glucose molecule as 38 ATP in aerobic respiration and 2 ATP in fermentation, aerobic respiration gives how many times as much ATP?",
+    "options": [
+      "36",
+      "18",
+      "76",
+      "19"
+    ],
+    "answer": 3,
+    "explanation": "38 / 2 = 19. Fermentation stops at glycolysis, leaving most of the energy in ethanol or lactic acid."
+  },
+  {
+    "subject": "botany",
+    "topic": "Respiration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Germinating seeds are kept in a closed flask that also holds a small tube of potassium hydroxide, and the flask is joined to a bent glass tube with a coloured drop of water. As the seeds respire aerobically, the drop",
+    "options": [
+      "Moves away from the flask, because carbon dioxide is given out",
+      "Stays still, because equal volumes of oxygen and carbon dioxide are exchanged",
+      "Moves towards the flask, because the KOH gives out oxygen",
+      "Moves towards the flask, because oxygen is used up and the carbon dioxide given out is absorbed"
+    ],
+    "answer": 3,
+    "explanation": "KOH absorbs the $\\mathrm{CO_2}$ released, so the only volume change is the uptake of $\\mathrm{O_2}$; the gas in the flask shrinks and pulls the drop inward."
+  },
+  {
+    "subject": "botany",
+    "topic": "Respiration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about glycolysis is NOT correct?",
+    "options": [
+      "It takes place in the cytoplasm and does not need oxygen",
+      "It gives a net gain of 2 ATP per glucose",
+      "Pyruvic acid is fully oxidised to carbon dioxide within glycolysis itself",
+      "It forms 2 NADH per glucose"
+    ],
+    "answer": 2,
+    "explanation": "Glycolysis ends with two pyruvic acid molecules and releases no $\\mathrm{CO_2}$; pyruvate is oxidised later, in the link reaction and the Krebs cycle."
+  },
+  {
+    "subject": "botany",
+    "topic": "Respiration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The uncoupler 2,4-dinitrophenol makes the inner mitochondrial membrane leaky to protons. In mitochondria treated with it,",
+    "options": [
+      "Electron transport and oxygen use continue, but little ATP is made",
+      "Electron transport stops, so oxygen is no longer used",
+      "ATP synthesis continues normally but oxygen use stops",
+      "Glycolysis stops at once in the cytoplasm"
+    ],
+    "answer": 0,
+    "explanation": "Protons leak back without passing through ATP synthase, so the proton gradient is lost; the energy of electron transport is given off as heat instead of being stored in ATP."
+  },
+  {
+    "subject": "botany",
+    "topic": "Respiration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For each molecule of glucose respired, the link reaction (oxidative decarboxylation of pyruvic acid) gives",
+    "options": [
+      "1 acetyl CoA, 1 $\\mathrm{CO_2}$ and 1 NADH",
+      "2 acetyl CoA, 4 $\\mathrm{CO_2}$ and 2 $\\mathrm{FADH_2}$",
+      "2 acetyl CoA, 2 $\\mathrm{CO_2}$ and 2 NADH",
+      "2 acetyl CoA, 2 $\\mathrm{CO_2}$ and 2 ATP"
+    ],
+    "answer": 2,
+    "explanation": "Glucose gives 2 pyruvic acid; each loses one $\\mathrm{CO_2}$ and reduces one $\\mathrm{NAD^+}$ as it becomes acetyl CoA, so the totals are 2 of each."
+  },
+  {
+    "subject": "botany",
+    "topic": "Respiration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Yeast breaks down glucose much faster in the absence of oxygen than in its presence. The slowing of glucose breakdown when oxygen is supplied is called the",
+    "options": [
+      "Emerson effect",
+      "Warburg effect",
+      "Pasteur effect",
+      "Blackman effect"
+    ],
+    "answer": 2,
+    "explanation": "Pasteur observed that oxygen suppresses fermentation; aerobic respiration yields far more ATP per glucose, so less glucose is needed."
+  },
+  {
+    "subject": "botany",
+    "topic": "Plant Hormones",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Charles and Francis Darwin found that a canary grass coleoptile lit from one side did not bend when its tip was covered with an opaque cap, but did bend when only the region below the tip was covered. They concluded that",
+    "options": [
+      "The bending region itself perceives the light",
+      "Light destroys auxin in the region below the tip",
+      "The tip perceives the light, and some influence passes down to the bending region",
+      "The coleoptile bends away from light"
+    ],
+    "answer": 2,
+    "explanation": "Covering only the tip abolished bending, so the stimulus is perceived at the tip; since bending occurs lower down, a signal must travel from the tip."
+  },
+  {
+    "subject": "botany",
+    "topic": "Plant Hormones",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Boysen-Jensen cut off the tip of an oat coleoptile, placed a thin block of gelatin on the cut stump and replaced the tip on it. When lit from one side, the coleoptile still bent towards the light. This showed that",
+    "options": [
+      "The influence from the tip is a chemical that can diffuse through gelatin",
+      "The influence from the tip is an electrical signal through living cells",
+      "The tip is not needed for phototropic bending",
+      "Gelatin itself contains a growth promoter"
+    ],
+    "answer": 0,
+    "explanation": "Gelatin lets dissolved substances pass but breaks cell-to-cell contact; a mica plate, which blocks diffusion, stopped the response."
+  },
+  {
+    "subject": "botany",
+    "topic": "Plant Hormones",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which plant hormone is NOT correctly matched with its effect?",
+    "options": [
+      "Cytokinin: promotes cell division",
+      "Ethylene: the triple response of dark-grown pea seedlings",
+      "Abscisic acid: breaking the dormancy of seeds",
+      "Auxin: promotes rooting of stem cuttings"
+    ],
+    "answer": 2,
+    "explanation": "Abscisic acid induces and maintains dormancy; dormancy is broken by gibberellins and other factors."
+  },
+  {
+    "subject": "botany",
+    "topic": "Plant Hormones",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Grape growers spray gibberellins on bunches of seedless grapes mainly because they",
+    "options": [
+      "Hasten the ripening of the berries by releasing ethylene",
+      "Lengthen the stalks of the bunch and increase the size of the berries",
+      "Prevent the formation of seeds in the berries",
+      "Make the bunches fall off easily for harvesting"
+    ],
+    "answer": 1,
+    "explanation": "Gibberellins promote cell elongation, giving longer, looser bunches and larger berries, which also lowers fungal attack."
+  },
+  {
+    "subject": "botany",
+    "topic": "Plant Hormones",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which plant hormone promotes the shedding (abscission) of leaves and fruits and increases the number of female flowers in cucumber?",
+    "options": [
+      "Gibberellin",
+      "Cytokinin",
+      "Auxin",
+      "Ethylene"
+    ],
+    "answer": 3,
+    "explanation": "Ethylene encourages abscission and femaleness in cucurbits; gibberellins tend to promote male flowers."
+  },
+  {
+    "subject": "botany",
+    "topic": "Plant Hormones",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Some single-gene dwarf mutants of maize grow to the height of normal plants when they are sprayed with",
+    "options": [
+      "Gibberellic acid",
+      "Abscisic acid",
+      "Ethylene",
+      "2,4-D"
+    ],
+    "answer": 0,
+    "explanation": "These mutants cannot make enough gibberellin; supplying gibberellic acid restores internode elongation, which proves its role in stem growth."
+  },
+  {
+    "subject": "botany",
+    "topic": "Plant Hormones",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A root is laid horizontally in the dark. Auxin collects on its lower side, and the root bends downward. This happens because the auxin concentration on the lower side",
+    "options": [
+      "Promotes cell elongation on the lower side",
+      "Promotes cell division only on the upper side",
+      "Destroys the root cap on the lower side",
+      "Is high enough to inhibit cell elongation there, so the upper side grows faster"
+    ],
+    "answer": 3,
+    "explanation": "Root cells are far more sensitive to auxin than stem cells; the concentration that would promote stem growth inhibits elongation in the root, so the lower side grows less."
+  }
+]

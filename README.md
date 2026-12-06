@@ -35,16 +35,16 @@ Android project's `strings.xml`. The Android app id is `app.exam.prep`.
 
 ## The question bank
 
-8,539 questions ship in `backend/seed/questions/`:
+11,099 questions ship in `backend/seed/questions/`:
 
 | Exam | Questions |
 | --- | --- |
-| CEE Medical | 3,803 (zoology 760, botany 760, chemistry 862, physics 862, mental agility 559) |
-| IOE Entrance | 2,861 (mathematics 760, physics 867, chemistry 864, English 370) |
+| CEE Medical | 5,063 (zoology 940, botany 940, chemistry 1,222, physics 1,222, mental agility 739) |
+| IOE Entrance | 4,031 (mathematics 1,030, physics 1,227, chemistry 1,224, English 550) |
 | Loksewa | 1,489, all in Nepali (Nepal GK 467, constitution 280, world GK 370, IQ 372) |
-| Job Interviews | 386 (40 HR cards, 95 CS cards, 251 aptitude questions) |
+| Job Interviews | 516 (55 HR cards, 120 CS cards, 341 aptitude questions) |
 
-The mental agility questions include 179 "count the shapes" problems with line
+The mental agility questions include 269 "count the shapes" problems with line
 drawings (see Drawings in `backend/seed/FORMAT.md`).
 
 Physics and chemistry are shared: files named `cee+ioe.*.json` load into both

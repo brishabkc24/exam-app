@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "mat",
+    "topic": "Figure Counting",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Lines are drawn from two corners of a triangle to the opposite sides. How many triangles are formed by the lines in this figure? [[fig 248 248: P 20 20 20 228 228 228; L 20 20 98 228; L 20 228 98 98]]",
+    "options": [
+      "7",
+      "8",
+      "10",
+      "12"
+    ],
+    "answer": 1,
+    "explanation": "Sorted by size, from the smallest: 2 + 1 + 2 + 2 + 1 = 8 triangles."
+  },
+  {
+    "subject": "mat",
+    "topic": "Figure Counting",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Count every triangle, large and small. How many triangles does the figure contain? [[fig 200 200: P 100 20 20 180 180 180; L 100 20 60 180; L 20 180 140 100]]",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "answer": 3,
+    "explanation": "Count the smallest pieces first (3), then every triangle built from two or more pieces (5): 8 in all."
+  },
+  {
+    "subject": "mat",
+    "topic": "Figure Counting",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Count every triangle, large and small. How many triangles does the figure contain? [[fig 200 200: P 100 20 20 180 180 180; P 60 100 140 100 100 180; P 100 100 120 140 80 140; P 80 60 120 60 100 100]]",
+    "options": [
+      "10",
+      "13",
+      "15",
+      "16"
+    ],
+    "answer": 1,
+    "explanation": "Keep track of upright and upside-down triangles separately. Group the triangles by size: 8 + 4 + 1, which gives 13."
+  },
+  {
+    "subject": "mat",
+    "topic": "Figure Counting",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "How many triangles are there in the figure? [[fig 176 244: P 88 20 156 88 88 224 20 88; L 88 20 88 224; L 20 88 156 88]]",
+    "options": [
+      "8",
+      "9",
+      "10",
+      "12"
+    ],
+    "answer": 0,
+    "explanation": "Sorted by size, from the smallest: 2 + 3 + 2 + 1 = 8 triangles."
+  },
+  {
+    "subject": "mat",
+    "topic": "Figure Counting",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A trapezium is divided by straight lines as shown. Triangles of every size count. How many triangles are there altogether? [[fig 200 200: P 60 40 140 40 180 160 20 160; L 60 40 180 160; L 140 40 20 160]]",
+    "options": [
+      "4",
+      "5",
+      "7",
+      "8"
+    ],
+    "answer": 3,
+    "explanation": "Counting the smallest triangles first, then bigger ones: 1 + 2 + 2 + 1 + 2 = 8."
+  },
+  {
+    "subject": "mat",
+    "topic": "Figure Counting",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Both diagonals of the rectangle are drawn, with extra lines parallel to its sides. Triangles of every size count. How many triangles are there altogether? [[fig 200 200: R 20 40 160 120; L 20 40 180 160; L 180 40 20 160; L 60 40 60 160]]",
+    "options": [
+      "10",
+      "11",
+      "13",
+      "17"
+    ],
+    "answer": 2,
+    "explanation": "Group the triangles by size: 2 + 1 + 4 + 2 + 4, which gives 13."
+  },
+  {
+    "subject": "mat",
+    "topic": "Figure Counting",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Triangles of every size count. How many triangles are there altogether? [[fig 200 200: R 20 20 160 160; L 20 20 180 60; L 20 20 180 100; L 20 20 60 180; L 20 20 100 180]]",
+    "options": [
+      "3",
+      "5",
+      "6",
+      "7"
+    ],
+    "answer": 2,
+    "explanation": "Lines from one corner meet only at that corner, so check each pair of lines with the sides. Sorted by size, from the smallest: 4 + 2 = 6 triangles."
+  },
+  {
+    "subject": "mat",
+    "topic": "Figure Counting",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "How many triangles are formed by the lines in this figure? [[fig 220 200: R 20 80 120 40; P 140 40 200 100 140 160; L 20 80 140 120; L 20 120 140 80]]",
+    "options": [
+      "5",
+      "9",
+      "10",
+      "13"
+    ],
+    "answer": 1,
+    "explanation": "Counting the smallest triangles first, then bigger ones: 4 + 4 + 1 = 9."
+  },
+  {
+    "subject": "mat",
+    "topic": "Figure Counting",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A grid of boxes has one diagonal drawn across the whole figure. Look carefully at the drawing. How many triangles does it have in all? [[fig 200 190: R 25 20 150 150; L 75 20 75 170; L 125 20 125 170; L 25 70 175 70; L 25 120 175 120; L 25 170 175 20]]",
+    "options": [
+      "10",
+      "11",
+      "12",
+      "14"
+    ],
+    "answer": 2,
+    "explanation": "The diagonal adds triangles only; boxes are counted as in a plain grid. Group the triangles by size: 6 + 4 + 2, which gives 12."
+  },
+  {
+    "subject": "mat",
+    "topic": "Figure Counting",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The figure shows windows, each with a cross, and diagonals in some of them. Triangles of every size count. How many triangles are there altogether? [[fig 200 160: R 20 40 80 80; L 60 40 60 120; L 20 80 100 80; L 20 40 100 120; L 100 40 20 120; R 100 40 80 80; L 140 40 140 120; L 100 80 180 80]]",
+    "options": [
+      "15",
+      "16",
+      "17",
+      "20"
+    ],
+    "answer": 1,
+    "explanation": "Sorted by size, from the smallest: 8 + 4 + 4 = 16 triangles."
+  },
+  {
+    "subject": "mat",
+    "topic": "Figure Counting",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "How many triangles are there in the figure? [[fig 200 200: R 20 20 160 160; P 100 20 180 100 100 180 20 100; R 60 60 80 80; P 100 60 140 100 100 140 60 100]]",
+    "options": [
+      "12",
+      "13",
+      "14",
+      "16"
+    ],
+    "answer": 0,
+    "explanation": "Remember the tilted shapes as well as the upright ones. Counting the smallest triangles first, then bigger ones: 4 + 4 + 4 = 12."
+  },
+  {
+    "subject": "mat",
+    "topic": "Figure Counting",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two corners of the triangle send lines across it. Triangles of every size count. How many triangles are there altogether? [[fig 196 196: P 20 20 20 176 176 176; L 20 176 72 72; L 176 176 20 72; L 176 176 20 150]]",
+    "options": [
+      "12",
+      "13",
+      "14",
+      "15"
+    ],
+    "answer": 3,
+    "explanation": "Count the smallest pieces first (4), then every triangle built from two or more pieces (11): 15 in all."
+  },
+  {
+    "subject": "mat",
+    "topic": "Figure Counting",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "From two corners of the triangle, lines are drawn to the opposite sides. How many triangles are formed by the lines in this figure? [[fig 200 200: P 100 20 20 180 180 180; L 100 20 140 180; L 20 180 160 140]]",
+    "options": [
+      "7",
+      "8",
+      "11",
+      "12"
+    ],
+    "answer": 1,
+    "explanation": "Sorted by size, from the smallest: 2 + 2 + 1 + 2 + 1 = 8 triangles."
+  },
+  {
+    "subject": "mat",
+    "topic": "Figure Counting",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A smaller upside-down triangle joins the midpoints of the big triangle's sides. How many triangles are formed by the lines in this figure? [[fig 200 200: P 100 20 20 180 180 180; P 60 100 140 100 100 180; P 100 100 120 140 80 140; P 110 120 90 120 100 140]]",
+    "options": [
+      "9",
+      "10",
+      "11",
+      "13"
+    ],
+    "answer": 3,
+    "explanation": "Keep track of upright and upside-down triangles separately. Counting the smallest triangles first, then bigger ones: 4 + 4 + 4 + 1 = 13."
+  },
+  {
+    "subject": "mat",
+    "topic": "Figure Counting",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The figure is drawn with straight lines only. Count every triangle, large and small. How many triangles does the figure contain? [[fig 176 244: P 88 20 156 88 88 224 20 88; L 88 20 88 224; L 20 88 156 88; L 54 156 122 156]]",
+    "options": [
+      "11",
+      "12",
+      "13",
+      "14"
+    ],
+    "answer": 0,
+    "explanation": "Group the triangles by size: 2 + 3 + 3 + 2 + 1, which gives 11."
+  },
+  {
+    "subject": "mat",
+    "topic": "Figure Counting",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The trapezium below is cut by its diagonals and other lines. How many triangles can you count in the figure below? [[fig 200 200: P 60 40 140 40 180 160 20 160; L 60 40 180 160; L 140 40 20 160; L 40 100 160 100]]",
+    "options": [
+      "4",
+      "11",
+      "12",
+      "13"
+    ],
+    "answer": 3,
+    "explanation": "Count the smallest pieces first (4), then every triangle built from two or more pieces (9): 13 in all."
+  },
+  {
+    "subject": "mat",
+    "topic": "Figure Counting",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "How many triangles can you count in the figure below? [[fig 200 200: R 20 40 160 120; L 20 40 180 160; L 180 40 20 160; L 60 40 60 160; L 140 40 140 160]]",
+    "options": [
+      "6",
+      "18",
+      "19",
+      "21"
+    ],
+    "answer": 1,
+    "explanation": "Counting the smallest triangles first, then bigger ones: 4 + 2 + 4 + 4 + 4 = 18."
+  },
+  {
+    "subject": "mat",
+    "topic": "Figure Counting",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "From the top-left corner of the square, lines go to the two opposite sides. How many triangles are there in the figure? [[fig 200 200: R 20 20 160 160; L 20 20 180 60; L 20 20 180 140; L 20 20 60 180; L 20 20 140 180]]",
+    "options": [
+      "2",
+      "5",
+      "6",
+      "10"
+    ],
+    "answer": 2,
+    "explanation": "Lines from one corner meet only at that corner, so check each pair of lines with the sides. Group the triangles by size: 2 + 2 + 2, which gives 6."
+  },
+  {
+    "subject": "mat",
+    "topic": "Figure Counting",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The arrow is drawn with a rectangle and a triangle. Triangles of every size count. How many triangles are there altogether? [[fig 220 200: R 20 80 120 40; P 140 40 200 100 140 160; L 20 100 200 100; L 140 40 170 130; L 140 160 170 70]]",
+    "options": [
+      "16",
+      "18",
+      "19",
+      "20"
+    ],
+    "answer": 0,
+    "explanation": "Sorted by size, from the smallest: 6 + 3 + 6 + 1 = 16 triangles."
+  },
+  {
+    "subject": "mat",
+    "topic": "Figure Counting",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "One long diagonal cuts across the grid below. How many triangles can you count in the figure below? [[fig 200 200: R 20 20 160 160; L 60 20 60 180; L 100 20 100 180; L 140 20 140 180; L 20 60 180 60; L 20 100 180 100; L 20 140 180 140; L 20 20 180 180]]",
+    "options": [
+      "8",
+      "17",
+      "18",
+      "20"
+    ],
+    "answer": 3,
+    "explanation": "The diagonal adds triangles only; boxes are counted as in a plain grid. Counting the smallest triangles first, then bigger ones: 8 + 6 + 4 + 2 = 20."
+  },
+  {
+    "subject": "mat",
+    "topic": "Figure Counting",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Window frames stand side by side; some panes have diagonals. Count every triangle, large and small. How many triangles does the figure contain? [[fig 200 160: R 20 40 80 80; L 60 40 60 120; L 20 80 100 80; L 20 40 100 120; L 100 40 20 120; R 100 40 80 80; L 140 40 140 120; L 100 80 180 80; L 100 40 180 120; L 180 40 100 120]]",
+    "options": [
+      "36",
+      "37",
+      "38",
+      "40"
+    ],
+    "answer": 0,
+    "explanation": "Group the triangles by size: 16 + 10 + 8 + 2, which gives 36."
+  },
+  {
+    "subject": "mat",
+    "topic": "Figure Counting",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A square holds a diamond through its midpoints and more lines inside. Count every triangle, large and small. How many triangles does the figure contain? [[fig 200 200: R 20 20 160 160; P 100 20 180 100 100 180 20 100; R 60 60 80 80; L 100 20 100 180; L 20 100 180 100]]",
+    "options": [
+      "24",
+      "25",
+      "26",
+      "28"
+    ],
+    "answer": 0,
+    "explanation": "Remember the tilted shapes as well as the upright ones. Sorted by size, from the smallest: 8 + 4 + 8 + 4 = 24 triangles."
+  },
+  {
+    "subject": "mat",
+    "topic": "Figure Counting",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Lines are drawn from two corners of a triangle to the opposite sides. How many triangles are there in the figure? [[fig 250 250: P 20 20 20 230 230 230; L 20 20 55 230; L 20 20 160 230; L 20 230 125 125]]",
+    "options": [
+      "13",
+      "15",
+      "18",
+      "19"
+    ],
+    "answer": 1,
+    "explanation": "4 triangles are single pieces not cut by any line, and 11 more are made of two or more pieces: 4 + 11 = 15."
+  },
+  {
+    "subject": "mat",
+    "topic": "Figure Counting",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A smaller upside-down triangle joins the midpoints of the big triangle's sides. How many triangles are there in the figure? [[fig 232 232: P 20 20 20 212 212 212; P 20 116 116 116 116 212; L 20 116 116 164; L 116 116 68 164; L 116 212 68 116]]",
+    "options": [
+      "17",
+      "19",
+      "20",
+      "22"
+    ],
+    "answer": 2,
+    "explanation": "Keep track of upright and upside-down triangles separately. Group the triangles by size: 6 + 3 + 6 + 4 + 1, which gives 20."
+  },
+  {
+    "subject": "mat",
+    "topic": "Figure Counting",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The figure is drawn with straight lines only. Count every triangle, large and small. How many triangles does the figure contain? [[fig 244 244: P 122 20 20 173 224 173; P 122 224 20 71 224 71]]",
+    "options": [
+      "4",
+      "8",
+      "9",
+      "12"
+    ],
+    "answer": 1,
+    "explanation": "Sorted by size, from the smallest: 6 + 2 = 8 triangles."
+  },
+  {
+    "subject": "mat",
+    "topic": "Figure Counting",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The trapezium below is cut by its diagonals and other lines. How many triangles are formed by the lines in this figure? [[fig 200 200: P 60 40 140 40 180 160 20 160; L 60 40 180 160; L 140 40 20 160; L 100 40 100 160]]",
+    "options": [
+      "12",
+      "14",
+      "15",
+      "16"
+    ],
+    "answer": 0,
+    "explanation": "Count the smallest pieces first (6), then every triangle built from two or more pieces (6): 12 in all."
+  },
+  {
+    "subject": "mat",
+    "topic": "Figure Counting",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "How many triangles are formed by the lines in this figure? [[fig 200 200: R 20 40 160 120; L 20 40 180 160; L 180 40 20 160; L 60 40 60 160; L 20 100 180 100]]",
+    "options": [
+      "17",
+      "18",
+      "19",
+      "20"
+    ],
+    "answer": 2,
+    "explanation": "6 triangles are single pieces not cut by any line, and 13 more are made of two or more pieces: 6 + 13 = 19."
+  },
+  {
+    "subject": "mat",
+    "topic": "Figure Counting",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "How many triangles can you count in the figure below? [[fig 200 200: P 20 140 180 140 140 180 60 180; P 100 20 40 120 160 120; L 100 20 100 140; L 70 70 130 70]]",
+    "options": [
+      "2",
+      "3",
+      "6",
+      "7"
+    ],
+    "answer": 2,
+    "explanation": "Sorted by size, from the smallest: 2 + 1 + 2 + 1 = 6 triangles."
+  },
+  {
+    "subject": "mat",
+    "topic": "Figure Counting",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A grid of boxes has one diagonal drawn across the whole figure. How many triangles can you count in the figure below? [[fig 200 160: R 40 20 120 120; L 100 20 100 140; L 40 60 160 60; L 40 100 160 100; L 40 140 160 20]]",
+    "options": [
+      "4",
+      "7",
+      "10",
+      "11"
+    ],
+    "answer": 2,
+    "explanation": "The diagonal adds triangles only; boxes are counted as in a plain grid. Counting the smallest triangles first, then bigger ones: 2 + 2 + 2 + 2 + 2 = 10."
+  },
+  {
+    "subject": "mat",
+    "topic": "Figure Counting",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The figure shows windows, each with a cross, and diagonals in some of them. How many triangles are there in the figure? [[fig 200 160: R 30 50 60 60; L 60 50 60 110; L 30 80 90 80; L 30 50 90 110; L 90 50 30 110; R 110 50 60 60; L 140 50 140 110; L 110 80 170 80; L 110 50 170 110; L 170 50 110 110; L 18 124 182 124]]",
+    "options": [
+      "16",
+      "29",
+      "32",
+      "33"
+    ],
+    "answer": 2,
+    "explanation": "Group the triangles by size: 16 + 8 + 8, which gives 32."
+  },
+  {
+    "subject": "mat",
+    "topic": "Figure Counting",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Squares and diamonds are drawn inside each other. Triangles of every size count. How many triangles are there altogether? [[fig 200 200: R 20 20 160 160; R 60 60 80 80; P 100 60 140 100 100 140 60 100; L 20 20 180 180; L 180 20 20 180]]",
+    "options": [
+      "24",
+      "26",
+      "27",
+      "28"
+    ],
+    "answer": 3,
+    "explanation": "Remember the tilted shapes as well as the upright ones. 8 triangles are single pieces not cut by any line, and 20 more are made of two or more pieces: 8 + 20 = 28."
+  },
+  {
+    "subject": "mat",
+    "topic": "Figure Counting",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "How many triangles are formed by the lines in this figure? [[fig 184 184: P 92 20 20 164 164 164; L 92 20 44 164; L 20 164 92 44; L 20 164 116 92]]",
+    "options": [
+      "8",
+      "9",
+      "11",
+      "12"
+    ],
+    "answer": 0,
+    "explanation": "Count the smallest pieces first (3), then every triangle built from two or more pieces (5): 8 in all."
+  },
+  {
+    "subject": "mat",
+    "topic": "Figure Counting",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Count every triangle, large and small. How many triangles does the figure contain? [[fig 232 232: P 20 20 20 212 212 212; P 20 116 116 116 116 212; P 68 116 116 164 68 164; L 20 20 116 212]]",
+    "options": [
+      "23",
+      "24",
+      "25",
+      "27"
+    ],
+    "answer": 0,
+    "explanation": "Keep track of upright and upside-down triangles separately. 10 triangles are single pieces not cut by any line, and 13 more are made of two or more pieces: 10 + 13 = 23."
+  },
+  {
+    "subject": "mat",
+    "topic": "Figure Counting",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The trapezium below is cut by its diagonals and other lines. Count every triangle, large and small. How many triangles does the figure contain? [[fig 200 200: P 60 40 140 40 180 160 20 160; L 60 40 180 160; L 140 40 20 160; L 40 100 160 100; L 100 40 100 160]]",
+    "options": [
+      "18",
+      "19",
+      "20",
+      "22"
+    ],
+    "answer": 1,
+    "explanation": "Count the smallest pieces first (6), then every triangle built from two or more pieces (13): 19 in all."
+  },
+  {
+    "subject": "mat",
+    "topic": "Figure Counting",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A rectangle has both diagonals drawn and lines parallel to its sides. How many triangles can you count in the figure below? [[fig 200 200: R 20 40 160 120; L 20 40 180 160; L 180 40 20 160; L 20 70 180 70; L 140 40 140 160]]",
+    "options": [
+      "16",
+      "17",
+      "18",
+      "19"
+    ],
+    "answer": 3,
+    "explanation": "6 triangles are single pieces not cut by any line, and 13 more are made of two or more pieces: 6 + 13 = 19."
+  },
+  {
+    "subject": "mat",
+    "topic": "Figure Counting",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "How many triangles are there in the figure? [[fig 200 200: R 20 40 160 120; L 20 40 100 100; L 180 40 100 100; L 20 160 100 100; L 180 160 100 100]]",
+    "options": [
+      "5",
+      "6",
+      "8",
+      "10"
+    ],
+    "answer": 2,
+    "explanation": "Group the triangles by size: 4 + 4, which gives 8."
+  },
+  {
+    "subject": "mat",
+    "topic": "Figure Counting",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A grid of boxes has one diagonal drawn across the whole figure. How many triangles are there in the figure? [[fig 200 160: R 20 40 160 80; L 60 40 60 120; L 100 40 100 120; L 140 40 140 120; L 20 80 180 80; L 20 120 180 40]]",
+    "options": [
+      "12",
+      "13",
+      "14",
+      "16"
+    ],
+    "answer": 0,
+    "explanation": "The diagonal adds triangles only; boxes are counted as in a plain grid. Sorted by size, from the smallest: 4 + 4 + 2 + 2 = 12 triangles."
+  },
+  {
+    "subject": "mat",
+    "topic": "Figure Counting",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Two corners of the triangle send lines across it. How many triangles are formed by the lines in this figure? [[fig 248 248: P 124 20 20 228 228 228; L 124 20 176 228; L 124 20 202 228; L 20 228 124 46]]",
+    "options": [
+      "6",
+      "8",
+      "9",
+      "10"
+    ],
+    "answer": 0,
+    "explanation": "Counting the smallest triangles first, then bigger ones: 2 + 1 + 1 + 1 + 1 = 6."
+  },
+  {
+    "subject": "mat",
+    "topic": "Figure Counting",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The midpoints of the sides of a triangle are joined, and the middle part is divided again. Count every triangle, large and small. How many triangles does the figure contain? [[fig 232 232: P 20 20 20 212 212 212; P 20 116 116 116 116 212; L 20 20 116 212; L 20 116 116 164]]",
+    "options": [
+      "19",
+      "20",
+      "22",
+      "23"
+    ],
+    "answer": 0,
+    "explanation": "Keep track of upright and upside-down triangles separately. 7 triangles are single pieces not cut by any line, and 12 more are made of two or more pieces: 7 + 12 = 19."
+  },
+  {
+    "subject": "mat",
+    "topic": "Figure Counting",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The trapezium below is cut by its diagonals and other lines. Count every triangle, large and small. How many triangles does the figure contain? [[fig 200 200: P 60 40 140 40 180 160 20 160; L 60 40 180 160; L 140 40 20 160; L 50 70 150 70; L 30 130 170 130]]",
+    "options": [
+      "6",
+      "15",
+      "16",
+      "18"
+    ],
+    "answer": 3,
+    "explanation": "Count the smallest pieces first (6), then every triangle built from two or more pieces (12): 18 in all."
+  },
+  {
+    "subject": "mat",
+    "topic": "Figure Counting",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A rectangle has both diagonals drawn and lines parallel to its sides. How many triangles can you count in the figure below? [[fig 200 200: R 20 40 160 120; L 20 40 180 160; L 180 40 20 160; L 60 40 60 160; L 100 40 100 160]]",
+    "options": [
+      "17",
+      "18",
+      "20",
+      "21"
+    ],
+    "answer": 0,
+    "explanation": "6 triangles are single pieces not cut by any line, and 11 more are made of two or more pieces: 6 + 11 = 17."
+  },
+  {
+    "subject": "mat",
+    "topic": "Figure Counting",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "How many triangles can you count in the figure below? [[fig 200 200: R 20 40 160 120; L 20 40 100 100; L 180 40 100 100; L 20 160 100 100; L 180 160 100 100; L 100 100 100 160]]",
+    "options": [
+      "10",
+      "11",
+      "13",
+      "14"
+    ],
+    "answer": 0,
+    "explanation": "Group the triangles by size: 2 + 4 + 4, which gives 10."
+  },
+  {
+    "subject": "mat",
+    "topic": "Figure Counting",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "How many triangles are formed by the lines in this figure? [[fig 250 250: P 20 20 20 230 230 230; L 20 20 125 230; L 20 230 125 125]]",
+    "options": [
+      "8",
+      "9",
+      "10",
+      "12"
+    ],
+    "answer": 0,
+    "explanation": "Sorted by size, from the smallest: 2 + 1 + 4 + 1 = 8 triangles."
+  },
+  {
+    "subject": "mat",
+    "topic": "Figure Counting",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A smaller upside-down triangle joins the midpoints of the big triangle's sides. How many triangles are formed by the lines in this figure? [[fig 240 240: P 120 20 20 220 220 220; P 70 120 170 120 120 220; P 120 120 145 170 95 170; L 120 20 120 120]]",
+    "options": [
+      "8",
+      "9",
+      "11",
+      "12"
+    ],
+    "answer": 2,
+    "explanation": "Keep track of upright and upside-down triangles separately. Counting the smallest triangles first, then bigger ones: 4 + 2 + 4 + 1 = 11."
+  },
+  {
+    "subject": "mat",
+    "topic": "Figure Counting",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "How many triangles are formed by the lines in this figure? [[fig 200 200: P 60 40 140 40 180 160 20 160; L 60 40 180 160; L 140 40 20 160; L 60 40 60 160; L 140 40 140 160]]",
+    "options": [
+      "18",
+      "20",
+      "23",
+      "24"
+    ],
+    "answer": 1,
+    "explanation": "7 triangles are single pieces not cut by any line, and 13 more are made of two or more pieces: 7 + 13 = 20."
+  },
+  {
+    "subject": "mat",
+    "topic": "Figure Counting",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "How many squares are there in the figure? [[fig 200 200: L 20 20 60 20; L 20 60 60 60; L 20 100 60 100; L 20 140 180 140; L 20 180 180 180; L 20 20 20 180; L 60 20 60 180; L 100 140 100 180; L 140 140 140 180; L 180 140 180 180]]",
+    "options": [
+      "4",
+      "6",
+      "7",
+      "10"
+    ],
+    "answer": 2,
+    "explanation": "Only the 7 smallest squares are closed by the lines; no larger one can be formed, so the answer is 7."
+  },
+  {
+    "subject": "mat",
+    "topic": "Figure Counting",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "How many squares of all sizes can you find in this drawing? [[fig 280 160: R 20 20 120 120; L 60 20 60 140; L 100 20 100 140; L 20 60 140 60; L 20 100 140 100; R 140 20 120 120; L 200 20 200 140; L 140 80 260 80]]",
+    "options": [
+      "13",
+      "17",
+      "18",
+      "19"
+    ],
+    "answer": 3,
+    "explanation": "Lines of the two grids that meet in one straight line act as one line. Small squares first, then the larger ones: 9 + 4 + 4 + 2 = 19."
+  },
+  {
+    "subject": "mat",
+    "topic": "Figure Counting",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A grid of boxes has one diagonal drawn across the whole figure. Count the small squares and the bigger ones made from them. How many squares are there in total? [[fig 200 180: R 30 20 140 140; L 100 20 100 160; L 30 90 170 90; L 30 20 170 160]]",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "answer": 0,
+    "explanation": "The diagonal adds triangles only; boxes are counted as in a plain grid. Grouped by size, the squares are 4 + 1, so 5 in all."
+  },
+  {
+    "subject": "mat",
+    "topic": "Figure Counting",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A square holds a diamond through its midpoints and more lines inside. How many squares can be counted in the figure below, large and small? [[fig 200 200: R 20 20 160 160; P 100 20 180 100 100 180 20 100; R 60 60 80 80; P 100 60 140 100 100 140 60 100; L 20 20 180 180; L 180 20 20 180]]",
+    "options": [
+      "4",
+      "9",
+      "11",
+      "12"
+    ],
+    "answer": 3,
+    "explanation": "Remember the tilted shapes as well as the upright ones. By size, from the smallest: 4 + 5 + 1 + 1 + 1 = 12 squares."
+  },
+  {
+    "subject": "mat",
+    "topic": "Figure Counting",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Windows, each with a cross in it, are drawn side by side. The figure is made of straight lines only. How many squares does it contain? [[fig 200 160: R 30 50 60 60; L 60 50 60 110; L 30 80 90 80; R 110 50 60 60; L 140 50 140 110; L 110 80 170 80; L 18 124 182 124]]",
+    "options": [
+      "6",
+      "7",
+      "10",
+      "14"
+    ],
+    "answer": 2,
+    "explanation": "Small squares first, then the larger ones: 8 + 2 = 10."
+  },
+  {
+    "subject": "mat",
+    "topic": "Figure Counting",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "An L-shaped figure is divided into unit squares. How many squares can be counted in the figure below, large and small? [[fig 220 200: L 20 28 92 28; L 20 64 92 64; L 20 100 200 100; L 20 136 200 136; L 20 172 200 172; L 20 28 20 172; L 56 28 56 172; L 92 28 92 172; L 128 100 128 172; L 164 100 164 172; L 200 100 200 172]]",
+    "options": [
+      "17",
+      "18",
+      "19",
+      "20"
+    ],
+    "answer": 3,
+    "explanation": "Grouped by size, the squares are 14 + 6, so 20 in all."
+  },
+  {
+    "subject": "mat",
+    "topic": "Figure Counting",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "How many squares are there in the figure? [[fig 280 160: R 20 20 120 120; L 80 20 80 140; L 20 80 140 80; R 140 20 120 120; L 170 20 170 140; L 200 20 200 140; L 230 20 230 140; L 140 50 260 50; L 140 80 260 80; L 140 110 260 110]]",
+    "options": [
+      "34",
+      "36",
+      "39",
+      "40"
+    ],
+    "answer": 1,
+    "explanation": "Lines of the two grids that meet in one straight line act as one line. By size, from the smallest: 16 + 13 + 4 + 3 = 36 squares."
+  },
+  {
+    "subject": "mat",
+    "topic": "Figure Counting",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "One long diagonal cuts across the grid below. How many squares can be counted in the figure below, large and small? [[fig 200 160: R 40 20 120 120; L 80 20 80 140; L 120 20 120 140; L 40 60 160 60; L 40 100 160 100; L 40 20 160 140]]",
+    "options": [
+      "13",
+      "14",
+      "15",
+      "18"
+    ],
+    "answer": 1,
+    "explanation": "The diagonal adds triangles only; boxes are counted as in a plain grid. Small squares first, then the larger ones: 9 + 4 + 1 = 14."
+  },
+  {
+    "subject": "mat",
+    "topic": "Figure Counting",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Squares and diamonds are drawn inside each other. How many squares can be counted in the figure below, large and small? [[fig 200 200: R 20 20 160 160; P 100 20 180 100 100 180 20 100; R 60 60 80 80; P 100 60 140 100 100 140 60 100; L 100 20 100 180; L 20 100 180 100]]",
+    "options": [
+      "8",
+      "10",
+      "11",
+      "12"
+    ],
+    "answer": 3,
+    "explanation": "Remember the tilted shapes as well as the upright ones. Grouped by size, the squares are 4 + 1 + 5 + 1 + 1, so 12 in all."
+  },
+  {
+    "subject": "mat",
+    "topic": "Figure Counting",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The figure shows window frames, each divided by a cross. Count the small squares and the bigger ones made from them. How many squares are there in total? [[fig 200 160: R 28 40 40 80; L 48 40 48 120; L 28 80 68 80; R 80 40 40 80; L 100 40 100 120; L 80 80 120 80; R 132 40 40 80; L 152 40 152 120; L 132 80 172 80]]",
+    "options": [
+      "3",
+      "4",
+      "6",
+      "8"
+    ],
+    "answer": 2,
+    "explanation": "Only the 6 smallest squares are closed by the lines; no larger one can be formed, so the answer is 6."
+  },
+  {
+    "subject": "mat",
+    "topic": "Figure Counting",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "An L-shaped figure is divided into unit squares. How many squares are there in the figure? [[fig 200 200: L 52 20 116 20; L 52 52 116 52; L 52 84 116 84; L 52 116 148 116; L 52 148 148 148; L 52 180 148 180; L 52 20 52 180; L 84 20 84 180; L 116 20 116 180; L 148 116 148 180]]",
+    "options": [
+      "17",
+      "18",
+      "19",
+      "20"
+    ],
+    "answer": 0,
+    "explanation": "Small squares first, then the larger ones: 12 + 5 = 17."
+  },
+  {
+    "subject": "mat",
+    "topic": "Figure Counting",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "How many squares can be counted in the figure below, large and small? [[fig 220 160: R 20 35 90 90; L 50 35 50 125; L 80 35 80 125; L 20 65 110 65; L 20 95 110 95; R 110 35 90 90]]",
+    "options": [
+      "12",
+      "15",
+      "17",
+      "18"
+    ],
+    "answer": 1,
+    "explanation": "Lines of the two grids that meet in one straight line act as one line. Grouped by size, the squares are 9 + 4 + 2, so 15 in all."
+  },
+  {
+    "subject": "mat",
+    "topic": "Figure Counting",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Squares and diamonds are drawn inside each other. How many squares can be counted in the figure below, large and small? [[fig 200 200: R 20 20 160 160; P 100 20 180 100 100 180 20 100; L 100 20 100 180; L 20 100 180 100; R 60 60 80 80; L 60 60 140 140]]",
+    "options": [
+      "10",
+      "11",
+      "14",
+      "15"
+    ],
+    "answer": 1,
+    "explanation": "Remember the tilted shapes as well as the upright ones. By size, from the smallest: 4 + 5 + 1 + 1 = 11 squares."
+  },
+  {
+    "subject": "mat",
+    "topic": "Figure Counting",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A T-shaped figure is divided into unit squares. How many squares can be counted in the figure below, large and small? [[fig 220 200: L 20 28 200 28; L 20 64 200 64; L 92 100 128 100; L 92 136 128 136; L 92 172 128 172; L 20 28 20 64; L 56 28 56 64; L 92 28 92 172; L 128 28 128 172; L 164 28 164 64; L 200 28 200 64]]",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "8"
+    ],
+    "answer": 3,
+    "explanation": "Only the 8 smallest squares are closed by the lines; no larger one can be formed, so the answer is 8."
+  },
+  {
+    "subject": "mat",
+    "topic": "Figure Counting",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two grids with boxes of different sizes share a side. How many squares can be counted in the figure below, large and small? [[fig 200 160: R 30 20 80 120; L 70 20 70 140; L 30 60 110 60; L 30 100 110 100; R 110 20 60 120; L 110 80 170 80]]",
+    "options": [
+      "6",
+      "10",
+      "12",
+      "13"
+    ],
+    "answer": 1,
+    "explanation": "Lines of the two grids that meet in one straight line act as one line. Grouped by size, the squares are 6 + 2 + 2, so 10 in all."
+  },
+  {
+    "subject": "mat",
+    "topic": "Figure Counting",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A T-shaped figure is divided into unit squares. The figure is made of straight lines only. How many squares does it contain? [[fig 220 220: L 20 20 200 20; L 20 56 200 56; L 20 92 200 92; L 92 128 128 128; L 92 164 128 164; L 92 200 128 200; L 20 20 20 92; L 56 20 56 92; L 92 20 92 200; L 128 20 128 200; L 164 20 164 92; L 200 20 200 92]]",
+    "options": [
+      "14",
+      "15",
+      "16",
+      "17"
+    ],
+    "answer": 3,
+    "explanation": "By size, from the smallest: 13 + 4 = 17 squares."
+  },
+  {
+    "subject": "mat",
+    "topic": "Figure Counting",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two grids with boxes of different sizes share a side. The figure is made of straight lines only. How many squares does it contain? [[fig 240 160: R 20 55 100 50; L 45 55 45 105; L 70 55 70 105; L 95 55 95 105; L 20 80 120 80; R 120 55 100 50; L 170 55 170 105]]",
+    "options": [
+      "10",
+      "12",
+      "13",
+      "17"
+    ],
+    "answer": 2,
+    "explanation": "Lines of the two grids that meet in one straight line act as one line. Small squares first, then the larger ones: 8 + 5 = 13."
+  },
+  {
+    "subject": "mat",
+    "topic": "Figure Counting",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The figure is made of straight lines only. How many squares does it contain? [[fig 220 200: L 20 40 200 40; L 20 70 200 70; L 20 100 200 100; L 80 130 140 130; L 80 160 140 160; L 20 40 20 100; L 50 40 50 100; L 80 40 80 160; L 110 40 110 160; L 140 40 140 160; L 170 40 170 100; L 200 40 200 100]]",
+    "options": [
+      "16",
+      "20",
+      "23",
+      "26"
+    ],
+    "answer": 2,
+    "explanation": "Grouped by size, the squares are 16 + 7, so 23 in all."
+  },
+  {
+    "subject": "mat",
+    "topic": "Figure Counting",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "How many squares of all sizes can you find in this drawing? [[fig 200 200: L 75 25 125 25; L 25 75 175 75; L 25 125 175 125; L 75 175 125 175; L 25 75 25 125; L 75 25 75 175; L 125 25 125 175; L 175 75 175 125]]",
+    "options": [
+      "3",
+      "5",
+      "7",
+      "9"
+    ],
+    "answer": 1,
+    "explanation": "Only the 5 smallest squares are closed by the lines; no larger one can be formed, so the answer is 5."
+  },
+  {
+    "subject": "mat",
+    "topic": "Figure Counting",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A plus-shaped figure is divided into unit squares. The figure is made of straight lines only. How many squares does it contain? [[fig 200 200: L 85 25 115 25; L 85 55 115 55; L 25 85 175 85; L 25 115 175 115; L 85 145 115 145; L 85 175 115 175; L 25 85 25 115; L 55 85 55 115; L 85 25 85 175; L 115 25 115 175; L 145 85 145 115; L 175 85 175 115]]",
+    "options": [
+      "5",
+      "8",
+      "9",
+      "10"
+    ],
+    "answer": 2,
+    "explanation": "Only the 9 smallest squares are closed by the lines; no larger one can be formed, so the answer is 9."
+  },
+  {
+    "subject": "mat",
+    "topic": "Figure Counting",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Windows, each with a cross in it, are drawn side by side. How many rectangles are formed by the lines of the figure? Count squares as well. [[fig 200 160: R 32 35 60 90; L 62 35 62 125; L 32 80 92 80; R 108 35 60 90; L 138 35 138 125; L 108 65 168 65; L 108 95 168 95]]",
+    "options": [
+      "24",
+      "25",
+      "26",
+      "27"
+    ],
+    "answer": 3,
+    "explanation": "Squares count as rectangles. 10 rectangles are single pieces not cut by any line, and 17 more are made of two or more pieces: 10 + 17 = 27."
+  },
+  {
+    "subject": "mat",
+    "topic": "Figure Counting",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Squares are rectangles too. How many rectangles can you count in the figure below? [[fig 200 200: L 25 25 75 25; L 25 75 75 75; L 25 125 175 125; L 25 175 175 175; L 25 25 25 175; L 75 25 75 175; L 125 125 125 175; L 175 125 175 175]]",
+    "options": [
+      "8",
+      "10",
+      "11",
+      "15"
+    ],
+    "answer": 2,
+    "explanation": "Every rectangle counts, squares too. Grouped by size: 5 + 4 + 2 = 11."
+  },
+  {
+    "subject": "mat",
+    "topic": "Figure Counting",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two grids with boxes of different sizes share a side. How many rectangles of all sizes does this figure contain? Squares are included. [[fig 200 160: R 20 40 80 80; R 100 40 80 80; L 140 40 140 120; L 100 80 180 80]]",
+    "options": [
+      "12",
+      "13",
+      "14",
+      "15"
+    ],
+    "answer": 0,
+    "explanation": "Counting the squares as well and grouping by size: 4 + 4 + 2 + 1 + 1 = 12 rectangles."
+  },
+  {
+    "subject": "mat",
+    "topic": "Figure Counting",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Both diagonals of the rectangle are drawn, with extra lines parallel to its sides. How many rectangles are there in the figure? Squares count as rectangles. [[fig 200 200: R 20 40 160 120; L 20 40 180 160; L 180 40 20 160; L 20 100 180 100; L 20 130 180 130]]",
+    "options": [
+      "5",
+      "6",
+      "8",
+      "10"
+    ],
+    "answer": 1,
+    "explanation": "Squares count as rectangles. Sorted by size, from the smallest: 2 + 2 + 1 + 1 = 6 rectangles."
+  },
+  {
+    "subject": "mat",
+    "topic": "Figure Counting",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "How many rectangles are there in the figure? Squares count as rectangles. [[fig 200 160: R 20 20 160 120; L 100 20 100 140; L 20 80 180 80; L 20 140 180 20]]",
+    "options": [
+      "8",
+      "9",
+      "12",
+      "13"
+    ],
+    "answer": 1,
+    "explanation": "Every rectangle counts, squares too. Grouped by size: 4 + 4 + 1 = 9."
+  },
+  {
+    "subject": "mat",
+    "topic": "Figure Counting",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A square holds a diamond through its midpoints and more lines inside. How many rectangles are formed by the lines of the figure? Count squares as well. [[fig 200 200: R 20 20 160 160; R 60 60 80 80; L 100 20 100 180; L 20 100 180 100; L 20 20 180 180; L 180 20 20 180]]",
+    "options": [
+      "15",
+      "18",
+      "20",
+      "21"
+    ],
+    "answer": 1,
+    "explanation": "Counting the squares as well and grouping by size: 4 + 4 + 5 + 4 + 1 = 18 rectangles."
+  },
+  {
+    "subject": "mat",
+    "topic": "Figure Counting",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Windows, each with a cross in it, are drawn side by side. How many rectangles of all sizes does this figure contain? Squares are included. [[fig 200 160: R 32 35 60 90; L 62 35 62 125; L 32 65 92 65; L 32 95 92 95; R 108 35 60 90; L 138 35 138 125; L 108 65 168 65; L 108 95 168 95]]",
+    "options": [
+      "12",
+      "34",
+      "35",
+      "36"
+    ],
+    "answer": 3,
+    "explanation": "Squares count as rectangles. Sorted by size, from the smallest: 12 + 14 + 4 + 4 + 2 = 36 rectangles."
+  },
+  {
+    "subject": "mat",
+    "topic": "Figure Counting",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "How many rectangles are there in the figure? Squares count as rectangles. [[fig 200 200: L 20 40 60 40; L 20 80 60 80; L 20 120 180 120; L 20 160 180 160; L 20 40 20 160; L 60 40 60 160; L 100 120 100 160; L 140 120 140 160; L 180 120 180 160]]",
+    "options": [
+      "15",
+      "16",
+      "18",
+      "19"
+    ],
+    "answer": 0,
+    "explanation": "Every rectangle counts, squares too. Grouped by size: 6 + 5 + 3 + 1 = 15."
+  },
+  {
+    "subject": "mat",
+    "topic": "Figure Counting",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two grids with boxes of different sizes share a side. How many rectangles of all sizes does this figure contain? Squares are included. [[fig 200 200: R 40 30 120 80; L 80 30 80 110; L 120 30 120 110; L 40 70 160 70; R 40 110 120 60; L 100 110 100 170]]",
+    "options": [
+      "21",
+      "22",
+      "23",
+      "25"
+    ],
+    "answer": 2,
+    "explanation": "Squares count as rectangles. 8 rectangles are single pieces not cut by any line, and 15 more are made of two or more pieces: 8 + 15 = 23."
+  },
+  {
+    "subject": "mat",
+    "topic": "Figure Counting",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Both diagonals of the rectangle are drawn, with extra lines parallel to its sides. How many rectangles of all sizes does this figure contain? Squares are included. [[fig 200 200: R 20 40 160 120; L 20 40 180 160; L 180 40 20 160; L 100 40 100 160; L 20 70 180 70]]",
+    "options": [
+      "9",
+      "11",
+      "12",
+      "13"
+    ],
+    "answer": 0,
+    "explanation": "Squares count as rectangles. Sorted by size, from the smallest: 2 + 1 + 2 + 2 + 1 + 1 = 9 rectangles."
+  },
+  {
+    "subject": "mat",
+    "topic": "Figure Counting",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "How many rectangles are there in the figure? Squares count as rectangles. [[fig 200 200: R 60 20 80 160; L 100 20 100 180; L 60 60 140 60; L 60 100 140 100; L 60 140 140 140; L 60 20 140 180]]",
+    "options": [
+      "26",
+      "29",
+      "30",
+      "31"
+    ],
+    "answer": 2,
+    "explanation": "Squares count as rectangles. 4 rectangles are single pieces not cut by any line, and 26 more are made of two or more pieces: 4 + 26 = 30."
+  },
+  {
+    "subject": "mat",
+    "topic": "Figure Counting",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The figure shows window frames, each divided by a cross. Squares are rectangles too. How many rectangles can you count in the figure below? [[fig 200 160: R 32 35 60 90; L 62 35 62 125; L 32 80 92 80; R 108 35 60 90; L 108 65 168 65; L 108 95 168 95]]",
+    "options": [
+      "7",
+      "15",
+      "18",
+      "19"
+    ],
+    "answer": 1,
+    "explanation": "Counting the squares as well and grouping by size: 4 + 3 + 4 + 2 + 2 = 15 rectangles."
+  },
+  {
+    "subject": "mat",
+    "topic": "Figure Counting",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A U-shaped figure is divided into unit squares. How many rectangles are there in the figure? Squares count as rectangles. [[fig 200 200: L 25 50 75 50; L 125 50 175 50; L 25 100 175 100; L 25 150 175 150; L 25 50 25 150; L 75 50 75 150; L 125 50 125 150; L 175 50 175 150]]",
+    "options": [
+      "7",
+      "8",
+      "10",
+      "13"
+    ],
+    "answer": 2,
+    "explanation": "Squares count as rectangles. Sorted by size, from the smallest: 5 + 4 + 1 = 10 rectangles."
+  },
+  {
+    "subject": "mat",
+    "topic": "Figure Counting",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The figure shows window frames, each divided by a cross. How many rectangles are there in the figure? Squares count as rectangles. [[fig 200 160: R 24 40 40 80; L 24 80 64 80; R 80 40 40 80; L 100 40 100 120; L 80 80 120 80; R 136 40 40 80; L 136 80 176 80]]",
+    "options": [
+      "13",
+      "15",
+      "18",
+      "19"
+    ],
+    "answer": 1,
+    "explanation": "Every rectangle counts, squares too. Grouped by size: 4 + 8 + 3 = 15."
+  },
+  {
+    "subject": "mat",
+    "topic": "Figure Counting",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A U-shaped figure is divided into unit squares. How many rectangles are there in the figure? Squares count as rectangles. [[fig 200 200: L 31 31 77 31; L 123 31 169 31; L 31 77 77 77; L 123 77 169 77; L 31 123 169 123; L 31 169 169 169; L 31 31 31 169; L 77 31 77 169; L 123 31 123 169; L 169 31 169 169]]",
+    "options": [
+      "7",
+      "13",
+      "15",
+      "16"
+    ],
+    "answer": 3,
+    "explanation": "Counting the squares as well and grouping by size: 7 + 6 + 3 = 16 rectangles."
+  },
+  {
+    "subject": "mat",
+    "topic": "Figure Counting",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The tent is drawn with poles from its top. The figure is drawn with straight lines only. How many straight lines are there in it? [[fig 200 200: P 100 20 20 160 180 160; L 100 20 100 160; L 100 20 60 160; L 100 20 140 160; L 60 90 140 90]]",
+    "options": [
+      "7",
+      "8",
+      "9",
+      "11"
+    ],
+    "answer": 0,
+    "explanation": "A line that passes straight through a corner or crossing is still one line. The figure has 2 horizontal, 1 vertical and 4 slanting lines: 7 in all."
+  },
+  {
+    "subject": "mat",
+    "topic": "Figure Counting",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The trapezium below is cut by its diagonals and other lines. How many straight lines make up this figure? [[fig 200 200: P 60 40 140 40 180 160 20 160; L 60 40 60 160; L 140 40 140 160; L 60 40 180 160; L 140 40 20 160; L 40 100 160 100]]",
+    "options": [
+      "6",
+      "7",
+      "9",
+      "12"
+    ],
+    "answer": 2,
+    "explanation": "Each straight stroke counts once, however many lines cross it. The figure has 3 horizontal, 2 vertical and 4 slanting lines: 9 in all."
+  },
+  {
+    "subject": "mat",
+    "topic": "Figure Counting",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Lines run from one corner of a square to points on the far sides. A line that runs straight on through other lines counts once. How many straight lines does the figure have? [[fig 200 200: R 20 20 160 160; L 20 20 180 100; L 20 20 100 180; L 180 20 100 180]]",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "7"
+    ],
+    "answer": 3,
+    "explanation": "Join pieces that lie on one straight line before counting. The figure has 2 horizontal, 2 vertical and 3 slanting lines: 7 in all."
+  },
+  {
+    "subject": "mat",
+    "topic": "Figure Counting",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A U-shaped figure is divided into unit squares. How many straight lines are needed to draw the figure? [[fig 208 200: L 20 58 76 58; L 132 58 188 58; L 20 86 76 86; L 132 86 188 86; L 20 114 188 114; L 20 142 188 142; L 20 58 20 142; L 48 58 48 142; L 76 58 76 142; L 104 114 104 142; L 132 58 132 142; L 160 58 160 142; L 188 58 188 142]]",
+    "options": [
+      "9",
+      "10",
+      "11",
+      "13"
+    ],
+    "answer": 3,
+    "explanation": "A line that passes straight through a corner or crossing is still one line. The figure has 6 horizontal and 7 vertical lines: 13 in all."
+  },
+  {
+    "subject": "mat",
+    "topic": "Figure Counting",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Window frames stand side by side; some panes have diagonals. How many straight lines make up this figure? [[fig 220 160: R 20 50 60 60; L 50 50 50 110; L 20 80 80 80; R 80 50 60 60; L 110 50 110 110; L 80 80 140 80; L 80 50 140 110; L 140 50 80 110; R 140 50 60 60; L 170 50 170 110; L 140 80 200 80]]",
+    "options": [
+      "10",
+      "12",
+      "14",
+      "16"
+    ],
+    "answer": 1,
+    "explanation": "Each straight stroke counts once, however many lines cross it. The figure has 3 horizontal, 7 vertical and 2 slanting lines: 12 in all."
+  },
+  {
+    "subject": "mat",
+    "topic": "Figure Counting",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The envelope is drawn with straight lines only. How many straight lines are needed to draw the figure? [[fig 200 200: R 20 40 160 120; L 20 40 100 100; L 180 40 100 100]]",
+    "options": [
+      "2",
+      "3",
+      "5",
+      "6"
+    ],
+    "answer": 3,
+    "explanation": "Join pieces that lie on one straight line before counting. The figure has 2 horizontal, 2 vertical and 2 slanting lines: 6 in all."
+  },
+  {
+    "subject": "mat",
+    "topic": "Figure Counting",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A trapezium is divided by straight lines as shown. A line that runs straight on through other lines counts once. How many straight lines does the figure have? [[fig 200 200: P 60 40 140 40 180 160 20 160; L 60 40 180 160; L 140 40 20 160; L 50 70 150 70]]",
+    "options": [
+      "7",
+      "8",
+      "10",
+      "11"
+    ],
+    "answer": 0,
+    "explanation": "A line that passes straight through a corner or crossing is still one line. The figure has 3 horizontal and 4 slanting lines: 7 in all."
+  },
+  {
+    "subject": "mat",
+    "topic": "Figure Counting",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The boat is drawn from a hull, a mast and sails. How many straight lines are needed to draw the figure? [[fig 200 200: P 20 140 180 140 150 180 50 180; P 100 20 30 120 170 120; L 100 20 100 180; L 50 180 100 140; L 150 180 100 140]]",
+    "options": [
+      "10",
+      "12",
+      "13",
+      "14"
+    ],
+    "answer": 0,
+    "explanation": "Each straight stroke counts once, however many lines cross it. The figure has 3 horizontal, 1 vertical and 6 slanting lines: 10 in all."
+  },
+  {
+    "subject": "mat",
+    "topic": "Figure Counting",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The boat is drawn from a hull, a mast and sails. How many straight lines are needed to draw the figure? [[fig 200 200: P 20 140 180 140 150 180 50 180; L 100 20 100 140; P 100 20 40 120 100 120; P 100 40 160 120 100 120]]",
+    "options": [
+      "4",
+      "6",
+      "7",
+      "8"
+    ],
+    "answer": 3,
+    "explanation": "Join pieces that lie on one straight line before counting. The figure has 3 horizontal, 1 vertical and 4 slanting lines: 8 in all."
+  },
+  {
+    "subject": "mat",
+    "topic": "Figure Counting",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The arrow is drawn with a rectangle and a triangle. The figure is drawn with straight lines only. How many straight lines are there in it? [[fig 220 200: R 20 80 120 40; P 140 40 200 100 140 160; L 20 100 200 100; L 80 80 80 120]]",
+    "options": [
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "answer": 1,
+    "explanation": "A line that passes straight through a corner or crossing is still one line. The figure has 3 horizontal, 3 vertical and 2 slanting lines: 8 in all."
+  }
+]

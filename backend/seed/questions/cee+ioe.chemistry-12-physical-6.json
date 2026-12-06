@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Energetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The enthalpies of combustion of graphite, hydrogen and liquid ethanol are $-393.5$, $-285.8$ and $-1367$ kJ/mol respectively. The standard enthalpy of formation of $\\mathrm{C_2H_5OH(l)}$ is",
+    "options": [
+      "$+277.4$ kJ/mol",
+      "$+8.4$ kJ/mol",
+      "$-277.4$ kJ/mol",
+      "$-3011.4$ kJ/mol"
+    ],
+    "answer": 2,
+    "explanation": "$\\mathrm{2C + 3H_2 + \\frac{1}{2}O_2 \\to C_2H_5OH}$: $\\Delta H_f = 2(-393.5) + 3(-285.8) - (-1367) = -277.4$ kJ/mol."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Energetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For sodium chloride: $\\Delta H_f$ of NaCl(s) $= -411$, sublimation of Na $= +108$, first ionisation energy of Na $= +496$, bond energy of $\\mathrm{Cl_2} = 242$ and electron gain enthalpy of Cl $= -349$, all in kJ/mol. The enthalpy change for $\\mathrm{Na^+(g) + Cl^-(g) \\to NaCl(s)}$ is",
+    "options": [
+      "$-908$ kJ/mol",
+      "$-787$ kJ/mol",
+      "$-1485$ kJ/mol",
+      "$-35$ kJ/mol"
+    ],
+    "answer": 1,
+    "explanation": "By Hess's law, $-411 = 108 + 496 + \\frac{242}{2} - 349 + U$, so $U = -411 - 108 - 496 - 121 + 349 = -787$ kJ/mol. Only half the Cl–Cl bond is broken per mole of NaCl."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Energetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $\\mathrm{N_2(g) + 3H_2(g) \\to 2NH_3(g)}$ at 298 K, $\\Delta H = -92.4$ kJ. The internal energy change $\\Delta U$ of this reaction is ($R = 8.314\\ \\mathrm{J\\,K^{-1}\\,mol^{-1}}$)",
+    "options": [
+      "$-97.4$ kJ",
+      "$-92.4$ kJ",
+      "$-89.9$ kJ",
+      "$-87.4$ kJ"
+    ],
+    "answer": 3,
+    "explanation": "$\\Delta n_g = 2 - 4 = -2$, so $\\Delta U = \\Delta H - \\Delta n_g RT = -92.4 + 2(8.314)(298)/1000 = -87.4$ kJ."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Energetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A gas expands from 2 L to 7 L against a constant external pressure of 2 atm. The work done on the gas is (1 L atm = 101.3 J)",
+    "options": [
+      "$+1013$ J",
+      "$-1013$ J",
+      "$-506.5$ J",
+      "$-10$ J"
+    ],
+    "answer": 1,
+    "explanation": "$w = -P_{ext}\\Delta V = -2 \\times 5 = -10$ L atm $= -10 \\times 101.3 = -1013$ J; the gas does work, so work done on it is negative."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Energetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Using the bond energies C=C 614, H–H 436, C–C 348 and C–H 413 kJ/mol, the enthalpy change for $\\mathrm{CH_2{=}CH_2(g) + H_2(g) \\to CH_3{-}CH_3(g)}$ is",
+    "options": [
+      "$+124$ kJ",
+      "$-560$ kJ",
+      "$+289$ kJ",
+      "$-124$ kJ"
+    ],
+    "answer": 3,
+    "explanation": "Broken: C=C + H–H $= 1050$ kJ. Formed: C–C + 2 C–H $= 348 + 826 = 1174$ kJ. $\\Delta H = 1050 - 1174 = -124$ kJ."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Energetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A reaction has $\\Delta H = -40$ kJ/mol and $\\Delta S = +50\\ \\mathrm{J\\,K^{-1}\\,mol^{-1}}$. Taking both as independent of temperature, the reaction is",
+    "options": [
+      "spontaneous at all temperatures",
+      "non-spontaneous at all temperatures",
+      "spontaneous only above 800 K",
+      "spontaneous only below 800 K"
+    ],
+    "answer": 0,
+    "explanation": "$\\Delta G = \\Delta H - T\\Delta S$; with $\\Delta H < 0$ and $\\Delta S > 0$ both terms are negative, so $\\Delta G < 0$ at every temperature."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Energetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of the following statements is NOT correct?",
+    "options": [
+      "In every spontaneous process the entropy of the system increases",
+      "In every spontaneous process the total entropy of the system and surroundings increases",
+      "The entropy of a perfect crystal at absolute zero is taken as zero",
+      "Entropy is a state function"
+    ],
+    "answer": 0,
+    "explanation": "The entropy of the system can fall in a spontaneous process (for example water freezing below 0 °C) if the surroundings gain more entropy; only the total entropy must rise."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Energetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "When 2.0 g of NaOH is dissolved in water the temperature of the solution rises by 5.1 °C. Taking the mass of the solution as 100 g, its specific heat as 4.18 J g⁻¹ K⁻¹ and ignoring heat loss, the enthalpy of solution of NaOH is (Na = 23, O = 16, H = 1)",
+    "options": [
+      "$-2.13$ kJ/mol",
+      "$-42.6$ kJ/mol",
+      "$+42.6$ kJ/mol",
+      "$-85.3$ kJ/mol"
+    ],
+    "answer": 1,
+    "explanation": "$q = 100 \\times 4.18 \\times 5.1 = 2132$ J for $\\frac{2.0}{40} = 0.05$ mol, so $\\Delta H = -\\frac{2.132}{0.05} = -42.6$ kJ/mol (heat released, so negative)."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Energetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For $\\mathrm{2NO_2(g) \\to N_2O_4(g)}$, $\\Delta H^\\circ = -57.2$ kJ/mol and $\\Delta S^\\circ = -175.8\\ \\mathrm{J\\,K^{-1}\\,mol^{-1}}$. Treating both as constant, which statement is correct?",
+    "options": [
+      "$\\Delta G^\\circ = -4.8$ kJ/mol at 298 K, and the reaction is spontaneous only above about 325 K",
+      "$\\Delta G^\\circ = -4.8$ kJ/mol at 298 K, and the reaction is spontaneous only below about 325 K",
+      "$\\Delta G^\\circ = -109.6$ kJ/mol at 298 K, and the reaction is spontaneous at all temperatures",
+      "$\\Delta G^\\circ = +4.8$ kJ/mol at 298 K, and the reaction is never spontaneous"
+    ],
+    "answer": 1,
+    "explanation": "$\\Delta G^\\circ = -57.2 + 298(0.1758) = -4.8$ kJ/mol. $\\Delta G^\\circ = 0$ at $T = \\frac{57200}{175.8} \\approx 325$ K; with both quantities negative, it is spontaneous below this."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Energetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The standard enthalpies of formation of $\\mathrm{Al_2O_3(s)}$ and $\\mathrm{Fe_2O_3(s)}$ are $-1676$ and $-824$ kJ/mol. In the thermite reaction $\\mathrm{2Al + Fe_2O_3 \\to Al_2O_3 + 2Fe}$, the heat released per gram of aluminium used is (Al = 27)",
+    "options": [
+      "31.6 kJ",
+      "15.8 kJ",
+      "852 kJ",
+      "62.1 kJ"
+    ],
+    "answer": 1,
+    "explanation": "$\\Delta H = -1676 - (-824) = -852$ kJ for 2 mol (54 g) of Al, so $\\frac{852}{54} = 15.8$ kJ per gram."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Energetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The enthalpy of neutralisation of HCN by NaOH is $-12.1$ kJ/mol, while that of a strong acid by a strong base is $-57.1$ kJ/mol. The enthalpy of ionisation of HCN is",
+    "options": [
+      "$-45.0$ kJ/mol",
+      "$+69.2$ kJ/mol",
+      "$-12.1$ kJ/mol",
+      "$+45.0$ kJ/mol"
+    ],
+    "answer": 3,
+    "explanation": "Part of the heat goes to ionise HCN: $-12.1 = \\Delta H_{ion} + (-57.1)$, so $\\Delta H_{ion} = +45.0$ kJ/mol."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Energetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two moles of an ideal gas are compressed isothermally and reversibly at 300 K from 1 atm to 10 atm. The work done on the gas is ($R = 8.314\\ \\mathrm{J\\,K^{-1}\\,mol^{-1}}$)",
+    "options": [
+      "5.74 kJ",
+      "11.5 kJ",
+      "4.99 kJ",
+      "23.0 kJ"
+    ],
+    "answer": 1,
+    "explanation": "$w = 2.303\\,nRT\\log\\frac{P_2}{P_1} = 2.303 \\times 2 \\times 8.314 \\times 300 \\times \\log 10 = 11.5$ kJ, positive because work is done on the gas."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Energetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For which of the following reactions is $\\Delta H$ equal to $\\Delta U$?",
+    "options": [
+      "$\\mathrm{2CO(g) + O_2(g) \\to 2CO_2(g)}$",
+      "$\\mathrm{PCl_5(g) \\to PCl_3(g) + Cl_2(g)}$",
+      "$\\mathrm{CaCO_3(s) \\to CaO(s) + CO_2(g)}$",
+      "$\\mathrm{H_2(g) + Cl_2(g) \\to 2HCl(g)}$"
+    ],
+    "answer": 3,
+    "explanation": "$\\Delta H = \\Delta U + \\Delta n_g RT$; for $\\mathrm{H_2 + Cl_2 \\to 2HCl}$, $\\Delta n_g = 2 - 2 = 0$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Energetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The correct order of increasing standard molar entropy is",
+    "options": [
+      "$\\mathrm{C(graphite) < C(diamond) < H_2O(l) < H_2O(g)}$",
+      "$\\mathrm{C(diamond) < C(graphite) < H_2O(g) < H_2O(l)}$",
+      "$\\mathrm{H_2O(l) < C(diamond) < C(graphite) < H_2O(g)}$",
+      "$\\mathrm{C(diamond) < C(graphite) < H_2O(l) < H_2O(g)}$"
+    ],
+    "answer": 3,
+    "explanation": "Diamond's rigid three-dimensional lattice is the most ordered, graphite's layers allow more motion, a liquid is more disordered than a solid and a gas most of all."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Energetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The enthalpies of combustion of graphite and diamond to $\\mathrm{CO_2}$ are $-393.5$ and $-395.4$ kJ/mol respectively. The enthalpy change for $\\mathrm{C(graphite) \\to C(diamond)}$ is",
+    "options": [
+      "$-1.9$ kJ/mol",
+      "$-788.9$ kJ/mol",
+      "$+788.9$ kJ/mol",
+      "$+1.9$ kJ/mol"
+    ],
+    "answer": 3,
+    "explanation": "Graphite $\\to$ $\\mathrm{CO_2}$ $\\to$ diamond: $\\Delta H = -393.5 - (-395.4) = +1.9$ kJ/mol."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "2 mol of $\\mathrm{PCl_5}$ is heated in a closed 2 L vessel. At equilibrium 40% of it has dissociated by $\\mathrm{PCl_5(g) \\rightleftharpoons PCl_3(g) + Cl_2(g)}$. The value of $K_c$ is",
+    "options": [
+      "0.27 mol/L",
+      "0.53 mol/L",
+      "0.16 mol/L",
+      "0.67 mol/L"
+    ],
+    "answer": 0,
+    "explanation": "At equilibrium $[\\mathrm{PCl_5}] = \\frac{1.2}{2} = 0.6$, $[\\mathrm{PCl_3}] = [\\mathrm{Cl_2}] = \\frac{0.8}{2} = 0.4$ mol/L; $K_c = \\frac{0.4 \\times 0.4}{0.6} = 0.27$ mol/L."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For $\\mathrm{N_2(g) + 3H_2(g) \\rightleftharpoons 2NH_3(g)}$ at 773 K, $K_p = 1.44 \\times 10^{-5}\\ \\mathrm{atm^{-2}}$. The value of $K_c$ at this temperature is ($R = 0.0821\\ \\mathrm{L\\,atm\\,K^{-1}\\,mol^{-1}}$)",
+    "options": [
+      "$3.6 \\times 10^{-9}\\ \\mathrm{L^2\\,mol^{-2}}$",
+      "$9.1 \\times 10^{-4}\\ \\mathrm{L^2\\,mol^{-2}}$",
+      "$1.44 \\times 10^{-5}\\ \\mathrm{L^2\\,mol^{-2}}$",
+      "$0.058\\ \\mathrm{L^2\\,mol^{-2}}$"
+    ],
+    "answer": 3,
+    "explanation": "$K_p = K_c(RT)^{\\Delta n}$ with $\\Delta n = -2$, so $K_c = K_p(RT)^2 = 1.44 \\times 10^{-5} \\times (63.46)^2 = 0.058$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $\\mathrm{H_2(g) + I_2(g) \\rightleftharpoons 2HI(g)}$, $K_c = 50$ at a certain temperature. A mixture at this temperature has $[\\mathrm{H_2}] = 0.1$, $[\\mathrm{I_2}] = 0.2$ and $[\\mathrm{HI}] = 1.0$ mol/L. Which statement is correct?",
+    "options": [
+      "The reaction proceeds forward, because $Q_c < K_c$",
+      "The reaction proceeds backward, because $Q_c > K_c$",
+      "The mixture is already at equilibrium, so no net change occurs",
+      "The reaction proceeds forward until all the iodine is used up"
+    ],
+    "answer": 2,
+    "explanation": "$Q_c = \\frac{(1.0)^2}{0.1 \\times 0.2} = 50 = K_c$, so the system is at equilibrium."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The equilibrium $\\mathrm{N_2O_4(g) \\rightleftharpoons 2NO_2(g)}$ in a sealed syringe is compressed to half its volume at constant temperature. Which statement is NOT correct?",
+    "options": [
+      "$K_c$ increases, because the equilibrium shifts towards $\\mathrm{N_2O_4}$",
+      "The equilibrium shifts towards $\\mathrm{N_2O_4}$",
+      "The concentration of $\\mathrm{NO_2}$ just after compression is doubled",
+      "The degree of dissociation of $\\mathrm{N_2O_4}$ decreases"
+    ],
+    "answer": 0,
+    "explanation": "Pressure changes shift the position of equilibrium but never change the equilibrium constant, which depends only on temperature."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "At a certain temperature $K_1 = 1.6 \\times 10^{-3}$ for $\\mathrm{N_2(g) + O_2(g) \\rightleftharpoons 2NO(g)}$ and $K_2 = 100$ for $\\mathrm{2NO(g) + O_2(g) \\rightleftharpoons 2NO_2(g)}$. At the same temperature, the equilibrium constant for $\\mathrm{NO_2(g) \\rightleftharpoons \\frac{1}{2}N_2(g) + O_2(g)}$ is",
+    "options": [
+      "0.4",
+      "6.25",
+      "0.16",
+      "2.5"
+    ],
+    "answer": 3,
+    "explanation": "Adding the two gives $\\mathrm{N_2 + 2O_2 \\rightleftharpoons 2NO_2}$ with $K = K_1K_2 = 0.16$. Reversing and halving gives $K = (0.16)^{-1/2} = 2.5$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For $\\mathrm{N_2O_4(g) \\rightleftharpoons 2NO_2(g)}$, $K_p = 0.5$ atm at a certain temperature. At this temperature and a total pressure of 1 atm, the degree of dissociation of $\\mathrm{N_2O_4}$ is",
+    "options": [
+      "50.0%",
+      "35.4%",
+      "11.1%",
+      "33.3%"
+    ],
+    "answer": 3,
+    "explanation": "$K_p = \\frac{4\\alpha^2 P}{1 - \\alpha^2}$, so $0.5(1 - \\alpha^2) = 4\\alpha^2$, $\\alpha^2 = \\frac{0.5}{4.5} = \\frac{1}{9}$ and $\\alpha = 0.333$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $\\mathrm{CO(g) + H_2O(g) \\rightleftharpoons CO_2(g) + H_2(g)}$, $\\Delta H = -41$ kJ. Which change increases the amount of $\\mathrm{H_2}$ at equilibrium?",
+    "options": [
+      "Raising the total pressure",
+      "Lowering the temperature",
+      "Adding a catalyst",
+      "Adding helium at constant volume"
+    ],
+    "answer": 1,
+    "explanation": "The forward reaction is exothermic, so cooling favours it. With equal moles of gas on both sides, pressure has no effect; a catalyst and an inert gas at constant volume do not shift the equilibrium."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "1 mol of A and 2 mol of B are placed in a 1 L vessel and the equilibrium $\\mathrm{A(g) + B(g) \\rightleftharpoons C(g) + D(g)}$ is set up. If $K_c = 1$, the amount of C at equilibrium is",
+    "options": [
+      "0.50 mol",
+      "1.00 mol",
+      "0.67 mol",
+      "0.33 mol"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{x^2}{(1 - x)(2 - x)} = 1$ gives $x^2 = 2 - 3x + x^2$, so $x = \\frac{2}{3} = 0.67$ mol."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "At 500 K, for which of the following equilibria is $K_p$ greater than $K_c$ (pressures in atm, concentrations in mol/L)?",
+    "options": [
+      "$\\mathrm{H_2(g) + I_2(g) \\rightleftharpoons 2HI(g)}$",
+      "$\\mathrm{N_2(g) + 3H_2(g) \\rightleftharpoons 2NH_3(g)}$",
+      "$\\mathrm{2SO_2(g) + O_2(g) \\rightleftharpoons 2SO_3(g)}$",
+      "$\\mathrm{PCl_5(g) \\rightleftharpoons PCl_3(g) + Cl_2(g)}$"
+    ],
+    "answer": 3,
+    "explanation": "$K_p = K_c(RT)^{\\Delta n}$ and $RT = 41$ at 500 K, so $K_p > K_c$ only when $\\Delta n > 0$; for the $\\mathrm{PCl_5}$ dissociation $\\Delta n = +1$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Solid $\\mathrm{NH_4HS}$ is placed in an evacuated flask and the equilibrium $\\mathrm{NH_4HS(s) \\rightleftharpoons NH_3(g) + H_2S(g)}$ is set up. If the total pressure at equilibrium is 0.6 atm, $K_p$ is",
+    "options": [
+      "$0.09\\ \\mathrm{atm^2}$",
+      "$0.36\\ \\mathrm{atm^2}$",
+      "$0.30\\ \\mathrm{atm^2}$",
+      "$0.18\\ \\mathrm{atm^2}$"
+    ],
+    "answer": 0,
+    "explanation": "The two gases form in equal amounts, so each has a partial pressure of 0.3 atm; $K_p = 0.3 \\times 0.3 = 0.09\\ \\mathrm{atm^2}$ (the solid does not appear)."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Argon is added to the equilibrium mixture $\\mathrm{PCl_5(g) \\rightleftharpoons PCl_3(g) + Cl_2(g)}$ at constant total pressure and temperature. As a result,",
+    "options": [
+      "the equilibrium is not affected at all",
+      "more $\\mathrm{PCl_5}$ is formed",
+      "the volume increases and more $\\mathrm{PCl_5}$ dissociates",
+      "$K_p$ increases"
+    ],
+    "answer": 2,
+    "explanation": "At constant pressure the volume grows, the partial pressures of the reacting gases fall, and the equilibrium shifts to the side with more gas molecules."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "At equilibrium in $\\mathrm{2SO_2(g) + O_2(g) \\rightleftharpoons 2SO_3(g)}$ the partial pressures are $\\mathrm{SO_3}$ 0.6 atm, $\\mathrm{SO_2}$ 0.3 atm and $\\mathrm{O_2}$ 0.5 atm. The value of $K_p$ is",
+    "options": [
+      "$4\\ \\mathrm{atm^{-1}}$",
+      "$0.125\\ \\mathrm{atm^{-1}}$",
+      "$8\\ \\mathrm{atm^{-1}}$",
+      "$2.4\\ \\mathrm{atm^{-1}}$"
+    ],
+    "answer": 2,
+    "explanation": "$K_p = \\frac{(0.6)^2}{(0.3)^2(0.5)} = \\frac{0.36}{0.045} = 8\\ \\mathrm{atm^{-1}}$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about the equilibrium constant is NOT correct?",
+    "options": [
+      "The equilibrium constant of an exothermic reaction increases when the temperature is raised",
+      "Its value does not depend on the initial concentrations of the reactants",
+      "Its value is not changed by a catalyst",
+      "Reversing a reaction gives an equilibrium constant equal to the reciprocal of the original"
+    ],
+    "answer": 0,
+    "explanation": "For an exothermic reaction, raising the temperature favours the backward reaction, so $K$ decreases."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Ionic Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The hydroxide ion concentration in a 0.02 M solution of acetic acid ($K_a = 1.8 \\times 10^{-5}$) at 25 °C is",
+    "options": [
+      "$6.0 \\times 10^{-4}$ M",
+      "$1.7 \\times 10^{-11}$ M",
+      "$5.6 \\times 10^{-10}$ M",
+      "$1.0 \\times 10^{-7}$ M"
+    ],
+    "answer": 1,
+    "explanation": "$[\\mathrm{H^+}] = \\sqrt{K_aC} = \\sqrt{1.8 \\times 10^{-5} \\times 0.02} = 6.0 \\times 10^{-4}$ M, so $[\\mathrm{OH^-}] = \\frac{10^{-14}}{6.0 \\times 10^{-4}} = 1.7 \\times 10^{-11}$ M."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Ionic Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "100 mL of 0.1 M NaOH is mixed with 100 mL of 0.04 M $\\mathrm{H_2SO_4}$. The pH of the resulting solution at 25 °C is",
+    "options": [
+      "12.48",
+      "12.30",
+      "2.00",
+      "12.00"
+    ],
+    "answer": 3,
+    "explanation": "$\\mathrm{OH^-} = 0.010$ mol, $\\mathrm{H^+} = 2 \\times 0.004 = 0.008$ mol; excess $\\mathrm{OH^-} = 0.002$ mol in 0.2 L $= 0.01$ M, so pOH $= 2$ and pH $= 12$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Ionic Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The molar solubility of a sparingly soluble salt $\\mathrm{M_3(XO_4)_2}$, which dissolves as $\\mathrm{3M^{2+}}$ and $\\mathrm{2XO_4^{3-}}$, is $1.0 \\times 10^{-6}$ mol/L. Its solubility product is",
+    "options": [
+      "$1.0 \\times 10^{-30}$",
+      "$1.08 \\times 10^{-28}$",
+      "$6.0 \\times 10^{-30}$",
+      "$7.2 \\times 10^{-29}$"
+    ],
+    "answer": 1,
+    "explanation": "$K_{sp} = (3s)^3(2s)^2 = 27 \\times 4 \\times s^5 = 108 \\times 10^{-30} = 1.08 \\times 10^{-28}$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Ionic Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The solubility product of $\\mathrm{Mg(OH)_2}$ is $1.2 \\times 10^{-11}$. Its molar solubility in a solution buffered at pH 12 (25 °C) is",
+    "options": [
+      "$1.2 \\times 10^{-7}$ mol/L",
+      "$1.2 \\times 10^{-9}$ mol/L",
+      "$1.4 \\times 10^{-4}$ mol/L",
+      "$1.2 \\times 10^{-5}$ mol/L"
+    ],
+    "answer": 0,
+    "explanation": "At pH 12, $[\\mathrm{OH^-}] = 10^{-2}$ M, so $s = \\frac{K_{sp}}{[\\mathrm{OH^-}]^2} = \\frac{1.2 \\times 10^{-11}}{10^{-4}} = 1.2 \\times 10^{-7}$ mol/L."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Ionic Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "One litre of a buffer contains 0.1 mol of $\\mathrm{CH_3COOH}$ and 0.1 mol of $\\mathrm{CH_3COONa}$ ($\\mathrm{p}K_a = 4.74$). After 0.02 mol of HCl is added (volume change negligible), the pH is",
+    "options": [
+      "4.92",
+      "4.74",
+      "4.56",
+      "3.74"
+    ],
+    "answer": 2,
+    "explanation": "HCl turns acetate into acetic acid: acid $= 0.12$ mol, salt $= 0.08$ mol. pH $= 4.74 + \\log\\frac{0.08}{0.12} = 4.74 - 0.18 = 4.56$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Ionic Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The pH of a 0.01 M solution of ammonium chloride at 25 °C is ($K_b$ of $\\mathrm{NH_3} = 1.8 \\times 10^{-5}$)",
+    "options": [
+      "8.37",
+      "3.37",
+      "6.63",
+      "5.63"
+    ],
+    "answer": 3,
+    "explanation": "$[\\mathrm{H^+}] = \\sqrt{\\frac{K_w C}{K_b}} = \\sqrt{\\frac{10^{-14} \\times 0.01}{1.8 \\times 10^{-5}}} = 2.36 \\times 10^{-6}$ M, so pH $= 5.63$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Ionic Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An aqueous solution of which salt is nearly neutral, although the salt itself hydrolyses? ($K_a$ of $\\mathrm{CH_3COOH}$ and $K_b$ of $\\mathrm{NH_3}$ are both $1.8 \\times 10^{-5}$)",
+    "options": [
+      "$\\mathrm{NH_4Cl}$",
+      "$\\mathrm{CH_3COONa}$",
+      "$\\mathrm{Na_2CO_3}$",
+      "$\\mathrm{CH_3COONH_4}$"
+    ],
+    "answer": 3,
+    "explanation": "Both ions of ammonium acetate hydrolyse, and since $K_a = K_b$ the $\\mathrm{H^+}$ and $\\mathrm{OH^-}$ formed balance, giving pH close to 7."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Ionic Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The solubility products of four silver salts at 25 °C are AgCl $1.8 \\times 10^{-10}$, AgBr $5.0 \\times 10^{-13}$, AgI $8.3 \\times 10^{-17}$ and $\\mathrm{Ag_2CrO_4}$ $1.1 \\times 10^{-12}$. The salt with the highest molar solubility in water is",
+    "options": [
+      "AgCl",
+      "AgBr",
+      "$\\mathrm{Ag_2CrO_4}$",
+      "AgI"
+    ],
+    "answer": 2,
+    "explanation": "For $\\mathrm{Ag_2CrO_4}$, $s = \\sqrt[3]{K_{sp}/4} = 6.5 \\times 10^{-5}$ mol/L, larger than $\\sqrt{1.8 \\times 10^{-10}} = 1.3 \\times 10^{-5}$ mol/L for AgCl. Salts of different formula types cannot be compared by $K_{sp}$ alone."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Ionic Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A 0.05 M solution of a weak monobasic acid has pH 3.0 at 25 °C. The dissociation constant of the acid is about",
+    "options": [
+      "$2.0 \\times 10^{-2}$",
+      "$1.0 \\times 10^{-6}$",
+      "$2.0 \\times 10^{-5}$",
+      "$5.0 \\times 10^{-8}$"
+    ],
+    "answer": 2,
+    "explanation": "$[\\mathrm{H^+}] = 10^{-3}$ M, so $K_a = \\frac{(10^{-3})^2}{0.05 - 0.001} = 2.0 \\times 10^{-5}$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Ionic Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "$K_b$ of ammonia at 25 °C is $1.8 \\times 10^{-5}$. The acid dissociation constant of its conjugate acid, $\\mathrm{NH_4^+}$, is",
+    "options": [
+      "$5.6 \\times 10^{-10}$",
+      "$1.8 \\times 10^{-19}$",
+      "$1.8 \\times 10^{-5}$",
+      "$5.6 \\times 10^{-9}$"
+    ],
+    "answer": 0,
+    "explanation": "For a conjugate pair $K_aK_b = K_w$, so $K_a = \\frac{10^{-14}}{1.8 \\times 10^{-5}} = 5.6 \\times 10^{-10}$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Ionic Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A sodium hydroxide solution of pH 12 at 25 °C is diluted to 100 times its volume with water. The pH of the diluted solution is",
+    "options": [
+      "14",
+      "11",
+      "7",
+      "10"
+    ],
+    "answer": 3,
+    "explanation": "$[\\mathrm{OH^-}]$ falls from $10^{-2}$ to $10^{-4}$ M, so pOH $= 4$ and pH $= 10$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Ionic Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A solution is 0.01 M in both $\\mathrm{Cl^-}$ and $\\mathrm{CrO_4^{2-}}$. Solid $\\mathrm{AgNO_3}$ is added slowly. Given $K_{sp}(\\mathrm{AgCl}) = 1.8 \\times 10^{-10}$ and $K_{sp}(\\mathrm{Ag_2CrO_4}) = 1.1 \\times 10^{-12}$, which statement is correct?",
+    "options": [
+      "AgCl precipitates first, when $[\\mathrm{Ag^+}]$ reaches $1.8 \\times 10^{-8}$ M",
+      "$\\mathrm{Ag_2CrO_4}$ precipitates first, because its $K_{sp}$ is smaller",
+      "AgCl precipitates first, when $[\\mathrm{Ag^+}]$ reaches $1.3 \\times 10^{-5}$ M",
+      "Both begin to precipitate at the same $[\\mathrm{Ag^+}]$"
+    ],
+    "answer": 0,
+    "explanation": "AgCl needs $[\\mathrm{Ag^+}] = \\frac{1.8 \\times 10^{-10}}{0.01} = 1.8 \\times 10^{-8}$ M; $\\mathrm{Ag_2CrO_4}$ needs $\\sqrt{\\frac{1.1 \\times 10^{-12}}{0.01}} = 1.0 \\times 10^{-5}$ M, so AgCl comes down first."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Ionic Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A weak monobasic acid is 20% ionised in its 0.01 M solution. Using Ostwald's dilution law without neglecting $\\alpha$ in the denominator, its dissociation constant is",
+    "options": [
+      "$4.0 \\times 10^{-4}$",
+      "$2.0 \\times 10^{-3}$",
+      "$5.0 \\times 10^{-4}$",
+      "$3.2 \\times 10^{-4}$"
+    ],
+    "answer": 2,
+    "explanation": "$K_a = \\frac{\\alpha^2 C}{1 - \\alpha} = \\frac{(0.2)^2(0.01)}{0.8} = 5.0 \\times 10^{-4}$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Ionic Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The correct order of increasing pH of 0.1 M aqueous solutions of these salts is",
+    "options": [
+      "$\\mathrm{NaCl < NH_4Cl < CH_3COONa < Na_2CO_3}$",
+      "$\\mathrm{NH_4Cl < NaCl < Na_2CO_3 < CH_3COONa}$",
+      "$\\mathrm{NH_4Cl < NaCl < CH_3COONa < Na_2CO_3}$",
+      "$\\mathrm{Na_2CO_3 < CH_3COONa < NaCl < NH_4Cl}$"
+    ],
+    "answer": 2,
+    "explanation": "$\\mathrm{NH_4Cl}$ is acidic, NaCl neutral; carbonate is the conjugate base of the much weaker acid $\\mathrm{HCO_3^-}$, so it is more basic than acetate."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Ionic Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The most suitable indicator for titrating acetic acid with sodium hydroxide solution is",
+    "options": [
+      "Phenolphthalein",
+      "Methyl orange",
+      "Methyl red",
+      "Bromophenol blue"
+    ],
+    "answer": 0,
+    "explanation": "At the end point the solution contains sodium acetate and is basic (pH about 8 to 9), which lies in phenolphthalein's range of 8.3 to 10."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Ionic Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about an acetic acid–sodium acetate buffer is NOT correct?",
+    "options": [
+      "Diluting it ten times with water lowers its pH by one unit",
+      "Its pH stays nearly constant when a little strong acid is added",
+      "It works best when its pH is close to the $\\mathrm{p}K_a$ of acetic acid",
+      "Added hydroxide ions are removed by the acetic acid present"
+    ],
+    "answer": 0,
+    "explanation": "pH $= \\mathrm{p}K_a + \\log\\frac{[\\text{salt}]}{[\\text{acid}]}$ depends only on the ratio, which dilution does not change, so the pH stays almost the same."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Electrochemistry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Given $E^\\circ(\\mathrm{Mg^{2+}/Mg}) = -2.37$ V and $E^\\circ(\\mathrm{Ag^+/Ag}) = +0.80$ V, the EMF at 25 °C of the cell $\\mathrm{Mg\\,|\\,Mg^{2+}(0.001\\ M)\\,\\|\\,Ag^+(0.01\\ M)\\,|\\,Ag}$ is",
+    "options": [
+      "3.14 V",
+      "3.20 V",
+      "3.17 V",
+      "3.11 V"
+    ],
+    "answer": 0,
+    "explanation": "$E^\\circ = 0.80 + 2.37 = 3.17$ V; for $\\mathrm{Mg + 2Ag^+ \\to Mg^{2+} + 2Ag}$, $Q = \\frac{0.001}{(0.01)^2} = 10$, so $E = 3.17 - \\frac{0.0591}{2}\\log 10 = 3.14$ V."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Electrochemistry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The standard Gibbs energy change of a cell reaction in which one electron is transferred is $-57.9$ kJ/mol. The standard EMF of the cell is (1 F = 96500 C/mol)",
+    "options": [
+      "0.30 V",
+      "1.20 V",
+      "0.06 V",
+      "0.60 V"
+    ],
+    "answer": 3,
+    "explanation": "$\\Delta G^\\circ = -nFE^\\circ$, so $E^\\circ = \\frac{57900}{1 \\times 96500} = 0.60$ V."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Electrochemistry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A current of 0.5 A flows through a wire for 32.1 minutes. The number of electrons that pass is about (1 F = 96500 C, $N_A = 6.022 \\times 10^{23}$)",
+    "options": [
+      "$6.0 \\times 10^{21}$",
+      "$1.0 \\times 10^{20}$",
+      "$6.0 \\times 10^{23}$",
+      "$3.0 \\times 10^{21}$"
+    ],
+    "answer": 0,
+    "explanation": "$Q = 0.5 \\times 32.1 \\times 60 = 963$ C $= 0.00998$ F; electrons $= 0.00998 \\times 6.022 \\times 10^{23} = 6.0 \\times 10^{21}$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Electrochemistry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A conductivity cell with cell constant $1.25\\ \\mathrm{cm^{-1}}$ has a resistance of 250 Ω when filled with a 0.02 M electrolyte solution. The molar conductivity of the solution is",
+    "options": [
+      "$0.25\\ \\mathrm{S\\,cm^2\\,mol^{-1}}$",
+      "$250\\ \\mathrm{S\\,cm^2\\,mol^{-1}}$",
+      "$500\\ \\mathrm{S\\,cm^2\\,mol^{-1}}$",
+      "$125\\ \\mathrm{S\\,cm^2\\,mol^{-1}}$"
+    ],
+    "answer": 1,
+    "explanation": "$\\kappa = \\frac{G^*}{R} = \\frac{1.25}{250} = 0.005\\ \\mathrm{S\\,cm^{-1}}$; $\\Lambda_m = \\frac{1000\\kappa}{C} = \\frac{1000 \\times 0.005}{0.02} = 250\\ \\mathrm{S\\,cm^2\\,mol^{-1}}$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Electrochemistry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The conductivity of a saturated solution of AgCl, after subtracting that of the water, is $1.383 \\times 10^{-6}\\ \\mathrm{S\\,cm^{-1}}$ at 25 °C. The limiting molar conductivity of AgCl is $138.3\\ \\mathrm{S\\,cm^2\\,mol^{-1}}$. The solubility product of AgCl is",
+    "options": [
+      "$1.0 \\times 10^{-5}$",
+      "$1.0 \\times 10^{-16}$",
+      "$2.0 \\times 10^{-10}$",
+      "$1.0 \\times 10^{-10}$"
+    ],
+    "answer": 3,
+    "explanation": "$s = \\frac{1000\\kappa}{\\Lambda_m^\\circ} = \\frac{1000 \\times 1.383 \\times 10^{-6}}{138.3} = 1.0 \\times 10^{-5}$ mol/L, so $K_{sp} = s^2 = 1.0 \\times 10^{-10}$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Electrochemistry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The standard reduction potentials of $\\mathrm{Mg^{2+}/Mg}$, $\\mathrm{Zn^{2+}/Zn}$, $\\mathrm{Fe^{2+}/Fe}$, $\\mathrm{Cu^{2+}/Cu}$, $\\mathrm{Ag^+/Ag}$ and $\\mathrm{Au^{3+}/Au}$ are $-2.37$, $-0.76$, $-0.44$, $+0.34$, $+0.80$ and $+1.50$ V. Which of the metals magnesium, iron, silver and gold displaces copper from $\\mathrm{CuSO_4}$ solution but cannot displace zinc from $\\mathrm{ZnSO_4}$ solution?",
+    "options": [
+      "Iron",
+      "Magnesium",
+      "Silver",
+      "Gold"
+    ],
+    "answer": 0,
+    "explanation": "A metal displaces another whose reduction potential is higher than its own. Iron ($-0.44$ V) lies above copper's $+0.34$ V in reducing power but below zinc's $-0.76$ V."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Electrochemistry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Aqueous sodium sulphate is electrolysed between platinum electrodes. The products at the cathode and the anode are",
+    "options": [
+      "sodium at the cathode and oxygen at the anode",
+      "hydrogen at the cathode and $\\mathrm{SO_2}$ at the anode",
+      "hydrogen at the cathode and oxygen at the anode",
+      "sodium at the cathode and $\\mathrm{SO_3}$ at the anode"
+    ],
+    "answer": 2,
+    "explanation": "Water is reduced more easily than $\\mathrm{Na^+}$ and oxidised more easily than $\\mathrm{SO_4^{2-}}$, so the net change is the electrolysis of water."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Electrochemistry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the rusting of iron and its prevention is NOT correct?",
+    "options": [
+      "Rusting is an electrochemical process that needs both water and oxygen",
+      "In galvanised iron, zinc corrodes in place of iron even when the coating is scratched",
+      "Iron joined to a block of magnesium is protected because magnesium acts as the anode",
+      "A scratched tin coating still protects the exposed iron, because tin corrodes in place of iron"
+    ],
+    "answer": 3,
+    "explanation": "Tin is less reactive than iron, so at a scratch iron becomes the anode and rusts faster; zinc and magnesium protect iron as sacrificial anodes."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Electrochemistry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two cells, one with $\\mathrm{CuSO_4}$ solution and one with dilute $\\mathrm{H_2SO_4}$, are connected in series. When 3.175 g of copper is deposited in the first, the volume of hydrogen set free in the second, measured at STP, is (Cu = 63.5, molar volume = 22.4 L)",
+    "options": [
+      "1.12 L",
+      "0.56 L",
+      "2.24 L",
+      "0.112 L"
+    ],
+    "answer": 0,
+    "explanation": "Cu deposited $= \\frac{3.175}{63.5} = 0.05$ mol $= 0.1$ F. The same 0.1 F gives 0.05 mol $\\mathrm{H_2}$ $= 0.05 \\times 22.4 = 1.12$ L."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Electrochemistry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A hydrogen electrode ($p_{\\mathrm{H_2}} = 1$ bar) dipped in a solution of unknown pH is joined to a standard hydrogen electrode, which acts as the cathode. If the EMF of the cell at 25 °C is 0.2955 V, the pH of the solution is",
+    "options": [
+      "3",
+      "9",
+      "7",
+      "5"
+    ],
+    "answer": 3,
+    "explanation": "$E_{cell} = 0 - (-0.0591\\,\\mathrm{pH}) = 0.0591\\,\\mathrm{pH}$, so pH $= \\frac{0.2955}{0.0591} = 5$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Electrochemistry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A current of 4 A is passed through molten NaCl. The time needed to liberate 0.1 mol of chlorine gas at the anode is (1 F = 96500 C)",
+    "options": [
+      "4825 s",
+      "2412.5 s",
+      "9650 s",
+      "482.5 s"
+    ],
+    "answer": 0,
+    "explanation": "$\\mathrm{2Cl^- \\to Cl_2 + 2e^-}$, so 0.1 mol $\\mathrm{Cl_2}$ needs 0.2 F $= 19300$ C; $t = \\frac{19300}{4} = 4825$ s."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Electrochemistry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The reduction potential at 25 °C of a zinc rod dipped in 0.01 M $\\mathrm{ZnSO_4}$ solution is ($E^\\circ(\\mathrm{Zn^{2+}/Zn}) = -0.76$ V)",
+    "options": [
+      "$-0.701$ V",
+      "$-0.878$ V",
+      "$-0.819$ V",
+      "$-0.760$ V"
+    ],
+    "answer": 2,
+    "explanation": "$E = E^\\circ + \\frac{0.0591}{2}\\log[\\mathrm{Zn^{2+}}] = -0.76 + 0.0296 \\times (-2) = -0.819$ V."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Electrochemistry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In the ordinary dry cell (Leclanché cell), the anode is",
+    "options": [
+      "the carbon (graphite) rod",
+      "the zinc container",
+      "the $\\mathrm{MnO_2}$ paste",
+      "the $\\mathrm{NH_4Cl}$ paste"
+    ],
+    "answer": 1,
+    "explanation": "Zinc is oxidised, $\\mathrm{Zn \\to Zn^{2+} + 2e^-}$, so the zinc case is the anode; the graphite rod in contact with $\\mathrm{MnO_2}$ is the cathode."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Electrochemistry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which ion has the highest limiting molar conductivity in water at 25 °C?",
+    "options": [
+      "$\\mathrm{K^+}$",
+      "$\\mathrm{H^+}$",
+      "$\\mathrm{Na^+}$",
+      "$\\mathrm{Li^+}$"
+    ],
+    "answer": 1,
+    "explanation": "$\\mathrm{H^+}$ moves by passing protons along hydrogen-bonded water molecules (the Grotthuss mechanism), so its conductivity is several times that of any metal ion."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Electrochemistry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "1930 C of electricity deposits 0.18 g of a trivalent metal from its molten salt. The atomic mass of the metal is (1 F = 96500 C)",
+    "options": [
+      "27",
+      "9",
+      "13.5",
+      "81"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{1930}{96500} = 0.02$ F deposits $\\frac{0.02}{3}$ mol of a trivalent metal, so $M = \\frac{0.18 \\times 3}{0.02} = 27$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Electrochemistry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Given $E^\\circ(\\mathrm{Cl_2/Cl^-}) = +1.36$ V, $E^\\circ(\\mathrm{Br_2/Br^-}) = +1.07$ V and $E^\\circ(\\mathrm{I_2/I^-}) = +0.54$ V, which reaction does NOT take place under standard conditions?",
+    "options": [
+      "$\\mathrm{Cl_2 + 2Br^- \\to 2Cl^- + Br_2}$",
+      "$\\mathrm{Cl_2 + 2I^- \\to 2Cl^- + I_2}$",
+      "$\\mathrm{Br_2 + 2Cl^- \\to 2Br^- + Cl_2}$",
+      "$\\mathrm{Br_2 + 2I^- \\to 2Br^- + I_2}$"
+    ],
+    "answer": 2,
+    "explanation": "For $\\mathrm{Br_2}$ oxidising $\\mathrm{Cl^-}$, $E^\\circ_{cell} = 1.07 - 1.36 = -0.29$ V, which is negative, so it is not spontaneous."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Kinetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The first-order reaction $\\mathrm{A \\to products}$, with $-\\frac{d[\\mathrm{A}]}{dt} = k[\\mathrm{A}]$, has a half-life of 15 min. The percentage of A left unreacted after 1 hour is",
+    "options": [
+      "25%",
+      "12.5%",
+      "6.25%",
+      "93.75%"
+    ],
+    "answer": 2,
+    "explanation": "1 hour is 4 half-lives, so the fraction left is $(\\frac{1}{2})^4 = \\frac{1}{16} = 6.25\\%$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Kinetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In the first-order reaction $\\mathrm{A \\to products}$, 25% of A reacts in 10 min. The rate constant is",
+    "options": [
+      "$0.0125\\ \\mathrm{min^{-1}}$",
+      "$0.0288\\ \\mathrm{min^{-1}}$",
+      "$0.139\\ \\mathrm{min^{-1}}$",
+      "$0.025\\ \\mathrm{min^{-1}}$"
+    ],
+    "answer": 1,
+    "explanation": "$k = \\frac{2.303}{t}\\log\\frac{[\\mathrm{A}]_0}{[\\mathrm{A}]} = \\frac{2.303}{10}\\log\\frac{100}{75} = 0.0288\\ \\mathrm{min^{-1}}$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Kinetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For the zero-order reaction $\\mathrm{A \\to products}$, $-\\frac{d[\\mathrm{A}]}{dt} = k$ with $k = 0.02\\ \\mathrm{mol\\,L^{-1}\\,min^{-1}}$. If $[\\mathrm{A}]_0 = 0.6$ mol/L, the time needed for A to be used up completely is",
+    "options": [
+      "15 min",
+      "34.7 min",
+      "30 min",
+      "60 min"
+    ],
+    "answer": 2,
+    "explanation": "For zero order $[\\mathrm{A}] = [\\mathrm{A}]_0 - kt$, so $[\\mathrm{A}] = 0$ when $t = \\frac{0.6}{0.02} = 30$ min."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Kinetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For $\\mathrm{A \\to products}$, $-\\frac{d[\\mathrm{A}]}{dt} = k[\\mathrm{A}]^2$ with $k = 0.04\\ \\mathrm{L\\,mol^{-1}\\,min^{-1}}$. The time taken for $[\\mathrm{A}]$ to fall from 0.5 mol/L to 0.2 mol/L is",
+    "options": [
+      "7.5 min",
+      "75 min",
+      "22.9 min",
+      "50 min"
+    ],
+    "answer": 1,
+    "explanation": "$\\frac{1}{[\\mathrm{A}]} - \\frac{1}{[\\mathrm{A}]_0} = kt$: $5 - 2 = 0.04t$, so $t = 75$ min."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Kinetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A reaction has an activation energy of 60 kJ/mol. By what factor does its rate constant increase when the temperature rises from 300 K to 320 K? ($R = 8.314\\ \\mathrm{J\\,K^{-1}\\,mol^{-1}}$)",
+    "options": [
+      "About 2.0",
+      "About 1.5",
+      "About 9.0",
+      "About 4.5"
+    ],
+    "answer": 3,
+    "explanation": "$\\log\\frac{k_2}{k_1} = \\frac{E_a}{2.303R}\\left(\\frac{1}{T_1} - \\frac{1}{T_2}\\right) = \\frac{60000}{2.303 \\times 8.314} \\times \\frac{20}{96000} = 0.653$, so $\\frac{k_2}{k_1} = 4.5$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Kinetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For a reaction $\\mathrm{A \\to products}$, halving the initial concentration of A doubles the half-life. The order of the reaction is",
+    "options": [
+      "0",
+      "2",
+      "1",
+      "3"
+    ],
+    "answer": 1,
+    "explanation": "$t_{1/2} \\propto [\\mathrm{A}]_0^{1-n}$. Halving $[\\mathrm{A}]_0$ doubles $t_{1/2}$ only if $1 - n = -1$, that is $n = 2$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Kinetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Initial rates of $\\mathrm{A + B \\to products}$ are: $[\\mathrm{A}] = 0.1$, $[\\mathrm{B}] = 0.1$ mol/L, rate $2 \\times 10^{-3}$; $[\\mathrm{A}] = 0.2$, $[\\mathrm{B}] = 0.1$, rate $4 \\times 10^{-3}$; $[\\mathrm{A}] = 0.1$, $[\\mathrm{B}] = 0.2$, rate $8 \\times 10^{-3}\\ \\mathrm{mol\\,L^{-1}\\,s^{-1}}$. The rate constant is",
+    "options": [
+      "$0.2\\ \\mathrm{L\\,mol^{-1}\\,s^{-1}}$",
+      "$2\\ \\mathrm{L^2\\,mol^{-2}\\,s^{-1}}$",
+      "$20\\ \\mathrm{L^2\\,mol^{-2}\\,s^{-1}}$",
+      "$4\\ \\mathrm{L^2\\,mol^{-2}\\,s^{-1}}$"
+    ],
+    "answer": 1,
+    "explanation": "Doubling A doubles the rate (first order in A); doubling B quadruples it (second order in B). $k = \\frac{2 \\times 10^{-3}}{(0.1)(0.1)^2} = 2\\ \\mathrm{L^2\\,mol^{-2}\\,s^{-1}}$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Kinetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In the decomposition $\\mathrm{2N_2O_5(g) \\to 4NO_2(g) + O_2(g)}$, oxygen is formed at $2.5 \\times 10^{-5}\\ \\mathrm{mol\\,L^{-1}\\,s^{-1}}$. The rate at which $\\mathrm{N_2O_5}$ is used up is",
+    "options": [
+      "$5.0 \\times 10^{-5}\\ \\mathrm{mol\\,L^{-1}\\,s^{-1}}$",
+      "$1.25 \\times 10^{-5}\\ \\mathrm{mol\\,L^{-1}\\,s^{-1}}$",
+      "$1.0 \\times 10^{-4}\\ \\mathrm{mol\\,L^{-1}\\,s^{-1}}$",
+      "$2.5 \\times 10^{-5}\\ \\mathrm{mol\\,L^{-1}\\,s^{-1}}$"
+    ],
+    "answer": 0,
+    "explanation": "$-\\frac{1}{2}\\frac{d[\\mathrm{N_2O_5}]}{dt} = \\frac{d[\\mathrm{O_2}]}{dt}$, so $-\\frac{d[\\mathrm{N_2O_5}]}{dt} = 2 \\times 2.5 \\times 10^{-5} = 5.0 \\times 10^{-5}\\ \\mathrm{mol\\,L^{-1}\\,s^{-1}}$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Kinetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about a catalyst is NOT correct?",
+    "options": [
+      "It makes the enthalpy change of the reaction more negative",
+      "It speeds up the forward and backward reactions equally",
+      "It lowers the activation energy",
+      "It is left chemically unchanged at the end of the reaction"
+    ],
+    "answer": 0,
+    "explanation": "A catalyst only offers a lower-energy path; the energies of reactants and products, and so $\\Delta H$, are unchanged."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Kinetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A plot of $\\ln k$ against $\\frac{1}{T}$ for a reaction is a straight line of slope $-12000$ K. The activation energy of the reaction is ($R = 8.314\\ \\mathrm{J\\,K^{-1}\\,mol^{-1}}$)",
+    "options": [
+      "229.8 kJ/mol",
+      "99.8 kJ/mol",
+      "12.0 kJ/mol",
+      "1.44 kJ/mol"
+    ],
+    "answer": 1,
+    "explanation": "$\\ln k = \\ln A - \\frac{E_a}{RT}$, so slope $= -\\frac{E_a}{R}$ and $E_a = 12000 \\times 8.314 = 99.8$ kJ/mol."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Kinetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The gas-phase reaction $\\mathrm{A(g) \\to B(g) + C(g)}$ is first order in A. Starting with pure A at 0.4 atm in a closed vessel, the total pressure becomes 0.6 atm after 10 min at constant temperature. The rate constant is",
+    "options": [
+      "$0.0405\\ \\mathrm{min^{-1}}$",
+      "$0.1099\\ \\mathrm{min^{-1}}$",
+      "$0.0693\\ \\mathrm{min^{-1}}$",
+      "$0.0347\\ \\mathrm{min^{-1}}$"
+    ],
+    "answer": 2,
+    "explanation": "If $x$ atm of A reacts, $P_{total} = 0.4 + x = 0.6$, so $x = 0.2$ and $p_A = 0.2$ atm. $k = \\frac{2.303}{10}\\log\\frac{0.4}{0.2} = 0.0693\\ \\mathrm{min^{-1}}$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Kinetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A reaction has a rate constant with the unit $\\mathrm{L^2\\,mol^{-2}\\,s^{-1}}$. The overall order of the reaction is",
+    "options": [
+      "2",
+      "1",
+      "3",
+      "0"
+    ],
+    "answer": 2,
+    "explanation": "The unit of $k$ is $(\\mathrm{mol\\,L^{-1}})^{1-n}\\,\\mathrm{s^{-1}}$; $1 - n = -2$ gives $n = 3$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Kinetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In the first-order reaction $\\mathrm{A \\to products}$, the concentration of A falls to one-eighth of its initial value in 45 min. The half-life of the reaction is",
+    "options": [
+      "15 min",
+      "22.5 min",
+      "5.6 min",
+      "30 min"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{1}{8} = (\\frac{1}{2})^3$, so 45 min is three half-lives and $t_{1/2} = 15$ min."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Kinetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about order and molecularity is NOT correct?",
+    "options": [
+      "Molecularity is defined only for an elementary step",
+      "Order is found by experiment, not from the balanced equation",
+      "The order of a reaction can never be zero or a fraction",
+      "The molecularity of an elementary step cannot be zero"
+    ],
+    "answer": 2,
+    "explanation": "Order is an experimental quantity and may be zero or fractional; for example many surface-catalysed decompositions are zero order."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Surface Chemistry and Colloids",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For the adsorption of a gas on charcoal, a plot of $\\log\\frac{x}{m}$ against $\\log p$ is a straight line of slope 0.5 whose intercept on the $\\log\\frac{x}{m}$ axis is $\\log 2$. The value of $\\frac{x}{m}$ at a pressure of 4 atm is",
+    "options": [
+      "8",
+      "4",
+      "2",
+      "16"
+    ],
+    "answer": 1,
+    "explanation": "Freundlich: $\\log\\frac{x}{m} = \\log k + \\frac{1}{n}\\log p$, so $k = 2$, $\\frac{1}{n} = 0.5$ and $\\frac{x}{m} = 2 \\times 4^{0.5} = 4$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Surface Chemistry and Colloids",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The correct order of coagulating power of the following anions for a positively charged ferric hydroxide sol is",
+    "options": [
+      "$\\mathrm{Cl^- > SO_4^{2-} > PO_4^{3-} > [Fe(CN)_6]^{4-}}$",
+      "$\\mathrm{PO_4^{3-} > [Fe(CN)_6]^{4-} > SO_4^{2-} > Cl^-}$",
+      "$\\mathrm{[Fe(CN)_6]^{4-} > PO_4^{3-} > SO_4^{2-} > Cl^-}$",
+      "$\\mathrm{SO_4^{2-} > Cl^- > PO_4^{3-} > [Fe(CN)_6]^{4-}}$"
+    ],
+    "answer": 2,
+    "explanation": "By the Hardy–Schulze rule, the coagulating power of the oppositely charged ion rises sharply with its charge."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Surface Chemistry and Colloids",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about lyophilic and lyophobic sols is NOT correct?",
+    "options": [
+      "Lyophilic sols are reversible: the dried residue forms a sol again on adding the medium",
+      "Starch and gelatin in water form lyophilic sols",
+      "Lyophobic sols are more stable than lyophilic sols and are not easily coagulated by electrolytes",
+      "A lyophilic colloid can protect a lyophobic sol from coagulation"
+    ],
+    "answer": 2,
+    "explanation": "Lyophobic sols are held up only by their charge, so a small amount of electrolyte coagulates them; lyophilic sols are also stabilised by solvation and are the more stable ones."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Surface Chemistry and Colloids",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Soap molecules in water group together into micelles only",
+    "options": [
+      "above a certain concentration (the critical micelle concentration) and above a certain temperature (the Krafft temperature)",
+      "below the critical micelle concentration",
+      "when the solution is heated to its boiling point",
+      "when an electrolyte is added to the solution"
+    ],
+    "answer": 0,
+    "explanation": "Micelles, associated colloids, form only when both the concentration and the temperature exceed their critical values."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Surface Chemistry and Colloids",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Freshly precipitated ferric hydroxide changes into a colloidal sol when shaken with a little ferric chloride solution. This process is called",
+    "options": [
+      "Coagulation",
+      "Dialysis",
+      "Peptisation",
+      "Electrophoresis"
+    ],
+    "answer": 2,
+    "explanation": "In peptisation a precipitate is broken into colloidal particles by a small amount of electrolyte; here $\\mathrm{Fe^{3+}}$ ions are adsorbed and charge the particles."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Surface Chemistry and Colloids",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A colloidal sol is freed from dissolved crystalloids such as salts by letting them pass through a parchment membrane into running water. This method is",
+    "options": [
+      "Peptisation",
+      "Dialysis",
+      "Ultramicroscopy",
+      "Bredig's arc method"
+    ],
+    "answer": 1,
+    "explanation": "In dialysis small ions and molecules pass through the membrane, while the larger colloidal particles stay behind."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Surface Chemistry and Colloids",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A protective colloid has a gold number of 0.04. The least mass of it needed to protect 100 mL of the standard gold sol from coagulation under the gold-number test conditions is",
+    "options": [
+      "0.04 mg",
+      "4 mg",
+      "0.004 mg",
+      "0.4 mg"
+    ],
+    "answer": 3,
+    "explanation": "The gold number is the mass in milligrams that protects 10 mL of the gold sol, so 100 mL needs $10 \\times 0.04 = 0.4$ mg."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Surface Chemistry and Colloids",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Equal volumes of the following gases are shaken with the same mass of activated charcoal at the same temperature. Which gas is adsorbed to the greatest extent?",
+    "options": [
+      "$\\mathrm{H_2}$",
+      "$\\mathrm{NH_3}$",
+      "$\\mathrm{N_2}$",
+      "$\\mathrm{CH_4}$"
+    ],
+    "answer": 1,
+    "explanation": "Physical adsorption is greater for gases that liquefy easily, that is those with higher critical temperatures; $\\mathrm{NH_3}$ has the highest among these."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Nuclear Chemistry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The half-life of a radioactive isotope is 6.93 hours. The time taken for its activity to fall to one-tenth of the starting value is",
+    "options": [
+      "23.0 h",
+      "69.3 h",
+      "13.9 h",
+      "2.30 h"
+    ],
+    "answer": 0,
+    "explanation": "$\\lambda = \\frac{0.693}{6.93} = 0.1\\ \\mathrm{h^{-1}}$; $t = \\frac{2.303}{\\lambda}\\log 10 = 23.0$ h."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Nuclear Chemistry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A piece of old wood shows one-quarter of the $^{14}\\mathrm{C}$ activity of the same mass of fresh wood. Taking the half-life of $^{14}\\mathrm{C}$ as 5730 years, the age of the wood is",
+    "options": [
+      "2865 years",
+      "11460 years",
+      "22920 years",
+      "17190 years"
+    ],
+    "answer": 1,
+    "explanation": "One-quarter means two half-lives have passed: $2 \\times 5730 = 11460$ years."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Nuclear Chemistry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "When $^{27}_{13}\\mathrm{Al}$ is bombarded with alpha particles, a neutron is given out. The product nucleus is",
+    "options": [
+      "$^{30}_{14}\\mathrm{Si}$",
+      "$^{30}_{15}\\mathrm{P}$",
+      "$^{31}_{15}\\mathrm{P}$",
+      "$^{31}_{16}\\mathrm{S}$"
+    ],
+    "answer": 1,
+    "explanation": "Mass number: $27 + 4 - 1 = 30$; atomic number: $13 + 2 - 0 = 15$, which is phosphorus."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Nuclear Chemistry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A radioactive nucleus emits one alpha particle followed by two beta particles. The final nucleus is",
+    "options": [
+      "an isobar of the original nucleus",
+      "the original nucleus itself",
+      "an isotone of the original nucleus",
+      "an isotope of the original nucleus"
+    ],
+    "answer": 3,
+    "explanation": "Alpha emission lowers $Z$ by 2 and $A$ by 4; two beta emissions raise $Z$ by 2. The atomic number is restored but the mass number is 4 less, giving an isotope."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Acids Bases and Salts",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of the following is a Lewis base?",
+    "options": [
+      "$\\mathrm{BF_3}$",
+      "$\\mathrm{NH_3}$",
+      "$\\mathrm{AlCl_3}$",
+      "$\\mathrm{Fe^{3+}}$"
+    ],
+    "answer": 1,
+    "explanation": "A Lewis base donates an electron pair; ammonia has a lone pair on nitrogen, while the others accept electron pairs."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Acids Bases and Salts",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The correct order of acid strength of the hydrogen halides in water is",
+    "options": [
+      "$\\mathrm{HF > HCl > HBr > HI}$",
+      "$\\mathrm{HCl > HBr > HI > HF}$",
+      "$\\mathrm{HI > HBr > HCl > HF}$",
+      "$\\mathrm{HF > HI > HBr > HCl}$"
+    ],
+    "answer": 2,
+    "explanation": "Down the group the H–X bond becomes longer and weaker, so the proton is released more easily; HF is a weak acid."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Acids Bases and Salts",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What mass of anhydrous sodium carbonate reacts completely with 50 mL of 0.2 M hydrochloric acid, forming NaCl, $\\mathrm{CO_2}$ and water? ($\\mathrm{Na_2CO_3}$ = 106 g/mol)",
+    "options": [
+      "1.06 g",
+      "0.265 g",
+      "5.3 g",
+      "0.53 g"
+    ],
+    "answer": 3,
+    "explanation": "$\\mathrm{Na_2CO_3 + 2HCl \\to 2NaCl + H_2O + CO_2}$. HCl $= 0.05 \\times 0.2 = 0.01$ mol, so $\\mathrm{Na_2CO_3} = 0.005$ mol $= 0.005 \\times 106 = 0.53$ g."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Acids Bases and Salts",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which of the following is an acid salt?",
+    "options": [
+      "$\\mathrm{NaHSO_4}$",
+      "$\\mathrm{NaH_2PO_2}$",
+      "$\\mathrm{Na_2HPO_3}$",
+      "$\\mathrm{Mg(OH)Cl}$"
+    ],
+    "answer": 0,
+    "explanation": "$\\mathrm{NaHSO_4}$ keeps a replaceable H. In $\\mathrm{NaH_2PO_2}$ and $\\mathrm{Na_2HPO_3}$ the remaining H atoms are bonded to P and are not ionisable, so these are normal salts; $\\mathrm{Mg(OH)Cl}$ is a basic salt."
+  }
+]
