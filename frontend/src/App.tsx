@@ -1,6 +1,7 @@
 import { useEffect } from "react";
 import { BrowserRouter, Link, Route, Routes, useLocation } from "react-router-dom";
 
+import { Aurora } from "./components/Motion";
 import { Shell } from "./components/Shell";
 import { Empty } from "./components/States";
 import { CatalogProvider, SessionProvider } from "./lib/hooks";
@@ -34,6 +35,7 @@ export function App() {
   return (
     <BrowserRouter>
       <ScrollToTop />
+      <Aurora />
       <SessionProvider>
         <CatalogProvider>
           <Routes>

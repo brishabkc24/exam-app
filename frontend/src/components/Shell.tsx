@@ -6,11 +6,12 @@
  */
 
 import type { ReactNode } from "react";
-import { Link, NavLink, Outlet } from "react-router-dom";
+import { Link, NavLink, Outlet, useLocation } from "react-router-dom";
 
 import { APP_NAME } from "../lib/brand";
 import { useSession } from "../lib/hooks";
 import { ChartIcon, CrossIcon, HomeIcon, PersonIcon, SaveIcon } from "./Icons";
+import { Mark } from "./Motion";
 import { Bar, ErrorNote } from "./States";
 
 const PLACES: { to: string; label: string; icon: ReactNode }[] = [
@@ -22,6 +23,7 @@ const PLACES: { to: string; label: string; icon: ReactNode }[] = [
 
 export function Shell() {
   const session = useSession();
+  const { pathname } = useLocation();
   return (
     <div className="shell">
       <a className="skip" href="#main">
@@ -30,7 +32,8 @@ export function Shell() {
       <header className="top">
         <div className="container top__row">
           <Link className="wordmark" to="/" aria-label={`${APP_NAME}, home`}>
-            {APP_NAME}
+            <Mark />
+            <span className="grad">{APP_NAME}</span>
           </Link>
           <nav className="places places--top" aria-label="Main">
             {PLACES.map((place) => (
@@ -42,7 +45,10 @@ export function Shell() {
         </div>
       </header>
       <main id="main" className="container page">
-        {session.error && !session.user ? <ErrorNote message={session.error} onRetry={session.refresh} /> : <Outlet />}
+        {/* A new address remounts this block, so each screen rises into place. */}
+        <div key={pathname} className="page-enter">
+          {session.error && !session.user ? <ErrorNote message={session.error} onRetry={session.refresh} /> : <Outlet />}
+        </div>
       </main>
       <nav className="places places--bottom" aria-label="Main">
         {PLACES.map((place) => (

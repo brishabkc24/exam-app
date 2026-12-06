@@ -1,13 +1,16 @@
 /**
  * An exam's own page, which is also the home screen once someone has said
  * which exam they are preparing for: the subjects to practise, the interview
- * cards and the mock tests, each as a ruled row.
+ * cards and the mock tests, each as a card in the exam's colours.
  */
 
 import { useState } from "react";
+import type { CSSProperties } from "react";
 import { Link, useParams } from "react-router-dom";
 
-import { Bar, Empty, Load } from "../components/States";
+import { ClockIcon, SheetIcon } from "../components/Icons";
+import { CountText, CountUp, ExamGlyph, Flame, GoIcon, HeroScene, Ring } from "../components/Motion";
+import { Empty, Load } from "../components/States";
 import { api, get, messageOf } from "../lib/api";
 import { clock, duration, percent, plural } from "../lib/format";
 import { useCatalog, useLoad, useSession, useTitle } from "../lib/hooks";
@@ -73,36 +76,57 @@ function useMakeMine() {
   return { makeMine, error, busy };
 }
 
-/** Every exam as a row. On first use (`pick`) choosing one makes it the home screen. */
+const nth = (index: number) => ({ "--i": index }) as CSSProperties;
+
+/** Every exam as a card. On first use (`pick`) choosing one makes it the home screen. */
 function ExamList({ tracks, pick = false }: { tracks: Track[]; pick?: boolean }) {
   const { user } = useSession();
   const { makeMine, error, busy } = useMakeMine();
   if (!tracks.length) return <Empty title="No exams yet.">Exams appear here once questions have been added.</Empty>;
+  const questions = tracks.reduce((sum, track) => sum + track.subjects.reduce((n, subject) => n + subject.mcq + subject.qa, 0), 0);
+  const tests = tracks.reduce((sum, track) => sum + track.tests.length, 0);
   return (
     <>
-      <header className="head">
-        <h1>{pick ? "Which exam are you preparing for?" : "Exams"}</h1>
-        <p className="lead">{pick ? "Pick one to start. You can change it at any time." : "Open any exam to practise it."}</p>
-      </header>
+      <section className="hero">
+        <div className="hero__text">
+          <h1>{pick ? "Which exam are you preparing for?" : "Pick an exam to practise"}</h1>
+          <p className="lead">{pick ? "Pick one to start. You can change it at any time." : "Open any exam to practise it."}</p>
+          <ul className="hero__chips">
+            <li>
+              <CountUp value={questions} /> questions
+            </li>
+            <li>{plural(tests, "mock test")}</li>
+            <li>English and नेपाली</li>
+          </ul>
+        </div>
+        <div className="hero__scene">
+          <HeroScene />
+        </div>
+      </section>
       {error && <p className="help help--error" role="alert">{error}</p>}
-      <ul className="rows">
-        {tracks.map((track) => {
+      <ul className="examgrid">
+        {tracks.map((track, index) => {
           const count = track.subjects.reduce((sum, subject) => sum + subject.mcq + subject.qa, 0);
           const inside = (
             <>
-              <span className="row__title">{track.name}</span>
-              <span className="row__text">{track.tagline}</span>
-              <span className="row__side">
-                {user?.track === track.slug && !pick && <span className="tag">Your exam</span>}
-                {plural(count, "question")}
+              <ExamGlyph exam={track.slug} />
+              <span className="examcard__title">{track.name}</span>
+              <span className="examcard__text">{track.tagline}</span>
+              <span className="examcard__foot">
+                <span>
+                  {user?.track === track.slug && !pick ? <span className="tag">Your exam</span> : plural(count, "question")}
+                </span>
+                <span className="examcard__go">
+                  <GoIcon />
+                </span>
               </span>
             </>
           );
           return (
-            <li key={track.slug}>
+            <li key={track.slug} className="rise" style={nth(index + 1)} data-exam={track.slug}>
               {pick ? (
                 <a
-                  className="row"
+                  className="examcard"
                   href={`/exam/${track.slug}`}
                   aria-busy={busy === track.slug}
                   onClick={(event) => {
@@ -113,7 +137,7 @@ function ExamList({ tracks, pick = false }: { tracks: Track[]; pick?: boolean })
                   {inside}
                 </a>
               ) : (
-                <Link className="row" to={`/exam/${track.slug}`}>
+                <Link className="examcard" to={`/exam/${track.slug}`}>
                   {inside}
                 </Link>
               )}
@@ -140,41 +164,56 @@ function ExamView({ track, home = false }: { track: Track; home?: boolean }) {
   const practice = track.subjects.filter((subject) => subject.mcq > 0);
   const cards = track.subjects.filter((subject) => subject.qa > 0);
   const total = practice.reduce((sum, subject) => sum + subject.mcq, 0);
+  const go = (
+    <span className="examcard__go">
+      <GoIcon />
+    </span>
+  );
 
   return (
-    <>
-      <header className="head">
-        <h1>{track.name}</h1>
-        <p className="lead">{track.tagline}</p>
-        <div className="head__actions">
-          {home ? (
-            <Link className="linkbtn" to="/exams">
-              Change exam
-            </Link>
-          ) : mine ? (
-            <span className="tag">Your exam</span>
-          ) : (
-            <button type="button" className="btn btn--quiet" aria-busy={busy === track.slug} disabled={!!busy} onClick={() => void makeMine(track.slug)}>
-              Make this my exam
-            </button>
-          )}
+    <div className="page-enter" data-exam={track.slug}>
+      <header className="banner">
+        <div className="head">
+          <h1>{track.name}</h1>
+          <p className="lead">{track.tagline}</p>
+          <div className="head__actions">
+            {home ? (
+              <Link className="linkbtn" to="/exams">
+                Change exam
+              </Link>
+            ) : mine ? (
+              <span className="tag">Your exam</span>
+            ) : (
+              <button type="button" className="btn btn--quiet" aria-busy={busy === track.slug} disabled={!!busy} onClick={() => void makeMine(track.slug)}>
+                Make this my exam
+              </button>
+            )}
+          </div>
+          {error && <p className="help help--error" role="alert">{error}</p>}
         </div>
-        {error && <p className="help help--error" role="alert">{error}</p>}
+        <ExamGlyph exam={track.slug} big />
       </header>
 
       {home && stats.data && (
         <dl className="stats">
           <div>
             <dt>{stats.data.streak > 0 && !stats.data.studied_today ? "Day streak, study today to keep it" : "Day streak"}</dt>
-            <dd>{stats.data.streak}</dd>
+            <dd>
+              <Flame lit={stats.data.studied_today} />
+              <CountUp value={stats.data.streak} />
+            </dd>
           </div>
           <div>
             <dt>Answered today</dt>
-            <dd>{stats.data.today}</dd>
+            <dd>
+              <CountUp value={stats.data.today} />
+            </dd>
           </div>
           <div>
             <dt>Right so far</dt>
-            <dd>{percent(stats.data.correct, stats.data.answered)}</dd>
+            <dd>
+              <CountText text={percent(stats.data.correct, stats.data.answered)} />
+            </dd>
           </div>
         </dl>
       )}
@@ -184,7 +223,10 @@ function ExamView({ track, home = false }: { track: Track; home?: boolean }) {
           <h2>A test is running</h2>
           <ul className="rows">
             <li>
-              <Link className="row" to={`/attempt/${running.id}`}>
+              <Link className="row row--lead" to={`/attempt/${running.id}`}>
+                <span className="row__lead row__icon row__icon--live">
+                  <ClockIcon />
+                </span>
                 <span className="row__title row__title--small">{running.test}</span>
                 <span className="row__text">The clock has not stopped. Carry on where you were.</span>
                 <span className="row__side">{clock(running.seconds_left)} left</span>
@@ -201,9 +243,15 @@ function ExamView({ track, home = false }: { track: Track; home?: boolean }) {
           <ul className="rows">
             {practice.length > 1 && (
               <li>
-                <Link className="row" to={`/practice/${track.slug}`}>
+                <Link className="row row--lead" to={`/practice/${track.slug}`}>
+                  <span className="row__lead row__icon">
+                    <svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" focusable="false">
+                      <path d="M3 6h3.500c4 0 5 10 9 10H19M3 16h3.500c1.300 0 2.300-1 3.200-2.400M19 6h-3.500c-1.300 0-2.300 1-3.200 2.400M16.500 3.500 19 6l-2.500 2.500M16.500 13.500 19 16l-2.500 2.500" />
+                    </svg>
+                  </span>
                   <span className="row__title row__title--small">All subjects, mixed</span>
-                  <span className="row__side">{plural(total, "question")}</span>
+                  <span className="row__text">{plural(total, "question")}</span>
+                  <span className="row__side">{go}</span>
                 </Link>
               </li>
             )}
@@ -212,14 +260,17 @@ function ExamView({ track, home = false }: { track: Track; home?: boolean }) {
               const seen = Math.min(done?.seen ?? 0, subject.mcq);
               return (
                 <li key={subject.slug}>
-                  <Link className="row" to={`/practice/${track.slug}?subject=${subject.slug}`}>
+                  <Link className="row row--lead" to={`/practice/${track.slug}?subject=${subject.slug}`}>
+                    <span className="row__lead">
+                      <Ring share={subject.mcq ? seen / subject.mcq : 0} size={52} stroke={6}>
+                        <small>{percent(seen, subject.mcq)}</small>
+                      </Ring>
+                    </span>
                     <span className="row__title row__title--small">{subject.name}</span>
-                    <span className="row__side">
+                    <span className="row__text">
                       {seen} of {subject.mcq} seen
                     </span>
-                    <span className="row__bar">
-                      <Bar part={seen} whole={subject.mcq} />
-                    </span>
+                    <span className="row__side">{go}</span>
                   </Link>
                   {subject.topics.length > 1 && (
                     <details className="topics">
@@ -252,9 +303,13 @@ function ExamView({ track, home = false }: { track: Track; home?: boolean }) {
           <ul className="rows">
             {cards.map((subject) => (
               <li key={subject.slug}>
-                <Link className="row" to={`/cards/${track.slug}/${subject.slug}`}>
+                <Link className="row row--lead" to={`/cards/${track.slug}/${subject.slug}`}>
+                  <span className="row__lead row__icon">
+                    <SheetIcon />
+                  </span>
                   <span className="row__title row__title--small">{subject.name}</span>
-                  <span className="row__side">{plural(subject.qa, "card")}</span>
+                  <span className="row__text">{plural(subject.qa, "card")}</span>
+                  <span className="row__side">{go}</span>
                 </Link>
               </li>
             ))}
@@ -269,12 +324,15 @@ function ExamView({ track, home = false }: { track: Track; home?: boolean }) {
           <ul className="rows">
             {track.tests.map((test) => (
               <li key={test.slug}>
-                <Link className="row" to={`/test/${test.slug}`}>
-                  <span className="row__title row__title--small">{test.name}</span>
-                  <span className="row__text">{test.description}</span>
-                  <span className="row__side">
-                    {plural(test.questions, "question")}, {duration(test.minutes)}
+                <Link className="row row--lead" to={`/test/${test.slug}`}>
+                  <span className="row__lead row__icon">
+                    <ClockIcon />
                   </span>
+                  <span className="row__title row__title--small">{test.name}</span>
+                  <span className="row__text">
+                    {plural(test.questions, "question")}, {duration(test.minutes)}. {test.description}
+                  </span>
+                  <span className="row__side">{go}</span>
                 </Link>
               </li>
             ))}
@@ -285,6 +343,6 @@ function ExamView({ track, home = false }: { track: Track; home?: boolean }) {
       {!practice.length && !cards.length && (
         <Empty title="No questions here yet.">This exam is listed, but its questions have not been added.</Empty>
       )}
-    </>
+    </div>
   );
 }

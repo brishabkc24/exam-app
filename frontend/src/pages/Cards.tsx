@@ -87,7 +87,7 @@ function Deck({ cards, title, back, onAgain }: { cards: Card[]; title: string; b
   }
 
   return (
-    <div className="sitting">
+    <div className="sitting" data-exam={back.split("/").pop()}>
       <FocusBar back={back} title={title} part={index} whole={cards.length}>
         {index + 1} of {cards.length}
       </FocusBar>

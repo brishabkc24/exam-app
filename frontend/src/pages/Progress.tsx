@@ -1,7 +1,9 @@
 /** Progress: the figures, the last fourteen days, each subject, and every mock test sat. */
 
+import type { CSSProperties } from "react";
 import { Link } from "react-router-dom";
 
+import { CountText, CountUp, Flame } from "../components/Motion";
 import { Empty, Load } from "../components/States";
 import { get } from "../lib/api";
 import { clock, dayMonth, marks, percent, plural, weekday } from "../lib/format";
@@ -36,19 +38,28 @@ export function Progress() {
               <dl className="stats stats--four">
                 <div>
                   <dt>Answers given</dt>
-                  <dd>{data.answered}</dd>
+                  <dd>
+                    <CountUp value={data.answered} />
+                  </dd>
                 </div>
                 <div>
                   <dt>Right</dt>
-                  <dd>{percent(data.correct, data.answered)}</dd>
+                  <dd>
+                    <CountText text={percent(data.correct, data.answered)} />
+                  </dd>
                 </div>
                 <div>
                   <dt>Day streak</dt>
-                  <dd>{data.streak}</dd>
+                  <dd>
+                    <Flame lit={data.studied_today} />
+                    <CountUp value={data.streak} />
+                  </dd>
                 </div>
                 <div>
                   <dt>Mock tests</dt>
-                  <dd>{data.tests}</dd>
+                  <dd>
+                    <CountUp value={data.tests} />
+                  </dd>
                 </div>
               </dl>
 
@@ -60,7 +71,7 @@ export function Progress() {
                 </p>
                 <ol className="days" aria-label="Answers given each day">
                   {data.days.map((day, place) => (
-                    <li key={day.date} className={place === data.days.length - 1 ? "is-today" : undefined}>
+                    <li key={day.date} className={place === data.days.length - 1 ? "is-today" : undefined} style={{ "--i": place } as CSSProperties}>
                       <span className="days__track" aria-hidden="true">
                         <span className="days__bar" style={{ transform: `scaleY(${day.answered / most})` }} />
                       </span>

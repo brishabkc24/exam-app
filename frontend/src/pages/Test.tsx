@@ -11,6 +11,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { Link, Navigate, useNavigate, useParams, useSearchParams } from "react-router-dom";
 
 import { ClockIcon, CrossIcon, FlagIcon, SheetIcon } from "../components/Icons";
+import { CountText, CountUp, ExamGlyph, Ring, confetti, examOfTest } from "../components/Motion";
 import { Explanation, QuestionBlock, SaveButton } from "../components/QuestionBlock";
 import { Bar, Empty, ErrorNote, Load, Skeleton } from "../components/States";
 import { ApiError, api, get, messageOf, saveSheetOnLeave } from "../lib/api";
@@ -63,23 +64,32 @@ function Intro({ test, trackSlug, trackName }: { test: TestInfo; trackSlug: stri
   };
 
   return (
-    <>
-      <header className="head">
-        <h1>{test.name}</h1>
-        <p className="lead">{test.description}</p>
+    <div className="page-enter" data-exam={trackSlug}>
+      <header className="banner">
+        <div className="head">
+          <h1>{test.name}</h1>
+          <p className="lead">{test.description}</p>
+        </div>
+        <ExamGlyph exam={trackSlug} big />
       </header>
       <dl className="stats">
         <div>
           <dt>Questions</dt>
-          <dd>{test.questions}</dd>
+          <dd>
+            <CountUp value={test.questions} />
+          </dd>
         </div>
         <div>
           <dt>Marks</dt>
-          <dd>{marks(test.marks)}</dd>
+          <dd>
+            <CountText text={marks(test.marks)} />
+          </dd>
         </div>
         <div>
           <dt>Minutes</dt>
-          <dd>{test.minutes}</dd>
+          <dd>
+            <CountUp value={test.minutes} />
+          </dd>
         </div>
       </dl>
       <div className="stack opens">
@@ -160,7 +170,7 @@ function Intro({ test, trackSlug, trackName }: { test: TestInfo; trackSlug: stri
           }
         </Load>
       </section>
-    </>
+    </div>
   );
 }
 
@@ -292,7 +302,7 @@ function Sitting({ attempt, onDone }: { attempt: RunningAttempt; onDone: () => v
   }, [questions]);
 
   return (
-    <div className="sitting">
+    <div className="sitting" data-exam={examOfTest(attempt.test.slug)}>
       <header className="focusbar">
         <div className="container container--read focusbar__row">
           <Link className="iconbtn" to={`/test/${attempt.test.slug}`} aria-label="Leave the test. The clock keeps running.">
@@ -467,6 +477,15 @@ function Result({ result }: { result: FinishedAttempt }) {
   const [search] = useSearchParams();
   const show = search.get("show") ?? "all";
   useTitle(`${result.test.name} result`);
+  const share = result.max > 0 ? Math.max(0, result.score / result.max) : 0;
+  const praise = share >= 0.85 ? "Excellent" : share >= 0.7 ? "Very good" : share >= 0.5 ? "Good work" : share >= 0.3 ? "Getting there" : "Keep practising";
+
+  // A paper passed well is worth a shower of confetti, once, when the result first opens.
+  useEffect(() => {
+    if (share < 0.5) return;
+    const timer = window.setTimeout(() => confetti({ rain: true, count: 120 }), 500);
+    return () => window.clearTimeout(timer);
+  }, [share]);
 
   const numbered = result.review.map((question, place) => ({ question, number: place + 1 }));
   const listed = numbered.filter(({ question }) =>
@@ -478,26 +497,42 @@ function Result({ result }: { result: FinishedAttempt }) {
   );
 
   return (
-    <>
+    <div className="page-enter" data-exam={examOfTest(result.test.slug)}>
       <header className="head">
         <h1>{result.test.name}</h1>
-        <p className="score">
-          <span className="score__figure">{marks(result.score)}</span>
-          <span className="score__of">out of {marks(result.max)}</span>
-        </p>
+        <div className="scorecard">
+          <Ring share={share} size={156} stroke={14}>
+            <span>
+              <CountText text={marks(result.score)} />
+            </span>
+            <small>out of {marks(result.max)}</small>
+          </Ring>
+          <div className="scorecard__text">
+            <p className="scorecard__praise">{praise}</p>
+            <p className="muted">
+              {marks(result.score)} out of {marks(result.max)}, rank {result.rank} of {plural(result.sittings, "sitting")}.
+            </p>
+          </div>
+        </div>
       </header>
       <dl className="stats stats--four">
         <div>
           <dt>Right</dt>
-          <dd>{result.correct}</dd>
+          <dd>
+            <CountUp value={result.correct} />
+          </dd>
         </div>
         <div>
           <dt>Wrong</dt>
-          <dd>{result.wrong}</dd>
+          <dd>
+            <CountUp value={result.wrong} />
+          </dd>
         </div>
         <div>
           <dt>Left blank</dt>
-          <dd>{result.skipped}</dd>
+          <dd>
+            <CountUp value={result.skipped} />
+          </dd>
         </div>
         <div>
           <dt>Time used</dt>
@@ -580,6 +615,6 @@ function Result({ result }: { result: FinishedAttempt }) {
           <Empty title={show === "wrong" ? "No wrong answers." : "Nothing left blank."} />
         )}
       </section>
-    </>
+    </div>
   );
 }

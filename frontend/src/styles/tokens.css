@@ -1,18 +1,51 @@
 :root {
   color-scheme: light;
   --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
-  --text-xs: 0.75rem; --text-sm: 0.875rem; --text-md: 1rem; --text-lg: 1.2rem; --text-xl: 1.44rem; --text-2xl: 1.728rem; --text-3xl: 2.074rem; --text-4xl: 2.488rem; --text-5xl: 2.986rem;
+  --text-xs: 0.75rem; --text-sm: 0.875rem; --text-md: 1rem; --text-lg: 1.15rem; --text-xl: 1.4rem; --text-2xl: 1.75rem; --text-3xl: 2.25rem; --text-4xl: 2.9rem; --text-5xl: 3.8rem;
   --text-display-s: 1.44rem; --text-display: 1.728rem; --text-section: 1.2rem; --text-title: 1rem; --text-lead: 1rem;
   --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --ease-in: cubic-bezier(0.7, 0, 0.84, 0); --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
-  --dur-micro: 120ms; --dur-short: 220ms; --dur-long: 420ms;
-  --color-error: oklch(52% 0.19 27); --color-success: oklch(50% 0.12 150);
-  --container: 68rem; --container-read: 46rem; --gutter: 64px; --gap-columns: 32px; --section-gap-s: 120px; --section-gap: 144px; --section-gap-l: 176px;
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --dur-micro: 140ms; --dur-short: 260ms; --dur-long: 600ms;
+  --container: 70rem; --container-read: 46rem; --gutter: 64px; --gap-columns: 32px;
   --z-base: 1; --z-raised: 10; --z-dropdown: 100; --z-sticky: 200; --z-sticky-nav: 300; --z-modal: 400; --z-toast: 500; --z-tooltip: 600;
-  --color-paper: oklch(97% 0.007 86); --color-paper-2: oklch(94% 0.010 86); --color-paper-3: oklch(91% 0.012 84);
-  --color-ink: oklch(16% 0.012 280); --color-ink-2: oklch(29% 0.011 280); --color-muted: oklch(48% 0.010 75);
-  --color-rule: oklch(85% 0.009 85); --color-rule-2: oklch(64% 0.010 80);
-  --color-accent: oklch(49% 0.130 152); --color-accent-ink: oklch(98% 0.005 88); --color-focus: oklch(52% 0.135 152);
-  --font-display: "Bricolage Grotesque Variable", "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif; --font-body: "Source Serif 4 Variable", "Source Serif 4", "Noto Serif Devanagari Variable", "Noto Serif Devanagari", ui-serif, Georgia, serif;
-  --control: 40px; --control-touch: 48px; --bar: 56px; --radius-card: 0; --radius-pill: 0; --rule-hair: 1px; --rule-heavy: 4px; --shadow-card: none;
-  --tracking-display: -0.012em; --display-weight: 800;
+
+  /* Paper and ink: a cool white and a deep indigo, so the colours on top can be loud. */
+  --color-paper: oklch(98.4% 0.008 285); --color-paper-2: oklch(96% 0.014 285); --color-paper-3: oklch(93% 0.022 285);
+  --color-card: oklch(100% 0 0);
+  --color-ink: oklch(22% 0.06 285); --color-ink-2: oklch(34% 0.05 285); --color-muted: oklch(52% 0.035 285);
+  --color-rule: oklch(91% 0.018 285); --color-rule-2: oklch(82% 0.03 285);
+
+  /* The brand runs violet to pink to orange. */
+  --brand-1: oklch(54% 0.25 288); --brand-2: oklch(64% 0.25 345); --brand-3: oklch(76% 0.17 62);
+  --gradient-brand: linear-gradient(120deg, var(--brand-1), var(--brand-2) 55%, var(--brand-3));
+  --color-accent: var(--brand-1); --color-accent-ink: oklch(99% 0.005 285); --color-focus: oklch(58% 0.24 288);
+  --color-error: oklch(58% 0.22 25); --color-error-soft: oklch(95% 0.035 25);
+  --color-success: oklch(60% 0.17 152); --color-success-soft: oklch(95% 0.05 152);
+  --color-gold: oklch(80% 0.16 85);
+
+  /* Each exam has its own pair of colours; a screen inside an exam picks them up from [data-exam]. */
+  --tone-a: var(--brand-1); --tone-b: var(--brand-2);
+  --gradient-tone: linear-gradient(135deg, var(--tone-a), var(--tone-b));
+  --tone-soft: color-mix(in oklab, var(--tone-a) 10%, white);
+
+  --font-display: "Bricolage Grotesque Variable", "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Plus Jakarta Sans Variable", "Plus Jakarta Sans", "Noto Sans Devanagari Variable", "Noto Sans Devanagari", ui-sans-serif, system-ui, sans-serif;
+  --control: 44px; --control-touch: 50px; --bar: 64px;
+  --radius-card: 22px; --radius-control: 14px; --radius-pill: 999px;
+  --rule-hair: 1px; --rule-heavy: 6px;
+  --shadow-card: 0 1px 2px oklch(22% 0.06 285 / 0.05), 0 10px 30px -12px oklch(40% 0.15 285 / 0.18);
+  --shadow-lift: 0 2px 4px oklch(22% 0.06 285 / 0.06), 0 24px 50px -18px oklch(45% 0.2 290 / 0.35);
+  --shadow-glow: 0 10px 30px -8px color-mix(in oklab, var(--tone-a) 55%, transparent);
+  --tracking-display: -0.025em; --display-weight: 800;
+}
+
+[data-exam="ioe"] { --tone-a: oklch(56% 0.22 262); --tone-b: oklch(72% 0.15 215); }
+[data-exam="cee"] { --tone-a: oklch(58% 0.17 162); --tone-b: oklch(74% 0.16 135); }
+[data-exam="loksewa"] { --tone-a: oklch(56% 0.23 18); --tone-b: oklch(72% 0.18 55); }
+[data-exam="interview"] { --tone-a: oklch(62% 0.2 48); --tone-b: oklch(66% 0.24 350); }
+/* The things built from the pair are worked out again wherever the pair changes. */
+[data-exam] {
+  --gradient-tone: linear-gradient(135deg, var(--tone-a), var(--tone-b));
+  --tone-soft: color-mix(in oklab, var(--tone-a) 10%, white);
+  --shadow-glow: 0 10px 30px -8px color-mix(in oklab, var(--tone-a) 55%, transparent);
 }

@@ -7,7 +7,9 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { Link, useParams, useSearchParams } from "react-router-dom";
 
+import { CountUp, Ring, confetti, confettiFrom } from "../components/Motion";
 import { Explanation, QuestionBlock, SaveButton } from "../components/QuestionBlock";
+import { Rich } from "../components/Rich";
 import { FocusBar } from "../components/Shell";
 import { Empty, ErrorNote, Skeleton } from "../components/States";
 import { api, get } from "../lib/api";
@@ -53,7 +55,7 @@ export function Practice() {
 
   if (loaded.loading || (!loaded.data && !loaded.error)) {
     return (
-      <div className="sitting">
+      <div className="sitting" data-exam={track}>
         <FocusBar back={back} title={title} part={0} />
         <main className="container container--read sitting__body">
           <Skeleton rows={5} />
@@ -84,12 +86,14 @@ export function Practice() {
       </div>
     );
   }
-  return <PracticeSet key={round} questions={loaded.data.questions} title={title} back={back} backName={exam?.name ?? "the exam"} onAgain={again} />;
+  return <PracticeSet key={round} exam={track} questions={loaded.data.questions} title={title} back={back} backName={exam?.name ?? "the exam"} onAgain={again} />;
 }
 
-type SetProps = { questions: OpenQuestion[]; title: string; back: string; backName: string; onAgain: () => void };
+type SetProps = { exam: string; questions: OpenQuestion[]; title: string; back: string; backName: string; onAgain: () => void };
 
-function PracticeSet({ questions, title, back, backName, onAgain }: SetProps) {
+const PRAISE = ["Keep at it", "A fair start", "Getting there", "Good work", "Excellent", "Perfect score"];
+
+function PracticeSet({ exam, questions, title, back, backName, onAgain }: SetProps) {
   const [index, setIndex] = useState(0);
   const [picks, setPicks] = useState<Record<number, number>>({});
   const [done, setDone] = useState(false);
@@ -116,21 +120,24 @@ function PracticeSet({ questions, title, back, backName, onAgain }: SetProps) {
     (option: number) => {
       if (answered || done) return;
       setPicks((before) => ({ ...before, [question.id]: option }));
+      // A right answer throws a little confetti from its own row, once the row has turned green.
+      if (option === question.answer) window.setTimeout(() => confettiFrom(".option.is-right"), 60);
       unsent.current.push({ question_id: question.id, chosen: option });
       send();
     },
-    [answered, done, question.id, send],
+    [answered, done, question.answer, question.id, send],
   );
 
   const next = useCallback(() => {
     if (last) {
       send();
       setDone(true);
+      if (right >= questions.length * 0.7) window.setTimeout(() => confetti({ rain: true, count: 90 }), 300);
     } else {
       setIndex((n) => n + 1);
     }
     window.scrollTo(0, 0);
-  }, [last, send]);
+  }, [last, questions.length, right, send]);
 
   // Keys for a laptop: A to D or 1 to 4 choose, Enter moves on.
   useEffect(() => {
@@ -148,17 +155,25 @@ function PracticeSet({ questions, title, back, backName, onAgain }: SetProps) {
   if (done) {
     const tried = questions.filter((q) => picks[q.id] !== undefined).length;
     return (
-      <div className="sitting">
+      <div className="sitting" data-exam={exam}>
         <FocusBar back={back} title={title} />
-        <main className="container container--read sitting__body">
+        <main className="container container--read sitting__body page-enter">
           <h2 className="visually-hidden">Your result</h2>
-          <p className="score">
-            <span className="score__figure">{right}</span>
-            <span className="score__of">
-              right out of {questions.length}
-              {tried < questions.length ? `, ${questions.length - tried} skipped` : ""}
-            </span>
-          </p>
+          <div className="scorecard">
+            <Ring share={right / questions.length} size={148} stroke={14}>
+              <span>
+                <CountUp value={right} />
+              </span>
+              <small>of {questions.length}</small>
+            </Ring>
+            <div className="scorecard__text">
+              <p className="scorecard__praise">{PRAISE[Math.min(PRAISE.length - 1, Math.floor((right / questions.length) * (PRAISE.length - 1) + 0.001))]}</p>
+              <p className="muted">
+                {right} right out of {questions.length}
+                {tried < questions.length ? `, ${questions.length - tried} skipped` : ""}
+              </p>
+            </div>
+          </div>
           <ol className="rows">
             {questions.map((q, place) => {
               const pick = picks[q.id];
@@ -166,10 +181,12 @@ function PracticeSet({ questions, title, back, backName, onAgain }: SetProps) {
                 <li key={q.id}>
                   <div className="row" lang={q.lang === "ne" ? "ne" : undefined}>
                     <span className="row__text clip">
-                      {place + 1}. {q.text.replace(/\$/g, "")}
+                      {place + 1}. <Rich text={q.text} />
                     </span>
                     <span className="row__side" lang="en">
-                      {pick === undefined ? "Skipped" : pick === q.answer ? "Right" : "Wrong"}
+                      <span className={`row__verdict${pick === undefined ? "" : pick === q.answer ? " is-right" : " is-wrong"}`}>
+                        {pick === undefined ? "Skipped" : pick === q.answer ? "Right" : "Wrong"}
+                      </span>
                     </span>
                   </div>
                 </li>
@@ -190,7 +207,7 @@ function PracticeSet({ questions, title, back, backName, onAgain }: SetProps) {
   }
 
   return (
-    <div className="sitting">
+    <div className="sitting" data-exam={exam}>
       <FocusBar back={back} title={title} part={index + (answered ? 1 : 0)} whole={questions.length}>
         {index + 1} of {questions.length}
       </FocusBar>

@@ -3,8 +3,8 @@ import { createRoot } from "react-dom/client";
 
 // The fonts travel with the app, so it reads the same offline and inside the phone app.
 import "@fontsource-variable/bricolage-grotesque/standard.css";
-import "@fontsource-variable/source-serif-4/opsz.css";
-import "@fontsource-variable/noto-serif-devanagari/index.css";
+import "@fontsource-variable/plus-jakarta-sans/index.css";
+import "@fontsource-variable/noto-sans-devanagari/index.css";
 import "./styles/app.css";
 
 import { App } from "./App";
