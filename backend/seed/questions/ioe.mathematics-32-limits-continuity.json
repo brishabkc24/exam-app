@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The value of $\\lim_{x \\to 2} \\frac{x^4 - 16}{x^3 - 8}$ is",
+    "options": [
+      "$\\frac{4}{3}$",
+      "$2$",
+      "$\\frac{32}{3}$",
+      "$\\frac{8}{3}$"
+    ],
+    "answer": 3,
+    "explanation": "Using $\\lim_{x \\to a} \\frac{x^n - a^n}{x - a} = na^{n-1}$ on top and bottom: $\\frac{4 \\cdot 2^3}{3 \\cdot 2^2} = \\frac{32}{12} = \\frac{8}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For $a > 0$, the value of $\\lim_{x \\to a} \\frac{x^{5/2} - a^{5/2}}{x - a}$ is",
+    "options": [
+      "$\\frac{5}{2}a^{5/2}$",
+      "$\\frac{5}{2}a^{3/2}$",
+      "$\\frac{2}{5}a^{3/2}$",
+      "$\\frac{3}{2}a^{3/2}$"
+    ],
+    "answer": 1,
+    "explanation": "By $\\lim_{x \\to a} \\frac{x^n - a^n}{x - a} = na^{n-1}$ with $n = \\frac{5}{2}$, the limit is $\\frac{5}{2}a^{3/2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The value of $\\lim_{x \\to 1} \\frac{x^3 - 3x + 2}{x^4 - 4x + 3}$ is",
+    "options": [
+      "$\\frac{3}{4}$",
+      "$\\frac{1}{3}$",
+      "$\\frac{1}{2}$",
+      "$2$"
+    ],
+    "answer": 2,
+    "explanation": "$x^3 - 3x + 2 = (x - 1)^2(x + 2)$ and $x^4 - 4x + 3 = (x - 1)^2(x^2 + 2x + 3)$, so the limit is $\\frac{1 + 2}{1 + 2 + 3} = \\frac{1}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The value of $\\lim_{x \\to 0} \\frac{\\sqrt{1 + x} - 1 - \\frac{x}{2}}{x^2}$ is",
+    "options": [
+      "$-\\frac{1}{8}$",
+      "$\\frac{1}{8}$",
+      "$-\\frac{1}{4}$",
+      "$\\frac{1}{4}$"
+    ],
+    "answer": 0,
+    "explanation": "$\\sqrt{1 + x} = 1 + \\frac{x}{2} - \\frac{x^2}{8} + \\cdots$, so the numerator is $-\\frac{x^2}{8} + \\cdots$ and the limit is $-\\frac{1}{8}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The value of $\\lim_{x \\to 3} \\frac{\\sqrt{2x + 3} - 3}{\\sqrt{x + 1} - 2}$ is",
+    "options": [
+      "$\\frac{3}{4}$",
+      "$\\frac{2}{3}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{4}{3}$"
+    ],
+    "answer": 3,
+    "explanation": "Rationalising both: $\\frac{2(x - 3)}{\\sqrt{2x + 3} + 3} \\cdot \\frac{\\sqrt{x + 1} + 2}{x - 3} \\to \\frac{2 \\cdot 4}{6} = \\frac{4}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The value of $\\lim_{x \\to 8} \\frac{\\sqrt[3]{x} - 2}{x - 8}$ is",
+    "options": [
+      "$\\frac{1}{4}$",
+      "$\\frac{1}{6}$",
+      "$\\frac{1}{12}$",
+      "$\\frac{1}{3}$"
+    ],
+    "answer": 2,
+    "explanation": "This is the derivative of $x^{1/3}$ at $x = 8$: $\\frac{1}{3} \\cdot 8^{-2/3} = \\frac{1}{3} \\cdot \\frac{1}{4} = \\frac{1}{12}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The value of $\\lim_{x \\to 2} \\frac{x^2 - 4}{\\sqrt{x + 2} - \\sqrt{3x - 2}}$ is",
+    "options": [
+      "$-8$",
+      "$8$",
+      "$-4$",
+      "$4$"
+    ],
+    "answer": 0,
+    "explanation": "Rationalising, $\\sqrt{x + 2} - \\sqrt{3x - 2} = \\frac{-2(x - 2)}{\\sqrt{x + 2} + \\sqrt{3x - 2}}$, so the limit is $\\frac{(x + 2)(\\sqrt{x + 2} + \\sqrt{3x - 2})}{-2} \\to \\frac{4 \\cdot 4}{-2} = -8$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The value of $\\lim_{x \\to 4} \\frac{3 - \\sqrt{x + 5}}{x - 4}$ is",
+    "options": [
+      "$\\frac{1}{6}$",
+      "$-\\frac{1}{6}$",
+      "$-\\frac{1}{3}$",
+      "$\\frac{1}{3}$"
+    ],
+    "answer": 1,
+    "explanation": "Multiply by $3 + \\sqrt{x + 5}$: $\\frac{9 - (x + 5)}{(x - 4)(3 + \\sqrt{x + 5})} = \\frac{-1}{3 + \\sqrt{x + 5}} \\to -\\frac{1}{6}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The value of $\\lim_{x \\to 1} \\frac{x^2 - \\sqrt{x}}{\\sqrt{x} - 1}$ is",
+    "options": [
+      "$\\frac{3}{2}$",
+      "$3$",
+      "$1$",
+      "$2$"
+    ],
+    "answer": 1,
+    "explanation": "With $t = \\sqrt{x}$: $\\frac{t^4 - t}{t - 1} = \\frac{t(t^3 - 1)}{t - 1} = t(t^2 + t + 1) \\to 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The value of $\\lim_{x \\to 0} \\frac{\\cos 3x - \\cos 5x}{x^2}$ is",
+    "options": [
+      "$16$",
+      "$4$",
+      "$-8$",
+      "$8$"
+    ],
+    "answer": 3,
+    "explanation": "$\\cos 3x - \\cos 5x = 2\\sin 4x \\sin x$, so the limit is $2 \\cdot 4 \\cdot 1 = 8$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The value of $\\lim_{x \\to 0} \\frac{x - \\sin x}{x - \\tan x}$ is",
+    "options": [
+      "$\\frac{1}{2}$",
+      "$-2$",
+      "$-\\frac{1}{2}$",
+      "$2$"
+    ],
+    "answer": 2,
+    "explanation": "$x - \\sin x \\approx \\frac{x^3}{6}$ and $x - \\tan x \\approx -\\frac{x^3}{3}$, so the ratio tends to $\\frac{1/6}{-1/3} = -\\frac{1}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The value of $\\lim_{x \\to 0} \\frac{\\sin 2x}{\\sqrt{1 + x} - 1}$ is",
+    "options": [
+      "$4$",
+      "$2$",
+      "$1$",
+      "$\\frac{1}{2}$"
+    ],
+    "answer": 0,
+    "explanation": "$\\sqrt{1 + x} - 1 = \\frac{x}{\\sqrt{1 + x} + 1}$, so the expression is $\\frac{\\sin 2x}{x}(\\sqrt{1 + x} + 1) \\to 2 \\cdot 2 = 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The value of $\\lim_{x \\to \\frac{\\pi}{2}} \\left(\\frac{\\pi}{2} - x\\right)\\tan x$ is",
+    "options": [
+      "$0$",
+      "$-1$",
+      "$\\frac{\\pi}{2}$",
+      "$1$"
+    ],
+    "answer": 3,
+    "explanation": "Put $t = \\frac{\\pi}{2} - x$: $t\\tan\\left(\\frac{\\pi}{2} - t\\right) = t\\cot t = \\frac{t}{\\sin t}\\cos t \\to 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The value of $\\lim_{x \\to 1} \\frac{\\sin \\pi x}{x - 1}$ is",
+    "options": [
+      "$-\\pi$",
+      "$\\pi$",
+      "$1$",
+      "$-1$"
+    ],
+    "answer": 0,
+    "explanation": "Put $x = 1 + t$: $\\sin(\\pi + \\pi t) = -\\sin \\pi t$, so the limit is $\\lim_{t \\to 0} \\frac{-\\sin \\pi t}{t} = -\\pi$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The value of $\\lim_{x \\to 0} \\frac{1 - \\cos x\\sqrt{\\cos 2x}}{x^2}$ is",
+    "options": [
+      "$\\frac{1}{2}$",
+      "$1$",
+      "$\\frac{3}{2}$",
+      "$\\frac{5}{2}$"
+    ],
+    "answer": 2,
+    "explanation": "$\\cos x \\approx 1 - \\frac{x^2}{2}$ and $\\sqrt{\\cos 2x} \\approx 1 - x^2$, so the product is $1 - \\frac{3x^2}{2} + \\cdots$ and the limit is $\\frac{3}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The value of $\\lim_{x \\to 0} \\frac{\\tan 3x - \\tan x}{\\sin 2x}$ is",
+    "options": [
+      "$2$",
+      "$1$",
+      "$\\frac{3}{2}$",
+      "$\\frac{1}{2}$"
+    ],
+    "answer": 1,
+    "explanation": "Divide each term by $x$: $\\frac{3 - 1}{2} = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The value of $\\lim_{x \\to \\frac{\\pi}{6}} \\frac{2\\sin x - 1}{6x - \\pi}$ is",
+    "options": [
+      "$\\frac{\\sqrt{3}}{3}$",
+      "$\\frac{1}{6}$",
+      "$\\frac{\\sqrt{3}}{6}$",
+      "$\\frac{\\sqrt{3}}{2}$"
+    ],
+    "answer": 2,
+    "explanation": "By L'Hospital's rule the limit is $\\frac{2\\cos\\frac{\\pi}{6}}{6} = \\frac{\\sqrt{3}}{6}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The value of $\\lim_{x \\to 0} \\frac{\\sin^{-1} x - \\tan^{-1} x}{x^3}$ is",
+    "options": [
+      "$\\frac{1}{2}$",
+      "$\\frac{1}{6}$",
+      "$-\\frac{1}{6}$",
+      "$\\frac{1}{3}$"
+    ],
+    "answer": 0,
+    "explanation": "$\\sin^{-1} x = x + \\frac{x^3}{6} + \\cdots$ and $\\tan^{-1} x = x - \\frac{x^3}{3} + \\cdots$; the difference is $\\frac{x^3}{2} + \\cdots$, giving $\\frac{1}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The value of $\\lim_{x \\to 0} \\frac{x^2\\cos x}{1 - \\cos x}$ is",
+    "options": [
+      "$1$",
+      "$\\frac{1}{2}$",
+      "$0$",
+      "$2$"
+    ],
+    "answer": 3,
+    "explanation": "$1 - \\cos x \\approx \\frac{x^2}{2}$ and $\\cos x \\to 1$, so the limit is $\\frac{1}{1/2} = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The value of $\\lim_{x \\to \\frac{\\pi}{4}} \\frac{1 - \\tan x}{1 - \\sqrt{2}\\sin x}$ is",
+    "options": [
+      "$1$",
+      "$2$",
+      "$\\sqrt{2}$",
+      "$\\frac{1}{2}$"
+    ],
+    "answer": 1,
+    "explanation": "By L'Hospital's rule: $\\frac{-\\sec^2 x}{-\\sqrt{2}\\cos x}$ at $\\frac{\\pi}{4}$ is $\\frac{2}{\\sqrt{2} \\cdot \\frac{1}{\\sqrt{2}}} = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For a fixed angle $\\alpha$, the value of $\\lim_{x \\to 0} \\frac{\\sin(\\alpha + x) - \\sin(\\alpha - x)}{x}$ is",
+    "options": [
+      "$2\\cos \\alpha$",
+      "$2\\sin \\alpha$",
+      "$\\cos \\alpha$",
+      "$0$"
+    ],
+    "answer": 0,
+    "explanation": "$\\sin(\\alpha + x) - \\sin(\\alpha - x) = 2\\cos\\alpha\\sin x$, and $\\frac{\\sin x}{x} \\to 1$, so the limit is $2\\cos\\alpha$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The value of $\\lim_{x \\to 0} \\frac{\\sec 4x - \\sec 2x}{\\sec 3x - \\sec x}$ is",
+    "options": [
+      "$\\frac{2}{3}$",
+      "$\\frac{3}{2}$",
+      "$2$",
+      "$1$"
+    ],
+    "answer": 1,
+    "explanation": "$\\sec kx = 1 + \\frac{k^2x^2}{2} + \\cdots$, so the ratio tends to $\\frac{16 - 4}{9 - 1} = \\frac{3}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The value of $\\lim_{x \\to 0} \\frac{1 - \\cos(1 - \\cos x)}{x^4}$ is",
+    "options": [
+      "$\\frac{1}{4}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{1}{16}$",
+      "$\\frac{1}{8}$"
+    ],
+    "answer": 3,
+    "explanation": "$1 - \\cos x \\approx \\frac{x^2}{2}$, and $1 - \\cos u \\approx \\frac{u^2}{2}$, so the numerator is about $\\frac{1}{2}\\left(\\frac{x^2}{2}\\right)^2 = \\frac{x^4}{8}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For positive constants $a$ and $b$, the value of $\\lim_{x \\to 0} \\frac{a^x - b^x}{x}$ is",
+    "options": [
+      "$\\ln(ab)$",
+      "$\\frac{\\ln a}{\\ln b}$",
+      "$\\ln\\frac{a}{b}$",
+      "$a - b$"
+    ],
+    "answer": 2,
+    "explanation": "Write it as $\\frac{a^x - 1}{x} - \\frac{b^x - 1}{x} \\to \\ln a - \\ln b = \\ln\\frac{a}{b}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The value of $\\lim_{x \\to 0} \\frac{e^{x^2} - \\cos x}{x^2}$ is",
+    "options": [
+      "$\\frac{1}{2}$",
+      "$1$",
+      "$2$",
+      "$\\frac{3}{2}$"
+    ],
+    "answer": 3,
+    "explanation": "$e^{x^2} = 1 + x^2 + \\cdots$ and $\\cos x = 1 - \\frac{x^2}{2} + \\cdots$, so the numerator is $\\frac{3}{2}x^2 + \\cdots$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The value of $\\lim_{x \\to 0} \\frac{e^x\\sin x - x}{x^2}$ is",
+    "options": [
+      "$\\frac{1}{2}$",
+      "$0$",
+      "$1$",
+      "$2$"
+    ],
+    "answer": 2,
+    "explanation": "$e^x\\sin x = (1 + x + \\cdots)(x - \\cdots) = x + x^2 + \\cdots$, so the numerator is $x^2 + \\cdots$ and the limit is $1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The value of $\\lim_{x \\to 0} \\frac{\\ln(\\cos 2x)}{\\ln(\\cos x)}$ is",
+    "options": [
+      "$4$",
+      "$2$",
+      "$\\frac{1}{4}$",
+      "$\\frac{1}{2}$"
+    ],
+    "answer": 0,
+    "explanation": "$\\ln(\\cos kx) \\approx -\\frac{k^2x^2}{2}$ for small $x$, so the ratio tends to $\\frac{4}{1} = 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The value of $\\lim_{x \\to e} \\frac{\\ln x - 1}{x - e}$ is",
+    "options": [
+      "$e$",
+      "$\\frac{1}{e}$",
+      "$1$",
+      "$0$"
+    ],
+    "answer": 1,
+    "explanation": "It is the derivative of $\\ln x$ at $x = e$, which is $\\frac{1}{e}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The value of $\\lim_{x \\to 0} \\frac{2^x + 3^x - 2}{x}$ is",
+    "options": [
+      "$\\ln 5$",
+      "$\\ln 6$",
+      "$\\ln 1.5$",
+      "$5$"
+    ],
+    "answer": 1,
+    "explanation": "Split as $\\frac{2^x - 1}{x} + \\frac{3^x - 1}{x} \\to \\ln 2 + \\ln 3 = \\ln 6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The value of $\\lim_{x \\to 0} \\frac{\\log_{10}(1 + x)}{x}$ is",
+    "options": [
+      "$\\ln 10$",
+      "$1$",
+      "$\\log_{10} e$",
+      "$10$"
+    ],
+    "answer": 2,
+    "explanation": "$\\log_{10}(1 + x) = \\frac{\\ln(1 + x)}{\\ln 10}$, so the limit is $\\frac{1}{\\ln 10} = \\log_{10} e$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The value of $\\lim_{x \\to 0} \\frac{xe^x - \\ln(1 + x)}{x^2}$ is",
+    "options": [
+      "$\\frac{1}{2}$",
+      "$2$",
+      "$0$",
+      "$\\frac{3}{2}$"
+    ],
+    "answer": 3,
+    "explanation": "$xe^x = x + x^2 + \\cdots$ and $\\ln(1 + x) = x - \\frac{x^2}{2} + \\cdots$, so the numerator is $\\frac{3}{2}x^2 + \\cdots$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "As $x \\to \\infty$, the expression $\\frac{\\ln x}{\\sqrt{x}}$",
+    "options": [
+      "tends to $0$",
+      "tends to $1$",
+      "tends to $\\frac{1}{2}$",
+      "grows without bound"
+    ],
+    "answer": 0,
+    "explanation": "By L'Hospital's rule, $\\frac{1/x}{1/(2\\sqrt{x})} = \\frac{2}{\\sqrt{x}} \\to 0$: $\\ln x$ grows more slowly than any positive power of $x$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The value of $\\lim_{x \\to 0^+} x^x$ is",
+    "options": [
+      "$0$",
+      "$1$",
+      "$e$",
+      "$\\frac{1}{e}$"
+    ],
+    "answer": 1,
+    "explanation": "$x^x = e^{x\\ln x}$ and $x\\ln x \\to 0$ as $x \\to 0^+$, so the limit is $e^0 = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The value of $\\lim_{x \\to \\infty} x^{1/x}$ is",
+    "options": [
+      "$1$",
+      "$0$",
+      "$e$",
+      "$\\frac{1}{e}$"
+    ],
+    "answer": 0,
+    "explanation": "$x^{1/x} = e^{\\frac{\\ln x}{x}}$ and $\\frac{\\ln x}{x} \\to 0$, so the limit is $e^0 = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The value of $\\lim_{x \\to 0} \\frac{9^x - 8^x}{x}$ is",
+    "options": [
+      "$\\ln\\frac{8}{9}$",
+      "$1$",
+      "$\\ln 72$",
+      "$\\ln\\frac{9}{8}$"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{9^x - 1}{x} - \\frac{8^x - 1}{x} \\to \\ln 9 - \\ln 8 = \\ln\\frac{9}{8}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The value of $\\lim_{x \\to \\frac{\\pi}{4}} (\\tan x)^{\\tan 2x}$ is",
+    "options": [
+      "$e$",
+      "$1$",
+      "$\\frac{1}{e}$",
+      "$\\frac{1}{e^2}$"
+    ],
+    "answer": 2,
+    "explanation": "It is $e^L$ with $L = \\lim (\\tan x - 1)\\tan 2x = \\lim (\\tan x - 1)\\frac{2\\tan x}{1 - \\tan^2 x} = \\lim \\frac{-2\\tan x}{1 + \\tan x} = -1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The value of $\\lim_{x \\to \\infty} \\left(1 - \\frac{2}{x^2}\\right)^{x}$ is",
+    "options": [
+      "$e^{-2}$",
+      "$0$",
+      "$1$",
+      "$e^{2}$"
+    ],
+    "answer": 2,
+    "explanation": "It is $e^L$ with $L = \\lim x \\cdot \\left(-\\frac{2}{x^2}\\right) = \\lim \\left(-\\frac{2}{x}\\right) = 0$, so the limit is $e^0 = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The value of $\\lim_{x \\to 0} \\left(\\frac{1 + 2x}{1 - 3x}\\right)^{\\frac{1}{x}}$ is",
+    "options": [
+      "$e^5$",
+      "$e^{-1}$",
+      "$e^6$",
+      "$e$"
+    ],
+    "answer": 0,
+    "explanation": "$(1 + 2x)^{1/x} \\to e^2$ and $(1 - 3x)^{1/x} \\to e^{-3}$, so the limit is $\\frac{e^2}{e^{-3}} = e^5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The value of $\\lim_{x \\to 0} \\left(\\frac{2^x + 8^x}{2}\\right)^{\\frac{1}{x}}$ is",
+    "options": [
+      "$16$",
+      "$8$",
+      "$5$",
+      "$4$"
+    ],
+    "answer": 3,
+    "explanation": "It is $e^L$ with $L = \\lim \\frac{1}{x}\\cdot\\frac{(2^x - 1) + (8^x - 1)}{2} = \\frac{\\ln 2 + \\ln 8}{2} = \\ln 4$, so the limit is $4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The value of $\\lim_{x \\to 1} (2 - x)^{\\tan\\frac{\\pi x}{2}}$ is",
+    "options": [
+      "$e^{\\pi/2}$",
+      "$e^{2/\\pi}$",
+      "$e^{-2/\\pi}$",
+      "$1$"
+    ],
+    "answer": 1,
+    "explanation": "It is $e^L$ with $L = \\lim (1 - x)\\tan\\frac{\\pi x}{2}$; putting $x = 1 - t$ gives $t\\cot\\frac{\\pi t}{2} \\to \\frac{2}{\\pi}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The value of $\\lim_{x \\to 0} \\frac{(1 + x)^{1/x} - e}{x}$ is",
+    "options": [
+      "$\\frac{e}{2}$",
+      "$-e$",
+      "$0$",
+      "$-\\frac{e}{2}$"
+    ],
+    "answer": 3,
+    "explanation": "$(1 + x)^{1/x} = e^{1 - \\frac{x}{2} + \\cdots} = e\\left(1 - \\frac{x}{2} + \\cdots\\right)$, so the numerator is $-\\frac{e}{2}x + \\cdots$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The value of $\\lim_{x \\to \\infty} \\frac{2x^3 - x}{5 + x - 4x^3}$ is",
+    "options": [
+      "$\\frac{1}{2}$",
+      "$-\\frac{1}{2}$",
+      "$\\frac{2}{5}$",
+      "$-2$"
+    ],
+    "answer": 1,
+    "explanation": "Divide top and bottom by $x^3$: the limit is the ratio of the leading coefficients, $\\frac{2}{-4} = -\\frac{1}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The value of $\\lim_{x \\to \\infty} x\\left(\\sqrt{x^2 + 1} - \\sqrt{x^2 - 1}\\right)$ is",
+    "options": [
+      "$1$",
+      "$0$",
+      "$2$",
+      "$\\frac{1}{2}$"
+    ],
+    "answer": 0,
+    "explanation": "Rationalising: $\\frac{2x}{\\sqrt{x^2 + 1} + \\sqrt{x^2 - 1}} \\to \\frac{2}{1 + 1} = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The value of $\\lim_{x \\to \\infty} \\frac{3^{x + 1} - 2^x}{3^x + 2^{x + 1}}$ is",
+    "options": [
+      "$1$",
+      "$\\frac{3}{2}$",
+      "$3$",
+      "$\\frac{1}{2}$"
+    ],
+    "answer": 2,
+    "explanation": "Divide top and bottom by $3^x$: $\\frac{3 - (2/3)^x}{1 + 2(2/3)^x} \\to 3$, since $(2/3)^x \\to 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "As $x \\to \\infty$, the expression $\\frac{\\sin x}{x}$",
+    "options": [
+      "tends to $1$",
+      "tends to $0$",
+      "has no limit, as $\\sin x$ keeps oscillating",
+      "tends to $-1$"
+    ],
+    "answer": 1,
+    "explanation": "$\\left|\\frac{\\sin x}{x}\\right| \\le \\frac{1}{x} \\to 0$, so by the squeeze principle the limit is $0$; the value $1$ belongs to $x \\to 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The value of $\\lim_{n \\to \\infty} \\left(\\frac{1}{1 \\cdot 2} + \\frac{1}{2 \\cdot 3} + \\cdots + \\frac{1}{n(n + 1)}\\right)$ is",
+    "options": [
+      "$\\frac{1}{2}$",
+      "$0$",
+      "$1$",
+      "$2$"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{1}{r(r + 1)} = \\frac{1}{r} - \\frac{1}{r + 1}$, so the sum telescopes to $1 - \\frac{1}{n + 1} \\to 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The value of $\\lim_{x \\to \\infty} \\left(x^2 - \\sqrt{x^4 - 4x^2 + 1}\\right)$ is",
+    "options": [
+      "$4$",
+      "$0$",
+      "$1$",
+      "$2$"
+    ],
+    "answer": 3,
+    "explanation": "Rationalising: $\\frac{4x^2 - 1}{x^2 + \\sqrt{x^4 - 4x^2 + 1}} \\to \\frac{4}{1 + 1} = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The value of $\\lim_{x \\to \\infty} \\left(\\frac{x^3}{x^2 + 1} - x\\right)$ is",
+    "options": [
+      "$0$",
+      "$1$",
+      "$-1$",
+      "$\\frac{1}{2}$"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{x^3}{x^2 + 1} - x = \\frac{-x}{x^2 + 1} \\to 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The value of $\\lim_{x \\to \\infty} \\left(\\sqrt[3]{x^3 + 3x^2} - x\\right)$ is",
+    "options": [
+      "$1$",
+      "$3$",
+      "$0$",
+      "$\\frac{1}{3}$"
+    ],
+    "answer": 0,
+    "explanation": "$\\sqrt[3]{x^3 + 3x^2} = x\\left(1 + \\frac{3}{x}\\right)^{1/3} = x\\left(1 + \\frac{1}{x} + \\cdots\\right) = x + 1 + \\cdots$, so the limit is $1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The value of $\\lim_{x \\to -\\infty} \\frac{3x - 1}{\\sqrt{4x^2 + 5}}$ is",
+    "options": [
+      "$\\frac{3}{2}$",
+      "$-\\frac{3}{4}$",
+      "$-\\frac{3}{2}$",
+      "$\\frac{3}{4}$"
+    ],
+    "answer": 2,
+    "explanation": "For $x < 0$, $\\sqrt{4x^2 + 5} = -x\\sqrt{4 + 5/x^2}$, so the expression is $\\frac{3 - 1/x}{-\\sqrt{4 + 5/x^2}} \\to -\\frac{3}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The value of $\\lim_{n \\to \\infty} \\frac{(n + 2)! + (n + 1)!}{(n + 2)! - (n + 1)!}$ is",
+    "options": [
+      "$0$",
+      "$1$",
+      "$2$",
+      "$\\frac{1}{2}$"
+    ],
+    "answer": 1,
+    "explanation": "Divide by $(n + 1)!$: $\\frac{(n + 2) + 1}{(n + 2) - 1} = \\frac{n + 3}{n + 1} \\to 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $f(x) = \\frac{|x - 1|}{x^2 - 1}$, the right-hand limit at $x = 1$ minus the left-hand limit at $x = 1$ equals",
+    "options": [
+      "$0$",
+      "$-1$",
+      "$\\frac{1}{2}$",
+      "$1$"
+    ],
+    "answer": 3,
+    "explanation": "For $x > 1$, $f(x) = \\frac{1}{x + 1} \\to \\frac{1}{2}$; for $x < 1$, $f(x) = -\\frac{1}{x + 1} \\to -\\frac{1}{2}$. The difference is $1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $f(x) = 2^{1/x}$, which statement about the one-sided limits at $x = 0$ is true?",
+    "options": [
+      "The left-hand limit is $0$; the right-hand limit is not finite",
+      "The left-hand limit is not finite; the right-hand limit is $0$",
+      "Both one-sided limits equal $1$",
+      "Both one-sided limits equal $0$"
+    ],
+    "answer": 0,
+    "explanation": "As $x \\to 0^-$, $\\frac{1}{x} \\to -\\infty$ and $2^{1/x} \\to 0$; as $x \\to 0^+$, $\\frac{1}{x} \\to +\\infty$ and $2^{1/x}$ grows without bound."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For real $u$, $\\lfloor u \\rfloor$ denotes the greatest integer not exceeding $u$. The value of $\\lim_{x \\to 0^-} \\frac{\\sin \\lfloor x \\rfloor}{\\lfloor x \\rfloor}$ is",
+    "options": [
+      "$1$",
+      "$\\sin 1$",
+      "$0$",
+      "$-\\sin 1$"
+    ],
+    "answer": 1,
+    "explanation": "For $-1 \\le x < 0$, $\\lfloor x \\rfloor = -1$, so the expression is constantly $\\frac{\\sin(-1)}{-1} = \\sin 1$; the rule $\\frac{\\sin t}{t} \\to 1$ does not apply because $\\lfloor x \\rfloor$ does not tend to $0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For real $u$, $\\lfloor u \\rfloor$ denotes the greatest integer not exceeding $u$. The value of $\\lim_{x \\to 2^-} \\left(x - \\lfloor x \\rfloor\\right)$ is",
+    "options": [
+      "$0$",
+      "$2$",
+      "$1$",
+      "$-1$"
+    ],
+    "answer": 2,
+    "explanation": "For $1 \\le x < 2$, $\\lfloor x \\rfloor = 1$, so $x - \\lfloor x \\rfloor = x - 1 \\to 1$ as $x \\to 2^-$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For real $u$, $\\lfloor u \\rfloor$ denotes the greatest integer not exceeding $u$. The value of $\\lim_{x \\to 0} \\lfloor \\cos x \\rfloor$ is",
+    "options": [
+      "$1$",
+      "$-1$",
+      "$\\frac{1}{2}$",
+      "$0$"
+    ],
+    "answer": 3,
+    "explanation": "For $0 < |x| < \\frac{\\pi}{2}$, $0 < \\cos x < 1$, so $\\lfloor \\cos x \\rfloor = 0$ on both sides; the value $1$ is taken only at $x = 0$ itself, which does not affect the limit."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The value of $\\lim_{x \\to 0} x^2\\sin\\frac{1}{x}$ is",
+    "options": [
+      "$1$",
+      "$0$",
+      "$-1$",
+      "$\\frac{1}{2}$"
+    ],
+    "answer": 1,
+    "explanation": "Both bounds $-x^2$ and $x^2$ tend to $0$, so by the squeeze (sandwich) principle the limit is $0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $f(x) = \\tan^{-1}\\frac{1}{1 - x}$, the left-hand limit at $x = 1$ minus the right-hand limit at $x = 1$ equals",
+    "options": [
+      "$0$",
+      "$\\frac{\\pi}{2}$",
+      "$\\pi$",
+      "$-\\pi$"
+    ],
+    "answer": 2,
+    "explanation": "As $x \\to 1^-$, $\\frac{1}{1 - x} \\to +\\infty$ and $f \\to \\frac{\\pi}{2}$; as $x \\to 1^+$, it tends to $-\\infty$ and $f \\to -\\frac{\\pi}{2}$. The difference is $\\pi$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $\\lim_{x \\to 0} \\left(1 + ax + bx^2\\right)^{\\frac{2}{x}} = e^3$, then $a$ equals",
+    "options": [
+      "$\\frac{3}{2}$",
+      "$3$",
+      "$\\frac{2}{3}$",
+      "$6$"
+    ],
+    "answer": 0,
+    "explanation": "The limit is $e^L$ with $L = \\lim \\frac{2}{x}(ax + bx^2) = 2a$; so $2a = 3$ and $a = \\frac{3}{2}$, whatever $b$ is."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $\\lim_{x \\to \\infty} \\left(\\sqrt{x^2 - x + 1} - ax - b\\right) = 0$, then",
+    "options": [
+      "$a = 1$ and $b = \\frac{1}{2}$",
+      "$a = 1$ and $b = -1$",
+      "$a = -1$ and $b = \\frac{1}{2}$",
+      "$a = 1$ and $b = -\\frac{1}{2}$"
+    ],
+    "answer": 3,
+    "explanation": "$\\sqrt{x^2 - x + 1} = x\\sqrt{1 - \\frac{1}{x} + \\frac{1}{x^2}} = x - \\frac{1}{2} + \\cdots$ for large $x$, so $a = 1$ and $b = -\\frac{1}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Real numbers $a$ and $b$ are such that $\\lim_{x \\to 0} \\frac{a\\cos x + bx\\sin x - 5}{x^4}$ is finite. The value of this limit is",
+    "options": [
+      "$\\frac{5}{24}$",
+      "$-\\frac{5}{24}$",
+      "$-\\frac{5}{12}$",
+      "$\\frac{5}{12}$"
+    ],
+    "answer": 1,
+    "explanation": "The constant term needs $a = 5$, and the $x^2$ term needs $-\\frac{5}{2} + b = 0$, so $b = \\frac{5}{2}$; the $x^4$ coefficient is then $\\frac{5}{24} - \\frac{5}{12} = -\\frac{5}{24}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $\\lim_{x \\to 2} \\frac{x^n - 2^n}{x - 2} = 80$ and $n$ is a positive integer, then $n$ equals",
+    "options": [
+      "$4$",
+      "$6$",
+      "$5$",
+      "$8$"
+    ],
+    "answer": 2,
+    "explanation": "The limit is $n \\cdot 2^{n - 1}$, and $5 \\cdot 2^4 = 80$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $\\lim_{x \\to 1} \\frac{x^2 - ax + b}{x - 1} = 5$, then $a + b$ equals",
+    "options": [
+      "$-7$",
+      "$7$",
+      "$-1$",
+      "$1$"
+    ],
+    "answer": 0,
+    "explanation": "A finite limit needs $1 - a + b = 0$; then the limit is $2 - a = 5$, so $a = -3$, $b = -4$ and $a + b = -7$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The function $f(x) = \\frac{x(3^x - 1)}{1 - \\cos x}$ for $x \\ne 0$ is continuous at $x = 0$ if $f(0)$ equals",
+    "options": [
+      "$\\ln 3$",
+      "$\\frac{1}{2}\\ln 3$",
+      "$4\\ln 3$",
+      "$2\\ln 3$"
+    ],
+    "answer": 3,
+    "explanation": "$3^x - 1 \\approx x\\ln 3$ and $1 - \\cos x \\approx \\frac{x^2}{2}$, so $f(x) \\to \\frac{x^2\\ln 3}{x^2/2} = 2\\ln 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The function $f(x) = \\frac{x^3 + x^2 - 16x + 20}{(x - 2)^2}$ for $x \\ne 2$, with $f(2) = k$, is continuous at $x = 2$. The value of $k$ is",
+    "options": [
+      "$5$",
+      "$2$",
+      "$7$",
+      "$9$"
+    ],
+    "answer": 2,
+    "explanation": "$x^3 + x^2 - 16x + 20 = (x - 2)^2(x + 5)$, so $f(x) = x + 5 \\to 7$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The function $f(x) = ax + 1$ for $x < 1$, $f(1) = 3$ and $f(x) = bx^2 - 1$ for $x > 1$ is continuous at $x = 1$. The value of $ab$ is",
+    "options": [
+      "$6$",
+      "$4$",
+      "$2$",
+      "$8$"
+    ],
+    "answer": 3,
+    "explanation": "Continuity needs $a + 1 = 3$ and $b - 1 = 3$, so $a = 2$, $b = 4$ and $ab = 8$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Whatever value is given to $f(0)$, the function $f(x) = \\frac{x - |x|}{x}$ ($x \\ne 0$) has at $x = 0$",
+    "options": [
+      "a jump discontinuity",
+      "a removable discontinuity",
+      "an infinite discontinuity",
+      "an oscillatory discontinuity"
+    ],
+    "answer": 0,
+    "explanation": "For $x > 0$, $f(x) = 0$, and for $x < 0$, $f(x) = \\frac{2x}{x} = 2$. The one-sided limits $0$ and $2$ are finite but unequal, which is a jump."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For $f(x) = \\frac{1}{1 - x}$, the composite function $f(f(x))$ is discontinuous at",
+    "options": [
+      "$x = 1$ only",
+      "$x = 0$ and $x = 1$",
+      "$x = 0$ only",
+      "$x = 1$ and $x = 2$"
+    ],
+    "answer": 1,
+    "explanation": "$f(x)$ is undefined at $x = 1$, and $f(f(x)) = \\frac{1}{1 - \\frac{1}{1 - x}} = \\frac{x - 1}{x}$ is undefined where $f(x) = 1$, that is at $x = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "By the intermediate value property, the equation $x \\cdot 2^x = 1$ has a root in the interval",
+    "options": [
+      "$(1, 2)$",
+      "$(-1, 0)$",
+      "$(0, 1)$",
+      "$(2, 3)$"
+    ],
+    "answer": 2,
+    "explanation": "$g(x) = x \\cdot 2^x - 1$ is continuous with $g(0) = -1 < 0$ and $g(1) = 1 > 0$, so $g$ vanishes somewhere in $(0, 1)$; for $x \\le 0$, $g(x) < 0$, and for $x \\ge 1$, $g(x) > 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For real $u$, $\\lfloor u \\rfloor$ denotes the greatest integer not exceeding $u$. The function $f(x) = \\lfloor x \\rfloor\\sin \\pi x$ is",
+    "options": [
+      "discontinuous at every integer",
+      "discontinuous only at $x = 0$",
+      "discontinuous at every non-integer",
+      "continuous at every real $x$"
+    ],
+    "answer": 3,
+    "explanation": "Between integers $f$ is a constant times $\\sin \\pi x$. At an integer $m$, both one-sided limits are $(m - 1)\\cdot 0$ and $m \\cdot 0$, that is $0$, and $f(m) = 0$, so $f$ is continuous there too."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For real $u$, $\\lfloor u \\rfloor$ denotes the greatest integer not exceeding $u$. The function $f(x) = \\lfloor x \\rfloor^2 - \\lfloor x^2 \\rfloor$ is",
+    "options": [
+      "continuous at $x = 1$ but discontinuous at $x = \\sqrt{2}$",
+      "discontinuous at both $x = 1$ and $x = \\sqrt{2}$",
+      "continuous at both $x = 1$ and $x = \\sqrt{2}$",
+      "discontinuous at $x = 1$ but continuous at $x = \\sqrt{2}$"
+    ],
+    "answer": 0,
+    "explanation": "Just left of $1$, $f = 0 - 0 = 0$; just right, $f = 1 - 1 = 0$; and $f(1) = 0$. At $\\sqrt{2}$, $\\lfloor x \\rfloor = 1$ on both sides but $\\lfloor x^2 \\rfloor$ jumps from $1$ to $2$, so $f$ jumps from $0$ to $-1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For real $u$, $\\lfloor u \\rfloor$ denotes the greatest integer not exceeding $u$. Which of these functions is continuous at every real number?",
+    "options": [
+      "$\\tan x$",
+      "$e^{-|x|}$",
+      "$\\lfloor x \\rfloor$",
+      "$\\ln |x|$"
+    ],
+    "answer": 1,
+    "explanation": "$e^{-|x|}$ is a composition of continuous functions defined for all $x$. $\\tan x$ fails at odd multiples of $\\frac{\\pi}{2}$, $\\lfloor x \\rfloor$ jumps at integers, and $\\ln|x|$ is undefined at $0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Here $\\mathrm{sgn}(u)$ is $1$ for $u > 0$, $0$ for $u = 0$ and $-1$ for $u < 0$. The number of points at which $f(x) = \\mathrm{sgn}(x^3 - x)$ is discontinuous is",
+    "options": [
+      "$2$",
+      "$3$",
+      "$1$",
+      "$0$"
+    ],
+    "answer": 1,
+    "explanation": "$x^3 - x = x(x - 1)(x + 1)$ changes sign at $x = -1, 0, 1$, so $f$ jumps at each of these three points."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of these functions attains a greatest value on the interval given with it?",
+    "options": [
+      "$f(x) = x$ on $(0, 1)$",
+      "$f(x) = \\frac{1}{x}$ on $(0, 1]$",
+      "$f(x) = x^2$ on $[-1, 2]$",
+      "$f(x) = \\tan x$ on $\\left[0, \\frac{\\pi}{2}\\right)$"
+    ],
+    "answer": 2,
+    "explanation": "A function continuous on a closed interval attains a greatest value; $x^2$ on $[-1, 2]$ reaches $4$ at $x = 2$. The others approach a bound they never reach or grow without bound."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The function $f(x) = \\frac{(2^x - 1)^3}{\\sin\\frac{x}{p}\\,\\ln\\left(1 + \\frac{x^2}{2}\\right)}$ for $x \\ne 0$, with $f(0) = 6(\\ln 2)^3$, is continuous at $x = 0$. The value of $p$ is",
+    "options": [
+      "$2$",
+      "$6$",
+      "$\\frac{1}{3}$",
+      "$3$"
+    ],
+    "answer": 3,
+    "explanation": "Near $0$ the numerator is about $x^3(\\ln 2)^3$ and the denominator about $\\frac{x}{p}\\cdot\\frac{x^2}{2}$, so the limit is $2p(\\ln 2)^3$; setting it equal to $6(\\ln 2)^3$ gives $p = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about continuity is NOT correct?",
+    "options": [
+      "The sum of two functions, each discontinuous at $x = a$, is discontinuous at $x = a$",
+      "The product of two functions continuous at $x = a$ is continuous at $x = a$",
+      "Every polynomial is continuous at every real number",
+      "If $g$ is continuous at $a$ and $f$ is continuous at $g(a)$, then $f(g(x))$ is continuous at $a$"
+    ],
+    "answer": 0,
+    "explanation": "The sum can be continuous: $\\lfloor x \\rfloor$ and $-\\lfloor x \\rfloor$ are both discontinuous at $x = 1$, but their sum is $0$ everywhere. The other three are standard theorems."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The function $f(x) = 1 + a\\sin x$ for $x < \\frac{\\pi}{2}$, $f\\left(\\frac{\\pi}{2}\\right) = b$ and $f(x) = \\frac{1 - \\sin x}{(\\pi - 2x)^2}$ for $x > \\frac{\\pi}{2}$ is continuous at $x = \\frac{\\pi}{2}$. The value of $a$ is",
+    "options": [
+      "$\\frac{7}{8}$",
+      "$-\\frac{1}{8}$",
+      "$\\frac{1}{8}$",
+      "$-\\frac{7}{8}$"
+    ],
+    "answer": 3,
+    "explanation": "With $x = \\frac{\\pi}{2} + t$, the right piece is $\\frac{1 - \\cos t}{4t^2} \\to \\frac{1}{8}$, so $b = \\frac{1}{8}$ and $1 + a = \\frac{1}{8}$, giving $a = -\\frac{7}{8}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The number of real points at which $f(x) = \\min\\{|x|, |x - 2|\\}$ is not differentiable is",
+    "options": [
+      "$3$",
+      "$2$",
+      "$1$",
+      "$4$"
+    ],
+    "answer": 0,
+    "explanation": "$f(x) = |x|$ for $x \\le 1$ and $|x - 2|$ for $x \\ge 1$. It has corners at $x = 0$ and $x = 2$, and at $x = 1$ the slopes $1$ and $-1$ meet, so there are three points."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $f(x) = |x^2 - 4|$, the left-hand and right-hand derivatives at $x = 2$ are respectively",
+    "options": [
+      "$4$ and $-4$",
+      "$-4$ and $4$",
+      "$-2$ and $2$",
+      "$0$ and $4$"
+    ],
+    "answer": 1,
+    "explanation": "Just left of $2$, $f(x) = 4 - x^2$ with slope $-2x = -4$; just right, $f(x) = x^2 - 4$ with slope $2x = 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The function $f(x) = x^2$ for $x \\le 1$ and $f(x) = 2x - 1$ for $x > 1$ is",
+    "options": [
+      "continuous but not differentiable at $x = 1$",
+      "discontinuous at $x = 1$",
+      "differentiable at $x = 1$, with $f'(1) = 2$",
+      "differentiable at $x = 1$, with $f'(1) = 1$"
+    ],
+    "answer": 2,
+    "explanation": "Both pieces give $1$ at $x = 1$, so $f$ is continuous; the left derivative is $2x = 2$ and the right derivative is $2$, so $f'(1) = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "At $x = 0$, the function $f(x) = x^{1/3}$ (the real cube root) is",
+    "options": [
+      "differentiable with $f'(0) = 0$",
+      "discontinuous",
+      "differentiable with $f'(0) = \\frac{1}{3}$",
+      "continuous but not differentiable"
+    ],
+    "answer": 3,
+    "explanation": "$f(x) \\to 0 = f(0)$, so $f$ is continuous; but $\\frac{f(h) - f(0)}{h} = h^{-2/3}$ grows without bound as $h \\to 0$, so there is a vertical tangent and no derivative."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $f(x) = e^{-|x|}$, the right-hand derivative at $x = 0$ is",
+    "options": [
+      "$1$",
+      "$0$",
+      "$-1$",
+      "$-e$"
+    ],
+    "answer": 2,
+    "explanation": "For $x > 0$, $f(x) = e^{-x}$, whose derivative at $0$ is $-e^0 = -1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For real $u$, $\\lfloor u \\rfloor$ denotes the greatest integer not exceeding $u$. At $x = 1$, the function $f(x) = (x - 1)\\lfloor x \\rfloor$ is",
+    "options": [
+      "differentiable with $f'(1) = 1$",
+      "continuous but not differentiable",
+      "discontinuous",
+      "differentiable with $f'(1) = 0$"
+    ],
+    "answer": 1,
+    "explanation": "$f(1) = 0$ and both one-sided limits are $0$, so $f$ is continuous. Left of $1$, $f(x) = 0$ (slope $0$); right of $1$, $f(x) = x - 1$ (slope $1$); the one-sided derivatives differ."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The function $f(x) = ax^2 + b$ for $x < 1$ and $f(x) = \\frac{1}{|x|}$ for $x \\ge 1$ is differentiable at $x = 1$. Then",
+    "options": [
+      "$a = -\\frac{1}{2}$ and $b = \\frac{3}{2}$",
+      "$a = \\frac{1}{2}$ and $b = \\frac{1}{2}$",
+      "$a = -1$ and $b = 2$",
+      "$a = -\\frac{1}{2}$ and $b = \\frac{1}{2}$"
+    ],
+    "answer": 0,
+    "explanation": "Continuity: $a + b = 1$. For $x \\ge 1$, $f(x) = \\frac{1}{x}$ with slope $-1$ at $1$, so $2a = -1$. Hence $a = -\\frac{1}{2}$ and $b = \\frac{3}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Let $f(x) = x^2\\sin\\frac{1}{x}$ for $x \\ne 0$ and $f(0) = 0$. Which statement is true?",
+    "options": [
+      "$f$ is not differentiable at $x = 0$",
+      "$f'(0) = 0$, but $f'(x)$ has no limit as $x \\to 0$",
+      "$f'(0) = 0$ and $f'(x) \\to 0$ as $x \\to 0$",
+      "$f$ is not continuous at $x = 0$"
+    ],
+    "answer": 1,
+    "explanation": "$\\frac{f(h) - f(0)}{h} = h\\sin\\frac{1}{h} \\to 0$, so $f'(0) = 0$. For $x \\ne 0$, $f'(x) = 2x\\sin\\frac{1}{x} - \\cos\\frac{1}{x}$, and the $\\cos\\frac{1}{x}$ term keeps oscillating."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The function $g(x) = (x^2 + kx + 4)|x - 2|$ is differentiable at $x = 2$. The value of $k$ is",
+    "options": [
+      "$-4$",
+      "$4$",
+      "$-2$",
+      "$2$"
+    ],
+    "answer": 0,
+    "explanation": "The one-sided derivatives at $2$ are $\\mp(4 + 2k + 4)$, which agree only when $4 + 2k + 4 = 0$, that is $k = -4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For $f(x) = \\sqrt{1 - \\cos x}$, the right-hand derivative at $x = 0$ is",
+    "options": [
+      "$-\\frac{1}{\\sqrt{2}}$",
+      "$0$",
+      "$\\sqrt{2}$",
+      "$\\frac{1}{\\sqrt{2}}$"
+    ],
+    "answer": 3,
+    "explanation": "$\\sqrt{1 - \\cos x} = \\sqrt{2}\\left|\\sin\\frac{x}{2}\\right|$, so for small $h > 0$, $\\frac{f(h)}{h} = \\frac{\\sqrt{2}\\sin(h/2)}{h} \\to \\frac{\\sqrt{2}}{2} = \\frac{1}{\\sqrt{2}}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Assertion: $f(x) = |x|$ is continuous at $x = 0$. Reason: every function differentiable at a point is continuous at that point. Then",
+    "options": [
+      "both are true, and the reason explains the assertion",
+      "the assertion is true, but the reason is false",
+      "both are true, but the reason does not explain the assertion",
+      "the assertion is false, but the reason is true"
+    ],
+    "answer": 2,
+    "explanation": "$|x| \\to 0 = f(0)$, so the assertion is true, and the reason is a true theorem. But $|x|$ is not differentiable at $0$, so the theorem cannot be the reason for its continuity."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The number of points in the open interval $(0, 2\\pi)$ at which $f(x) = \\max\\{\\sin x, \\cos x\\}$ is not differentiable is",
+    "options": [
+      "$1$",
+      "$3$",
+      "$2$",
+      "$4$"
+    ],
+    "answer": 2,
+    "explanation": "$\\sin x = \\cos x$ at $x = \\frac{\\pi}{4}$ and $\\frac{5\\pi}{4}$; at each, the two curves cross with different slopes, so $f$ has a corner. Elsewhere $f$ follows one smooth curve."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A function $f$ is differentiable at $x = a$. The value of $\\lim_{x \\to a} \\frac{xf(a) - af(x)}{x - a}$ is",
+    "options": [
+      "$af'(a) - f(a)$",
+      "$f(a) + af'(a)$",
+      "$f'(a) - af(a)$",
+      "$f(a) - af'(a)$"
+    ],
+    "answer": 3,
+    "explanation": "Write the numerator as $(x - a)f(a) - a\\left(f(x) - f(a)\\right)$; dividing by $x - a$ gives $f(a) - a\\frac{f(x) - f(a)}{x - a} \\to f(a) - af'(a)$."
+  }
+]

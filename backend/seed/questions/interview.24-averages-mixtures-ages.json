@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "aptitude",
+    "topic": "Averages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is the average of the squares of the first 10 natural numbers?",
+    "options": [
+      "30.25",
+      "55",
+      "38.5",
+      "385"
+    ],
+    "answer": 2,
+    "explanation": "$1^2 + 2^2 + \\dots + 10^2 = \\frac{10 \\times 11 \\times 21}{6} = 385$, so the average is $385 \\div 10 = 38.5$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Averages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "What is the average of all two-digit numbers that are divisible by 7?",
+    "options": [
+      "49",
+      "52.5",
+      "56",
+      "63"
+    ],
+    "answer": 2,
+    "explanation": "They run 14, 21, ..., 98, an arithmetic progression, so the average is $\\frac{14 + 98}{2} = 56$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Averages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The average of three numbers a, b and c is 24, and the average of the five numbers a, b, c, d and e is 27. If d is 7 more than e, what is d?",
+    "options": [
+      "28",
+      "31.5",
+      "35",
+      "42"
+    ],
+    "answer": 2,
+    "explanation": "$d + e = 5 \\times 27 - 3 \\times 24 = 63$ and $d - e = 7$, so $d = \\frac{63 + 7}{2} = 35$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Averages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The average of three numbers is 40. The first number is twice the second, and the second is three times the third. What is the largest of the three numbers?",
+    "options": [
+      "72",
+      "36",
+      "60",
+      "80"
+    ],
+    "answer": 0,
+    "explanation": "Let the third be x; then the second is 3x and the first 6x. $10x = 120$ gives $x = 12$, so the largest is $6 \\times 12 = 72$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Averages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student's average mark in five subjects is 76. His marks in four of them are 70, 82, 68 and 79. What did he score in the fifth subject?",
+    "options": [
+      "74.75",
+      "81",
+      "76",
+      "85"
+    ],
+    "answer": 1,
+    "explanation": "Total needed $= 5 \\times 76 = 380$; the four known marks add to 299, so the fifth is $380 - 299 = 81$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Averages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A cyclist rides up a hill at 12 km/h and comes back down the same road at 24 km/h. What is the average speed for the whole round trip?",
+    "options": [
+      "18 km/h",
+      "15 km/h",
+      "16 km/h",
+      "20 km/h"
+    ],
+    "answer": 2,
+    "explanation": "For equal distances the average speed is $\\frac{2 \\times 12 \\times 24}{12 + 24} = \\frac{576}{36} = 16$ km/h, not the simple mean 18."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Averages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The average of three consecutive odd numbers is 27. What is the product of the smallest and the largest of them?",
+    "options": [
+      "729",
+      "725",
+      "675",
+      "783"
+    ],
+    "answer": 1,
+    "explanation": "The numbers are 25, 27 and 29, so the product of the smallest and largest is $25 \\times 29 = 725$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Averages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a group of 8 men, two men aged 40 and 46 are replaced by two women, and the average age of the group goes up by 3 years. What is the average age of the two women?",
+    "options": [
+      "46 years",
+      "55 years",
+      "49 years",
+      "110 years"
+    ],
+    "answer": 1,
+    "explanation": "The group's total rises by $8 \\times 3 = 24$ years, so the women together are $40 + 46 + 24 = 110$ years, an average of 55 years."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Averages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The average of 25 numbers was worked out as 36. Later it was found that two of the numbers, 48 and 62, had been copied as 84 and 26. What is the correct average?",
+    "options": [
+      "36.8",
+      "35.2",
+      "36",
+      "34.6"
+    ],
+    "answer": 2,
+    "explanation": "The copied pair adds to $84 + 26 = 110$ and the true pair to $48 + 62 = 110$, so the total and therefore the average stay at 36."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Averages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A bowler's bowling average (runs given away per wicket taken) is 12.4. In his next match he takes 5 wickets for 26 runs, and his bowling average falls to 12. How many wickets had he taken before this match?",
+    "options": [
+      "80",
+      "90",
+      "85",
+      "75"
+    ],
+    "answer": 2,
+    "explanation": "With n wickets before, $\\frac{12.4n + 26}{n + 5} = 12$, so $12.4n + 26 = 12n + 60$, giving $0.4n = 34$ and $n = 85$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Averages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A shop's average daily sales over a 30-day month were Rs. 8,500. The average for the first 12 days was Rs. 7,000. What was the average daily sales for the remaining days?",
+    "options": [
+      "Rs. 10,000",
+      "Rs. 9,500",
+      "Rs. 9,000",
+      "Rs. 7,750"
+    ],
+    "answer": 1,
+    "explanation": "Month total $= 30 \\times 8500 = 255000$; first 12 days $= 84000$; the other 18 days average $\\frac{171000}{18} = 9500$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Averages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The average of the five numbers 4, 9, x, 15 and 21 is 13. What is x?",
+    "options": [
+      "16",
+      "13",
+      "14",
+      "18"
+    ],
+    "answer": 0,
+    "explanation": "The total must be $5 \\times 13 = 65$; the other four add to 49, so $x = 65 - 49 = 16$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Averages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is the average of all the numbers from 1 to 100 that are divisible by both 4 and 6?",
+    "options": [
+      "50",
+      "48",
+      "54",
+      "60"
+    ],
+    "answer": 2,
+    "explanation": "Divisible by both means divisible by 12: 12, 24, ..., 96. The average is $\\frac{12 + 96}{2} = 54$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Averages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In an examination taken by 120 students, the overall average mark was 58. The students who passed averaged 65 and those who failed averaged 30. How many students failed?",
+    "options": [
+      "96",
+      "24",
+      "30",
+      "20"
+    ],
+    "answer": 1,
+    "explanation": "If p passed, $65p + 30(120 - p) = 120 \\times 58 = 6960$, so $35p = 3360$ and $p = 96$; therefore $120 - 96 = 24$ failed."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Averages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The average of A and B is 30, the average of B and C is 35, and the average of C and A is 40. What is C?",
+    "options": [
+      "45",
+      "35",
+      "40",
+      "50"
+    ],
+    "answer": 0,
+    "explanation": "Adding the pairs: $2(A + B + C) = 60 + 70 + 80 = 210$, so $A + B + C = 105$ and $C = 105 - (A + B) = 105 - 60 = 45$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Averages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A train covers the first 120 km of a journey at 60 km/h and the next 160 km at 80 km/h. What is its average speed for the whole 280 km?",
+    "options": [
+      "68.6 km/h",
+      "72 km/h",
+      "75 km/h",
+      "70 km/h"
+    ],
+    "answer": 3,
+    "explanation": "Time $= \\frac{120}{60} + \\frac{160}{80} = 2 + 2 = 4$ h, so the average speed is $\\frac{280}{4} = 70$ km/h."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Averages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Ten judges give a dancer an average score of 64. The highest score, 95, and the lowest, 25, are then struck off. What is the average of the remaining eight scores?",
+    "options": [
+      "65",
+      "64",
+      "60",
+      "70"
+    ],
+    "answer": 0,
+    "explanation": "Total $= 10 \\times 64 = 640$; removing 95 and 25 leaves 520, and $520 \\div 8 = 65$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Averages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The sum of eight consecutive integers is 108. What is the smallest of them?",
+    "options": [
+      "13",
+      "11",
+      "9",
+      "10"
+    ],
+    "answer": 3,
+    "explanation": "Their average is $108 \\div 8 = 13.5$, the middle of the eight, so they run from $13.5 - 3.5 = 10$ to 17."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Averages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student scores 60% in a test of 50 marks and 75% in a test of 150 marks. What is her overall percentage for the two tests together?",
+    "options": [
+      "71.25%",
+      "67.5%",
+      "70%",
+      "72.5%"
+    ],
+    "answer": 0,
+    "explanation": "Marks obtained $= 30 + 112.5 = 142.5$ out of 200, which is $71.25\\%$; the simple mean 67.5% ignores the different maximum marks."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Averages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The average age of 24 students is 15 years. When their class teacher and the headmaster are counted too, the average becomes 16.5 years. If the class teacher is 32 years old, how old is the headmaster?",
+    "options": [
+      "37 years",
+      "34.5 years",
+      "69 years",
+      "40.5 years"
+    ],
+    "answer": 0,
+    "explanation": "The 26 people total $26 \\times 16.5 = 429$ years and the students $24 \\times 15 = 360$, so the two adults total 69 and the headmaster is $69 - 32 = 37$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Averages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "What is the average of all the three-digit numbers that are perfect squares?",
+    "options": [
+      "480.5",
+      "441",
+      "496",
+      "460.5"
+    ],
+    "answer": 3,
+    "explanation": "They are $10^2$ to $31^2$, 22 numbers. Their sum is $\\sum_{1}^{31} k^2 - \\sum_{1}^{9} k^2 = 10416 - 285 = 10131$, and $10131 \\div 22 = 460.5$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Averages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A team averaged 48 runs a match in its first four matches and 52 runs a match over six matches. It scored 55 in the fifth match. How many did it score in the sixth?",
+    "options": [
+      "65",
+      "57",
+      "60",
+      "69"
+    ],
+    "answer": 0,
+    "explanation": "Six-match total $= 312$, first four $= 192$, so the sixth is $312 - 192 - 55 = 65$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Averages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The average of 50 numbers is 38. If the two numbers 45 and 55 are removed, what is the average of the rest?",
+    "options": [
+      "36",
+      "38",
+      "37.5",
+      "37"
+    ],
+    "answer": 2,
+    "explanation": "Total $= 50 \\times 38 = 1900$; removing 100 leaves 1800 for 48 numbers, and $1800 \\div 48 = 37.5$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Averages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about the average (arithmetic mean) of a list of numbers is NOT correct?",
+    "options": [
+      "The average is always equal to one of the numbers in the list",
+      "Adding the same number k to every item raises the average by k",
+      "Multiplying every item by k multiplies the average by k",
+      "Replacing one item by a larger number raises the average"
+    ],
+    "answer": 0,
+    "explanation": "The average of 1 and 2 is 1.5, which is not in the list; the other three statements always hold."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Averages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The average of 10 numbers is 0. At most how many of the 10 numbers can be greater than 0?",
+    "options": [
+      "5",
+      "10",
+      "1",
+      "9"
+    ],
+    "answer": 3,
+    "explanation": "The numbers must add to 0. Nine can be positive if the tenth is negative enough (nine 1s and one -9), but all ten cannot be positive."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Averages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A family spends an average of Rs. 350 a day for the first 3 days of a week and Rs. 420 a day for the last 4 days. What is its average daily spending for the week?",
+    "options": [
+      "Rs. 390",
+      "Rs. 385",
+      "Rs. 400",
+      "Rs. 395"
+    ],
+    "answer": 0,
+    "explanation": "Week total $= 3 \\times 350 + 4 \\times 420 = 1050 + 1680 = 2730$, and $2730 \\div 7 = 390$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Averages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The average weight of A, B and C is 60 kg. When D joins them, the average becomes 62 kg. E, who weighs 4 kg more than D, then takes A's place, and the average weight of B, C, D and E becomes 63 kg. What does A weigh?",
+    "options": [
+      "64 kg",
+      "72 kg",
+      "68 kg",
+      "60 kg"
+    ],
+    "answer": 2,
+    "explanation": "$A + B + C = 180$, so $D = 248 - 180 = 68$ and $E = 72$. Then $B + C = 252 - 68 - 72 = 112$, giving $A = 180 - 112 = 68$ kg."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Averages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The average age of three children is 12 years. With their parents included, the average age of the five is 22 years. The father is 4 years older than the mother. How old is the mother?",
+    "options": [
+      "37 years",
+      "35 years",
+      "39 years",
+      "33 years"
+    ],
+    "answer": 1,
+    "explanation": "The five total 110 and the children 36, so the parents total 74. With $F = M + 4$, $2M + 4 = 74$ and $M = 35$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Averages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A driver spends exactly Rs. 6,000 on fuel in each of three months. The price was Rs. 120, Rs. 150 and Rs. 200 per litre in those months. What was the average price he paid per litre over the three months?",
+    "options": [
+      "Rs. 156.67",
+      "Rs. 160",
+      "Rs. 145",
+      "Rs. 150"
+    ],
+    "answer": 3,
+    "explanation": "He bought $50 + 40 + 30 = 120$ litres for Rs. 18,000, so the average price is $18000 \\div 120 = 150$. Equal spending calls for the harmonic mean, not the simple mean 156.67."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Averages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The average of nine numbers is 50. Each of the first five is increased by 9 and each of the last four is decreased by 9. What is the new average?",
+    "options": [
+      "50",
+      "51",
+      "49",
+      "54"
+    ],
+    "answer": 1,
+    "explanation": "The total changes by $5 \\times 9 - 4 \\times 9 = 9$, so the average rises by $9 \\div 9 = 1$ to 51."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Averages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "What is the average of all the prime numbers between 30 and 50?",
+    "options": [
+      "39.8",
+      "40",
+      "39",
+      "41.2"
+    ],
+    "answer": 0,
+    "explanation": "The primes are 31, 37, 41, 43 and 47; their sum is 199, and $199 \\div 5 = 39.8$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Mixtures and Alligation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Coffee costing Rs. 800 per kg is blended with chicory costing Rs. 300 per kg so that the blend costs Rs. 650 per kg. In what ratio are coffee and chicory mixed?",
+    "options": [
+      "3 : 7",
+      "13 : 6",
+      "7 : 3",
+      "5 : 3"
+    ],
+    "answer": 2,
+    "explanation": "By alligation, coffee : chicory $= (650 - 300) : (800 - 650) = 350 : 150 = 7 : 3$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Mixtures and Alligation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "How many litres of water must be added to 60 litres of milk costing Rs. 80 per litre so that the mixture costs Rs. 64 per litre?",
+    "options": [
+      "15 litres",
+      "16 litres",
+      "12 litres",
+      "20 litres"
+    ],
+    "answer": 0,
+    "explanation": "Water costs nothing, so milk : water $= (64 - 0) : (80 - 64) = 4 : 1$. For 60 litres of milk, water $= 60 \\div 4 = 15$ litres."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Mixtures and Alligation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A vessel holds 50 litres of pure alcohol. Some litres are drawn off and replaced with water, and then the same number of litres of the mixture is drawn off and replaced with water again. The vessel now holds 32 litres of alcohol. How many litres were drawn off each time?",
+    "options": [
+      "9 litres",
+      "10 litres",
+      "18 litres",
+      "8 litres"
+    ],
+    "answer": 1,
+    "explanation": "$50\\left(1 - \\frac{x}{50}\\right)^2 = 32$ gives $1 - \\frac{x}{50} = 0.8$, so $x = 10$ litres."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Mixtures and Alligation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A 60-litre mixture contains milk and water in the ratio 2 : 1. How much water must be added to make the ratio of milk to water 1 : 2?",
+    "options": [
+      "40 litres",
+      "60 litres",
+      "20 litres",
+      "80 litres"
+    ],
+    "answer": 1,
+    "explanation": "Milk is 40 litres and water 20 litres. For 1 : 2 the water must be 80 litres, so $80 - 20 = 60$ litres must be added."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Mixtures and Alligation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A 45-litre mixture holds milk and water in the ratio 4 : 1. Fifteen litres of the mixture are taken out and replaced with 15 litres of water. What is the new ratio of milk to water?",
+    "options": [
+      "4 : 3",
+      "2 : 1",
+      "3 : 2",
+      "8 : 7"
+    ],
+    "answer": 3,
+    "explanation": "Removing 15 litres takes out 12 of milk and 3 of water, leaving 24 and 6; adding 15 of water makes 24 : 21 = 8 : 7."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Mixtures and Alligation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A milkman buys milk at Rs. 60 per litre, adds water to it and sells the mixture at Rs. 66 per litre, making a 32% profit on his cost. What is the ratio of water to milk in the mixture?",
+    "options": [
+      "1 : 10",
+      "1 : 5",
+      "1 : 4",
+      "6 : 25"
+    ],
+    "answer": 1,
+    "explanation": "Cost of one litre of mixture $= 66 \\div 1.32 = 50$, so each litre has $\\frac{50}{60} = \\frac{5}{6}$ litre of milk and $\\frac{1}{6}$ litre of water: water : milk = 1 : 5."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Mixtures and Alligation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "How many litres of a 10% salt solution must be mixed with 20 litres of a 25% salt solution to obtain a 15% salt solution?",
+    "options": [
+      "10 litres",
+      "30 litres",
+      "50 litres",
+      "40 litres"
+    ],
+    "answer": 3,
+    "explanation": "Alligation gives 10% : 25% $= (25 - 15) : (15 - 10) = 2 : 1$, so the 10% solution must be $2 \\times 20 = 40$ litres."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Mixtures and Alligation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A 24-kg alloy contains copper and tin in the ratio 5 : 3. How much copper must be added to make the ratio 3 : 1?",
+    "options": [
+      "12 kg",
+      "9 kg",
+      "15 kg",
+      "6 kg"
+    ],
+    "answer": 0,
+    "explanation": "Copper is 15 kg and tin 9 kg. For 3 : 1 the copper must be 27 kg, so $27 - 15 = 12$ kg must be added."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Mixtures and Alligation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Jar P holds milk and water in the ratio 3 : 1 and jar Q holds them in the ratio 1 : 1. If 6 litres from P and 10 litres from Q are poured together, what is the ratio of milk to water in the result?",
+    "options": [
+      "2 : 1",
+      "19 : 13",
+      "5 : 3",
+      "13 : 19"
+    ],
+    "answer": 1,
+    "explanation": "Milk $= 4.5 + 5 = 9.5$ litres and water $= 1.5 + 5 = 6.5$ litres, a ratio of 19 : 13."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Mixtures and Alligation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A trader has 100 kg of wheat. He sells part of it at a 10% loss and the rest at a 15% profit, and makes a 5% profit on the whole. How much wheat did he sell at a loss?",
+    "options": [
+      "60 kg",
+      "40 kg",
+      "33.3 kg",
+      "50 kg"
+    ],
+    "answer": 1,
+    "explanation": "Alligation of $-10\\%$ and $+15\\%$ about $+5\\%$: loss part : profit part $= (15 - 5) : (5 + 10) = 2 : 3$, so $\\frac{2}{5} \\times 100 = 40$ kg."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Mixtures and Alligation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "When a cheaper item (price c) and a dearer item (price d) are mixed to give a mean price m, which ratio gives the quantity of cheaper to dearer?",
+    "options": [
+      "$(m - c) : (d - m)$",
+      "$d : c$",
+      "$(d - m) : (m - c)$",
+      "$(d - c) : (m - c)$"
+    ],
+    "answer": 2,
+    "explanation": "The rule of alligation: cheaper : dearer $= (d - m) : (m - c)$; the item whose price is farther from the mean is used less."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Mixtures and Alligation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Fresh grapes contain 80% water by weight, while raisins made from them contain 10% water. How many kg of raisins can be made from 45 kg of fresh grapes?",
+    "options": [
+      "9 kg",
+      "10 kg",
+      "12.5 kg",
+      "40.5 kg"
+    ],
+    "answer": 1,
+    "explanation": "The solid part is $20\\%$ of 45 = 9 kg, and it forms 90% of the raisins, so the raisins weigh $9 \\div 0.9 = 10$ kg."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Mixtures and Alligation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A trader mixes 26 kg of rice costing Rs. 20 per kg with 30 kg costing Rs. 36 per kg and sells the mixture at Rs. 30 per kg. What is his profit percentage?",
+    "options": [
+      "6%",
+      "5%",
+      "4%",
+      "7.5%"
+    ],
+    "answer": 1,
+    "explanation": "Cost $= 520 + 1080 = 1600$ and sale $= 56 \\times 30 = 1680$, so profit $= \\frac{80}{1600} \\times 100 = 5\\%$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Mixtures and Alligation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Teas costing Rs. 126 and Rs. 135 per kg are blended with a third tea in the ratio 1 : 1 : 2. The blend is worth Rs. 153 per kg. What does the third tea cost per kg?",
+    "options": [
+      "Rs. 175.50",
+      "Rs. 169.50",
+      "Rs. 198",
+      "Rs. 180"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{126 + 135 + 2x}{4} = 153$ gives $2x = 612 - 261 = 351$, so $x = 175.50$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Mixtures and Alligation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A can holds milk and water in the ratio 7 : 5. When 9 litres of the mixture are drawn off and the can is filled up with water, the ratio becomes 7 : 9. How many litres of milk did the can hold at first?",
+    "options": [
+      "21 litres",
+      "36 litres",
+      "15 litres",
+      "28 litres"
+    ],
+    "answer": 0,
+    "explanation": "If the can holds T litres, $\\frac{7}{12}(T - 9) : \\left[\\frac{5}{12}(T - 9) + 9\\right] = 7 : 9$ gives $T = 36$, so milk was $\\frac{7}{12} \\times 36 = 21$ litres."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Mixtures and Alligation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A 40-litre sugar solution is 15% sugar. If 10 litres of water evaporate from it, what is the sugar percentage of what remains?",
+    "options": [
+      "18%",
+      "25%",
+      "15%",
+      "20%"
+    ],
+    "answer": 3,
+    "explanation": "Sugar $= 6$ litres, and it is now in 30 litres, so $\\frac{6}{30} \\times 100 = 20\\%$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Mixtures and Alligation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "How many litres of water must be added to 18 litres of a 40% acid solution to bring the acid strength down to 30%?",
+    "options": [
+      "5.4 litres",
+      "4 litres",
+      "6 litres",
+      "8 litres"
+    ],
+    "answer": 2,
+    "explanation": "Acid $= 7.2$ litres; for 30% the total must be $7.2 \\div 0.3 = 24$ litres, so add 6 litres."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Mixtures and Alligation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Three glasses of the same size are full of milk-and-water mixtures in which milk and water are in the ratios 1 : 2, 2 : 3 and 3 : 4. All three are emptied into one jug. What is the ratio of milk to water in the jug?",
+    "options": [
+      "122 : 315",
+      "2 : 3",
+      "193 : 122",
+      "122 : 193"
+    ],
+    "answer": 3,
+    "explanation": "Milk $= \\frac{1}{3} + \\frac{2}{5} + \\frac{3}{7} = \\frac{122}{105}$ glass and water $= 3 - \\frac{122}{105} = \\frac{193}{105}$, giving 122 : 193."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Mixtures and Alligation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A 1-kg mixture of iron and manganese is 20% manganese by weight. How much iron must be added so that manganese becomes 10% of the mixture?",
+    "options": [
+      "0.5 kg",
+      "2 kg",
+      "1 kg",
+      "0.8 kg"
+    ],
+    "answer": 2,
+    "explanation": "Manganese is 0.2 kg; for it to be 10%, the mixture must weigh 2 kg, so 1 kg of iron is added."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Mixtures and Alligation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A man covers 50 km in 8 hours, walking part of the way at 4 km/h and cycling the rest at 10 km/h. How many km does he walk?",
+    "options": [
+      "20 km",
+      "30 km",
+      "25 km",
+      "16 km"
+    ],
+    "answer": 0,
+    "explanation": "If he walks for t hours, $4t + 10(8 - t) = 50$, so $t = 5$ hours and the walking distance is $4 \\times 5 = 20$ km."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Mixtures and Alligation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Rs. 12,000 is lent in two parts, one at 6% and the other at 10% simple interest a year. The yearly interest on the whole works out to 7.5%. How much was lent at 6%?",
+    "options": [
+      "Rs. 4,500",
+      "Rs. 6,000",
+      "Rs. 8,000",
+      "Rs. 7,500"
+    ],
+    "answer": 3,
+    "explanation": "By alligation, 6% part : 10% part $= (10 - 7.5) : (7.5 - 6) = 5 : 3$, so the 6% part is $\\frac{5}{8} \\times 12000 = 7500$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Mixtures and Alligation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A 30-litre mixture of milk and water is 20% water. Then 6 litres of milk and 4 litres of water are added to it. What percentage of the new mixture is water?",
+    "options": [
+      "20%",
+      "28%",
+      "24%",
+      "25%"
+    ],
+    "answer": 3,
+    "explanation": "Water $= 6 + 4 = 10$ litres in a total of 40 litres, which is 25%."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Mixtures and Alligation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Pure gold is 24 carat. In what ratio must 24-carat gold be melted with 18-carat gold to get 22-carat gold?",
+    "options": [
+      "1 : 2",
+      "2 : 1",
+      "3 : 1",
+      "4 : 3"
+    ],
+    "answer": 1,
+    "explanation": "Alligation: 24-carat : 18-carat $= (22 - 18) : (24 - 22) = 4 : 2 = 2 : 1$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Mixtures and Alligation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Alloy A has copper and zinc in the ratio 3 : 2, and alloy B has them in the ratio 1 : 4. If 10 kg of A is melted with 15 kg of B, what percentage of the new alloy is copper?",
+    "options": [
+      "40%",
+      "32%",
+      "44%",
+      "36%"
+    ],
+    "answer": 3,
+    "explanation": "Copper $= 6 + 3 = 9$ kg out of 25 kg, which is $\\frac{9}{25} \\times 100 = 36\\%$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Mixtures and Alligation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A grocer mixes sugar costing Rs. 90 per kg with sugar costing Rs. 105 per kg to make 60 kg of a mixture worth Rs. 100 per kg. How many kg of the cheaper sugar does he use?",
+    "options": [
+      "40 kg",
+      "24 kg",
+      "20 kg",
+      "30 kg"
+    ],
+    "answer": 2,
+    "explanation": "Cheaper : dearer $= (105 - 100) : (100 - 90) = 1 : 2$, so the cheaper sugar is $\\frac{1}{3} \\times 60 = 20$ kg."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Mixtures and Alligation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A mixture holds alcohol and water in the ratio 4 : 3. When 5 litres of water are added, the ratio becomes 4 : 5. How many litres of alcohol are in the mixture?",
+    "options": [
+      "10 litres",
+      "7.5 litres",
+      "12 litres",
+      "8 litres"
+    ],
+    "answer": 0,
+    "explanation": "With alcohol 4x and water 3x, $\\frac{4x}{3x + 5} = \\frac{4}{5}$ gives $x = 2.5$, so alcohol $= 4 \\times 2.5 = 10$ litres."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Mixtures and Alligation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Pure ghee costing Rs. 600 per kg is mixed with vegetable oil costing Rs. 200 per kg. The mixture is sold at Rs. 528 per kg at a 10% profit. In what ratio are ghee and oil mixed?",
+    "options": [
+      "7 : 3",
+      "4 : 1",
+      "3 : 7",
+      "41 : 9"
+    ],
+    "answer": 0,
+    "explanation": "Cost of the mixture $= 528 \\div 1.1 = 480$. Ghee : oil $= (480 - 200) : (600 - 480) = 280 : 120 = 7 : 3$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Mixtures and Alligation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Assertion (A): However many times part of a can of pure milk is drawn off and replaced with water, some milk always remains. Reason (R): Each such operation leaves a fixed fraction of the milk that was present before it. Which is correct?",
+    "options": [
+      "Both A and R are true, but R does not explain A",
+      "Both A and R are true, and R explains A",
+      "A is true, but R is false",
+      "A is false, but R is true"
+    ],
+    "answer": 1,
+    "explanation": "After n operations milk $= x\\left(1 - \\frac{y}{x}\\right)^n$, a positive fraction of the start each time, so it shrinks but never reaches zero; R is the reason for A."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Mixtures and Alligation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A container holds 40 litres of syrup that is 25% sugar. Ten litres are taken out and replaced with 10 litres of syrup that is 45% sugar. What is the sugar percentage now?",
+    "options": [
+      "35%",
+      "28%",
+      "30%",
+      "32.5%"
+    ],
+    "answer": 2,
+    "explanation": "Sugar left $= 0.25 \\times 30 = 7.5$ litres, plus $0.45 \\times 10 = 4.5$, gives 12 litres in 40, which is 30%."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Mixtures and Alligation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A 50-litre mixture is 30% water and the rest milk. How many litres of the mixture must be drawn off and replaced with pure milk so that water becomes 18% of the mixture?",
+    "options": [
+      "6 litres",
+      "12 litres",
+      "30 litres",
+      "20 litres"
+    ],
+    "answer": 3,
+    "explanation": "Water must fall from 15 to $0.18 \\times 50 = 9$ litres, so $\\frac{9}{15} = 0.6$ of the mixture stays and 40% of 50, i.e. 20 litres, is drawn off."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The present ages of a father and his son add up to 60 years. Six years ago the father was five times as old as the son. How old will the son be six years from now?",
+    "options": [
+      "14 years",
+      "20 years",
+      "16 years",
+      "18 years"
+    ],
+    "answer": 1,
+    "explanation": "$F + S = 60$ and $F - 6 = 5(S - 6)$, so $60 - S - 6 = 5S - 30$, giving $S = 14$; six years from now he will be 20."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Asha is 8 years younger than Bina. Four years from now the ratio of their ages will be 3 : 4. How old is Asha now?",
+    "options": [
+      "24 years",
+      "28 years",
+      "16 years",
+      "20 years"
+    ],
+    "answer": 3,
+    "explanation": "If Asha is x, then $\\frac{x + 4}{x + 12} = \\frac{3}{4}$, so $4x + 16 = 3x + 36$ and $x = 20$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Qasim is as much younger than Rekha as he is older than Tara. If the ages of Rekha and Tara add up to 50 years, how old is Qasim?",
+    "options": [
+      "50 years",
+      "25 years",
+      "20 years",
+      "30 years"
+    ],
+    "answer": 1,
+    "explanation": "$R - Q = Q - T$ means $2Q = R + T = 50$, so Qasim is 25 years old."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A man's age is four times the sum of the ages of his two sons. Five years from now his age will be twice the sum of their ages then. How old is the man now?",
+    "options": [
+      "40 years",
+      "30 years",
+      "36 years",
+      "24 years"
+    ],
+    "answer": 1,
+    "explanation": "Let the sons' ages add to s; then $4s + 5 = 2(s + 10)$, because each son gains 5 years, so $s = 7.5$ and the man is 30."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Last year Ritu's age in whole years was a perfect square, and next year it will be a perfect cube. She is between 2 and 120 years old. How old is she?",
+    "options": [
+      "8 years",
+      "35 years",
+      "63 years",
+      "26 years"
+    ],
+    "answer": 3,
+    "explanation": "Her age minus 1 must be a square and her age plus 1 a cube; the only such pair in range is 25 and 27, so she is 26."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A mother's age and her daughter's age are two-digit numbers with the same two digits in reverse order. The mother is 27 years older than the daughter, and their ages add up to 77 years. How old is the mother?",
+    "options": [
+      "52 years",
+      "41 years",
+      "63 years",
+      "47 years"
+    ],
+    "answer": 0,
+    "explanation": "With digits a and b, the difference $9(a - b) = 27$ and the sum $11(a + b) = 77$, so $a = 5$, $b = 2$: mother 52, daughter 25."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Pema is 2 years older than Karma, and Karma is twice as old as Dawa. The three ages add up to 37 years. How old is Karma?",
+    "options": [
+      "7 years",
+      "16 years",
+      "14 years",
+      "12 years"
+    ],
+    "answer": 2,
+    "explanation": "Let Dawa be c; then Karma is 2c and Pema $2c + 2$. So $5c + 2 = 37$ and $c = 7$, making Karma 14."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The average of the ages of a father and his son is 28 years, and the father is 32 years older than the son. How old is the son?",
+    "options": [
+      "14 years",
+      "16 years",
+      "12 years",
+      "24 years"
+    ],
+    "answer": 2,
+    "explanation": "$F + S = 56$ and $F - S = 32$, so $S = \\frac{56 - 32}{2} = 12$ years."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A girl says, \"Three times my age three years from now, minus three times my age three years ago, equals my present age.\" How old is she?",
+    "options": [
+      "9 years",
+      "6 years",
+      "15 years",
+      "18 years"
+    ],
+    "answer": 3,
+    "explanation": "$3(x + 3) - 3(x - 3) = 18$, so her present age x is 18."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The present ages of Arun and Bimal are in the ratio 5 : 7, and Bimal is 12 years older than Arun. What will be the sum of their ages 4 years from now?",
+    "options": [
+      "72 years",
+      "76 years",
+      "80 years",
+      "84 years"
+    ],
+    "answer": 2,
+    "explanation": "$7x - 5x = 12$ gives $x = 6$: they are 30 and 42, a total of 72 now and $72 + 8 = 80$ in four years."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A woman says that her son's age in months is the same number as her own age in years. Together their ages come to 65 years. How old is the son in years?",
+    "options": [
+      "6 years",
+      "4 years",
+      "12 years",
+      "5 years"
+    ],
+    "answer": 3,
+    "explanation": "If she is m years old, the son is $\\frac{m}{12}$ years, so $\\frac{13m}{12} = 65$ gives $m = 60$ and the son is 5."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A father is 3 years older than three times his son's age. Three years from now he will be 10 years older than twice his son's age then. How old is the father now?",
+    "options": [
+      "30 years",
+      "36 years",
+      "39 years",
+      "33 years"
+    ],
+    "answer": 3,
+    "explanation": "$F = 3S + 3$ and $3S + 6 = 2(S + 3) + 10$ give $S = 10$, so the father is 33."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Four years ago the ages of the five members of a family added up to 110 years. Since then a grandmother has come to live with them, and the six members' ages now add up to 196 years. How old is the grandmother?",
+    "options": [
+      "86 years",
+      "66 years",
+      "70 years",
+      "62 years"
+    ],
+    "answer": 1,
+    "explanation": "The five original members have each aged 4 years, so they now total $110 + 20 = 130$, and the grandmother is $196 - 130 = 66$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Two people's ages differ by 10 years. Fifteen years ago the elder was twice as old as the younger. How old is the elder now?",
+    "options": [
+      "25 years",
+      "30 years",
+      "35 years",
+      "40 years"
+    ],
+    "answer": 2,
+    "explanation": "$e = y + 10$ and $e - 15 = 2(y - 15)$ give $y + 10 - 15 = 2y - 30$, so $y = 25$ and $e = 35$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Seven years ago Kamal was four times as old as Hari. Seven years from now Kamal will be twice as old as Hari. How old is Hari now?",
+    "options": [
+      "7 years",
+      "21 years",
+      "14 years",
+      "12 years"
+    ],
+    "answer": 2,
+    "explanation": "$K - 7 = 4(H - 7)$ and $K + 7 = 2(H + 7)$ give $4H - 14 = 2H + 14$, so $H = 14$ (and Kamal is 35)."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For a parent and a child who are both alive, which statement is NOT correct?",
+    "options": [
+      "The ratio of their ages stays the same as the years pass",
+      "The difference between their ages never changes",
+      "The ratio of their ages moves closer to 1 as the years pass",
+      "Each year both ages go up by the same amount"
+    ],
+    "answer": 0,
+    "explanation": "The difference is fixed, so as both ages grow their ratio falls towards 1; it does not stay the same."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Suman's father was 34 years old when she was born, and her mother was 27 years old when Suman's brother, who is 3 years younger than Suman, was born. By how many years is the father older than the mother?",
+    "options": [
+      "10 years",
+      "7 years",
+      "4 years",
+      "13 years"
+    ],
+    "answer": 0,
+    "explanation": "When the brother was born the father was $34 + 3 = 37$ and the mother 27, so the father is $37 - 27 = 10$ years older."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The present ages of P, Q and R are in the ratio 4 : 7 : 9. Eight years ago their ages added up to 56 years. How old is R now?",
+    "options": [
+      "28 years",
+      "25.2 years",
+      "40 years",
+      "36 years"
+    ],
+    "answer": 3,
+    "explanation": "Now the sum is $56 + 3 \\times 8 = 80 = 20x$, so $x = 4$ and R is $9 \\times 4 = 36$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A man is 30 years older than his son. In 4 years he will be three times as old as his son. How old is the son now?",
+    "options": [
+      "15 years",
+      "11 years",
+      "13 years",
+      "10 years"
+    ],
+    "answer": 1,
+    "explanation": "$S + 30 + 4 = 3(S + 4)$ gives $2S = 22$, so the son is 11."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The product of the present ages of Arjun and Binita is 240. Twice Arjun's age is 4 years more than Binita's age. How old is Binita?",
+    "options": [
+      "12 years",
+      "24 years",
+      "16 years",
+      "20 years"
+    ],
+    "answer": 3,
+    "explanation": "With $B = 2A - 4$, $A(2A - 4) = 240$ gives $A^2 - 2A - 120 = 0$, so $A = 12$ and $B = 20$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "When they married, a man was 6 years older than his wife. Twelve years after the marriage, his age is $\\frac{6}{5}$ of hers. How old was the wife when they married?",
+    "options": [
+      "24 years",
+      "18 years",
+      "30 years",
+      "20 years"
+    ],
+    "answer": 1,
+    "explanation": "Let her age at marriage be w; then $\\frac{w + 18}{w + 12} = \\frac{6}{5}$, so $5w + 90 = 6w + 72$ and $w = 18$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The average age of three brothers is 20 years, and their ages are in the ratio 3 : 4 : 5. How old will the youngest be in 5 years?",
+    "options": [
+      "20 years",
+      "15 years",
+      "25 years",
+      "17 years"
+    ],
+    "answer": 0,
+    "explanation": "Their ages add to 60, so $12x = 60$ and $x = 5$: the youngest is 15 now and 20 in five years."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Mohan's age is 125% of Sohan's age. Four years ago Mohan's age was $\\frac{4}{3}$ of Sohan's age then. How old is Mohan now?",
+    "options": [
+      "16 years",
+      "24 years",
+      "25 years",
+      "20 years"
+    ],
+    "answer": 3,
+    "explanation": "$1.25S - 4 = \\frac{4}{3}(S - 4)$ gives $\\frac{S}{12} = \\frac{4}{3}$, so $S = 16$ and Mohan is $1.25 \\times 16 = 20$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The ages of a father and his son add up to 45 years. Five years ago the product of their ages was 34. How old is the son now?",
+    "options": [
+      "5 years",
+      "11 years",
+      "6 years",
+      "7 years"
+    ],
+    "answer": 2,
+    "explanation": "Five years ago their ages added to 35 and multiplied to 34, so they were 34 and 1; the son is now $1 + 5 = 6$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A boy's age in days is the same number as his father's age in weeks, and the boy's age in months is the same number as his grandfather's age in years. The three ages add up to 100 years. How old is the grandfather?",
+    "options": [
+      "70 years",
+      "35 years",
+      "60 years",
+      "48 years"
+    ],
+    "answer": 2,
+    "explanation": "If the boy is g years, the father is 7g and the grandfather 12g years, so $20g = 100$, $g = 5$ and the grandfather is 60."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Anil's age is half of Bishnu's. Ten years from now the ratio of their ages will be 3 : 5. How old is Bishnu now?",
+    "options": [
+      "20 years",
+      "30 years",
+      "50 years",
+      "40 years"
+    ],
+    "answer": 3,
+    "explanation": "With Anil x and Bishnu 2x, $\\frac{x + 10}{2x + 10} = \\frac{3}{5}$ gives $5x + 50 = 6x + 30$, so $x = 20$ and Bishnu is 40."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Ram is 6 years older than Shyam, and Shyam is 3 years younger than Gita. If Gita is 20 years old, how old is Ram?",
+    "options": [
+      "23 years",
+      "29 years",
+      "17 years",
+      "26 years"
+    ],
+    "answer": 0,
+    "explanation": "Shyam is $20 - 3 = 17$, so Ram is $17 + 6 = 23$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A father is now four times as old as his daughter. Five years from now he will be three times as old as she will be. How many years from now will he be exactly twice her age?",
+    "options": [
+      "20 years",
+      "15 years",
+      "10 years",
+      "25 years"
+    ],
+    "answer": 0,
+    "explanation": "$4d + 5 = 3(d + 5)$ gives $d = 10$ and father 40. Then $40 + t = 2(10 + t)$ gives $t = 20$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Seven years ago, at their wedding, the average age of a husband and wife was 23 years. Today the average age of the husband, the wife and their only child is 22 years. How old is the child?",
+    "options": [
+      "7 years",
+      "6 years",
+      "5 years",
+      "4 years"
+    ],
+    "answer": 1,
+    "explanation": "The couple totalled 46 at the wedding and $46 + 14 = 60$ now; the family totals $3 \\times 22 = 66$, so the child is 6."
+  }
+]

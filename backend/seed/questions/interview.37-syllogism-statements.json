@@ -1,0 +1,1410 @@
+[
+  {
+    "subject": "aptitude",
+    "topic": "Syllogisms",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Statements: No kettles are cups. All cups are mugs. Conclusions: I. Some mugs are not kettles. II. No mugs are kettles. Which conclusion follows?",
+    "options": [
+      "Either I or II follows",
+      "Neither I nor II follows",
+      "Only conclusion II follows",
+      "Only conclusion I follows"
+    ],
+    "answer": 3,
+    "explanation": "Every cup is a mug and no cup is a kettle, so the mugs that are cups are not kettles: I follows. Other mugs may still be kettles, so II does not."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Syllogisms",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Statements: Some pilots are singers. All singers are poets. No poets are painters. Conclusions: I. Some pilots are not painters. II. Some poets are pilots. Which conclusion follows from the statements?",
+    "options": [
+      "Only conclusion II follows",
+      "Neither I nor II follows",
+      "Both I and II follow",
+      "Only conclusion I follows"
+    ],
+    "answer": 2,
+    "explanation": "The pilots who are singers are poets, so some poets are pilots (II). Being poets, those pilots cannot be painters, so I follows too."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Syllogisms",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Statements: All tables are chairs. Some chairs are sofas. Conclusions: I. Some tables are sofas. II. No tables are sofas. Which of the following is correct?",
+    "options": [
+      "Neither I nor II follows",
+      "Either I or II follows",
+      "Only conclusion II follows",
+      "Both I and II follow"
+    ],
+    "answer": 1,
+    "explanation": "Neither conclusion is certain, since the sofas may or may not overlap the tables. But I and II cannot both be false or both be true, so either I or II follows."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Syllogisms",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Statements: Some bottles are jars. Some jars are lids. Conclusions: I. All lids are bottles. II. Some lids are not bottles. Which of the following is correct?",
+    "options": [
+      "Either I or II follows",
+      "Neither I nor II follows",
+      "Only conclusion II follows",
+      "Only conclusion I follows"
+    ],
+    "answer": 0,
+    "explanation": "The statements say nothing definite about lids and bottles. 'All lids are bottles' and 'Some lids are not bottles' are exact opposites, so exactly one of them is true: either I or II follows."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Syllogisms",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Statements: All lamps are bulbs. No bulbs are wires. Conclusions: I. It is possible that some wires are lamps. II. It is possible that all bulbs are lamps. Which conclusion follows?",
+    "options": [
+      "Neither I nor II follows",
+      "Both I and II follow",
+      "Either I or II follows",
+      "Only conclusion II follows"
+    ],
+    "answer": 3,
+    "explanation": "Every lamp is a bulb and no bulb is a wire, so no lamp can ever be a wire: I is impossible. Nothing stops the bulbs and the lamps from being the same group, so II follows."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Syllogisms",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Statements: All nurses are carers. All carers are listeners. Conclusions: I. All listeners are nurses. II. Some listeners are carers. Which conclusion follows?",
+    "options": [
+      "Neither I nor II follows",
+      "Either I or II follows",
+      "Both I and II follow",
+      "Only conclusion II follows"
+    ],
+    "answer": 3,
+    "explanation": "All carers are listeners, so some listeners are carers (II). The listeners may include many who are not nurses, so I does not follow."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Syllogisms",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Statements: No apples are bananas. No bananas are cherries. Conclusions: I. No apples are cherries. II. Some apples are cherries. Which of the following is correct?",
+    "options": [
+      "Either I or II follows",
+      "Neither I nor II follows",
+      "Only conclusion II follows",
+      "Both I and II follow"
+    ],
+    "answer": 0,
+    "explanation": "Two negative statements give no definite link between apples and cherries. I and II are opposites about the same two groups, so either I or II follows."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Syllogisms",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Statements: Some books are pens. No pens are erasers. All erasers are rulers. Conclusions: I. Some rulers are not pens. II. Some books are not erasers. Which conclusion follows?",
+    "options": [
+      "Only conclusion II follows",
+      "Only conclusion I follows",
+      "Either I or II follows",
+      "Both I and II follow"
+    ],
+    "answer": 3,
+    "explanation": "The erasers are all rulers and none is a pen, so some rulers are not pens (I). The books that are pens cannot be erasers, so some books are not erasers (II)."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Syllogisms",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Statements: All rivers are streams. Some streams are not lakes. Conclusions: I. Some rivers are not lakes. II. Some lakes are not streams. Which conclusion follows?",
+    "options": [
+      "Either I or II follows",
+      "Only conclusion I follows",
+      "Both I and II follow",
+      "Neither I nor II follows"
+    ],
+    "answer": 3,
+    "explanation": "The streams that are not lakes need not be rivers, so I is not certain. Nothing is said about lakes outside the streams, so II is not certain either, and the two are not opposites."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Syllogisms",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Statements: No spoons are forks. Some forks are knives. All knives are plates. Conclusions: I. Some plates are forks. II. Some knives are not spoons. Which conclusion follows?",
+    "options": [
+      "Both I and II follow",
+      "Either I or II follows",
+      "Only conclusion I follows",
+      "Neither I nor II follows"
+    ],
+    "answer": 0,
+    "explanation": "The forks that are knives are also plates, so some plates are forks (I). Those same knives are forks, and no fork is a spoon, so some knives are not spoons (II)."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Syllogisms",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Statements: Some shirts are coats. Some coats are caps. Some caps are shoes. Conclusions: I. Some shirts are shoes. II. Some coats are shoes. Which conclusion follows?",
+    "options": [
+      "Either I or II follows",
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Neither I nor II follows"
+    ],
+    "answer": 3,
+    "explanation": "A chain of 'some' statements gives no definite conclusion: the overlapping parts need not be the same items. So neither I nor II follows."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Syllogisms",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Statements: All bricks are blocks. No stones are blocks. Conclusions: I. No bricks are stones. II. Some blocks are not stones. Which conclusion follows?",
+    "options": [
+      "Both I and II follow",
+      "Only conclusion I follows",
+      "Either I or II follows",
+      "Neither I nor II follows"
+    ],
+    "answer": 0,
+    "explanation": "Bricks lie inside blocks, which share nothing with stones, so no brick is a stone (I). Since no block is a stone, the blocks themselves are not stones (II)."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Syllogisms",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Statements: Some phones are cameras. All cameras are gadgets. No gadgets are toys. Conclusions: I. Some phones are not toys. II. No cameras are toys. Which conclusion follows?",
+    "options": [
+      "Both I and II follow",
+      "Only conclusion II follows",
+      "Only conclusion I follows",
+      "Neither I nor II follows"
+    ],
+    "answer": 0,
+    "explanation": "Every camera is a gadget and no gadget is a toy, so no camera is a toy (II). The phones that are cameras are therefore not toys (I)."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Syllogisms",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Statements: Some cars are buses. All buses are vans. Conclusions: I. It is possible that all vans are cars. II. It is possible that no cars are vans. Which conclusion follows?",
+    "options": [
+      "Only conclusion I follows",
+      "Neither I nor II follows",
+      "Only conclusion II follows",
+      "Both I and II follow"
+    ],
+    "answer": 0,
+    "explanation": "The cars that are buses are vans, so 'no car is a van' can never be true and II fails. Cars, buses and vans could all be one group, so I is possible."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Syllogisms",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Statements: All diamonds are stones. Some stones are gems. All gems are jewels. Conclusions: I. Some stones are jewels. II. Some diamonds are jewels. Which conclusion follows?",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Neither I nor II follows",
+      "Either I or II follows"
+    ],
+    "answer": 0,
+    "explanation": "The stones that are gems are jewels, so I follows. Those gem-stones need not be diamonds, so II is not certain."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Syllogisms",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Statements: No doors are windows. Some windows are walls. Conclusions: I. Some walls are doors. II. No walls are doors. Which of the following is correct?",
+    "options": [
+      "Neither I nor II follows",
+      "Only conclusion II follows",
+      "Either I or II follows",
+      "Only conclusion I follows"
+    ],
+    "answer": 2,
+    "explanation": "Doors and walls are linked only through windows, with a negative statement, so neither conclusion is certain. I and II are opposites, so either I or II follows."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Syllogisms",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Statements: All tokens are coupons. All coupons are vouchers. Some vouchers are tickets. Conclusions: I. Some tokens are tickets. II. All tokens are vouchers. Which conclusion follows?",
+    "options": [
+      "Only conclusion II follows",
+      "Only conclusion I follows",
+      "Either I or II follows",
+      "Both I and II follow"
+    ],
+    "answer": 0,
+    "explanation": "Tokens lie inside coupons, which lie inside vouchers, so II follows. The vouchers that are tickets need not include any token, so I does not follow."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Syllogisms",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Statements: Some teachers are writers. All writers are readers. Which of the following definitely follows?",
+    "options": [
+      "All readers are writers",
+      "All teachers are readers",
+      "Some teachers are readers",
+      "Some readers are not teachers"
+    ],
+    "answer": 2,
+    "explanation": "The teachers who are writers are also readers, so some teachers are readers. The other three may be true but are not certain."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Syllogisms",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Statements: All tigers are cats. All cats are animals. Which of the following is definitely FALSE?",
+    "options": [
+      "Some tigers are not animals",
+      "Some animals are not tigers",
+      "Some cats are not tigers",
+      "All animals are cats"
+    ],
+    "answer": 0,
+    "explanation": "Every tiger is a cat and every cat is an animal, so every tiger is an animal; 'Some tigers are not animals' can never be true. The other three may or may not be true."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Syllogisms",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Statements: No singers are actors. All actors are dancers. Some dancers are poets. Which of the following definitely follows?",
+    "options": [
+      "No dancers are singers",
+      "Some poets are actors",
+      "Some singers are not poets",
+      "Some dancers are not singers"
+    ],
+    "answer": 3,
+    "explanation": "The actors are all dancers and none is a singer, so those dancers are not singers. The poets need not be actors, and other dancers may be singers or not."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Syllogisms",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Statement: All squares are rectangles. Which statement must be added to it so that the conclusion 'All squares are shapes' definitely follows?",
+    "options": [
+      "Some rectangles are shapes",
+      "All rectangles are shapes",
+      "Some shapes are squares",
+      "All shapes are rectangles"
+    ],
+    "answer": 1,
+    "explanation": "If every rectangle is a shape, then every square, being a rectangle, is a shape. The other statements leave room for a square that is not a shape."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Syllogisms",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Statement: Some clerks are cashiers. Which statement must be added to it so that the conclusion 'Some clerks are not managers' definitely follows?",
+    "options": [
+      "Some cashiers are not managers",
+      "Some managers are clerks",
+      "No cashiers are managers",
+      "All cashiers are managers"
+    ],
+    "answer": 2,
+    "explanation": "With 'No cashiers are managers', the clerks who are cashiers cannot be managers. 'Some cashiers are not managers' is not enough, because the cashiers who are not managers may be outside the clerks."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Statement and Assumption",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Statement: A firm advertises: \"Apply online by 15 Magh for the post of accountant; applications sent by post will not be accepted.\" Assumptions: I. People who want the post are able to apply online. II. The firm will receive no applications for the post. Which assumption is implicit in the statement?",
+    "options": [
+      "Only assumption I is implicit",
+      "Neither I nor II is implicit",
+      "Only assumption II is implicit",
+      "Either I or II is implicit"
+    ],
+    "answer": 0,
+    "explanation": "Asking for online applications only makes sense if candidates can apply online, so I is implicit. Nothing suggests the firm expects no applications, so II is not."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Statement and Assumption",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Statement: The college library will stay open until 9 p.m. during the exam month to help students prepare. Assumptions: I. Some students will use the library in the evening. II. Students cannot study at home at all. Which assumption is implicit in the statement?",
+    "options": [
+      "Either I or II is implicit",
+      "Only assumption I is implicit",
+      "Only assumption II is implicit",
+      "Both I and II are implicit"
+    ],
+    "answer": 1,
+    "explanation": "Longer hours are offered because some students are expected to use them, so I is implicit. II is an extreme claim the notice does not rely on."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Statement and Assumption",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Statement: A manager tells his assistant, \"Send this report to the head office by courier today so that it reaches there before the board meeting.\" Assumptions: I. The courier can deliver the report before the board meeting. II. The board meeting will be cancelled. Which assumption is implicit in the statement?",
+    "options": [
+      "Neither I nor II is implicit",
+      "Only assumption II is implicit",
+      "Only assumption I is implicit",
+      "Both I and II are implicit"
+    ],
+    "answer": 2,
+    "explanation": "The instruction relies on the courier arriving in time, so I is implicit. If the meeting were expected to be cancelled there would be no hurry, so II is not."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Statement and Assumption",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Statement: The city council has decided to plant 5,000 trees along the ring road this year. Assumptions: I. Every resident of the city will help to plant the trees. II. Trees cannot be planted anywhere else in the city. Which assumption is implicit in the statement?",
+    "options": [
+      "Either I or II is implicit",
+      "Neither I nor II is implicit",
+      "Only assumption I is implicit",
+      "Both I and II are implicit"
+    ],
+    "answer": 1,
+    "explanation": "The decision needs neither the help of every resident nor a lack of space elsewhere in the city, so neither assumption is implicit."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Statement and Assumption",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Statement: A principal announces: \"From next week, every student must carry an identity card inside the school.\" Assumptions: I. Students have, or can get, identity cards. II. Students will forget their identity cards every day. Which assumption is implicit in the statement?",
+    "options": [
+      "Only assumption II is implicit",
+      "Only assumption I is implicit",
+      "Neither I nor II is implicit",
+      "Both I and II are implicit"
+    ],
+    "answer": 1,
+    "explanation": "A rule to carry an identity card assumes students can have one, so I is implicit. The principal does not expect the rule to fail daily, so II is not."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Statement and Assumption",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Statement: \"The hospital has started an evening OPD from 5 p.m. to 8 p.m. for patients who cannot come during office hours.\" Which of the following is NOT an assumption implicit in the statement?",
+    "options": [
+      "Patients in general prefer evening visits to morning visits",
+      "Some patients will make use of the evening OPD",
+      "Some patients cannot visit the hospital during office hours",
+      "Doctors will be available to see patients in the evening"
+    ],
+    "answer": 0,
+    "explanation": "The OPD is aimed at people who cannot come during office hours, not at a general preference for evenings. The other three must be assumed for the plan to work."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Statement and Assumption",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Statement: \"Book your bus tickets for Dashain early, because seats fill up quickly.\" Which of the following is implicit in the statement?",
+    "options": [
+      "Buses run only during Dashain",
+      "Tickets can be booked before the day of travel",
+      "Bus fares fall during Dashain",
+      "Every traveller books tickets early"
+    ],
+    "answer": 1,
+    "explanation": "Advice to book early only makes sense if tickets can be bought in advance. The other choices are not needed by the advice."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Statement and Assumption",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Statement: The government should raise the tax on cigarettes so that fewer people smoke. Assumptions: I. A higher price stops some people from buying cigarettes. II. The tax on cigarettes is now the highest of all taxes. Which assumption is implicit in the statement?",
+    "options": [
+      "Only assumption I is implicit",
+      "Only assumption II is implicit",
+      "Neither I nor II is implicit",
+      "Both I and II are implicit"
+    ],
+    "answer": 0,
+    "explanation": "The plan works only if a higher price puts some smokers off, so I is implicit. II is not needed and would even argue against the plan."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Statement and Assumption",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Statement: A manager tells a new employee, \"If you have any doubt about the accounting software, ask Sita; she trained the whole team on it last year.\" Assumptions: I. Sita knows the accounting software well. II. The new employee may have doubts about the software. Which assumption is implicit in the statement?",
+    "options": [
+      "Both I and II are implicit",
+      "Only assumption II is implicit",
+      "Neither I nor II is implicit",
+      "Only assumption I is implicit"
+    ],
+    "answer": 0,
+    "explanation": "Sending the employee to Sita assumes she knows the software (I), and the advice is given because doubts may arise (II)."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Statement and Assumption",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Statement: This year, instead of printing the annual report, a company will email it to all its shareholders. Assumptions: I. The company has an email address for every shareholder. II. Shareholders will no longer read the annual report. Which assumption is implicit in the statement?",
+    "options": [
+      "Either I or II is implicit",
+      "Only assumption I is implicit",
+      "Only assumption II is implicit",
+      "Neither I nor II is implicit"
+    ],
+    "answer": 1,
+    "explanation": "Emailing the report to all shareholders assumes the company can reach each of them by email, so I is implicit. II goes against the purpose of sending the report."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Statement and Assumption",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Statement: An airline announces: \"Passengers must reach the airport at least two hours before an international flight.\" Assumptions: I. Check-in and security checks for international flights take time. II. Every passenger lives close to the airport. Which assumption is implicit in the statement?",
+    "options": [
+      "Only assumption II is implicit",
+      "Only assumption I is implicit",
+      "Either I or II is implicit",
+      "Neither I nor II is implicit"
+    ],
+    "answer": 1,
+    "explanation": "Asking passengers to come early assumes the formalities take time, so I is implicit. Where passengers live is not part of the announcement, so II is not."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Statement and Assumption",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Statement: Mohan decided to take a loan from a bank rather than from the local moneylender. Assumptions: I. The bank is likely to give Mohan the loan. II. Moneylenders never give loans to anybody. Which assumption is implicit in the statement?",
+    "options": [
+      "Either I or II is implicit",
+      "Only assumption II is implicit",
+      "Neither I nor II is implicit",
+      "Only assumption I is implicit"
+    ],
+    "answer": 3,
+    "explanation": "Choosing the bank assumes the bank will probably lend to him, so I is implicit. II is an extreme claim; Mohan's choice shows only that he preferred the bank."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Statement and Conclusion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Statement: The office canteen serves lunch only between 12:30 p.m. and 2:00 p.m. It is now 3:15 p.m. Conclusions: I. Lunch is not being served in the canteen now. II. The canteen is closed now. Which conclusion follows from the statement?",
+    "options": [
+      "Only conclusion II follows",
+      "Both I and II follow",
+      "Neither I nor II follows",
+      "Only conclusion I follows"
+    ],
+    "answer": 3,
+    "explanation": "3:15 p.m. is outside the lunch hours, so I follows. The canteen may still be open for tea or snacks, so II does not follow."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Statement and Conclusion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Statement: Every applicant for a driving licence must pass both a written test and a road test. Hari has passed the written test. Conclusions: I. Hari will get a driving licence. II. Hari cannot get a driving licence without passing the road test. Which conclusion follows from the statement?",
+    "options": [
+      "Both I and II follow",
+      "Either I or II follows",
+      "Only conclusion II follows",
+      "Only conclusion I follows"
+    ],
+    "answer": 2,
+    "explanation": "The rule needs both tests, so II follows. Whether Hari passes the road test is unknown, so I does not follow."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Statement and Conclusion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Statement: In a class of 40 students, 25 passed in Mathematics and 30 passed in English. Conclusions: I. At least 15 students passed in both subjects. II. Every student passed in at least one of the two subjects. Which conclusion follows from the statement?",
+    "options": [
+      "Neither I nor II follows",
+      "Only conclusion II follows",
+      "Only conclusion I follows",
+      "Either I or II follows"
+    ],
+    "answer": 2,
+    "explanation": "Even if every student passed at least one subject, $25 + 30 - 40 = 15$ must have passed both, and any student failing both only raises that number, so I follows. Some students may have failed both, so II does not follow."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Statement and Conclusion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Statement: Of a bank's five branches, the Pokhara branch collected the highest deposits this year, and the Butwal branch collected more than the Dharan branch. Conclusions: I. The Butwal branch did not collect the highest deposits. II. The Dharan branch collected the lowest deposits. Which conclusion follows from the statement?",
+    "options": [
+      "Only conclusion II follows",
+      "Only conclusion I follows",
+      "Either I or II follows",
+      "Neither I nor II follows"
+    ],
+    "answer": 1,
+    "explanation": "Pokhara is the highest, so Butwal is not, and I follows. Two other branches are not mentioned and either could be below Dharan, so II does not follow."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Statement and Conclusion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Statement: The price of a notebook rose from Rs. 50 to Rs. 60, and the price of a pen rose from Rs. 20 to Rs. 25. Conclusions: I. The pen's price rose by a larger percentage than the notebook's. II. The notebook's price rose by more rupees than the pen's. Which conclusion follows from the statement?",
+    "options": [
+      "Either I or II follows",
+      "Both I and II follow",
+      "Only conclusion II follows",
+      "Neither I nor II follows"
+    ],
+    "answer": 1,
+    "explanation": "The pen rose by $\\frac{5}{20} = 25\\%$ and the notebook by $\\frac{10}{50} = 20\\%$, so I follows. In rupees the notebook rose by Rs. 10 and the pen by Rs. 5, so II follows."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Statement and Conclusion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Statement: A survey of 500 people in Kathmandu found that 60% of them preferred tea to coffee. Conclusions: I. 300 of the people surveyed preferred tea to coffee. II. 60% of all people in Nepal prefer tea to coffee. Which conclusion follows from the statement?",
+    "options": [
+      "Only conclusion I follows",
+      "Both I and II follow",
+      "Either I or II follows",
+      "Only conclusion II follows"
+    ],
+    "answer": 0,
+    "explanation": "60% of 500 is 300, so I follows. A survey of one city's 500 people cannot fix the share for the whole country, so II does not follow."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Statement and Conclusion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Statement: The seats in Hall A are numbered 1 to 120, and only the seats with even numbers are reserved for guests. Conclusions: I. 60 seats in Hall A are reserved for guests. II. Seat 75 is not reserved for guests. Which conclusion follows from the statement?",
+    "options": [
+      "Only conclusion II follows",
+      "Both I and II follow",
+      "Neither I nor II follows",
+      "Only conclusion I follows"
+    ],
+    "answer": 1,
+    "explanation": "From 1 to 120 there are 60 even numbers, so I follows. 75 is odd and only even-numbered seats are reserved, so II follows."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Statement and Conclusion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Statement: Ramesh is older than Suresh, and Suresh is older than Dinesh. Mahesh is younger than Ramesh. Conclusions: I. Dinesh is younger than Ramesh. II. Mahesh is older than Dinesh. Which conclusion follows from the statement?",
+    "options": [
+      "Either I or II follows",
+      "Both I and II follow",
+      "Only conclusion I follows",
+      "Only conclusion II follows"
+    ],
+    "answer": 2,
+    "explanation": "Ramesh > Suresh > Dinesh, so I follows. Mahesh is only known to be younger than Ramesh, so he may be younger or older than Dinesh, and II does not follow."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Statement and Conclusion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Statement: Most of the students who scored above 90% in the entrance exam had taken coaching classes. Conclusions: I. Taking coaching classes makes sure a student scores above 90%. II. Some students who scored above 90% had taken coaching classes. Which conclusion follows from the statement?",
+    "options": [
+      "Either I or II follows",
+      "Only conclusion II follows",
+      "Both I and II follow",
+      "Only conclusion I follows"
+    ],
+    "answer": 1,
+    "explanation": "'Most' of the top scorers took coaching, so certainly some did (II). The statement says nothing about all coached students scoring high, so I does not follow."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Statement and Conclusion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Statement: A shop gives a 10% discount on every bill above Rs. 2,000, and adds no other charges. Anita's bill came to Rs. 2,500 before the discount. Conclusions: I. Anita paid Rs. 2,250. II. Anita got a discount of Rs. 200. Which conclusion follows from the statement?",
+    "options": [
+      "Only conclusion I follows",
+      "Either I or II follows",
+      "Both I and II follow",
+      "Only conclusion II follows"
+    ],
+    "answer": 0,
+    "explanation": "The discount is 10% of Rs. 2,500 = Rs. 250, so she paid Rs. 2,250: I follows and II does not."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Statement and Conclusion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Statement: A bus company charges every passenger the same fixed fare. Last month it raised that fare by 20%, and the number of passengers fell by 10% compared with the month before. Conclusions: I. The company's fare income last month was higher than in the month before. II. The company's fare income rose by 10% last month. Which conclusion follows from the statement?",
+    "options": [
+      "Both I and II follow",
+      "Neither I nor II follows",
+      "Only conclusion I follows",
+      "Only conclusion II follows"
+    ],
+    "answer": 2,
+    "explanation": "Income is fare × passengers, which became $1.2 \\times 0.9 = 1.08$ times the old income. It rose, so I follows, but by 8%, not 10%, so II does not follow."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Statement and Conclusion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Statement: A company rule says that leave of more than three days needs the manager's written approval. Bina took five days of leave with her manager's written approval. Conclusions: I. Bina's leave met this rule. II. Leave of three days or less never needs any approval. Which conclusion follows from the statement?",
+    "options": [
+      "Only conclusion II follows",
+      "Either I or II follows",
+      "Both I and II follow",
+      "Only conclusion I follows"
+    ],
+    "answer": 3,
+    "explanation": "Five days is more than three and she had written approval, so I follows. The rule says nothing about shorter leave, which may need some other approval, so II does not follow."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Statement and Conclusion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Statement: Every bridge built on this highway in the last ten years has been made entirely of concrete. Conclusions: I. Concrete bridges last longer than steel bridges. II. No steel bridge has been built on this highway in the last ten years. Which conclusion follows from the statement?",
+    "options": [
+      "Only conclusion II follows",
+      "Either I or II follows",
+      "Neither I nor II follows",
+      "Both I and II follow"
+    ],
+    "answer": 0,
+    "explanation": "All the bridges built in that period are concrete, so none of them is steel (II). The reason for choosing concrete is not given, so I does not follow."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Statement and Conclusion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Statement: The average monthly salary of the 4 staff in an office is Rs. 30,000. Three of them earn Rs. 25,000 each. Conclusions: I. The fourth staff member earns Rs. 45,000 a month. II. The fourth staff member earns more than the other three together. Which conclusion follows from the statement?",
+    "options": [
+      "Neither I nor II follows",
+      "Only conclusion II follows",
+      "Only conclusion I follows",
+      "Either I or II follows"
+    ],
+    "answer": 2,
+    "explanation": "The total is $4 \\times 30{,}000 = 1{,}20{,}000$, so the fourth earns $1{,}20{,}000 - 75{,}000 = 45{,}000$ (I). The other three together earn Rs. 75,000, which is more, so II does not follow."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Arguments",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Should wearing a helmet be compulsory for the pillion rider on a motorcycle? Arguments: I. Yes, a helmet greatly reduces head injuries in an accident for anyone on the motorcycle. II. No, helmets spoil people's hairstyles. Which argument is strong?",
+    "options": [
+      "Both I and II are strong",
+      "Neither I nor II is strong",
+      "Only argument I is strong",
+      "Only argument II is strong"
+    ],
+    "answer": 2,
+    "explanation": "I gives a serious safety reason. II is a trivial concern next to safety, so it is weak."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Arguments",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Should private cars be banned from the centre of a big city? Arguments: I. Yes, this would cut traffic jams and air pollution in the centre. II. No, people who cannot easily walk or use buses, such as many elderly and disabled people, would be left with no way to reach the centre. Which argument is strong?",
+    "options": [
+      "Only argument II is strong",
+      "Neither I nor II is strong",
+      "Either I or II is strong",
+      "Both I and II are strong"
+    ],
+    "answer": 3,
+    "explanation": "I points to a real benefit and II to a real harm, and both bear directly on the question, so both are strong."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Arguments",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Should every school student be made to learn computer coding? Arguments: I. Yes, every developed country already makes all its students learn coding. II. No, learning coding will make students lazy. Which argument is strong?",
+    "options": [
+      "Either I or II is strong",
+      "Only argument I is strong",
+      "Neither I nor II is strong",
+      "Both I and II are strong"
+    ],
+    "answer": 2,
+    "explanation": "I rests on a sweeping, unproven claim and on copying others. II states an effect with no basis. Neither is strong."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Arguments",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Should a company let its staff choose their own working hours? Arguments: I. Yes, staff could manage family and personal work better, which can raise morale and output. II. No, desks that serve customers must be staffed during fixed business hours. Which argument is strong?",
+    "options": [
+      "Neither I nor II is strong",
+      "Both I and II are strong",
+      "Only argument II is strong",
+      "Either I or II is strong"
+    ],
+    "answer": 1,
+    "explanation": "I gives a real benefit to staff and the firm. II gives a real practical difficulty for customer service. Both are strong."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Arguments",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Should public libraries stay open on public holidays? Arguments: I. Yes, many students and working people are free to visit only on holidays. II. No, library staff are always lazy. Which argument is strong?",
+    "options": [
+      "Either I or II is strong",
+      "Both I and II are strong",
+      "Neither I nor II is strong",
+      "Only argument I is strong"
+    ],
+    "answer": 3,
+    "explanation": "I gives a direct, practical reason. II is a sweeping judgement about people, so it is weak."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Arguments",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Should mobile phones be banned inside examination halls? Arguments: I. Yes, phones can be used to cheat during the exam. II. No, students may want to chat with friends during the exam. Which argument is strong?",
+    "options": [
+      "Both I and II are strong",
+      "Neither I nor II is strong",
+      "Either I or II is strong",
+      "Only argument I is strong"
+    ],
+    "answer": 3,
+    "explanation": "I protects the fairness of the exam. II asks for something that has no place in an exam hall, so it is weak."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Arguments",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Should the minimum age for a driving licence be raised to 25 years? Arguments: I. Yes, this will stop all road accidents. II. No, many people aged 18 to 24 need to drive for their work and studies. Which argument is strong?",
+    "options": [
+      "Both I and II are strong",
+      "Only argument I is strong",
+      "Only argument II is strong",
+      "Either I or II is strong"
+    ],
+    "answer": 2,
+    "explanation": "I is an exaggeration, since older drivers also have accidents. II points to a real hardship for a large group, so only II is strong."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Arguments",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Should students who fail an exam be allowed to sit it a second time? Arguments: I. Yes, a second attempt lets students who had one bad day show what they really know. II. No, then nobody will ever study for the first attempt. Which argument is strong?",
+    "options": [
+      "Either I or II is strong",
+      "Neither I nor II is strong",
+      "Only argument II is strong",
+      "Only argument I is strong"
+    ],
+    "answer": 3,
+    "explanation": "I gives a fair, practical reason. II is an exaggerated prediction that does not hold for most students, so it is weak."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Arguments",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Should the town build a hospital of its own? Arguments: I. Yes, the nearest hospital is three hours away, and seriously ill patients have died on the way there. II. No, the town should build a football stadium first. Which argument is strong?",
+    "options": [
+      "Neither I nor II is strong",
+      "Either I or II is strong",
+      "Only argument I is strong",
+      "Only argument II is strong"
+    ],
+    "answer": 2,
+    "explanation": "I gives an urgent need tied to life and health. II only states a different wish without any reason, so it is weak."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Arguments",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Should all cash payments in the country be stopped and replaced by digital payments? Arguments: I. Yes, this will end all corruption in the country. II. No, many people, especially in remote areas, have no bank account, smartphone or internet connection. Which argument is strong?",
+    "options": [
+      "Neither I nor II is strong",
+      "Either I or II is strong",
+      "Only argument II is strong",
+      "Only argument I is strong"
+    ],
+    "answer": 2,
+    "explanation": "I promises far more than a payment change can deliver. II points to a real group who would be shut out, so only II is strong."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Arguments",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Should a company pay its staff according to their performance rather than only according to their years of service? Arguments: I. Yes, this rewards those who contribute more and encourages others to improve. II. No, some senior staff will not like the change. Which argument is strong?",
+    "options": [
+      "Both I and II are strong",
+      "Only argument II is strong",
+      "Either I or II is strong",
+      "Only argument I is strong"
+    ],
+    "answer": 3,
+    "explanation": "I links the pay rule to output and motivation, which is the point of the question. II is only about some people's liking, so it is weak."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Arguments",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Should fees at government schools be abolished? Which of the following arguments is strong?",
+    "options": [
+      "Yes, private schools charge very high fees",
+      "Yes, more children from poor families would then be able to go to school",
+      "No, education is not important for everyone",
+      "No, teachers would then stop teaching properly"
+    ],
+    "answer": 1,
+    "explanation": "Removing fees directly helps poor children attend school. The others are off the point, unsupported or plainly unsound."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Arguments",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Should every shop be required to display a price list? Arguments: I. Yes, customers can compare prices and are less likely to be overcharged. II. Yes, shops will look more colourful with price lists on the wall. Which argument is strong?",
+    "options": [
+      "Neither I nor II is strong",
+      "Both I and II are strong",
+      "Only argument I is strong",
+      "Either I or II is strong"
+    ],
+    "answer": 2,
+    "explanation": "I gives a real benefit for buyers. II is about looks only, so it is weak even though it also says yes."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Course of Action",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Statement: Customers of a mobile network complain that their calls keep dropping in a newly built housing area. Courses of action: I. The company should check its coverage there and add a tower if needed. II. The company should stop selling SIM cards in that area. Which course of action follows?",
+    "options": [
+      "Both I and II follow",
+      "Only course I follows",
+      "Either I or II follows",
+      "Neither I nor II follows"
+    ],
+    "answer": 1,
+    "explanation": "I tackles the cause of the problem. II gives up the customers instead of solving their problem."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Course of Action",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Statement: A large number of students failed in Mathematics in a school's final exam this year. Courses of action: I. The school should find out why, by reviewing the teaching and the question paper. II. The school should arrange extra classes for weak students. Which course of action follows?",
+    "options": [
+      "Both I and II follow",
+      "Neither I nor II follows",
+      "Only course I follows",
+      "Either I or II follows"
+    ],
+    "answer": 0,
+    "explanation": "I finds the cause and II helps the students directly. Both are practical and they do not clash."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Course of Action",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Statement: A food inspection found that a restaurant was using ingredients past their expiry date. Courses of action: I. The authorities should take action against the restaurant as the law provides. II. All the restaurants in the city should be closed. Which course of action follows?",
+    "options": [
+      "Both I and II follow",
+      "Either I or II follows",
+      "Only course I follows",
+      "Only course II follows"
+    ],
+    "answer": 2,
+    "explanation": "I deals with the offender. II punishes every restaurant for one restaurant's fault, so it does not follow."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Course of Action",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Statement: Many children have been hit by vehicles while crossing a busy road outside a school. Courses of action: I. A marked crossing with a traffic signal or a traffic police officer should be provided there. II. The school should be moved to another city. Which course of action follows?",
+    "options": [
+      "Neither I nor II follows",
+      "Either I or II follows",
+      "Both I and II follow",
+      "Only course I follows"
+    ],
+    "answer": 3,
+    "explanation": "I makes crossing safe at the spot. II is an extreme and impractical step."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Course of Action",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Statement: An office's photocopier breaks down almost every week, and repairs are getting costly. Courses of action: I. Staff should be told to stop making copies altogether. II. The office should consider replacing the machine. Which course of action follows?",
+    "options": [
+      "Only course I follows",
+      "Both I and II follow",
+      "Only course II follows",
+      "Either I or II follows"
+    ],
+    "answer": 2,
+    "explanation": "II deals with the failing machine. I stops work that the office needs, so it does not follow."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Course of Action",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Statement: A few passengers on a long-distance bus complained that the music on the bus was too loud. Courses of action: I. Music should be banned in all buses across the country. II. The bus company should stop running that route. Which course of action follows?",
+    "options": [
+      "Either I or II follows",
+      "Only course I follows",
+      "Only course II follows",
+      "Neither I nor II follows"
+    ],
+    "answer": 3,
+    "explanation": "The simple remedy is to turn the volume down. A nationwide ban and closing the route are both far beyond what the problem needs."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Course of Action",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Statement: Dengue cases rose sharply in a town after the monsoon. Courses of action: I. The town should clear stagnant water in which mosquitoes breed. II. Health posts should be ready to test and treat people who show dengue symptoms. Which course of action follows?",
+    "options": [
+      "Only course I follows",
+      "Both I and II follow",
+      "Neither I nor II follows",
+      "Only course II follows"
+    ],
+    "answer": 1,
+    "explanation": "I cuts down the mosquitoes that spread the disease, and II cares for people already ill. Both follow."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Course of Action",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Statement: An employee has been arriving late to work for the past month. Courses of action: I. The manager should talk to the employee to find out the reason. II. The employee should be dismissed at once without any discussion. Which course of action follows?",
+    "options": [
+      "Both I and II follow",
+      "Only course II follows",
+      "Only course I follows",
+      "Neither I nor II follows"
+    ],
+    "answer": 2,
+    "explanation": "I is a fair first step. Dismissal without hearing the employee is too harsh as a first step, so II does not follow."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Course of Action",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Statement: A company's online store crashed during its festival sale because too many people visited at the same time. Courses of action: I. Before the next sale, the company should test its servers under heavy traffic and add capacity. II. The company should never hold a sale again. Which course of action follows?",
+    "options": [
+      "Either I or II follows",
+      "Only course II follows",
+      "Neither I nor II follows",
+      "Only course I follows"
+    ],
+    "answer": 3,
+    "explanation": "I prevents a repeat of the crash. II gives up the sales instead of fixing the cause."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Course of Action",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Statement: A bank's customers complain that the queue at its cash counter is very long at the start of every month. Which course of action is the most suitable for the bank?",
+    "options": [
+      "Ask customers to stop withdrawing cash",
+      "Open an extra cash counter at the start of each month",
+      "Charge a heavy fee on every cash withdrawal",
+      "Close the branch at the start of each month"
+    ],
+    "answer": 1,
+    "explanation": "An extra counter shortens the queue without harming customers. The other steps punish customers or stop the service."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Course of Action",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Statement: Many people in a village fall ill every year after drinking water from an open well. Courses of action: I. The water should be tested and treated, and villagers taught simple ways to make water safe. II. All the villagers should be moved to cities. Which course of action follows?",
+    "options": [
+      "Neither I nor II follows",
+      "Only course I follows",
+      "Only course II follows",
+      "Either I or II follows"
+    ],
+    "answer": 1,
+    "explanation": "I removes the cause of the illness. II is impractical and out of proportion."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Course of Action",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Statement: A survey found that many new graduates lack the practical skills that employers want. Courses of action: I. Employers should be stopped from hiring new graduates. II. Colleges should add internships and practical work to their courses. Which course of action follows?",
+    "options": [
+      "Both I and II follow",
+      "Either I or II follows",
+      "Only course II follows",
+      "Neither I nor II follows"
+    ],
+    "answer": 2,
+    "explanation": "II builds the missing skills. I would only shut graduates out of jobs, so it does not follow."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Course of Action",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Statement: Road accidents on a highway have increased since its speed limit was raised. Courses of action: I. The authorities should review the speed limit on that highway and how it is enforced. II. The highway should be closed to all traffic for good. Which course of action follows?",
+    "options": [
+      "Only course I follows",
+      "Either I or II follows",
+      "Both I and II follow",
+      "Neither I nor II follows"
+    ],
+    "answer": 0,
+    "explanation": "I addresses the likely cause. Closing the highway for good would cut off all the traffic that depends on it, so II does not follow."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Cause and Effect",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Read the two statements. I. The government sharply raised the import duty on cars. II. Car prices in the country went up. How are the two statements related?",
+    "options": [
+      "Both statements are effects of some common cause",
+      "Statement I is the cause and statement II is its effect",
+      "Statement II is the cause and statement I is its effect",
+      "Both statements are independent causes"
+    ],
+    "answer": 1,
+    "explanation": "A higher import duty makes imported cars costlier, so I causes II."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Cause and Effect",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Read the two statements. I. Hundreds of injured people crowded the emergency ward of a hospital. II. A gas cylinder exploded in a busy market near the hospital. How are the two statements related?",
+    "options": [
+      "Statement II is the cause and statement I is its effect",
+      "Both statements are effects of some common cause",
+      "Both statements are effects of independent causes",
+      "Both statements are independent causes"
+    ],
+    "answer": 0,
+    "explanation": "The explosion injured many people, who were then brought to the emergency ward, so II causes I."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Cause and Effect",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Read the two statements. I. Several rivers in the region overflowed their banks. II. Landslides blocked many roads in the hills of the same region. How are the two statements related?",
+    "options": [
+      "Both statements are independent causes",
+      "Statement II is the cause and statement I is its effect",
+      "Both statements are effects of some common cause",
+      "Both statements are effects of independent causes"
+    ],
+    "answer": 2,
+    "explanation": "Neither event causes the other; both are typical results of very heavy rain in the region."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Cause and Effect",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Read the two statements. I. The price of gold rose in the local market. II. A new restaurant opened near the city's bus park. How are the two statements related?",
+    "options": [
+      "Both statements are effects of some common cause",
+      "Both statements are independent causes",
+      "Both statements are effects of independent causes",
+      "Statement I is the cause and statement II is its effect"
+    ],
+    "answer": 2,
+    "explanation": "The two events are unrelated, so each is the effect of its own separate cause."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Cause and Effect",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Read the two statements. I. A company's profit fell this year. II. The cost of the company's raw materials rose sharply this year. How are the two statements related?",
+    "options": [
+      "Both statements are independent causes",
+      "Statement II is the cause and statement I is its effect",
+      "Both statements are effects of some common cause",
+      "Statement I is the cause and statement II is its effect"
+    ],
+    "answer": 1,
+    "explanation": "Higher raw-material costs raise expenses and cut profit, so II causes I."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Cause and Effect",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Read the two statements. I. The exam board found that a question paper had leaked before the exam. II. The exam board cancelled that exam and set a new date. How are the two statements related?",
+    "options": [
+      "Both statements are effects of independent causes",
+      "Statement II is the cause and statement I is its effect",
+      "Both statements are effects of some common cause",
+      "Statement I is the cause and statement II is its effect"
+    ],
+    "answer": 3,
+    "explanation": "The leak made the exam unfair, which led to its cancellation, so I causes II."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Cause and Effect",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Read the two statements. I. Most shops in the town stayed closed today. II. The traders' association had called a strike in the town for today. How are the two statements related?",
+    "options": [
+      "Both statements are independent causes",
+      "Statement I is the cause and statement II is its effect",
+      "Both statements are effects of independent causes",
+      "Statement II is the cause and statement I is its effect"
+    ],
+    "answer": 3,
+    "explanation": "The strike call made the shops close, so II causes I."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Cause and Effect",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Read the two statements. I. Vegetable prices in the city rose sharply. II. For a week, goods trucks could not enter the city because of a transport strike. How are the two statements related?",
+    "options": [
+      "Both statements are effects of independent causes",
+      "Statement II is the cause and statement I is its effect",
+      "Both statements are independent causes",
+      "Both statements are effects of some common cause"
+    ],
+    "answer": 1,
+    "explanation": "With fewer vegetables reaching the city, prices rose, so II causes I."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Cause and Effect",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Read the two statements. I. Shops in the town sold far more umbrellas than usual this month. II. Sales of raincoats in the same town also rose this month. How are the two statements related?",
+    "options": [
+      "Both statements are independent causes",
+      "Both statements are effects of independent causes",
+      "Statement II is the cause and statement I is its effect",
+      "Both statements are effects of some common cause"
+    ],
+    "answer": 3,
+    "explanation": "Neither sale causes the other; a spell of rainy weather explains both."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Cause and Effect",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Read the two statements. I. The river downstream of a tannery turned dark and foul-smelling. II. The tannery has been releasing untreated waste into the river. How are the two statements related?",
+    "options": [
+      "Both statements are effects of some common cause",
+      "Statement II is the cause and statement I is its effect",
+      "Both statements are independent causes",
+      "Statement I is the cause and statement II is its effect"
+    ],
+    "answer": 1,
+    "explanation": "The untreated waste pollutes the river, so II causes I."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Cause and Effect",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Read the two statements. I. Many employees left the company this year. II. The company cut all salaries by 30% at the start of the year. How are the two statements related?",
+    "options": [
+      "Statement II is the cause and statement I is its effect",
+      "Both statements are independent causes",
+      "Both statements are effects of independent causes",
+      "Both statements are effects of some common cause"
+    ],
+    "answer": 0,
+    "explanation": "A large pay cut pushes staff to look for other jobs, so II causes I."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Cause and Effect",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Read the two statements. I. Floods washed away the only bridge over the river. II. Villages across the river were cut off from the market for weeks. How are the two statements related?",
+    "options": [
+      "Statement I is the cause and statement II is its effect",
+      "Both statements are effects of some common cause",
+      "Both statements are effects of independent causes",
+      "Both statements are independent causes"
+    ],
+    "answer": 0,
+    "explanation": "Without the bridge the villagers could not reach the market, so I causes II."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Cause and Effect",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Statement: The government doubled the fine for driving without a licence. Which of the following is the most likely effect?",
+    "options": [
+      "More people buy new cars",
+      "Fewer people drive without a licence",
+      "Fewer driving licences are issued",
+      "Petrol prices fall"
+    ],
+    "answer": 1,
+    "explanation": "A heavier fine discourages the offence it punishes. The other changes have no link to the fine."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Cause and Effect",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Statement: Over the past year, many shops on a busy street have closed down. Which of the following is the most likely cause?",
+    "options": [
+      "The footpaths on the street were made wider",
+      "Many new houses were built along the street",
+      "Shop rents on the street fell sharply",
+      "A new bypass road now takes most of the traffic away from the street"
+    ],
+    "answer": 3,
+    "explanation": "Losing passing traffic means losing customers, which can force shops to close. Lower rents, more homes nearby and wider footpaths would help shops rather than close them."
+  }
+]

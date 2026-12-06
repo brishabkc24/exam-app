@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "aptitude",
+    "topic": "Speed, Distance and Time",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A scooter covers 54 km in 1 hour 30 minutes. What is its average speed in metres per second?",
+    "options": [
+      "15 m/s",
+      "10 m/s",
+      "36 m/s",
+      "12 m/s"
+    ],
+    "answer": 1,
+    "explanation": "54 ÷ 1.5 = 36 km/h, and 36 × 5/18 = 10 m/s."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Speed, Distance and Time",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A cheetah is timed at 25 metres per second over a short dash. What is this speed in km/h?",
+    "options": [
+      "72 km/h",
+      "80 km/h",
+      "90 km/h",
+      "100 km/h"
+    ],
+    "answer": 2,
+    "explanation": "Multiply m/s by 18/5: 25 × 18/5 = 90 km/h."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Speed, Distance and Time",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Two cars run for the same length of time at speeds in the ratio 5 : 7. The slower car covers 150 km. How far does the faster car go?",
+    "options": [
+      "180 km",
+      "210 km",
+      "200 km",
+      "225 km"
+    ],
+    "answer": 1,
+    "explanation": "In equal times distance is proportional to speed, so 150 × 7/5 = 210 km."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Speed, Distance and Time",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A delivery van drives for 1 hour at 40 km/h, then for 2 hours at 50 km/h, and then covers 120 km at 60 km/h. What is its average speed for the whole drive?",
+    "options": [
+      "50 km/h",
+      "54 km/h",
+      "55 km/h",
+      "52 km/h"
+    ],
+    "answer": 3,
+    "explanation": "Distance = 40 + 100 + 120 = 260 km; time = 1 + 2 + 2 = 5 h; average = 260 ÷ 5 = 52 km/h."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Speed, Distance and Time",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A salesman must cover 100 km in exactly 2 hours. He drives the first 40 km at 30 km/h. At what speed must he drive the remaining distance to arrive on time?",
+    "options": [
+      "60 km/h",
+      "75 km/h",
+      "80 km/h",
+      "90 km/h"
+    ],
+    "answer": 3,
+    "explanation": "The first 40 km take 40/30 = 4/3 h, leaving 2/3 h for 60 km: 60 ÷ (2/3) = 90 km/h."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Speed, Distance and Time",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two cyclists set off at the same time from towns 90 km apart and ride towards each other at 12 km/h and 18 km/h. How far from the slower cyclist's town do they meet?",
+    "options": [
+      "54 km",
+      "45 km",
+      "30 km",
+      "36 km"
+    ],
+    "answer": 3,
+    "explanation": "They close the gap at 30 km/h and meet after 3 h, when the slower one has ridden 12 × 3 = 36 km."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Speed, Distance and Time",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two riders start at the same moment from points 120 km apart and ride towards each other. They meet after 2 hours. If one rides 10 km/h faster than the other, what is the faster rider's speed?",
+    "options": [
+      "25 km/h",
+      "30 km/h",
+      "35 km/h",
+      "40 km/h"
+    ],
+    "answer": 2,
+    "explanation": "Sum of speeds = 120 ÷ 2 = 60 km/h; with a difference of 10, the speeds are 35 and 25 km/h."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Speed, Distance and Time",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Driving at 40 km/h, Hari reaches a meeting 12 minutes late; driving at 60 km/h, he reaches it 8 minutes early. At what steady speed should he drive to arrive exactly on time?",
+    "options": [
+      "48 km/h",
+      "52 km/h",
+      "50 km/h",
+      "45 km/h"
+    ],
+    "answer": 2,
+    "explanation": "d/40 − d/60 = 20/60 gives d = 40 km; the on-time journey is 60 − 12 = 48 minutes, so the speed is 40 ÷ 0.8 = 50 km/h."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Speed, Distance and Time",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A truck runs at 36 km/h. How many minutes does it take to cover 4.8 km?",
+    "options": [
+      "6 minutes",
+      "10 minutes",
+      "12 minutes",
+      "8 minutes"
+    ],
+    "answer": 3,
+    "explanation": "36 km/h is 0.6 km a minute, so 4.8 ÷ 0.6 = 8 minutes."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Speed, Distance and Time",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A driver raises her speed by 25% on a route of fixed length. By what percentage does her travel time fall?",
+    "options": [
+      "25%",
+      "16.7%",
+      "33.3%",
+      "20%"
+    ],
+    "answer": 3,
+    "explanation": "Time varies inversely with speed: the new time is 1/1.25 = 0.8 of the old, a fall of 20%."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Speed, Distance and Time",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A pilgrim walks to a temple at 4 km/h, spends 30 minutes there and walks back by the same path at 6 km/h. He gets home 3 hours after he set out. How far is the temple from his home?",
+    "options": [
+      "7.2 km",
+      "6 km",
+      "5 km",
+      "4.8 km"
+    ],
+    "answer": 1,
+    "explanation": "Walking time is 2.5 h, so d/4 + d/6 = 2.5, that is 5d/12 = 2.5 and d = 6 km."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Speed, Distance and Time",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two cyclists leave a crossroads at the same time, one riding due north at 12 km/h and the other due east at 16 km/h. How far apart, in a straight line, are they after 1 hour 30 minutes?",
+    "options": [
+      "30 km",
+      "42 km",
+      "6 km",
+      "35 km"
+    ],
+    "answer": 0,
+    "explanation": "They ride 18 km and 24 km at right angles, so the gap is √(18² + 24²) = 30 km."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Speed, Distance and Time",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A man takes 3 steps every second, and each step is 70 cm long. What is his speed in km/h?",
+    "options": [
+      "7.2 km/h",
+      "6.3 km/h",
+      "7.56 km/h",
+      "8.4 km/h"
+    ],
+    "answer": 2,
+    "explanation": "He moves 3 × 0.7 = 2.1 m/s, and 2.1 × 18/5 = 7.56 km/h."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Speed, Distance and Time",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A cart wheel of diameter 70 cm makes 300 complete turns every minute. What is the speed of the cart in km/h? (Take π = 22/7, and assume the wheel does not slip.)",
+    "options": [
+      "19.8 km/h",
+      "39.6 km/h",
+      "79.2 km/h",
+      "66 km/h"
+    ],
+    "answer": 1,
+    "explanation": "Each turn moves 22/7 × 0.7 = 2.2 m, so 660 m a minute = 660 × 60 m an hour = 39.6 km/h."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Speed, Distance and Time",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Asha walks to school in 45 minutes and Binod walks the same road in 1 hour. What is the ratio of Asha's speed to Binod's?",
+    "options": [
+      "3 : 4",
+      "5 : 4",
+      "4 : 5",
+      "4 : 3"
+    ],
+    "answer": 3,
+    "explanation": "For the same distance speed is inversely proportional to time: 60 : 45 = 4 : 3."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Speed, Distance and Time",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A bus averages 50 km/h over a 6-hour trip. Its average for the first 4 hours was 45 km/h. What was its average speed over the last 2 hours?",
+    "options": [
+      "60 km/h",
+      "55 km/h",
+      "57.5 km/h",
+      "65 km/h"
+    ],
+    "answer": 0,
+    "explanation": "Total distance 300 km, first part 180 km, so the last 2 h cover 120 km: 60 km/h."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Speed, Distance and Time",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Standing still on a moving escalator, Mina rides from the bottom to the top in 45 seconds. Walking up the same moving escalator at her usual pace, she takes 18 seconds. How long would she take to walk up it at that pace if it were switched off?",
+    "options": [
+      "30 seconds",
+      "27 seconds",
+      "31.5 seconds",
+      "36 seconds"
+    ],
+    "answer": 0,
+    "explanation": "In escalator lengths per second, her own rate is 1/18 − 1/45 = 1/30, so she needs 30 seconds."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Speed, Distance and Time",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A car covers the first one-third of a journey at 20 km/h and the remaining two-thirds at 40 km/h. What is its average speed for the whole journey?",
+    "options": [
+      "33.3 km/h",
+      "26.7 km/h",
+      "30 km/h",
+      "35 km/h"
+    ],
+    "answer": 2,
+    "explanation": "Take the journey as 120 km: 40 km take 2 h and 80 km take 2 h, so 120 ÷ 4 = 30 km/h."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Speed, Distance and Time",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A flash of lightning is seen, and its thunder is heard 6 seconds later. Taking the speed of sound in air as 330 m/s and treating the flash as seen instantly, how far away was the lightning?",
+    "options": [
+      "1.65 km",
+      "1.98 km",
+      "2.2 km",
+      "0.99 km"
+    ],
+    "answer": 1,
+    "explanation": "Distance = 330 × 6 = 1,980 m = 1.98 km."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Speed, Distance and Time",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two friends 36 km apart start walking towards each other at the same moment, at 5 km/h and 4 km/h. A dog starts with one of them and runs back and forth between them at 12 km/h, without stopping, until they meet. What total distance does the dog run?",
+    "options": [
+      "36 km",
+      "40 km",
+      "54 km",
+      "48 km"
+    ],
+    "answer": 3,
+    "explanation": "The friends meet after 36 ÷ 9 = 4 h, and the dog runs for those 4 h: 12 × 4 = 48 km."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Speed, Distance and Time",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A traveller covers 600 km partly by train and partly by car. If he goes 400 km by train and the rest by car, he takes 6 hours 30 minutes; if he goes 200 km by train and the rest by car, he takes 7 hours. Each mode keeps its own steady speed. What is the speed of the train?",
+    "options": [
+      "80 km/h",
+      "100 km/h",
+      "90 km/h",
+      "120 km/h"
+    ],
+    "answer": 1,
+    "explanation": "Doubling the second case gives 400/t + 800/c = 14; subtracting the first gives 600/c = 7.5, so c = 80, then 400/t = 4 and t = 100 km/h."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Speed, Distance and Time",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Ravi and Sita start together from P towards Q, 60 km away. Sita rides 4 km/h faster than Ravi. She reaches Q, turns back at once and meets Ravi 12 km from Q. What is Ravi's speed?",
+    "options": [
+      "12 km/h",
+      "6 km/h",
+      "8 km/h",
+      "10 km/h"
+    ],
+    "answer": 2,
+    "explanation": "In the same time Ravi rides 48 km and Sita 72 km, so their speeds are in the ratio 2 : 3; a difference of 4 km/h makes them 8 and 12 km/h."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Speed, Distance and Time",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If a cyclist rode 3 km/h faster, he would take 40 minutes less for a certain trip; if he rode 2 km/h slower, he would take 40 minutes more. How long is the trip?",
+    "options": [
+      "36 km",
+      "30 km",
+      "40 km",
+      "48 km"
+    ],
+    "answer": 2,
+    "explanation": "(v + 3)(t − 2/3) = vt and (v − 2)(t + 2/3) = vt give t = 10/3 h and v = 12 km/h, so the trip is 12 × 10/3 = 40 km."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Speed, Distance and Time",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "How far does a jeep travel in 45 minutes at a steady 64 km/h?",
+    "options": [
+      "48 km",
+      "42 km",
+      "50 km",
+      "54 km"
+    ],
+    "answer": 0,
+    "explanation": "45 minutes is 3/4 h, so 64 × 3/4 = 48 km."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Speed, Distance and Time",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A sprinter runs 200 m in 25 seconds. What is his average speed in km/h?",
+    "options": [
+      "28.8 km/h",
+      "8 km/h",
+      "24 km/h",
+      "32.4 km/h"
+    ],
+    "answer": 0,
+    "explanation": "200 ÷ 25 = 8 m/s, and 8 × 18/5 = 28.8 km/h."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Speed, Distance and Time",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A motorbike runs at a steady 54 km/h. Which of these statements is NOT correct?",
+    "options": [
+      "Its speed is 15 m/s",
+      "It covers 300 m in 20 seconds",
+      "It covers 9 km in 10 minutes",
+      "It covers 1.5 km in 2 minutes"
+    ],
+    "answer": 3,
+    "explanation": "54 km/h = 15 m/s, so in 2 minutes it covers 15 × 120 = 1,800 m, not 1.5 km; the other three statements check out."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Speed, Distance and Time",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A car goes from P to Q at 30 km/h and then from Q to R at 60 km/h. The distance from Q to R is twice the distance from P to Q. What is the car's average speed from P to R?",
+    "options": [
+      "50 km/h",
+      "45 km/h",
+      "40 km/h",
+      "48 km/h"
+    ],
+    "answer": 1,
+    "explanation": "Take PQ = 30 km and QR = 60 km: the times are 1 h and 1 h, so 90 ÷ 2 = 45 km/h."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Speed, Distance and Time",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Three cars travel the same distance at speeds in the ratio 2 : 3 : 4. In what ratio are the times they take?",
+    "options": [
+      "4 : 3 : 2",
+      "6 : 4 : 3",
+      "2 : 3 : 4",
+      "3 : 2 : 1"
+    ],
+    "answer": 1,
+    "explanation": "Times are in the ratio 1/2 : 1/3 : 1/4; multiplying by 12 gives 6 : 4 : 3."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Speed, Distance and Time",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Two cars leave the same petrol pump at the same time and drive along the same road in the same direction at 48 km/h and 60 km/h. How far apart are they after 40 minutes?",
+    "options": [
+      "8 km",
+      "12 km",
+      "10 km",
+      "72 km"
+    ],
+    "answer": 0,
+    "explanation": "The gap grows at 60 − 48 = 12 km/h, and 12 × 2/3 = 8 km."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Speed, Distance and Time",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "From a village, the road to the market climbs uphill for 6 km and then runs flat for 4 km. A porter walks uphill at 3 km/h, on flat ground at 4 km/h and downhill at 6 km/h. How long does he take to go to the market and come back, not counting the time spent at the market?",
+    "options": [
+      "4 hours",
+      "5 hours",
+      "5 hours 30 minutes",
+      "6 hours"
+    ],
+    "answer": 1,
+    "explanation": "Going: 6/3 + 4/4 = 3 h. Returning, the 6 km is downhill: 4/4 + 6/6 = 2 h. Total 5 h."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Speed, Distance and Time",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A and B leave town P at the same time for town Q, 100 km away, at 30 km/h and 20 km/h. A reaches Q and immediately turns back. How far from Q do they meet?",
+    "options": [
+      "20 km",
+      "80 km",
+      "40 km",
+      "25 km"
+    ],
+    "answer": 0,
+    "explanation": "Together they cover 2 × 100 = 200 km by the meeting, which takes 200 ÷ 50 = 4 h; B has gone 80 km, so they meet 20 km from Q."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Trains",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A train running at 81 km/h passes a lamp post in 8 seconds. How long is the train?",
+    "options": [
+      "162 m",
+      "200 m",
+      "180 m",
+      "225 m"
+    ],
+    "answer": 2,
+    "explanation": "81 km/h = 22.5 m/s, and 22.5 × 8 = 180 m."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Trains",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A 250 m train passes completely through a platform of the same length in 25 seconds. What is its speed in km/h?",
+    "options": [
+      "36 km/h",
+      "54 km/h",
+      "90 km/h",
+      "72 km/h"
+    ],
+    "answer": 3,
+    "explanation": "It covers 250 + 250 = 500 m in 25 s, which is 20 m/s = 72 km/h."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Trains",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A train running at 54 km/h passes a man standing on a platform in 20 seconds and passes the whole platform in 36 seconds. How long is the platform?",
+    "options": [
+      "240 m",
+      "300 m",
+      "540 m",
+      "216 m"
+    ],
+    "answer": 0,
+    "explanation": "Speed is 15 m/s; the extra 16 s are spent covering the platform, so it is 15 × 16 = 240 m."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Trains",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Telegraph poles beside a railway line stand 50 m apart. A passenger starts a stopwatch as his window passes the 1st pole and stops it as the window passes the 21st pole, reading exactly 60 seconds. What is the train's speed in km/h?",
+    "options": [
+      "63 km/h",
+      "57 km/h",
+      "50 km/h",
+      "60 km/h"
+    ],
+    "answer": 3,
+    "explanation": "From the 1st to the 21st pole there are 20 gaps, or 1,000 m, in 60 s: 1 km a minute, which is 60 km/h."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Trains",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A train running at $\\frac{7}{11}$ of its usual speed covers a route in 22 hours. How long would it take at its usual speed?",
+    "options": [
+      "12 hours",
+      "15 hours",
+      "14 hours",
+      "18 hours"
+    ],
+    "answer": 2,
+    "explanation": "Time is inversely proportional to speed, so the usual time is 22 × 7/11 = 14 hours."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Trains",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two trains, 140 m and 160 m long, run towards each other on parallel tracks and cross each other completely in 12 seconds. One train runs at 54 km/h. What is the speed of the other?",
+    "options": [
+      "36 km/h",
+      "90 km/h",
+      "40 km/h",
+      "45 km/h"
+    ],
+    "answer": 0,
+    "explanation": "Relative speed = 300 ÷ 12 = 25 m/s = 90 km/h, so the other runs at 90 − 54 = 36 km/h."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Trains",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A train crosses a 210 m bridge in 20 seconds and passes a man walking at 3.6 km/h in the same direction as the train in 10 seconds. How long is the train?",
+    "options": [
+      "200 m",
+      "180 m",
+      "210 m",
+      "190 m"
+    ],
+    "answer": 3,
+    "explanation": "With speed v m/s: L + 210 = 20v and L = 10(v − 1). So 20v − 210 = 10v − 10, v = 20 m/s and L = 190 m."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Trains",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A 100 m train running at 72 km/h is behind a 150 m goods train running at 36 km/h on a parallel track in the same direction. The front of the fast train is 200 m behind the rear of the goods train. How long does the fast train take from that moment until it has completely passed the goods train?",
+    "options": [
+      "45 seconds",
+      "25 seconds",
+      "35 seconds",
+      "15 seconds"
+    ],
+    "answer": 0,
+    "explanation": "The fast train must gain 200 + 150 + 100 = 450 m at a relative 36 km/h = 10 m/s, which takes 45 s."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Trains",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two trains, 240 m and 270 m long, pass a signal post in 12 seconds and 18 seconds respectively. What is the ratio of the speed of the first train to that of the second?",
+    "options": [
+      "4 : 3",
+      "3 : 2",
+      "8 : 9",
+      "3 : 4"
+    ],
+    "answer": 0,
+    "explanation": "The speeds are 240/12 = 20 m/s and 270/18 = 15 m/s, a ratio of 4 : 3."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Trains",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "An 800 m goods train runs at 72 km/h through a tunnel 1 km long. For how many seconds is the whole train inside the tunnel at once?",
+    "options": [
+      "90 seconds",
+      "50 seconds",
+      "40 seconds",
+      "10 seconds"
+    ],
+    "answer": 3,
+    "explanation": "The whole train is inside from when its rear enters until its front leaves, a run of 1,000 − 800 = 200 m at 20 m/s: 10 seconds."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Trains",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A train runs at 108 km/h. How many seconds does it take to cover 1.2 km?",
+    "options": [
+      "36 seconds",
+      "40 seconds",
+      "45 seconds",
+      "30 seconds"
+    ],
+    "answer": 1,
+    "explanation": "108 km/h = 30 m/s, and 1,200 ÷ 30 = 40 seconds."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Trains",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two trains start at the same time from stations A and B and run towards each other at 50 km/h and 40 km/h. When they meet, the faster train has covered 60 km more than the slower one. How far apart are A and B?",
+    "options": [
+      "600 km",
+      "450 km",
+      "480 km",
+      "540 km"
+    ],
+    "answer": 3,
+    "explanation": "The faster gains 10 km each hour, so they meet after 6 h; the distance is (50 + 40) × 6 = 540 km."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Trains",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Two trains leave a station at the same time in opposite directions at 45 km/h and 55 km/h. After how long will they be 350 km apart?",
+    "options": [
+      "3 hours",
+      "3 hours 50 minutes",
+      "4 hours",
+      "3 hours 30 minutes"
+    ],
+    "answer": 3,
+    "explanation": "They separate at 100 km/h, so 350 ÷ 100 = 3.5 hours."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Trains",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A 300 m train runs at 72 km/h. Which statement about it is NOT correct?",
+    "options": [
+      "It passes a signal post in 15 seconds",
+      "It crosses a 200 m platform in 25 seconds",
+      "It crosses a 300 m bridge in 25 seconds",
+      "It passes a 200 m train standing on the next track in 25 seconds"
+    ],
+    "answer": 2,
+    "explanation": "72 km/h = 20 m/s; a 300 m bridge needs 300 + 300 = 600 m, which takes 30 seconds, not 25."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Trains",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A train 200 m long running at 90 km/h crosses another train running at 54 km/h in the opposite direction in 9 seconds. How long is the second train?",
+    "options": [
+      "180 m",
+      "200 m",
+      "360 m",
+      "160 m"
+    ],
+    "answer": 3,
+    "explanation": "Relative speed = 144 km/h = 40 m/s; together the trains are 40 × 9 = 360 m long, so the second is 160 m."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Trains",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "After running 50 km, a train has a breakdown and then continues at three-quarters of its earlier speed, reaching its destination 35 minutes late. Had the breakdown happened 24 km farther on, the train would have been only 25 minutes late. What was its speed before the breakdown?",
+    "options": [
+      "36 km/h",
+      "45 km/h",
+      "48 km/h",
+      "60 km/h"
+    ],
+    "answer": 2,
+    "explanation": "Each km run at 3/4 speed costs 1/(3v) h extra. The 24 km saved 10 minutes, so 24/(3v) = 1/6 and v = 48 km/h."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Trains",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Train P leaves X at 5 a.m. and reaches Y at 9 a.m. Train Q leaves Y at 7 a.m. and reaches X at 10:30 a.m. Both run at steady speeds on the same route. At what time do they meet?",
+    "options": [
+      "7:56 a.m.",
+      "7:45 a.m.",
+      "8:00 a.m.",
+      "8:06 a.m."
+    ],
+    "answer": 0,
+    "explanation": "P runs 1/4 of the route an hour and Q 2/7. At 7 a.m. half the route is left, closed at 1/4 + 2/7 = 15/28 an hour: 14/15 h = 56 minutes, so 7:56 a.m."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Trains",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A 240 m train passes completely through a 260 m platform in 20 seconds. How long will it take to pass a cyclist riding towards it at 18 km/h?",
+    "options": [
+      "9.6 seconds",
+      "8 seconds",
+      "12 seconds",
+      "10 seconds"
+    ],
+    "answer": 1,
+    "explanation": "Train speed = 500 ÷ 20 = 25 m/s; the cyclist's 5 m/s adds to it, so 240 ÷ 30 = 8 seconds."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Trains",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A 125 m train running at 45 km/h passes a 75 m train standing on the next track. How long does it take to pass it completely?",
+    "options": [
+      "10 seconds",
+      "16 seconds",
+      "6 seconds",
+      "20 seconds"
+    ],
+    "answer": 1,
+    "explanation": "45 km/h = 12.5 m/s, and it must cover 125 + 75 = 200 m: 200 ÷ 12.5 = 16 seconds."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Trains",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A train covers 360 km in 4 hours 30 minutes. What is its average speed?",
+    "options": [
+      "72 km/h",
+      "80 km/h",
+      "75 km/h",
+      "90 km/h"
+    ],
+    "answer": 1,
+    "explanation": "360 ÷ 4.5 = 80 km/h."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Trains",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A 240 m train passes a tree in 16 seconds. At the same speed, how long will it take to pass completely through a tunnel 360 m long?",
+    "options": [
+      "40 seconds",
+      "24 seconds",
+      "36 seconds",
+      "50 seconds"
+    ],
+    "answer": 0,
+    "explanation": "Speed = 240 ÷ 16 = 15 m/s; it must cover 240 + 360 = 600 m, taking 40 seconds."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Trains",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A train must cover 300 km in its scheduled 5 hours. It runs the first 2 hours at 60 km/h and is then held at a signal for 30 minutes. At what speed must it run the rest of the way to arrive on time?",
+    "options": [
+      "60 km/h",
+      "72 km/h",
+      "80 km/h",
+      "90 km/h"
+    ],
+    "answer": 1,
+    "explanation": "180 km remain and 5 − 2 − 0.5 = 2.5 h are left, so 180 ÷ 2.5 = 72 km/h."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Trains",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A train running at 72 km/h crosses a platform one and a half times its own length in 25 seconds. How long is the train?",
+    "options": [
+      "300 m",
+      "250 m",
+      "200 m",
+      "500 m"
+    ],
+    "answer": 2,
+    "explanation": "It covers 20 × 25 = 500 m, which is the train plus 1.5 times the train, so 2.5L = 500 and L = 200 m."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Boats and Streams",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A boat moves at 12 km/h in still water, and the river flows at 4 km/h. How long does the boat take to go 24 km upstream?",
+    "options": [
+      "1.5 hours",
+      "2 hours",
+      "3 hours",
+      "6 hours"
+    ],
+    "answer": 2,
+    "explanation": "Upstream speed = 12 − 4 = 8 km/h, so 24 ÷ 8 = 3 hours."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Boats and Streams",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A boat goes downstream at 20 km/h and upstream at 14 km/h. What is the speed of the current?",
+    "options": [
+      "6 km/h",
+      "3 km/h",
+      "17 km/h",
+      "3.5 km/h"
+    ],
+    "answer": 1,
+    "explanation": "Current = (downstream − upstream) ÷ 2 = (20 − 14) ÷ 2 = 3 km/h."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Boats and Streams",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A boat goes 24 km upstream and 28 km downstream in 6 hours. It also goes 30 km upstream and 21 km downstream in 6 hours 30 minutes. What is the speed of the boat in still water?",
+    "options": [
+      "14 km/h",
+      "6 km/h",
+      "10 km/h",
+      "12 km/h"
+    ],
+    "answer": 2,
+    "explanation": "Solving 24/u + 28/d = 6 and 30/u + 21/d = 6.5 gives u = 6 and d = 14 km/h, so the still-water speed is (6 + 14) ÷ 2 = 10 km/h."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Boats and Streams",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The current of a river flows at 3 km/h. A boat takes three times as long to go a certain distance upstream as to go the same distance downstream. What is the boat's speed in still water?",
+    "options": [
+      "6 km/h",
+      "9 km/h",
+      "4.5 km/h",
+      "12 km/h"
+    ],
+    "answer": 0,
+    "explanation": "Downstream speed must be three times upstream speed: x + 3 = 3(x − 3), so x = 6 km/h."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Boats and Streams",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A rower going upstream drops his hat into the river. He notices 15 minutes later, turns at once and rows downstream until he picks it up. He rows at the same speed relative to the water throughout, the turn takes no time, and the river flows at 2 km/h. How far downstream of the drop point does he pick up the hat?",
+    "options": [
+      "0.5 km",
+      "1.5 km",
+      "1 km",
+      "2 km"
+    ],
+    "answer": 2,
+    "explanation": "Relative to the water the hat is still, so he takes 15 minutes to come back to it; the hat drifts for 30 minutes at 2 km/h, which is 1 km."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Boats and Streams",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A boat that moves at 5 km/h in still water is steered so that it always points straight across a river 1 km wide. The river flows at 3 km/h. How far downstream of the point opposite its start does it land on the other bank?",
+    "options": [
+      "600 m",
+      "750 m",
+      "800 m",
+      "300 m"
+    ],
+    "answer": 0,
+    "explanation": "Crossing takes 1 ÷ 5 = 0.2 h, during which the current carries it 3 × 0.2 = 0.6 km = 600 m."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Boats and Streams",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A boat covers 45 km downstream in 3 hours. The stream flows at 2 km/h. What is the speed of the boat in still water?",
+    "options": [
+      "13 km/h",
+      "15 km/h",
+      "17 km/h",
+      "11 km/h"
+    ],
+    "answer": 0,
+    "explanation": "Downstream speed = 45 ÷ 3 = 15 km/h, so still-water speed = 15 − 2 = 13 km/h."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Boats and Streams",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A motorboat moves at 18 km/h in still water. Going 24 km upstream takes it 1 hour longer than going 24 km downstream. What is the speed of the stream?",
+    "options": [
+      "3 km/h",
+      "6 km/h",
+      "4 km/h",
+      "9 km/h"
+    ],
+    "answer": 1,
+    "explanation": "24/(18 − c) − 24/(18 + c) = 1 gives c² + 48c − 324 = 0, so c = 6 km/h (check: 2 h against 1 h)."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Boats and Streams",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A boat goes downstream from A to B in 4 hours and returns from B to A in 6 hours, at the same still-water speed both ways. How long would a log take to float from A to B with the current?",
+    "options": [
+      "10 hours",
+      "12 hours",
+      "20 hours",
+      "24 hours"
+    ],
+    "answer": 3,
+    "explanation": "With AB = D, the current is (D/4 − D/6) ÷ 2 = D/24 per hour, so the log takes 24 hours."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Boats and Streams",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A boat's speed downstream is $d$ km/h and its speed upstream is $u$ km/h. Which expression gives the speed of the stream in km/h?",
+    "options": [
+      "$\\frac{d+u}{2}$",
+      "$d-u$",
+      "$\\frac{d-u}{2}$",
+      "$\\frac{2du}{d+u}$"
+    ],
+    "answer": 2,
+    "explanation": "Downstream = boat + stream and upstream = boat − stream; subtracting gives 2 × stream = d − u."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Boats and Streams",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A boat's speed upstream is 60% of its speed downstream, and its speed in still water is 16 km/h. What is the speed of the stream?",
+    "options": [
+      "6.4 km/h",
+      "3.2 km/h",
+      "4 km/h",
+      "5 km/h"
+    ],
+    "answer": 2,
+    "explanation": "Still-water speed is the average, 0.8 of the downstream speed, so downstream = 20, upstream = 12 and the stream = 4 km/h."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Boats and Streams",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two boats start at the same moment from jetties P and Q, 60 km apart on the same river, and head towards each other. P is upstream of Q. The boats move at 12 km/h and 18 km/h in still water respectively, and the river flows at 3 km/h. After how long do they meet?",
+    "options": [
+      "1 hour 48 minutes",
+      "2 hours 24 minutes",
+      "2 hours",
+      "2 hours 12 minutes"
+    ],
+    "answer": 2,
+    "explanation": "Closing speed = (12 + 3) + (18 − 3) = 30 km/h, as the current cancels out; 60 ÷ 30 = 2 hours."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Boats and Streams",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A man rows to a village 48 km downstream and back again in 14 hours. He finds he can row 4 km downstream in the same time as 3 km upstream. What is the speed of the stream?",
+    "options": [
+      "1 km/h",
+      "2 km/h",
+      "1.5 km/h",
+      "7 km/h"
+    ],
+    "answer": 0,
+    "explanation": "Speeds are 4k and 3k: 48/4k + 48/3k = 28/k = 14, so k = 2, giving 8 and 6 km/h and a stream of (8 − 6) ÷ 2 = 1 km/h."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Boats and Streams",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A launch takes 3 hours to go downstream from one ghat to another and 5 hours to come back. The river flows at 2 km/h. How far apart are the two ghats?",
+    "options": [
+      "24 km",
+      "30 km",
+      "36 km",
+      "40 km"
+    ],
+    "answer": 1,
+    "explanation": "3(v + 2) = 5(v − 2) gives v = 8 km/h, so the distance is 3 × 10 = 30 km."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Boats and Streams",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A boat moves at 15 km/h in still water. It goes 40 km downstream in 2 hours. How long will it take to go 25 km upstream?",
+    "options": [
+      "1 hour 40 minutes",
+      "2 hours 30 minutes",
+      "2 hours",
+      "1 hour 15 minutes"
+    ],
+    "answer": 1,
+    "explanation": "Downstream speed 20 km/h means a 5 km/h current, so upstream speed is 10 km/h and 25 ÷ 10 = 2.5 hours."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Boats and Streams",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Assertion (A): For a fixed distance there and back, a boat faster than the current takes longer for the round trip on a flowing river than on still water. Reason (R): On a flowing river, the time the boat loses going upstream is more than the time it gains going downstream.",
+    "options": [
+      "Both A and R are true, but R does not explain A",
+      "A is true, but R is false",
+      "Both A and R are true, and R explains A",
+      "A is false, but R is true"
+    ],
+    "answer": 2,
+    "explanation": "Round-trip time 2Dv/(v² − c²) exceeds 2D/v, because the slower upstream leg lasts longer and so costs more time than the faster leg saves; R is the reason."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Boats and Streams",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A boatman rows downstream for 2 hours and then upstream for 2 hours, at the same still-water speed throughout. He finishes 8 km downstream of where he started. What is the speed of the current?",
+    "options": [
+      "2 km/h",
+      "4 km/h",
+      "1 km/h",
+      "3 km/h"
+    ],
+    "answer": 0,
+    "explanation": "Net drift = 2(v + c) − 2(v − c) = 4c = 8 km, so c = 2 km/h."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Boats and Streams",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A boat moves at 9 km/h in still water. In the time it takes to go 66 km downstream, it can go only 42 km upstream. What is the speed of the current?",
+    "options": [
+      "3 km/h",
+      "2 km/h",
+      "1.5 km/h",
+      "2.5 km/h"
+    ],
+    "answer": 1,
+    "explanation": "66/(9 + c) = 42/(9 − c) gives 594 − 66c = 378 + 42c, so 108c = 216 and c = 2 km/h."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Boats and Streams",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A boat with a still-water speed of 10 km/h goes 24 km downstream and returns. The current flows at 2 km/h. How much longer does the upstream leg take than the downstream leg?",
+    "options": [
+      "48 minutes",
+      "30 minutes",
+      "1 hour 12 minutes",
+      "1 hour"
+    ],
+    "answer": 3,
+    "explanation": "Upstream 24 ÷ 8 = 3 h, downstream 24 ÷ 12 = 2 h, a difference of 1 hour."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Races and Circular Tracks",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In a 1 km race, Anup beats Bimal by 100 m. What is the ratio of Anup's speed to Bimal's?",
+    "options": [
+      "9 : 10",
+      "11 : 10",
+      "10 : 9",
+      "11 : 9"
+    ],
+    "answer": 2,
+    "explanation": "While Anup runs 1,000 m Bimal runs 900 m, so the speeds are in the ratio 1,000 : 900 = 10 : 9."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Races and Circular Tracks",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Kamal runs 1.5 times as fast as Nabin. Kamal gives Nabin a start of 30 m. How long must the race be for both to finish at the same moment?",
+    "options": [
+      "90 m",
+      "60 m",
+      "45 m",
+      "120 m"
+    ],
+    "answer": 0,
+    "explanation": "Kamal runs L while Nabin runs L − 30, so L/(L − 30) = 1.5 and L = 90 m."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Races and Circular Tracks",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In an 800 m race, Pema runs at 8 m/s and Dawa at 6.4 m/s. By how many seconds does Pema win?",
+    "options": [
+      "25 seconds",
+      "20 seconds",
+      "16 seconds",
+      "30 seconds"
+    ],
+    "answer": 0,
+    "explanation": "Pema takes 800 ÷ 8 = 100 s and Dawa 800 ÷ 6.4 = 125 s, so Pema wins by 25 s."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Races and Circular Tracks",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two runners go round a 600 m circular track at steady speeds. Running in the same direction, the faster one laps the slower every 10 minutes; running in opposite directions, they meet every 2 minutes. What is the faster runner's speed in km/h?",
+    "options": [
+      "7.2 km/h",
+      "9 km/h",
+      "18 km/h",
+      "10.8 km/h"
+    ],
+    "answer": 3,
+    "explanation": "Difference of speeds = 60 m/min and sum = 300 m/min, so the faster runs 180 m/min = 10.8 km/h."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Races and Circular Tracks",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two runners start together from the same point of a circular track and run in opposite directions at 6 m/s and 4 m/s. If they keep running, at how many different points on the track will they meet?",
+    "options": [
+      "1",
+      "2",
+      "10",
+      "5"
+    ],
+    "answer": 3,
+    "explanation": "The speeds are in the ratio 3 : 2; running in opposite directions they meet at 3 + 2 = 5 distinct points, evenly spaced round the track."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Races and Circular Tracks",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "On a 400 m circular track, two athletes start together from the same point and run in the same direction at 6 m/s and 4 m/s. How many complete laps has the faster athlete run when he first catches up with the slower one?",
+    "options": [
+      "2",
+      "3",
+      "1",
+      "4"
+    ],
+    "answer": 1,
+    "explanation": "He gains one lap of 400 m at 2 m/s, which takes 200 s; in that time he runs 1,200 m, or 3 laps."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Races and Circular Tracks",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "On a circular track, Sunil completes a lap in 40 seconds and Manish in 60 seconds. They start together from the same point and run in the same direction. After how long does Sunil first catch up with Manish?",
+    "options": [
+      "2 minutes",
+      "24 seconds",
+      "1 minute",
+      "3 minutes"
+    ],
+    "answer": 0,
+    "explanation": "Sunil gains 1/40 − 1/60 = 1/120 of a lap each second, so he gains a full lap after 120 s = 2 minutes."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Races and Circular Tracks",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two cyclists start at the same time from diametrically opposite points of a 1.2 km circular track and ride in the same direction at 20 km/h and 14 km/h. After how many minutes does the faster cyclist first catch up with the slower?",
+    "options": [
+      "12 minutes",
+      "3 minutes",
+      "9 minutes",
+      "6 minutes"
+    ],
+    "answer": 3,
+    "explanation": "The faster one must close a half-lap gap of 0.6 km at 6 km/h, which takes 0.1 h = 6 minutes."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Races and Circular Tracks",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Anil runs 300 m in 45 seconds and Bijay runs it in 50 seconds. By how many metres does Anil beat Bijay in a 300 m race?",
+    "options": [
+      "33.3 m",
+      "30 m",
+      "25 m",
+      "27 m"
+    ],
+    "answer": 1,
+    "explanation": "Bijay runs 6 m/s, so in Anil's 45 s he covers 270 m: Anil wins by 30 m."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Races and Circular Tracks",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Over 1 km, Ajit's time is 4 minutes 30 seconds and Binay's is 5 minutes. How much start should Ajit give Binay in a 1 km race so that Ajit still wins by exactly 10 m?",
+    "options": [
+      "90 m",
+      "100 m",
+      "110 m",
+      "80 m"
+    ],
+    "answer": 0,
+    "explanation": "In Ajit's 270 s Binay runs 1,000 × 270/300 = 900 m; to be 10 m short at that moment he must start 990 − 900 = 90 m ahead."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Races and Circular Tracks",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The speeds of two runners are in the ratio 5 : 4. In a 2 km race, by how many metres does the faster runner win?",
+    "options": [
+      "500 m",
+      "250 m",
+      "400 m",
+      "300 m"
+    ],
+    "answer": 2,
+    "explanation": "While the faster runs 2,000 m the slower runs 2,000 × 4/5 = 1,600 m, a margin of 400 m."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Races and Circular Tracks",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a 5 km race on a 400 m track, Rita runs at 5 m/s and Gita at 4 m/s, both starting together from the start line. How many times has Rita overtaken Gita by the time Rita finishes?",
+    "options": [
+      "2",
+      "1",
+      "3",
+      "4"
+    ],
+    "answer": 0,
+    "explanation": "Rita finishes in 1,000 s, when Gita has run 4,000 m; Rita is then 1,000 m = 2.5 laps ahead, so she has overtaken Gita twice."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Races and Circular Tracks",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two joggers start together from the same point of a 600 m circular path and jog in opposite directions at 4 m/s and 6 m/s. How far from the starting point, measured along the slower jogger's path, do they first meet?",
+    "options": [
+      "360 m",
+      "300 m",
+      "200 m",
+      "240 m"
+    ],
+    "answer": 3,
+    "explanation": "They meet after 600 ÷ 10 = 60 s, when the slower jogger has gone 4 × 60 = 240 m."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Races and Circular Tracks",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a 400 m race, Asmita lets Bina start 8 seconds before her and still beats her by 20 m. Bina runs at 5 m/s. How many seconds does Asmita take to run the 400 m?",
+    "options": [
+      "76 seconds",
+      "68 seconds",
+      "80 seconds",
+      "72 seconds"
+    ],
+    "answer": 1,
+    "explanation": "When Asmita finishes, Bina has run 380 m, taking 76 s; Bina had 8 s extra, so Asmita's time is 76 − 8 = 68 s."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Races and Circular Tracks",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "An athlete runs at a steady 8 m/s. How long does he take to complete 4 laps of a 400 m track?",
+    "options": [
+      "3 minutes",
+      "3 minutes 20 seconds",
+      "3 minutes 30 seconds",
+      "4 minutes"
+    ],
+    "answer": 1,
+    "explanation": "4 laps = 1,600 m, and 1,600 ÷ 8 = 200 s = 3 minutes 20 seconds."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Races and Circular Tracks",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Over 100 m, Rohan takes 10 seconds and Sohan takes 12.5 seconds. Which statement is NOT correct?",
+    "options": [
+      "Their speeds are in the ratio 5 : 4",
+      "In a 100 m race Rohan wins by 20 m",
+      "In a 100 m race Rohan wins by 2.5 seconds",
+      "Rohan can give Sohan a 25 m start and they finish together"
+    ],
+    "answer": 3,
+    "explanation": "Sohan runs 8 m/s, so in Rohan's 10 s he covers 80 m; a dead heat needs a 20 m start, not 25 m. The other statements are true."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Races and Circular Tracks",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a 1500 m race, Ankit beats Bikram by 150 m. Bikram finishes the race in 5 minutes. How long does Ankit take?",
+    "options": [
+      "4 minutes",
+      "4 minutes 40 seconds",
+      "4 minutes 30 seconds",
+      "4 minutes 45 seconds"
+    ],
+    "answer": 2,
+    "explanation": "Bikram runs 1,500 ÷ 300 = 5 m/s; when Ankit finishes Bikram has run 1,350 m, which takes 270 s = 4 minutes 30 seconds."
+  }
+]

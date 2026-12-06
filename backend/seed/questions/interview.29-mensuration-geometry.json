@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "aptitude",
+    "topic": "Areas and Perimeters",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The diagonals of a rhombus are 24 cm and 10 cm long. What is the perimeter of the rhombus?",
+    "options": [
+      "34 cm",
+      "52 cm",
+      "120 cm",
+      "48 cm"
+    ],
+    "answer": 1,
+    "explanation": "The diagonals bisect each other at right angles, so each side = $\\sqrt{12^2 + 5^2} = 13$ cm and the perimeter = 4 × 13 = 52 cm."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Areas and Perimeters",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A trapezium has parallel sides of 18 cm and 12 cm, and the distance between them is 9 cm. What is its area?",
+    "options": [
+      "270 sq cm",
+      "162 sq cm",
+      "108 sq cm",
+      "135 sq cm"
+    ],
+    "answer": 3,
+    "explanation": "Area = ½ × (sum of parallel sides) × height = ½ × 30 × 9 = 135 sq cm."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Areas and Perimeters",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The diagonal of a square is 16 cm. What is the area of the square?",
+    "options": [
+      "128 sq cm",
+      "256 sq cm",
+      "64 sq cm",
+      "$64\\sqrt{2}$ sq cm"
+    ],
+    "answer": 0,
+    "explanation": "Area of a square = ½ × diagonal² = ½ × 256 = 128 sq cm."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Areas and Perimeters",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Fencing all the way round a rectangular garden takes 46 m of wire, and a straight path from one corner to the opposite corner is 17 m long. How large is the garden?",
+    "options": [
+      "240 sq m",
+      "115 sq m",
+      "120 sq m",
+      "136 sq m"
+    ],
+    "answer": 2,
+    "explanation": "Length + breadth = 23 and length² + breadth² = 289. Since (l + b)² = l² + b² + 2lb, 2lb = 529 − 289 = 240, so the area lb = 120 sq m (the sides are 15 m and 8 m)."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Areas and Perimeters",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is the perimeter of a semicircular plate of radius 14 cm, counting the straight edge as well as the curved edge? (Take π = 22/7.)",
+    "options": [
+      "44 cm",
+      "72 cm",
+      "88 cm",
+      "58 cm"
+    ],
+    "answer": 1,
+    "explanation": "Perimeter = πr + 2r = (22/7 × 14) + 28 = 44 + 28 = 72 cm."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Areas and Perimeters",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The area of a circle, in square units, is numerically equal to its circumference in units. What is the diameter of the circle?",
+    "options": [
+      "2 units",
+      "1 unit",
+      "8 units",
+      "4 units"
+    ],
+    "answer": 3,
+    "explanation": "πr² = 2πr gives r = 2, so the diameter is 4 units."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Areas and Perimeters",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is the area of a regular hexagon each of whose sides is 6 cm?",
+    "options": [
+      "$54\\sqrt{3}$ sq cm",
+      "$36\\sqrt{3}$ sq cm",
+      "$9\\sqrt{3}$ sq cm",
+      "$108\\sqrt{3}$ sq cm"
+    ],
+    "answer": 0,
+    "explanation": "A regular hexagon is six equilateral triangles of side 6 cm, so its area = 6 × ($\\frac{\\sqrt{3}}{4}$ × 36) = $54\\sqrt{3}$ sq cm."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Areas and Perimeters",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The altitude of an equilateral triangle is 9 cm. What is its area?",
+    "options": [
+      "$54\\sqrt{3}$ sq cm",
+      "$18\\sqrt{3}$ sq cm",
+      "$\\frac{81\\sqrt{3}}{4}$ sq cm",
+      "$27\\sqrt{3}$ sq cm"
+    ],
+    "answer": 3,
+    "explanation": "Side = altitude × $\\frac{2}{\\sqrt{3}}$ = $6\\sqrt{3}$ cm, so area = ½ × $6\\sqrt{3}$ × 9 = $27\\sqrt{3}$ sq cm."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Areas and Perimeters",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A square is drawn inside a circle of radius 7 cm so that all four corners of the square lie on the circle. What is the area of the part of the circle outside the square? (Take π = 22/7.)",
+    "options": [
+      "56 sq cm",
+      "105 sq cm",
+      "98 sq cm",
+      "28 sq cm"
+    ],
+    "answer": 0,
+    "explanation": "The square's diagonal is the diameter 14 cm, so its area = ½ × 14² = 98 sq cm. Circle area = 22/7 × 49 = 154 sq cm, and 154 − 98 = 56 sq cm."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Areas and Perimeters",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The length and breadth of a rectangular hall are in the ratio 5 : 3 and its perimeter is 96 m. What is its floor area?",
+    "options": [
+      "480 sq m",
+      "600 sq m",
+      "360 sq m",
+      "540 sq m"
+    ],
+    "answer": 3,
+    "explanation": "Length + breadth = 48 m, so length = 30 m and breadth = 18 m; area = 30 × 18 = 540 sq m."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Areas and Perimeters",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A room 12 m long and 9 m wide is to be carpeted with carpet 75 cm wide, costing Rs. 50 per metre of length. What is the total cost of the carpet?",
+    "options": [
+      "Rs. 7,200",
+      "Rs. 5,400",
+      "Rs. 8,100",
+      "Rs. 9,600"
+    ],
+    "answer": 0,
+    "explanation": "Floor area = 108 sq m, so the carpet length needed = 108 ÷ 0.75 = 144 m, costing 144 × 50 = Rs. 7,200."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Areas and Perimeters",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The length of a rectangle is increased by 20%. By what percentage must its breadth be reduced so that its area does not change?",
+    "options": [
+      "20%",
+      "25%",
+      "$18\\frac{1}{3}$%",
+      "$16\\frac{2}{3}$%"
+    ],
+    "answer": 3,
+    "explanation": "The new breadth must be 1 ÷ 1.2 = 5/6 of the old one, a cut of 1/6, which is $16\\frac{2}{3}$%."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Areas and Perimeters",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A wire bent into a circle of radius 28 cm is straightened and bent again into a square. What is the area enclosed by the square? (Take π = 22/7.)",
+    "options": [
+      "2,464 sq cm",
+      "3,872 sq cm",
+      "1,764 sq cm",
+      "1,936 sq cm"
+    ],
+    "answer": 3,
+    "explanation": "Length of wire = 2 × 22/7 × 28 = 176 cm, so each side of the square is 44 cm and its area = 44² = 1,936 sq cm."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Areas and Perimeters",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "An isosceles triangle has two equal sides of 10 cm and a base of 12 cm. What is its area?",
+    "options": [
+      "60 sq cm",
+      "48 sq cm",
+      "96 sq cm",
+      "40 sq cm"
+    ],
+    "answer": 1,
+    "explanation": "The altitude to the base bisects it: height = $\\sqrt{10^2 - 6^2}$ = 8 cm, so area = ½ × 12 × 8 = 48 sq cm."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Areas and Perimeters",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The hypotenuse of a right-angled triangle is 29 cm and one of its other sides is 20 cm. What is the area of the triangle?",
+    "options": [
+      "210 sq cm",
+      "290 sq cm",
+      "420 sq cm",
+      "180 sq cm"
+    ],
+    "answer": 0,
+    "explanation": "Third side = $\\sqrt{29^2 - 20^2} = \\sqrt{441}$ = 21 cm, so area = ½ × 20 × 21 = 210 sq cm."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Areas and Perimeters",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The minute hand of a wall clock is 21 cm long. How far does its tip travel in 20 minutes? (Take π = 22/7.)",
+    "options": [
+      "44 cm",
+      "66 cm",
+      "22 cm",
+      "132 cm"
+    ],
+    "answer": 0,
+    "explanation": "In 20 minutes the hand turns through one third of a circle, so the tip travels ⅓ × 2 × 22/7 × 21 = 44 cm."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Areas and Perimeters",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "How many square tiles of side 40 cm are needed to cover a floor 6 m long and 4.8 m wide?",
+    "options": [
+      "120",
+      "1,800",
+      "180",
+      "240"
+    ],
+    "answer": 2,
+    "explanation": "Floor area = 600 × 480 = 2,88,000 sq cm and one tile covers 1,600 sq cm, so 2,88,000 ÷ 1,600 = 180 tiles."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Areas and Perimeters",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two adjacent sides of a parallelogram are 10 cm and 8 cm, and the angle between them is 30°. What is the area of the parallelogram?",
+    "options": [
+      "80 sq cm",
+      "40 sq cm",
+      "$40\\sqrt{3}$ sq cm",
+      "20 sq cm"
+    ],
+    "answer": 1,
+    "explanation": "Area = ab sin θ = 10 × 8 × sin 30° = 80 × ½ = 40 sq cm."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Areas and Perimeters",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A circular garden of radius 35 m has a path 7 m wide running round it on the outside. What is the area of the path? (Take π = 22/7.)",
+    "options": [
+      "1,540 sq m",
+      "1,848 sq m",
+      "1,694 sq m",
+      "1,386 sq m"
+    ],
+    "answer": 2,
+    "explanation": "Area = π(42² − 35²) = 22/7 × (1,764 − 1,225) = 22/7 × 539 = 1,694 sq m."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Areas and Perimeters",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A cow is tied with a 14 m rope to one corner post of a rectangular field 50 m long and 30 m wide. Over how much area of the field can it graze? (Take π = 22/7.)",
+    "options": [
+      "154 sq m",
+      "616 sq m",
+      "308 sq m",
+      "44 sq m"
+    ],
+    "answer": 0,
+    "explanation": "The corner angle is 90°, so the cow covers a quarter circle: ¼ × 22/7 × 14² = 154 sq m."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Areas and Perimeters",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Three circles, each of radius 7 cm, are drawn so that each touches the other two from outside. What is the area of the region enclosed between the three circles? (Take π = 22/7.)",
+    "options": [
+      "$(49\\sqrt{3} - 154)$ sq cm",
+      "$(196\\sqrt{3} - 77)$ sq cm",
+      "$(49\\sqrt{3} - 77)$ sq cm",
+      "$(49\\sqrt{3} - 38.5)$ sq cm"
+    ],
+    "answer": 2,
+    "explanation": "The centres form an equilateral triangle of side 14 cm with area $\\frac{\\sqrt{3}}{4}$ × 196 = $49\\sqrt{3}$. Inside it lie three 60° sectors, together half a circle: ½ × 22/7 × 49 = 77 sq cm; the gap is $(49\\sqrt{3} - 77)$ sq cm."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Areas and Perimeters",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For an equilateral triangle, what is the ratio of the area of its circumcircle to the area of its incircle?",
+    "options": [
+      "2 : 1",
+      "4 : 1",
+      "3 : 1",
+      "9 : 4"
+    ],
+    "answer": 1,
+    "explanation": "The circumradius is twice the inradius (R = 2r), so the areas are in the ratio R² : r² = 4 : 1."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Areas and Perimeters",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The length of a rectangular plot is three times its breadth and its area is 147 sq m. What is its perimeter?",
+    "options": [
+      "49 m",
+      "28 m",
+      "56 m",
+      "42 m"
+    ],
+    "answer": 2,
+    "explanation": "3b² = 147 gives b = 7 m and length = 21 m, so the perimeter = 2 × (21 + 7) = 56 m."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Areas and Perimeters",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Four plane figures each have a perimeter of exactly 44 cm: a circle, a square, an equilateral triangle and a rectangle 12 cm × 10 cm. Which of them encloses the largest area? (Take π = 22/7.)",
+    "options": [
+      "The square",
+      "The rectangle",
+      "The equilateral triangle",
+      "The circle"
+    ],
+    "answer": 3,
+    "explanation": "The circle has radius 7 cm and area 154 sq cm; the square (side 11 cm) has 121, the rectangle 120 and the triangle about 93 sq cm."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Areas and Perimeters",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Assertion (A): If every side of a triangle is doubled, its area becomes four times as large. Reason (R): The areas of similar figures are in the ratio of the squares of their corresponding sides. Which option is correct?",
+    "options": [
+      "Both A and R are true, but R does not explain A",
+      "A is true but R is false",
+      "Both A and R are true, and R explains A",
+      "A is false but R is true"
+    ],
+    "answer": 2,
+    "explanation": "Doubling every side gives a similar triangle with scale factor 2, so the area is multiplied by 2² = 4; R is exactly the reason."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Volume and Surface Area",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "What is the total surface area of a closed box (cuboid) 12 cm long, 8 cm wide and 6 cm high?",
+    "options": [
+      "576 sq cm",
+      "432 sq cm",
+      "216 sq cm",
+      "360 sq cm"
+    ],
+    "answer": 1,
+    "explanation": "Total surface area = 2(lb + bh + hl) = 2(96 + 48 + 72) = 432 sq cm."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Volume and Surface Area",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "What is the length of the longest rod that fits inside a box 12 m long, 4 m wide and 3 m high?",
+    "options": [
+      "12 m",
+      "19 m",
+      "15 m",
+      "13 m"
+    ],
+    "answer": 3,
+    "explanation": "The longest rod lies along the box's diagonal: $\\sqrt{12^2 + 4^2 + 3^2} = \\sqrt{169}$ = 13 m."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Volume and Surface Area",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Each edge of a cube is increased by 50%. By what percentage does its total surface area increase?",
+    "options": [
+      "50%",
+      "125%",
+      "100%",
+      "237.5%"
+    ],
+    "answer": 1,
+    "explanation": "Surface area varies as edge², and 1.5² = 2.25, so the surface area rises by 125%."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Volume and Surface Area",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is the volume of a hemispherical bowl of inner radius 21 cm? (Take π = 22/7.)",
+    "options": [
+      "38,808 cu cm",
+      "2,772 cu cm",
+      "9,702 cu cm",
+      "19,404 cu cm"
+    ],
+    "answer": 3,
+    "explanation": "Volume = ⅔πr³ = ⅔ × 22/7 × 9,261 = 19,404 cu cm."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Volume and Surface Area",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is the total surface area of a solid hemisphere of radius 7 cm, including its flat face? (Take π = 22/7.)",
+    "options": [
+      "462 sq cm",
+      "308 sq cm",
+      "616 sq cm",
+      "154 sq cm"
+    ],
+    "answer": 0,
+    "explanation": "Total surface = curved 2πr² + flat πr² = 3πr² = 3 × 22/7 × 49 = 462 sq cm."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Volume and Surface Area",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A cone has a base radius of 7 cm and a slant height of 25 cm. What is its volume? (Take π = 22/7.)",
+    "options": [
+      "1,283.33 cu cm",
+      "1,232 cu cm",
+      "3,696 cu cm",
+      "550 cu cm"
+    ],
+    "answer": 1,
+    "explanation": "Height = $\\sqrt{25^2 - 7^2}$ = 24 cm, so volume = ⅓ × 22/7 × 49 × 24 = 1,232 cu cm."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Volume and Surface Area",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The surface area of a sphere is 616 sq cm. What is its volume? (Take π = 22/7.)",
+    "options": [
+      "$2874\\frac{2}{3}$ cu cm",
+      "1,078 cu cm",
+      "$1437\\frac{1}{3}$ cu cm",
+      "$718\\frac{2}{3}$ cu cm"
+    ],
+    "answer": 2,
+    "explanation": "4πr² = 616 gives r² = 49, r = 7 cm; volume = $\\frac{4}{3}$ × 22/7 × 343 = $1437\\frac{1}{3}$ cu cm."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Volume and Surface Area",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A cylinder, a cone and a sphere all have the same radius, and the height of the cylinder and of the cone equals the diameter of the sphere. In what ratio are their volumes (cylinder : cone : sphere)?",
+    "options": [
+      "3 : 1 : 2",
+      "3 : 2 : 1",
+      "1 : 3 : 2",
+      "2 : 1 : 3"
+    ],
+    "answer": 0,
+    "explanation": "With height 2r: cylinder = 2πr³, cone = ⅔πr³, sphere = $\\frac{4}{3}$πr³, which is 2 : ⅔ : $\\frac{4}{3}$ = 3 : 1 : 2."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Volume and Surface Area",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A cuboidal block of lead 9 cm × 11 cm × 12 cm is melted and made into spherical shots of radius 0.3 cm each. How many shots are made, with no metal wasted? (Take π = 22/7.)",
+    "options": [
+      "10,500",
+      "11,000",
+      "8,400",
+      "1,050"
+    ],
+    "answer": 0,
+    "explanation": "Block volume = 1,188 cu cm; one shot = $\\frac{4}{3}$ × 22/7 × 0.027 = 0.11314... cu cm (exactly 99/875), so 1,188 ÷ 99/875 = 10,500 shots."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Volume and Surface Area",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An iron pipe is 14 cm long; its outer radius is 5 cm and its inner radius is 4 cm. What volume of iron is in the pipe? (Take π = 22/7.)",
+    "options": [
+      "44 cu cm",
+      "704 cu cm",
+      "396 cu cm",
+      "1,100 cu cm"
+    ],
+    "answer": 2,
+    "explanation": "Volume = π(R² − r²)h = 22/7 × (25 − 16) × 14 = 396 cu cm."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Volume and Surface Area",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "During a storm, 5 cm of rain falls on a flat field of 2 hectares. What volume of water falls on the field? (1 hectare = 10,000 sq m.)",
+    "options": [
+      "100 cu m",
+      "10,000 cu m",
+      "500 cu m",
+      "1,000 cu m"
+    ],
+    "answer": 3,
+    "explanation": "Volume = area × depth = 20,000 sq m × 0.05 m = 1,000 cu m."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Volume and Surface Area",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An iron ball of radius 3 cm is lowered into a cylindrical jar of radius 6 cm partly filled with water, and it sinks completely below the surface. By how much does the water level rise?",
+    "options": [
+      "0.5 cm",
+      "2 cm",
+      "1 cm",
+      "1.5 cm"
+    ],
+    "answer": 2,
+    "explanation": "Rise × π × 6² = $\\frac{4}{3}$π × 3³, so rise = 36 ÷ 36 = 1 cm."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Volume and Surface Area",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A cube of edge 12 cm is cut into small cubes of edge 3 cm. How many times the surface area of the big cube is the total surface area of all the small cubes together?",
+    "options": [
+      "64 times",
+      "4 times",
+      "16 times",
+      "8 times"
+    ],
+    "answer": 1,
+    "explanation": "There are (12 ÷ 3)³ = 64 small cubes with 64 × 54 = 3,456 sq cm of surface, against 6 × 144 = 864 sq cm for the big cube; 3,456 ÷ 864 = 4."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Volume and Surface Area",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A bucket in the shape of a frustum of a cone is 30 cm deep, with a radius of 14 cm at the top and 7 cm at the bottom. How many litres of water can it hold? (Take π = 22/7 and 1 litre = 1,000 cu cm.)",
+    "options": [
+      "21.56 litres",
+      "11.55 litres",
+      "10.78 litres",
+      "8.47 litres"
+    ],
+    "answer": 2,
+    "explanation": "V = $\\frac{\\pi h}{3}$(R² + r² + Rr) = 22/7 × 10 × (196 + 49 + 98) = 10,780 cu cm = 10.78 litres."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Volume and Surface Area",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Three solid metal cubes of edges 3 cm, 4 cm and 5 cm are melted and recast into one cube. What is the edge of the new cube?",
+    "options": [
+      "12 cm",
+      "7 cm",
+      "6 cm",
+      "8 cm"
+    ],
+    "answer": 2,
+    "explanation": "Total volume = 27 + 64 + 125 = 216 cu cm, and the cube root of 216 is 6 cm."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Volume and Surface Area",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "From each corner of a sheet of tin 40 cm × 30 cm, a square of side 5 cm is cut away and the sides are folded up to make an open box. What is the volume of the box?",
+    "options": [
+      "6,000 cu cm",
+      "4,375 cu cm",
+      "3,500 cu cm",
+      "3,000 cu cm"
+    ],
+    "answer": 3,
+    "explanation": "The box is (40 − 10) × (30 − 10) × 5 = 30 × 20 × 5 = 3,000 cu cm."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Volume and Surface Area",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Three faces of a cuboid that meet at one corner have areas 12 sq cm, 20 sq cm and 15 sq cm. What is the volume of the cuboid?",
+    "options": [
+      "47 cu cm",
+      "60 cu cm",
+      "3,600 cu cm",
+      "120 cu cm"
+    ],
+    "answer": 1,
+    "explanation": "The face areas are lb, bh and hl, whose product is (lbh)² = 12 × 20 × 15 = 3,600, so the volume lbh = 60 cu cm."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Volume and Surface Area",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Wheat is piled in a conical heap with a base diameter of 10.5 m and a height of 3 m. What is the volume of the heap? (Take π = 22/7.)",
+    "options": [
+      "259.875 cu m",
+      "86.625 cu m",
+      "346.5 cu m",
+      "43.3125 cu m"
+    ],
+    "answer": 1,
+    "explanation": "V = ⅓πr²h with r = 5.25 m: ⅓ × 22/7 × 27.5625 × 3 = 86.625 cu m."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Volume and Surface Area",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "How many coins, each 1.75 cm across and 2 mm thick, must be melted down to make a cuboid 5.5 cm × 10 cm × 3.5 cm? (Take π = 22/7.)",
+    "options": [
+      "100",
+      "350",
+      "400",
+      "200"
+    ],
+    "answer": 2,
+    "explanation": "Cuboid = 192.5 cu cm; one coin = 22/7 × 0.875² × 0.2 = 0.48125 cu cm; 192.5 ÷ 0.48125 = 400 coins."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Volume and Surface Area",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The volumes of two spheres are in the ratio 64 : 27. What is the ratio of their surface areas?",
+    "options": [
+      "4 : 3",
+      "64 : 27",
+      "16 : 9",
+      "8 : 3"
+    ],
+    "answer": 2,
+    "explanation": "The radii are in the ratio ∛64 : ∛27 = 4 : 3, so the surface areas are 4² : 3² = 16 : 9."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Volume and Surface Area",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A cylinder has a curved surface area of 264 sq m and a volume of 924 cu m. What is its height? (Take π = 22/7.)",
+    "options": [
+      "7 m",
+      "3 m",
+      "12 m",
+      "6 m"
+    ],
+    "answer": 3,
+    "explanation": "Volume ÷ curved surface = πr²h ÷ 2πrh = r/2, so r = 2 × 924 ÷ 264 = 7 m; then 2 × 22/7 × 7 × h = 264 gives h = 6 m."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Volume and Surface Area",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The diagonal of a cube is $6\\sqrt{3}$ cm. What is the volume of the cube?",
+    "options": [
+      "216 cu cm",
+      "$648\\sqrt{3}$ cu cm",
+      "108 cu cm",
+      "$216\\sqrt{3}$ cu cm"
+    ],
+    "answer": 0,
+    "explanation": "A cube's diagonal is $a\\sqrt{3}$, so a = 6 cm and the volume is 6³ = 216 cu cm."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Volume and Surface Area",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A semicircular sheet of paper of radius 14 cm is rolled into a cone so that its two straight radii meet exactly. What is the vertical angle of the cone (the angle at its tip)?",
+    "options": [
+      "90°",
+      "30°",
+      "120°",
+      "60°"
+    ],
+    "answer": 3,
+    "explanation": "The arc (π × 14) becomes the base circumference, so the base radius is 7 cm while the slant height is 14 cm; the half-angle has sine 7/14 = ½, i.e. 30°, so the vertical angle is 60°."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Volume and Surface Area",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "About cylinders, cones and spheres, which one of the following claims is NOT correct?",
+    "options": [
+      "Doubling the radius of a sphere makes its volume eight times as large",
+      "A cone holds one third as much as a cylinder with the same base and height",
+      "Doubling the height of a cylinder doubles its volume",
+      "Doubling the height of a closed cylinder doubles its total surface area"
+    ],
+    "answer": 3,
+    "explanation": "Total surface = 2πrh + 2πr²; doubling h doubles only the curved part, not the two circular ends, so the total is less than doubled. The other three statements are true."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Volume and Surface Area",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A tap pours 25 litres of water a minute into an empty tank 3 m long, 2 m wide and 1.5 m deep. How long does it take to fill the tank? (1 cu m = 1,000 litres.)",
+    "options": [
+      "3 hours 36 minutes",
+      "4 hours",
+      "6 hours",
+      "60 hours"
+    ],
+    "answer": 2,
+    "explanation": "Tank volume = 9 cu m = 9,000 litres; 9,000 ÷ 25 = 360 minutes = 6 hours."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A polygon has exactly three times as many diagonals as it has sides. How many sides does it have?",
+    "options": [
+      "6",
+      "9",
+      "12",
+      "8"
+    ],
+    "answer": 1,
+    "explanation": "A polygon with n sides has n(n − 3)/2 diagonals; n(n − 3)/2 = 3n gives n − 3 = 6, so n = 9."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a regular polygon, each interior angle is four times each exterior angle. How many sides does the polygon have?",
+    "options": [
+      "8",
+      "10",
+      "5",
+      "12"
+    ],
+    "answer": 1,
+    "explanation": "Interior + exterior = 180°, so the exterior angle = 180° ÷ 5 = 36° and the number of sides = 360 ÷ 36 = 10."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Triangle ABC is drawn inside a circle with AB as a diameter and C on the circle. If angle CAB = 35°, what is angle CBA?",
+    "options": [
+      "35°",
+      "90°",
+      "145°",
+      "55°"
+    ],
+    "answer": 3,
+    "explanation": "The angle in a semicircle is 90°, so angle ACB = 90° and angle CBA = 180° − 90° − 35° = 55°."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A point P is 13 cm from the centre of a circle of radius 5 cm. How long is the tangent drawn from P to the circle?",
+    "options": [
+      "8 cm",
+      "12 cm",
+      "18 cm",
+      "$\\sqrt{194}$ cm"
+    ],
+    "answer": 1,
+    "explanation": "The radius meets the tangent at a right angle, so tangent length = $\\sqrt{13^2 - 5^2}$ = 12 cm."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two circles of radii 10 cm and 4 cm have their centres 10 cm apart. What is the length of a direct (outer) common tangent between their points of contact?",
+    "options": [
+      "8 cm",
+      "6 cm",
+      "$2\\sqrt{21}$ cm",
+      "$\\sqrt{116}$ cm"
+    ],
+    "answer": 0,
+    "explanation": "Direct common tangent = $\\sqrt{d^2 - (r_1 - r_2)^2} = \\sqrt{100 - 36}$ = 8 cm."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A chord of a circle of radius 13 cm is 5 cm from the centre. How long is the chord?",
+    "options": [
+      "24 cm",
+      "12 cm",
+      "18 cm",
+      "26 cm"
+    ],
+    "answer": 0,
+    "explanation": "The perpendicular from the centre bisects the chord: half-chord = $\\sqrt{13^2 - 5^2}$ = 12 cm, so the chord is 24 cm."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A tangent touches a circle with centre O at the point A. A chord AB makes an angle of 65° with the tangent. What is angle AOB?",
+    "options": [
+      "130°",
+      "65°",
+      "115°",
+      "50°"
+    ],
+    "answer": 0,
+    "explanation": "The angle between a tangent and a chord equals the angle in the alternate segment (65°), and the angle at the centre is twice that: 130°."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In triangle ABC, AB = 12 cm, AC = 8 cm and BC = 15 cm. The bisector of angle A meets BC at D. How long is BD?",
+    "options": [
+      "9 cm",
+      "6 cm",
+      "7.5 cm",
+      "10 cm"
+    ],
+    "answer": 0,
+    "explanation": "The bisector divides BC in the ratio AB : AC = 12 : 8 = 3 : 2, so BD = $\\frac{3}{5}$ × 15 = 9 cm."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In triangle ABC, AB = 5 cm, AC = 7 cm and BC = 8 cm. What is the length of the median from A to BC?",
+    "options": [
+      "6 cm",
+      "$\\sqrt{21}$ cm",
+      "$\\sqrt{37}$ cm",
+      "4 cm"
+    ],
+    "answer": 1,
+    "explanation": "By Apollonius' theorem, median = ½$\\sqrt{2(AB^2 + AC^2) - BC^2}$ = ½$\\sqrt{2(25 + 49) - 64}$ = ½$\\sqrt{84}$ = $\\sqrt{21}$ cm."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The median AD of a triangle ABC is 12 cm long and G is the centroid of the triangle. How long is AG?",
+    "options": [
+      "8 cm",
+      "4 cm",
+      "6 cm",
+      "9 cm"
+    ],
+    "answer": 0,
+    "explanation": "The centroid divides each median in the ratio 2 : 1 from the vertex, so AG = ⅔ × 12 = 8 cm."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In triangle ABC, angle A = 70°, and I is the point where the bisectors of angles B and C meet. What is angle BIC?",
+    "options": [
+      "125°",
+      "110°",
+      "140°",
+      "145°"
+    ],
+    "answer": 0,
+    "explanation": "Angle B + angle C = 110°, so their halves add up to 55° and angle BIC = 180° − 55° = 125° (that is, 90° + A/2)."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of these sets of lengths (in cm) can be the sides of a right-angled triangle?",
+    "options": [
+      "8, 14, 17",
+      "7, 23, 25",
+      "10, 24, 27",
+      "9, 40, 41"
+    ],
+    "answer": 3,
+    "explanation": "9² + 40² = 81 + 1,600 = 1,681 = 41²; none of the other sets satisfies a² + b² = c²."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which set of lengths (in cm) CANNOT form a triangle?",
+    "options": [
+      "5, 6, 10",
+      "7, 8, 14",
+      "4, 5, 10",
+      "3, 9, 11"
+    ],
+    "answer": 2,
+    "explanation": "The two shorter sides must add up to more than the longest: 4 + 5 = 9 is less than 10, while 11 > 10, 15 > 14 and 12 > 11 for the others."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In triangle ABC, D lies on AB and E on AC with DE parallel to BC. If AD = 4 cm, DB = 6 cm and DE = 6 cm, how long is BC?",
+    "options": [
+      "9 cm",
+      "10 cm",
+      "12 cm",
+      "15 cm"
+    ],
+    "answer": 3,
+    "explanation": "Triangles ADE and ABC are similar, so DE/BC = AD/AB = 4/10; BC = 6 × 10/4 = 15 cm."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Two adjacent angles of a parallelogram are in the ratio 3 : 2. What is the larger angle?",
+    "options": [
+      "72°",
+      "135°",
+      "120°",
+      "108°"
+    ],
+    "answer": 3,
+    "explanation": "Adjacent angles of a parallelogram add up to 180°, so the larger is $\\frac{3}{5}$ × 180° = 108°."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A right-angled triangle has its two shorter sides 8 cm and 15 cm. What is the radius of its inscribed circle?",
+    "options": [
+      "4 cm",
+      "8.5 cm",
+      "2.5 cm",
+      "3 cm"
+    ],
+    "answer": 3,
+    "explanation": "The hypotenuse is 17 cm. Inradius = area ÷ semi-perimeter = 60 ÷ 20 = 3 cm."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is the radius of the circle that passes through all three corners of an equilateral triangle of side 12 cm?",
+    "options": [
+      "$2\\sqrt{3}$ cm",
+      "$4\\sqrt{3}$ cm",
+      "6 cm",
+      "$6\\sqrt{3}$ cm"
+    ],
+    "answer": 1,
+    "explanation": "For an equilateral triangle the circumradius is $\\frac{a}{\\sqrt{3}} = \\frac{12}{\\sqrt{3}} = 4\\sqrt{3}$ cm."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Chords AB and CD of a circle cross at a point P inside it. If AP = 6 cm, PB = 4 cm and CP = 3 cm, how long is PD?",
+    "options": [
+      "2 cm",
+      "4.5 cm",
+      "7 cm",
+      "8 cm"
+    ],
+    "answer": 3,
+    "explanation": "For intersecting chords AP × PB = CP × PD, so 24 = 3 × PD and PD = 8 cm."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "From an outside point P, a tangent PA of length 12 cm is drawn to a circle, and a line from P cuts the circle at B and then at C. If PB = 8 cm, what is the length of the chord BC?",
+    "options": [
+      "10 cm",
+      "18 cm",
+      "4 cm",
+      "6 cm"
+    ],
+    "answer": 0,
+    "explanation": "PA² = PB × PC, so PC = 144 ÷ 8 = 18 cm and BC = 18 − 8 = 10 cm."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The four angles of a quadrilateral are in the ratio 1 : 2 : 3 : 4. What is its largest angle?",
+    "options": [
+      "144°",
+      "120°",
+      "160°",
+      "108°"
+    ],
+    "answer": 0,
+    "explanation": "The angles add up to 360°, so one part is 36° and the largest angle is 4 × 36° = 144°."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The supplement of an angle is four times its complement. What is the angle?",
+    "options": [
+      "60°",
+      "30°",
+      "45°",
+      "36°"
+    ],
+    "answer": 0,
+    "explanation": "180 − x = 4(90 − x) gives 3x = 180, so x = 60°."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A transversal cuts two parallel lines. Two interior angles on the same side of the transversal are (2x + 10)° and (3x − 5)°. What is the larger of these two angles?",
+    "options": [
+      "80°",
+      "95°",
+      "100°",
+      "35°"
+    ],
+    "answer": 2,
+    "explanation": "Co-interior angles add up to 180°: 5x + 5 = 180, so x = 35; the angles are 80° and 100°."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Coordinate Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What are the coordinates of the point that divides the line segment from A(2, 3) to B(10, 11) internally in the ratio 3 : 1?",
+    "options": [
+      "(4, 5)",
+      "(8, 9)",
+      "(6, 7)",
+      "(9, 10)"
+    ],
+    "answer": 1,
+    "explanation": "Point = $\\left(\\frac{3 \\times 10 + 1 \\times 2}{4}, \\frac{3 \\times 11 + 1 \\times 3}{4}\\right)$ = (8, 9)."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Coordinate Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "What are the coordinates of the point that divides the segment joining A(1, 2) and B(4, 5) externally in the ratio 2 : 1?",
+    "options": [
+      "(3, 4)",
+      "(7, 8)",
+      "(−2, −1)",
+      "(9, 12)"
+    ],
+    "answer": 1,
+    "explanation": "External division: $\\left(\\frac{2 \\times 4 - 1 \\times 1}{2 - 1}, \\frac{2 \\times 5 - 1 \\times 2}{2 - 1}\\right)$ = (7, 8). Check: B is the midpoint of A and (7, 8)."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Coordinate Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "What is the centroid of the triangle with corners (1, 4), (−3, 2) and (8, −3)?",
+    "options": [
+      "(3, 1.5)",
+      "(2, 1)",
+      "(6, 3)",
+      "(2, 3)"
+    ],
+    "answer": 1,
+    "explanation": "Centroid = (average of x, average of y) = $\\left(\\frac{1 - 3 + 8}{3}, \\frac{4 + 2 - 3}{3}\\right)$ = (2, 1)."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Coordinate Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "What is the equation of the line with slope −2 that passes through the point (2, 3)?",
+    "options": [
+      "2x − y = 1",
+      "x + 2y = 8",
+      "2x + y = 7",
+      "2x + y = −1"
+    ],
+    "answer": 2,
+    "explanation": "y − 3 = −2(x − 2) gives y = −2x + 7, that is 2x + y = 7."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Coordinate Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The line 3x + 4y = 24 cuts the x-axis and the y-axis. What is the area of the triangle it forms with the two axes?",
+    "options": [
+      "48 sq units",
+      "24 sq units",
+      "12 sq units",
+      "14 sq units"
+    ],
+    "answer": 1,
+    "explanation": "The intercepts are x = 8 and y = 6, so the area = ½ × 8 × 6 = 24 sq units."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Coordinate Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is the slope of a line perpendicular to the line 2x − 3y + 5 = 0?",
+    "options": [
+      "$-\\frac{3}{2}$",
+      "$\\frac{2}{3}$",
+      "$\\frac{3}{2}$",
+      "$-\\frac{2}{3}$"
+    ],
+    "answer": 0,
+    "explanation": "The given line is y = $\\frac{2}{3}$x + $\\frac{5}{3}$, slope $\\frac{2}{3}$; a perpendicular slope m satisfies m × $\\frac{2}{3}$ = −1, so m = $-\\frac{3}{2}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Coordinate Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is the perpendicular distance from the point (3, 4) to the line 3x + 4y − 5 = 0?",
+    "options": [
+      "5 units",
+      "6 units",
+      "4 units",
+      "3 units"
+    ],
+    "answer": 2,
+    "explanation": "Distance = $\\frac{|3 \\times 3 + 4 \\times 4 - 5|}{\\sqrt{3^2 + 4^2}} = \\frac{20}{5}$ = 4 units."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Coordinate Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "How far apart are the parallel lines 3x + 4y = 7 and 3x + 4y = −8?",
+    "options": [
+      "3 units",
+      "0.2 units",
+      "1 unit",
+      "15 units"
+    ],
+    "answer": 0,
+    "explanation": "For parallel lines ax + by = c₁ and ax + by = c₂ the gap is $\\frac{|c_1 - c_2|}{\\sqrt{a^2 + b^2}} = \\frac{15}{5}$ = 3 units."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Coordinate Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In what ratio does the x-axis divide the line segment joining (2, −3) and (5, 6)?",
+    "options": [
+      "2 : 1",
+      "1 : 3",
+      "1 : 2",
+      "3 : 5"
+    ],
+    "answer": 2,
+    "explanation": "If the ratio is k : 1, the y-coordinate of the dividing point is (6k − 3)/(k + 1) = 0, so k = ½: the ratio is 1 : 2."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Coordinate Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "What is the image of the point (4, −7) when it is reflected in the line y = x?",
+    "options": [
+      "(−4, 7)",
+      "(7, −4)",
+      "(−7, 4)",
+      "(4, 7)"
+    ],
+    "answer": 2,
+    "explanation": "Reflection in the line y = x swaps the two coordinates: (4, −7) becomes (−7, 4)."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Coordinate Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "What is the area of the quadrilateral whose corners, taken in order, are (0, 0), (6, 0), (8, 5) and (1, 4)?",
+    "options": [
+      "57 sq units",
+      "30 sq units",
+      "26 sq units",
+      "28.5 sq units"
+    ],
+    "answer": 3,
+    "explanation": "Shoelace: ½|(0×0 − 6×0) + (6×5 − 8×0) + (8×4 − 1×5) + (1×0 − 0×4)| = ½ × (30 + 27) = 28.5 sq units."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Coordinate Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Three corners of parallelogram ABCD, taken in order, are A(1, 2), B(4, 3) and C(6, 6). What are the coordinates of D?",
+    "options": [
+      "(9, 7)",
+      "(3, 5)",
+      "(−1, −1)",
+      "(5, 4)"
+    ],
+    "answer": 1,
+    "explanation": "The diagonals of a parallelogram bisect each other, so A + C = B + D and D = (1 + 6 − 4, 2 + 6 − 3) = (3, 5)."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Coordinate Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is the radius of the circle x² + y² − 6x + 8y = 0?",
+    "options": [
+      "10 units",
+      "5 units",
+      "7 units",
+      "$\\sqrt{7}$ units"
+    ],
+    "answer": 1,
+    "explanation": "Completing squares: (x − 3)² + (y + 4)² = 9 + 16 = 25, so the centre is (3, −4) and the radius is 5 units."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Coordinate Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What angle does the line $\\sqrt{3}x - y + 2 = 0$ make with the positive direction of the x-axis?",
+    "options": [
+      "30°",
+      "45°",
+      "60°",
+      "120°"
+    ],
+    "answer": 2,
+    "explanation": "The slope is $\\sqrt{3}$ and tan 60° = $\\sqrt{3}$, so the line is inclined at 60°."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Coordinate Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "At which point do the lines x + y = 7 and 2x − y = 2 meet?",
+    "options": [
+      "(4, 3)",
+      "(3, 4)",
+      "(2, 5)",
+      "(3, 5)"
+    ],
+    "answer": 1,
+    "explanation": "Adding the equations gives 3x = 9, so x = 3 and y = 7 − 3 = 4."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Coordinate Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For what value of k are the lines 2x + ky = 5 and 3x − 6y = 1 perpendicular to each other?",
+    "options": [
+      "−1",
+      "4",
+      "−4",
+      "1"
+    ],
+    "answer": 3,
+    "explanation": "The slopes are −2/k and ½; for perpendicular lines their product is −1, so −1/k = −1 and k = 1."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Coordinate Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is the circumcentre of the triangle with corners (0, 0), (8, 0) and (0, 6)?",
+    "options": [
+      "$\\left(\\frac{8}{3}, 2\\right)$",
+      "(2, 2)",
+      "(4, 3)",
+      "(0, 0)"
+    ],
+    "answer": 2,
+    "explanation": "The triangle is right-angled at the origin, so its circumcentre is the midpoint of the hypotenuse joining (8, 0) and (0, 6): (4, 3)."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Coordinate Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The points (1, 1), (4, 5) and (8, 2) are the corners of a triangle. What kind of triangle is it?",
+    "options": [
+      "Isosceles and right-angled",
+      "Equilateral",
+      "Scalene and obtuse-angled",
+      "Isosceles and acute-angled"
+    ],
+    "answer": 0,
+    "explanation": "Two sides are 5 units each and the third is $\\sqrt{50}$; since 5² + 5² = 50, the triangle is isosceles with a right angle."
+  }
+]

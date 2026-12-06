@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "aptitude",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which number fills the gap? 3, 8, ?, 24, 35, 48",
+    "options": [
+      "16",
+      "17",
+      "15",
+      "14"
+    ],
+    "answer": 2,
+    "explanation": "Each term is one less than a square: $2^2-1, 3^2-1, 4^2-1, \\dots$, so the gap is $4^2 - 1 = 15$ (differences 5, 7, 9, 11, 13)."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Find the missing number: 2, 9, 28, 65, ?, 217",
+    "options": [
+      "126",
+      "125",
+      "127",
+      "124"
+    ],
+    "answer": 0,
+    "explanation": "The terms are $n^3 + 1$: 1+1, 8+1, 27+1, 64+1, so the gap is $5^3 + 1 = 126$, and $6^3 + 1 = 217$ checks."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The series 4, 7, 14, 17, 34, 37, ... uses two operations in turn. What comes next?",
+    "options": [
+      "40",
+      "74",
+      "71",
+      "77"
+    ],
+    "answer": 1,
+    "explanation": "The steps alternate: add 3, then multiply by 2. After 37 (= 34 + 3) the next step doubles: 37 × 2 = 74."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is the next number in 6, 7, 11, 20, 36, ...?",
+    "options": [
+      "61",
+      "52",
+      "56",
+      "72"
+    ],
+    "answer": 0,
+    "explanation": "The differences are 1, 4, 9, 16, the squares of 1, 2, 3, 4. The next difference is 25, so 36 + 25 = 61."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two series are woven together in 3, 50, 6, 45, 12, 40, 24, ... What are the next two terms, in order?",
+    "options": [
+      "35, 48",
+      "48, 35",
+      "35, 96",
+      "30, 48"
+    ],
+    "answer": 0,
+    "explanation": "The odd places double (3, 6, 12, 24, 48) and the even places fall by 5 (50, 45, 40, 35). The 8th term is 35 and the 9th is 48."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Each term of 4, 9, 25, 49, 121 is the square of a number from one special family. Which term follows 121?",
+    "options": [
+      "144",
+      "169",
+      "196",
+      "225"
+    ],
+    "answer": 1,
+    "explanation": "These are the squares of the primes 2, 3, 5, 7, 11. The next prime is 13, and $13^2 = 169$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Each term of 6, 15, 35, 77, 143, ... is a product of two numbers that follow a fixed pattern. Which term comes next?",
+    "options": [
+      "221",
+      "187",
+      "195",
+      "209"
+    ],
+    "answer": 0,
+    "explanation": "The terms are products of consecutive primes: 2×3, 3×5, 5×7, 7×11, 11×13. The next is 13 × 17 = 221."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Complete the series: 0, 6, 24, 60, 120, ?",
+    "options": [
+      "210",
+      "180",
+      "200",
+      "240"
+    ],
+    "answer": 0,
+    "explanation": "Each term is $n^3 - n$ = (n − 1)n(n + 1): 1·2·3 = 6, 2·3·4 = 24, 3·4·5 = 60, 4·5·6 = 120, so next is 5·6·7 = 210."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What comes after 14 in 5040, 840, 168, 42, 14, ...?",
+    "options": [
+      "7",
+      "6",
+      "4",
+      "2"
+    ],
+    "answer": 0,
+    "explanation": "The divisors go down by one: ÷6, ÷5, ÷4, ÷3. The next step is ÷2, so 14 ÷ 2 = 7."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Every term of 1, 4, 13, 40, 122, 364 except one is three times the term before it, plus one. Which term is wrong?",
+    "options": [
+      "13",
+      "40",
+      "364",
+      "122"
+    ],
+    "answer": 3,
+    "explanation": "Following ×3 + 1: 1, 4, 13, 40, 121, 364. The fifth term should be 40 × 3 + 1 = 121, not 122; 121 × 3 + 1 = 364 confirms it."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "One number in 1, 9, 25, 49, 81, 120, 169 does not belong to the pattern. Which one?",
+    "options": [
+      "25",
+      "81",
+      "169",
+      "120"
+    ],
+    "answer": 3,
+    "explanation": "The terms are the squares of the odd numbers 1, 3, 5, 7, 9, 11, 13. The sixth should be $11^2 = 121$, so 120 is wrong."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In 1, 1, 1, 3, 5, 9, 17, ... each term from the fourth on is built from the terms before it. What is the next term?",
+    "options": [
+      "26",
+      "31",
+      "33",
+      "29"
+    ],
+    "answer": 1,
+    "explanation": "Each term is the sum of the three before it: 1+1+1 = 3, 1+1+3 = 5, 1+3+5 = 9, 3+5+9 = 17, so next is 5 + 9 + 17 = 31."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which number follows 32 in 1, 2, 2, 4, 8, 32, ...?",
+    "options": [
+      "64",
+      "256",
+      "128",
+      "40"
+    ],
+    "answer": 1,
+    "explanation": "From the third term on, each term is the product of the two before it: 2×2 = 4, 2×4 = 8, 4×8 = 32, so next is 8 × 32 = 256."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Starting from 16, every term is a fixed multiple of the one before: 16, 24, 36, 54. What is the fifth term?",
+    "options": [
+      "72",
+      "78",
+      "81",
+      "90"
+    ],
+    "answer": 2,
+    "explanation": "Each term is 1.5 times the one before: 16 × 1.5 = 24, 24 × 1.5 = 36, 36 × 1.5 = 54, so 54 × 1.5 = 81."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Find the next term of 1, 2, 4, 7, 28, 33, ...",
+    "options": [
+      "165",
+      "198",
+      "66",
+      "231"
+    ],
+    "answer": 1,
+    "explanation": "The steps are +1, ×2, +3, ×4, +5, so the next step is ×6: 33 × 6 = 198."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which number should come next? 200, 191, 175, 150, 114, ...",
+    "options": [
+      "64",
+      "78",
+      "67",
+      "65"
+    ],
+    "answer": 3,
+    "explanation": "The amounts taken away are 9, 16, 25, 36, the squares of 3 to 6. Next take away $7^2 = 49$: 114 − 49 = 65."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Look at 1, 4, 27, 256. Which number is the fifth term of this sequence?",
+    "options": [
+      "625",
+      "3125",
+      "1024",
+      "3025"
+    ],
+    "answer": 1,
+    "explanation": "The terms are $n^n$: $1^1, 2^2, 3^3, 4^4$. The next is $5^5 = 3125$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two patterns alternate in 1, 8, 9, 64, 25, 216, ... Which number comes next?",
+    "options": [
+      "36",
+      "343",
+      "512",
+      "49"
+    ],
+    "answer": 3,
+    "explanation": "Odd places hold squares of odd numbers ($1^2, 3^2, 5^2$) and even places hold cubes of even numbers ($2^3, 4^3, 6^3$). The 7th term is $7^2 = 49$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Find the missing term: 3, 4, 7, 11, 18, ?, 47",
+    "options": [
+      "25",
+      "28",
+      "29",
+      "30"
+    ],
+    "answer": 2,
+    "explanation": "From the third term on, each term is the sum of the two before it: 11 + 18 = 29, and 18 + 29 = 47 checks."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What number comes after 36 in 4, 6, 12, 22, 36, ...?",
+    "options": [
+      "50",
+      "54",
+      "52",
+      "56"
+    ],
+    "answer": 1,
+    "explanation": "The differences 2, 6, 10, 14 grow by 4 each time. The next difference is 18, so 36 + 18 = 54."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Find the next term: 2, 3, 10, 15, 26, 35, ...",
+    "options": [
+      "48",
+      "50",
+      "49",
+      "51"
+    ],
+    "answer": 1,
+    "explanation": "Term n is $n^2 + 1$ when n is odd and $n^2 - 1$ when n is even: 1+1, 4−1, 9+1, 16−1, 25+1, 36−1. The 7th term is 49 + 1 = 50."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which fraction comes next? $\\frac{1}{2}, \\frac{3}{4}, \\frac{5}{8}, \\frac{7}{16}, \\dots$",
+    "options": [
+      "$\\frac{9}{32}$",
+      "$\\frac{9}{16}$",
+      "$\\frac{11}{32}$",
+      "$\\frac{8}{31}$"
+    ],
+    "answer": 0,
+    "explanation": "The numerators are the odd numbers 1, 3, 5, 7, 9 and the denominators double: 2, 4, 8, 16, 32. So the next fraction is $\\frac{9}{32}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "What comes next in 0.5, 1.5, 4.5, 13.5, ...?",
+    "options": [
+      "27",
+      "22.5",
+      "40.5",
+      "39.5"
+    ],
+    "answer": 2,
+    "explanation": "Each term is three times the one before: 13.5 × 3 = 40.5."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which number comes next in 1, 1, 2, 4, 3, 9, 4, 16, ...?",
+    "options": [
+      "25",
+      "20",
+      "6",
+      "5"
+    ],
+    "answer": 3,
+    "explanation": "The terms come in pairs: a number and then its square (1, 1), (2, 4), (3, 9), (4, 16). The next pair starts with 5."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The multipliers that turn 2 into 6, 6 into 30 and 30 into 210 follow a pattern. Which number comes after 210?",
+    "options": [
+      "1260",
+      "2730",
+      "2310",
+      "1470"
+    ],
+    "answer": 2,
+    "explanation": "The multipliers are the primes 3, 5, 7, so the next multiplier is the next prime, 11: 210 × 11 = 2310."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In 2, 6, 14, 30, 62, 124, 254 each term should be twice the previous term plus 2. Which term breaks the rule?",
+    "options": [
+      "124",
+      "14",
+      "62",
+      "254"
+    ],
+    "answer": 0,
+    "explanation": "Twice 62 plus 2 is 126, not 124. With 126 the rule also gives 2 × 126 + 2 = 254, so only 124 is wrong."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The terms of 120, 60, 20, 5, 1 are each divided by a different number. Continuing the pattern, what is the sixth term?",
+    "options": [
+      "$\\frac{1}{5}$",
+      "0",
+      "$\\frac{1}{7}$",
+      "$\\frac{1}{6}$"
+    ],
+    "answer": 3,
+    "explanation": "The terms are divided by 2, 3, 4 and 5 in turn, so the next step is ÷6: $1 \\div 6 = \\frac{1}{6}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Find the term that follows 90 in 4, 9, 20, 43, 90, ...",
+    "options": [
+      "185",
+      "181",
+      "184",
+      "186"
+    ],
+    "answer": 0,
+    "explanation": "The steps are ×2 + 1, ×2 + 2, ×2 + 3, ×2 + 4, so the next is 90 × 2 + 5 = 185 (the differences 5, 11, 23, 47, 95 also double plus one)."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which number comes next? 1, 2, 4, 7, 12, 20, ...",
+    "options": [
+      "30",
+      "32",
+      "33",
+      "28"
+    ],
+    "answer": 2,
+    "explanation": "Each term is the sum of the two before it plus 1 (2 + 4 + 1 = 7, 7 + 12 + 1 = 20), so next is 12 + 20 + 1 = 33. The differences 1, 2, 3, 5, 8, 13 confirm it."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In 1, 2, 5, 26, ... every term is worked out from the term just before it. Find the term after 26.",
+    "options": [
+      "626",
+      "676",
+      "677",
+      "125"
+    ],
+    "answer": 2,
+    "explanation": "Each term is the square of the one before plus 1: $1^2+1 = 2$, $2^2+1 = 5$, $5^2+1 = 26$, so next is $26^2 + 1 = 677$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Letter Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which letter comes next? D, F, I, M, R, ...",
+    "options": [
+      "W",
+      "X",
+      "Y",
+      "V"
+    ],
+    "answer": 1,
+    "explanation": "The gaps grow by one: D +2 F +3 I +4 M +5 R. The next gap is 6, so R (18) + 6 = X (24)."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Letter Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "B, C, E, G, K, ... Which letter comes next?",
+    "options": [
+      "L",
+      "M",
+      "N",
+      "O"
+    ],
+    "answer": 1,
+    "explanation": "The letters stand at the prime positions 2, 3, 5, 7, 11 of the alphabet. The next prime is 13, which is M."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Letter Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "What comes next in AC, FH, KM, PR, ...?",
+    "options": [
+      "TV",
+      "UV",
+      "VX",
+      "UW"
+    ],
+    "answer": 3,
+    "explanation": "Both letters of each pair move forward five places: A→F→K→P→U and C→H→M→R→W, giving UW."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Letter Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which group comes next? AYB, CWD, EUF, ...",
+    "options": [
+      "GSH",
+      "GTH",
+      "HSI",
+      "GRH"
+    ],
+    "answer": 0,
+    "explanation": "The first letters go A, C, E, G; the middle letters go back by two, Y, W, U, S; the last letters go B, D, F, H. So the group is GSH."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Letter Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Find the next term: Z26, X24, V22, ...",
+    "options": [
+      "U21",
+      "T21",
+      "S19",
+      "T20"
+    ],
+    "answer": 3,
+    "explanation": "Each letter goes back two places and the number is that letter's position in the alphabet: V (22) − 2 = T, which is 20th."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Letter Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which letters, taken in order, fill the blanks so that one group of four letters repeats? ab_ca_cc_bc_",
+    "options": [
+      "cabc",
+      "ccab",
+      "cbac",
+      "bcac"
+    ],
+    "answer": 2,
+    "explanation": "Filled in, the line reads abcc abcc abcc, a repeating group of four. The blanks take c, b, a and c in turn."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Letter Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which group of letters comes next? ACE, GIK, MOQ, ...",
+    "options": [
+      "SUW",
+      "RTV",
+      "SVX",
+      "TVX"
+    ],
+    "answer": 0,
+    "explanation": "The letters run on in steps of two without a break: A C E G I K M O Q, so the next group is S U W."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Letter Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "What comes next? ZYX, VUT, RQP, ...",
+    "options": [
+      "ONM",
+      "MLK",
+      "NLJ",
+      "NML"
+    ],
+    "answer": 3,
+    "explanation": "Each group is three letters counting backwards, and one letter is skipped between groups (W, S, O). After RQP skip O and write NML."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Letter Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Find the next term: 1A, 4D, 9I, 16P, ...",
+    "options": [
+      "25Y",
+      "25X",
+      "25Z",
+      "36Y"
+    ],
+    "answer": 0,
+    "explanation": "The numbers are the squares 1, 4, 9, 16, 25, and each letter is the one at that position in the alphabet. The 25th letter is Y."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Letter Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In CAT, FDW, IGZ, ... each group is made from the one before by the same rule, and after Z the alphabet starts again at A. Which group comes next?",
+    "options": [
+      "LJC",
+      "LJA",
+      "LKC",
+      "KJC"
+    ],
+    "answer": 0,
+    "explanation": "Every letter moves forward three places: C→F→I→L, A→D→G→J and T→W→Z→C (going round after Z). So the next group is LJC."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Letter Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which group comes next in ABD, DEG, GHJ, ...?",
+    "options": [
+      "JKL",
+      "IJL",
+      "JKM",
+      "KLN"
+    ],
+    "answer": 2,
+    "explanation": "Each group starts at the last letter of the one before and follows the pattern +1, +2 (A B _ D). From J: J, K, then skip L to M."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Letter Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which letter comes next? Z, V, R, N, ...",
+    "options": [
+      "K",
+      "J",
+      "I",
+      "L"
+    ],
+    "answer": 1,
+    "explanation": "Each letter is four places before the previous one: Z (26), V (22), R (18), N (14), so next is the 10th letter, J."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Letter Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Find the next term: B4Y, D16W, F36U, ...",
+    "options": [
+      "H64T",
+      "H49S",
+      "G64S",
+      "H64S"
+    ],
+    "answer": 3,
+    "explanation": "The first letters go B, D, F, H; each number is the square of that letter's position ($2^2, 4^2, 6^2, 8^2 = 64$); and the last letter is its opposite in the alphabet (B–Y, D–W, F–U, H–S)."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Letter Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which letter is missing? B, C, E, H, ?, Q",
+    "options": [
+      "K",
+      "M",
+      "J",
+      "L"
+    ],
+    "answer": 3,
+    "explanation": "The gaps are 1, 2, 3, 4, 5: B(2), C(3), E(5), H(8), then 8 + 4 = 12, which is L, and 12 + 5 = 17 is Q."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Letter Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What comes next in AB, BD, CF, DH, ...?",
+    "options": [
+      "EI",
+      "FJ",
+      "EK",
+      "EJ"
+    ],
+    "answer": 3,
+    "explanation": "The first letters go A, B, C, D, E (one step) and the second letters go B, D, F, H, J (two steps). The pair is EJ."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Letter Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Continue the series: QPO, NML, KJI, ...",
+    "options": [
+      "HGF",
+      "GFE",
+      "IHG",
+      "HFD"
+    ],
+    "answer": 0,
+    "explanation": "The letters simply count backwards in groups of three: Q P O, N M L, K J I, then H G F."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Letter Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which pair comes next? AZ, CX, FU, JQ, ...",
+    "options": [
+      "OK",
+      "NL",
+      "OL",
+      "PL"
+    ],
+    "answer": 2,
+    "explanation": "The first letters move forward by 2, 3, 4, 5 (A, C, F, J, O) and the second letters move back by 2, 3, 4, 5 (Z, X, U, Q, L). Each pair is also a letter and its opposite."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Letter Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Find the next pair: CX, EV, GT, IR, ...",
+    "options": [
+      "JP",
+      "KP",
+      "KQ",
+      "LP"
+    ],
+    "answer": 1,
+    "explanation": "The first letter moves forward two places (C, E, G, I, K) and the second moves back two (X, V, T, R, P), giving KP."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Letter Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In AB, DE, HI, MN, ... how many letters are skipped between pairs follows a rule. Which pair comes next?",
+    "options": [
+      "RS",
+      "TU",
+      "ST",
+      "SU"
+    ],
+    "answer": 2,
+    "explanation": "Between the pairs 1, 2, 3 letters are skipped (C; F G; J K L). Next 4 are skipped (O P Q R), so the pair is ST."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Letter Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which letter comes next? M, N, L, O, K, P, ...",
+    "options": [
+      "Q",
+      "I",
+      "J",
+      "K"
+    ],
+    "answer": 2,
+    "explanation": "Two series alternate: M, L, K going back one step and N, O, P going forward one step. The 7th term continues the first series: J."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Analogies",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Bird : Nest :: Spider : ?",
+    "options": [
+      "Web",
+      "Hole",
+      "Hive",
+      "Silk"
+    ],
+    "answer": 0,
+    "explanation": "A bird builds a nest to live in; a spider builds a web. Silk is only the material the web is made of."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Analogies",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Author : Novel :: Composer : ?",
+    "options": [
+      "Orchestra",
+      "Concert",
+      "Instrument",
+      "Symphony"
+    ],
+    "answer": 3,
+    "explanation": "An author creates a novel; a composer creates a piece of music such as a symphony. The orchestra only performs it."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Analogies",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Mile : Distance :: Ampere : ?",
+    "options": [
+      "Voltage",
+      "Resistance",
+      "Electric power",
+      "Electric current"
+    ],
+    "answer": 3,
+    "explanation": "A mile is a unit of distance and the ampere is the unit of electric current. Voltage is in volts, resistance in ohms, power in watts."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Analogies",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Seismograph : Earthquake :: Anemometer : ?",
+    "options": [
+      "Wind speed",
+      "Humidity",
+      "Rainfall",
+      "Air pressure"
+    ],
+    "answer": 0,
+    "explanation": "A seismograph records earthquakes; an anemometer measures wind speed. Humidity uses a hygrometer and air pressure a barometer."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Analogies",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Puppy : Dog :: Kid : ?",
+    "options": [
+      "Sheep",
+      "Deer",
+      "Horse",
+      "Goat"
+    ],
+    "answer": 3,
+    "explanation": "A puppy is a young dog and a kid is a young goat. The young of a sheep is a lamb, of a deer a fawn, of a horse a foal."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Analogies",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Odometer : Distance travelled :: Tachometer : ?",
+    "options": [
+      "Engine speed",
+      "Fuel level",
+      "Engine temperature",
+      "Tyre pressure"
+    ],
+    "answer": 0,
+    "explanation": "An odometer shows the distance a vehicle has covered; a tachometer shows the engine's speed in revolutions per minute."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Analogies",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Frugal : Extravagant :: Candid : ?",
+    "options": [
+      "Frank",
+      "Honest",
+      "Evasive",
+      "Careless"
+    ],
+    "answer": 2,
+    "explanation": "Frugal and extravagant are opposites. The opposite of candid (open and direct) is evasive; frank and honest mean nearly the same as candid."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Analogies",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Brave : Courageous :: Lazy : ?",
+    "options": [
+      "Diligent",
+      "Weary",
+      "Hasty",
+      "Indolent"
+    ],
+    "answer": 3,
+    "explanation": "Brave and courageous mean the same. Indolent means lazy; diligent is its opposite and weary only means tired."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Analogies",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Rung : Ladder :: Step : ?",
+    "options": [
+      "Floor",
+      "Footpath",
+      "Staircase",
+      "Door"
+    ],
+    "answer": 2,
+    "explanation": "A rung is one of the parts you climb on a ladder; a step is one of the parts you climb on a staircase."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Analogies",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Fish : Scales :: Bird : ?",
+    "options": [
+      "Wings",
+      "Feathers",
+      "Beak",
+      "Claws"
+    ],
+    "answer": 1,
+    "explanation": "Scales cover a fish's body; feathers cover a bird's body. Wings, beak and claws are body parts, not the covering."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Analogies",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Japan : Yen :: United Kingdom : ?",
+    "options": [
+      "Pound sterling",
+      "Euro",
+      "Dollar",
+      "Franc"
+    ],
+    "answer": 0,
+    "explanation": "The yen is the currency of Japan and the pound sterling is the currency of the United Kingdom."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Analogies",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Cardiology : Heart :: Nephrology : ?",
+    "options": [
+      "Kidneys",
+      "Nerves",
+      "Liver",
+      "Lungs"
+    ],
+    "answer": 0,
+    "explanation": "Cardiology studies the heart and nephrology studies the kidneys. Nerves belong to neurology, the liver to hepatology, the lungs to pulmonology."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Analogies",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Cartographer : Maps :: Lexicographer : ?",
+    "options": [
+      "Letters",
+      "Dictionaries",
+      "Laws",
+      "Coins"
+    ],
+    "answer": 1,
+    "explanation": "A cartographer makes maps; a lexicographer compiles dictionaries."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Analogies",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The pairs 4 : 15, 6 : 35 and 8 : 63 follow one rule. By the same rule, 11 : ?",
+    "options": [
+      "120",
+      "121",
+      "99",
+      "110"
+    ],
+    "answer": 0,
+    "explanation": "In each pair the second number is the square of the first minus one: 16 − 1, 36 − 1, 64 − 1. So $11^2 - 1 = 120$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Analogies",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "BDG : CFJ :: EGJ : ?",
+    "options": [
+      "FHK",
+      "FIL",
+      "FIM",
+      "GIM"
+    ],
+    "answer": 2,
+    "explanation": "The letters of BDG move forward 1, 2 and 3 places to give CFJ. Doing the same to EGJ: E+1 = F, G+2 = I, J+3 = M."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Analogies",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "STAR : RATS :: LIVE : ?",
+    "options": [
+      "VILE",
+      "VEIL",
+      "EVIL",
+      "EVLI"
+    ],
+    "answer": 2,
+    "explanation": "RATS is STAR written backwards. LIVE written backwards is EVIL."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Analogies",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If CAT : 24 and BEE : 12 follow one rule, then DOG : ?",
+    "options": [
+      "24",
+      "26",
+      "27",
+      "25"
+    ],
+    "answer": 1,
+    "explanation": "Each word's number is the sum of its letters' positions: C3 + A1 + T20 = 24, B2 + E5 + E5 = 12, so D4 + O15 + G7 = 26."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Analogies",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "FACE : GZDD :: BEAD : ?",
+    "options": [
+      "CFBE",
+      "CDBC",
+      "ADBC",
+      "CDBE"
+    ],
+    "answer": 1,
+    "explanation": "The letters of FACE move +1, −1, +1, −1 (F→G, A→Z going round, C→D, E→D). Doing the same to BEAD gives C, D, B, C."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Analogies",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "DW : GT :: KP : ?",
+    "options": [
+      "NN",
+      "MN",
+      "NM",
+      "NL"
+    ],
+    "answer": 2,
+    "explanation": "In DW to GT the first letter moves forward three (D→G) and the second moves back three (W→T). So K→N and P→M, giving NM."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Analogies",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "2 : 6, 3 : 12 and 4 : 20 are built the same way. Which number goes with 7?",
+    "options": [
+      "42",
+      "49",
+      "63",
+      "56"
+    ],
+    "answer": 3,
+    "explanation": "Each second number is the first times the next whole number: 2×3, 3×4, 4×5. So 7 × 8 = 56."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Analogies",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "11 : 122, 9 : 82 and 7 : 50 share one rule. What does 13 pair with?",
+    "options": [
+      "169",
+      "170",
+      "168",
+      "156"
+    ],
+    "answer": 1,
+    "explanation": "Each pair is n and $n^2 + 1$: 121 + 1, 81 + 1, 49 + 1. So 13 pairs with 169 + 1 = 170."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Analogies",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "8 : 28 and 10 : 35 follow the same rule. What does 14 go with?",
+    "options": [
+      "42",
+      "56",
+      "52",
+      "49"
+    ],
+    "answer": 3,
+    "explanation": "In both pairs the second number is 3.5 times the first (28 ÷ 8 = 35 ÷ 10 = 3.5), so 14 × 3.5 = 49."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Classification",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In three of these sets the third number comes from the first two by the same rule. Which set is the odd one out?",
+    "options": [
+      "3, 4, 25",
+      "7, 24, 576",
+      "5, 12, 169",
+      "6, 8, 100"
+    ],
+    "answer": 1,
+    "explanation": "The rule is (first)² + (second)² = third: 9 + 16 = 25, 25 + 144 = 169, 36 + 64 = 100. But 49 + 576 = 625, not 576."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Classification",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Three of 143, 187, 209 and 221 share a common factor. Which of them does not?",
+    "options": [
+      "143",
+      "187",
+      "221",
+      "209"
+    ],
+    "answer": 2,
+    "explanation": "143 = 11 × 13, 187 = 11 × 17 and 209 = 11 × 19 are all multiples of 11, but 221 = 13 × 17 is not."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Classification",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which one does not belong with the others?",
+    "options": [
+      "Kilogram",
+      "Gram",
+      "Milligram",
+      "Kilometre"
+    ],
+    "answer": 3,
+    "explanation": "Kilogram, gram and milligram are units of mass; the kilometre is a unit of length."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Classification",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Three of these are organs of the digestive system. Which one is not?",
+    "options": [
+      "Liver",
+      "Stomach",
+      "Pancreas",
+      "Femur"
+    ],
+    "answer": 3,
+    "explanation": "The liver, stomach and pancreas all take part in digestion; the femur is the thigh bone."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Classification",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which letter group is the odd one out: CFI, JMP, QTW, DGK?",
+    "options": [
+      "CFI",
+      "DGK",
+      "JMP",
+      "QTW"
+    ],
+    "answer": 1,
+    "explanation": "In CFI, JMP and QTW each letter is three places after the one before. In DGK the gap from G to K is four."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Classification",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which is the odd one out: Nile, Amazon, Ganga, Sahara?",
+    "options": [
+      "Nile",
+      "Amazon",
+      "Sahara",
+      "Ganga"
+    ],
+    "answer": 2,
+    "explanation": "The Nile, the Amazon and the Ganga are rivers; the Sahara is a desert."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Classification",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which pair does not belong: AZ, BY, CX, EU?",
+    "options": [
+      "AZ",
+      "BY",
+      "CX",
+      "EU"
+    ],
+    "answer": 3,
+    "explanation": "In AZ, BY and CX each letter is paired with its opposite in the alphabet (positions add to 27). E (5) and U (21) add to 26; E's opposite is V."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Classification",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Three of these words have their letters in alphabetical order. Which word is the odd one out?",
+    "options": [
+      "BEGIN",
+      "FLOWER",
+      "GHOST",
+      "ALMOST"
+    ],
+    "answer": 1,
+    "explanation": "B-E-G-I-N, G-H-O-S-T and A-L-M-O-S-T each run in alphabetical order. In FLOWER the E comes after W, so the order breaks."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Classification",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Three of these numbers are one more than a perfect square. Pick the number that is not.",
+    "options": [
+      "26",
+      "50",
+      "120",
+      "82"
+    ],
+    "answer": 2,
+    "explanation": "26 = $5^2 + 1$, 50 = $7^2 + 1$ and 82 = $9^2 + 1$ are each one more than a square. 120 is not, because 119 is not a square ($10^2 + 1 = 101$)."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Classification",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which number does not fit with the others: 15, 21, 28, 34?",
+    "options": [
+      "15",
+      "34",
+      "21",
+      "28"
+    ],
+    "answer": 1,
+    "explanation": "15, 21 and 28 are triangular numbers (1+2+3+4+5, then adding 6, then 7). The next one is 36, so 34 does not fit."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Classification",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In three of these numbers the middle digit is the sum of the other two. Which number is the odd one out: 352, 473, 571, 682?",
+    "options": [
+      "571",
+      "352",
+      "473",
+      "682"
+    ],
+    "answer": 0,
+    "explanation": "3 + 2 = 5, 4 + 3 = 7 and 6 + 2 = 8 match the middle digits, but in 571 the outer digits add to 6, not 7."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Classification",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which is the odd one out: Sparrow, Crow, Pigeon, Bat?",
+    "options": [
+      "Bat",
+      "Sparrow",
+      "Crow",
+      "Pigeon"
+    ],
+    "answer": 0,
+    "explanation": "The sparrow, crow and pigeon are birds; the bat is a mammal, even though it flies."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Classification",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which is the odd one out: Whale, Dolphin, Shark, Porpoise?",
+    "options": [
+      "Whale",
+      "Dolphin",
+      "Shark",
+      "Porpoise"
+    ],
+    "answer": 2,
+    "explanation": "Whales, dolphins and porpoises are mammals that breathe air with lungs; the shark is a fish that breathes with gills."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Classification",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which month is the odd one out: June, September, November, July?",
+    "options": [
+      "June",
+      "July",
+      "September",
+      "November"
+    ],
+    "answer": 1,
+    "explanation": "June, September and November each have 30 days; July has 31."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Classification",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which word is the odd one out: CRYPT, GLYPH, NYMPH, SPLIT?",
+    "options": [
+      "CRYPT",
+      "GLYPH",
+      "SPLIT",
+      "NYMPH"
+    ],
+    "answer": 2,
+    "explanation": "CRYPT, GLYPH and NYMPH contain none of the vowels A, E, I, O, U (Y does the vowel's job). SPLIT contains I."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Classification",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which fraction is not equal to the other three?",
+    "options": [
+      "$\\frac{15}{24}$",
+      "$\\frac{25}{40}$",
+      "$\\frac{35}{56}$",
+      "$\\frac{45}{76}$"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{15}{24}$, $\\frac{25}{40}$ and $\\frac{35}{56}$ all reduce to $\\frac{5}{8}$. $\\frac{45}{76}$ does not; $\\frac{5}{8}$ would be $\\frac{45}{72}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Classification",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which pair is the odd one out?",
+    "options": [
+      "Bones – Cardiologist",
+      "Skin – Dermatologist",
+      "Teeth – Dentist",
+      "Eyes – Ophthalmologist"
+    ],
+    "answer": 0,
+    "explanation": "A dermatologist treats the skin, a dentist the teeth and an ophthalmologist the eyes. A cardiologist treats the heart, not the bones."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Classification",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which letter group does not follow the pattern of the others: BAC, EDF, HGI, KJM?",
+    "options": [
+      "BAC",
+      "KJM",
+      "EDF",
+      "HGI"
+    ],
+    "answer": 1,
+    "explanation": "In each other group the letter before the first comes second and the letter after it comes third (B: A, C). For K this gives KJL, not KJM."
+  }
+]

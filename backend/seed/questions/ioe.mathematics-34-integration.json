@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The integral $\\int e^{3x + 2}\\,dx$ is equal to",
+    "options": [
+      "$\\frac{1}{3}e^{3x + 2} + C$",
+      "$3e^{3x + 2} + C$",
+      "$e^{3x + 2} + C$",
+      "$\\frac{e^{3x + 2}}{3x + 2} + C$"
+    ],
+    "answer": 0,
+    "explanation": "Put $u = 3x + 2$, $du = 3\\,dx$: the integral is $\\frac{1}{3}e^{3x + 2} + C$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "An antiderivative of $2^x$ (a function whose derivative is $2^x$) is",
+    "options": [
+      "$\\frac{2^x}{\\ln 2}$",
+      "$2^x\\ln 2$",
+      "$\\frac{2^{x + 1}}{x + 1}$",
+      "$x\\cdot 2^{x - 1}$"
+    ],
+    "answer": 0,
+    "explanation": "Since $\\frac{d}{dx}a^x = a^x\\ln a$, an antiderivative of $2^x$ is $\\frac{2^x}{\\ln 2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $0 < x < \\pi$, the integral $\\int \\operatorname{cosec} x\\,dx$ is equal to",
+    "options": [
+      "$\\ln\\left|\\tan\\frac{x}{2}\\right| + C$",
+      "$\\ln|\\operatorname{cosec} x + \\cot x| + C$",
+      "$\\ln|\\sin x| + C$",
+      "$-\\cot x + C$"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{d}{dx}\\ln\\tan\\frac{x}{2} = \\frac{\\frac{1}{2}\\sec^2\\frac{x}{2}}{\\tan\\frac{x}{2}} = \\frac{1}{2\\sin\\frac{x}{2}\\cos\\frac{x}{2}} = \\operatorname{cosec} x$. (Note $\\ln|\\operatorname{cosec} x + \\cot x|$ has the opposite sign.)"
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For $-\\frac{\\pi}{2} < x < \\frac{\\pi}{2}$, the integral $\\int \\sec x\\,dx$ is equal to",
+    "options": [
+      "$\\ln|\\sec x| + C$",
+      "$\\ln|\\sec x + \\tan x| + C$",
+      "$\\sec x\\tan x + C$",
+      "$\\ln|\\sec x - \\tan x| + C$"
+    ],
+    "answer": 1,
+    "explanation": "$\\frac{d}{dx}\\ln(\\sec x + \\tan x) = \\frac{\\sec x\\tan x + \\sec^2 x}{\\sec x + \\tan x} = \\sec x$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The integral $\\int \\frac{dx}{4x^2 + 9}$ is equal to",
+    "options": [
+      "$\\frac{1}{6}\\tan^{-1}\\frac{2x}{3} + C$",
+      "$\\frac{1}{3}\\tan^{-1}\\frac{2x}{3} + C$",
+      "$\\frac{1}{6}\\tan^{-1}\\frac{3x}{2} + C$",
+      "$\\frac{1}{2}\\tan^{-1}\\frac{2x}{3} + C$"
+    ],
+    "answer": 0,
+    "explanation": "Write $4x^2 + 9 = (2x)^2 + 3^2$ and put $u = 2x$: $\\frac{1}{2}\\cdot\\frac{1}{3}\\tan^{-1}\\frac{2x}{3} + C = \\frac{1}{6}\\tan^{-1}\\frac{2x}{3} + C$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $x > 4$, the integral $\\int \\frac{dx}{\\sqrt{x^2 - 16}}$ is equal to",
+    "options": [
+      "$\\ln\\left|x + \\sqrt{x^2 - 16}\\right| + C$",
+      "$\\frac{1}{4}\\sec^{-1}\\frac{x}{4} + C$",
+      "$\\frac{1}{8}\\ln\\left|\\frac{x - 4}{x + 4}\\right| + C$",
+      "$\\sqrt{x^2 - 16} + C$"
+    ],
+    "answer": 0,
+    "explanation": "The standard form $\\int \\frac{dx}{\\sqrt{x^2 - a^2}} = \\ln\\left|x + \\sqrt{x^2 - a^2}\\right| + C$ with $a = 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $x > 1$, which of these is $\\int \\frac{dx}{x\\sqrt{x^2 - 1}}$?",
+    "options": [
+      "$\\sec^{-1}x + C$",
+      "$\\sin^{-1}\\frac{1}{x} + C$",
+      "$\\ln\\left|x + \\sqrt{x^2 - 1}\\right| + C$",
+      "$\\frac{1}{2}\\ln\\left|\\frac{x - 1}{x + 1}\\right| + C$"
+    ],
+    "answer": 0,
+    "explanation": "For $x > 1$, $\\frac{d}{dx}\\sec^{-1}x = \\frac{1}{x\\sqrt{x^2 - 1}}$, while $\\sin^{-1}\\frac{1}{x}$ has the derivative $-\\frac{1}{x\\sqrt{x^2 - 1}}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For $-1 < x < 1$, the integral $\\int \\frac{x}{\\sqrt{1 - x^2}}\\,dx$ is equal to",
+    "options": [
+      "$\\sqrt{1 - x^2} + C$",
+      "$\\sin^{-1}x + C$",
+      "$-\\sqrt{1 - x^2} + C$",
+      "$-\\frac{1}{2}\\sqrt{1 - x^2} + C$"
+    ],
+    "answer": 2,
+    "explanation": "Put $u = 1 - x^2$, $du = -2x\\,dx$: $-\\frac{1}{2}\\int u^{-\\frac{1}{2}}du = -\\sqrt{u} + C = -\\sqrt{1 - x^2} + C$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The integral $\\int e^{\\sin x}\\cos x\\,dx$ is equal to",
+    "options": [
+      "$-e^{\\sin x} + C$",
+      "$e^{\\sin x}\\sin x + C$",
+      "$e^{\\cos x} + C$",
+      "$e^{\\sin x} + C$"
+    ],
+    "answer": 3,
+    "explanation": "Put $u = \\sin x$, $du = \\cos x\\,dx$: $\\int e^u du = e^{\\sin x} + C$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The integral $\\int \\sin^2 x\\cos x\\,dx$ is equal to",
+    "options": [
+      "$-\\frac{\\sin^3 x}{3} + C$",
+      "$\\frac{\\sin^3 x}{3} + C$",
+      "$\\frac{\\cos^3 x}{3} + C$",
+      "$\\frac{\\sin^2 x}{2} + C$"
+    ],
+    "answer": 1,
+    "explanation": "With $u = \\sin x$, $du = \\cos x\\,dx$, the integral is $\\int u^2du = \\frac{\\sin^3 x}{3} + C$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The integral $\\int \\sin^3 x\\cos^2 x\\,dx$ is equal to",
+    "options": [
+      "$\\frac{\\cos^3 x}{3} - \\frac{\\cos^5 x}{5} + C$",
+      "$\\frac{\\sin^4 x\\cos^3 x}{12} + C$",
+      "$\\frac{\\sin^4 x}{4} - \\frac{\\sin^6 x}{6} + C$",
+      "$\\frac{\\cos^5 x}{5} - \\frac{\\cos^3 x}{3} + C$"
+    ],
+    "answer": 3,
+    "explanation": "Write $\\sin^3 x = (1 - \\cos^2 x)\\sin x$ and put $u = \\cos x$: $-\\int (u^2 - u^4)du = \\frac{\\cos^5 x}{5} - \\frac{\\cos^3 x}{3} + C$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The integral $\\int \\cos 4x\\cos 2x\\,dx$ is equal to",
+    "options": [
+      "$\\frac{\\sin 6x}{12} + \\frac{\\sin 2x}{4} + C$",
+      "$\\frac{\\sin 6x}{6} + \\frac{\\sin 2x}{2} + C$",
+      "$\\frac{\\sin 4x\\sin 2x}{8} + C$",
+      "$\\frac{\\sin 6x}{12} - \\frac{\\sin 2x}{4} + C$"
+    ],
+    "answer": 0,
+    "explanation": "$\\cos 4x\\cos 2x = \\frac{1}{2}(\\cos 6x + \\cos 2x)$, which integrates to $\\frac{\\sin 6x}{12} + \\frac{\\sin 2x}{4} + C$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Integrating by parts, $\\int x\\sin 2x\\,dx$ is equal to",
+    "options": [
+      "$-\\frac{x\\cos 2x}{2} - \\frac{\\sin 2x}{4} + C$",
+      "$-\\frac{x\\cos 2x}{2} + \\frac{\\sin 2x}{4} + C$",
+      "$-x\\cos 2x + \\frac{\\sin 2x}{2} + C$",
+      "$\\frac{x\\cos 2x}{2} + \\frac{\\sin 2x}{4} + C$"
+    ],
+    "answer": 1,
+    "explanation": "$\\int x\\sin 2x\\,dx = x\\left(-\\frac{\\cos 2x}{2}\\right) + \\int \\frac{\\cos 2x}{2}dx = -\\frac{x\\cos 2x}{2} + \\frac{\\sin 2x}{4} + C$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For $-\\frac{\\pi}{2} < x < \\frac{\\pi}{2}$, the integral $\\int x\\sec x\\tan x\\,dx$ is equal to",
+    "options": [
+      "$x\\sec x + \\ln|\\sec x + \\tan x| + C$",
+      "$x\\sec x - \\ln|\\sec x + \\tan x| + C$",
+      "$x\\sec x - \\ln|\\sec x| + C$",
+      "$x\\sec x\\tan x - \\sec x + C$"
+    ],
+    "answer": 1,
+    "explanation": "By parts with $u = x$, $dv = \\sec x\\tan x\\,dx$ ($v = \\sec x$): $x\\sec x - \\int \\sec x\\,dx = x\\sec x - \\ln|\\sec x + \\tan x| + C$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $x > 0$, the integral $\\int \\frac{\\ln x}{x^2}\\,dx$ is equal to",
+    "options": [
+      "$-\\frac{1 + \\ln x}{x} + C$",
+      "$\\frac{1 + \\ln x}{x} + C$",
+      "$-\\frac{\\ln x}{x} + C$",
+      "$\\frac{\\ln x - 1}{x} + C$"
+    ],
+    "answer": 0,
+    "explanation": "By parts with $u = \\ln x$, $dv = x^{-2}dx$: $-\\frac{\\ln x}{x} + \\int \\frac{dx}{x^2} = -\\frac{\\ln x}{x} - \\frac{1}{x} + C$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $x > 0$, the integral $\\int (\\ln x)^2\\,dx$ is equal to",
+    "options": [
+      "$x(\\ln x)^2 - 2x\\ln x - 2x + C$",
+      "$x(\\ln x)^2 + 2x\\ln x - 2x + C$",
+      "$\\frac{(\\ln x)^3}{3} + C$",
+      "$x(\\ln x)^2 - 2x\\ln x + 2x + C$"
+    ],
+    "answer": 3,
+    "explanation": "By parts: $x(\\ln x)^2 - \\int 2\\ln x\\,dx = x(\\ln x)^2 - 2(x\\ln x - x) + C$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The integral $\\int e^x(\\sin x + \\cos x)\\,dx$ is equal to",
+    "options": [
+      "$e^x\\cos x + C$",
+      "$e^x(\\sin x - \\cos x) + C$",
+      "$e^x(\\sin x + \\cos x) + C$",
+      "$e^x\\sin x + C$"
+    ],
+    "answer": 3,
+    "explanation": "It has the form $\\int e^x\\left(f(x) + f'(x)\\right)dx = e^xf(x) + C$ with $f(x) = \\sin x$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The integral $\\int e^x\\left(\\frac{1}{1 + x^2} - \\frac{2x}{(1 + x^2)^2}\\right)dx$ is equal to",
+    "options": [
+      "$\\frac{e^x}{1 + x^2} + C$",
+      "$\\frac{e^x}{(1 + x^2)^2} + C$",
+      "$e^x\\tan^{-1}x + C$",
+      "$-\\frac{2xe^x}{(1 + x^2)^2} + C$"
+    ],
+    "answer": 0,
+    "explanation": "With $f(x) = \\frac{1}{1 + x^2}$, $f'(x) = -\\frac{2x}{(1 + x^2)^2}$, so the integrand is $e^x(f + f')$ and the integral is $\\frac{e^x}{1 + x^2} + C$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The integral $\\int e^x\\cos 2x\\,dx$ is equal to",
+    "options": [
+      "$\\frac{e^x}{5}(\\cos 2x + 2\\sin 2x) + C$",
+      "$\\frac{e^x}{5}(\\cos 2x - 2\\sin 2x) + C$",
+      "$\\frac{e^x}{5}(2\\cos 2x + \\sin 2x) + C$",
+      "$\\frac{e^x}{3}(\\cos 2x + 2\\sin 2x) + C$"
+    ],
+    "answer": 0,
+    "explanation": "$\\int e^{ax}\\cos bx\\,dx = \\frac{e^{ax}}{a^2 + b^2}(a\\cos bx + b\\sin bx) + C$; with $a = 1$, $b = 2$ this is $\\frac{e^x}{5}(\\cos 2x + 2\\sin 2x) + C$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $x > 3$, the integral $\\int \\frac{dx}{x^2 - 4x + 3}$ is equal to",
+    "options": [
+      "$\\frac{1}{2}\\ln\\frac{x - 1}{x - 3} + C$",
+      "$\\ln\\frac{x - 3}{x - 1} + C$",
+      "$\\frac{1}{2}\\ln\\frac{x - 3}{x - 1} + C$",
+      "$\\frac{1}{2}\\ln\\left((x - 3)(x - 1)\\right) + C$"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{1}{(x - 1)(x - 3)} = \\frac{1}{2}\\left(\\frac{1}{x - 3} - \\frac{1}{x - 1}\\right)$, so the integral is $\\frac{1}{2}\\ln\\frac{x - 3}{x - 1} + C$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For $x > 0$, the integral $\\int \\frac{x^2 + 1}{x^4 + 1}\\,dx$ is equal to",
+    "options": [
+      "$\\frac{1}{\\sqrt{2}}\\tan^{-1}\\left(\\frac{x^2 - 1}{\\sqrt{2}\\,x}\\right) + C$",
+      "$\\frac{1}{\\sqrt{2}}\\tan^{-1}\\left(\\frac{x^2 + 1}{\\sqrt{2}\\,x}\\right) + C$",
+      "$\\frac{1}{2\\sqrt{2}}\\ln\\left(\\frac{x^2 - \\sqrt{2}x + 1}{x^2 + \\sqrt{2}x + 1}\\right) + C$",
+      "$\\tan^{-1}(x^2) + C$"
+    ],
+    "answer": 0,
+    "explanation": "Divide by $x^2$: $\\int \\frac{1 + \\frac{1}{x^2}}{\\left(x - \\frac{1}{x}\\right)^2 + 2}dx$; with $u = x - \\frac{1}{x}$ this is $\\frac{1}{\\sqrt{2}}\\tan^{-1}\\frac{u}{\\sqrt{2}} = \\frac{1}{\\sqrt{2}}\\tan^{-1}\\frac{x^2 - 1}{\\sqrt{2}x} + C$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $x > -1$, the integral $\\int \\frac{x^3}{x + 1}\\,dx$ is equal to",
+    "options": [
+      "$\\frac{x^3}{3} - \\frac{x^2}{2} + x + \\ln(x + 1) + C$",
+      "$\\frac{x^3}{3} - \\frac{x^2}{2} + x - \\ln(x + 1) + C$",
+      "$\\frac{x^3}{3} + \\frac{x^2}{2} + x - \\ln(x + 1) + C$",
+      "$\\frac{x^3}{3} - \\frac{x^2}{2} + x + C$"
+    ],
+    "answer": 1,
+    "explanation": "Division gives $\\frac{x^3}{x + 1} = x^2 - x + 1 - \\frac{1}{x + 1}$, which integrates to $\\frac{x^3}{3} - \\frac{x^2}{2} + x - \\ln(x + 1) + C$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The integral $\\int \\sqrt{x^2 + 9}\\,dx$ is equal to",
+    "options": [
+      "$\\frac{x}{2}\\sqrt{x^2 + 9} - \\frac{9}{2}\\ln\\left|x + \\sqrt{x^2 + 9}\\right| + C$",
+      "$\\frac{x}{2}\\sqrt{x^2 + 9} + \\frac{9}{2}\\tan^{-1}\\frac{x}{3} + C$",
+      "$\\frac{x}{2}\\sqrt{x^2 + 9} + \\frac{9}{2}\\ln\\left|x + \\sqrt{x^2 + 9}\\right| + C$",
+      "$\\frac{1}{3}(x^2 + 9)^{\\frac{3}{2}} + C$"
+    ],
+    "answer": 2,
+    "explanation": "The standard form $\\int \\sqrt{x^2 + a^2}\\,dx = \\frac{x}{2}\\sqrt{x^2 + a^2} + \\frac{a^2}{2}\\ln\\left|x + \\sqrt{x^2 + a^2}\\right| + C$ with $a = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $-\\frac{\\pi}{2} < x < \\frac{\\pi}{2}$, the integral $\\int \\frac{dx}{1 - \\sin x}$ is equal to",
+    "options": [
+      "$\\tan x - \\sec x + C$",
+      "$-\\ln(1 - \\sin x) + C$",
+      "$\\tan x + \\sec x + C$",
+      "$x + \\cos x + C$"
+    ],
+    "answer": 2,
+    "explanation": "Multiply by $\\frac{1 + \\sin x}{1 + \\sin x}$: $\\int \\frac{1 + \\sin x}{\\cos^2 x}dx = \\int (\\sec^2 x + \\sec x\\tan x)dx = \\tan x + \\sec x + C$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $0 < x < \\frac{\\pi}{2}$, the integral $\\int \\frac{dx}{\\sin^2 x\\cos^2 x}$ is equal to",
+    "options": [
+      "$\\tan x + \\cot x + C$",
+      "$\\cot x - \\tan x + C$",
+      "$\\tan x - \\cot x + C$",
+      "$-\\cot 2x + C$"
+    ],
+    "answer": 2,
+    "explanation": "Write $1 = \\sin^2 x + \\cos^2 x$: the integrand is $\\sec^2 x + \\operatorname{cosec}^2 x$, which integrates to $\\tan x - \\cot x + C$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $x > -1$, the integral $\\int x\\sqrt{x + 1}\\,dx$ is equal to",
+    "options": [
+      "$\\frac{2}{5}(x + 1)^{\\frac{5}{2}} + \\frac{2}{3}(x + 1)^{\\frac{3}{2}} + C$",
+      "$\\frac{2}{5}(x + 1)^{\\frac{5}{2}} - \\frac{2}{3}(x + 1)^{\\frac{3}{2}} + C$",
+      "$\\frac{2}{3}x(x + 1)^{\\frac{3}{2}} + C$",
+      "$\\frac{x^2}{3}(x + 1)^{\\frac{3}{2}} + C$"
+    ],
+    "answer": 1,
+    "explanation": "Put $u = x + 1$: $\\int (u - 1)\\sqrt{u}\\,du = \\frac{2}{5}u^{\\frac{5}{2}} - \\frac{2}{3}u^{\\frac{3}{2}} + C$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $0 < x < \\frac{\\pi}{2}$, the integral $\\int \\frac{\\cos x}{\\sin x(1 + \\sin x)}\\,dx$ is equal to",
+    "options": [
+      "$\\ln\\frac{1 + \\sin x}{\\sin x} + C$",
+      "$\\ln\\frac{\\sin x}{1 + \\sin x} + C$",
+      "$\\ln\\left(\\sin x(1 + \\sin x)\\right) + C$",
+      "$\\frac{1}{2}\\ln\\frac{\\sin x}{1 + \\sin x} + C$"
+    ],
+    "answer": 1,
+    "explanation": "With $u = \\sin x$: $\\int \\frac{du}{u(1 + u)} = \\int\\left(\\frac{1}{u} - \\frac{1}{1 + u}\\right)du = \\ln\\frac{\\sin x}{1 + \\sin x} + C$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For $x > 0$, the integral $\\int \\frac{1 + x}{x(1 + xe^x)}\\,dx$ is equal to",
+    "options": [
+      "$\\ln(1 + xe^x) + C$",
+      "$\\ln\\frac{1 + xe^x}{xe^x} + C$",
+      "$\\ln\\left(xe^x(1 + xe^x)\\right) + C$",
+      "$\\ln\\frac{xe^x}{1 + xe^x} + C$"
+    ],
+    "answer": 3,
+    "explanation": "Multiply top and bottom by $e^x$ and put $t = xe^x$, $dt = (1 + x)e^x dx$: $\\int \\frac{dt}{t(1 + t)} = \\ln\\frac{t}{1 + t} + C$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For $x > 0$, the integral $\\int \\frac{\\sin(\\ln x)}{x}\\,dx$ is equal to",
+    "options": [
+      "$\\cos(\\ln x) + C$",
+      "$-\\cos(\\ln x) + C$",
+      "$-\\frac{\\cos(\\ln x)}{x} + C$",
+      "$\\ln x\\,\\sin(\\ln x) + C$"
+    ],
+    "answer": 1,
+    "explanation": "Put $u = \\ln x$, $du = \\frac{dx}{x}$: $\\int \\sin u\\,du = -\\cos(\\ln x) + C$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For $x > 0$, the integral $\\int \\frac{dx}{x^2\\sqrt{1 + x^2}}$ is equal to",
+    "options": [
+      "$-\\frac{\\sqrt{1 + x^2}}{x} + C$",
+      "$\\frac{\\sqrt{1 + x^2}}{x} + C$",
+      "$-\\frac{x}{\\sqrt{1 + x^2}} + C$",
+      "$-\\frac{1}{x\\sqrt{1 + x^2}} + C$"
+    ],
+    "answer": 0,
+    "explanation": "Put $x = \\frac{1}{t}$: the integral becomes $-\\int \\frac{t\\,dt}{\\sqrt{t^2 + 1}} = -\\sqrt{t^2 + 1} + C = -\\frac{\\sqrt{1 + x^2}}{x} + C$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For $-\\frac{\\pi}{2} < x < \\frac{\\pi}{2}$, the integral $\\int \\sec^3 x\\,dx$ is equal to",
+    "options": [
+      "$\\frac{1}{2}\\left(\\sec x\\tan x - \\ln|\\sec x + \\tan x|\\right) + C$",
+      "$\\sec x\\tan x + \\ln|\\sec x + \\tan x| + C$",
+      "$\\frac{1}{3}\\sec^2 x\\tan x + C$",
+      "$\\frac{1}{2}\\left(\\sec x\\tan x + \\ln|\\sec x + \\tan x|\\right) + C$"
+    ],
+    "answer": 3,
+    "explanation": "By parts, $I = \\sec x\\tan x - \\int \\sec x\\tan^2 x\\,dx = \\sec x\\tan x - I + \\int \\sec x\\,dx$, so $2I = \\sec x\\tan x + \\ln|\\sec x + \\tan x|$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For $0 < x < \\frac{\\pi}{2}$, the integral $\\int \\frac{\\sin 2x}{\\sin^4 x + \\cos^4 x}\\,dx$ is equal to",
+    "options": [
+      "$\\tan^{-1}(\\cos 2x) + C$",
+      "$\\frac{1}{2}\\tan^{-1}(\\tan^2 x) + C$",
+      "$2\\tan^{-1}(\\tan^2 x) + C$",
+      "$\\tan^{-1}(\\tan^2 x) + C$"
+    ],
+    "answer": 3,
+    "explanation": "Divide top and bottom by $\\cos^4 x$: $\\int \\frac{2\\tan x\\sec^2 x}{1 + \\tan^4 x}dx$; with $u = \\tan^2 x$ this is $\\int \\frac{du}{1 + u^2} = \\tan^{-1}(\\tan^2 x) + C$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $x > 0$, the integral $\\int \\frac{3x + 5}{x^2 + 4}\\,dx$ is equal to",
+    "options": [
+      "$\\frac{3}{2}\\ln(x^2 + 4) + 5\\tan^{-1}\\frac{x}{2} + C$",
+      "$3\\ln(x^2 + 4) + \\frac{5}{2}\\tan^{-1}\\frac{x}{2} + C$",
+      "$\\frac{3}{2}\\ln(x^2 + 4) + \\frac{5}{4}\\tan^{-1}\\frac{x}{2} + C$",
+      "$\\frac{3}{2}\\ln(x^2 + 4) + \\frac{5}{2}\\tan^{-1}\\frac{x}{2} + C$"
+    ],
+    "answer": 3,
+    "explanation": "Split: $\\frac{3}{2}\\int \\frac{2x}{x^2 + 4}dx + 5\\int \\frac{dx}{x^2 + 4} = \\frac{3}{2}\\ln(x^2 + 4) + \\frac{5}{2}\\tan^{-1}\\frac{x}{2} + C$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $x > 0$, the integral $\\int \\frac{dx}{x^2(x^2 + 1)}$ is equal to",
+    "options": [
+      "$-\\frac{1}{x} + \\tan^{-1}x + C$",
+      "$\\frac{1}{x} - \\tan^{-1}x + C$",
+      "$-\\frac{1}{x} - \\tan^{-1}x + C$",
+      "$\\ln x - \\tan^{-1}x + C$"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{1}{x^2(x^2 + 1)} = \\frac{1}{x^2} - \\frac{1}{x^2 + 1}$, which integrates to $-\\frac{1}{x} - \\tan^{-1}x + C$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For $x > -1$, the integral $\\int \\frac{dx}{(x + 1)(x^2 + 1)}$ is equal to",
+    "options": [
+      "$\\frac{1}{2}\\ln(x + 1) + \\frac{1}{4}\\ln(x^2 + 1) - \\frac{1}{2}\\tan^{-1}x + C$",
+      "$\\frac{1}{2}\\ln(x + 1) - \\frac{1}{2}\\ln(x^2 + 1) + \\frac{1}{2}\\tan^{-1}x + C$",
+      "$\\ln(x + 1) - \\frac{1}{2}\\ln(x^2 + 1) + \\tan^{-1}x + C$",
+      "$\\frac{1}{2}\\ln(x + 1) - \\frac{1}{4}\\ln(x^2 + 1) + \\frac{1}{2}\\tan^{-1}x + C$"
+    ],
+    "answer": 3,
+    "explanation": "Partial fractions: $\\frac{1}{(x + 1)(x^2 + 1)} = \\frac{1}{2(x + 1)} + \\frac{1 - x}{2(x^2 + 1)}$, giving $\\frac{1}{2}\\ln(x + 1) - \\frac{1}{4}\\ln(x^2 + 1) + \\frac{1}{2}\\tan^{-1}x + C$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For $-1 < x < 1$, the integral $\\int \\sqrt{\\frac{1 + x}{1 - x}}\\,dx$ is equal to",
+    "options": [
+      "$\\sin^{-1}x + \\sqrt{1 - x^2} + C$",
+      "$\\sqrt{1 - x^2} - \\sin^{-1}x + C$",
+      "$\\sin^{-1}x - \\frac{1}{2}\\sqrt{1 - x^2} + C$",
+      "$\\sin^{-1}x - \\sqrt{1 - x^2} + C$"
+    ],
+    "answer": 3,
+    "explanation": "Multiply inside by $\\frac{1 + x}{1 + x}$: the integrand is $\\frac{1 + x}{\\sqrt{1 - x^2}} = \\frac{1}{\\sqrt{1 - x^2}} + \\frac{x}{\\sqrt{1 - x^2}}$, giving $\\sin^{-1}x - \\sqrt{1 - x^2} + C$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For $0 < x < \\frac{\\pi}{2}$, the integral $\\int \\frac{dx}{\\sin x + \\cos x}$ is equal to",
+    "options": [
+      "$\\sqrt{2}\\ln\\left|\\tan\\left(\\frac{x}{2} + \\frac{\\pi}{8}\\right)\\right| + C$",
+      "$\\frac{1}{\\sqrt{2}}\\ln\\left|\\tan\\left(\\frac{x}{2} + \\frac{\\pi}{4}\\right)\\right| + C$",
+      "$\\frac{1}{\\sqrt{2}}\\ln\\left|\\sec\\left(x + \\frac{\\pi}{4}\\right) + \\tan\\left(x + \\frac{\\pi}{4}\\right)\\right| + C$",
+      "$\\frac{1}{\\sqrt{2}}\\ln\\left|\\tan\\left(\\frac{x}{2} + \\frac{\\pi}{8}\\right)\\right| + C$"
+    ],
+    "answer": 3,
+    "explanation": "$\\sin x + \\cos x = \\sqrt{2}\\sin\\left(x + \\frac{\\pi}{4}\\right)$, so the integral is $\\frac{1}{\\sqrt{2}}\\int \\operatorname{cosec}\\left(x + \\frac{\\pi}{4}\\right)dx = \\frac{1}{\\sqrt{2}}\\ln\\left|\\tan\\left(\\frac{x}{2} + \\frac{\\pi}{8}\\right)\\right| + C$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For $0 < x < \\frac{\\pi}{2}$, the integral $\\int \\frac{dx}{1 + \\tan x}$ is equal to",
+    "options": [
+      "$\\frac{x}{2} + \\frac{1}{2}\\ln(\\sin x + \\cos x) + C$",
+      "$\\frac{x}{2} - \\frac{1}{2}\\ln(\\sin x + \\cos x) + C$",
+      "$x + \\ln(\\sin x + \\cos x) + C$",
+      "$\\ln(1 + \\tan x) + C$"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{1}{1 + \\tan x} = \\frac{\\cos x}{\\sin x + \\cos x} = \\frac{1}{2}\\left(1 + \\frac{\\cos x - \\sin x}{\\sin x + \\cos x}\\right)$, which integrates to $\\frac{x}{2} + \\frac{1}{2}\\ln(\\sin x + \\cos x) + C$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The value of $\\int_0^{\\frac{\\pi}{2}} \\cos^5 x\\,dx$ is",
+    "options": [
+      "$\\frac{4}{15}$",
+      "$\\frac{2}{3}$",
+      "$\\frac{8}{15}$",
+      "$\\frac{16}{35}$"
+    ],
+    "answer": 2,
+    "explanation": "By the reduction (Wallis) formula for odd powers, $\\int_0^{\\frac{\\pi}{2}} \\cos^5 x\\,dx = \\frac{4}{5}\\cdot\\frac{2}{3} = \\frac{8}{15}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Reading it as the area of part of a circle, the value of $\\int_{-3}^{3} \\sqrt{9 - x^2}\\,dx$ is",
+    "options": [
+      "$\\frac{9\\pi}{2}$",
+      "$\\frac{9\\pi}{4}$",
+      "$9\\pi$",
+      "$3\\pi$"
+    ],
+    "answer": 0,
+    "explanation": "$y = \\sqrt{9 - x^2}$ from $-3$ to $3$ is the upper half of the circle of radius 3, so the integral is $\\frac{1}{2}\\pi(3)^2 = \\frac{9\\pi}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The value of $\\int_0^{\\frac{\\pi}{4}} \\tan^3 x\\sec^2 x\\,dx$ is",
+    "options": [
+      "$\\frac{1}{4}$",
+      "$\\frac{1}{3}$",
+      "$\\frac{1}{2}$",
+      "$1$"
+    ],
+    "answer": 0,
+    "explanation": "Put $u = \\tan x$, $du = \\sec^2 x\\,dx$; $u$ runs from 0 to 1: $\\int_0^1 u^3du = \\frac{1}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The value of $\\int_0^{\\pi} x\\cos^2 x\\,dx$ is",
+    "options": [
+      "$\\frac{\\pi^2}{2}$",
+      "$\\frac{\\pi}{2}$",
+      "$\\frac{\\pi^2}{4}$",
+      "$\\frac{\\pi^2}{8}$"
+    ],
+    "answer": 2,
+    "explanation": "With $x \\to \\pi - x$, $I = \\int_0^{\\pi} (\\pi - x)\\cos^2 x\\,dx$, so $2I = \\pi\\int_0^{\\pi} \\cos^2 x\\,dx = \\pi\\cdot\\frac{\\pi}{2}$ and $I = \\frac{\\pi^2}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A function is defined by $f(x) = x^2$ for $0 \\le x \\le 1$ and $f(x) = 2x - 1$ for $x > 1$. The value of $\\int_0^3 f(x)\\,dx$ is",
+    "options": [
+      "$9$",
+      "$\\frac{17}{3}$",
+      "$\\frac{20}{3}$",
+      "$\\frac{19}{3}$"
+    ],
+    "answer": 3,
+    "explanation": "Split at 1: $\\int_0^1 x^2dx + \\int_1^3 (2x - 1)dx = \\frac{1}{3} + \\left[x^2 - x\\right]_1^3 = \\frac{1}{3} + 6 = \\frac{19}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The value of $\\int_0^2 \\max\\{x, x^2\\}\\,dx$ is",
+    "options": [
+      "$\\frac{8}{3}$",
+      "$\\frac{17}{6}$",
+      "$2$",
+      "$\\frac{19}{6}$"
+    ],
+    "answer": 1,
+    "explanation": "On $[0, 1]$ the larger is $x$ and on $[1, 2]$ it is $x^2$: $\\frac{1}{2} + \\frac{8 - 1}{3} = \\frac{1}{2} + \\frac{7}{3} = \\frac{17}{6}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The value of $\\int_{-1}^{1} \\frac{x^3 + 1}{x^2 + 1}\\,dx$ is",
+    "options": [
+      "$\\frac{\\pi}{4}$",
+      "$\\frac{\\pi}{2}$",
+      "$\\pi$",
+      "$0$"
+    ],
+    "answer": 1,
+    "explanation": "$\\frac{x^3}{x^2 + 1}$ is odd and integrates to 0 over $[-1, 1]$; the rest gives $\\int_{-1}^{1} \\frac{dx}{1 + x^2} = \\frac{\\pi}{4} - \\left(-\\frac{\\pi}{4}\\right) = \\frac{\\pi}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The value of $\\int_0^{\\frac{\\pi}{2}} \\frac{\\sin 2x}{1 + \\cos^2 x}\\,dx$ is",
+    "options": [
+      "$2\\ln 2$",
+      "$\\ln 2$",
+      "$\\frac{1}{2}\\ln 2$",
+      "$\\ln 3$"
+    ],
+    "answer": 1,
+    "explanation": "Put $u = 1 + \\cos^2 x$, $du = -\\sin 2x\\,dx$; $u$ goes from 2 to 1: $\\int_1^2 \\frac{du}{u} = \\ln 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The value of $\\int_0^1 \\frac{\\tan^{-1}x}{1 + x^2}\\,dx$ is",
+    "options": [
+      "$\\frac{\\pi^2}{16}$",
+      "$\\frac{\\pi}{8}$",
+      "$\\frac{\\pi^2}{64}$",
+      "$\\frac{\\pi^2}{32}$"
+    ],
+    "answer": 3,
+    "explanation": "With $u = \\tan^{-1}x$ from 0 to $\\frac{\\pi}{4}$: $\\int_0^{\\frac{\\pi}{4}} u\\,du = \\frac{1}{2}\\left(\\frac{\\pi}{4}\\right)^2 = \\frac{\\pi^2}{32}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The value of $\\int_0^{\\frac{\\pi}{3}} \\sec x\\tan x\\,dx$ is",
+    "options": [
+      "$2$",
+      "$\\sqrt{3}$",
+      "$1$",
+      "$\\frac{1}{2}$"
+    ],
+    "answer": 2,
+    "explanation": "$\\int \\sec x\\tan x\\,dx = \\sec x$, so the value is $\\sec\\frac{\\pi}{3} - \\sec 0 = 2 - 1 = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The value of $\\int_1^e \\frac{1 + \\ln x}{x}\\,dx$ is",
+    "options": [
+      "$1$",
+      "$2$",
+      "$\\frac{3}{2}$",
+      "$\\frac{1}{2}$"
+    ],
+    "answer": 2,
+    "explanation": "With $u = 1 + \\ln x$ from 1 to 2: $\\int_1^2 u\\,du = \\frac{4 - 1}{2} = \\frac{3}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The value of $\\int_0^{\\ln 2} \\frac{e^x}{1 + e^x}\\,dx$ is",
+    "options": [
+      "$\\ln 3$",
+      "$\\ln 2$",
+      "$\\ln\\frac{4}{3}$",
+      "$\\ln\\frac{3}{2}$"
+    ],
+    "answer": 3,
+    "explanation": "$\\int \\frac{e^x}{1 + e^x}dx = \\ln(1 + e^x)$, so the value is $\\ln 3 - \\ln 2 = \\ln\\frac{3}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The value of $\\int_0^1 x^3e^{x^2}\\,dx$ is",
+    "options": [
+      "$\\frac{e - 1}{2}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{e}{2} - 1$",
+      "$1$"
+    ],
+    "answer": 1,
+    "explanation": "Put $t = x^2$, $dt = 2x\\,dx$: $\\frac{1}{2}\\int_0^1 te^t\\,dt = \\frac{1}{2}\\left[(t - 1)e^t\\right]_0^1 = \\frac{1}{2}(0 + 1) = \\frac{1}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The value of $\\int_0^{\\frac{\\pi}{2}} \\frac{2^{\\sin x}}{2^{\\sin x} + 2^{\\cos x}}\\,dx$ is",
+    "options": [
+      "$\\frac{\\pi}{2}$",
+      "$\\frac{\\pi}{4}$",
+      "$1$",
+      "$\\frac{\\pi}{8}$"
+    ],
+    "answer": 1,
+    "explanation": "Replacing $x$ by $\\frac{\\pi}{2} - x$ swaps $\\sin$ and $\\cos$, so $2I = \\int_0^{\\frac{\\pi}{2}} 1\\,dx = \\frac{\\pi}{2}$ and $I = \\frac{\\pi}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The value of $\\int_{-2}^{2} \\frac{x^2}{1 + 5^x}\\,dx$ is",
+    "options": [
+      "$\\frac{16}{3}$",
+      "$\\frac{8}{3}$",
+      "$\\frac{4}{3}$",
+      "$0$"
+    ],
+    "answer": 1,
+    "explanation": "With $x \\to -x$, $\\frac{x^2}{1 + 5^{-x}} = \\frac{5^xx^2}{1 + 5^x}$; adding, $2I = \\int_{-2}^{2} x^2dx = \\frac{16}{3}$, so $I = \\frac{8}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For $a > 0$, if $\\int_0^a \\frac{dx}{4 + x^2} = \\frac{\\pi}{8}$, then $a$ equals",
+    "options": [
+      "$1$",
+      "$4$",
+      "$2\\sqrt{3}$",
+      "$2$"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{1}{2}\\tan^{-1}\\frac{a}{2} = \\frac{\\pi}{8}$ gives $\\tan^{-1}\\frac{a}{2} = \\frac{\\pi}{4}$, so $\\frac{a}{2} = 1$ and $a = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The value of $\\lim_{n \\to \\infty} \\sum_{r = 1}^{n} \\frac{1}{\\sqrt{n^2 + r^2}}$ is",
+    "options": [
+      "$\\frac{\\pi}{4}$",
+      "$\\sqrt{2} - 1$",
+      "$\\ln\\left(1 + \\sqrt{2}\\right)$",
+      "$\\frac{1}{2}\\ln 2$"
+    ],
+    "answer": 2,
+    "explanation": "The sum is $\\frac{1}{n}\\sum \\frac{1}{\\sqrt{1 + (r/n)^2}} \\to \\int_0^1 \\frac{dx}{\\sqrt{1 + x^2}} = \\left[\\ln\\left(x + \\sqrt{1 + x^2}\\right)\\right]_0^1 = \\ln\\left(1 + \\sqrt{2}\\right)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The value of $\\lim_{n \\to \\infty} \\frac{1}{n}\\sum_{r = 1}^{n} e^{\\frac{r}{n}}$ is",
+    "options": [
+      "$e - 1$",
+      "$e$",
+      "$e + 1$",
+      "$1 - \\frac{1}{e}$"
+    ],
+    "answer": 0,
+    "explanation": "As a Riemann sum this tends to $\\int_0^1 e^x dx = e - 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The mean value of $f(x) = x^2$ over $[0, 3]$, that is $\\frac{1}{3 - 0}\\int_0^3 f(x)\\,dx$, is",
+    "options": [
+      "$9$",
+      "$3$",
+      "$\\frac{9}{2}$",
+      "$\\frac{3}{2}$"
+    ],
+    "answer": 1,
+    "explanation": "$\\int_0^3 x^2dx = 9$, and $\\frac{9}{3} = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The value of $\\int_0^{\\pi} \\frac{dx}{5 + 4\\cos x}$ is",
+    "options": [
+      "$\\frac{\\pi}{9}$",
+      "$\\frac{\\pi}{6}$",
+      "$\\frac{2\\pi}{3}$",
+      "$\\frac{\\pi}{3}$"
+    ],
+    "answer": 3,
+    "explanation": "With $t = \\tan\\frac{x}{2}$ the integral is $\\int_0^{\\infty} \\frac{2\\,dt}{9 + t^2} = \\frac{2}{3}\\cdot\\frac{\\pi}{2} = \\frac{\\pi}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The value of $\\int_0^{\\frac{\\pi}{2}} \\frac{dx}{4\\sin^2 x + 9\\cos^2 x}$ is",
+    "options": [
+      "$\\frac{\\pi}{6}$",
+      "$\\frac{\\pi}{12}$",
+      "$\\frac{\\pi}{24}$",
+      "$\\frac{\\pi}{36}$"
+    ],
+    "answer": 1,
+    "explanation": "Divide by $\\cos^2 x$ and put $u = \\tan x$: $\\int_0^{\\infty} \\frac{du}{4u^2 + 9} = \\frac{1}{6}\\cdot\\frac{\\pi}{2} = \\frac{\\pi}{12}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The value of $\\int_0^1 \\frac{x}{(1 + x^2)^2}\\,dx$ is",
+    "options": [
+      "$\\frac{1}{2}$",
+      "$\\frac{1}{8}$",
+      "$\\frac{1}{4}$",
+      "$\\frac{3}{8}$"
+    ],
+    "answer": 2,
+    "explanation": "$\\int \\frac{x\\,dx}{(1 + x^2)^2} = -\\frac{1}{2(1 + x^2)}$, so the value is $-\\frac{1}{4} + \\frac{1}{2} = \\frac{1}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The value of $\\int_0^1 \\frac{dx}{x^2 + x + 1}$ is",
+    "options": [
+      "$\\frac{\\pi}{6\\sqrt{3}}$",
+      "$\\frac{\\pi}{3\\sqrt{3}}$",
+      "$\\frac{\\pi}{\\sqrt{3}}$",
+      "$\\frac{2\\pi}{3\\sqrt{3}}$"
+    ],
+    "answer": 1,
+    "explanation": "$x^2 + x + 1 = \\left(x + \\frac{1}{2}\\right)^2 + \\frac{3}{4}$, so the value is $\\frac{2}{\\sqrt{3}}\\left[\\tan^{-1}\\frac{2x + 1}{\\sqrt{3}}\\right]_0^1 = \\frac{2}{\\sqrt{3}}\\left(\\frac{\\pi}{3} - \\frac{\\pi}{6}\\right) = \\frac{\\pi}{3\\sqrt{3}}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The value of $\\int_0^4 \\frac{dx}{1 + \\sqrt{x}}$ is",
+    "options": [
+      "$2 - \\ln 3$",
+      "$4 - \\ln 3$",
+      "$2\\ln 3$",
+      "$4 - 2\\ln 3$"
+    ],
+    "answer": 3,
+    "explanation": "Put $x = t^2$, $dx = 2t\\,dt$: $\\int_0^2 \\frac{2t}{1 + t}dt = 2\\left[t - \\ln(1 + t)\\right]_0^2 = 4 - 2\\ln 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The value of $\\int_0^{\\frac{\\pi}{4}} \\frac{\\sin x + \\cos x}{9 + 16\\sin 2x}\\,dx$ is",
+    "options": [
+      "$\\frac{1}{20}\\ln 3$",
+      "$\\frac{1}{40}\\ln 3$",
+      "$\\frac{1}{10}\\ln 3$",
+      "$\\frac{1}{20}\\ln 2$"
+    ],
+    "answer": 0,
+    "explanation": "Put $t = \\sin x - \\cos x$, so $\\sin 2x = 1 - t^2$ and $t$ runs from $-1$ to 0: $\\int_{-1}^{0} \\frac{dt}{25 - 16t^2} = \\frac{1}{40}\\left[\\ln\\frac{5 + 4t}{5 - 4t}\\right]_{-1}^{0} = \\frac{1}{40}\\ln 9 = \\frac{1}{20}\\ln 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The value of $\\int_0^{\\frac{\\pi}{2}} \\frac{\\cos x}{(1 + \\sin x)(2 + \\sin x)}\\,dx$ is",
+    "options": [
+      "$\\ln\\frac{4}{3}$",
+      "$\\ln\\frac{3}{2}$",
+      "$\\ln 2$",
+      "$\\ln\\frac{9}{8}$"
+    ],
+    "answer": 0,
+    "explanation": "With $u = \\sin x$: $\\int_0^1 \\left(\\frac{1}{1 + u} - \\frac{1}{2 + u}\\right)du = \\left[\\ln\\frac{1 + u}{2 + u}\\right]_0^1 = \\ln\\frac{2}{3} - \\ln\\frac{1}{2} = \\ln\\frac{4}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The value of $\\int_0^{\\pi} |\\sin x + \\cos x|\\,dx$ is",
+    "options": [
+      "$2$",
+      "$\\sqrt{2}$",
+      "$2\\sqrt{2}$",
+      "$0$"
+    ],
+    "answer": 2,
+    "explanation": "$\\sin x + \\cos x = \\sqrt{2}\\sin\\left(x + \\frac{\\pi}{4}\\right)$, and over an interval of length $\\pi$ the area under $|\\sin|$ is 2, so the value is $2\\sqrt{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The value of $\\int_0^3 \\frac{x}{\\sqrt{x + 1}}\\,dx$ is",
+    "options": [
+      "$\\frac{4}{3}$",
+      "$\\frac{10}{3}$",
+      "$\\frac{8}{3}$",
+      "$2$"
+    ],
+    "answer": 2,
+    "explanation": "Put $t = \\sqrt{x + 1}$, $x = t^2 - 1$, $dx = 2t\\,dt$: $\\int_1^2 2(t^2 - 1)dt = 2\\left[\\frac{t^3}{3} - t\\right]_1^2 = 2\\left(\\frac{2}{3} + \\frac{2}{3}\\right) = \\frac{8}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The value of $\\int_e^{e^2} \\frac{dx}{x\\ln x}$ is",
+    "options": [
+      "$1$",
+      "$2$",
+      "$\\ln 2$",
+      "$\\frac{1}{2}$"
+    ],
+    "answer": 2,
+    "explanation": "$\\int \\frac{dx}{x\\ln x} = \\ln(\\ln x)$, so the value is $\\ln 2 - \\ln 1 = \\ln 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A continuous function $f$ satisfies $\\int_0^x f(t)\\,dt = x^2 + \\sin x$ for every real $x$. The value of $f(\\pi)$ is",
+    "options": [
+      "$2\\pi + 1$",
+      "$2\\pi - 1$",
+      "$\\pi^2$",
+      "$2\\pi$"
+    ],
+    "answer": 1,
+    "explanation": "Differentiating both sides, $f(x) = 2x + \\cos x$, so $f(\\pi) = 2\\pi - 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Let $f$ be continuous and positive on $[0, 4]$. The value of $\\int_0^4 \\frac{f(x)}{f(x) + f(4 - x)}\\,dx$ is",
+    "options": [
+      "$4$",
+      "$1$",
+      "$8$",
+      "$2$"
+    ],
+    "answer": 3,
+    "explanation": "Replacing $x$ by $4 - x$ gives $\\int_0^4 \\frac{f(4 - x)}{f(4 - x) + f(x)}dx$; adding the two forms, $2I = \\int_0^4 1\\,dx = 4$, so $I = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The area of the region enclosed by the parabola $y = 9 - x^2$ and the $x$-axis is (in square units)",
+    "options": [
+      "$36$",
+      "$18$",
+      "$27$",
+      "$54$"
+    ],
+    "answer": 0,
+    "explanation": "The parabola meets the axis at $x = \\pm 3$: $\\int_{-3}^{3}(9 - x^2)dx = 54 - 18 = 36$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The area bounded by the curve $y = \\sqrt{x}$, the $x$-axis and the line $x = 4$ is (in square units)",
+    "options": [
+      "$\\frac{8}{3}$",
+      "$\\frac{16}{3}$",
+      "$\\frac{32}{3}$",
+      "$8$"
+    ],
+    "answer": 1,
+    "explanation": "$\\int_0^4 x^{\\frac{1}{2}}dx = \\frac{2}{3}\\cdot 4^{\\frac{3}{2}} = \\frac{16}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The area of the part of the circle $x^2 + y^2 = 16$ that lies in the first quadrant is (in square units)",
+    "options": [
+      "$16\\pi$",
+      "$8\\pi$",
+      "$2\\pi$",
+      "$4\\pi$"
+    ],
+    "answer": 3,
+    "explanation": "$\\int_0^4 \\sqrt{16 - x^2}\\,dx = \\left[\\frac{x}{2}\\sqrt{16 - x^2} + 8\\sin^{-1}\\frac{x}{4}\\right]_0^4 = 8\\cdot\\frac{\\pi}{2} = 4\\pi$, a quarter of $16\\pi$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The total area between the curve $y = \\cos x$ and the $x$-axis from $x = 0$ to $x = \\frac{3\\pi}{2}$ is (in square units)",
+    "options": [
+      "$1$",
+      "$3$",
+      "$2$",
+      "$4$"
+    ],
+    "answer": 1,
+    "explanation": "From 0 to $\\frac{\\pi}{2}$ the area is 1, and from $\\frac{\\pi}{2}$ to $\\frac{3\\pi}{2}$ the curve is below the axis with area 2; total $1 + 2 = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The parabola $y = x^2$ and the straight line $y = x + 6$ enclose a region. Its area is (in square units)",
+    "options": [
+      "$\\frac{125}{3}$",
+      "$\\frac{27}{2}$",
+      "$\\frac{125}{6}$",
+      "$\\frac{22}{3}$"
+    ],
+    "answer": 2,
+    "explanation": "They meet where $x^2 - x - 6 = 0$, at $x = -2$ and $x = 3$: $\\int_{-2}^{3}(x + 6 - x^2)dx = \\frac{(3 - (-2))^3}{6} = \\frac{125}{6}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $x > 0$, the area of the region bounded by the line $y = x$, the curve $y = \\frac{1}{x}$ and the line $x = 2$ is (in square units)",
+    "options": [
+      "$\\frac{3}{2} - \\ln 2$",
+      "$\\frac{3}{2} + \\ln 2$",
+      "$2 - \\ln 2$",
+      "$\\frac{1}{2}$"
+    ],
+    "answer": 0,
+    "explanation": "The curves meet at $x = 1$; between $x = 1$ and $x = 2$ the line is above: $\\int_1^2 \\left(x - \\frac{1}{x}\\right)dx = \\frac{3}{2} - \\ln 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The total area enclosed between the curve $y = 4x - x^3$ and the $x$-axis is (in square units)",
+    "options": [
+      "$8$",
+      "$4$",
+      "$16$",
+      "$6$"
+    ],
+    "answer": 0,
+    "explanation": "The curve cuts the axis at $x = -2, 0, 2$ and is odd, so the area is $2\\int_0^2 (4x - x^3)dx = 2(8 - 4) = 8$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The area of the region enclosed by the curve $x = 3y - y^2$ and the $y$-axis is (in square units)",
+    "options": [
+      "$\\frac{9}{4}$",
+      "$9$",
+      "$\\frac{9}{2}$",
+      "$\\frac{3}{2}$"
+    ],
+    "answer": 2,
+    "explanation": "The curve meets the $y$-axis at $y = 0$ and $y = 3$: $\\int_0^3 (3y - y^2)dy = \\frac{27}{2} - 9 = \\frac{9}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The area of the part of the disc $x^2 + y^2 \\le 4$ that lies above the line $y = 1$ is (in square units)",
+    "options": [
+      "$\\frac{4\\pi}{3} + \\sqrt{3}$",
+      "$\\frac{8\\pi}{3} - \\sqrt{3}$",
+      "$\\frac{4\\pi}{3} - \\sqrt{3}$",
+      "$\\frac{2\\pi}{3} - \\sqrt{3}$"
+    ],
+    "answer": 2,
+    "explanation": "The chord meets the circle at $x = \\pm\\sqrt{3}$ and subtends $\\frac{2\\pi}{3}$ at the centre: sector $\\frac{1}{2}\\cdot 4\\cdot\\frac{2\\pi}{3} = \\frac{4\\pi}{3}$ minus triangle $\\frac{1}{2}\\cdot 2\\sqrt{3}\\cdot 1 = \\sqrt{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The area of the region that lies inside both the circle $x^2 + y^2 = 16$ and the parabola $y^2 = 6x$ is (in square units)",
+    "options": [
+      "$\\frac{4}{3}\\left(8\\pi - \\sqrt{3}\\right)$",
+      "$\\frac{4}{3}\\left(4\\pi - \\sqrt{3}\\right)$",
+      "$\\frac{8}{3}\\left(4\\pi + \\sqrt{3}\\right)$",
+      "$\\frac{4}{3}\\left(4\\pi + \\sqrt{3}\\right)$"
+    ],
+    "answer": 3,
+    "explanation": "They meet at $x = 2$, $y = \\pm 2\\sqrt{3}$. Area $= 2\\left[\\int_0^2 \\sqrt{6x}\\,dx + \\int_2^4 \\sqrt{16 - x^2}\\,dx\\right] = 2\\left[\\frac{8\\sqrt{3}}{3} + \\frac{8\\pi}{3} - 2\\sqrt{3}\\right] = \\frac{4}{3}\\left(4\\pi + \\sqrt{3}\\right)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The area of the region $\\{(x, y) : 0 \\le y \\le x^2 + 1,\\ 0 \\le y \\le x + 1,\\ 0 \\le x \\le 2\\}$ is (in square units)",
+    "options": [
+      "$\\frac{14}{3}$",
+      "$\\frac{23}{6}$",
+      "$4$",
+      "$\\frac{19}{6}$"
+    ],
+    "answer": 1,
+    "explanation": "The lower of the two curves is $x^2 + 1$ on $[0, 1]$ and $x + 1$ on $[1, 2]$: $\\frac{4}{3} + \\frac{5}{2} = \\frac{23}{6}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The area of the region enclosed between the curves $y = |x|$ and $y = 3 - |x|$ is (in square units)",
+    "options": [
+      "$9$",
+      "$\\frac{9}{4}$",
+      "$\\frac{9}{2}$",
+      "$3$"
+    ],
+    "answer": 2,
+    "explanation": "They meet at $x = \\pm\\frac{3}{2}$: $2\\int_0^{\\frac{3}{2}} (3 - 2x)dx = 2\\left(\\frac{9}{2} - \\frac{9}{4}\\right) = \\frac{9}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The area bounded by the curve $y = \\sec^2 x$, the $x$-axis and the lines $x = 0$ and $x = \\frac{\\pi}{4}$ is (in square units)",
+    "options": [
+      "$\\frac{\\pi}{4}$",
+      "$\\sqrt{2}$",
+      "$1$",
+      "$2$"
+    ],
+    "answer": 2,
+    "explanation": "$\\int_0^{\\frac{\\pi}{4}} \\sec^2 x\\,dx = \\tan\\frac{\\pi}{4} - \\tan 0 = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The line $y = mx$ divides the region enclosed by the parabola $y = 2x - x^2$ and the $x$-axis into two parts of equal area. The value of $m$ is",
+    "options": [
+      "$2 - \\sqrt[3]{4}$",
+      "$1$",
+      "$2 - \\sqrt[3]{2}$",
+      "$2 - \\sqrt{2}$"
+    ],
+    "answer": 0,
+    "explanation": "The whole region has area $\\frac{4}{3}$. The line meets the parabola at $x = 2 - m$, cutting off $\\frac{(2 - m)^3}{6}$; setting this equal to $\\frac{2}{3}$ gives $(2 - m)^3 = 4$, $m = 2 - \\sqrt[3]{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The area under the curve $y = \\frac{1}{\\sqrt{1 - x^2}}$, above the $x$-axis, between $x = -\\frac{1}{2}$ and $x = \\frac{\\sqrt{3}}{2}$ is (in square units)",
+    "options": [
+      "$\\frac{\\pi}{2}$",
+      "$\\frac{\\pi}{3}$",
+      "$\\frac{\\pi}{6}$",
+      "$\\frac{2\\pi}{3}$"
+    ],
+    "answer": 0,
+    "explanation": "$\\left[\\sin^{-1}x\\right]_{-\\frac{1}{2}}^{\\frac{\\sqrt{3}}{2}} = \\frac{\\pi}{3} - \\left(-\\frac{\\pi}{6}\\right) = \\frac{\\pi}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In the first quadrant, the area of the region bounded by the parabola $y = x^2$, the line $y = 2 - x$ and the $x$-axis is (in square units)",
+    "options": [
+      "$\\frac{7}{6}$",
+      "$\\frac{5}{6}$",
+      "$\\frac{4}{3}$",
+      "$\\frac{1}{2}$"
+    ],
+    "answer": 1,
+    "explanation": "The curves meet at $(1, 1)$; the line meets the axis at $x = 2$: $\\int_0^1 x^2dx + \\int_1^2 (2 - x)dx = \\frac{1}{3} + \\frac{1}{2} = \\frac{5}{6}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A function $f$ satisfies $f'(x) = 3x^2 + 2x$ for every real $x$, and $f(1) = 4$. The value of $f(2)$ is",
+    "options": [
+      "$12$",
+      "$16$",
+      "$14$",
+      "$10$"
+    ],
+    "answer": 2,
+    "explanation": "$f(x) = x^3 + x^2 + C$ and $f(1) = 2 + C = 4$ gives $C = 2$, so $f(2) = 8 + 4 + 2 = 14$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of the following is NOT an antiderivative of $\\sin 2x$?",
+    "options": [
+      "$\\sin^2 x$",
+      "$-\\cos^2 x$",
+      "$-\\frac{1}{2}\\cos 2x$",
+      "$\\cos^2 x$"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{d}{dx}\\cos^2 x = -2\\sin x\\cos x = -\\sin 2x$; each of the other three has derivative $\\sin 2x$ (they differ from one another only by constants)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Assertion: $\\int_{-\\pi}^{\\pi} x^2\\sin x\\,dx = 0$. Reason: $x^2\\sin x$ is an even function.",
+    "options": [
+      "Both are true, and the Reason correctly explains the Assertion",
+      "Both are true, but the Reason does not explain the Assertion",
+      "The Assertion is true, but the Reason is false",
+      "The Assertion is false, but the Reason is true"
+    ],
+    "answer": 2,
+    "explanation": "$x^2\\sin x$ is odd, since $(-x)^2\\sin(-x) = -x^2\\sin x$, so its integral over $[-\\pi, \\pi]$ is 0: the Assertion is true and the Reason is false."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Four results about definite integrals are given below. Which one of them is false?",
+    "options": [
+      "$\\int_0^{\\pi} \\cos x\\,dx = 0$",
+      "$\\int_{-1}^{1} x^4\\,dx = \\frac{2}{5}$",
+      "$\\int_0^{\\frac{\\pi}{2}} \\cos x\\,dx = 1$",
+      "$\\int_0^{\\pi} \\sin 2x\\,dx = 2$"
+    ],
+    "answer": 3,
+    "explanation": "$\\int_0^{\\pi} \\sin 2x\\,dx = \\left[-\\frac{\\cos 2x}{2}\\right]_0^{\\pi} = -\\frac{1}{2} + \\frac{1}{2} = 0$, not 2. The other three are correct."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The curve $y = x^2$ divides the square with corners $(0, 0)$, $(1, 0)$, $(1, 1)$ and $(0, 1)$ into two parts. The ratio of the larger part's area to the smaller part's area is",
+    "options": [
+      "$3 : 1$",
+      "$2 : 1$",
+      "$3 : 2$",
+      "$1 : 1$"
+    ],
+    "answer": 1,
+    "explanation": "The part below the curve has area $\\int_0^1 x^2dx = \\frac{1}{3}$, the part above has $1 - \\frac{1}{3} = \\frac{2}{3}$; the ratio is $2 : 1$."
+  }
+]

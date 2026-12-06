@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "An angle of 40 grades (centesimal measure), expressed in degrees, is",
+    "options": [
+      "$36^\\circ$",
+      "$45^\\circ$",
+      "$40^\\circ$",
+      "$44^\\circ$"
+    ],
+    "answer": 0,
+    "explanation": "A right angle is $90^\\circ$ or 100 grades, so 1 grade $= 0.9^\\circ$ and 40 grades $= 36^\\circ$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "An angle of $135^\\circ$, expressed in radians, is",
+    "options": [
+      "$\\frac{3\\pi}{4}$",
+      "$\\frac{2\\pi}{3}$",
+      "$\\frac{5\\pi}{6}$",
+      "$\\frac{3\\pi}{5}$"
+    ],
+    "answer": 0,
+    "explanation": "$135 \\times \\frac{\\pi}{180} = \\frac{3\\pi}{4}$ radians."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a circle of radius 14 cm, an arc of length 22 cm subtends an angle at the centre. Taking $\\pi = \\frac{22}{7}$, this angle in degrees is",
+    "options": [
+      "$120^\\circ$",
+      "$90^\\circ$",
+      "$60^\\circ$",
+      "$45^\\circ$"
+    ],
+    "answer": 1,
+    "explanation": "$\\theta = \\frac{l}{r} = \\frac{22}{14} = \\frac{11}{7}$ rad $= \\frac{11}{7} \\times \\frac{180 \\times 7}{22} = 90^\\circ$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two angles of a triangle are $45^\\circ$ and $\\frac{\\pi}{3}$ radians. The third angle, in grades, is",
+    "options": [
+      "$\\frac{250}{3}$ grades",
+      "$75$ grades",
+      "$80$ grades",
+      "$\\frac{260}{3}$ grades"
+    ],
+    "answer": 0,
+    "explanation": "The third angle is $180^\\circ - 45^\\circ - 60^\\circ = 75^\\circ$, and $75 \\times \\frac{10}{9} = \\frac{250}{3}$ grades."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The minute hand of a clock is 7 cm long. Taking $\\pi = \\frac{22}{7}$, the distance (in cm) moved by its tip in 20 minutes is",
+    "options": [
+      "$\\frac{88}{3}$",
+      "$11$",
+      "$\\frac{44}{3}$",
+      "$\\frac{22}{3}$"
+    ],
+    "answer": 2,
+    "explanation": "In 20 minutes the hand turns $120^\\circ = \\frac{2\\pi}{3}$ rad, so $l = r\\theta = 7 \\times \\frac{2}{3} \\times \\frac{22}{7} = \\frac{44}{3}$ cm."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The angles of a quadrilateral are in arithmetic progression with common difference $20^\\circ$. Its greatest angle, in radians, is",
+    "options": [
+      "$\\frac{7\\pi}{12}$",
+      "$\\frac{3\\pi}{4}$",
+      "$\\frac{5\\pi}{6}$",
+      "$\\frac{2\\pi}{3}$"
+    ],
+    "answer": 3,
+    "explanation": "$a + (a + 20) + (a + 40) + (a + 60) = 360$ gives $a = 60^\\circ$, so the greatest angle is $120^\\circ = \\frac{2\\pi}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Each interior angle of a regular pentagon, measured in grades, is",
+    "options": [
+      "$120$ grades",
+      "$108$ grades",
+      "$135$ grades",
+      "$100$ grades"
+    ],
+    "answer": 0,
+    "explanation": "Each interior angle is $\\frac{(5 - 2) \\times 180^\\circ}{5} = 108^\\circ = 108 \\times \\frac{10}{9} = 120$ grades."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A tower 6.3 km away subtends an angle of $30'$ at an observer's eye. Treating its height as an arc of a circle with centre at the eye and taking $\\pi = \\frac{22}{7}$, the height of the tower in metres is",
+    "options": [
+      "$5.5$",
+      "$55$",
+      "$110$",
+      "$27.5$"
+    ],
+    "answer": 1,
+    "explanation": "$30' = \\frac{1}{2}^\\circ = \\frac{1}{2} \\times \\frac{22}{7 \\times 180}$ rad, so $h = 6300 \\times \\frac{22}{2 \\times 7 \\times 180} = 55$ m."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of the following angles is the largest?",
+    "options": [
+      "$\\frac{\\pi}{4}$ radians",
+      "$60$ grades",
+      "$1$ radian",
+      "$60^\\circ$"
+    ],
+    "answer": 3,
+    "explanation": "$1$ radian $\\approx 57.3^\\circ$, $60$ grades $= 54^\\circ$ and $\\frac{\\pi}{4}$ radians $= 45^\\circ$, so $60^\\circ$ is the largest."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A chord of a circle is equal in length to the radius. The angle it subtends at the centre is",
+    "options": [
+      "$\\frac{\\pi}{6}$",
+      "$\\frac{\\pi}{4}$",
+      "$\\frac{\\pi}{3}$",
+      "$1$ radian"
+    ],
+    "answer": 2,
+    "explanation": "The chord and the two radii form an equilateral triangle, so the angle is $60^\\circ = \\frac{\\pi}{3}$; 1 radian is the angle of an ARC equal to the radius."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The value of $\\cos(-480^\\circ)$ is",
+    "options": [
+      "$-\\frac{\\sqrt{3}}{2}$",
+      "$\\frac{1}{2}$",
+      "$-\\frac{1}{2}$",
+      "$\\frac{\\sqrt{3}}{2}$"
+    ],
+    "answer": 2,
+    "explanation": "$\\cos(-480^\\circ) = \\cos 480^\\circ = \\cos 120^\\circ = -\\frac{1}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The value of $\\tan 225^\\circ + \\cot(-45^\\circ)$ is",
+    "options": [
+      "$1$",
+      "$0$",
+      "$-2$",
+      "$2$"
+    ],
+    "answer": 1,
+    "explanation": "$\\tan 225^\\circ = \\tan 45^\\circ = 1$ and $\\cot(-45^\\circ) = -1$, so the sum is $0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The value of $\\sin^2\\frac{\\pi}{8} + \\sin^2\\frac{3\\pi}{8} + \\sin^2\\frac{5\\pi}{8} + \\sin^2\\frac{7\\pi}{8}$ is",
+    "options": [
+      "$\\frac{3}{2}$",
+      "$1$",
+      "$\\frac{1}{2}$",
+      "$2$"
+    ],
+    "answer": 3,
+    "explanation": "$\\sin\\frac{3\\pi}{8} = \\cos\\frac{\\pi}{8}$, $\\sin\\frac{5\\pi}{8} = \\cos\\frac{\\pi}{8}$ and $\\sin\\frac{7\\pi}{8} = \\sin\\frac{\\pi}{8}$, so the sum is $2(\\sin^2\\frac{\\pi}{8} + \\cos^2\\frac{\\pi}{8}) = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $\\mathrm{cosec}\\,\\theta = -\\frac{5}{4}$ and $\\pi < \\theta < \\frac{3\\pi}{2}$, then $\\frac{\\cot\\theta - \\cos\\theta}{1 + \\sin\\theta}$ equals",
+    "options": [
+      "$\\frac{27}{4}$",
+      "$\\frac{27}{20}$",
+      "$\\frac{3}{4}$",
+      "$-\\frac{27}{4}$"
+    ],
+    "answer": 0,
+    "explanation": "In the third quadrant $\\sin\\theta = -\\frac{4}{5}$, $\\cos\\theta = -\\frac{3}{5}$, $\\cot\\theta = \\frac{3}{4}$; the value is $\\frac{\\frac{3}{4} + \\frac{3}{5}}{\\frac{1}{5}} = \\frac{27}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The product $\\cos 1^\\circ \\cos 2^\\circ \\cos 3^\\circ \\cdots \\cos 179^\\circ$ equals",
+    "options": [
+      "$0$",
+      "$-1$",
+      "$\\frac{1}{2}$",
+      "$1$"
+    ],
+    "answer": 0,
+    "explanation": "One of the factors is $\\cos 90^\\circ = 0$, so the product is $0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The product $\\tan 1^\\circ \\tan 2^\\circ \\tan 3^\\circ \\cdots \\tan 89^\\circ$ equals",
+    "options": [
+      "$\\frac{1}{\\sqrt{3}}$",
+      "$1$",
+      "$0$",
+      "$\\sqrt{3}$"
+    ],
+    "answer": 1,
+    "explanation": "$\\tan(90^\\circ - k) = \\cot k$, so the factors pair up as $\\tan k \\cot k = 1$, and the middle factor is $\\tan 45^\\circ = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of the following is positive?",
+    "options": [
+      "$\\sin 200^\\circ$",
+      "$\\tan 100^\\circ$",
+      "$\\cos 300^\\circ$",
+      "$\\sec 170^\\circ$"
+    ],
+    "answer": 2,
+    "explanation": "$300^\\circ$ lies in the fourth quadrant, where cosine is positive; $200^\\circ$ (third), $100^\\circ$ and $170^\\circ$ (second) give negative values here."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $\\theta$ is an acute angle with $\\sin\\theta = 0.6$, then $\\cos(90^\\circ + \\theta)$ equals",
+    "options": [
+      "$-0.6$",
+      "$0.6$",
+      "$-0.8$",
+      "$0.8$"
+    ],
+    "answer": 0,
+    "explanation": "$\\cos(90^\\circ + \\theta) = -\\sin\\theta = -0.6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $\\theta$ lies in the second quadrant, then $\\sqrt{\\frac{1 - \\sin\\theta}{1 + \\sin\\theta}}$ equals",
+    "options": [
+      "$\\tan\\theta - \\sec\\theta$",
+      "$-\\sec\\theta - \\tan\\theta$",
+      "$\\sec\\theta + \\tan\\theta$",
+      "$\\sec\\theta - \\tan\\theta$"
+    ],
+    "answer": 0,
+    "explanation": "The root equals $\\frac{1 - \\sin\\theta}{|\\cos\\theta|}$; in the second quadrant $|\\cos\\theta| = -\\cos\\theta$, giving $\\frac{\\sin\\theta - 1}{\\cos\\theta} = \\tan\\theta - \\sec\\theta$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $\\cot\\theta = \\frac{4}{3}$ and $\\theta$ is acute, then $\\mathrm{cosec}\\,\\theta$ equals",
+    "options": [
+      "$\\frac{4}{5}$",
+      "$\\frac{5}{3}$",
+      "$\\frac{5}{4}$",
+      "$\\frac{3}{5}$"
+    ],
+    "answer": 1,
+    "explanation": "$\\mathrm{cosec}^2\\theta = 1 + \\cot^2\\theta = \\frac{25}{9}$, so $\\mathrm{cosec}\\,\\theta = \\frac{5}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Wherever it is defined, $(1 - \\cos^2\\theta)(1 + \\cot^2\\theta)$ equals",
+    "options": [
+      "$\\cos^2\\theta$",
+      "$\\sin^2\\theta$",
+      "$1$",
+      "$\\mathrm{cosec}^2\\theta$"
+    ],
+    "answer": 2,
+    "explanation": "$(1 - \\cos^2\\theta)(1 + \\cot^2\\theta) = \\sin^2\\theta \\cdot \\mathrm{cosec}^2\\theta = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $\\mathrm{cosec}\\,\\theta - \\cot\\theta = \\frac{1}{5}$, then $\\cos\\theta$ equals",
+    "options": [
+      "$\\frac{12}{13}$",
+      "$\\frac{12}{5}$",
+      "$\\frac{5}{13}$",
+      "$\\frac{13}{12}$"
+    ],
+    "answer": 0,
+    "explanation": "Since $\\mathrm{cosec}^2\\theta - \\cot^2\\theta = 1$, $\\mathrm{cosec}\\,\\theta + \\cot\\theta = 5$; so $\\mathrm{cosec}\\,\\theta = \\frac{13}{5}$, $\\cot\\theta = \\frac{12}{5}$ and $\\cos\\theta = \\frac{\\cot\\theta}{\\mathrm{cosec}\\,\\theta} = \\frac{12}{13}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $\\tan\\theta = \\frac{1}{\\sqrt{7}}$, then $\\frac{\\mathrm{cosec}^2\\theta - \\sec^2\\theta}{\\mathrm{cosec}^2\\theta + \\sec^2\\theta}$ equals",
+    "options": [
+      "$\\frac{1}{2}$",
+      "$\\frac{5}{7}$",
+      "$\\frac{4}{3}$",
+      "$\\frac{3}{4}$"
+    ],
+    "answer": 3,
+    "explanation": "$\\mathrm{cosec}^2\\theta = 1 + 7 = 8$ and $\\sec^2\\theta = 1 + \\frac{1}{7} = \\frac{8}{7}$, so the value is $\\frac{8 - \\frac{8}{7}}{8 + \\frac{8}{7}} = \\frac{48}{64} = \\frac{3}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For every real $\\theta$, $\\sin^4\\theta - \\cos^4\\theta$ equals",
+    "options": [
+      "$2\\cos^2\\theta - 1$",
+      "$1 - 2\\cos^2\\theta$",
+      "$1$",
+      "$1 - 2\\sin^2\\theta$"
+    ],
+    "answer": 1,
+    "explanation": "$\\sin^4\\theta - \\cos^4\\theta = (\\sin^2\\theta - \\cos^2\\theta)(\\sin^2\\theta + \\cos^2\\theta) = 1 - \\cos^2\\theta - \\cos^2\\theta = 1 - 2\\cos^2\\theta$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $x = a\\sec\\theta + b\\tan\\theta$ and $y = a\\tan\\theta + b\\sec\\theta$, then $x^2 - y^2$ equals",
+    "options": [
+      "$a^2 + b^2$",
+      "$2ab$",
+      "$a^2 - b^2$",
+      "$b^2 - a^2$"
+    ],
+    "answer": 2,
+    "explanation": "The cross terms $2ab\\sec\\theta\\tan\\theta$ cancel, leaving $(a^2 - b^2)(\\sec^2\\theta - \\tan^2\\theta) = a^2 - b^2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $\\sin\\theta + \\sin^2\\theta = 1$, then $\\cos^{12}\\theta + 3\\cos^{10}\\theta + 3\\cos^8\\theta + \\cos^6\\theta$ equals",
+    "options": [
+      "$2$",
+      "$1$",
+      "$0$",
+      "$8$"
+    ],
+    "answer": 1,
+    "explanation": "$\\cos^2\\theta = 1 - \\sin^2\\theta = \\sin\\theta$, so $\\cos^4\\theta + \\cos^2\\theta = \\sin^2\\theta + \\sin\\theta = 1$; the expression is $(\\cos^4\\theta + \\cos^2\\theta)^3 = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The value of $\\frac{\\tan 60^\\circ + \\tan 30^\\circ}{1 + \\tan 60^\\circ \\tan 30^\\circ}$ is",
+    "options": [
+      "$\\sqrt{3}$",
+      "$1$",
+      "$\\frac{\\sqrt{3}}{2}$",
+      "$\\frac{2}{\\sqrt{3}}$"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{\\sqrt{3} + \\frac{1}{\\sqrt{3}}}{1 + 1} = \\frac{4}{\\sqrt{3}} \\times \\frac{1}{2} = \\frac{2}{\\sqrt{3}}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $x = r\\sin A\\cos B$, $y = r\\sin A\\sin B$ and $z = r\\cos A$, then $x^2 + y^2 + z^2$ equals",
+    "options": [
+      "$r^2\\sin^2 A$",
+      "$r^2$",
+      "$r$",
+      "$2r^2$"
+    ],
+    "answer": 1,
+    "explanation": "$x^2 + y^2 = r^2\\sin^2 A(\\cos^2 B + \\sin^2 B) = r^2\\sin^2 A$; adding $z^2 = r^2\\cos^2 A$ gives $r^2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $\\theta$ is acute, $\\tan\\theta + \\sin\\theta = m$ and $\\tan\\theta - \\sin\\theta = n$, then $m^2 - n^2$ equals",
+    "options": [
+      "$4mn$",
+      "$2\\sqrt{mn}$",
+      "$4\\sqrt{mn}$",
+      "$\\sqrt{mn}$"
+    ],
+    "answer": 2,
+    "explanation": "$m^2 - n^2 = 4\\tan\\theta\\sin\\theta$ and $mn = \\tan^2\\theta - \\sin^2\\theta = \\tan^2\\theta\\sin^2\\theta$, so $4\\sqrt{mn} = 4\\tan\\theta\\sin\\theta$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $a\\cos\\theta + b\\sin\\theta = c$, then $a\\sin\\theta - b\\cos\\theta$ equals",
+    "options": [
+      "$\\pm\\sqrt{c^2 - a^2 - b^2}$",
+      "$\\pm\\sqrt{a^2 + b^2 - c^2}$",
+      "$\\pm\\sqrt{a^2 + b^2 + c^2}$",
+      "$\\pm\\sqrt{a^2 - b^2 + c^2}$"
+    ],
+    "answer": 1,
+    "explanation": "Squaring and adding, $(a\\cos\\theta + b\\sin\\theta)^2 + (a\\sin\\theta - b\\cos\\theta)^2 = a^2 + b^2$, so $(a\\sin\\theta - b\\cos\\theta)^2 = a^2 + b^2 - c^2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Wherever it is defined, $(\\sin\\theta + \\cos\\theta)(\\tan\\theta + \\cot\\theta)$ equals",
+    "options": [
+      "$\\sin\\theta + \\cos\\theta$",
+      "$\\sec\\theta + \\mathrm{cosec}\\,\\theta$",
+      "$\\sec\\theta\\,\\mathrm{cosec}\\,\\theta$",
+      "$\\tan\\theta + \\cot\\theta$"
+    ],
+    "answer": 1,
+    "explanation": "$\\tan\\theta + \\cot\\theta = \\frac{1}{\\sin\\theta\\cos\\theta}$, so the product is $\\frac{\\sin\\theta + \\cos\\theta}{\\sin\\theta\\cos\\theta} = \\sec\\theta + \\mathrm{cosec}\\,\\theta$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $\\sin\\theta + \\cos\\theta = \\sqrt{2}\\cos\\theta$, then $\\cos\\theta - \\sin\\theta$ equals",
+    "options": [
+      "$\\frac{\\sin\\theta}{\\sqrt{2}}$",
+      "$-\\sqrt{2}\\sin\\theta$",
+      "$\\sqrt{2}\\sin\\theta$",
+      "$\\sqrt{2}\\cos\\theta$"
+    ],
+    "answer": 2,
+    "explanation": "$\\sin\\theta = (\\sqrt{2} - 1)\\cos\\theta$, so $\\cos\\theta = \\frac{\\sin\\theta}{\\sqrt{2} - 1} = (\\sqrt{2} + 1)\\sin\\theta$, giving $\\cos\\theta - \\sin\\theta = \\sqrt{2}\\sin\\theta$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The exact value of $\\cos 165^\\circ$ is",
+    "options": [
+      "$-\\frac{\\sqrt{6} - \\sqrt{2}}{4}$",
+      "$\\frac{\\sqrt{6} + \\sqrt{2}}{4}$",
+      "$\\frac{\\sqrt{6} - \\sqrt{2}}{4}$",
+      "$-\\frac{\\sqrt{6} + \\sqrt{2}}{4}$"
+    ],
+    "answer": 3,
+    "explanation": "$\\cos 165^\\circ = -\\cos 15^\\circ = -\\cos(45^\\circ - 30^\\circ) = -\\frac{\\sqrt{6} + \\sqrt{2}}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The value of $\\frac{1 + \\tan 15^\\circ}{1 - \\tan 15^\\circ}$ is",
+    "options": [
+      "$\\frac{1}{\\sqrt{3}}$",
+      "$1$",
+      "$\\sqrt{3}$",
+      "$2 + \\sqrt{3}$"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{\\tan 45^\\circ + \\tan 15^\\circ}{1 - \\tan 45^\\circ \\tan 15^\\circ} = \\tan 60^\\circ = \\sqrt{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $\\sin A = \\frac{3}{5}$ with $A$ acute, and $\\cos B = -\\frac{5}{13}$ with $B$ in the second quadrant, then $\\cos(A + B)$ equals",
+    "options": [
+      "$-\\frac{56}{65}$",
+      "$\\frac{56}{65}$",
+      "$-\\frac{16}{65}$",
+      "$\\frac{16}{65}$"
+    ],
+    "answer": 0,
+    "explanation": "$\\cos A = \\frac{4}{5}$, $\\sin B = \\frac{12}{13}$, so $\\cos(A + B) = \\frac{4}{5}\\left(-\\frac{5}{13}\\right) - \\frac{3}{5} \\cdot \\frac{12}{13} = -\\frac{56}{65}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $A$ and $B$ are acute angles with $\\tan A = 2$ and $\\tan B = 3$, then $A + B$ equals",
+    "options": [
+      "$\\frac{5\\pi}{6}$",
+      "$\\frac{3\\pi}{4}$",
+      "$\\frac{2\\pi}{3}$",
+      "$\\frac{\\pi}{4}$"
+    ],
+    "answer": 1,
+    "explanation": "$\\tan(A + B) = \\frac{2 + 3}{1 - 6} = -1$; as $A + B$ lies between $\\frac{\\pi}{2}$ and $\\pi$ (both angles exceed $\\frac{\\pi}{4}$), $A + B = \\frac{3\\pi}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $\\tan\\alpha = \\frac{n}{n + 1}$ and $\\tan\\beta = \\frac{1}{2n + 1}$, where $n > 0$ and $\\alpha$, $\\beta$ are acute, then $\\alpha + \\beta$ equals",
+    "options": [
+      "$\\frac{\\pi}{2}$",
+      "$\\frac{\\pi}{3}$",
+      "$\\frac{\\pi}{4}$",
+      "$\\frac{\\pi}{6}$"
+    ],
+    "answer": 2,
+    "explanation": "$\\tan(\\alpha + \\beta) = \\frac{n(2n + 1) + (n + 1)}{(n + 1)(2n + 1) - n} = \\frac{2n^2 + 2n + 1}{2n^2 + 2n + 1} = 1$, so $\\alpha + \\beta = \\frac{\\pi}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For every real $x$, $\\cos\\left(\\frac{\\pi}{4} + x\\right) + \\cos\\left(\\frac{\\pi}{4} - x\\right)$ equals",
+    "options": [
+      "$\\sqrt{2}\\cos x$",
+      "$\\sqrt{2}\\sin x$",
+      "$\\frac{\\cos x}{\\sqrt{2}}$",
+      "$2\\cos x$"
+    ],
+    "answer": 0,
+    "explanation": "Expanding, the sine terms cancel: $2\\cos\\frac{\\pi}{4}\\cos x = \\sqrt{2}\\cos x$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Wherever it is defined, $\\tan\\left(\\frac{\\pi}{4} + \\theta\\right) - \\tan\\left(\\frac{\\pi}{4} - \\theta\\right)$ equals",
+    "options": [
+      "$2\\sec 2\\theta$",
+      "$2\\cot 2\\theta$",
+      "$\\tan 2\\theta$",
+      "$2\\tan 2\\theta$"
+    ],
+    "answer": 3,
+    "explanation": "With $t = \\tan\\theta$: $\\frac{1 + t}{1 - t} - \\frac{1 - t}{1 + t} = \\frac{4t}{1 - t^2} = 2\\tan 2\\theta$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $A + B = 225^\\circ$ (with all terms defined), then $\\frac{\\cot A}{1 + \\cot A} \\cdot \\frac{\\cot B}{1 + \\cot B}$ equals",
+    "options": [
+      "$-\\frac{1}{2}$",
+      "$2$",
+      "$\\frac{1}{2}$",
+      "$1$"
+    ],
+    "answer": 2,
+    "explanation": "$\\cot(A + B) = 1$ gives $\\cot A\\cot B - 1 = \\cot A + \\cot B$, so $(1 + \\cot A)(1 + \\cot B) = 2\\cot A\\cot B$ and the product is $\\frac{1}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Wherever it is defined, $\\frac{\\sin(A + B)}{\\cos A\\cos B}$ equals",
+    "options": [
+      "$1 + \\tan A\\tan B$",
+      "$\\tan A\\tan B$",
+      "$\\cot A + \\cot B$",
+      "$\\tan A + \\tan B$"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{\\sin A\\cos B + \\cos A\\sin B}{\\cos A\\cos B} = \\tan A + \\tan B$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $\\sin(\\alpha + \\beta) = 1$ and $\\sin(\\alpha - \\beta) = \\frac{1}{2}$, where $\\alpha, \\beta \\in \\left[0, \\frac{\\pi}{2}\\right]$, then $\\tan(\\alpha + 2\\beta)\\tan(2\\alpha + \\beta)$ equals",
+    "options": [
+      "$-1$",
+      "$\\frac{1}{3}$",
+      "$1$",
+      "$3$"
+    ],
+    "answer": 2,
+    "explanation": "$\\alpha + \\beta = \\frac{\\pi}{2}$ and $\\alpha - \\beta = \\frac{\\pi}{6}$ give $\\alpha = \\frac{\\pi}{3}$, $\\beta = \\frac{\\pi}{6}$; then $\\tan\\frac{2\\pi}{3}\\tan\\frac{5\\pi}{6} = (-\\sqrt{3})\\left(-\\frac{1}{\\sqrt{3}}\\right) = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For all $A$ and $B$, $\\cos(A + B)\\cos(A - B)$ equals",
+    "options": [
+      "$\\cos^2 A - \\sin^2 B$",
+      "$\\cos^2 A - \\cos^2 B$",
+      "$\\cos^2 A + \\sin^2 B$",
+      "$\\sin^2 A - \\sin^2 B$"
+    ],
+    "answer": 0,
+    "explanation": "$\\cos^2 A\\cos^2 B - \\sin^2 A\\sin^2 B = \\cos^2 A(1 - \\sin^2 B) - (1 - \\cos^2 A)\\sin^2 B = \\cos^2 A - \\sin^2 B$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $\\tan A = \\frac{1 - \\cos B}{\\sin B}$, where $0 < B < \\pi$ and $B \\neq \\frac{\\pi}{2}$, then $\\tan 2A$ equals",
+    "options": [
+      "$\\tan\\frac{B}{2}$",
+      "$\\cot B$",
+      "$2\\tan B$",
+      "$\\tan B$"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{1 - \\cos B}{\\sin B} = \\frac{2\\sin^2\\frac{B}{2}}{2\\sin\\frac{B}{2}\\cos\\frac{B}{2}} = \\tan\\frac{B}{2}$, so $\\tan 2A = \\frac{2\\tan\\frac{B}{2}}{1 - \\tan^2\\frac{B}{2}} = \\tan B$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $3\\tan A\\tan B = 1$, then $\\frac{\\cos(A - B)}{\\cos(A + B)}$ equals",
+    "options": [
+      "$3$",
+      "$\\frac{1}{2}$",
+      "$2$",
+      "$\\frac{4}{3}$"
+    ],
+    "answer": 2,
+    "explanation": "Divide numerator and denominator by $\\cos A\\cos B$: $\\frac{1 + \\tan A\\tan B}{1 - \\tan A\\tan B} = \\frac{1 + \\frac{1}{3}}{1 - \\frac{1}{3}} = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For any integer $n$ and real $A$, $\\sin(n + 1)A\\,\\sin(n - 1)A + \\cos(n + 1)A\\,\\cos(n - 1)A$ equals",
+    "options": [
+      "$\\cos nA$",
+      "$\\cos 2A$",
+      "$\\sin 2A$",
+      "$\\cos 2nA$"
+    ],
+    "answer": 1,
+    "explanation": "The expression is $\\cos[(n + 1)A - (n - 1)A] = \\cos 2A$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $\\tan(A + B) = 3$ and $\\tan(A - B) = 2$, then $\\tan 2A$ equals",
+    "options": [
+      "$5$",
+      "$-1$",
+      "$\\frac{1}{7}$",
+      "$-\\frac{5}{7}$"
+    ],
+    "answer": 1,
+    "explanation": "$2A = (A + B) + (A - B)$, so $\\tan 2A = \\frac{3 + 2}{1 - 3 \\times 2} = -1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The value of $1 - 2\\sin^2 75^\\circ$ is",
+    "options": [
+      "$-\\frac{\\sqrt{3}}{2}$",
+      "$\\frac{\\sqrt{3}}{2}$",
+      "$\\frac{1}{2}$",
+      "$-\\frac{1}{2}$"
+    ],
+    "answer": 0,
+    "explanation": "$1 - 2\\sin^2\\theta = \\cos 2\\theta$, so the value is $\\cos 150^\\circ = -\\frac{\\sqrt{3}}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $\\cos\\theta = \\frac{1}{3}$, then $\\cos 3\\theta + 3\\cos\\theta$ equals",
+    "options": [
+      "$\\frac{4}{27}$",
+      "$\\frac{4}{9}$",
+      "$\\frac{1}{27}$",
+      "$\\frac{28}{27}$"
+    ],
+    "answer": 0,
+    "explanation": "$\\cos 3\\theta = 4\\cos^3\\theta - 3\\cos\\theta$, so $\\cos 3\\theta + 3\\cos\\theta = 4\\cos^3\\theta = \\frac{4}{27}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $\\tan\\theta = \\frac{1}{2}$, then $\\tan 3\\theta$ equals",
+    "options": [
+      "$\\frac{13}{2}$",
+      "$\\frac{11}{2}$",
+      "$\\frac{11}{4}$",
+      "$\\frac{3}{2}$"
+    ],
+    "answer": 1,
+    "explanation": "$\\tan 3\\theta = \\frac{3t - t^3}{1 - 3t^2} = \\frac{\\frac{3}{2} - \\frac{1}{8}}{1 - \\frac{3}{4}} = \\frac{11}{8} \\times 4 = \\frac{11}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $\\cos\\theta = -\\frac{119}{169}$ and $\\pi < \\theta < \\frac{3\\pi}{2}$, then $\\cos\\frac{\\theta}{2}$ equals",
+    "options": [
+      "$\\frac{5}{13}$",
+      "$-\\frac{12}{13}$",
+      "$-\\frac{5}{13}$",
+      "$\\frac{12}{13}$"
+    ],
+    "answer": 2,
+    "explanation": "$\\cos^2\\frac{\\theta}{2} = \\frac{1 + \\cos\\theta}{2} = \\frac{25}{169}$; since $\\frac{\\theta}{2}$ lies between $\\frac{\\pi}{2}$ and $\\frac{3\\pi}{4}$, its cosine is negative: $-\\frac{5}{13}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of the following is NOT equal to $\\cos 2\\theta$ (wherever the expressions are defined)?",
+    "options": [
+      "$1 - 2\\sin^2\\theta$",
+      "$\\frac{1 - \\tan^2\\theta}{1 + \\tan^2\\theta}$",
+      "$\\cos^2\\theta - \\sin^2\\theta$",
+      "$2\\cos^2\\theta + 1$"
+    ],
+    "answer": 3,
+    "explanation": "$\\cos 2\\theta = 2\\cos^2\\theta - 1$, not $2\\cos^2\\theta + 1$; the other three are standard forms of $\\cos 2\\theta$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Wherever it is defined, $\\mathrm{cosec}\\,2\\theta + \\cot 2\\theta$ equals",
+    "options": [
+      "$2\\cot 2\\theta$",
+      "$\\tan\\theta$",
+      "$\\cot\\theta$",
+      "$\\mathrm{cosec}\\,\\theta$"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{1 + \\cos 2\\theta}{\\sin 2\\theta} = \\frac{2\\cos^2\\theta}{2\\sin\\theta\\cos\\theta} = \\cot\\theta$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Wherever it is defined, $\\frac{\\sec 8\\theta - 1}{\\sec 4\\theta - 1}$ equals",
+    "options": [
+      "$\\frac{\\tan 4\\theta}{\\tan 2\\theta}$",
+      "$\\frac{\\tan 2\\theta}{\\tan 8\\theta}$",
+      "$\\frac{\\tan 8\\theta}{\\tan 2\\theta}$",
+      "$\\frac{\\tan 8\\theta}{\\tan 4\\theta}$"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{(1 - \\cos 8\\theta)\\cos 4\\theta}{(1 - \\cos 4\\theta)\\cos 8\\theta} = \\frac{2\\sin^2 4\\theta\\cos 4\\theta}{2\\sin^2 2\\theta\\cos 8\\theta} = \\frac{\\sin 8\\theta\\sin 4\\theta}{2\\sin^2 2\\theta\\cos 8\\theta} = \\frac{\\tan 8\\theta\\cos 2\\theta}{\\sin 2\\theta} = \\frac{\\tan 8\\theta}{\\tan 2\\theta}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Wherever it is defined, $\\cot\\theta - 2\\cot 2\\theta$ equals",
+    "options": [
+      "$\\tan\\theta$",
+      "$2\\tan\\theta$",
+      "$\\tan 2\\theta$",
+      "$\\cot\\theta$"
+    ],
+    "answer": 0,
+    "explanation": "$2\\cot 2\\theta = \\frac{1 - \\tan^2\\theta}{\\tan\\theta} = \\cot\\theta - \\tan\\theta$, so $\\cot\\theta - 2\\cot 2\\theta = \\tan\\theta$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Wherever it is defined, $\\tan\\theta + 2\\tan 2\\theta + 4\\tan 4\\theta + 8\\cot 8\\theta$ equals",
+    "options": [
+      "$\\tan\\theta$",
+      "$16\\cot 16\\theta$",
+      "$\\cot\\theta$",
+      "$8\\cot\\theta$"
+    ],
+    "answer": 2,
+    "explanation": "Using $\\tan x = \\cot x - 2\\cot 2x$ repeatedly: $4\\tan 4\\theta + 8\\cot 8\\theta = 4\\cot 4\\theta$, then $2\\tan 2\\theta + 4\\cot 4\\theta = 2\\cot 2\\theta$, then $\\tan\\theta + 2\\cot 2\\theta = \\cot\\theta$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The value of $\\cos\\frac{\\pi}{5}\\cos\\frac{2\\pi}{5}$ is",
+    "options": [
+      "$\\frac{\\sqrt{5}}{4}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{1}{8}$",
+      "$\\frac{1}{4}$"
+    ],
+    "answer": 3,
+    "explanation": "Multiply and divide by $2\\sin\\frac{\\pi}{5}$: the product becomes $\\frac{\\sin\\frac{4\\pi}{5}}{4\\sin\\frac{\\pi}{5}} = \\frac{1}{4}$, since $\\sin\\frac{4\\pi}{5} = \\sin\\frac{\\pi}{5}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The exact value of $\\sin^2 72^\\circ - \\sin^2 60^\\circ$ is",
+    "options": [
+      "$\\frac{\\sqrt{5} - 1}{8}$",
+      "$\\frac{\\sqrt{5} + 1}{16}$",
+      "$\\frac{\\sqrt{5} + 1}{8}$",
+      "$\\frac{\\sqrt{5} - 1}{4}$"
+    ],
+    "answer": 0,
+    "explanation": "$\\sin^2 A - \\sin^2 B = \\sin(A + B)\\sin(A - B)$, so the value is $\\sin 132^\\circ\\sin 12^\\circ = \\sin 48^\\circ \\sin 12^\\circ$; directly, $\\sin^2 72^\\circ = \\frac{10 + 2\\sqrt{5}}{16}$ and $\\frac{10 + 2\\sqrt{5}}{16} - \\frac{3}{4} = \\frac{\\sqrt{5} - 1}{8}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $\\sin\\theta = \\frac{4}{5}$ and $\\theta$ is acute, then $\\tan 2\\theta$ equals",
+    "options": [
+      "$-\\frac{24}{7}$",
+      "$\\frac{24}{7}$",
+      "$\\frac{8}{3}$",
+      "$-\\frac{7}{24}$"
+    ],
+    "answer": 0,
+    "explanation": "$\\tan\\theta = \\frac{4}{3}$, so $\\tan 2\\theta = \\frac{\\frac{8}{3}}{1 - \\frac{16}{9}} = -\\frac{24}{7}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For every real $\\theta$, $16\\sin\\theta\\cos\\theta\\cos 2\\theta\\cos 4\\theta\\cos 8\\theta$ equals",
+    "options": [
+      "$\\sin 8\\theta$",
+      "$\\sin 16\\theta$",
+      "$2\\sin 16\\theta$",
+      "$\\cos 16\\theta$"
+    ],
+    "answer": 1,
+    "explanation": "Apply $2\\sin x\\cos x = \\sin 2x$ four times: $\\sin 2\\theta$, then $\\sin 4\\theta$, $\\sin 8\\theta$ and finally $\\sin 16\\theta$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Wherever it is defined, $\\frac{\\sin 3\\theta}{1 + 2\\cos 2\\theta}$ equals",
+    "options": [
+      "$\\tan\\theta$",
+      "$\\sin 2\\theta$",
+      "$\\cos\\theta$",
+      "$\\sin\\theta$"
+    ],
+    "answer": 3,
+    "explanation": "$\\sin 3\\theta = \\sin\\theta(3 - 4\\sin^2\\theta) = \\sin\\theta(3 - 2(1 - \\cos 2\\theta)) = \\sin\\theta(1 + 2\\cos 2\\theta)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For every real $\\theta$, $1 + \\sin 2\\theta$ equals",
+    "options": [
+      "$1 + 2\\sin\\theta$",
+      "$(\\sin\\theta + \\cos\\theta)^2$",
+      "$2\\cos^2\\theta$",
+      "$(\\sin\\theta - \\cos\\theta)^2$"
+    ],
+    "answer": 1,
+    "explanation": "$(\\sin\\theta + \\cos\\theta)^2 = \\sin^2\\theta + \\cos^2\\theta + 2\\sin\\theta\\cos\\theta = 1 + \\sin 2\\theta$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $\\sin\\frac{x}{2} + \\cos\\frac{x}{2} = \\frac{6}{5}$, then $\\sin x$ equals",
+    "options": [
+      "$\\frac{11}{25}$",
+      "$\\frac{1}{5}$",
+      "$\\frac{7}{25}$",
+      "$\\frac{12}{25}$"
+    ],
+    "answer": 0,
+    "explanation": "Squaring, $1 + 2\\sin\\frac{x}{2}\\cos\\frac{x}{2} = \\frac{36}{25}$, i.e. $1 + \\sin x = \\frac{36}{25}$, so $\\sin x = \\frac{11}{25}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $\\theta$ is acute and $\\cos 2\\theta = \\frac{1}{8}$, then $\\cos\\theta$ equals",
+    "options": [
+      "$\\frac{9}{16}$",
+      "$\\frac{3}{4}$",
+      "$\\frac{\\sqrt{7}}{4}$",
+      "$\\frac{1}{4}$"
+    ],
+    "answer": 1,
+    "explanation": "$2\\cos^2\\theta - 1 = \\frac{1}{8}$ gives $\\cos^2\\theta = \\frac{9}{16}$, so $\\cos\\theta = \\frac{3}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Evaluate the four-factor product $\\sin 6^\\circ \\sin 42^\\circ \\sin 66^\\circ \\sin 78^\\circ$.",
+    "options": [
+      "$\\frac{1}{8}$",
+      "$\\frac{1}{32}$",
+      "$\\frac{3}{16}$",
+      "$\\frac{1}{16}$"
+    ],
+    "answer": 3,
+    "explanation": "$\\sin 6^\\circ\\sin 66^\\circ = \\frac{\\cos 60^\\circ - \\cos 72^\\circ}{2}$ and $\\sin 42^\\circ\\sin 78^\\circ = \\frac{\\cos 36^\\circ - \\cos 120^\\circ}{2}$; with $\\cos 72^\\circ = \\frac{\\sqrt{5} - 1}{4}$ and $\\cos 36^\\circ = \\frac{\\sqrt{5} + 1}{4}$ the product is $\\frac{1}{4} \\cdot \\frac{3 - \\sqrt{5}}{4} \\cdot \\frac{3 + \\sqrt{5}}{4} = \\frac{1}{16}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The value of $\\tan 6^\\circ \\tan 42^\\circ \\tan 66^\\circ \\tan 78^\\circ$ is",
+    "options": [
+      "$\\frac{1}{16}$",
+      "$\\frac{1}{\\sqrt{3}}$",
+      "$\\sqrt{3}$",
+      "$1$"
+    ],
+    "answer": 3,
+    "explanation": "Using $\\tan\\theta\\tan(60^\\circ - \\theta)\\tan(60^\\circ + \\theta) = \\tan 3\\theta$: $\\tan 6^\\circ\\tan 54^\\circ\\tan 66^\\circ = \\tan 18^\\circ$ and $\\tan 42^\\circ\\tan 18^\\circ\\tan 78^\\circ = \\tan 54^\\circ$; multiplying, the product is $1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In terms of $c = \\cos\\theta$, $\\cos 4\\theta$ equals",
+    "options": [
+      "$4c^4 - 4c^2 + 1$",
+      "$8c^4 - 8c^2 + 1$",
+      "$8c^4 - 8c^2 - 1$",
+      "$8c^4 - 4c^2 + 1$"
+    ],
+    "answer": 1,
+    "explanation": "$\\cos 4\\theta = 2\\cos^2 2\\theta - 1 = 2(2c^2 - 1)^2 - 1 = 8c^4 - 8c^2 + 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $\\tan\\frac{\\theta}{2} = t$ (with $t \\neq 1$), then $\\frac{1 + \\sin\\theta}{1 - \\sin\\theta}$ equals",
+    "options": [
+      "$\\left(\\frac{1 + t}{1 - t}\\right)^2$",
+      "$\\left(\\frac{1 - t}{1 + t}\\right)^2$",
+      "$\\frac{1 + t^2}{1 - t^2}$",
+      "$\\frac{1 + t}{1 - t}$"
+    ],
+    "answer": 0,
+    "explanation": "$\\sin\\theta = \\frac{2t}{1 + t^2}$, so $1 \\pm \\sin\\theta = \\frac{(1 \\pm t)^2}{1 + t^2}$ and the ratio is $\\left(\\frac{1 + t}{1 - t}\\right)^2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The value of $\\sin 75^\\circ + \\sin 15^\\circ$ is",
+    "options": [
+      "$\\sqrt{3}$",
+      "$\\frac{\\sqrt{3}}{2}$",
+      "$\\frac{\\sqrt{6}}{2}$",
+      "$\\frac{\\sqrt{2}}{2}$"
+    ],
+    "answer": 2,
+    "explanation": "$\\sin 75^\\circ + \\sin 15^\\circ = 2\\sin 45^\\circ\\cos 30^\\circ = 2 \\cdot \\frac{1}{\\sqrt{2}} \\cdot \\frac{\\sqrt{3}}{2} = \\frac{\\sqrt{6}}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Wherever it is defined, $\\frac{\\sin 3A + \\sin A}{\\cos 3A - \\cos A}$ equals",
+    "options": [
+      "$-\\tan A$",
+      "$\\tan A$",
+      "$-\\cot A$",
+      "$\\cot A$"
+    ],
+    "answer": 2,
+    "explanation": "Numerator $= 2\\sin 2A\\cos A$ and denominator $= -2\\sin 2A\\sin A$, so the ratio is $-\\cot A$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For every real $A$, $\\sin A + \\sin 3A + \\sin 5A + \\sin 7A$ equals",
+    "options": [
+      "$4\\sin A\\cos 2A\\cos 4A$",
+      "$4\\cos A\\cos 2A\\sin 4A$",
+      "$2\\cos A\\sin 4A$",
+      "$4\\cos A\\cos 2A\\cos 4A$"
+    ],
+    "answer": 1,
+    "explanation": "$(\\sin 7A + \\sin A) + (\\sin 5A + \\sin 3A) = 2\\sin 4A(\\cos 3A + \\cos A) = 2\\sin 4A \\cdot 2\\cos 2A\\cos A$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Wherever it is defined, $\\frac{\\cos A - \\cos 3A}{\\sin 3A - \\sin A}$ equals",
+    "options": [
+      "$\\tan 2A$",
+      "$\\tan A$",
+      "$\\cot 2A$",
+      "$-\\tan 2A$"
+    ],
+    "answer": 0,
+    "explanation": "$\\cos A - \\cos 3A = 2\\sin 2A\\sin A$ and $\\sin 3A - \\sin A = 2\\cos 2A\\sin A$, so the ratio is $\\tan 2A$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $\\sin x + \\sin y = a$ and $\\cos x + \\cos y = b$, with $b \\neq 0$, then $\\tan\\frac{x + y}{2}$ equals",
+    "options": [
+      "$\\frac{a^2 - b^2}{a^2 + b^2}$",
+      "$\\frac{b}{a}$",
+      "$\\frac{a}{b}$",
+      "$\\frac{2ab}{a^2 + b^2}$"
+    ],
+    "answer": 2,
+    "explanation": "$a = 2\\sin\\frac{x + y}{2}\\cos\\frac{x - y}{2}$ and $b = 2\\cos\\frac{x + y}{2}\\cos\\frac{x - y}{2}$; dividing gives $\\tan\\frac{x + y}{2} = \\frac{a}{b}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The product of $\\sin 12^\\circ$, $\\sin 48^\\circ$ and $\\sin 54^\\circ$ is equal to",
+    "options": [
+      "$\\frac{\\sqrt{5}}{8}$",
+      "$\\frac{1}{8}$",
+      "$\\frac{1}{16}$",
+      "$\\frac{1}{4}$"
+    ],
+    "answer": 1,
+    "explanation": "$\\sin 12^\\circ\\sin 48^\\circ = \\frac{\\cos 36^\\circ - \\cos 60^\\circ}{2} = \\frac{\\sqrt{5} - 1}{8}$, and $\\sin 54^\\circ = \\cos 36^\\circ = \\frac{\\sqrt{5} + 1}{4}$; the product is $\\frac{5 - 1}{32} = \\frac{1}{8}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For all $A$ and $B$, $\\cos^2 A + \\cos^2 B - 2\\cos A\\cos B\\cos(A + B)$ equals",
+    "options": [
+      "$\\cos^2(A + B)$",
+      "$\\sin^2(A + B)$",
+      "$\\sin^2(A - B)$",
+      "$1$"
+    ],
+    "answer": 1,
+    "explanation": "$\\cos^2 A + \\cos^2 B = 1 + \\cos(A + B)\\cos(A - B)$, so the expression is $1 + \\cos(A + B)[\\cos(A - B) - 2\\cos A\\cos B] = 1 - \\cos^2(A + B) = \\sin^2(A + B)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For all real $A$, $B$, $C$, $D$, the sum $\\sin(B - C)\\cos(A - D) + \\sin(C - A)\\cos(B - D) + \\sin(A - B)\\cos(C - D)$ equals",
+    "options": [
+      "$1$",
+      "$2$",
+      "$\\sin(A - D)$",
+      "$0$"
+    ],
+    "answer": 3,
+    "explanation": "Write each product as half a sum of sines, e.g. $2\\sin(B - C)\\cos(A - D) = \\sin(A + B - C - D) - \\sin(A - B + C - D)$; the six terms cancel in pairs, giving $0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $A + B + C = \\pi$, then $\\cos A + \\cos B + \\cos C$ equals",
+    "options": [
+      "$1 - 4\\sin\\frac{A}{2}\\sin\\frac{B}{2}\\sin\\frac{C}{2}$",
+      "$4\\cos\\frac{A}{2}\\cos\\frac{B}{2}\\cos\\frac{C}{2}$",
+      "$1 + 4\\cos\\frac{A}{2}\\cos\\frac{B}{2}\\cos\\frac{C}{2}$",
+      "$1 + 4\\sin\\frac{A}{2}\\sin\\frac{B}{2}\\sin\\frac{C}{2}$"
+    ],
+    "answer": 3,
+    "explanation": "$\\cos A + \\cos B = 2\\sin\\frac{C}{2}\\cos\\frac{A - B}{2}$ and $\\cos C = 1 - 2\\sin^2\\frac{C}{2}$; with $\\sin\\frac{C}{2} = \\cos\\frac{A + B}{2}$ the sum becomes $1 + 2\\sin\\frac{C}{2}\\left(\\cos\\frac{A - B}{2} - \\cos\\frac{A + B}{2}\\right) = 1 + 4\\sin\\frac{A}{2}\\sin\\frac{B}{2}\\sin\\frac{C}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $A$, $B$, $C$ are the angles of a triangle, then $\\cot A\\cot B + \\cot B\\cot C + \\cot C\\cot A$ equals",
+    "options": [
+      "$1$",
+      "$-1$",
+      "$3$",
+      "$0$"
+    ],
+    "answer": 0,
+    "explanation": "$\\cot(A + B) = -\\cot C$ gives $\\frac{\\cot A\\cot B - 1}{\\cot A + \\cot B} = -\\cot C$, i.e. $\\cot A\\cot B + \\cot C(\\cot A + \\cot B) = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The value of $\\sin 47^\\circ + \\sin 61^\\circ - \\sin 11^\\circ - \\sin 25^\\circ$ is",
+    "options": [
+      "$\\sin 7^\\circ$",
+      "$0$",
+      "$2\\cos 7^\\circ$",
+      "$\\cos 7^\\circ$"
+    ],
+    "answer": 3,
+    "explanation": "$\\sin 47^\\circ - \\sin 25^\\circ = 2\\cos 36^\\circ\\sin 11^\\circ$ and $\\sin 61^\\circ - \\sin 11^\\circ = 2\\cos 36^\\circ\\sin 25^\\circ$; the total is $2\\cos 36^\\circ(\\sin 11^\\circ + \\sin 25^\\circ) = 4\\cos 36^\\circ\\sin 18^\\circ\\cos 7^\\circ = \\cos 7^\\circ$, as $\\sin 18^\\circ\\cos 36^\\circ = \\frac{1}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The least value of $5 - 3\\cos 2x$ for real $x$ is",
+    "options": [
+      "$-1$",
+      "$8$",
+      "$2$",
+      "$5$"
+    ],
+    "answer": 2,
+    "explanation": "The least value occurs when $\\cos 2x = 1$: $5 - 3 = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The greatest value of $3\\sin x + 4\\cos\\left(x + \\frac{\\pi}{3}\\right)$ for real $x$ is",
+    "options": [
+      "$7$",
+      "$5$",
+      "$\\sqrt{25 - 12\\sqrt{3}}$",
+      "$\\sqrt{25 + 12\\sqrt{3}}$"
+    ],
+    "answer": 2,
+    "explanation": "$4\\cos\\left(x + \\frac{\\pi}{3}\\right) = 2\\cos x - 2\\sqrt{3}\\sin x$, so the expression is $(3 - 2\\sqrt{3})\\sin x + 2\\cos x$, whose greatest value is $\\sqrt{(3 - 2\\sqrt{3})^2 + 4} = \\sqrt{25 - 12\\sqrt{3}}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "As $x$ runs over all real numbers, $4\\sin^2 x + 3\\cos^2 x$ takes every value in the interval",
+    "options": [
+      "$[3, 4]$",
+      "$[0, 4]$",
+      "$[3, 7]$",
+      "$[1, 4]$"
+    ],
+    "answer": 0,
+    "explanation": "$4\\sin^2 x + 3\\cos^2 x = 3 + \\sin^2 x$, and $0 \\le \\sin^2 x \\le 1$, so the values fill $[3, 4]$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The smallest positive period of $f(x) = \\sin^4 x + \\cos^4 x$ is",
+    "options": [
+      "$2\\pi$",
+      "$\\frac{\\pi}{4}$",
+      "$\\pi$",
+      "$\\frac{\\pi}{2}$"
+    ],
+    "answer": 3,
+    "explanation": "$\\sin^4 x + \\cos^4 x = 1 - \\frac{1}{2}\\sin^2 2x = \\frac{3}{4} + \\frac{1}{4}\\cos 4x$, whose period is $\\frac{2\\pi}{4} = \\frac{\\pi}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The smallest positive period of $f(x) = \\tan 3x + \\cot 2x$ is",
+    "options": [
+      "$\\frac{\\pi}{6}$",
+      "$2\\pi$",
+      "$\\frac{\\pi}{3}$",
+      "$\\pi$"
+    ],
+    "answer": 3,
+    "explanation": "$\\tan 3x$ has period $\\frac{\\pi}{3}$ and $\\cot 2x$ has period $\\frac{\\pi}{2}$; the least common multiple of these is $\\pi$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The least value of $\\sec^2 x + \\mathrm{cosec}^2 x$, over all $x$ for which it is defined, is",
+    "options": [
+      "$2$",
+      "$1$",
+      "$8$",
+      "$4$"
+    ],
+    "answer": 3,
+    "explanation": "$\\sec^2 x + \\mathrm{cosec}^2 x = \\frac{1}{\\sin^2 x\\cos^2 x} = \\frac{4}{\\sin^2 2x} \\ge 4$, with equality when $\\sin^2 2x = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The greatest value of $\\frac{1}{3\\sin x - 4\\cos x + 10}$ for real $x$ is",
+    "options": [
+      "$\\frac{1}{10}$",
+      "$\\frac{1}{5}$",
+      "$\\frac{1}{15}$",
+      "$\\frac{1}{3}$"
+    ],
+    "answer": 1,
+    "explanation": "$3\\sin x - 4\\cos x$ ranges over $[-5, 5]$, so the denominator is at least $5$ and the greatest value is $\\frac{1}{5}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The greatest value of $\\cos x(\\sin x + \\cos x)$ for real $x$ is",
+    "options": [
+      "$\\sqrt{2}$",
+      "$1$",
+      "$\\frac{\\sqrt{2} - 1}{2}$",
+      "$\\frac{1 + \\sqrt{2}}{2}$"
+    ],
+    "answer": 3,
+    "explanation": "$\\cos x\\sin x + \\cos^2 x = \\frac{\\sin 2x + 1 + \\cos 2x}{2}$, and $\\sin 2x + \\cos 2x \\le \\sqrt{2}$, so the greatest value is $\\frac{1 + \\sqrt{2}}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The least value of $(\\sin x + \\mathrm{cosec}\\,x)^2 + (\\cos x + \\sec x)^2$, over all $x$ for which it is defined, is",
+    "options": [
+      "$8$",
+      "$9$",
+      "$5$",
+      "$7$"
+    ],
+    "answer": 1,
+    "explanation": "Expanding, the expression is $1 + 4 + \\mathrm{cosec}^2 x + \\sec^2 x = 7 + \\tan^2 x + \\cot^2 x \\ge 7 + 2 = 9$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $0 \\le x \\le \\frac{\\pi}{2}$, the least value of $\\sin x + \\cos x$ is",
+    "options": [
+      "$-\\sqrt{2}$",
+      "$0$",
+      "$\\sqrt{2}$",
+      "$1$"
+    ],
+    "answer": 3,
+    "explanation": "$\\sin x + \\cos x = \\sqrt{2}\\sin\\left(x + \\frac{\\pi}{4}\\right)$, where $x + \\frac{\\pi}{4}$ runs over $\\left[\\frac{\\pi}{4}, \\frac{3\\pi}{4}\\right]$; the sine is least, $\\frac{1}{\\sqrt{2}}$, at the ends, giving $1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The least value of $\\cos 2x + \\cos x$ for real $x$ is",
+    "options": [
+      "$-2$",
+      "$0$",
+      "$-\\frac{9}{8}$",
+      "$-1$"
+    ],
+    "answer": 2,
+    "explanation": "With $c = \\cos x$, the expression is $2c^2 + c - 1 = 2\\left(c + \\frac{1}{4}\\right)^2 - \\frac{9}{8}$, least at $c = -\\frac{1}{4}$: $-\\frac{9}{8}$."
+  }
+]

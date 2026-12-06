@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "chemistry",
+    "topic": "Volumetric Analysis",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What mass of sodium thiosulphate pentahydrate, $\\mathrm{Na_2S_2O_3 \\cdot 5H_2O}$ (molar mass 248 g/mol), is needed to make 250 mL of a 0.05 N solution for iodometric titrations? (In these titrations $\\mathrm{2S_2O_3^{2-} \\to S_4O_6^{2-} + 2e^-}$, one electron per thiosulphate ion.)",
+    "options": [
+      "1.55 g",
+      "6.20 g",
+      "3.10 g",
+      "12.40 g"
+    ],
+    "answer": 2,
+    "explanation": "One electron is lost per thiosulphate ion, so its equivalent mass equals its molar mass, 248. Mass $= 0.05 \\times 0.250 \\times 248 = 3.10$ g."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Volumetric Analysis",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "4.9 g of potassium dichromate (molar mass 294 g/mol) is dissolved in water to make 500 mL of solution. Its normality as an oxidising agent in acidic medium, where $\\mathrm{Cr_2O_7^{2-} \\to 2Cr^{3+}}$, is",
+    "options": [
+      "0.033 N",
+      "0.2 N",
+      "0.1 N",
+      "0.4 N"
+    ],
+    "answer": 1,
+    "explanation": "Molarity $= \\frac{4.9/294}{0.5} = 0.0333$ M. Each $\\mathrm{Cr_2O_7^{2-}}$ gains 6 electrons (two Cr from +6 to +3), so $N = 6 \\times 0.0333 = 0.2$ N."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Volumetric Analysis",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a neutral or faintly alkaline solution, $\\mathrm{KMnO_4}$ is reduced to $\\mathrm{MnO_2}$. Its equivalent mass in this medium is (molar mass of $\\mathrm{KMnO_4}$ = 158 g/mol)",
+    "options": [
+      "31.6",
+      "158",
+      "52.7",
+      "79.0"
+    ],
+    "answer": 2,
+    "explanation": "Mn changes from +7 to +4, a gain of 3 electrons, so the equivalent mass is $\\frac{158}{3} = 52.7$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Volumetric Analysis",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "20 mL of a solution containing both HCl and $\\mathrm{H_2SO_4}$ needs 30 mL of 0.1 M NaOH for complete neutralisation. Another 20 mL of the same solution, treated with excess $\\mathrm{BaCl_2}$, gives 0.233 g of $\\mathrm{BaSO_4}$ (molar mass 233 g/mol). The molarity of HCl in the solution is",
+    "options": [
+      "0.10 M",
+      "0.15 M",
+      "0.05 M",
+      "0.025 M"
+    ],
+    "answer": 2,
+    "explanation": "$\\mathrm{BaSO_4}$ = 0.001 mol, so $\\mathrm{H_2SO_4}$ = 0.001 mol and uses 0.002 mol NaOH. NaOH used in all = 0.003 mol, so HCl = 0.001 mol in 20 mL, i.e. 0.05 M."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Volumetric Analysis",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In a double-indicator titration with standard HCl, a solution needs no acid at all to reach the phenolphthalein end point, but needs a definite volume of acid after methyl orange is added. The solution contains",
+    "options": [
+      "$\\mathrm{Na_2CO_3}$ only",
+      "NaOH only",
+      "NaOH and $\\mathrm{Na_2CO_3}$",
+      "$\\mathrm{NaHCO_3}$ only"
+    ],
+    "answer": 3,
+    "explanation": "NaOH and $\\mathrm{Na_2CO_3}$ both use acid before the phenolphthalein end point. A zero phenolphthalein reading with a positive methyl orange reading shows bicarbonate alone."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Volumetric Analysis",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Iron(II) oxalate, $\\mathrm{FeC_2O_4}$ (molar mass 144 g/mol), is oxidised by acidified $\\mathrm{KMnO_4}$: the iron goes to $\\mathrm{Fe^{3+}}$ and the oxalate to $\\mathrm{CO_2}$. The volume of 0.02 M $\\mathrm{KMnO_4}$ needed to oxidise 1.44 g of $\\mathrm{FeC_2O_4}$ completely is",
+    "options": [
+      "100 mL",
+      "300 mL",
+      "200 mL",
+      "600 mL"
+    ],
+    "answer": 1,
+    "explanation": "Each $\\mathrm{FeC_2O_4}$ loses 3 electrons (1 from Fe, 2 from $\\mathrm{C_2O_4^{2-}}$): $0.01 \\times 3 = 0.03$ equivalents. 0.02 M $\\mathrm{KMnO_4}$ is 0.1 N, so volume $= \\frac{0.03}{0.1}$ L = 300 mL."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Volumetric Analysis",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two equal portions of the same potassium hydrogen oxalate ($\\mathrm{KHC_2O_4}$) solution are titrated: one with 0.1 M NaOH, and the other with 0.02 M $\\mathrm{KMnO_4}$ in acidic medium (oxalate is oxidised to $\\mathrm{CO_2}$). The ratio of the volumes, NaOH : $\\mathrm{KMnO_4}$, is",
+    "options": [
+      "2 : 1",
+      "1 : 1",
+      "1 : 2",
+      "5 : 2"
+    ],
+    "answer": 2,
+    "explanation": "As an acid $\\mathrm{KHC_2O_4}$ gives 1 $\\mathrm{H^+}$; as a reductant it loses 2 electrons. For $n$ mol: NaOH volume $= n/0.1 = 10n$, $\\mathrm{KMnO_4}$ volume $= (2n/5)/0.02 = 20n$, giving 1 : 2."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Volumetric Analysis",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of the following statements about titrations with potassium permanganate is NOT correct?",
+    "options": [
+      "Dilute nitric acid is the preferred acid for acidifying the solution",
+      "$\\mathrm{KMnO_4}$ serves as its own indicator",
+      "The solution is acidified with dilute $\\mathrm{H_2SO_4}$",
+      "Oxalic acid solution is warmed to about 60 °C before it is titrated"
+    ],
+    "answer": 0,
+    "explanation": "Nitric acid is itself an oxidising agent and would take part in the reaction, so it is not used; dilute $\\mathrm{H_2SO_4}$ is used instead."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Volumetric Analysis",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In the titration of oxalic acid with acidified $\\mathrm{KMnO_4}$, the oxalic acid solution is warmed to about 60–70 °C. The reason is that",
+    "options": [
+      "warming drives out dissolved $\\mathrm{CO_2}$, which would otherwise react with $\\mathrm{KMnO_4}$",
+      "oxalic acid does not dissolve in cold water",
+      "warming destroys any excess $\\mathrm{KMnO_4}$ added",
+      "the reaction between permanganate and oxalate is very slow at room temperature"
+    ],
+    "answer": 3,
+    "explanation": "The oxidation of oxalate by $\\mathrm{MnO_4^-}$ is slow in the cold; warming makes it fast enough for a sharp end point."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Volumetric Analysis",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Assertion: In the titration of warm oxalic acid with $\\mathrm{KMnO_4}$, the first few drops are decolourised slowly, but later drops are decolourised almost at once. Reason: The $\\mathrm{Mn^{2+}}$ ions formed in the reaction catalyse the reaction. Which of the following is correct?",
+    "options": [
+      "Both are true, and the reason explains the assertion",
+      "Both are true, but the reason does not explain the assertion",
+      "The assertion is true, but the reason is false",
+      "The assertion is false, but the reason is true"
+    ],
+    "answer": 0,
+    "explanation": "This is autocatalysis: $\\mathrm{Mn^{2+}}$, a product, speeds up the reaction, so once some has formed the colour disappears quickly."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Volumetric Analysis",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Mohr's salt, $\\mathrm{FeSO_4 \\cdot (NH_4)_2SO_4 \\cdot 6H_2O}$, is preferred to ferrous sulphate heptahydrate for making a standard $\\mathrm{Fe^{2+}}$ solution because",
+    "options": [
+      "it contains a larger percentage of iron",
+      "it is less readily oxidised by air and does not lose its water of crystallisation easily",
+      "it reacts with $\\mathrm{KMnO_4}$ without needing any acid",
+      "its solution changes colour at the end point"
+    ],
+    "answer": 1,
+    "explanation": "Ferrous sulphate crystals lose water and are oxidised by air, so their mass is not reliable; Mohr's salt is stable, so a weighed amount gives an accurate concentration."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Volumetric Analysis",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which internal indicator is used when $\\mathrm{Fe^{2+}}$ is titrated with acidified potassium dichromate?",
+    "options": [
+      "Diphenylamine",
+      "Phenolphthalein",
+      "Starch",
+      "Potassium chromate"
+    ],
+    "answer": 0,
+    "explanation": "$\\mathrm{K_2Cr_2O_7}$ is not intensely coloured enough to act as its own indicator; diphenylamine is oxidised to a violet-blue compound at the end point."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Volumetric Analysis",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A titration in which a standard solution of iodine is run directly into a reducing agent, such as sodium thiosulphate, is called",
+    "options": [
+      "iodometry",
+      "permanganometry",
+      "argentometry",
+      "iodimetry"
+    ],
+    "answer": 3,
+    "explanation": "In iodimetry iodine itself is the titrant; in iodometry iodine set free by an oxidising agent is titrated with thiosulphate."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Volumetric Analysis",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "What volume of water must be added to 200 mL of 0.5 N HCl to make it exactly 0.2 N?",
+    "options": [
+      "500 mL",
+      "300 mL",
+      "200 mL",
+      "250 mL"
+    ],
+    "answer": 1,
+    "explanation": "$N_1V_1 = N_2V_2$: $0.5 \\times 200 = 0.2 \\times V_2$, so $V_2 = 500$ mL and water added $= 500 - 200 = 300$ mL."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Volumetric Analysis",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The mass of calcium hydroxide, $\\mathrm{Ca(OH)_2}$ (molar mass 74 g/mol), present in 500 mL of its 0.2 N solution is",
+    "options": [
+      "7.4 g",
+      "1.85 g",
+      "3.7 g",
+      "14.8 g"
+    ],
+    "answer": 2,
+    "explanation": "Equivalent mass of $\\mathrm{Ca(OH)_2}$ = 74/2 = 37. Mass $= 0.2 \\times 0.5 \\times 37 = 3.7$ g."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Volumetric Analysis",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A hydrogen peroxide solution is labelled '20 volume': 1 L of it gives 20 L of $\\mathrm{O_2}$ at STP on decomposition ($\\mathrm{2H_2O_2 \\to 2H_2O + O_2}$, molar volume 22.4 L). Its molarity is",
+    "options": [
+      "3.57 M",
+      "0.89 M",
+      "1.79 M",
+      "2.00 M"
+    ],
+    "answer": 2,
+    "explanation": "20 L of $\\mathrm{O_2}$ is $\\frac{20}{22.4}$ mol, which comes from twice as many moles of $\\mathrm{H_2O_2}$: $\\frac{40}{22.4} = 1.79$ mol in 1 L."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Volumetric Analysis",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "0.50 g of an impure sample of oxalic acid dihydrate, $\\mathrm{H_2C_2O_4 \\cdot 2H_2O}$ (molar mass 126 g/mol), is dissolved in water and acidified. It needs 30 mL of 0.05 M $\\mathrm{KMnO_4}$ ($\\mathrm{2MnO_4^- + 5C_2O_4^{2-} + 16H^+ \\to 2Mn^{2+} + 10CO_2 + 8H_2O}$). If the impurities do not react, the percentage purity of the sample is",
+    "options": [
+      "94.5%",
+      "37.8%",
+      "47.3%",
+      "15.1%"
+    ],
+    "answer": 0,
+    "explanation": "$\\mathrm{MnO_4^-}$ = 0.0015 mol, so oxalic acid $= 0.0015 \\times \\frac{5}{2} = 0.00375$ mol $= 0.4725$ g. Purity $= \\frac{0.4725}{0.50} \\times 100 = 94.5\\%$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Volumetric Analysis",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about titrating 0.1 M HCl with 0.1 M NaOH at 25 °C is correct?",
+    "options": [
+      "Only phenolphthalein is suitable, because the solution at the equivalence point is basic",
+      "Only methyl orange is suitable, because the solution at the equivalence point is acidic",
+      "No indicator gives a sharp end point, so the titration must be followed by conductance",
+      "Methyl orange and phenolphthalein are each suitable, because the pH jumps sharply from about 4 to about 10 near the equivalence point"
+    ],
+    "answer": 3,
+    "explanation": "For a strong acid and strong base the equivalence point is at pH 7 and the steep part of the curve covers both indicators' colour-change ranges."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Volumetric Analysis",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Methyl orange changes colour over the pH range of about",
+    "options": [
+      "8.3 to 10.0",
+      "3.1 to 4.4",
+      "6.0 to 7.6",
+      "4.4 to 6.2"
+    ],
+    "answer": 1,
+    "explanation": "Methyl orange is red below pH 3.1 and yellow above 4.4; 8.3–10 is the range of phenolphthalein."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Volumetric Analysis",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "0.10 g of a pure dibasic (diprotic) acid needs 20 mL of 0.1 N NaOH for complete neutralisation. The molar mass of the acid is",
+    "options": [
+      "100 g/mol",
+      "50 g/mol",
+      "200 g/mol",
+      "25 g/mol"
+    ],
+    "answer": 0,
+    "explanation": "Equivalents of acid $= 0.020 \\times 0.1 = 0.002$, so equivalent mass $= \\frac{0.10}{0.002} = 50$. For a dibasic acid, molar mass $= 2 \\times 50 = 100$ g/mol."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Volumetric Analysis",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "25 mL of a potassium dichromate solution is acidified and treated with excess KI ($\\mathrm{Cr_2O_7^{2-} + 6I^- + 14H^+ \\to 2Cr^{3+} + 3I_2 + 7H_2O}$). The iodine set free needs 30 mL of 0.1 M sodium thiosulphate ($\\mathrm{I_2 + 2S_2O_3^{2-} \\to 2I^- + S_4O_6^{2-}}$). The mass of $\\mathrm{K_2Cr_2O_7}$ (molar mass 294 g/mol) in 250 mL of the dichromate solution is",
+    "options": [
+      "0.147 g",
+      "4.41 g",
+      "2.94 g",
+      "1.47 g"
+    ],
+    "answer": 3,
+    "explanation": "1 $\\mathrm{Cr_2O_7^{2-}}$ gives 3 $\\mathrm{I_2}$, which use 6 $\\mathrm{S_2O_3^{2-}}$. Thiosulphate = 0.003 mol, so dichromate = 0.0005 mol in 25 mL, i.e. 0.005 mol in 250 mL $= 0.005 \\times 294 = 1.47$ g."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Volumetric Analysis",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In Mohr's method, chloride ions are titrated with silver nitrate using potassium chromate as indicator. Which statement about this method is NOT correct?",
+    "options": [
+      "Silver chloride is precipitated before silver chromate begins to form",
+      "The titration must be carried out in a strongly acidic solution",
+      "The end point is shown by the first permanent reddish-brown tinge of silver chromate",
+      "Silver nitrate solution is run in from the burette"
+    ],
+    "answer": 1,
+    "explanation": "Mohr's method needs a neutral or faintly alkaline solution; in strong acid, chromate is converted to dichromate and the end point is lost."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Volumetric Analysis",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "25 mL of a sodium chloride solution needs 20 mL of 0.05 M $\\mathrm{AgNO_3}$ to precipitate all its chloride. The concentration of NaCl in the solution, in g/L, is (NaCl = 58.5 g/mol)",
+    "options": [
+      "1.17 g/L",
+      "4.68 g/L",
+      "2.34 g/L",
+      "3.66 g/L"
+    ],
+    "answer": 2,
+    "explanation": "$\\mathrm{Ag^+ + Cl^- \\to AgCl}$ is 1 : 1. Molarity of NaCl $= \\frac{20 \\times 0.05}{25} = 0.04$ M, i.e. $0.04 \\times 58.5 = 2.34$ g/L."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Volumetric Analysis",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The strength, in grams per litre, of a decinormal (0.1 N) solution of sulphuric acid is (molar mass of $\\mathrm{H_2SO_4}$ = 98 g/mol)",
+    "options": [
+      "9.8 g/L",
+      "2.45 g/L",
+      "0.98 g/L",
+      "4.9 g/L"
+    ],
+    "answer": 3,
+    "explanation": "Equivalent mass of $\\mathrm{H_2SO_4}$ = 98/2 = 49, so strength $= 0.1 \\times 49 = 4.9$ g/L."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Volumetric Analysis",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "40 mL of 0.25 N $\\mathrm{H_2SO_4}$ is mixed with 60 mL of 0.2 N NaOH. The mass of sodium hydroxide that remains unneutralised in the mixture is (NaOH = 40 g/mol)",
+    "options": [
+      "0.04 g",
+      "0.08 g",
+      "0.40 g",
+      "0.16 g"
+    ],
+    "answer": 1,
+    "explanation": "Acid = $40 \\times 0.25 = 10$ meq, base = $60 \\times 0.2 = 12$ meq. Excess NaOH = 2 meq = 0.002 mol $= 0.08$ g."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Volumetric Analysis",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A sodium hydroxide solution is made up roughly and its exact concentration is then found by titrating it against pure oxalic acid. Such a solution is called a",
+    "options": [
+      "secondary standard solution",
+      "primary standard solution",
+      "saturated solution",
+      "buffer solution"
+    ],
+    "answer": 0,
+    "explanation": "A primary standard (here oxalic acid) is weighed directly; a solution standardised against it, like this NaOH, is a secondary standard."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Volumetric Analysis",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Sodium carbonate is titrated with HCl using methyl orange, so that it is converted completely into NaCl, $\\mathrm{CO_2}$ and water. The mass of anhydrous $\\mathrm{Na_2CO_3}$ (molar mass 106 g/mol) needed to make 250 mL of its 0.1 N solution for this titration is",
+    "options": [
+      "2.650 g",
+      "0.663 g",
+      "1.325 g",
+      "5.300 g"
+    ],
+    "answer": 2,
+    "explanation": "With methyl orange, each $\\mathrm{Na_2CO_3}$ takes 2 $\\mathrm{H^+}$, so its equivalent mass is 53. Mass $= 0.1 \\times 0.250 \\times 53 = 1.325$ g."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Volumetric Analysis",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "0.56 g of an iron ore is dissolved in acid and all its iron is reduced to $\\mathrm{Fe^{2+}}$. This solution needs 30 mL of 0.02 M $\\mathrm{K_2Cr_2O_7}$ for complete oxidation ($\\mathrm{Cr_2O_7^{2-} + 6Fe^{2+} + 14H^+ \\to 2Cr^{3+} + 6Fe^{3+} + 7H_2O}$). The percentage of iron in the ore is (Fe = 56)",
+    "options": [
+      "6%",
+      "12%",
+      "18%",
+      "36%"
+    ],
+    "answer": 3,
+    "explanation": "Dichromate = 0.0006 mol, so $\\mathrm{Fe^{2+}} = 6 \\times 0.0006 = 0.0036$ mol $= 0.2016$ g. Percentage $= \\frac{0.2016}{0.56} \\times 100 = 36\\%$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Volumetric Analysis",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Iodine reacts with thiosulphate as $\\mathrm{I_2 + 2S_2O_3^{2-} \\to 2I^- + S_4O_6^{2-}}$. The volume of 0.05 M iodine solution that reacts with 25 mL of 0.1 M sodium thiosulphate is",
+    "options": [
+      "25 mL",
+      "50 mL",
+      "12.5 mL",
+      "100 mL"
+    ],
+    "answer": 0,
+    "explanation": "Thiosulphate = 2.5 mmol, which needs half as much iodine, 1.25 mmol. Volume $= \\frac{1.25}{0.05} = 25$ mL."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Volumetric Analysis",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "When hydrogen peroxide acts as a reducing agent towards acidified $\\mathrm{KMnO_4}$, it is oxidised to oxygen: $\\mathrm{H_2O_2 \\to O_2 + 2H^+ + 2e^-}$. Its equivalent mass in this reaction is (molar mass 34 g/mol)",
+    "options": [
+      "34",
+      "17",
+      "8.5",
+      "11.3"
+    ],
+    "answer": 1,
+    "explanation": "Each $\\mathrm{H_2O_2}$ loses 2 electrons (O from −1 to 0), so equivalent mass $= \\frac{34}{2} = 17$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For $\\mathrm{PCl_5(g) \\rightleftharpoons PCl_3(g) + Cl_2(g)}$, $K_p = 1$ atm at a certain temperature. If pure $\\mathrm{PCl_5}$ is heated to this temperature and the total pressure at equilibrium is held at 3 atm, its degree of dissociation is",
+    "options": [
+      "25%",
+      "57.7%",
+      "50%",
+      "33.3%"
+    ],
+    "answer": 2,
+    "explanation": "$K_p = \\frac{\\alpha^2 P}{1 - \\alpha^2}$, so $1 = \\frac{3\\alpha^2}{1 - \\alpha^2}$, giving $4\\alpha^2 = 1$ and $\\alpha = 0.5$, i.e. 50%."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For the equilibrium $\\mathrm{3Fe(s) + 4H_2O(g) \\rightleftharpoons Fe_3O_4(s) + 4H_2(g)}$, the expression for $K_p$ is",
+    "options": [
+      "$\\frac{p_{\\mathrm{H_2}}^4}{p_{\\mathrm{H_2O}}^4}$",
+      "$\\frac{p_{\\mathrm{Fe_3O_4}}\\,p_{\\mathrm{H_2}}^4}{p_{\\mathrm{Fe}}^3\\,p_{\\mathrm{H_2O}}^4}$",
+      "$\\frac{p_{\\mathrm{H_2}}}{p_{\\mathrm{H_2O}}}$",
+      "$p_{\\mathrm{H_2}}^4$"
+    ],
+    "answer": 0,
+    "explanation": "Pure solids do not appear in the expression, and each gas is raised to the power of its coefficient, 4."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The equilibrium $\\mathrm{N_2(g) + 3H_2(g) \\rightleftharpoons 2NH_3(g)}$ is set up in a closed vessel. The volume is suddenly halved at constant temperature. Just after the change, before the system readjusts, the reaction quotient $Q_c$ equals",
+    "options": [
+      "$4K_c$, so the reaction then moves backward",
+      "$\\frac{K_c}{2}$, so the reaction then moves forward",
+      "$\\frac{K_c}{16}$, so the reaction then moves forward",
+      "$\\frac{K_c}{4}$, so the reaction then moves forward"
+    ],
+    "answer": 3,
+    "explanation": "Every concentration doubles: $Q_c = \\frac{2^2}{2 \\times 2^3}K_c = \\frac{K_c}{4}$. Since $Q_c < K_c$, more ammonia forms."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The equilibrium constant of a reaction doubles when the temperature is raised from 300 K to 310 K. Taking $\\Delta H^\\circ$ as constant, its value is about ($R = 8.314\\ \\mathrm{J\\,K^{-1}\\,mol^{-1}}$, $\\ln 2 = 0.693$)",
+    "options": [
+      "+23.3 kJ/mol",
+      "+53.6 kJ/mol",
+      "−53.6 kJ/mol",
+      "+5.4 kJ/mol"
+    ],
+    "answer": 1,
+    "explanation": "$\\ln\\frac{K_2}{K_1} = \\frac{\\Delta H^\\circ}{R}\\left(\\frac{1}{T_1} - \\frac{1}{T_2}\\right)$: $0.693 = \\frac{\\Delta H^\\circ}{8.314} \\times 1.075 \\times 10^{-4}$, so $\\Delta H^\\circ \\approx +53.6$ kJ/mol; K rises with T, so the reaction is endothermic."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The equilibrium constant of a reaction at 298 K is 10. Its standard Gibbs energy change is ($R = 8.314\\ \\mathrm{J\\,K^{-1}\\,mol^{-1}}$, $\\ln 10 = 2.303$)",
+    "options": [
+      "+5.71 kJ/mol",
+      "−2.48 kJ/mol",
+      "−5.71 kJ/mol",
+      "−57.1 kJ/mol"
+    ],
+    "answer": 2,
+    "explanation": "$\\Delta G^\\circ = -RT\\ln K = -8.314 \\times 298 \\times 2.303$ J/mol $= -5.71$ kJ/mol."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For $\\mathrm{C(s) + CO_2(g) \\rightleftharpoons 2CO(g)}$, $K_p = 2$ atm at a certain temperature. At equilibrium over excess carbon the total gas pressure is 1.5 atm. The percentage of CO by volume in the gas is",
+    "options": [
+      "50.0%",
+      "66.7%",
+      "33.3%",
+      "80.0%"
+    ],
+    "answer": 1,
+    "explanation": "Let $p_{\\mathrm{CO}} = x$: $\\frac{x^2}{1.5 - x} = 2$ gives $x^2 + 2x - 3 = 0$, so $x = 1$ atm and $p_{\\mathrm{CO_2}} = 0.5$ atm. CO is $\\frac{1}{1.5} = 66.7\\%$ by volume."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Solid ammonium carbamate decomposes in an evacuated flask: $\\mathrm{NH_2COONH_4(s) \\rightleftharpoons 2NH_3(g) + CO_2(g)}$. If the total pressure at equilibrium is 3 atm, $K_p$ is",
+    "options": [
+      "$4\\ \\mathrm{atm^3}$",
+      "$27\\ \\mathrm{atm^3}$",
+      "$1\\ \\mathrm{atm^3}$",
+      "$9\\ \\mathrm{atm^3}$"
+    ],
+    "answer": 0,
+    "explanation": "The gases form in the ratio 2 : 1, so $p_{\\mathrm{NH_3}} = 2$ atm and $p_{\\mathrm{CO_2}} = 1$ atm. $K_p = 2^2 \\times 1 = 4\\ \\mathrm{atm^3}$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The law of mass action, which relates the rate of a reaction to the active masses of the reactants, was put forward by",
+    "options": [
+      "Le Chatelier",
+      "van't Hoff",
+      "Guldberg and Waage",
+      "Arrhenius"
+    ],
+    "answer": 2,
+    "explanation": "Guldberg and Waage stated the law of mass action in 1864; the equilibrium constant expression follows from it."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Ammonia is made by $\\mathrm{N_2(g) + 3H_2(g) \\rightleftharpoons 2NH_3(g)}$, an exothermic reaction, at a moderate temperature of about 450–500 °C rather than at a lower temperature, because",
+    "options": [
+      "the forward reaction is endothermic and needs heat",
+      "temperature has no effect on the equilibrium yield of ammonia",
+      "a lower temperature would give a lower equilibrium yield of ammonia",
+      "a lower temperature would give a higher equilibrium yield, but the reaction would be too slow"
+    ],
+    "answer": 3,
+    "explanation": "For an exothermic reaction K falls as T rises, so low temperature favours yield; the chosen temperature is a compromise that gives a reasonable rate."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "When $\\mathrm{N_2O_4}$ partly dissociates as $\\mathrm{N_2O_4(g) \\rightleftharpoons 2NO_2(g)}$, the average molar mass of the equilibrium mixture is found to be 69 g/mol. The degree of dissociation of $\\mathrm{N_2O_4}$ (molar mass 92 g/mol) is",
+    "options": [
+      "25.0%",
+      "50.0%",
+      "66.7%",
+      "33.3%"
+    ],
+    "answer": 3,
+    "explanation": "1 mol $\\mathrm{N_2O_4}$ gives $(1 + \\alpha)$ mol of gas of the same mass, so $69 = \\frac{92}{1 + \\alpha}$ and $\\alpha = \\frac{92 - 69}{69} = 0.333$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For the esterification $\\mathrm{CH_3COOH + C_2H_5OH \\rightleftharpoons CH_3COOC_2H_5 + H_2O}$ in the liquid phase, $K_c = 4$ at a given temperature. If 1 mol of acetic acid and 1 mol of ethanol are mixed and allowed to reach equilibrium, the amount of ester formed is",
+    "options": [
+      "0.50 mol",
+      "0.67 mol",
+      "0.80 mol",
+      "0.33 mol"
+    ],
+    "answer": 1,
+    "explanation": "$\\frac{x^2}{(1 - x)^2} = 4$ gives $\\frac{x}{1 - x} = 2$, so $x = \\frac{2}{3} = 0.67$ mol. The volume cancels because both sides have equal numbers of molecules."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "At a certain temperature $K_c = 20\\ \\mathrm{L^{1/2}\\,mol^{-1/2}}$ for $\\mathrm{SO_2(g) + \\frac{1}{2}O_2(g) \\rightleftharpoons SO_3(g)}$. At the same temperature, $K_c$ for $\\mathrm{2SO_3(g) \\rightleftharpoons 2SO_2(g) + O_2(g)}$ is",
+    "options": [
+      "$5.0 \\times 10^{-2}\\ \\mathrm{mol\\,L^{-1}}$",
+      "$4.0 \\times 10^{2}\\ \\mathrm{mol\\,L^{-1}}$",
+      "$2.5 \\times 10^{-3}\\ \\mathrm{mol\\,L^{-1}}$",
+      "$2.5 \\times 10^{-2}\\ \\mathrm{mol\\,L^{-1}}$"
+    ],
+    "answer": 2,
+    "explanation": "Reversing the reaction inverts K, and doubling it squares K: $K = \\frac{1}{20^2} = 2.5 \\times 10^{-3}$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For a reaction mixture at constant temperature and pressure, the reaction quotient $Q$ is found to be smaller than the equilibrium constant $K$. Which statement is correct?",
+    "options": [
+      "$\\Delta G$ is negative, and the reaction proceeds in the forward direction",
+      "$\\Delta G$ is positive, and the reaction proceeds in the backward direction",
+      "$\\Delta G$ is zero, and no net reaction takes place",
+      "$\\Delta G$ is negative, and the reaction proceeds in the backward direction"
+    ],
+    "answer": 0,
+    "explanation": "$\\Delta G = RT\\ln\\frac{Q}{K}$; when $Q < K$ the logarithm is negative, so the forward reaction is spontaneous until Q rises to K."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For $\\mathrm{PCl_5(g) \\rightleftharpoons PCl_3(g) + Cl_2(g)}$ the equilibrium constant can be written in partial pressures ($K_p$) or in mole fractions ($K_x$), with $K_p = K_x P^{\\Delta n}$ where $P$ is the total pressure. If the total pressure is doubled at constant temperature,",
+    "options": [
+      "$K_p$ doubles and $K_x$ stays the same",
+      "both $K_p$ and $K_x$ stay the same",
+      "$K_p$ is halved and $K_x$ doubles",
+      "$K_p$ stays the same and $K_x$ is halved"
+    ],
+    "answer": 3,
+    "explanation": "$K_p$ depends only on temperature. Here $\\Delta n = 1$, so $K_x = \\frac{K_p}{P}$ is halved when P doubles, matching the lower dissociation at higher pressure."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Assertion: Changing the total pressure does not change the equilibrium amounts in $\\mathrm{H_2(g) + I_2(g) \\rightleftharpoons 2HI(g)}$. Reason: In this reaction the number of moles of gas is the same on both sides. Which of the following is correct?",
+    "options": [
+      "Both are true, and the reason explains the assertion",
+      "Both are true, but the reason does not explain the assertion",
+      "The assertion is true, but the reason is false",
+      "The assertion is false, but the reason is true"
+    ],
+    "answer": 0,
+    "explanation": "With $\\Delta n = 0$, the volume terms cancel in $K_c$, so compression or expansion leaves the equilibrium amounts unchanged."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Assertion: Adding more of a reactant to a system at equilibrium increases the value of $K_c$ at constant temperature. Reason: Adding more of a reactant shifts the equilibrium towards the products. Which of the following is correct?",
+    "options": [
+      "Both are true, and the reason explains the assertion",
+      "Both are true, but the reason does not explain the assertion",
+      "The assertion is true, but the reason is false",
+      "The assertion is false, but the reason is true"
+    ],
+    "answer": 3,
+    "explanation": "The extra reactant shifts the position of equilibrium forward, but $K_c$ depends only on temperature, so the assertion is false while the reason is true."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A liquid and its vapour are in equilibrium in a closed container at constant temperature. If some more of the same liquid is added to the container (the vapour space is still large), the vapour pressure",
+    "options": [
+      "stays the same",
+      "increases",
+      "decreases",
+      "doubles"
+    ],
+    "answer": 0,
+    "explanation": "The equilibrium vapour pressure of a liquid depends only on the liquid and the temperature, not on the amount of liquid present."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "When a bottle of soda water is opened, bubbles of $\\mathrm{CO_2}$ escape. This happens because",
+    "options": [
+      "opening the bottle raises the temperature of the liquid sharply",
+      "air entering the bottle reacts with the dissolved $\\mathrm{CO_2}$",
+      "the pressure of $\\mathrm{CO_2}$ above the liquid falls, so less gas can stay dissolved",
+      "the solubility of $\\mathrm{CO_2}$ increases when the pressure falls"
+    ],
+    "answer": 2,
+    "explanation": "The solubility of a gas is proportional to its pressure above the liquid (Henry's law); releasing the pressure shifts the equilibrium $\\mathrm{CO_2(g) \\rightleftharpoons CO_2(aq)}$ towards the gas."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "1 mol of $\\mathrm{N_2}$ and 3 mol of $\\mathrm{H_2}$ are heated in a closed 1 L vessel. At equilibrium, $\\mathrm{N_2(g) + 3H_2(g) \\rightleftharpoons 2NH_3(g)}$, 1 mol of $\\mathrm{NH_3}$ is present. The value of $K_c$ is about",
+    "options": [
+      "$0.25\\ \\mathrm{L^2\\,mol^{-2}}$",
+      "$0.59\\ \\mathrm{L^2\\,mol^{-2}}$",
+      "$1.33\\ \\mathrm{L^2\\,mol^{-2}}$",
+      "$1.69\\ \\mathrm{L^2\\,mol^{-2}}$"
+    ],
+    "answer": 1,
+    "explanation": "Forming 1 mol $\\mathrm{NH_3}$ uses 0.5 mol $\\mathrm{N_2}$ and 1.5 mol $\\mathrm{H_2}$, leaving 0.5 and 1.5 mol/L. $K_c = \\frac{1^2}{0.5 \\times 1.5^3} = 0.59$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The equilibrium $\\mathrm{PCl_5(g) \\rightleftharpoons PCl_3(g) + Cl_2(g)}$ is set up in a closed vessel. Some more chlorine is then pumped in at constant volume and temperature. When equilibrium is reached again,",
+    "options": [
+      "the degree of dissociation of $\\mathrm{PCl_5}$ is higher and $K_c$ is unchanged",
+      "the degree of dissociation of $\\mathrm{PCl_5}$ is lower and $K_c$ is unchanged",
+      "the degree of dissociation of $\\mathrm{PCl_5}$ is lower and $K_c$ is smaller",
+      "the degree of dissociation of $\\mathrm{PCl_5}$ is unchanged and $K_c$ is larger"
+    ],
+    "answer": 1,
+    "explanation": "Adding a product shifts the equilibrium backward, so less $\\mathrm{PCl_5}$ is dissociated; $K_c$ changes only with temperature."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If the standard Gibbs energy change of a reaction is exactly zero at a given temperature, its equilibrium constant at that temperature is",
+    "options": [
+      "1",
+      "0",
+      "infinitely large",
+      "−1"
+    ],
+    "answer": 0,
+    "explanation": "$\\Delta G^\\circ = -RT\\ln K = 0$ means $\\ln K = 0$, so $K = 1$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A reaction has an equilibrium constant of about $10^{30}$ at 25 °C. This tells us that",
+    "options": [
+      "the reaction is very fast",
+      "at equilibrium almost no products are present",
+      "the reaction is strongly endothermic",
+      "at equilibrium the reaction has gone almost to completion"
+    ],
+    "answer": 3,
+    "explanation": "A very large K means the products far outweigh the reactants at equilibrium; K says nothing about how fast equilibrium is reached."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $\\mathrm{CaCO_3(s) \\rightleftharpoons CaO(s) + CO_2(g)}$, $K_p = 0.2$ atm at a certain temperature. Excess $\\mathrm{CaCO_3}$ is placed at this temperature in a closed vessel that already contains $\\mathrm{CO_2}$ at 0.1 atm and no CaO. What happens?",
+    "options": [
+      "Nothing happens, because $\\mathrm{CO_2}$ is already present",
+      "$\\mathrm{CO_2}$ is absorbed until its pressure falls to zero",
+      "Some $\\mathrm{CaCO_3}$ decomposes until the pressure of $\\mathrm{CO_2}$ reaches 0.2 atm",
+      "Some $\\mathrm{CaCO_3}$ decomposes until the pressure of $\\mathrm{CO_2}$ reaches 0.3 atm"
+    ],
+    "answer": 2,
+    "explanation": "Here $Q_p = p_{\\mathrm{CO_2}} = 0.1$ atm, which is less than $K_p$, so decomposition goes on until $p_{\\mathrm{CO_2}} = K_p = 0.2$ atm."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Iron(III) ions and thiocyanate ions form a blood-red complex: $\\mathrm{Fe^{3+}(aq) + SCN^-(aq) \\rightleftharpoons [Fe(SCN)]^{2+}(aq)}$. Which change makes the red colour of the equilibrium mixture paler?",
+    "options": [
+      "Adding a few crystals of potassium thiocyanate",
+      "Adding a little iron(III) chloride solution",
+      "Adding a few crystals of ammonium thiocyanate",
+      "Adding a reagent that removes $\\mathrm{Fe^{3+}}$ ions from the solution"
+    ],
+    "answer": 3,
+    "explanation": "Removing $\\mathrm{Fe^{3+}}$ shifts the equilibrium backward, lowering the amount of the red complex; adding either reactant shifts it forward."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Nitrosyl chloride is placed in a rigid vessel at an initial pressure of 1.0 atm and heated to a fixed temperature, where $\\mathrm{2NOCl(g) \\rightleftharpoons 2NO(g) + Cl_2(g)}$. At equilibrium the total pressure is 1.2 atm. $K_p$ is about",
+    "options": [
+      "0.089 atm",
+      "0.053 atm",
+      "0.444 atm",
+      "0.160 atm"
+    ],
+    "answer": 0,
+    "explanation": "If $p_{\\mathrm{Cl_2}} = x$, total $= 1 + x = 1.2$, so $x = 0.2$, $p_{\\mathrm{NO}} = 0.4$ and $p_{\\mathrm{NOCl}} = 0.6$ atm. $K_p = \\frac{0.4^2 \\times 0.2}{0.6^2} = 0.089$ atm."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For which of the following equilibria do both a rise in temperature and a fall in total pressure increase the equilibrium amount of the products?",
+    "options": [
+      "$\\mathrm{N_2(g) + 3H_2(g) \\rightleftharpoons 2NH_3(g)}$, $\\Delta H < 0$",
+      "$\\mathrm{2SO_2(g) + O_2(g) \\rightleftharpoons 2SO_3(g)}$, $\\Delta H < 0$",
+      "$\\mathrm{PCl_5(g) \\rightleftharpoons PCl_3(g) + Cl_2(g)}$, $\\Delta H > 0$",
+      "$\\mathrm{N_2(g) + O_2(g) \\rightleftharpoons 2NO(g)}$, $\\Delta H > 0$"
+    ],
+    "answer": 2,
+    "explanation": "Heat favours an endothermic forward reaction, and low pressure favours the side with more gas molecules; only $\\mathrm{PCl_5}$ dissociation is both endothermic and has $\\Delta n > 0$ (for NO, $\\Delta n = 0$)."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Dissolving a certain salt in water absorbs heat. For a saturated solution in contact with undissolved salt, raising the temperature",
+    "options": [
+      "decreases the solubility of the salt",
+      "increases the solubility of the salt",
+      "has no effect on the solubility of the salt",
+      "makes the solution supersaturated at once"
+    ],
+    "answer": 1,
+    "explanation": "For the endothermic change salt(s) ⇌ salt(aq), a rise in temperature shifts the equilibrium forward (Le Chatelier), so more salt dissolves."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $\\mathrm{A(g) + B(g) \\rightleftharpoons C(g)}$, an equilibrium mixture in a 2 L vessel contains 0.4 mol of A, 0.2 mol of B and 0.8 mol of C. The value of $K_c$ is",
+    "options": [
+      "$10\\ \\mathrm{L\\,mol^{-1}}$",
+      "$40\\ \\mathrm{L\\,mol^{-1}}$",
+      "$5\\ \\mathrm{L\\,mol^{-1}}$",
+      "$20\\ \\mathrm{L\\,mol^{-1}}$"
+    ],
+    "answer": 3,
+    "explanation": "Concentrations are 0.2, 0.1 and 0.4 mol/L. $K_c = \\frac{0.4}{0.2 \\times 0.1} = 20\\ \\mathrm{L\\,mol^{-1}}$; using moles instead of concentrations would wrongly give 10."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Assertion: Adding a catalyst to a reversible reaction increases the equilibrium yield of the product. Reason: A catalyst lowers the activation energy of the forward and backward reactions by the same amount. Which of the following is correct?",
+    "options": [
+      "Both are true, and the reason explains the assertion",
+      "Both are true, but the reason does not explain the assertion",
+      "The assertion is true, but the reason is false",
+      "The assertion is false, but the reason is true"
+    ],
+    "answer": 3,
+    "explanation": "Because both directions are speeded up equally, a catalyst only brings the system to equilibrium sooner; the yield at equilibrium is unchanged."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "1 mol of $\\mathrm{PCl_5}$ is heated in a closed 2 L vessel at a temperature where $K_c = 0.5$ mol/L for $\\mathrm{PCl_5(g) \\rightleftharpoons PCl_3(g) + Cl_2(g)}$. The degree of dissociation of $\\mathrm{PCl_5}$ at equilibrium (without assuming it is small) is about",
+    "options": [
+      "50.0%",
+      "38.2%",
+      "61.8%",
+      "70.7%"
+    ],
+    "answer": 2,
+    "explanation": "$K_c = \\frac{C\\alpha^2}{1 - \\alpha}$ with $C = 0.5$ mol/L: $0.5\\alpha^2 = 0.5(1 - \\alpha)$, so $\\alpha^2 + \\alpha - 1 = 0$ and $\\alpha = 0.618$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Ionic Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The pH of a 0.1 M solution of formic acid ($K_a = 1.8 \\times 10^{-4}$) at 25 °C, taking its degree of ionisation as small, is about",
+    "options": [
+      "3.74",
+      "2.37",
+      "1.87",
+      "2.87"
+    ],
+    "answer": 1,
+    "explanation": "$[\\mathrm{H^+}] = \\sqrt{K_aC} = \\sqrt{1.8 \\times 10^{-5}} = 4.24 \\times 10^{-3}$ M, so pH $= 2.37$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Ionic Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "What mass of sodium acetate ($\\mathrm{CH_3COONa}$, molar mass 82 g/mol) must be dissolved in 1 L of 0.1 M acetic acid to give a buffer of pH 5.04? ($\\mathrm{p}K_a$ of acetic acid = 4.74, $\\log 2 = 0.30$; ignore the volume change.)",
+    "options": [
+      "16.4 g",
+      "8.2 g",
+      "4.1 g",
+      "32.8 g"
+    ],
+    "answer": 0,
+    "explanation": "$5.04 = 4.74 + \\log\\frac{[\\mathrm{salt}]}{0.1}$, so the ratio is $10^{0.30} = 2$ and the salt must be 0.2 M: $0.2 \\times 82 = 16.4$ g."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Ionic Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "One litre of a buffer contains 0.2 mol of $\\mathrm{NH_3}$ and 0.2 mol of $\\mathrm{NH_4Cl}$ ($\\mathrm{p}K_b$ of $\\mathrm{NH_3}$ = 4.74). After 0.05 mol of solid NaOH is dissolved in it (volume change negligible), the pH at 25 °C is about",
+    "options": [
+      "9.04",
+      "9.48",
+      "9.26",
+      "9.66"
+    ],
+    "answer": 1,
+    "explanation": "$\\mathrm{OH^-}$ turns 0.05 mol $\\mathrm{NH_4^+}$ into $\\mathrm{NH_3}$: $\\mathrm{NH_3} = 0.25$, $\\mathrm{NH_4^+} = 0.15$ mol. pOH $= 4.74 + \\log\\frac{0.15}{0.25} = 4.52$, so pH $= 9.48$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Ionic Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A weak monobasic acid is titrated with NaOH. Halfway to the equivalence point the pH is 3.8. The dissociation constant $K_a$ of the acid is about",
+    "options": [
+      "$1.6 \\times 10^{-4}$",
+      "$6.3 \\times 10^{-4}$",
+      "$2.5 \\times 10^{-8}$",
+      "$1.3 \\times 10^{-2}$"
+    ],
+    "answer": 0,
+    "explanation": "At half-neutralisation [salt] = [acid], so pH = $\\mathrm{p}K_a$ = 3.8 and $K_a = 10^{-3.8} = 1.6 \\times 10^{-4}$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Ionic Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For an aqueous solution of ammonium acetate, a salt of a weak acid and a weak base, which statement is correct?",
+    "options": [
+      "The salt does not hydrolyse at all",
+      "Its pH falls steadily as the solution is diluted",
+      "Its pH is practically independent of the concentration of the salt",
+      "Its solution is strongly acidic"
+    ],
+    "answer": 2,
+    "explanation": "For a salt of a weak acid and a weak base, pH $= 7 + \\frac{1}{2}(\\mathrm{p}K_a - \\mathrm{p}K_b)$, which contains no concentration term."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Ionic Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Sodium formate is dissolved in water to give a 0.05 M solution at 25 °C. Given $K_a$ of formic acid $= 1.8 \\times 10^{-4}$ and $K_w = 1.0 \\times 10^{-14}$, the hydroxide ion concentration of the solution is about",
+    "options": [
+      "$7.5 \\times 10^{-6}$ M",
+      "$3.0 \\times 10^{-3}$ M",
+      "$5.6 \\times 10^{-11}$ M",
+      "$1.7 \\times 10^{-6}$ M"
+    ],
+    "answer": 3,
+    "explanation": "$K_h = \\frac{K_w}{K_a} = 5.6 \\times 10^{-11}$, so $[\\mathrm{OH^-}] = \\sqrt{K_hC} = \\sqrt{2.8 \\times 10^{-12}} = 1.7 \\times 10^{-6}$ M."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Ionic Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A solution is 0.01 M in $\\mathrm{Pb^{2+}}$. If $K_{sp}$ of $\\mathrm{PbCl_2}$ is $1.6 \\times 10^{-5}$, the chloride ion concentration at which $\\mathrm{PbCl_2}$ just begins to precipitate is",
+    "options": [
+      "0.0016 M",
+      "0.04 M",
+      "0.0126 M",
+      "0.4 M"
+    ],
+    "answer": 1,
+    "explanation": "$[\\mathrm{Cl^-}]^2 = \\frac{K_{sp}}{[\\mathrm{Pb^{2+}}]} = \\frac{1.6 \\times 10^{-5}}{0.01} = 1.6 \\times 10^{-3}$, so $[\\mathrm{Cl^-}] = 0.04$ M."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Ionic Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$K_{sp}$ of lead(II) iodide, $\\mathrm{PbI_2}$ (molar mass 461 g/mol), is $4.0 \\times 10^{-9}$ at a certain temperature. The mass of $\\mathrm{PbI_2}$ dissolved in 500 mL of its saturated solution is about",
+    "options": [
+      "0.46 g",
+      "0.015 g",
+      "0.29 g",
+      "0.23 g"
+    ],
+    "answer": 3,
+    "explanation": "$K_{sp} = 4s^3$, so $s = (1.0 \\times 10^{-9})^{1/3} = 1.0 \\times 10^{-3}$ mol/L. In 0.5 L: $0.5 \\times 10^{-3} \\times 461 = 0.23$ g."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Ionic Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $s$ is the molar solubility of bismuth sulphide, $\\mathrm{Bi_2S_3}$, in water, its solubility product is",
+    "options": [
+      "$108s^5$",
+      "$6s^5$",
+      "$36s^5$",
+      "$4s^3$"
+    ],
+    "answer": 0,
+    "explanation": "$\\mathrm{Bi_2S_3 \\rightleftharpoons 2Bi^{3+} + 3S^{2-}}$, so $K_{sp} = (2s)^2(3s)^3 = 4 \\times 27\\,s^5 = 108s^5$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Ionic Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In group II of cation analysis, $\\mathrm{H_2S}$ is passed through a solution that has been acidified with dilute HCl. The acid is added so that",
+    "options": [
+      "the $\\mathrm{S^{2-}}$ concentration rises, so that all metal sulphides precipitate together",
+      "the chlorides of group I metals dissolve again",
+      "the $\\mathrm{H^+}$ ions suppress the ionisation of $\\mathrm{H_2S}$, and the low $[\\mathrm{S^{2-}}]$ precipitates only sulphides with very small $K_{sp}$",
+      "the $\\mathrm{H_2S}$ is oxidised to sulphur, which carries down the precipitate"
+    ],
+    "answer": 2,
+    "explanation": "By the common ion effect, $\\mathrm{H^+}$ pushes $\\mathrm{H_2S \\rightleftharpoons 2H^+ + S^{2-}}$ back; only sulphides such as CuS and PbS, with very low $K_{sp}$, exceed it, while ZnS and others stay in solution."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Ionic Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "$K_{sp}$ of $\\mathrm{Fe(OH)_3}$ is $1.0 \\times 10^{-38}$. A solution contains 0.01 M $\\mathrm{Fe^{3+}}$. Above roughly what pH at 25 °C does iron(III) hydroxide start to precipitate?",
+    "options": [
+      "12.0",
+      "2.0",
+      "4.0",
+      "6.0"
+    ],
+    "answer": 1,
+    "explanation": "$[\\mathrm{OH^-}]^3 = \\frac{10^{-38}}{10^{-2}} = 10^{-36}$, so $[\\mathrm{OH^-}] = 10^{-12}$ M, pOH $= 12$ and pH $= 2$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Ionic Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In the reaction $\\mathrm{Ag^+ + 2NH_3 \\to [Ag(NH_3)_2]^+}$, the species acting as a Lewis acid is",
+    "options": [
+      "$\\mathrm{NH_3}$",
+      "$\\mathrm{[Ag(NH_3)_2]^+}$",
+      "$\\mathrm{Ag^+}$",
+      "the water solvent"
+    ],
+    "answer": 2,
+    "explanation": "$\\mathrm{Ag^+}$ accepts the lone pairs donated by the ammonia molecules, so it is the Lewis acid and $\\mathrm{NH_3}$ is the Lewis base."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Ionic Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The conjugate acid of the amide ion, $\\mathrm{NH_2^-}$, is",
+    "options": [
+      "$\\mathrm{NH_3}$",
+      "$\\mathrm{NH_4^+}$",
+      "$\\mathrm{NH^{2-}}$",
+      "$\\mathrm{N_2H_4}$"
+    ],
+    "answer": 0,
+    "explanation": "A conjugate acid has one more proton: $\\mathrm{NH_2^- + H^+ \\to NH_3}$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Ionic Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$\\mathrm{HClO_4}$, $\\mathrm{HNO_3}$ and HCl appear to be equally strong acids in dilute aqueous solution. This is because",
+    "options": [
+      "their molecules all contain the same number of hydrogen atoms",
+      "they all have the same dissociation constant in every solvent",
+      "water does not react with any of them",
+      "water is a strong enough base to convert each of them completely into $\\mathrm{H_3O^+}$"
+    ],
+    "answer": 3,
+    "explanation": "This is the levelling effect: in water all three ionise completely, so the strongest acid present is $\\mathrm{H_3O^+}$; their differences show only in a less basic solvent."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Ionic Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The pH of a solution in which $[\\mathrm{H^+}] = 2.0 \\times 10^{-3}$ M is ($\\log 2 = 0.30$)",
+    "options": [
+      "3.30",
+      "2.30",
+      "3.00",
+      "2.70"
+    ],
+    "answer": 3,
+    "explanation": "pH $= -\\log(2 \\times 10^{-3}) = 3 - 0.30 = 2.70$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Ionic Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The hydrogen ion concentration of a solution is made 100 times smaller. Its pH",
+    "options": [
+      "falls by 2",
+      "rises by 2",
+      "rises by 100",
+      "rises by 0.01"
+    ],
+    "answer": 1,
+    "explanation": "pH $= -\\log[\\mathrm{H^+}]$; dividing $[\\mathrm{H^+}]$ by $10^2$ adds 2 to the pH."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Ionic Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Assertion: The pH of pure water at 80 °C is less than 7, yet the water is neutral. Reason: The ionisation of water is endothermic, so $K_w$ increases with temperature while $[\\mathrm{H^+}]$ stays equal to $[\\mathrm{OH^-}]$. Which of the following is correct?",
+    "options": [
+      "Both are true, and the reason explains the assertion",
+      "Both are true, but the reason does not explain the assertion",
+      "The assertion is true, but the reason is false",
+      "The assertion is false, but the reason is true"
+    ],
+    "answer": 0,
+    "explanation": "A larger $K_w$ means $[\\mathrm{H^+}] > 10^{-7}$ M, so pH < 7; but $[\\mathrm{H^+}] = [\\mathrm{OH^-}]$, so the water is neutral."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Ionic Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For carbonic acid, $\\mathrm{p}K_{a1} = 6.37$ and $\\mathrm{p}K_{a2} = 10.33$. The pH of a dilute solution of sodium hydrogen carbonate at 25 °C is about",
+    "options": [
+      "7.00",
+      "10.33",
+      "8.35",
+      "3.96"
+    ],
+    "answer": 2,
+    "explanation": "$\\mathrm{HCO_3^-}$ is amphiprotic, and for such ions pH $\\approx \\frac{1}{2}(\\mathrm{p}K_{a1} + \\mathrm{p}K_{a2}) = \\frac{6.37 + 10.33}{2} = 8.35$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Ionic Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Ostwald's dilution law holds well for",
+    "options": [
+      "weak electrolytes, such as acetic acid",
+      "strong acids, such as hydrochloric acid",
+      "strong bases, such as potassium hydroxide",
+      "salts of strong acids and strong bases, such as sodium chloride"
+    ],
+    "answer": 0,
+    "explanation": "The law applies the law of mass action to a partial ionisation equilibrium, so it fits weak electrolytes; strong electrolytes are almost completely ionised."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Ionic Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two weak monobasic acids, HA and HB, are each taken as 0.1 M solutions, and both are only slightly ionised. If $K_a$ of HA is 4 times $K_a$ of HB, the hydrogen ion concentration in the HA solution is",
+    "options": [
+      "4 times that in the HB solution",
+      "16 times that in the HB solution",
+      "half that in the HB solution",
+      "2 times that in the HB solution"
+    ],
+    "answer": 3,
+    "explanation": "$[\\mathrm{H^+}] = \\sqrt{K_aC}$, so at the same concentration the ratio is $\\sqrt{4} = 2$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Ionic Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "50 mL of 0.1 M aqueous ammonia is mixed with 40 mL of 0.1 M HCl at 25 °C. The pH of the mixture is about ($\\mathrm{p}K_b$ of $\\mathrm{NH_3}$ = 4.74, $\\log 2 = 0.30$)",
+    "options": [
+      "9.86",
+      "8.66",
+      "9.26",
+      "5.34"
+    ],
+    "answer": 1,
+    "explanation": "4 mmol HCl turns 4 mmol $\\mathrm{NH_3}$ into $\\mathrm{NH_4^+}$, leaving 1 mmol $\\mathrm{NH_3}$. pOH $= 4.74 + \\log\\frac{4}{1} = 5.34$, so pH $= 8.66$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Ionic Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An aqueous solution of iron(III) chloride turns blue litmus red. The reason is that",
+    "options": [
+      "the chloride ion hydrolyses, releasing $\\mathrm{H^+}$ ions",
+      "$\\mathrm{FeCl_3}$ is a salt of a strong base and a weak acid",
+      "the hydrated $\\mathrm{Fe^{3+}}$ ion hydrolyses, releasing $\\mathrm{H^+}$ ions",
+      "iron(III) chloride gives off hydrogen gas in water"
+    ],
+    "answer": 2,
+    "explanation": "$\\mathrm{FeCl_3}$ is a salt of a weak base and a strong acid; $\\mathrm{Fe^{3+}}$ reacts with water, $\\mathrm{[Fe(H_2O)_6]^{3+} \\rightleftharpoons [Fe(OH)(H_2O)_5]^{2+} + H^+}$, so the solution is acidic."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Ionic Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "When hydrogen chloride gas is passed through a saturated solution of common salt, pure sodium chloride crystallises out. This is because",
+    "options": [
+      "the extra $\\mathrm{Cl^-}$ ions make the ionic product $[\\mathrm{Na^+}][\\mathrm{Cl^-}]$ exceed the solubility product of NaCl",
+      "HCl reacts with NaCl to form an insoluble compound",
+      "HCl lowers the temperature of the solution sharply",
+      "HCl removes $\\mathrm{Na^+}$ ions as sodium hydride"
+    ],
+    "answer": 0,
+    "explanation": "This is the common ion effect: added $\\mathrm{Cl^-}$ raises the ionic product above $K_{sp}$, so NaCl precipitates, while soluble impurities stay in solution."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Ionic Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$K_{sp}$ of calcium fluoride, $\\mathrm{CaF_2}$, is $3.2 \\times 10^{-11}$. Its molar solubility in a 0.1 M solution of sodium fluoride is",
+    "options": [
+      "$3.2 \\times 10^{-10}$ mol/L",
+      "$8.0 \\times 10^{-10}$ mol/L",
+      "$2.0 \\times 10^{-4}$ mol/L",
+      "$3.2 \\times 10^{-9}$ mol/L"
+    ],
+    "answer": 3,
+    "explanation": "$[\\mathrm{F^-}] \\approx 0.1$ M from NaF, so $s = \\frac{K_{sp}}{(0.1)^2} = 3.2 \\times 10^{-9}$ mol/L."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Ionic Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "At 25 °C, $\\mathrm{p}K_a$ of hydrocyanic acid, HCN, is 9.30. The $\\mathrm{p}K_b$ of the cyanide ion, $\\mathrm{CN^-}$, is",
+    "options": [
+      "9.30",
+      "4.70",
+      "5.30",
+      "23.30"
+    ],
+    "answer": 1,
+    "explanation": "For a conjugate pair, $\\mathrm{p}K_a + \\mathrm{p}K_b = \\mathrm{p}K_w = 14$ at 25 °C, so $\\mathrm{p}K_b = 14 - 9.30 = 4.70$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Ionic Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A weak monoacidic base B has $K_b = 1.6 \\times 10^{-9}$. The pH of its 0.1 M aqueous solution at 25 °C is about ($\\log 1.26 = 0.10$)",
+    "options": [
+      "4.90",
+      "8.80",
+      "9.10",
+      "9.60"
+    ],
+    "answer": 2,
+    "explanation": "$[\\mathrm{OH^-}] = \\sqrt{K_bC} = \\sqrt{1.6 \\times 10^{-10}} = 1.26 \\times 10^{-5}$ M, so pOH $= 4.90$ and pH $= 9.10$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Ionic Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Assertion: An aqueous solution of sodium chloride is neutral. Reason: Sodium chloride is an ionic compound. Which of the following is correct?",
+    "options": [
+      "Both are true, and the reason explains the assertion",
+      "Both are true, but the reason does not explain the assertion",
+      "The assertion is true, but the reason is false",
+      "The assertion is false, but the reason is true"
+    ],
+    "answer": 1,
+    "explanation": "Both statements are true, but the solution is neutral because neither $\\mathrm{Na^+}$ (from a strong base) nor $\\mathrm{Cl^-}$ (from a strong acid) hydrolyses; being ionic does not explain it, since many ionic salts give acidic or basic solutions."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Ionic Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For $\\mathrm{H_2S}$, $K_{a1} = 1.0 \\times 10^{-7}$ and $K_{a2} = 1.3 \\times 10^{-13}$. A solution is 0.1 M in $\\mathrm{H_2S}$ and has been made 0.1 M in $\\mathrm{H^+}$ by adding HCl. The sulphide ion concentration in it is about",
+    "options": [
+      "$1.3 \\times 10^{-19}$ M",
+      "$1.3 \\times 10^{-13}$ M",
+      "$1.3 \\times 10^{-20}$ M",
+      "$1.3 \\times 10^{-18}$ M"
+    ],
+    "answer": 0,
+    "explanation": "$[\\mathrm{S^{2-}}] = \\frac{K_{a1}K_{a2}[\\mathrm{H_2S}]}{[\\mathrm{H^+}]^2} = \\frac{1.3 \\times 10^{-20} \\times 0.1}{0.01} = 1.3 \\times 10^{-19}$ M."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Ionic Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A solution at 25 °C has pH 10 and contains 0.01 M $\\mathrm{Mg^{2+}}$. Given $K_{sp}$ of $\\mathrm{Mg(OH)_2} = 1.2 \\times 10^{-11}$, which statement is correct?",
+    "options": [
+      "A precipitate forms, because the ionic product $1.0 \\times 10^{-10}$ is greater than $K_{sp}$",
+      "No precipitate forms, because the ionic product $1.0 \\times 10^{-22}$ is less than $K_{sp}$",
+      "A precipitate forms, because the ionic product $1.0 \\times 10^{-6}$ is greater than $K_{sp}$",
+      "No precipitate forms, because the ionic product $1.0 \\times 10^{-12}$ is less than $K_{sp}$"
+    ],
+    "answer": 0,
+    "explanation": "At pH 10, $[\\mathrm{OH^-}] = 10^{-4}$ M, so ionic product $= 0.01 \\times (10^{-4})^2 = 1.0 \\times 10^{-10}$, which exceeds $1.2 \\times 10^{-11}$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Ionic Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The pH of human blood is kept close to 7.4 mainly by the buffer pair",
+    "options": [
+      "$\\mathrm{CH_3COOH / CH_3COO^-}$",
+      "$\\mathrm{NH_4^+ / NH_3}$",
+      "$\\mathrm{H_2CO_3 / HCO_3^-}$",
+      "$\\mathrm{HCl / Cl^-}$"
+    ],
+    "answer": 2,
+    "explanation": "Carbonic acid and hydrogen carbonate form the main buffer of blood plasma; HCl/$\\mathrm{Cl^-}$ cannot buffer at all, as HCl is a strong acid."
+  }
+]

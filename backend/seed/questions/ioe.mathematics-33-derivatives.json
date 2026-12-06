@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $f(x) = \\frac{\\sin x}{x}$, then $f'\\left(\\frac{\\pi}{2}\\right)$ equals",
+    "options": [
+      "$-\\frac{4}{\\pi^2}$",
+      "$\\frac{4}{\\pi^2}$",
+      "$-\\frac{2}{\\pi}$",
+      "$0$"
+    ],
+    "answer": 0,
+    "explanation": "$f'(x) = \\frac{x\\cos x - \\sin x}{x^2}$. At $x = \\frac{\\pi}{2}$ this is $\\frac{0 - 1}{\\pi^2/4} = -\\frac{4}{\\pi^2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For every real $x$, the derivative of $f(x) = x|x|$ is",
+    "options": [
+      "$2x$",
+      "$|x|$",
+      "$2|x|$",
+      "$2x|x|$"
+    ],
+    "answer": 2,
+    "explanation": "For $x \\ge 0$, $f(x) = x^2$ and $f'(x) = 2x$; for $x < 0$, $f(x) = -x^2$ and $f'(x) = -2x$. Both cases (and $f'(0) = 0$) give $f'(x) = 2|x|$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $y = x^{x^2}$ for $x > 0$, then the value of $\\frac{dy}{dx}$ at $x = e$ is",
+    "options": [
+      "$e^{e^2 + 1}$",
+      "$2e^{e^2 + 1}$",
+      "$3e^{e^2 + 1}$",
+      "$3e^{e^2}$"
+    ],
+    "answer": 2,
+    "explanation": "$\\ln y = x^2\\ln x$, so $\\frac{1}{y}\\frac{dy}{dx} = 2x\\ln x + x$. At $x = e$: $\\frac{dy}{dx} = e^{e^2}(2e + e) = 3e^{e^2 + 1}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $y = \\tan x$, the second derivative $\\frac{d^2y}{dx^2}$ evaluated at $x = \\frac{\\pi}{4}$ equals",
+    "options": [
+      "$2$",
+      "$4$",
+      "$8$",
+      "$1$"
+    ],
+    "answer": 1,
+    "explanation": "$y' = \\sec^2 x$ and $y'' = 2\\sec^2 x\\tan x$. At $\\frac{\\pi}{4}$: $2 \\times 2 \\times 1 = 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The second derivative of $\\ln(1 + x^2)$ with respect to $x$ is",
+    "options": [
+      "$\\frac{2(1 - x^2)}{(1 + x^2)^2}$",
+      "$\\frac{2(x^2 - 1)}{(1 + x^2)^2}$",
+      "$\\frac{2}{(1 + x^2)^2}$",
+      "$-\\frac{4x^2}{(1 + x^2)^2}$"
+    ],
+    "answer": 0,
+    "explanation": "The first derivative is $\\frac{2x}{1 + x^2}$. By the quotient rule the second is $\\frac{2(1 + x^2) - 2x \\cdot 2x}{(1 + x^2)^2} = \\frac{2(1 - x^2)}{(1 + x^2)^2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The $n$th derivative of $e^{2x + 3}$ with respect to $x$ is",
+    "options": [
+      "$2^n e^{2x + 3}$",
+      "$e^{2x + 3}$",
+      "$2n\\,e^{2x + 3}$",
+      "$n!\\,e^{2x + 3}$"
+    ],
+    "answer": 0,
+    "explanation": "Each differentiation brings down a factor 2 and leaves $e^{2x + 3}$ unchanged, so after $n$ steps the result is $2^n e^{2x + 3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The derivative of $e^{\\sin x}$ with respect to $\\cos x$, for $0 < x < \\pi$, is",
+    "options": [
+      "$-e^{\\sin x}\\cot x$",
+      "$e^{\\sin x}\\cot x$",
+      "$-e^{\\sin x}\\tan x$",
+      "$e^{\\sin x}\\tan x$"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{d}{dx}e^{\\sin x} = e^{\\sin x}\\cos x$ and $\\frac{d}{dx}\\cos x = -\\sin x$. Dividing gives $-e^{\\sin x}\\cot x$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Let $g$ be the inverse function of $f(x) = x^5 + x$. The value of $g''(2)$ is",
+    "options": [
+      "$\\frac{5}{54}$",
+      "$-\\frac{5}{9}$",
+      "$-\\frac{5}{54}$",
+      "$-\\frac{1}{6}$"
+    ],
+    "answer": 2,
+    "explanation": "$f(1) = 2$, $f'(1) = 6$, $f''(1) = 20$. Differentiating $g'(y) = \\frac{1}{f'(g(y))}$ gives $g'' = -\\frac{f''}{(f')^3} = -\\frac{20}{216} = -\\frac{5}{54}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Functions $f$ and $g$ are differentiable, with $f(1) = 2$, $f'(1) = -1$, $g(1) = 3$ and $g'(1) = \\frac{1}{2}$. If $h(x) = f(x)\\,[g(x)]^2$, then $h'(1)$ equals",
+    "options": [
+      "$3$",
+      "$-3$",
+      "$-15$",
+      "$-9$"
+    ],
+    "answer": 1,
+    "explanation": "$h' = f'g^2 + 2fgg'$, so $h'(1) = (-1)(9) + 2(2)(3)\\left(\\frac{1}{2}\\right) = -9 + 6 = -3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For $x > 0$, the derivative of $\\log_2(3x)$ with respect to $x$ is",
+    "options": [
+      "$\\frac{3}{x\\ln 2}$",
+      "$\\frac{1}{3x\\ln 2}$",
+      "$\\frac{1}{x\\ln 2}$",
+      "$\\frac{\\ln 2}{x}$"
+    ],
+    "answer": 2,
+    "explanation": "$\\log_2(3x) = \\frac{\\ln 3 + \\ln x}{\\ln 2}$, whose derivative is $\\frac{1}{x\\ln 2}$; the factor 3 only adds a constant."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $x = t + \\frac{1}{t}$ and $y = t - \\frac{1}{t}$, then $\\frac{dy}{dx}$ equals",
+    "options": [
+      "$\\frac{y}{x}$",
+      "$\\frac{x}{y}$",
+      "$-\\frac{x}{y}$",
+      "$-\\frac{y}{x}$"
+    ],
+    "answer": 1,
+    "explanation": "$\\frac{dy}{dx} = \\frac{1 + 1/t^2}{1 - 1/t^2} = \\frac{t^2 + 1}{t^2 - 1}$, and $\\frac{x}{y} = \\frac{t^2 + 1}{t^2 - 1}$ as well."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The curve $x^2y + y^3 = 10$ passes through $(1, 2)$. The value of $\\frac{dy}{dx}$ there is",
+    "options": [
+      "$\\frac{4}{13}$",
+      "$-\\frac{4}{13}$",
+      "$-\\frac{1}{3}$",
+      "$-\\frac{13}{4}$"
+    ],
+    "answer": 1,
+    "explanation": "Differentiating: $2xy + x^2y' + 3y^2y' = 0$. At $(1, 2)$: $4 + y'(1 + 12) = 0$, so $y' = -\\frac{4}{13}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Along the curve $xy = 4$, the value of $\\frac{d^2y}{dx^2}$ when $x = 2$ is",
+    "options": [
+      "$-1$",
+      "$2$",
+      "$1$",
+      "$\\frac{1}{2}$"
+    ],
+    "answer": 2,
+    "explanation": "$y = \\frac{4}{x}$, so $y' = -\\frac{4}{x^2}$ and $y'' = \\frac{8}{x^3}$, which is $1$ at $x = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Using Leibniz's rule, the value at $x = 0$ of the tenth derivative of $x^2e^x$ is",
+    "options": [
+      "$90$",
+      "$45$",
+      "$20$",
+      "$100$"
+    ],
+    "answer": 0,
+    "explanation": "Only the terms where $x^2$ is differentiated twice survive at $x = 0$: $\\binom{10}{2} \\cdot 2 \\cdot e^0 = 45 \\times 2 = 90$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $|x| < \\frac{1}{2}$, the derivative of $\\sin^{-1}(3x - 4x^3)$ with respect to $x$ is",
+    "options": [
+      "$\\frac{1}{\\sqrt{1 - x^2}}$",
+      "$\\frac{3}{\\sqrt{1 - x^2}}$",
+      "$-\\frac{3}{\\sqrt{1 - x^2}}$",
+      "$\\frac{3}{1 + x^2}$"
+    ],
+    "answer": 1,
+    "explanation": "Put $x = \\sin\\theta$ with $|\\theta| < \\frac{\\pi}{6}$: $3x - 4x^3 = \\sin 3\\theta$, so the function is $3\\theta = 3\\sin^{-1}x$, with derivative $\\frac{3}{\\sqrt{1 - x^2}}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For $x < 0$, the derivative of $\\cos^{-1}\\left(\\frac{1 - x^2}{1 + x^2}\\right)$ with respect to $x$ is",
+    "options": [
+      "$\\frac{2}{1 + x^2}$",
+      "$-\\frac{2}{1 + x^2}$",
+      "$-\\frac{1}{1 + x^2}$",
+      "$\\frac{1}{1 + x^2}$"
+    ],
+    "answer": 1,
+    "explanation": "With $x = \\tan\\theta$, $-\\frac{\\pi}{2} < \\theta < 0$, the expression is $\\cos^{-1}(\\cos 2\\theta) = -2\\theta = -2\\tan^{-1}x$, because $-2\\theta$ lies in $(0, \\pi)$. Its derivative is $-\\frac{2}{1 + x^2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The derivative of $\\tan^{-1}x$ with respect to $\\cot^{-1}x$ is",
+    "options": [
+      "$1$",
+      "$0$",
+      "$-\\frac{1}{1 + x^2}$",
+      "$-1$"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{d}{dx}\\tan^{-1}x = \\frac{1}{1 + x^2}$ and $\\frac{d}{dx}\\cot^{-1}x = -\\frac{1}{1 + x^2}$; their ratio is $-1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $f(x) = |\\ln x|$ for $x > 0$, then $f'\\left(\\frac{1}{2}\\right)$ equals",
+    "options": [
+      "$2$",
+      "$-2$",
+      "$-\\frac{1}{2}$",
+      "$\\frac{1}{2}$"
+    ],
+    "answer": 1,
+    "explanation": "For $0 < x < 1$, $\\ln x < 0$, so $f(x) = -\\ln x$ and $f'(x) = -\\frac{1}{x}$, which is $-2$ at $x = \\frac{1}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The value of $\\lim_{h \\to 0} \\frac{\\cos(x + h) - \\cos x}{h}$ is",
+    "options": [
+      "$-\\sin x$",
+      "$\\sin x$",
+      "$\\cos x$",
+      "$-\\cos x$"
+    ],
+    "answer": 0,
+    "explanation": "The limit is the derivative of $\\cos x$ from first principles: $\\cos(x + h) - \\cos x = -2\\sin\\left(x + \\frac{h}{2}\\right)\\sin\\frac{h}{2}$, and dividing by $h$ and letting $h \\to 0$ gives $-\\sin x$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A differentiable function $f$ has $f(4) = 3$ and $f'(4) = -2$. The value of $\\lim_{h \\to 0} \\frac{[f(4 + h)]^2 - 9}{h}$ is",
+    "options": [
+      "$-12$",
+      "$12$",
+      "$-6$",
+      "$4$"
+    ],
+    "answer": 0,
+    "explanation": "The limit is the derivative of $[f(x)]^2$ at $x = 4$, which is $2f(4)f'(4) = 2(3)(-2) = -12$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $f(x) = 1 + x + \\frac{x^2}{2!} + \\frac{x^3}{3!} + \\cdots + \\frac{x^{100}}{100!}$, then $f'(x) - f(x)$ equals",
+    "options": [
+      "$\\frac{x^{100}}{100!}$",
+      "$0$",
+      "$-\\frac{x^{100}}{100!}$",
+      "$-\\frac{x^{99}}{99!}$"
+    ],
+    "answer": 2,
+    "explanation": "$f'(x) = 1 + x + \\cdots + \\frac{x^{99}}{99!}$, which is $f(x)$ without its last term. So $f'(x) - f(x) = -\\frac{x^{100}}{100!}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $y = (1 + x)(1 + x^2)(1 + x^4)(1 + x^8)$, then the value of $\\frac{dy}{dx}$ at $x = 1$ is",
+    "options": [
+      "$15$",
+      "$120$",
+      "$64$",
+      "$128$"
+    ],
+    "answer": 1,
+    "explanation": "Expanding, $y = 1 + x + x^2 + \\cdots + x^{15}$, so $y'(1) = 1 + 2 + \\cdots + 15 = 120$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $y = Ae^{2x} + Be^{-x}$, where $A$ and $B$ are arbitrary constants, then $y$ satisfies",
+    "options": [
+      "$\\frac{d^2y}{dx^2} - \\frac{dy}{dx} - 2y = 0$",
+      "$\\frac{d^2y}{dx^2} + \\frac{dy}{dx} - 2y = 0$",
+      "$\\frac{d^2y}{dx^2} - \\frac{dy}{dx} + 2y = 0$",
+      "$\\frac{d^2y}{dx^2} + \\frac{dy}{dx} + 2y = 0$"
+    ],
+    "answer": 0,
+    "explanation": "$e^{2x}$ and $e^{-x}$ correspond to $m = 2$ and $m = -1$, the roots of $m^2 - m - 2 = 0$. Hence $y'' - y' - 2y = 0$ for every $A$ and $B$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Here $x^\\circ$ means $x$ degrees. The derivative of $\\sin x^\\circ$ with respect to $x$ is",
+    "options": [
+      "$\\cos x^\\circ$",
+      "$\\frac{\\pi}{180}\\cos x^\\circ$",
+      "$\\frac{180}{\\pi}\\cos x^\\circ$",
+      "$-\\frac{\\pi}{180}\\cos x^\\circ$"
+    ],
+    "answer": 1,
+    "explanation": "$\\sin x^\\circ = \\sin\\frac{\\pi x}{180}$, so by the chain rule its derivative is $\\frac{\\pi}{180}\\cos\\frac{\\pi x}{180} = \\frac{\\pi}{180}\\cos x^\\circ$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For a constant $a$ and values of $x$ with $ax < 1$, the derivative of $\\tan^{-1}\\left(\\frac{a + x}{1 - ax}\\right)$ with respect to $x$ is",
+    "options": [
+      "$\\frac{1 + a}{1 + x^2}$",
+      "$\\frac{a}{1 + a^2x^2}$",
+      "$\\frac{1}{1 + a^2} + \\frac{1}{1 + x^2}$",
+      "$\\frac{1}{1 + x^2}$"
+    ],
+    "answer": 3,
+    "explanation": "For $ax < 1$, $\\tan^{-1}\\left(\\frac{a + x}{1 - ax}\\right) = \\tan^{-1}a + \\tan^{-1}x$. The first term is constant, so the derivative is $\\frac{1}{1 + x^2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The 2027th derivative of $\\cos x$ with respect to $x$ is",
+    "options": [
+      "$\\sin x$",
+      "$-\\sin x$",
+      "$\\cos x$",
+      "$-\\cos x$"
+    ],
+    "answer": 0,
+    "explanation": "The derivatives of $\\cos x$ repeat every 4 steps: $-\\sin x, -\\cos x, \\sin x, \\cos x$. Since $2027 = 4 \\times 506 + 3$, the 2027th derivative equals the third, $\\sin x$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $x = \\cos t$ and $y = \\sin t$, where $0 < t < \\pi$, then $\\frac{d^2y}{dx^2}$ equals",
+    "options": [
+      "$\\operatorname{cosec}^3 t$",
+      "$-\\operatorname{cosec}^3 t$",
+      "$-\\operatorname{cosec}^2 t$",
+      "$\\operatorname{cosec}^2 t$"
+    ],
+    "answer": 1,
+    "explanation": "$\\frac{dy}{dx} = \\frac{\\cos t}{-\\sin t} = -\\cot t$. Then $\\frac{d^2y}{dx^2} = \\frac{d}{dt}(-\\cot t) \\div \\frac{dx}{dt} = \\frac{\\operatorname{cosec}^2 t}{-\\sin t} = -\\operatorname{cosec}^3 t$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The curve $e^{xy} = x + y$ passes through $(0, 1)$. At that point $\\frac{dy}{dx}$ equals",
+    "options": [
+      "$1$",
+      "$-1$",
+      "$0$",
+      "$\\frac{1}{2}$"
+    ],
+    "answer": 2,
+    "explanation": "Differentiating: $e^{xy}(y + xy') = 1 + y'$. At $(0, 1)$: $1 \\cdot (1 + 0) = 1 + y'$, so $y' = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $\\ln(xy) = x + y$, where $x, y > 0$, then $\\frac{dy}{dx}$ equals",
+    "options": [
+      "$\\frac{y(1 - x)}{x(1 - y)}$",
+      "$\\frac{y(x - 1)}{x(1 - y)}$",
+      "$\\frac{x(y - 1)}{y(1 - x)}$",
+      "$\\frac{x(1 - y)}{y(x - 1)}$"
+    ],
+    "answer": 1,
+    "explanation": "$\\ln x + \\ln y = x + y$ gives $\\frac{1}{x} + \\frac{y'}{y} = 1 + y'$, so $y'\\left(\\frac{1}{y} - 1\\right) = 1 - \\frac{1}{x}$ and $y' = \\frac{y(x - 1)}{x(1 - y)}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $u = \\sin^{-1}\\left(\\frac{x^2 + y^2}{x + y}\\right)$, then $x\\frac{\\partial u}{\\partial x} + y\\frac{\\partial u}{\\partial y}$ equals",
+    "options": [
+      "$u$",
+      "$2\\tan u$",
+      "$\\sin u$",
+      "$\\tan u$"
+    ],
+    "answer": 3,
+    "explanation": "$\\sin u = \\frac{x^2 + y^2}{x + y}$ is homogeneous of degree 1, so by Euler's theorem $x(\\sin u)_x + y(\\sin u)_y = \\sin u$, that is $\\cos u\\,(xu_x + yu_y) = \\sin u$, giving $\\tan u$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The derivative of $\\sinh^2 x$ with respect to $x$ is",
+    "options": [
+      "$\\cosh 2x$",
+      "$2\\sinh x$",
+      "$-\\sinh 2x$",
+      "$\\sinh 2x$"
+    ],
+    "answer": 3,
+    "explanation": "By the chain rule, $\\frac{d}{dx}\\sinh^2 x = 2\\sinh x\\cosh x = \\sinh 2x$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $y = (\\ln x)^x$ for $x > 1$, then the value of $\\frac{dy}{dx}$ at $x = e$ is",
+    "options": [
+      "$1$",
+      "$e$",
+      "$0$",
+      "$\\frac{1}{e}$"
+    ],
+    "answer": 0,
+    "explanation": "$\\ln y = x\\ln(\\ln x)$, so $\\frac{y'}{y} = \\ln(\\ln x) + \\frac{1}{\\ln x}$. At $x = e$: $y = 1$ and $\\frac{y'}{y} = 0 + 1$, so $y' = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $f(x) = (x - 1)(x - 2)(x - 3)(x - 5)$, then $f'(1)$ equals",
+    "options": [
+      "$8$",
+      "$0$",
+      "$-8$",
+      "$30$"
+    ],
+    "answer": 2,
+    "explanation": "In the product rule every term containing the factor $(x - 1)$ vanishes at $x = 1$, leaving $(1 - 2)(1 - 3)(1 - 5) = -8$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A function $f$ satisfies $f'(x) = \\sin(x^2)$ for every real $x$. If $y = f(x^3)$, then $\\frac{dy}{dx}$ equals",
+    "options": [
+      "$\\sin(x^6)$",
+      "$3x^2\\sin(x^6)$",
+      "$3x^2\\sin(x^2)$",
+      "$3x^2\\cos(x^6)$"
+    ],
+    "answer": 1,
+    "explanation": "By the chain rule, $\\frac{dy}{dx} = f'(x^3) \\cdot 3x^2 = \\sin\\left((x^3)^2\\right) \\cdot 3x^2 = 3x^2\\sin(x^6)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $y = |\\cos x| + |\\sin x|$, then the value of $\\frac{dy}{dx}$ at $x = \\frac{2\\pi}{3}$ is",
+    "options": [
+      "$\\frac{\\sqrt{3} + 1}{2}$",
+      "$\\frac{1 - \\sqrt{3}}{2}$",
+      "$-\\frac{\\sqrt{3} + 1}{2}$",
+      "$\\frac{\\sqrt{3} - 1}{2}$"
+    ],
+    "answer": 3,
+    "explanation": "Near $\\frac{2\\pi}{3}$, $\\cos x < 0$ and $\\sin x > 0$, so $y = -\\cos x + \\sin x$ and $y' = \\sin x + \\cos x = \\frac{\\sqrt{3}}{2} - \\frac{1}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For $0 < x < \\frac{\\pi}{4}$, the derivative of $\\sqrt{\\frac{1 - \\sin 2x}{1 + \\sin 2x}}$ with respect to $x$ is",
+    "options": [
+      "$\\sec^2\\left(\\frac{\\pi}{4} - x\\right)$",
+      "$-\\operatorname{cosec}^2\\left(\\frac{\\pi}{4} - x\\right)$",
+      "$-\\sec^2\\left(\\frac{\\pi}{4} - x\\right)$",
+      "$-2\\sec^2\\left(\\frac{\\pi}{4} - x\\right)$"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{1 - \\sin 2x}{1 + \\sin 2x} = \\frac{(\\cos x - \\sin x)^2}{(\\cos x + \\sin x)^2}$, so the function is $\\frac{\\cos x - \\sin x}{\\cos x + \\sin x} = \\tan\\left(\\frac{\\pi}{4} - x\\right)$, whose derivative is $-\\sec^2\\left(\\frac{\\pi}{4} - x\\right)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For $x > 0$, the derivative of $x^2$ with respect to $\\ln x$ is",
+    "options": [
+      "$2x$",
+      "$2$",
+      "$\\frac{2}{x^2}$",
+      "$2x^2$"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{d(x^2)}{d(\\ln x)} = \\frac{2x}{1/x} = 2x^2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $y = \\sec x + \\tan x$, then $\\frac{dy}{dx}$ equals",
+    "options": [
+      "$y\\tan x$",
+      "$y\\sec x$",
+      "$y^2$",
+      "$y\\cos x$"
+    ],
+    "answer": 1,
+    "explanation": "$y' = \\sec x\\tan x + \\sec^2 x = \\sec x(\\tan x + \\sec x) = y\\sec x$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The equation of the tangent to the circle $x^2 + y^2 = 25$ at the point $(3, 4)$ is",
+    "options": [
+      "$4x + 3y = 24$",
+      "$4x - 3y = 0$",
+      "$3x - 4y + 7 = 0$",
+      "$3x + 4y = 25$"
+    ],
+    "answer": 3,
+    "explanation": "Slope $= -\\frac{x}{y} = -\\frac{3}{4}$, so $y - 4 = -\\frac{3}{4}(x - 3)$, that is $3x + 4y = 25$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The equation of the normal to the curve $xy = 4$ at the point $(2, 2)$ is",
+    "options": [
+      "$y = x$",
+      "$x + y = 4$",
+      "$y = 2x - 2$",
+      "$x = 2y - 2$"
+    ],
+    "answer": 0,
+    "explanation": "$y = \\frac{4}{x}$ gives $y' = -\\frac{4}{x^2} = -1$ at $x = 2$, so the normal has slope $1$ and passes through $(2, 2)$: $y = x$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The tangent to the curve $y = x^2 - 4x + 5$ that is parallel to the line $y = 2x$ has the equation",
+    "options": [
+      "$y = 2x + 4$",
+      "$y = 2x - 2$",
+      "$y = 2x - 4$",
+      "$y = 2x - 5$"
+    ],
+    "answer": 2,
+    "explanation": "$y' = 2x - 4 = 2$ gives $x = 3$, $y = 2$. The tangent is $y - 2 = 2(x - 3)$, that is $y = 2x - 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The line $y = mx + 1$ touches the curve $y = x^2 + 2$. The possible values of $m$ are",
+    "options": [
+      "$\\pm 1$",
+      "$\\pm 2$",
+      "$2$ only",
+      "$\\pm 4$"
+    ],
+    "answer": 1,
+    "explanation": "For a single common point, $x^2 - mx + 1 = 0$ must have equal roots: $m^2 - 4 = 0$, so $m = \\pm 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The points of the ellipse $\\frac{x^2}{9} + \\frac{y^2}{16} = 1$ at which the tangent is parallel to the $x$-axis are",
+    "options": [
+      "$(0, \\pm 4)$",
+      "$(\\pm 3, 0)$",
+      "$(0, \\pm 3)$",
+      "$(\\pm 4, 0)$"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{dy}{dx} = -\\frac{16x}{9y}$, which is zero when $x = 0$; then $y^2 = 16$, giving $(0, \\pm 4)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The tangent to $y = e^x$ at the point where the curve crosses the $y$-axis meets the $x$-axis at",
+    "options": [
+      "$(1, 0)$",
+      "$(-1, 0)$",
+      "$(-e, 0)$",
+      "$\\left(-\\frac{1}{e}, 0\\right)$"
+    ],
+    "answer": 1,
+    "explanation": "At $(0, 1)$ the slope is $e^0 = 1$, so the tangent is $y = x + 1$, which meets $y = 0$ at $x = -1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The curve $y = ax^2 + bx$ passes through $(1, 2)$, and its tangent at that point has slope $5$. Then",
+    "options": [
+      "$a = -1$ and $b = 3$",
+      "$a = 3$ and $b = -1$",
+      "$a = 2$ and $b = 0$",
+      "$a = \\frac{5}{2}$ and $b = -\\frac{1}{2}$"
+    ],
+    "answer": 1,
+    "explanation": "$a + b = 2$ (the point) and $2a + b = 5$ (the slope $y' = 2ax + b$ at $x = 1$). Subtracting gives $a = 3$, then $b = -1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $a > 0$, the parabolas $y^2 = 4ax$ and $x^2 = 4ay$ meet at the origin. The angle between them at the origin is",
+    "options": [
+      "$45^\\circ$",
+      "$90^\\circ$",
+      "$60^\\circ$",
+      "$0^\\circ$"
+    ],
+    "answer": 1,
+    "explanation": "At the origin the tangent to $y^2 = 4ax$ is the $y$-axis and the tangent to $x^2 = 4ay$ is the $x$-axis, so the curves cross at right angles."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The equation of the tangent to the curve $x^{2/3} + y^{2/3} = 2$ at the point $(1, 1)$ is",
+    "options": [
+      "$x - y = 0$",
+      "$2x + y = 3$",
+      "$x + 2y = 3$",
+      "$x + y = 2$"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{2}{3}x^{-1/3} + \\frac{2}{3}y^{-1/3}y' = 0$ gives $y' = -\\left(\\frac{y}{x}\\right)^{1/3} = -1$ at $(1, 1)$. So $y - 1 = -(x - 1)$, that is $x + y = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The equation of the normal to the parabola $y^2 = 12x$ at the point $(3, -6)$ is",
+    "options": [
+      "$y = x - 9$",
+      "$x + y + 3 = 0$",
+      "$y = 2x - 12$",
+      "$x - 2y = 15$"
+    ],
+    "answer": 0,
+    "explanation": "$2yy' = 12$ gives $y' = \\frac{6}{y} = -1$ at $(3, -6)$, so the normal has slope $1$: $y + 6 = x - 3$, that is $y = x - 9$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A curve is given by $x = t^2$, $y = 2t$. The tangent at the point where $t = 2$ is",
+    "options": [
+      "$2x - y - 4 = 0$",
+      "$x + 2y - 12 = 0$",
+      "$x - 2y + 4 = 0$",
+      "$x - y = 0$"
+    ],
+    "answer": 2,
+    "explanation": "At $t = 2$ the point is $(4, 4)$ and $\\frac{dy}{dx} = \\frac{2}{2t} = \\frac{1}{2}$. So $y - 4 = \\frac{1}{2}(x - 4)$, that is $x - 2y + 4 = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A balloon rises vertically at 3 m/s from a point on level ground. An observer stands on the ground 40 m from that point. When the balloon is 30 m high, its angle of elevation as seen by the observer increases at (in radians per second)",
+    "options": [
+      "$0.048$",
+      "$0.075$",
+      "$0.06$",
+      "$0.027$"
+    ],
+    "answer": 0,
+    "explanation": "$\\tan\\theta = \\frac{h}{40}$, so $\\sec^2\\theta\\,\\frac{d\\theta}{dt} = \\frac{3}{40}$. At $h = 30$, $\\cos\\theta = \\frac{40}{50}$, so $\\frac{d\\theta}{dt} = \\frac{3}{40} \\times \\frac{16}{25} = 0.048$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A particle moves in a plane with $x = t^2$ and $y = t^3$ at time $t$. Its speed at $t = 1$ is",
+    "options": [
+      "$5$",
+      "$13$",
+      "$\\sqrt{13}$",
+      "$\\sqrt{5}$"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{dx}{dt} = 2t = 2$ and $\\frac{dy}{dt} = 3t^2 = 3$ at $t = 1$, so the speed is $\\sqrt{2^2 + 3^2} = \\sqrt{13}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The total cost of making $x$ units of an item is $C(x) = 2x^3 - 3x^2 + 40x + 100$ rupees. The marginal cost, $C'(x)$, when $x = 5$ is",
+    "options": [
+      "Rs. 160",
+      "Rs. 475",
+      "Rs. 190",
+      "Rs. 130"
+    ],
+    "answer": 0,
+    "explanation": "$C'(x) = 6x^2 - 6x + 40$, so $C'(5) = 150 - 30 + 40 = 160$ rupees."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The rate of change of the volume of a sphere with respect to its surface area, when the radius is 6 cm, is (in cm)",
+    "options": [
+      "$6$",
+      "$12$",
+      "$3$",
+      "$2$"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{dV}{dS} = \\frac{dV/dr}{dS/dr} = \\frac{4\\pi r^2}{8\\pi r} = \\frac{r}{2} = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For a gas at constant temperature, $pV = 400$ in suitable units. When $V = 20$ and $V$ is increasing at 4 units per second, the pressure $p$ is changing at (units per second)",
+    "options": [
+      "$-4$",
+      "$4$",
+      "$-80$",
+      "$-20$"
+    ],
+    "answer": 0,
+    "explanation": "$p = \\frac{400}{V}$, so $\\frac{dp}{dt} = -\\frac{400}{V^2}\\frac{dV}{dt} = -\\frac{400}{400} \\times 4 = -4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A particle moves on a line so that its displacement after $t$ seconds is $s = t^3 - 3t^2 + 5$ metres. Its velocity at the instant its acceleration is zero is (in m/s)",
+    "options": [
+      "$3$",
+      "$0$",
+      "$1$",
+      "$-3$"
+    ],
+    "answer": 3,
+    "explanation": "$a = 6t - 6 = 0$ at $t = 1$, and $v = 3t^2 - 6t = 3 - 6 = -3$ m/s there."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A particle moves on a straight line so that its velocity $v$ (in m/s) at displacement $s$ (in m) is $v = \\sqrt{2s + 1}$. Its acceleration (in m/s$^2$) is",
+    "options": [
+      "$2$ at every position",
+      "$\\frac{1}{\\sqrt{2s + 1}}$",
+      "$1$ at every position",
+      "$\\sqrt{2s + 1}$"
+    ],
+    "answer": 2,
+    "explanation": "Acceleration $= v\\frac{dv}{ds} = \\sqrt{2s + 1} \\cdot \\frac{1}{\\sqrt{2s + 1}} = 1$, the same at every position."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The function $f(x) = xe^x$ is decreasing on the interval",
+    "options": [
+      "$(-1, \\infty)$",
+      "$(-\\infty, -1)$",
+      "$(-\\infty, 0)$",
+      "$(0, \\infty)$"
+    ],
+    "answer": 1,
+    "explanation": "$f'(x) = (1 + x)e^x$, which is negative exactly when $x < -1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The function $f(x) = \\tan^{-1}x - x$ is",
+    "options": [
+      "increasing on the whole real line",
+      "increasing on $(0, \\infty)$ and decreasing on $(-\\infty, 0)$",
+      "decreasing on the whole real line",
+      "decreasing on $(0, \\infty)$ and increasing on $(-\\infty, 0)$"
+    ],
+    "answer": 2,
+    "explanation": "$f'(x) = \\frac{1}{1 + x^2} - 1 = -\\frac{x^2}{1 + x^2}$, which is negative except at the single point $x = 0$, so $f$ decreases on all of $\\mathbb{R}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of these functions is increasing on the interval $\\left(0, \\frac{\\pi}{2}\\right)$?",
+    "options": [
+      "$\\cos x$",
+      "$\\cot x$",
+      "$\\tan x$",
+      "$\\cos 2x$"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{d}{dx}\\tan x = \\sec^2 x > 0$, while $\\cos x$, $\\cot x$ and $\\cos 2x$ all have negative derivatives on $\\left(0, \\frac{\\pi}{2}\\right)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement is true for every $x > 0$?",
+    "options": [
+      "$\\ln(1 + x) > x$",
+      "$\\ln(1 + x) < x - \\frac{x^2}{2}$",
+      "$\\ln(1 + x) < x$",
+      "$e^x < 1 + x$"
+    ],
+    "answer": 2,
+    "explanation": "Let $g(x) = x - \\ln(1 + x)$. Then $g(0) = 0$ and $g'(x) = \\frac{x}{1 + x} > 0$ for $x > 0$, so $g(x) > 0$, that is $\\ln(1 + x) < x$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Assertion: $f(x) = x^3$ is strictly increasing on the whole real line. Reason: $f'(x) > 0$ for every real $x$. Which is correct?",
+    "options": [
+      "Both are true, and the reason explains the assertion",
+      "Both are true, but the reason does not explain the assertion",
+      "The assertion is false, but the reason is true",
+      "The assertion is true, but the reason is false"
+    ],
+    "answer": 3,
+    "explanation": "$x^3$ is strictly increasing because $a < b$ implies $a^3 < b^3$, so the assertion is true. But $f'(0) = 0$, so the reason is false."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Since $f(x) = \\frac{\\ln x}{x}$ is decreasing for $x > e$, which of these is correct?",
+    "options": [
+      "$\\pi^e > e^\\pi$",
+      "$3^4 < 4^3$",
+      "$e^\\pi > \\pi^e$",
+      "$2^5 < 5^2$"
+    ],
+    "answer": 2,
+    "explanation": "$\\pi > e$ gives $\\frac{\\ln \\pi}{\\pi} < \\frac{\\ln e}{e}$, that is $e\\ln\\pi < \\pi$, so $\\pi^e < e^\\pi$. (Also $3^4 = 81 > 64$ and $2^5 = 32 > 25$.)"
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $x > 0$, the greatest value of $xe^{-2x}$ is",
+    "options": [
+      "$\\frac{1}{e}$",
+      "$\\frac{1}{4e}$",
+      "$\\frac{1}{2e}$",
+      "$\\frac{2}{e}$"
+    ],
+    "answer": 2,
+    "explanation": "$f'(x) = e^{-2x}(1 - 2x) = 0$ at $x = \\frac{1}{2}$, where $f$ changes from increasing to decreasing. The greatest value is $\\frac{1}{2}e^{-1} = \\frac{1}{2e}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "On the positive real numbers, the function $g(x) = 3x^2 + \\frac{48}{x}$ reaches its least value when $x$ equals",
+    "options": [
+      "$4$",
+      "$2\\sqrt{2}$",
+      "$\\sqrt[3]{16}$",
+      "$2$"
+    ],
+    "answer": 3,
+    "explanation": "$g'(x) = 6x - \\frac{48}{x^2} = 0$ gives $x^3 = 8$, so $x = 2$; $g''(2) = 6 + \\frac{96}{8} > 0$, so this is the least value."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $x \\ge 0$, the greatest value of $x - x^3$ is",
+    "options": [
+      "$\\frac{1}{\\sqrt{3}}$",
+      "$\\frac{\\sqrt{3}}{9}$",
+      "$\\frac{2}{3}$",
+      "$\\frac{2\\sqrt{3}}{9}$"
+    ],
+    "answer": 3,
+    "explanation": "$1 - 3x^2 = 0$ at $x = \\frac{1}{\\sqrt{3}}$, giving $\\frac{1}{\\sqrt{3}} - \\frac{1}{3\\sqrt{3}} = \\frac{2}{3\\sqrt{3}} = \\frac{2\\sqrt{3}}{9}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A right circular cylinder is inscribed in a sphere of radius $3\\sqrt{3}$ cm. For the cylinder to have the greatest volume, its height must be (in cm)",
+    "options": [
+      "$3\\sqrt{3}$",
+      "$3\\sqrt{6}$",
+      "$2\\sqrt{3}$",
+      "$6$"
+    ],
+    "answer": 3,
+    "explanation": "With height $h$, the base radius satisfies $r^2 = 27 - \\frac{h^2}{4}$, so $V = \\pi\\left(27h - \\frac{h^3}{4}\\right)$. $V' = \\pi\\left(27 - \\frac{3h^2}{4}\\right) = 0$ gives $h^2 = 36$, $h = 6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "An isosceles triangle is inscribed in a circle of radius 2 cm. The greatest area it can have is (in square cm)",
+    "options": [
+      "$4$",
+      "$2\\sqrt{3}$",
+      "$6\\sqrt{3}$",
+      "$3\\sqrt{3}$"
+    ],
+    "answer": 3,
+    "explanation": "Let the base be at distance $d$ from the centre, opposite the apex. Area $= (2 + d)\\sqrt{4 - d^2}$; its derivative vanishes at $d = 1$, giving $3\\sqrt{3}$ (the equilateral triangle)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A right circular cone has slant height $6\\sqrt{3}$ cm. Its greatest possible volume is (in cubic cm)",
+    "options": [
+      "$432\\pi$",
+      "$144\\pi$",
+      "$108\\pi$",
+      "$72\\pi$"
+    ],
+    "answer": 1,
+    "explanation": "$r^2 = 108 - h^2$, so $V = \\frac{\\pi}{3}(108h - h^3)$. $V' = 0$ gives $h = 6$, $r^2 = 72$, and $V = \\frac{\\pi}{3}(72)(6) = 144\\pi$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A cylindrical tank with a bottom but no lid must hold a fixed volume. For the least area of metal sheet, its height $h$ and base radius $r$ are related by",
+    "options": [
+      "$h = 2r$",
+      "$h = \\frac{r}{2}$",
+      "$h = 3r$",
+      "$h = r$"
+    ],
+    "answer": 3,
+    "explanation": "$S = \\pi r^2 + 2\\pi rh$ with $\\pi r^2h = V$ gives $S = \\pi r^2 + \\frac{2V}{r}$. $S' = 2\\pi r - \\frac{2V}{r^2} = 0$ gives $V = \\pi r^3$, so $h = r$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The greatest value of $f(x) = x^4 - 8x^2 + 3$ on the interval $[-1, 3]$ is",
+    "options": [
+      "$3$",
+      "$-13$",
+      "$-4$",
+      "$12$"
+    ],
+    "answer": 3,
+    "explanation": "$f'(x) = 4x(x^2 - 4)$; the critical points in the interval are $0$ and $2$. Comparing $f(-1) = -4$, $f(0) = 3$, $f(2) = -13$, $f(3) = 12$, the greatest is $12$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The function $f(x) = ax^3 + bx$ has a local minimum value of $-2$ at $x = 1$. Then",
+    "options": [
+      "$a = 1$ and $b = -3$",
+      "$a = -1$ and $b = 3$",
+      "$a = 2$ and $b = -6$",
+      "$a = 1$ and $b = -1$"
+    ],
+    "answer": 0,
+    "explanation": "$f'(1) = 3a + b = 0$ and $f(1) = a + b = -2$ give $a = 1$, $b = -3$; then $f''(1) = 6 > 0$, confirming a minimum."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The number of points at which $f(x) = x^4 - 2x^2$ has a local maximum or a local minimum is",
+    "options": [
+      "$2$",
+      "$3$",
+      "$1$",
+      "$4$"
+    ],
+    "answer": 1,
+    "explanation": "$f'(x) = 4x(x - 1)(x + 1)$ changes sign at each of $-1, 0, 1$: minima at $\\pm 1$ and a maximum at $0$, so three points."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The function $f(x) = (x - 1)^2(x - 2)^3$ has a local minimum at",
+    "options": [
+      "$x = \\frac{7}{5}$",
+      "$x = 1$",
+      "$x = 2$",
+      "$x = \\frac{3}{2}$"
+    ],
+    "answer": 0,
+    "explanation": "$f'(x) = (x - 1)(x - 2)^2(5x - 7)$. It changes from $-$ to $+$ only at $x = \\frac{7}{5}$; at $x = 1$ it goes $+$ to $-$ (a maximum), and at $x = 2$ it does not change sign."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A rectangle with sides parallel to the axes is inscribed in the ellipse $\\frac{x^2}{16} + \\frac{y^2}{9} = 1$. Its greatest possible area is (in square units)",
+    "options": [
+      "$12$",
+      "$48$",
+      "$12\\pi$",
+      "$24$"
+    ],
+    "answer": 3,
+    "explanation": "With a corner at $(4\\cos\\theta, 3\\sin\\theta)$ the area is $4 \\cdot 4\\cos\\theta \\cdot 3\\sin\\theta = 24\\sin 2\\theta$, greatest ($24$) at $\\theta = \\frac{\\pi}{4}$; differentiating gives the same."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A metal sheet 12 cm wide is bent along two lines parallel to its length, turning up equal strips on both sides at right angles to form an open gutter of rectangular cross-section. The greatest possible cross-sectional area is (in square cm)",
+    "options": [
+      "$36$",
+      "$16$",
+      "$27$",
+      "$18$"
+    ],
+    "answer": 3,
+    "explanation": "If each side strip is $x$ cm, the area is $x(12 - 2x)$; its derivative $12 - 4x$ vanishes at $x = 3$, giving $3 \\times 6 = 18$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Real numbers $x$ and $y$ satisfy $x + 2y = 5$. The least value of $x^2 + y^2$ is",
+    "options": [
+      "$\\sqrt{5}$",
+      "$5$",
+      "$\\frac{25}{3}$",
+      "$\\frac{25}{4}$"
+    ],
+    "answer": 1,
+    "explanation": "Put $x = 5 - 2y$: $f(y) = (5 - 2y)^2 + y^2$, $f'(y) = 10y - 20 = 0$ at $y = 2$, $x = 1$. The least value is $1 + 4 = 5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The greatest slope of a tangent to the curve $y = -x^3 + 3x^2 + 9x - 27$ is",
+    "options": [
+      "$9$",
+      "$12$",
+      "$15$",
+      "$6$"
+    ],
+    "answer": 1,
+    "explanation": "The slope is $m(x) = -3x^2 + 6x + 9$; $m'(x) = -6x + 6 = 0$ at $x = 1$ with $m'' < 0$, so the greatest slope is $-3 + 6 + 9 = 12$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Rolle's theorem is applied to $f(x) = x^2(3 - x)$ on $[0, 3]$. The value of $c$ in $(0, 3)$ with $f'(c) = 0$ is",
+    "options": [
+      "$2$",
+      "$\\frac{3}{2}$",
+      "$1$",
+      "$\\frac{5}{2}$"
+    ],
+    "answer": 0,
+    "explanation": "$f(0) = f(3) = 0$. $f'(x) = 6x - 3x^2 = 3x(2 - x)$, which vanishes inside the interval only at $x = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For $f(x) = x^3$ on the interval $[0, 3]$, the value of $c$ given by Lagrange's mean value theorem is",
+    "options": [
+      "$\\sqrt{3}$",
+      "$\\frac{3}{2}$",
+      "$\\sqrt{2}$",
+      "$1$"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{f(3) - f(0)}{3 - 0} = 9 = 3c^2$ gives $c^2 = 3$, so $c = \\sqrt{3}$, which lies in $(0, 3)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The function $f(x) = x + \\frac{1}{x}$ takes equal values at $x = \\frac{1}{2}$ and $x = 2$. The point $c$ in $\\left(\\frac{1}{2}, 2\\right)$ given by Rolle's theorem is",
+    "options": [
+      "$\\frac{5}{4}$",
+      "$\\frac{3}{2}$",
+      "$1$",
+      "$\\sqrt{2}$"
+    ],
+    "answer": 2,
+    "explanation": "$f\\left(\\frac{1}{2}\\right) = f(2) = \\frac{5}{2}$, and $f'(c) = 1 - \\frac{1}{c^2} = 0$ gives $c = 1$ in the interval."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Each function below has equal values at the two ends of the given interval. For which one does a hypothesis of Rolle's theorem fail?",
+    "options": [
+      "$\\tan x$ on $[0, \\pi]$",
+      "$\\sin x$ on $[0, \\pi]$",
+      "$x^2$ on $[-1, 1]$",
+      "$\\cos x$ on $\\left[-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right]$"
+    ],
+    "answer": 0,
+    "explanation": "$\\tan x$ is not continuous at $x = \\frac{\\pi}{2}$, which lies inside $[0, \\pi]$. The other three are continuous on the closed interval and differentiable inside it."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A differentiable function $f$ has $f(1) = 3$ and $f'(x) \\le 2$ for every real $x$. The greatest possible value of $f(4)$ is",
+    "options": [
+      "$6$",
+      "$11$",
+      "$8$",
+      "$9$"
+    ],
+    "answer": 3,
+    "explanation": "By the mean value theorem, $f(4) - f(1) = 3f'(c) \\le 6$, so $f(4) \\le 9$, and $f(x) = 2x + 1$ attains it."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Let $f(x) = (x - 1)(x - 2)(x - 3)(x - 4)$. The number of real roots of $f'(x) = 0$ is",
+    "options": [
+      "$4$",
+      "$2$",
+      "$3$",
+      "$1$"
+    ],
+    "answer": 2,
+    "explanation": "By Rolle's theorem $f'$ has a root in each of $(1, 2)$, $(2, 3)$ and $(3, 4)$; being a cubic, $f'$ has no more than three roots."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Using differentials, the approximate value of $(1.999)^5$ is",
+    "options": [
+      "$31.99$",
+      "$32.08$",
+      "$31.2$",
+      "$31.92$"
+    ],
+    "answer": 3,
+    "explanation": "With $f(x) = x^5$, $x = 2$, $\\Delta x = -0.001$: $f(1.999) \\approx 32 + 5(16)(-0.001) = 32 - 0.08 = 31.92$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The period of a simple pendulum is $T = 2\\pi\\sqrt{\\frac{l}{g}}$. If the length $l$ is increased by $2\\%$ (with $g$ unchanged), the period increases by approximately",
+    "options": [
+      "$2\\%$",
+      "$4\\%$",
+      "$0.5\\%$",
+      "$1\\%$"
+    ],
+    "answer": 3,
+    "explanation": "$\\ln T = \\text{constant} + \\frac{1}{2}\\ln l$, so $\\frac{\\Delta T}{T} \\approx \\frac{1}{2}\\cdot\\frac{\\Delta l}{l} = \\frac{1}{2}(2\\%) = 1\\%$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Using $f(x + \\Delta x) \\approx f(x) + f'(x)\\,\\Delta x$ with $x = 45^\\circ$, the approximate value of $\\tan 46^\\circ$ is",
+    "options": [
+      "$1 + \\frac{\\pi}{180}$",
+      "$1 + \\frac{\\pi}{90}$",
+      "$1 + \\frac{\\pi}{45}$",
+      "$1 - \\frac{\\pi}{90}$"
+    ],
+    "answer": 1,
+    "explanation": "$\\Delta x = 1^\\circ = \\frac{\\pi}{180}$ and $\\sec^2 45^\\circ = 2$, so $\\tan 46^\\circ \\approx 1 + 2 \\cdot \\frac{\\pi}{180} = 1 + \\frac{\\pi}{90}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "On the interval $0 < x < 2\\pi$, the curve $y = x + \\sin x$ has its point of inflection at",
+    "options": [
+      "$(\\pi, \\pi)$",
+      "$\\left(\\frac{\\pi}{2}, \\frac{\\pi}{2} + 1\\right)$",
+      "$\\left(\\frac{3\\pi}{2}, \\frac{3\\pi}{2} - 1\\right)$",
+      "$(\\pi, 0)$"
+    ],
+    "answer": 0,
+    "explanation": "$y'' = -\\sin x$, which is zero at $x = \\pi$ and changes sign there. The point is $(\\pi, \\pi + \\sin\\pi) = (\\pi, \\pi)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of these curves has a point of inflection at the origin?",
+    "options": [
+      "$y = x^4$",
+      "$y = x^2$",
+      "$y = 1 - \\cos x$",
+      "$y = x^3$"
+    ],
+    "answer": 3,
+    "explanation": "For $y = x^3$, $y'' = 6x$ changes sign at $x = 0$. For $x^4$, $x^2$ and $1 - \\cos x$ the curve stays concave upward near the origin."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A particle moves on a line with displacement $x = 4\\cos 2t$ metres at time $t$ seconds. Its greatest speed is (in m/s)",
+    "options": [
+      "$4$",
+      "$2$",
+      "$8$",
+      "$16$"
+    ],
+    "answer": 2,
+    "explanation": "$v = \\frac{dx}{dt} = -8\\sin 2t$, whose greatest magnitude is $8$ m/s."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A particle moves on a line with displacement $s = t^3 - 12t + 5$ metres at time $t$ seconds. The total distance it travels in the first 3 seconds is (in m)",
+    "options": [
+      "$23$",
+      "$9$",
+      "$16$",
+      "$7$"
+    ],
+    "answer": 0,
+    "explanation": "$v = 3t^2 - 12 = 0$ at $t = 2$, where it turns. $s(0) = 5$, $s(2) = -11$, $s(3) = -4$, so the distance is $16 + 7 = 23$ m."
+  }
+]

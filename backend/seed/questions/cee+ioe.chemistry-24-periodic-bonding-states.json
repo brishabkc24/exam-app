@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "chemistry",
+    "topic": "Periodic Table",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An element X has atomic number 37. The formula of its sulphate is",
+    "options": [
+      "$\\mathrm{XSO_4}$",
+      "$\\mathrm{X_2(SO_4)_3}$",
+      "$\\mathrm{X(SO_4)_2}$",
+      "$\\mathrm{X_2SO_4}$"
+    ],
+    "answer": 3,
+    "explanation": "Z = 37 is $[\\mathrm{Kr}]\\,5s^1$, an alkali metal (rubidium) that forms $\\mathrm{X^+}$; two $\\mathrm{X^+}$ balance one $\\mathrm{SO_4^{2-}}$, giving $\\mathrm{X_2SO_4}$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Periodic Table",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The atoms of an element have the outer configuration $4s^2\\,4p^1$ beyond a filled $3d^{10}$ subshell. The formula of its usual oxide is",
+    "options": [
+      "$\\mathrm{XO}$",
+      "$\\mathrm{X_2O_3}$",
+      "$\\mathrm{X_2O}$",
+      "$\\mathrm{XO_2}$"
+    ],
+    "answer": 1,
+    "explanation": "Three valence electrons put the element in group 13 (it is gallium), so it shows +3; two $\\mathrm{X^{3+}}$ balance three $\\mathrm{O^{2-}}$, giving $\\mathrm{X_2O_3}$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Periodic Table",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The first ionisation energy of a hydrogen atom is 13.6 eV. Expressed per mole of atoms, it is about (1 eV per atom = 96.5 kJ/mol)",
+    "options": [
+      "131.2 kJ/mol",
+      "1312 kJ/mol",
+      "656 kJ/mol",
+      "13.6 kJ/mol"
+    ],
+    "answer": 1,
+    "explanation": "$13.6 \\times 96.5 = 1312$ kJ/mol."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Periodic Table",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The first four ionisation energies of an element M are 738, 1451, 7733 and 10540 kJ/mol. The formula of its chloride is most likely",
+    "options": [
+      "$\\mathrm{MCl}$",
+      "$\\mathrm{MCl_3}$",
+      "$\\mathrm{MCl_2}$",
+      "$\\mathrm{MCl_4}$"
+    ],
+    "answer": 2,
+    "explanation": "The large jump comes between the second (1451) and third (7733) values, so M has two valence electrons, forms $\\mathrm{M^{2+}}$ and its chloride is $\\mathrm{MCl_2}$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Periodic Table",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Using Slater's rules (each electron in the shell just below shields 0.85, each electron in shells further in shields 1.00), the effective nuclear charge felt by the 4s electron of potassium (Z = 19) is",
+    "options": [
+      "1.0",
+      "3.7",
+      "6.8",
+      "2.2"
+    ],
+    "answer": 3,
+    "explanation": "Potassium is $(1s^2)(2s^2 2p^6)(3s^2 3p^6)(4s^1)$. Shielding $= 8 \\times 0.85 + 10 \\times 1.00 = 16.8$, so $Z_{eff} = 19 - 16.8 = 2.2$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Periodic Table",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Bond energies (kJ/mol): H–H 436, Cl–Cl 242, H–Cl 431. On Pauling's method, $\\chi_{Cl} - \\chi_{H} = 0.102\\sqrt{\\Delta}$, where $\\Delta$ is the H–Cl bond energy minus the geometric mean of the H–H and Cl–Cl bond energies. The electronegativity difference is about",
+    "options": [
+      "0.98",
+      "1.05",
+      "0.53",
+      "10.8"
+    ],
+    "answer": 1,
+    "explanation": "Geometric mean $= \\sqrt{436 \\times 242} = 324.8$, so $\\Delta = 431 - 324.8 = 106.2$ and $0.102\\sqrt{106.2} = 0.102 \\times 10.3 = 1.05$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Periodic Table",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which pair of atomic numbers belongs to two elements that are in the same period but in different blocks?",
+    "options": [
+      "11 and 19",
+      "20 and 38",
+      "19 and 29",
+      "13 and 31"
+    ],
+    "answer": 2,
+    "explanation": "Z = 19 (K, $4s^1$) is s-block and Z = 29 (Cu, $3d^{10}4s^1$) is d-block, both in period 4. Each of the other pairs is two members of one group."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Periodic Table",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Lead(IV) oxide, $\\mathrm{PbO_2}$, is a strong oxidising agent, whereas tin(IV) compounds are stable. This is best explained by",
+    "options": [
+      "the larger atomic radius of tin compared with lead",
+      "the lanthanide contraction, which makes lead more electropositive than tin",
+      "the greater electronegativity of lead, which favours the +4 state",
+      "the inert pair effect, which makes the +2 state more stable than +4 for lead"
+    ],
+    "answer": 3,
+    "explanation": "Down group 14 the $ns^2$ pair is held more tightly and resists bonding (inert pair effect), so Pb(II) is the stable state and Pb(IV) readily gains electrons, acting as an oxidant."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Periodic Table",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about the size of an atom and the size of its ion is correct?",
+    "options": [
+      "The sodium ion, $\\mathrm{Na^+}$, is larger than the sodium atom",
+      "The chlorine atom is larger than the chloride ion, $\\mathrm{Cl^-}$",
+      "The chloride ion, $\\mathrm{Cl^-}$, is larger than the chlorine atom",
+      "The sodium ion, $\\mathrm{Na^+}$, and the sodium atom are of equal size"
+    ],
+    "answer": 2,
+    "explanation": "An added electron increases repulsion among the electrons with no change in nuclear charge, so an anion is larger than its atom; a cation, having lost its outer shell, is smaller."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Periodic Table",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The first electron gain enthalpy of oxygen is negative, but the second, $\\mathrm{O^-(g) + e^- \\to O^{2-}(g)}$, is positive. The reason is that",
+    "options": [
+      "the second electron must enter a new, higher shell",
+      "oxygen already has a stable, completely filled 2p subshell after gaining one electron",
+      "the nuclear charge of oxygen falls after the first electron is added",
+      "the incoming electron is repelled by the negative charge already on the $\\mathrm{O^-}$ ion"
+    ],
+    "answer": 3,
+    "explanation": "Adding an electron to an anion requires work against the repulsion of its negative charge, so energy is absorbed; the electron still enters the 2p subshell, which is completed only in $\\mathrm{O^{2-}}$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Periodic Table",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Among the alkali metals, lithium has the highest first ionisation energy, yet it is the strongest reducing agent in aqueous solution. The main reason is",
+    "options": [
+      "the very large hydration enthalpy of the small $\\mathrm{Li^+}$ ion",
+      "the low sublimation enthalpy of lithium metal",
+      "the large atomic radius of lithium",
+      "the low lattice enthalpy of lithium compounds"
+    ],
+    "answer": 0,
+    "explanation": "In water the overall change $\\mathrm{Li(s) \\to Li^+(aq)}$ includes hydration; the tiny $\\mathrm{Li^+}$ ion releases so much hydration energy that it outweighs its higher ionisation energy, giving lithium the most negative electrode potential."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Periodic Table",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of the following oxides is neutral, reacting neither with acids nor with bases?",
+    "options": [
+      "$\\mathrm{CO_2}$",
+      "$\\mathrm{CO}$",
+      "$\\mathrm{SO_2}$",
+      "$\\mathrm{Na_2O}$"
+    ],
+    "answer": 1,
+    "explanation": "Carbon monoxide is a neutral oxide. $\\mathrm{CO_2}$ and $\\mathrm{SO_2}$ are acidic, and $\\mathrm{Na_2O}$ is basic."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Periodic Table",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The correct order of increasing acid strength (in water) of the hydrides of period 2 is",
+    "options": [
+      "$\\mathrm{HF < H_2O < NH_3 < CH_4}$",
+      "$\\mathrm{NH_3 < CH_4 < H_2O < HF}$",
+      "$\\mathrm{CH_4 < H_2O < NH_3 < HF}$",
+      "$\\mathrm{CH_4 < NH_3 < H_2O < HF}$"
+    ],
+    "answer": 3,
+    "explanation": "Across a period the electronegativity of the atom bonded to hydrogen rises (C < N < O < F), so the X–H bond becomes more polar and the hydride gives up $\\mathrm{H^+}$ more readily."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Periodic Table",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Newlands arranged the known elements in order of increasing atomic mass and noticed that every eighth element resembled the first. This generalisation is called the",
+    "options": [
+      "law of triads",
+      "modern periodic law",
+      "law of octaves",
+      "law of multiple proportions"
+    ],
+    "answer": 2,
+    "explanation": "Newlands compared the repetition after every seventh element to the eighth note of a musical scale and named it the law of octaves."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Periodic Table",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Moseley found that the square root of the frequency of the characteristic X-rays emitted by an element is directly proportional to its",
+    "options": [
+      "atomic number",
+      "atomic mass",
+      "number of neutrons",
+      "valency"
+    ],
+    "answer": 0,
+    "explanation": "Moseley's law, $\\sqrt{\\nu} \\propto Z$, showed that atomic number, not atomic mass, is the fundamental property, which led to the modern periodic law."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Periodic Table",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Boron resembles silicon more than it resembles aluminium, the element below it. Such diagonal resemblance arises mainly because the two elements have",
+    "options": [
+      "the same number of valence electrons",
+      "similar polarising power (charge-to-size ratio) of their ions",
+      "the same number of electron shells",
+      "equal atomic masses"
+    ],
+    "answer": 1,
+    "explanation": "Going right raises the charge and going down raises the size, so diagonal neighbours have similar charge-to-radius ratios and electronegativities. B and Si differ in valence electrons (3 and 4) and in shells."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Periodic Table",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In dilute aqueous solution, the correct order of increasing ionic mobility (conductance) of the alkali-metal ions is",
+    "options": [
+      "$\\mathrm{K^+ < Na^+ < Li^+}$",
+      "$\\mathrm{Li^+ < Na^+ < K^+}$",
+      "$\\mathrm{Na^+ < Li^+ < K^+}$",
+      "$\\mathrm{Li^+ < K^+ < Na^+}$"
+    ],
+    "answer": 1,
+    "explanation": "The smallest ion, $\\mathrm{Li^+}$, is the most heavily hydrated, so its hydrated radius is the largest and it moves most slowly; mobility increases as the hydration shell shrinks from Li to K."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Periodic Table",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of the following period-3 elements has the highest melting point?",
+    "options": [
+      "Aluminium",
+      "Magnesium",
+      "Silicon",
+      "Sulphur"
+    ],
+    "answer": 2,
+    "explanation": "Silicon has a giant covalent (network) structure in which every atom is held by four strong Si–Si bonds, so it melts at about 1414 °C, far above Al (660 °C), Mg (650 °C) and S (about 115 °C)."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Periodic Table",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The C–C distance in diamond is 154 pm and the Cl–Cl distance in the chlorine molecule is 198 pm. The C–Cl bond length expected from the sum of the covalent radii is",
+    "options": [
+      "352 pm",
+      "198 pm",
+      "88 pm",
+      "176 pm"
+    ],
+    "answer": 3,
+    "explanation": "Covalent radius = half the distance between two bonded like atoms: C = 77 pm, Cl = 99 pm, so C–Cl = 77 + 99 = 176 pm."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Periodic Table",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Assertion: The second ionisation energy of sodium is far greater than its first ionisation energy. Reason: The second electron must be removed from the filled, noble-gas-like shell of the $\\mathrm{Na^+}$ ion, which lies closer to the nucleus.",
+    "options": [
+      "Both are true, and the reason correctly explains the assertion",
+      "Both are true, but the reason does not explain the assertion",
+      "The assertion is true, but the reason is false",
+      "The assertion is false, but the reason is true"
+    ],
+    "answer": 0,
+    "explanation": "Both statements are true: the first electron comes from 3s, while the second comes from the compact $2p^6$ shell of $\\mathrm{Na^+}$, held far more strongly, which is exactly why the second value is so large."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Periodic Table",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Assertion: The electron gain enthalpy of nitrogen is much less negative than that of carbon. Reason: Nitrogen has an extra-stable, half-filled 2p subshell, and an added electron must pair up in it.",
+    "options": [
+      "Both are true, and the reason correctly explains the assertion",
+      "Both are true, but the reason does not explain the assertion",
+      "The assertion is true, but the reason is false",
+      "The assertion is false, but the reason is true"
+    ],
+    "answer": 0,
+    "explanation": "Carbon ($2p^2$) takes an electron into an empty 2p orbital, releasing energy, while nitrogen ($2p^3$) would have to pair an electron in a half-filled set, so its value is close to zero. The reason explains the assertion."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Periodic Table",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Assertion: The noble gases have the highest first ionisation energies in their periods. Reason: The noble gases exist as monatomic gases.",
+    "options": [
+      "Both are true, and the reason correctly explains the assertion",
+      "Both are true, but the reason does not explain the assertion",
+      "The assertion is true, but the reason is false",
+      "The assertion is false, but the reason is true"
+    ],
+    "answer": 1,
+    "explanation": "Both are true, but the high ionisation energies come from the stable, completely filled $ns^2np^6$ shell and high effective nuclear charge, not from being monatomic."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Bonding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In the bromine pentafluoride molecule, $\\mathrm{BrF_5}$, the central bromine atom has",
+    "options": [
+      "five bond pairs and one lone pair, giving a square pyramidal shape",
+      "five bond pairs and no lone pair, giving a trigonal bipyramidal shape",
+      "five bond pairs and two lone pairs, giving a pentagonal planar shape",
+      "five bond pairs and one lone pair, giving a see-saw shape"
+    ],
+    "answer": 0,
+    "explanation": "Br has 7 valence electrons; 5 bond to F and 2 remain as one lone pair. Six electron pairs are octahedrally placed ($sp^3d^2$), and with one corner a lone pair the shape is square pyramidal."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Bonding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of the following species is linear?",
+    "options": [
+      "$\\mathrm{NO_2^-}$",
+      "$\\mathrm{NO_2}$",
+      "$\\mathrm{O_3}$",
+      "$\\mathrm{NO_2^+}$"
+    ],
+    "answer": 3,
+    "explanation": "In the nitronium ion the nitrogen has two double bonds to oxygen and no lone electrons ($sp$), so it is linear like $\\mathrm{CO_2}$. $\\mathrm{NO_2^-}$, $\\mathrm{NO_2}$ and $\\mathrm{O_3}$ carry a lone pair or odd electron on the central atom and are bent."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Bonding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Each O–H bond in water has a bond moment of 1.5 D and the H–O–H bond angle is 104.5°. Treating the bond moments as vectors and neglecting lone-pair effects, the resultant dipole moment of water is about",
+    "options": [
+      "1.84 D",
+      "3.00 D",
+      "2.37 D",
+      "1.50 D"
+    ],
+    "answer": 0,
+    "explanation": "The two bond moments add along the bisector: $\\mu = 2 \\times 1.5 \\times \\cos(52.25°) = 3.0 \\times 0.612 = 1.84$ D."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Bonding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The percentage of s-character in the hybrid orbitals that each carbon atom of ethyne uses for its sigma bonds is",
+    "options": [
+      "25%",
+      "33.3%",
+      "50%",
+      "75%"
+    ],
+    "answer": 2,
+    "explanation": "Each carbon in ethyne is $sp$ hybridised: one s and one p orbital mix, so each hybrid has $\\frac{1}{2}$, or 50%, s-character."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Bonding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "$\\mathrm{N_2^+}$ and $\\mathrm{N_2^-}$ both have a bond order of 2.5 by molecular orbital theory. Which statement compares them correctly?",
+    "options": [
+      "$\\mathrm{N_2^+}$ is less stable, because it has fewer bonding electrons than $\\mathrm{N_2^-}$",
+      "$\\mathrm{N_2^-}$ is less stable, because its extra electron occupies an antibonding orbital",
+      "Both are equally stable, because their bond orders are equal",
+      "$\\mathrm{N_2^-}$ is diamagnetic, while $\\mathrm{N_2^+}$ is paramagnetic"
+    ],
+    "answer": 1,
+    "explanation": "$\\mathrm{N_2^+}$ has 9 bonding and 4 antibonding electrons; $\\mathrm{N_2^-}$ has 10 bonding and 5 antibonding. The extra antibonding electron in $\\mathrm{N_2^-}$ makes it the less stable of the two; both are paramagnetic."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Bonding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of the following species of oxygen is diamagnetic?",
+    "options": [
+      "$\\mathrm{O_2}$",
+      "$\\mathrm{O_2^-}$",
+      "$\\mathrm{O_2^{2-}}$",
+      "$\\mathrm{O_2^+}$"
+    ],
+    "answer": 2,
+    "explanation": "In the peroxide ion both $\\pi^*2p$ orbitals are full (18 electrons), so all electrons are paired. $\\mathrm{O_2}$ has two, and $\\mathrm{O_2^-}$ and $\\mathrm{O_2^+}$ one, unpaired electrons."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Bonding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Because of s–p mixing, the molecular orbital energy order in $\\mathrm{N_2}$ differs from that in $\\mathrm{O_2}$. The highest occupied molecular orbital of $\\mathrm{N_2}$ is",
+    "options": [
+      "$\\pi 2p_x$ and $\\pi 2p_y$",
+      "$\\sigma 2p_z$",
+      "$\\pi^* 2p_x$ and $\\pi^* 2p_y$",
+      "$\\sigma^* 2s$"
+    ],
+    "answer": 1,
+    "explanation": "For $\\mathrm{N_2}$ and lighter diatomics the order is $\\sigma 2s, \\sigma^* 2s, \\pi 2p, \\sigma 2p_z$; the last two of its 10 valence electrons enter $\\sigma 2p_z$, which is therefore the HOMO."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Bonding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The nitrite ion, $\\mathrm{NO_2^-}$, is a resonance hybrid of two equivalent structures. The bond order of each N–O bond is",
+    "options": [
+      "1.5",
+      "1",
+      "2",
+      "1.33"
+    ],
+    "answer": 0,
+    "explanation": "Each structure has one N=O and one N–O bond; averaging over two structures gives $\\frac{2 + 1}{2} = 1.5$ for each bond."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Bonding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In one Lewis structure of the nitrate ion, $\\mathrm{NO_3^-}$, nitrogen forms one double bond and two single bonds to oxygen and carries no lone pair. The formal charge on the nitrogen atom is",
+    "options": [
+      "$0$",
+      "$-1$",
+      "$+5$",
+      "$+1$"
+    ],
+    "answer": 3,
+    "explanation": "Formal charge = valence electrons − non-bonding electrons − $\\frac{1}{2}$(bonding electrons) $= 5 - 0 - \\frac{8}{2} = +1$. (+5 is nitrogen's oxidation number, not its formal charge.)"
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Bonding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Among the sodium halides, the one with the lowest lattice energy is",
+    "options": [
+      "NaI",
+      "NaF",
+      "NaCl",
+      "NaBr"
+    ],
+    "answer": 0,
+    "explanation": "All carry charges +1 and −1, so lattice energy falls as the interionic distance rises; the iodide ion is the largest, so NaI has the lowest lattice energy."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Bonding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of the following compounds cannot form hydrogen bonds between its own molecules?",
+    "options": [
+      "Methanol, $\\mathrm{CH_3OH}$",
+      "Dimethyl ether, $\\mathrm{CH_3OCH_3}$",
+      "Ammonia, $\\mathrm{NH_3}$",
+      "Hydrogen fluoride, HF"
+    ],
+    "answer": 1,
+    "explanation": "Dimethyl ether has an oxygen that can accept a hydrogen bond, but no hydrogen attached to O, N or F to donate one, so its molecules cannot hydrogen-bond to each other."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Bonding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "At room temperature fluorine and chlorine are gases, bromine is a liquid and iodine is a solid. This trend is due mainly to",
+    "options": [
+      "hydrogen bonding, which increases from fluorine to iodine",
+      "the increase in the strength of the X–X covalent bond down the group",
+      "dipole–dipole forces, which increase from fluorine to iodine",
+      "stronger London (dispersion) forces between the larger, more polarisable molecules"
+    ],
+    "answer": 3,
+    "explanation": "The halogen molecules are non-polar, so only dispersion forces hold them together; these grow with the number of electrons and the size of the molecule."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Bonding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Of the following chlorine-containing alkenes, the one whose C–Cl bond moments cancel exactly is",
+    "options": [
+      "cis-1,2-Dichloroethene",
+      "1,1-Dichloroethene",
+      "trans-1,2-Dichloroethene",
+      "Chloroethene"
+    ],
+    "answer": 2,
+    "explanation": "In the trans isomer the two C–Cl bond moments point in opposite directions and cancel; in the others they add to a net moment."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Bonding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$\\mathrm{BF_3}$ has zero dipole moment, but $\\mathrm{NF_3}$ has a small one, although both contain three polar bonds to fluorine. This is because",
+    "options": [
+      "$\\mathrm{BF_3}$ is trigonal planar, so its bond moments cancel, while $\\mathrm{NF_3}$ is pyramidal",
+      "the B–F bond is non-polar, while the N–F bond is polar",
+      "nitrogen is less electronegative than boron",
+      "$\\mathrm{BF_3}$ has a lone pair on boron that cancels the bond moments"
+    ],
+    "answer": 0,
+    "explanation": "Boron has no lone pair, so its three B–F moments at 120° in one plane cancel exactly; the lone pair on nitrogen makes $\\mathrm{NF_3}$ pyramidal, so its moments do not cancel."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Bonding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "How many pi bonds are present in one molecule of tetracyanoethylene, $\\mathrm{(NC)_2C=C(CN)_2}$?",
+    "options": [
+      "5",
+      "8",
+      "9",
+      "4"
+    ],
+    "answer": 2,
+    "explanation": "The C=C bond has 1 pi bond and each of the four C≡N groups has 2, giving $1 + 4 \\times 2 = 9$ pi bonds."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Bonding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of the following halogen molecules has the highest bond dissociation enthalpy?",
+    "options": [
+      "$\\mathrm{F_2}$",
+      "$\\mathrm{Cl_2}$",
+      "$\\mathrm{Br_2}$",
+      "$\\mathrm{I_2}$"
+    ],
+    "answer": 1,
+    "explanation": "The order is $\\mathrm{Cl_2 > Br_2 > F_2 > I_2}$. The F–F bond is unexpectedly weak because the lone pairs on the two small fluorine atoms repel each other strongly."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Bonding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of the following species is NOT planar?",
+    "options": [
+      "$\\mathrm{NO_3^-}$",
+      "$\\mathrm{BF_3}$",
+      "$\\mathrm{CH_3^+}$",
+      "$\\mathrm{ClO_3^-}$"
+    ],
+    "answer": 3,
+    "explanation": "In the chlorate ion chlorine has three bond pairs and one lone pair ($sp^3$), so the ion is pyramidal. The other three are $sp^2$ with no lone pair on the central atom and are trigonal planar."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Bonding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "According to VSEPR theory, the correct order of the strength of repulsion between electron pairs is",
+    "options": [
+      "bond pair–bond pair > lone pair–bond pair > lone pair–lone pair",
+      "lone pair–lone pair > lone pair–bond pair > bond pair–bond pair",
+      "lone pair–bond pair > lone pair–lone pair > bond pair–bond pair",
+      "lone pair–lone pair > bond pair–bond pair > lone pair–bond pair"
+    ],
+    "answer": 1,
+    "explanation": "A lone pair is held by only one nucleus and spreads out more, so it repels most strongly; this is why lone pairs squeeze bond angles, as in $\\mathrm{NH_3}$ and $\\mathrm{H_2O}$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Bonding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In the electron-sea model of metallic bonding, a metal is pictured as",
+    "options": [
+      "a lattice of neutral atoms joined by localised covalent bonds",
+      "a lattice of positive and negative ions held by electrostatic attraction",
+      "a lattice of positive metal ions in a sea of delocalised valence electrons",
+      "separate molecules held together by van der Waals forces"
+    ],
+    "answer": 2,
+    "explanation": "The valence electrons leave their atoms and move freely through the lattice of cations; this explains the electrical conductivity, lustre and malleability of metals."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Bonding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Among the boron trihalides, $\\mathrm{BF_3}$ is the weakest Lewis acid, although fluorine is the most electronegative halogen. The accepted explanation is that",
+    "options": [
+      "the B–F bond is the longest of the B–X bonds",
+      "fluorine withdraws the most electron density from boron",
+      "$\\mathrm{BF_3}$ is pyramidal, while the other trihalides are planar",
+      "in $\\mathrm{BF_3}$, $p\\pi$–$p\\pi$ back-bonding from fluorine into the empty 2p orbital of boron is the most effective"
+    ],
+    "answer": 3,
+    "explanation": "The 2p orbitals of F and B are of similar size, so fluorine donates lone-pair density into boron's vacant 2p orbital most effectively, reducing boron's electron deficiency; the order of acid strength is $\\mathrm{BF_3 < BCl_3 < BBr_3}$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Bonding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Use these data (kJ/mol) for potassium fluoride: sublimation of K = +89, first ionisation energy of K = +419, bond dissociation enthalpy of $\\mathrm{F_2}$ = +158, electron gain enthalpy of F = −328, lattice enthalpy for $\\mathrm{K^+(g) + F^-(g) \\to KF(s)}$ = −821. By the Born–Haber cycle, the standard enthalpy of formation of KF(s) is",
+    "options": [
+      "−562 kJ/mol",
+      "−483 kJ/mol",
+      "+94 kJ/mol",
+      "+1080 kJ/mol"
+    ],
+    "answer": 0,
+    "explanation": "Only half a mole of $\\mathrm{F_2}$ is atomised: $\\Delta H_f = 89 + 419 + \\frac{158}{2} - 328 - 821 = -562$ kJ/mol."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Bonding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of the following is an odd-electron molecule?",
+    "options": [
+      "$\\mathrm{N_2O_4}$",
+      "$\\mathrm{CO_2}$",
+      "$\\mathrm{NO_2}$",
+      "$\\mathrm{SO_2}$"
+    ],
+    "answer": 2,
+    "explanation": "$\\mathrm{NO_2}$ has $5 + 2 \\times 6 = 17$ valence electrons, an odd number, so one electron is unpaired; it dimerises to $\\mathrm{N_2O_4}$ (34 electrons)."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Bonding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In the octahedral $\\mathrm{SF_6}$ molecule, how many F–S–F bond angles are equal to 90°?",
+    "options": [
+      "12",
+      "6",
+      "8",
+      "15"
+    ],
+    "answer": 0,
+    "explanation": "Each of the 6 fluorine atoms is at 90° to 4 others, and each angle is counted twice: $\\frac{6 \\times 4}{2} = 12$. The remaining 3 of the 15 F–S–F angles are 180°."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Bonding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In the trigonal bipyramidal $\\mathrm{PCl_5}$ molecule, the two axial P–Cl bonds are longer than the three equatorial ones because",
+    "options": [
+      "the axial bonds are formed from d orbitals and the equatorial bonds from s and p orbitals only",
+      "each axial bond pair is at 90° to three bond pairs, while each equatorial bond pair is at 90° to only two",
+      "phosphorus carries a lone pair along the axis",
+      "the axial chlorine atoms are larger than the equatorial chlorine atoms"
+    ],
+    "answer": 1,
+    "explanation": "Repulsion at 90° is the strongest; the axial pairs suffer three such repulsions against two for the equatorial pairs, so the axial bonds stretch to relieve it."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Bonding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Assertion: 1,4-Dichlorobenzene (p-dichlorobenzene) has zero dipole moment. Reason: The C–Cl bond is non-polar.",
+    "options": [
+      "Both are true, and the reason correctly explains the assertion",
+      "Both are true, but the reason does not explain the assertion",
+      "The assertion is true, but the reason is false",
+      "The assertion is false, but the reason is true"
+    ],
+    "answer": 2,
+    "explanation": "The two C–Cl bond moments of the para isomer point in exactly opposite directions and cancel, so the assertion is true; the C–Cl bond itself is polar, so the reason is false."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "States of Matter",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Under certain conditions, 50 mL of hydrogen effuses through a pin-hole in 10 s. Under the same conditions, the volume of oxygen that effuses through the same hole in 20 s is (H = 1, O = 16)",
+    "options": [
+      "12.5 mL",
+      "6.25 mL",
+      "100 mL",
+      "25 mL"
+    ],
+    "answer": 3,
+    "explanation": "Rate of $\\mathrm{H_2}$ = 5 mL/s. By Graham's law, rate of $\\mathrm{O_2} = 5\\sqrt{\\frac{2}{32}} = 1.25$ mL/s, so in 20 s it is $1.25 \\times 20 = 25$ mL."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "States of Matter",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Equal masses of methane and sulphur dioxide are put into an empty vessel. The fraction of the total pressure exerted by the methane is (C = 12, H = 1, S = 32, O = 16)",
+    "options": [
+      "$\\frac{1}{5}$",
+      "$\\frac{4}{5}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{2}{3}$"
+    ],
+    "answer": 1,
+    "explanation": "For mass m, moles are $\\frac{m}{16}$ and $\\frac{m}{64}$, in the ratio 4 : 1. Partial pressure is proportional to moles, so methane's fraction is $\\frac{4}{4+1} = \\frac{4}{5}$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "States of Matter",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Using the van der Waals equation, the pressure of 1 mol of carbon dioxide in a 1.00 L vessel at 300 K is about ($a = 3.59$ L² atm mol⁻², $b = 0.0427$ L mol⁻¹, $R = 0.0821$ L atm mol⁻¹ K⁻¹)",
+    "options": [
+      "24.6 atm",
+      "25.7 atm",
+      "29.3 atm",
+      "22.1 atm"
+    ],
+    "answer": 3,
+    "explanation": "$P = \\frac{RT}{V - b} - \\frac{a}{V^2} = \\frac{24.63}{0.9573} - 3.59 = 25.73 - 3.59 = 22.1$ atm, less than the ideal 24.6 atm because attractions dominate."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "States of Matter",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For carbon dioxide, the van der Waals constants are $a = 3.59$ L² atm mol⁻² and $b = 0.0427$ L mol⁻¹. Its critical temperature, $T_c = \\frac{8a}{27Rb}$, is about ($R = 0.0821$ L atm mol⁻¹ K⁻¹)",
+    "options": [
+      "303 K",
+      "1024 K",
+      "2048 K",
+      "152 K"
+    ],
+    "answer": 0,
+    "explanation": "$T_c = \\frac{8 \\times 3.59}{27 \\times 0.0821 \\times 0.0427} = \\frac{28.72}{0.0947} = 303$ K. (1024 K is $\\frac{a}{Rb}$, the Boyle temperature.)"
+  },
+  {
+    "subject": "chemistry",
+    "topic": "States of Matter",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A weather balloon holds 5.0 L of helium at 1.0 atm and 300 K at ground level. It rises to a height where the pressure is 0.50 atm and the temperature is 250 K. Assuming the balloon stretches freely, its volume there is about",
+    "options": [
+      "12 L",
+      "10 L",
+      "8.3 L",
+      "3.0 L"
+    ],
+    "answer": 2,
+    "explanation": "$V_2 = V_1 \\times \\frac{P_1}{P_2} \\times \\frac{T_2}{T_1} = 5.0 \\times \\frac{1.0}{0.50} \\times \\frac{250}{300} = 8.3$ L."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "States of Matter",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The ratio of the root-mean-square speed of helium atoms at 300 K to that of oxygen molecules at 1200 K is (He = 4, O = 16)",
+    "options": [
+      "$1 : \\sqrt{2}$",
+      "$2 : 1$",
+      "$1 : 2$",
+      "$\\sqrt{2} : 1$"
+    ],
+    "answer": 3,
+    "explanation": "$u_{rms} \\propto \\sqrt{\\frac{T}{M}}$: $\\sqrt{\\frac{300}{4}} : \\sqrt{\\frac{1200}{32}} = \\sqrt{75} : \\sqrt{37.5} = \\sqrt{2} : 1$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "States of Matter",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For the molecules of an ideal gas at a fixed temperature, the ratio of the root-mean-square speed to the most probable speed, $\\frac{u_{rms}}{u_{mp}}$, is about",
+    "options": [
+      "1.22",
+      "1.13",
+      "1.09",
+      "1.50"
+    ],
+    "answer": 0,
+    "explanation": "$u_{rms} = \\sqrt{\\frac{3RT}{M}}$ and $u_{mp} = \\sqrt{\\frac{2RT}{M}}$, so the ratio is $\\sqrt{\\frac{3}{2}} = 1.22$, whatever the gas or temperature."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "States of Matter",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Water boils at 373 K under 1.00 atm and its enthalpy of vaporisation is 40.7 kJ/mol. Using the Clausius–Clapeyron equation, $\\ln\\frac{P_2}{P_1} = \\frac{\\Delta H_{vap}}{R}\\left(\\frac{1}{T_1} - \\frac{1}{T_2}\\right)$, the vapour pressure of water at 363 K is about ($R = 8.314$ J mol⁻¹ K⁻¹)",
+    "options": [
+      "1.44 atm",
+      "0.70 atm",
+      "0.36 atm",
+      "0.97 atm"
+    ],
+    "answer": 1,
+    "explanation": "$\\ln\\frac{P_2}{1.00} = \\frac{40700}{8.314}\\left(\\frac{1}{373} - \\frac{1}{363}\\right) = 4895 \\times (-7.39 \\times 10^{-5}) = -0.362$, so $P_2 = e^{-0.362} = 0.70$ atm."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "States of Matter",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A metal changes from a body-centred cubic to a face-centred cubic structure with no change in the radius of its atoms. The ratio of its density in the fcc form to that in the bcc form is about",
+    "options": [
+      "0.92",
+      "2.00",
+      "1.09",
+      "1.50"
+    ],
+    "answer": 2,
+    "explanation": "Density is proportional to packing efficiency at fixed atomic radius and mass: $\\frac{0.740}{0.680} = 1.09$. (Directly: fcc has 4 atoms in $(2\\sqrt{2}r)^3$, bcc 2 atoms in $(\\frac{4r}{\\sqrt{3}})^3$.)"
+  },
+  {
+    "subject": "chemistry",
+    "topic": "States of Matter",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In an ionic crystal, a cation usually occupies an octahedral hole (coordination number 6) when the radius ratio $\\frac{r_+}{r_-}$ lies in the range",
+    "options": [
+      "0.225 to 0.414",
+      "0.732 to 1.000",
+      "0.414 to 0.732",
+      "0.155 to 0.225"
+    ],
+    "answer": 2,
+    "explanation": "The limiting ratio for octahedral coordination is $\\sqrt{2} - 1 = 0.414$, and above $\\sqrt{3} - 1 = 0.732$ cubic (eightfold) coordination becomes possible."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "States of Matter",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In the caesium chloride crystal, the coordination numbers of $\\mathrm{Cs^+}$ and $\\mathrm{Cl^-}$ are respectively",
+    "options": [
+      "6 and 6",
+      "4 and 8",
+      "8 and 4",
+      "8 and 8"
+    ],
+    "answer": 3,
+    "explanation": "In CsCl each $\\mathrm{Cs^+}$ sits at the body centre of a cube of eight $\\mathrm{Cl^-}$ ions, and each $\\mathrm{Cl^-}$ is likewise surrounded by eight $\\mathrm{Cs^+}$ ions."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "States of Matter",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In the rock-salt (NaCl) unit cell, the chloride ions sit at the corners and face centres, and the sodium ions at the edge centres and the body centre. The numbers of $\\mathrm{Na^+}$ and $\\mathrm{Cl^-}$ ions in one unit cell are",
+    "options": [
+      "4 and 4",
+      "1 and 1",
+      "13 and 14",
+      "6 and 8"
+    ],
+    "answer": 0,
+    "explanation": "$\\mathrm{Cl^-}$: $8 \\times \\frac{1}{8} + 6 \\times \\frac{1}{2} = 4$; $\\mathrm{Na^+}$: $12 \\times \\frac{1}{4} + 1 = 4$. So there are four NaCl units per cell."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "States of Matter",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Sodium chloride has the rock-salt structure with four NaCl units in each cubic unit cell, and its density is 2.165 g/cm³. The edge length of its unit cell is about (NaCl = 58.5 g/mol, $N_A = 6.022 \\times 10^{23}$ mol⁻¹)",
+    "options": [
+      "448 pm",
+      "564 pm",
+      "355 pm",
+      "282 pm"
+    ],
+    "answer": 1,
+    "explanation": "$a^3 = \\frac{4 \\times 58.5}{6.022 \\times 10^{23} \\times 2.165} = 1.795 \\times 10^{-22}$ cm³, so $a = 5.64 \\times 10^{-8}$ cm = 564 pm."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "States of Matter",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which crystal defect lowers the density of an ionic solid?",
+    "options": [
+      "Schottky defect",
+      "Frenkel defect",
+      "Substitution of an ion by another ion of the same charge and size",
+      "Interstitial defect, in which extra atoms of the same kind are packed into the spaces between lattice sites"
+    ],
+    "answer": 0,
+    "explanation": "In a Schottky defect equal numbers of cations and anions are missing from their sites, so the mass falls while the volume stays the same. In a Frenkel defect ions only move to interstitial sites, leaving the density unchanged."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "States of Matter",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "X-rays of wavelength 154 pm give a first-order reflection from a set of crystal planes at a glancing angle of 30°. By Bragg's law, $n\\lambda = 2d\\sin\\theta$, the spacing between the planes is",
+    "options": [
+      "77 pm",
+      "308 pm",
+      "89 pm",
+      "154 pm"
+    ],
+    "answer": 3,
+    "explanation": "$d = \\frac{n\\lambda}{2\\sin\\theta} = \\frac{1 \\times 154}{2 \\times 0.5} = 154$ pm."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "States of Matter",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Nitrogen at STP (pressure $1.013 \\times 10^5$ Pa) has a density of 1.25 kg/m³. From the kinetic gas equation, $P = \\frac{1}{3}\\rho u_{rms}^2$, the root-mean-square speed of its molecules is about",
+    "options": [
+      "285 m/s",
+      "493 m/s",
+      "403 m/s",
+      "698 m/s"
+    ],
+    "answer": 1,
+    "explanation": "$u_{rms} = \\sqrt{\\frac{3P}{\\rho}} = \\sqrt{\\frac{3 \\times 1.013 \\times 10^5}{1.25}} = \\sqrt{2.43 \\times 10^5} = 493$ m/s."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "States of Matter",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "One litre of hydrogen and one litre of carbon dioxide are at the same temperature and pressure. Which quantity is the same for both samples?",
+    "options": [
+      "The mass",
+      "The density",
+      "The number of molecules",
+      "The number of atoms"
+    ],
+    "answer": 2,
+    "explanation": "By Avogadro's law, equal volumes of gases at the same temperature and pressure contain equal numbers of molecules. Mass and density differ with molar mass, and $\\mathrm{CO_2}$ has three atoms per molecule against two for $\\mathrm{H_2}$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "States of Matter",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "When hydrogen at room temperature expands through a porous plug into a region of lower pressure (Joule–Thomson expansion), it becomes slightly warmer instead of cooling. This is because",
+    "options": [
+      "room temperature is below the critical temperature of hydrogen",
+      "hydrogen molecules attract each other very strongly",
+      "room temperature is above the inversion temperature of hydrogen",
+      "hydrogen behaves as an ideal gas at room temperature"
+    ],
+    "answer": 2,
+    "explanation": "A gas cools on Joule–Thomson expansion only below its inversion temperature. For hydrogen this is about 200 K, so it must be pre-cooled (for example with liquid nitrogen) before it can be liquefied this way."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "States of Matter",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which pair of gases diffuse at the same rate under identical conditions? (C = 12, N = 14, O = 16)",
+    "options": [
+      "$\\mathrm{CO}$ and $\\mathrm{CO_2}$",
+      "$\\mathrm{N_2}$ and $\\mathrm{O_2}$",
+      "$\\mathrm{NO}$ and $\\mathrm{NO_2}$",
+      "$\\mathrm{CO_2}$ and $\\mathrm{N_2O}$"
+    ],
+    "answer": 3,
+    "explanation": "Rate of diffusion depends only on molar mass (Graham's law). $\\mathrm{CO_2}$ and $\\mathrm{N_2O}$ both have a molar mass of 44 g/mol."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "States of Matter",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Uranium isotopes are separated by effusion of gaseous uranium hexafluoride. The ratio of the rate of effusion of $\\mathrm{^{235}UF_6}$ to that of $\\mathrm{^{238}UF_6}$ is about (F = 19)",
+    "options": [
+      "1.0043",
+      "1.0086",
+      "1.0064",
+      "1.0128"
+    ],
+    "answer": 0,
+    "explanation": "Molar masses are $235 + 114 = 349$ and $238 + 114 = 352$ g/mol, so the ratio is $\\sqrt{\\frac{352}{349}} = 1.0043$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "States of Matter",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A crystal system whose unit cell has $a = b \\neq c$ and $\\alpha = \\beta = \\gamma = 90°$ is",
+    "options": [
+      "cubic",
+      "tetragonal",
+      "orthorhombic",
+      "hexagonal"
+    ],
+    "answer": 1,
+    "explanation": "Tetragonal cells have two equal edges and all angles 90°. Cubic has all three edges equal, orthorhombic all three different, and hexagonal has $\\gamma = 120°$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "States of Matter",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Assertion: Real gases deviate strongly from ideal behaviour at very high pressures. Reason: At very high pressures, the volume of the gas molecules themselves is no longer negligible compared with the volume of the container.",
+    "options": [
+      "Both are true, and the reason correctly explains the assertion",
+      "Both are true, but the reason does not explain the assertion",
+      "The assertion is true, but the reason is false",
+      "The assertion is false, but the reason is true"
+    ],
+    "answer": 0,
+    "explanation": "Both are true, and the reason explains the assertion: when the gas is highly compressed the molecules' own volume becomes a significant part of the total, so $Z$ rises above 1."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "States of Matter",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Assertion: Solid sodium chloride conducts electricity. Reason: Sodium chloride is made up of $\\mathrm{Na^+}$ and $\\mathrm{Cl^-}$ ions.",
+    "options": [
+      "Both are true, and the reason correctly explains the assertion",
+      "Both are true, but the reason does not explain the assertion",
+      "The assertion is true, but the reason is false",
+      "The assertion is false, but the reason is true"
+    ],
+    "answer": 3,
+    "explanation": "Sodium chloride is ionic, so the reason is true, but in the solid its ions are fixed in the lattice and cannot move, so solid NaCl does not conduct; the assertion is false."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Redox Reactions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The average oxidation number of nitrogen in hydrazoic acid, $\\mathrm{HN_3}$, is",
+    "options": [
+      "$-3$",
+      "$-\\frac{1}{3}$",
+      "$+\\frac{1}{3}$",
+      "$-1$"
+    ],
+    "answer": 1,
+    "explanation": "$(+1) + 3x = 0$, so $x = -\\frac{1}{3}$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Redox Reactions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The oxidation number of sulphur in sodium dithionite, $\\mathrm{Na_2S_2O_4}$, is",
+    "options": [
+      "$+2$",
+      "$+2.5$",
+      "$+3$",
+      "$+4$"
+    ],
+    "answer": 2,
+    "explanation": "$2(+1) + 2x + 4(-2) = 0$ gives $2x = 6$, so $x = +3$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Redox Reactions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The oxidation number of oxygen in dioxygen difluoride, $\\mathrm{O_2F_2}$, is",
+    "options": [
+      "$-1$",
+      "$+2$",
+      "$-2$",
+      "$+1$"
+    ],
+    "answer": 3,
+    "explanation": "Fluorine is always −1, so $2x + 2(-1) = 0$ and $x = +1$. (+2 is its value in $\\mathrm{OF_2}$.)"
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Redox Reactions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Bleaching powder, $\\mathrm{CaOCl_2}$, may be written as $\\mathrm{Ca(OCl)Cl}$. The oxidation numbers of the two chlorine atoms in it are",
+    "options": [
+      "$-1$ and $+1$",
+      "both $0$",
+      "both $-1$",
+      "$-1$ and $+3$"
+    ],
+    "answer": 0,
+    "explanation": "One chlorine is a chloride ion ($-1$); the other is in the hypochlorite ion $\\mathrm{OCl^-}$, where $x - 2 = -1$ gives $+1$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Redox Reactions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Ammonium nitrate, $\\mathrm{NH_4NO_3}$, contains nitrogen in two oxidation states. They are",
+    "options": [
+      "$+3$ and $+5$",
+      "$-3$ and $+3$",
+      "both $+1$",
+      "$-3$ and $+5$"
+    ],
+    "answer": 3,
+    "explanation": "In $\\mathrm{NH_4^+}$, $x + 4 = +1$ gives $-3$; in $\\mathrm{NO_3^-}$, $x - 6 = -1$ gives $+5$. (+1 is only the average.)"
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Redox Reactions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The oxidation number of phosphorus in pyrophosphoric acid, $\\mathrm{H_4P_2O_7}$, is",
+    "options": [
+      "$+3$",
+      "$+5$",
+      "$+7$",
+      "$+4$"
+    ],
+    "answer": 1,
+    "explanation": "$4(+1) + 2x + 7(-2) = 0$ gives $2x = 10$, so $x = +5$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Redox Reactions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The highest oxidation number shown by manganese in its compounds is",
+    "options": [
+      "$+6$",
+      "$+4$",
+      "$+7$",
+      "$+8$"
+    ],
+    "answer": 2,
+    "explanation": "Manganese ($3d^5 4s^2$) can use all seven of its 3d and 4s electrons, reaching +7 in $\\mathrm{KMnO_4}$ and $\\mathrm{Mn_2O_7}$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Redox Reactions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In the balanced half-equation for the reduction of nitrate ion to nitric oxide in acid solution, $\\mathrm{NO_3^- + aH^+ + b\\,e^- \\to NO + cH_2O}$, the values of a and b are",
+    "options": [
+      "a = 4, b = 3",
+      "a = 3, b = 4",
+      "a = 2, b = 3",
+      "a = 4, b = 5"
+    ],
+    "answer": 0,
+    "explanation": "N falls from +5 to +2, so 3 electrons are gained. Two oxygens must leave as $\\mathrm{2H_2O}$, which needs 4 $\\mathrm{H^+}$; charge check: $-1 + 4 - 3 = 0$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Redox Reactions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "An iron nail is dipped into copper(II) sulphate solution and becomes coated with copper. In this reaction, the species that is reduced is",
+    "options": [
+      "$\\mathrm{Fe}$",
+      "$\\mathrm{Cu^{2+}}$",
+      "$\\mathrm{SO_4^{2-}}$",
+      "$\\mathrm{Fe^{2+}}$"
+    ],
+    "answer": 1,
+    "explanation": "$\\mathrm{Fe + Cu^{2+} \\to Fe^{2+} + Cu}$: copper(II) ions gain electrons and are reduced to copper, while iron is oxidised."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Redox Reactions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Burning magnesium continues to burn in carbon dioxide: $\\mathrm{2Mg + CO_2 \\to 2MgO + C}$. In this reaction the oxidising agent is",
+    "options": [
+      "$\\mathrm{Mg}$",
+      "$\\mathrm{MgO}$",
+      "$\\mathrm{C}$",
+      "$\\mathrm{CO_2}$"
+    ],
+    "answer": 3,
+    "explanation": "Carbon falls from +4 in $\\mathrm{CO_2}$ to 0, so $\\mathrm{CO_2}$ is reduced and is the oxidising agent; magnesium (0 to +2) is the reducing agent."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Redox Reactions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In which of the following reactions is one element both raised and lowered in oxidation number so that its two forms end up in the same intermediate oxidation state (comproportionation)?",
+    "options": [
+      "$\\mathrm{3Br_2 + 6OH^- \\to 5Br^- + BrO_3^- + 3H_2O}$",
+      "$\\mathrm{2KBr + Cl_2 \\to 2KCl + Br_2}$",
+      "$\\mathrm{5Br^- + BrO_3^- + 6H^+ \\to 3Br_2 + 3H_2O}$",
+      "$\\mathrm{2HgO \\to 2Hg + O_2}$"
+    ],
+    "answer": 2,
+    "explanation": "Bromine at −1 and at +5 both become 0 in $\\mathrm{Br_2}$. The first wrong option is the reverse change (disproportionation), and the other two are a displacement and a decomposition."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Redox Reactions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In which of the following changes does the central element keep the same oxidation number?",
+    "options": [
+      "$\\mathrm{Cr_2O_7^{2-} \\to CrO_4^{2-}}$",
+      "$\\mathrm{MnO_4^- \\to MnO_4^{2-}}$",
+      "$\\mathrm{ClO^- \\to ClO_3^-}$",
+      "$\\mathrm{SO_3^{2-} \\to SO_4^{2-}}$"
+    ],
+    "answer": 0,
+    "explanation": "Chromium is +6 in both dichromate and chromate; the change is only an acid–base equilibrium. Manganese goes +7 to +6, chlorine +1 to +5 and sulphur +4 to +6."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Redox Reactions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Assertion: Hydrogen peroxide can act both as an oxidising agent and as a reducing agent. Reason: The oxidation number of oxygen in $\\mathrm{H_2O_2}$ is −1, which lies between its values of −2 and 0.",
+    "options": [
+      "Both are true, and the reason correctly explains the assertion",
+      "Both are true, but the reason does not explain the assertion",
+      "The assertion is true, but the reason is false",
+      "The assertion is false, but the reason is true"
+    ],
+    "answer": 0,
+    "explanation": "Oxygen at −1 can be reduced to −2 (in water) or oxidised to 0 (in $\\mathrm{O_2}$), so the intermediate oxidation number explains the dual behaviour."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Redox Reactions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Assertion: In the reaction $\\mathrm{2Na + Cl_2 \\to 2NaCl}$, sodium acts as the reducing agent. Reason: Sodium gains electrons in this reaction.",
+    "options": [
+      "Both are true, and the reason correctly explains the assertion",
+      "Both are true, but the reason does not explain the assertion",
+      "The assertion is true, but the reason is false",
+      "The assertion is false, but the reason is true"
+    ],
+    "answer": 2,
+    "explanation": "Sodium is the reducing agent, but it does so by losing an electron (0 to +1) to chlorine, so the reason is false."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Redox Reactions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In acid solution, dichromate oxidises iodide: $\\mathrm{Cr_2O_7^{2-} + 6I^- + 14H^+ \\to 2Cr^{3+} + 3I_2 + 7H_2O}$. The volume of 0.1 M $\\mathrm{K_2Cr_2O_7}$ needed to set free 0.03 mol of iodine from excess potassium iodide is",
+    "options": [
+      "300 mL",
+      "100 mL",
+      "50 mL",
+      "200 mL"
+    ],
+    "answer": 1,
+    "explanation": "1 mol dichromate gives 3 mol $\\mathrm{I_2}$, so 0.03 mol $\\mathrm{I_2}$ needs 0.01 mol; volume $= \\frac{0.01}{0.1} = 0.1$ L = 100 mL."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Redox Reactions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Acidified permanganate oxidises sulphite ion to sulphate ion, being itself reduced to $\\mathrm{Mn^{2+}}$. The ratio of the moles of sulphite to the moles of permanganate that react is",
+    "options": [
+      "2 : 5",
+      "5 : 1",
+      "5 : 2",
+      "3 : 2"
+    ],
+    "answer": 2,
+    "explanation": "Each $\\mathrm{MnO_4^-}$ gains 5 electrons (+7 to +2) and each $\\mathrm{SO_3^{2-}}$ loses 2 (+4 to +6), so 5 sulphite match 2 permanganate."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Redox Reactions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "White phosphorus disproportionates in hot sodium hydroxide: $\\mathrm{P_4 + 3NaOH + 3H_2O \\to PH_3 + 3NaH_2PO_2}$. The ratio of the number of phosphorus atoms oxidised to the number reduced is",
+    "options": [
+      "3 : 1",
+      "1 : 3",
+      "1 : 1",
+      "4 : 1"
+    ],
+    "answer": 0,
+    "explanation": "Three P atoms go from 0 to +1 in $\\mathrm{NaH_2PO_2}$ (oxidised) and one goes from 0 to −3 in $\\mathrm{PH_3}$ (reduced); electrons balance as $3 \\times 1 = 1 \\times 3$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Redox Reactions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Potassium permanganate reacts with concentrated hydrochloric acid: $\\mathrm{2KMnO_4 + 16HCl \\to 2KCl + 2MnCl_2 + 5Cl_2 + 8H_2O}$. Of the 16 molecules of HCl, the number that are oxidised is",
+    "options": [
+      "16",
+      "6",
+      "5",
+      "10"
+    ],
+    "answer": 3,
+    "explanation": "Only the chlorine that ends up as $\\mathrm{Cl_2}$ is oxidised: $5 \\times 2 = 10$ chlorine atoms. The other 6 stay as chloride in KCl and $\\mathrm{MnCl_2}$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Redox Reactions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The mass of potassium permanganate needed to oxidise 0.5 mol of iron(II) sulphate completely in acid solution is ($\\mathrm{KMnO_4}$ = 158 g/mol)",
+    "options": [
+      "79 g",
+      "31.6 g",
+      "3.16 g",
+      "15.8 g"
+    ],
+    "answer": 3,
+    "explanation": "$\\mathrm{MnO_4^- + 5Fe^{2+} + 8H^+ \\to Mn^{2+} + 5Fe^{3+} + 4H_2O}$, so $\\frac{0.5}{5} = 0.1$ mol $\\mathrm{KMnO_4}$ $= 0.1 \\times 158 = 15.8$ g."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Redox Reactions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Copper(I) sulphide is roasted in air so that copper ends up as $\\mathrm{Cu^{2+}}$ and sulphur as $\\mathrm{SO_2}$. The number of moles of electrons lost by one mole of $\\mathrm{Cu_2S}$ is",
+    "options": [
+      "6",
+      "2",
+      "8",
+      "7"
+    ],
+    "answer": 2,
+    "explanation": "Two Cu atoms each go from +1 to +2 (2 electrons) and S goes from −2 to +4 (6 electrons): $2 + 6 = 8$."
+  }
+]

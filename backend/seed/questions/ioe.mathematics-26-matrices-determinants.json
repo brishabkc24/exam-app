@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A matrix has exactly 12 elements. How many different orders $m \\times n$ can it have?",
+    "options": [
+      "6",
+      "4",
+      "3",
+      "12"
+    ],
+    "answer": 0,
+    "explanation": "The order $m \\times n$ needs $mn = 12$; 12 has six divisors $m$ (1, 2, 3, 4, 6, 12), giving six orders."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "How many different matrices of order $2 \\times 2$ can be formed if each element is either 0 or 1?",
+    "options": [
+      "16",
+      "8",
+      "4",
+      "32"
+    ],
+    "answer": 0,
+    "explanation": "Each of the 4 elements has 2 choices, so there are $2^4 = 16$ matrices."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "How many matrices of order $3 \\times 3$ with every element 0 or 1 are symmetric?",
+    "options": [
+      "512",
+      "8",
+      "64",
+      "32"
+    ],
+    "answer": 2,
+    "explanation": "A symmetric matrix is fixed by its 3 diagonal elements and the 3 elements above the diagonal, so there are $2^6 = 64$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Each element of a $3 \\times 3$ matrix is taken from the set $\\{-1, 0, 1\\}$. How many such matrices are skew-symmetric?",
+    "options": [
+      "9",
+      "27",
+      "81",
+      "729"
+    ],
+    "answer": 1,
+    "explanation": "The diagonal must be 0 and the elements below the diagonal are the negatives of those above, so only the 3 elements above the diagonal are free: $3^3 = 27$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A matrix $A = [a_{ij}]$ of order $2 \\times 3$ has $a_{ij} = i + 2j$. The sum of all its elements is",
+    "options": [
+      "30",
+      "33",
+      "36",
+      "27"
+    ],
+    "answer": 1,
+    "explanation": "Row 1 is 3, 5, 7 and row 2 is 4, 6, 8; their sum is $15 + 18 = 33$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of the following statements is NOT correct?",
+    "options": [
+      "Every scalar matrix is a diagonal matrix",
+      "Every diagonal matrix is a scalar matrix",
+      "Every unit matrix is a scalar matrix",
+      "Every diagonal matrix is an upper triangular matrix"
+    ],
+    "answer": 1,
+    "explanation": "A diagonal matrix such as $\\mathrm{diag}(1, 2)$ has unequal diagonal elements, so it is not scalar; the other three statements always hold."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$A$ and $B$ are square matrices of the same order with $\\text{tr}(A) = 3$ and $\\text{tr}(B) = -2$, where tr is the sum of the diagonal elements. The value of $\\text{tr}(2A - 3B^T)$ is",
+    "options": [
+      "0",
+      "$-12$",
+      "5",
+      "12"
+    ],
+    "answer": 3,
+    "explanation": "Transposing keeps the diagonal, so $\\text{tr}(B^T) = -2$ and $\\text{tr}(2A - 3B^T) = 2(3) - 3(-2) = 12$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "$A$ is a matrix of order $3 \\times 4$. If $A^T B$ is defined and is of order $4 \\times 5$, the order of $B$ is",
+    "options": [
+      "$4 \\times 5$",
+      "$5 \\times 3$",
+      "$3 \\times 5$",
+      "$3 \\times 4$"
+    ],
+    "answer": 2,
+    "explanation": "$A^T$ is $4 \\times 3$, so $B$ must have 3 rows; the product has the columns of $B$, so $B$ is $3 \\times 5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "$A$ is a matrix of order $2 \\times 5$ and $B$ is a matrix for which both $AB$ and $BA$ are defined. The order of $BA$ is",
+    "options": [
+      "$2 \\times 2$",
+      "$5 \\times 5$",
+      "$2 \\times 5$",
+      "$5 \\times 2$"
+    ],
+    "answer": 1,
+    "explanation": "For both products to exist $B$ must be $5 \\times 2$, so $BA$ is $(5 \\times 2)(2 \\times 5) = 5 \\times 5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $A = \\begin{pmatrix} 2 & -2 & -4 \\\\ -1 & 3 & 4 \\\\ 1 & -2 & -3 \\end{pmatrix}$, the matrix $A^2$ equals",
+    "options": [
+      "$I$",
+      "$-A$",
+      "$A$",
+      "$2A$"
+    ],
+    "answer": 2,
+    "explanation": "Multiplying out gives $A^2 = A$ (for example, the first element is $4 + 2 - 4 = 2$), so $A$ is idempotent."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The matrix $\\frac{1}{3}\\begin{pmatrix} 1 & 2 & 2 \\\\ 2 & 1 & -2 \\\\ x & 2 & -1 \\end{pmatrix}$ is orthogonal (its transpose is its inverse). The value of $x$ is",
+    "options": [
+      "$-2$",
+      "2",
+      "1",
+      "$-1$"
+    ],
+    "answer": 0,
+    "explanation": "The third row must be perpendicular to the first: $x + 4 - 2 = 0$, so $x = -2$; this also makes it perpendicular to the second row and of length 1."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $2X + \\begin{pmatrix} 1 & 2 \\\\ 3 & 4 \\end{pmatrix} = \\begin{pmatrix} 3 & 8 \\\\ 7 & 2 \\end{pmatrix}$, then the matrix $X$ is",
+    "options": [
+      "$\\begin{pmatrix} 2 & 6 \\\\ 4 & -2 \\end{pmatrix}$",
+      "$\\begin{pmatrix} 2 & 5 \\\\ 5 & 3 \\end{pmatrix}$",
+      "$\\begin{pmatrix} 1 & 3 \\\\ 2 & 1 \\end{pmatrix}$",
+      "$\\begin{pmatrix} 1 & 3 \\\\ 2 & -1 \\end{pmatrix}$"
+    ],
+    "answer": 3,
+    "explanation": "$2X = \\begin{pmatrix} 2 & 6 \\\\ 4 & -2 \\end{pmatrix}$, so $X = \\begin{pmatrix} 1 & 3 \\\\ 2 & -1 \\end{pmatrix}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $\\begin{pmatrix} x & 1 \\end{pmatrix} \\begin{pmatrix} 1 & 2 \\\\ 0 & -3 \\end{pmatrix} \\begin{pmatrix} x \\\\ 1 \\end{pmatrix} = O$, the values of $x$ are",
+    "options": [
+      "$-1$ or 3",
+      "1 or 3",
+      "$-1$ or $-3$",
+      "1 or $-3$"
+    ],
+    "answer": 3,
+    "explanation": "The product is $x^2 + 2x - 3 = (x - 1)(x + 3)$, which is zero for $x = 1$ or $x = -3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For square matrices $A$ and $B$ of the same order, $(A + B)^2 = A^2 + 2AB + B^2$ holds exactly when",
+    "options": [
+      "$AB = O$",
+      "$A$ and $B$ are both symmetric",
+      "$|A| = |B|$",
+      "$AB = BA$"
+    ],
+    "answer": 3,
+    "explanation": "$(A + B)^2 = A^2 + AB + BA + B^2$, which equals $A^2 + 2AB + B^2$ exactly when $BA = AB$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For $B = \\begin{pmatrix} 2 & 1 \\\\ 0 & 2 \\end{pmatrix}$, the matrix $B^5$ is",
+    "options": [
+      "$\\begin{pmatrix} 32 & 5 \\\\ 0 & 32 \\end{pmatrix}$",
+      "$\\begin{pmatrix} 32 & 80 \\\\ 0 & 32 \\end{pmatrix}$",
+      "$\\begin{pmatrix} 32 & 16 \\\\ 0 & 32 \\end{pmatrix}$",
+      "$\\begin{pmatrix} 10 & 5 \\\\ 0 & 10 \\end{pmatrix}$"
+    ],
+    "answer": 1,
+    "explanation": "Write $B = 2I + N$ with $N = \\begin{pmatrix} 0 & 1 \\\\ 0 & 0 \\end{pmatrix}$ and $N^2 = O$; then $B^5 = 32I + 5(16)N$, whose top-right element is 80."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Let $F(\\theta) = \\begin{pmatrix} \\cos\\theta & -\\sin\\theta \\\\ \\sin\\theta & \\cos\\theta \\end{pmatrix}$. Then $F(\\alpha)F(\\beta)$ equals",
+    "options": [
+      "$F(\\alpha - \\beta)$",
+      "$F(\\alpha\\beta)$",
+      "$F(\\alpha) + F(\\beta)$",
+      "$F(\\alpha + \\beta)$"
+    ],
+    "answer": 3,
+    "explanation": "Multiplying gives entries $\\cos\\alpha\\cos\\beta - \\sin\\alpha\\sin\\beta = \\cos(\\alpha + \\beta)$ and so on, which is $F(\\alpha + \\beta)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$J$ is the $3 \\times 3$ matrix in which every element is 1. Then $J^4$ equals",
+    "options": [
+      "$81J$",
+      "$27J$",
+      "$9J$",
+      "$4J$"
+    ],
+    "answer": 1,
+    "explanation": "$J^2 = 3J$, so $J^4 = (3J)^2 = 9J^2 = 27J$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $A = \\begin{pmatrix} 1 & 2 \\\\ 0 & 1 \\end{pmatrix}$ and $B = \\begin{pmatrix} 1 & 0 \\\\ 3 & 1 \\end{pmatrix}$, then $AB - BA$ equals",
+    "options": [
+      "$\\begin{pmatrix} 6 & 0 \\\\ 0 & -6 \\end{pmatrix}$",
+      "$\\begin{pmatrix} -6 & 0 \\\\ 0 & 6 \\end{pmatrix}$",
+      "$\\begin{pmatrix} 7 & 2 \\\\ 3 & 1 \\end{pmatrix}$",
+      "$\\begin{pmatrix} 6 & 4 \\\\ 6 & -6 \\end{pmatrix}$"
+    ],
+    "answer": 0,
+    "explanation": "$AB = \\begin{pmatrix} 7 & 2 \\\\ 3 & 1 \\end{pmatrix}$ and $BA = \\begin{pmatrix} 1 & 2 \\\\ 3 & 7 \\end{pmatrix}$, so $AB - BA = \\begin{pmatrix} 6 & 0 \\\\ 0 & -6 \\end{pmatrix}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $A$ is a skew-symmetric matrix, then $A^2$ is",
+    "options": [
+      "skew-symmetric",
+      "a diagonal matrix",
+      "symmetric",
+      "the unit matrix"
+    ],
+    "answer": 2,
+    "explanation": "$(A^2)^T = (A^T)^2 = (-A)^2 = A^2$, so $A^2$ is symmetric."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$A$ and $B$ are symmetric matrices of the same order. The product $AB$ is symmetric if and only if",
+    "options": [
+      "$AB = BA$",
+      "$AB = -BA$",
+      "$A = B^T$",
+      "$|A| = |B|$"
+    ],
+    "answer": 0,
+    "explanation": "$(AB)^T = B^T A^T = BA$, so $AB$ is symmetric exactly when $BA = AB$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Assertion: every diagonal element of a skew-symmetric matrix is zero. Reason: in a skew-symmetric matrix $a_{ii} = -a_{ii}$ for every $i$. Choose the correct option.",
+    "options": [
+      "Both are true and the reason explains the assertion",
+      "Both are true but the reason does not explain the assertion",
+      "The assertion is true but the reason is false",
+      "The assertion is false but the reason is true"
+    ],
+    "answer": 0,
+    "explanation": "Skew-symmetry gives $a_{ij} = -a_{ji}$; with $j = i$ this is $a_{ii} = -a_{ii}$, so $a_{ii} = 0$. The reason directly explains the assertion."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $A = \\begin{pmatrix} 1 & 2 \\\\ 3 & 4 \\\\ 0 & 1 \\end{pmatrix}$, then $A^T A$ equals",
+    "options": [
+      "$\\begin{pmatrix} 5 & 11 \\\\ 11 & 25 \\end{pmatrix}$",
+      "$\\begin{pmatrix} 10 & 14 \\\\ 14 & 21 \\end{pmatrix}$",
+      "$\\begin{pmatrix} 10 & 14 \\\\ 14 & 20 \\end{pmatrix}$",
+      "$\\begin{pmatrix} 10 & 12 \\\\ 12 & 21 \\end{pmatrix}$"
+    ],
+    "answer": 1,
+    "explanation": "$A^T A$ is $2 \\times 2$ with elements the dot products of the columns $(1, 3, 0)$ and $(2, 4, 1)$: 10, 14, 14 and 21."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $A = \\begin{pmatrix} 0 & 2 \\\\ 3 & -4 \\end{pmatrix}$ and $kA = \\begin{pmatrix} 0 & 3a \\\\ 2b & 24 \\end{pmatrix}$, then $(k, a, b)$ is",
+    "options": [
+      "$(-6, 4, 9)$",
+      "$(-6, -4, -9)$",
+      "$(6, 4, 9)$",
+      "$(-6, -9, -4)$"
+    ],
+    "answer": 1,
+    "explanation": "$-4k = 24$ gives $k = -6$; then $3a = 2k = -12$ gives $a = -4$ and $2b = 3k = -18$ gives $b = -9$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $A = \\begin{pmatrix} 2 & 1 \\\\ 1 & 3 \\end{pmatrix}$ and the unit matrix $I$ of order 2, the matrix $A^2 - 4A + 3I$ equals",
+    "options": [
+      "$\\begin{pmatrix} 0 & 0 \\\\ 0 & 0 \\end{pmatrix}$",
+      "$\\begin{pmatrix} 1 & 1 \\\\ 1 & 2 \\end{pmatrix}$",
+      "$\\begin{pmatrix} 0 & 1 \\\\ 1 & 1 \\end{pmatrix}$",
+      "$\\begin{pmatrix} 0 & 1 \\\\ 1 & -1 \\end{pmatrix}$"
+    ],
+    "answer": 2,
+    "explanation": "$A^2 = \\begin{pmatrix} 5 & 5 \\\\ 5 & 10 \\end{pmatrix}$, so $A^2 - 4A + 3I = \\begin{pmatrix} 5 - 8 + 3 & 5 - 4 \\\\ 5 - 4 & 10 - 12 + 3 \\end{pmatrix} = \\begin{pmatrix} 0 & 1 \\\\ 1 & 1 \\end{pmatrix}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The matrix $X$ satisfying $X \\begin{pmatrix} 1 & 2 \\\\ 1 & 3 \\end{pmatrix} = \\begin{pmatrix} 3 & 7 \\\\ 2 & 5 \\end{pmatrix}$ is",
+    "options": [
+      "$\\begin{pmatrix} 2 & 1 \\\\ 1 & 1 \\end{pmatrix}$",
+      "$\\begin{pmatrix} 5 & 11 \\\\ -1 & -2 \\end{pmatrix}$",
+      "$\\begin{pmatrix} 1 & 2 \\\\ 1 & 1 \\end{pmatrix}$",
+      "$\\begin{pmatrix} 2 & 1 \\\\ 1 & 2 \\end{pmatrix}$"
+    ],
+    "answer": 0,
+    "explanation": "Post-multiply by $A^{-1} = \\begin{pmatrix} 3 & -2 \\\\ -1 & 1 \\end{pmatrix}$: $X = BA^{-1} = \\begin{pmatrix} 2 & 1 \\\\ 1 & 1 \\end{pmatrix}$ (not $A^{-1}B$, since $X$ stands on the left)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $A = \\begin{pmatrix} 1 & 2 \\\\ 3 & 4 \\end{pmatrix}$, the trace (sum of the diagonal elements) of $A^2$ is",
+    "options": [
+      "25",
+      "29",
+      "30",
+      "27"
+    ],
+    "answer": 1,
+    "explanation": "$A^2 = \\begin{pmatrix} 7 & 10 \\\\ 15 & 22 \\end{pmatrix}$, so its trace is $7 + 22 = 29$; it is not $(\\text{tr}\\,A)^2 = 25$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "$A$ is a square matrix of order 3 with $A(\\text{adj}\\,A) = \\begin{pmatrix} 5 & 0 & 0 \\\\ 0 & 5 & 0 \\\\ 0 & 0 & 5 \\end{pmatrix}$. The value of $|A|$ is",
+    "options": [
+      "125",
+      "5",
+      "25",
+      "15"
+    ],
+    "answer": 1,
+    "explanation": "$A(\\text{adj}\\,A) = |A|\\,I$, so $|A| = 5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The matrices $\\begin{pmatrix} 1 & 2 \\\\ 0 & 3 \\end{pmatrix}$ and $\\begin{pmatrix} a & 1 \\\\ 0 & b \\end{pmatrix}$ commute (their product is the same in either order). Then",
+    "options": [
+      "$a - b = 1$",
+      "$b - a = 1$",
+      "$a = b$",
+      "$a + b = 1$"
+    ],
+    "answer": 1,
+    "explanation": "The top-right elements of the two products are $1 + 2b$ and $2a + 3$; equating them gives $b - a = 1$, and the other elements already agree."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A square matrix that is both symmetric and skew-symmetric must be",
+    "options": [
+      "the unit matrix",
+      "a scalar matrix",
+      "any diagonal matrix",
+      "the null matrix"
+    ],
+    "answer": 3,
+    "explanation": "$A = A^T$ and $A = -A^T$ give $A = -A$, so $A = O$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The matrix $A = \\begin{pmatrix} 2 & 5 & -1 \\\\ 1 & 4 & 3 \\\\ 7 & 0 & 6 \\end{pmatrix}$ is written as the sum of a symmetric matrix and a skew-symmetric matrix. The element in the first row and third column of the skew-symmetric matrix is",
+    "options": [
+      "4",
+      "3",
+      "$-8$",
+      "$-4$"
+    ],
+    "answer": 3,
+    "explanation": "The skew-symmetric part is $\\frac{1}{2}(A - A^T)$; its (1, 3) element is $\\frac{1}{2}(-1 - 7) = -4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "At most how many elements of a lower triangular matrix of order 4 can be non-zero?",
+    "options": [
+      "6",
+      "10",
+      "16",
+      "4"
+    ],
+    "answer": 1,
+    "explanation": "Only the diagonal and the elements below it may be non-zero: $4 + 3 + 2 + 1 = 10$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A non-zero matrix $A = \\begin{pmatrix} a & b \\\\ c & d \\end{pmatrix}$ satisfies $A^2 = O$. Which must be true?",
+    "options": [
+      "$a + d = 0$ but $ad - bc \\neq 0$",
+      "$a = d = 0$",
+      "$a + d = 0$ and $ad - bc = 0$",
+      "$b = c = 0$"
+    ],
+    "answer": 2,
+    "explanation": "Every $2 \\times 2$ matrix satisfies $A^2 = (a + d)A - (ad - bc)I$; also $|A|^2 = |A^2| = 0$, so $ad - bc = 0$, and then $(a + d)A = O$ with $A \\neq O$ gives $a + d = 0$. The example $\\begin{pmatrix} 1 & 1 \\\\ -1 & -1 \\end{pmatrix}$ rules out the last two."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "How many $2 \\times 2$ matrices with every element 0 or 1 are non-singular?",
+    "options": [
+      "8",
+      "6",
+      "10",
+      "4"
+    ],
+    "answer": 1,
+    "explanation": "$ad - bc \\neq 0$ needs exactly one of $ad$ and $bc$ to be 1: $ad = 1$ with $bc = 0$ gives 3 matrices and $bc = 1$ with $ad = 0$ gives 3 more, 6 in all."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A square matrix $A$ satisfies $A^3 = O$. With $I$ the unit matrix of the same order, $(I - A)^{-1}$ equals",
+    "options": [
+      "$I - A + A^2$",
+      "$I - A - A^2$",
+      "$I + A$",
+      "$I + A + A^2$"
+    ],
+    "answer": 3,
+    "explanation": "$(I - A)(I + A + A^2) = I - A^3 = I$, so the inverse is $I + A + A^2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An invertible square matrix $A$ satisfies $A^2 = A$. Then $A$ equals",
+    "options": [
+      "$I$",
+      "$O$",
+      "$-I$",
+      "$2I$"
+    ],
+    "answer": 0,
+    "explanation": "Multiply $A^2 = A$ on the left by $A^{-1}$ to get $A = I$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Assertion: if $A$ is a non-singular matrix and $AB = AC$, then $B = C$. Reason: pre-multiplying both sides of $AB = AC$ by $A^{-1}$ gives $B = C$. Choose the correct option.",
+    "options": [
+      "Both are true but the reason does not explain the assertion",
+      "The assertion is true but the reason is false",
+      "The assertion is false but the reason is true",
+      "Both are true and the reason explains the assertion"
+    ],
+    "answer": 3,
+    "explanation": "Since $A^{-1}$ exists, $A^{-1}AB = A^{-1}AC$ gives $B = C$; the reason is exactly the proof of the assertion."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The value of the determinant $\\begin{vmatrix} 3 & -1 & 2 \\\\ 0 & 4 & 1 \\\\ 5 & 2 & -3 \\end{vmatrix}$ is",
+    "options": [
+      "$-77$",
+      "$-87$",
+      "87",
+      "$-57$"
+    ],
+    "answer": 1,
+    "explanation": "Expanding along the first row: $3(-12 - 2) + 1(0 - 5) + 2(0 - 20) = -42 - 5 - 40 = -87$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A determinant of order 3 has value 5. First its first and third rows are interchanged, and then its second row is replaced by twice the second row plus the first row. The new value is",
+    "options": [
+      "10",
+      "$-10$",
+      "$-5$",
+      "15"
+    ],
+    "answer": 1,
+    "explanation": "The interchange changes the sign to $-5$; $R_2 \\to 2R_2 + R_1$ doubles the value (adding a multiple of another row changes nothing), giving $-10$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $x$, $y$, $z$ are all different and $\\begin{vmatrix} x & x^2 & 1 + x^3 \\\\ y & y^2 & 1 + y^3 \\\\ z & z^2 & 1 + z^3 \\end{vmatrix} = 0$, then $xyz$ equals",
+    "options": [
+      "$-1$",
+      "1",
+      "0",
+      "3"
+    ],
+    "answer": 0,
+    "explanation": "Splitting the third column, the determinant equals $(1 + xyz)(x - y)(y - z)(z - x)$; the differences are not zero, so $xyz = -1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The value of $\\begin{vmatrix} a - b - c & 2a & 2a \\\\ 2b & b - c - a & 2b \\\\ 2c & 2c & c - a - b \\end{vmatrix}$ is",
+    "options": [
+      "$(a + b + c)^3$",
+      "$2(a + b + c)^3$",
+      "$(a + b + c)(a^2 + b^2 + c^2)$",
+      "$-(a + b + c)^3$"
+    ],
+    "answer": 0,
+    "explanation": "$R_1 \\to R_1 + R_2 + R_3$ makes every element of the first row $a + b + c$; taking it out and subtracting columns leaves a triangular determinant with diagonal $(a + b + c)$ twice more, so the value is $(a + b + c)^3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The value of $\\begin{vmatrix} 1 + a & 1 & 1 \\\\ 1 & 1 + b & 1 \\\\ 1 & 1 & 1 + c \\end{vmatrix}$ is",
+    "options": [
+      "$abc + a + b + c$",
+      "$abc + ab + bc + ca$",
+      "$abc$",
+      "$1 + abc$"
+    ],
+    "answer": 1,
+    "explanation": "Expanding (or writing it as $abc\\left(1 + \\frac{1}{a} + \\frac{1}{b} + \\frac{1}{c}\\right)$) gives $abc + ab + bc + ca$; for example $a = b = c = 1$ gives $4 = 1 + 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The determinant $\\begin{vmatrix} a & b & c \\\\ a^2 & b^2 & c^2 \\\\ bc & ca & ab \\end{vmatrix}$ equals",
+    "options": [
+      "$(a - b)(b - c)(c - a)(a + b + c)$",
+      "$(a - b)(b - c)(c - a)(ab + bc + ca)$",
+      "$-(a - b)(b - c)(c - a)(ab + bc + ca)$",
+      "$(a - b)(b - c)(c - a)abc$"
+    ],
+    "answer": 1,
+    "explanation": "It vanishes when any two of $a, b, c$ are equal, so it has the factor $(a - b)(b - c)(c - a)$; the remaining symmetric factor of degree 2 is $ab + bc + ca$ (check $a = 0, b = 1, c = 2$: both sides give 4)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For a square matrix $A = [a_{ij}]$ of order 3 with $|A| = 7$, let $C_{ij}$ be the cofactor of $a_{ij}$. The value of $a_{11}C_{31} + a_{12}C_{32} + a_{13}C_{33}$ is",
+    "options": [
+      "7",
+      "0",
+      "$-7$",
+      "49"
+    ],
+    "answer": 1,
+    "explanation": "The elements of one row multiplied by the cofactors of a different row always add to 0; it equals $|A|$ only when the same row is used."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The solutions of $\\begin{vmatrix} 3x - 8 & 3 & 3 \\\\ 3 & 3x - 8 & 3 \\\\ 3 & 3 & 3x - 8 \\end{vmatrix} = 0$ are",
+    "options": [
+      "$x = \\frac{8}{3}$ or $x = \\frac{11}{3}$",
+      "$x = \\frac{2}{3}$ or $x = \\frac{8}{3}$",
+      "$x = \\frac{2}{3}$ or $x = \\frac{11}{3}$",
+      "$x = -\\frac{2}{3}$ or $x = \\frac{11}{3}$"
+    ],
+    "answer": 2,
+    "explanation": "Adding all columns gives the factor $3x - 2$, and subtracting rows leaves $(3x - 11)^2$; so $(3x - 2)(3x - 11)^2 = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Using $\\begin{vmatrix} x & y & 1 \\\\ 1 & 2 & 1 \\\\ 3 & 6 & 1 \\end{vmatrix} = 0$, the equation of the line through $(1, 2)$ and $(3, 6)$ is",
+    "options": [
+      "$y = x + 1$",
+      "$2y = x$",
+      "$y = 2x$",
+      "$y = 2x + 1$"
+    ],
+    "answer": 2,
+    "explanation": "Expanding gives $x(2 - 6) - y(1 - 3) + (6 - 6) = -4x + 2y = 0$, that is $y = 2x$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $A = \\begin{pmatrix} 2 & 1 \\\\ 3 & 4 \\end{pmatrix}$ and $B = \\begin{pmatrix} 1 & -2 \\\\ 3 & 5 \\end{pmatrix}$, then $|AB^T|$ equals",
+    "options": [
+      "55",
+      "$-55$",
+      "16",
+      "11"
+    ],
+    "answer": 0,
+    "explanation": "$|AB^T| = |A|\\,|B^T| = |A|\\,|B| = 5 \\times 11 = 55$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A square matrix $B$ of order 4 has determinant $-2$. What is the determinant of the matrix obtained by multiplying every element of $B$ by $-3$?",
+    "options": [
+      "162",
+      "$-162$",
+      "6",
+      "54"
+    ],
+    "answer": 1,
+    "explanation": "Each of the 4 rows gives a factor $-3$: $(-3)^4 \\times (-2) = 81 \\times (-2) = -162$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$A$ is a non-singular square matrix of order $n$. Which of the following is NOT correct?",
+    "options": [
+      "$|A^T| = |A|$",
+      "$|\\text{adj}\\,A| = |A|^n$",
+      "$|\\text{adj}\\,A| = |A|^{n - 1}$",
+      "$|A^{-1}| = \\frac{1}{|A|}$"
+    ],
+    "answer": 1,
+    "explanation": "From $A(\\text{adj}\\,A) = |A|I$, taking determinants gives $|A|\\,|\\text{adj}\\,A| = |A|^n$, so $|\\text{adj}\\,A| = |A|^{n-1}$, not $|A|^n$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The value of $\\begin{vmatrix} x + 1 & x + 2 & x + 4 \\\\ x + 3 & x + 5 & x + 8 \\\\ x + 7 & x + 10 & x + 14 \\end{vmatrix}$ is",
+    "options": [
+      "2",
+      "0",
+      "4",
+      "$-2$"
+    ],
+    "answer": 3,
+    "explanation": "$R_3 \\to R_3 - R_2$ and $R_2 \\to R_2 - R_1$ give rows $(2, 3, 4)$ and $(4, 5, 6)$; then $C_2 \\to C_2 - C_1$, $C_3 \\to C_3 - C_1$ and expanding leaves $-2$, with no $x$ left."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For positive numbers $x, y, z$, none equal to 1, the value of $\\begin{vmatrix} 1 & \\log_x y & \\log_x z \\\\ \\log_y x & 1 & \\log_y z \\\\ \\log_z x & \\log_z y & 1 \\end{vmatrix}$ is",
+    "options": [
+      "1",
+      "$\\log xyz$",
+      "0",
+      "$-1$"
+    ],
+    "answer": 2,
+    "explanation": "Writing $\\log_x y = \\frac{\\log y}{\\log x}$, each row is $\\left(\\log x, \\log y, \\log z\\right)$ divided by one number, so all rows are proportional and the determinant is 0."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "As $\\theta$ takes all real values, the determinant $\\begin{vmatrix} 1 & \\cos\\theta & 1 \\\\ -\\cos\\theta & 1 & \\cos\\theta \\\\ -1 & -\\cos\\theta & 1 \\end{vmatrix}$ takes every value in",
+    "options": [
+      "$[2, 4]$",
+      "$[0, 2]$",
+      "$[1, 3]$",
+      "$[-2, 2]$"
+    ],
+    "answer": 0,
+    "explanation": "Expanding gives $1(1 + \\cos^2\\theta) - \\cos\\theta(0) + 1(\\cos^2\\theta + 1) = 2 + 2\\cos^2\\theta$, and $0 \\le \\cos^2\\theta \\le 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The value of $\\begin{vmatrix} -a^2 & ab & ac \\\\ ab & -b^2 & bc \\\\ ac & bc & -c^2 \\end{vmatrix}$ is",
+    "options": [
+      "0",
+      "$-4a^2b^2c^2$",
+      "$2a^2b^2c^2$",
+      "$4a^2b^2c^2$"
+    ],
+    "answer": 3,
+    "explanation": "Take $a, b, c$ out of the rows and $a, b, c$ out of the columns: $a^2b^2c^2\\begin{vmatrix} -1 & 1 & 1 \\\\ 1 & -1 & 1 \\\\ 1 & 1 & -1 \\end{vmatrix} = a^2b^2c^2 \\times 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In a determinant, the cofactor $C_{ij}$ of an element equals its minor $M_{ij}$ exactly when",
+    "options": [
+      "$i + j$ is even",
+      "$i + j$ is odd",
+      "$i = j$",
+      "$i > j$"
+    ],
+    "answer": 0,
+    "explanation": "$C_{ij} = (-1)^{i + j}M_{ij}$, and $(-1)^{i + j} = 1$ exactly when $i + j$ is even."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The value of $\\begin{vmatrix} 101 & 102 & 103 \\\\ 104 & 105 & 106 \\\\ 107 & 108 & 109 \\end{vmatrix}$ is",
+    "options": [
+      "3",
+      "$-3$",
+      "9",
+      "0"
+    ],
+    "answer": 3,
+    "explanation": "$R_3 - R_2$ and $R_2 - R_1$ both give $(3, 3, 3)$, two equal rows, so the determinant is 0."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $\\begin{vmatrix} x^2 + 3x & x - 1 & x + 3 \\\\ x + 1 & -2x & x - 4 \\\\ x - 3 & x + 4 & 3x \\end{vmatrix} = px^4 + qx^3 + rx^2 + sx + t$ for all $x$, then $t$ equals",
+    "options": [
+      "12",
+      "$-12$",
+      "3",
+      "0"
+    ],
+    "answer": 3,
+    "explanation": "Put $x = 0$: $t = \\begin{vmatrix} 0 & -1 & 3 \\\\ 1 & 0 & -4 \\\\ -3 & 4 & 0 \\end{vmatrix}$, a skew-symmetric determinant of odd order, which is 0."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The value of $\\begin{vmatrix} 1 + i & 1 - i \\\\ 1 - i & 1 + i \\end{vmatrix}$, where $i = \\sqrt{-1}$, is",
+    "options": [
+      "$4 i$",
+      "$- 4 i$",
+      "4",
+      "0"
+    ],
+    "answer": 0,
+    "explanation": "$(1 + i)^2 - (1 - i)^2 = 2i - (-2i) = 4i$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A matrix $A = [a_{ij}]$ of order 3 has $a_{ij} = i + j$. The value of $|A|$ is",
+    "options": [
+      "1",
+      "$-6$",
+      "12",
+      "0"
+    ],
+    "answer": 3,
+    "explanation": "The rows are $(2, 3, 4)$, $(3, 4, 5)$, $(4, 5, 6)$; $R_3 - R_2 = R_2 - R_1 = (1, 1, 1)$, so two rows become equal and $|A| = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The determinant $\\begin{vmatrix} x & a & a \\\\ a & x & a \\\\ a & a & x \\end{vmatrix}$ factorises as",
+    "options": [
+      "$(x - 2a)(x + a)^2$",
+      "$(x + 2a)^2(x - a)$",
+      "$(x + a)(x - a)^2$",
+      "$(x + 2a)(x - a)^2$"
+    ],
+    "answer": 3,
+    "explanation": "$C_1 \\to C_1 + C_2 + C_3$ takes out $x + 2a$; then subtracting $R_1$ from the other rows leaves a triangular determinant $(x - a)^2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In the determinant $\\begin{vmatrix} 4 & -7 \\\\ 2 & 9 \\end{vmatrix}$, the cofactor of the element $-7$ is",
+    "options": [
+      "$-2$",
+      "2",
+      "7",
+      "$-7$"
+    ],
+    "answer": 0,
+    "explanation": "The element $-7$ is in row 1, column 2; its minor is 2 and the sign is $(-1)^{1 + 2} = -1$, so the cofactor is $-2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The area of the triangle with vertices $(2, 3)$, $(-1, 0)$ and $(4, -2)$ is",
+    "options": [
+      "21",
+      "$\\frac{13}{2}$",
+      "$\\frac{21}{2}$",
+      "$\\frac{11}{2}$"
+    ],
+    "answer": 2,
+    "explanation": "Area $= \\frac{1}{2}\\left|2(0 + 2) + (-1)(-2 - 3) + 4(3 - 0)\\right| = \\frac{1}{2}(4 + 5 + 12) = \\frac{21}{2}$ square units."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The lines $x + 2y - 3 = 0$, $3x - y - 2 = 0$ and $kx + y - 3 = 0$ pass through one point. The value of $k$ is",
+    "options": [
+      "1",
+      "3",
+      "2",
+      "$-2$"
+    ],
+    "answer": 2,
+    "explanation": "The first two lines meet at $(1, 1)$; the third passes through it when $k + 1 - 3 = 0$, so $k = 2$ (equivalently, the determinant of the coefficients is 0)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "First applying $R_3 \\to R_3 - R_2$ and then $R_2 \\to R_2 - R_1$, one finds that $\\begin{vmatrix} 12 & 15 & 18 \\\\ 13 & 17 & 20 \\\\ 14 & 19 & 23 \\end{vmatrix}$ equals",
+    "options": [
+      "$-9$",
+      "9",
+      "12",
+      "0"
+    ],
+    "answer": 1,
+    "explanation": "$R_3 \\to R_3 - R_2$ and $R_2 \\to R_2 - R_1$ give rows $(1, 2, 2)$ and $(1, 2, 3)$; then $R_3 - R_2 = (0, 0, 1)$ and expanding leaves $9$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "$A$ is a square matrix of order 3 with $|A| = -2$. The value of $|\\text{adj}(A^{-1})|$ is",
+    "options": [
+      "$- \\frac{1}{2}$",
+      "4",
+      "$\\frac{1}{4}$",
+      "$- \\frac{1}{8}$"
+    ],
+    "answer": 2,
+    "explanation": "$|A^{-1}| = -\\frac{1}{2}$ and $|\\text{adj}\\,B| = |B|^2$ for order 3, so $|\\text{adj}(A^{-1})| = \\left(-\\frac{1}{2}\\right)^2 = \\frac{1}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The inverse of $\\begin{pmatrix} 2 & 0 & 0 \\\\ 0 & -1 & 0 \\\\ 0 & 0 & 4 \\end{pmatrix}$ is",
+    "options": [
+      "$\\begin{pmatrix} \\frac{1}{2} & 0 & 0 \\\\ 0 & -1 & 0 \\\\ 0 & 0 & \\frac{1}{4} \\end{pmatrix}$",
+      "$\\begin{pmatrix} -2 & 0 & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & -4 \\end{pmatrix}$",
+      "$\\begin{pmatrix} \\frac{1}{2} & 0 & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & \\frac{1}{4} \\end{pmatrix}$",
+      "$\\begin{pmatrix} - \\frac{1}{2} & 0 & 0 \\\\ 0 & 1 & 0 \\\\ 0 & 0 & - \\frac{1}{4} \\end{pmatrix}$"
+    ],
+    "answer": 0,
+    "explanation": "A diagonal matrix with non-zero diagonal elements is inverted by taking the reciprocal of each: $\\frac{1}{2}$, $-1$, $\\frac{1}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $A = \\begin{pmatrix} 1 & 2 & 3 \\\\ 0 & 4 & 5 \\\\ 2 & 1 & 6 \\end{pmatrix}$, the element in the second row and third column of $\\text{adj}\\,A$ is",
+    "options": [
+      "3",
+      "5",
+      "$-5$",
+      "$-3$"
+    ],
+    "answer": 2,
+    "explanation": "$\\text{adj}\\,A$ is the transpose of the cofactor matrix, so its (2, 3) element is the cofactor of $a_{32}$: $(-1)^{3 + 2}(1 \\cdot 5 - 3 \\cdot 0) = -5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For $A = \\begin{pmatrix} 3 & 5 \\\\ 2 & 4 \\end{pmatrix}$ and the unit matrix $I$ of order 2, the product $A(\\text{adj}\\,A)$ equals",
+    "options": [
+      "$22I$",
+      "$I$",
+      "$4I$",
+      "$2I$"
+    ],
+    "answer": 3,
+    "explanation": "$A(\\text{adj}\\,A) = |A|I$ and $|A| = 12 - 10 = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $A^{-1} = \\begin{pmatrix} 1 & 2 & 0 \\\\ 0 & 1 & 3 \\\\ 0 & 0 & 2 \\end{pmatrix}$, then $|A|$ equals",
+    "options": [
+      "2",
+      "$- \\frac{1}{2}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{1}{4}$"
+    ],
+    "answer": 2,
+    "explanation": "$|A^{-1}| = 1 \\cdot 1 \\cdot 2 = 2$ (triangular), and $|A| = \\frac{1}{|A^{-1}|} = \\frac{1}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For an invertible square matrix $A$, the matrix $(A^T)^{-1}$ equals",
+    "options": [
+      "$(A^{-1})^T$",
+      "$A^T$",
+      "$A^{-1}$",
+      "$-(A^{-1})^T$"
+    ],
+    "answer": 0,
+    "explanation": "Transposing $AA^{-1} = I$ gives $(A^{-1})^T A^T = I$, so $(A^T)^{-1} = (A^{-1})^T$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For square matrices $A$ and $B$ of the same order, $\\text{adj}(AB)$ equals",
+    "options": [
+      "$(\\text{adj}\\,A)(\\text{adj}\\,B)$",
+      "$\\text{adj}\\,A + \\text{adj}\\,B$",
+      "$(\\text{adj}\\,B)(\\text{adj}\\,A)$",
+      "$|A|\\,|B|\\,(\\text{adj}\\,B)(\\text{adj}\\,A)$"
+    ],
+    "answer": 2,
+    "explanation": "Like the inverse and the transpose, the adjoint reverses the order of a product: $\\text{adj}(AB) = (\\text{adj}\\,B)(\\text{adj}\\,A)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For a square matrix $A$ of order 3, $\\text{adj}(3A)$ equals",
+    "options": [
+      "$3\\,\\text{adj}\\,A$",
+      "$27\\,\\text{adj}\\,A$",
+      "$9\\,\\text{adj}\\,A$",
+      "$\\frac{1}{3}\\,\\text{adj}\\,A$"
+    ],
+    "answer": 2,
+    "explanation": "Each cofactor of $3A$ is a $2 \\times 2$ determinant with every element tripled, so it is $3^2 = 9$ times the cofactor of $A$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $A = \\begin{pmatrix} 1 & \\tan x \\\\ -\\tan x & 1 \\end{pmatrix}$ (with $\\cos x \\neq 0$), then $A^T A^{-1}$ equals",
+    "options": [
+      "$\\begin{pmatrix} \\cos 2x & \\sin 2x \\\\ -\\sin 2x & \\cos 2x \\end{pmatrix}$",
+      "$\\begin{pmatrix} \\cos x & -\\sin x \\\\ \\sin x & \\cos x \\end{pmatrix}$",
+      "$\\begin{pmatrix} 1 & 0 \\\\ 0 & 1 \\end{pmatrix}$",
+      "$\\begin{pmatrix} \\cos 2x & -\\sin 2x \\\\ \\sin 2x & \\cos 2x \\end{pmatrix}$"
+    ],
+    "answer": 3,
+    "explanation": "$A^T A^{-1} = \\frac{1}{1 + \\tan^2 x}\\begin{pmatrix} 1 - \\tan^2 x & -2\\tan x \\\\ 2\\tan x & 1 - \\tan^2 x \\end{pmatrix}$, and $\\frac{1 - \\tan^2 x}{1 + \\tan^2 x} = \\cos 2x$, $\\frac{2\\tan x}{1 + \\tan^2 x} = \\sin 2x$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The inverse of $\\begin{pmatrix} 1 & 2 & 3 \\\\ 0 & 1 & 2 \\\\ 0 & 0 & 1 \\end{pmatrix}$ is",
+    "options": [
+      "$\\begin{pmatrix} 1 & -2 & -3 \\\\ 0 & 1 & -2 \\\\ 0 & 0 & 1 \\end{pmatrix}$",
+      "$\\begin{pmatrix} 1 & 0 & 0 \\\\ -2 & 1 & 0 \\\\ 1 & -2 & 1 \\end{pmatrix}$",
+      "$\\begin{pmatrix} 1 & -2 & 1 \\\\ 0 & 1 & -2 \\\\ 0 & 0 & 1 \\end{pmatrix}$",
+      "$\\begin{pmatrix} 1 & -2 & 1 \\\\ 0 & 1 & 2 \\\\ 0 & 0 & 1 \\end{pmatrix}$"
+    ],
+    "answer": 2,
+    "explanation": "$|A| = 1$, and the cofactors give $A^{-1} = \\begin{pmatrix} 1 & -2 & 1 \\\\ 0 & 1 & -2 \\\\ 0 & 0 & 1 \\end{pmatrix}$; check that the (1, 3) element of $AA^{-1}$ is $1 - 4 + 3 = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $A = \\begin{pmatrix} 2 & 3 \\\\ 1 & -4 \\end{pmatrix}$ and $B = \\begin{pmatrix} 1 & -2 \\\\ -1 & 3 \\end{pmatrix}$, then $(AB)^{-1}$ equals",
+    "options": [
+      "$-\\frac{1}{11}\\begin{pmatrix} 14 & 5 \\\\ 5 & 1 \\end{pmatrix}$",
+      "$\\frac{1}{11}\\begin{pmatrix} 14 & 5 \\\\ 5 & 1 \\end{pmatrix}$",
+      "$\\frac{1}{11}\\begin{pmatrix} 15 & 11 \\\\ 1 & 0 \\end{pmatrix}$",
+      "$\\frac{1}{11}\\begin{pmatrix} -14 & 5 \\\\ 5 & -1 \\end{pmatrix}$"
+    ],
+    "answer": 1,
+    "explanation": "$AB = \\begin{pmatrix} -1 & 5 \\\\ 5 & -14 \\end{pmatrix}$ with determinant $14 - 25 = -11$, so $(AB)^{-1} = \\frac{1}{-11}\\begin{pmatrix} -14 & -5 \\\\ -5 & -1 \\end{pmatrix}$. ($A^{-1}B^{-1}$ is a different matrix.)"
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The sum of all the elements of $A^{-1}$, where $A = \\begin{pmatrix} 1 & 1 & 0 \\\\ 0 & 1 & 1 \\\\ 1 & 0 & 1 \\end{pmatrix}$, is",
+    "options": [
+      "3",
+      "$\\frac{1}{2}$",
+      "$\\frac{3}{2}$",
+      "2"
+    ],
+    "answer": 2,
+    "explanation": "Every row of $A$ adds to 2, so $A(1, 1, 1)^T = 2(1, 1, 1)^T$ and $A^{-1}(1, 1, 1)^T = \\frac{1}{2}(1, 1, 1)^T$; the three row sums of $A^{-1}$ add to $\\frac{3}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For non-zero $a, b, c$, the adjoint of the diagonal matrix $\\mathrm{diag}(a, b, c)$ is",
+    "options": [
+      "$\\mathrm{diag}(ab, bc, ca)$",
+      "$\\mathrm{diag}\\left(\\frac{1}{a}, \\frac{1}{b}, \\frac{1}{c}\\right)$",
+      "$\\mathrm{diag}(a^2, b^2, c^2)$",
+      "$\\mathrm{diag}(bc, ca, ab)$"
+    ],
+    "answer": 3,
+    "explanation": "The cofactor of $a$ is $bc$, of $b$ is $ca$ and of $c$ is $ab$, and all off-diagonal cofactors are 0."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$A$ is a square matrix of order 3 with $|A| = 4$. Then $\\text{adj}(\\text{adj}\\,A)$ equals",
+    "options": [
+      "$4A$",
+      "$16A$",
+      "$A$",
+      "$64A$"
+    ],
+    "answer": 0,
+    "explanation": "For order $n$, $\\text{adj}(\\text{adj}\\,A) = |A|^{n - 2}A$; with $n = 3$ this is $4A$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The equations $x + 2y = 5$ and $3x - y = 1$ are written as $AX = B$ and solved by $X = A^{-1}B$. The solution $(x, y)$ is",
+    "options": [
+      "$(2, 1)$",
+      "$(-1, 3)$",
+      "$(1, 2)$",
+      "$(3, 1)$"
+    ],
+    "answer": 2,
+    "explanation": "$|A| = -1 - 6 = -7$ and $A^{-1}B = \\frac{1}{-7}\\begin{pmatrix} -1 & -2 \\\\ -3 & 1 \\end{pmatrix}\\begin{pmatrix} 5 \\\\ 1 \\end{pmatrix} = \\begin{pmatrix} 1 \\\\ 2 \\end{pmatrix}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The system $2x - y + z = 8$, $x + y + z = 4$, $x - y + 2z = 9$ is solved by Cramer's rule. $D_y$ is the determinant of the coefficients with the coefficients of $y$ replaced by the constants. The value of $D_y$ is",
+    "options": [
+      "5",
+      "10",
+      "$-5$",
+      "15"
+    ],
+    "answer": 2,
+    "explanation": "$D_y = \\begin{vmatrix} 2 & 8 & 1 \\\\ 1 & 4 & 1 \\\\ 1 & 9 & 2 \\end{vmatrix} = 2(8 - 9) - 8(2 - 1) + 1(9 - 4) = -5$; with $D = 5$ this gives $y = -1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The system $x + y - z = 0$, $x - 2y + z = 0$, $3x + 6y + kz = 0$ has a solution other than $x = y = z = 0$. The value of $k$ is",
+    "options": [
+      "5",
+      "$-3$",
+      "15",
+      "$-5$"
+    ],
+    "answer": 3,
+    "explanation": "A non-zero solution needs the coefficient determinant to vanish: $1(-2k - 6) - 1(k - 3) - 1(6 + 6) = -3k - 15 = 0$, so $k = -5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The three planes $x + y + z = 2$, $2x - y + z = 3$ and $4x + y + 3z = p$ have infinitely many common points. The value of $p$ is",
+    "options": [
+      "7",
+      "5",
+      "8",
+      "1"
+    ],
+    "answer": 0,
+    "explanation": "The coefficient determinant is 0 because $(4, 1, 3) = 2(1, 1, 1) + (2, -1, 1)$; the system is consistent only if the constants obey the same relation, $p = 2(2) + 3 = 7$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The system $x + y + z = 1$, $x + 2y + 4z = k$, $x + 4y + 10z = k^2$ has at least one solution exactly when",
+    "options": [
+      "$k = 1$ or $k = 2$",
+      "$k = -1$ or $k = -2$",
+      "$k = 0$ or $k = 1$",
+      "$k = 2$ or $k = 3$"
+    ],
+    "answer": 0,
+    "explanation": "Subtracting equations gives $y + 3z = k - 1$ and $2y + 6z = k^2 - k$; these agree only if $k^2 - k = 2(k - 1)$, that is $(k - 1)(k - 2) = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "$A$ is a square matrix with $|A| \\neq 0$, and $X$ is a column of unknowns. The homogeneous system $AX = O$ has",
+    "options": [
+      "only the solution $X = O$",
+      "infinitely many solutions",
+      "no solution",
+      "exactly two solutions"
+    ],
+    "answer": 0,
+    "explanation": "Since $A^{-1}$ exists, $X = A^{-1}O = O$ is the only solution."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For the system $x + y = 2$, $2x + 2y = 5$, the ranks of the coefficient matrix and of the augmented matrix are",
+    "options": [
+      "1 and 2",
+      "2 and 2",
+      "1 and 1",
+      "2 and 1"
+    ],
+    "answer": 0,
+    "explanation": "Both rows of $\\begin{pmatrix} 1 & 1 \\\\ 2 & 2 \\end{pmatrix}$ are proportional (rank 1), but $\\begin{pmatrix} 1 & 1 & 2 \\\\ 2 & 2 & 5 \\end{pmatrix}$ has rank 2; the ranks differ, so the system has no solution."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For which value of $k$ does the matrix $\\begin{pmatrix} 1 & 2 & 3 \\\\ 2 & k & 6 \\\\ 3 & 6 & 9 \\end{pmatrix}$ have rank 1?",
+    "options": [
+      "3",
+      "2",
+      "6",
+      "4"
+    ],
+    "answer": 3,
+    "explanation": "Rank 1 needs every row to be a multiple of $(1, 2, 3)$; the second row must be $(2, 4, 6)$, so $k = 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Two pens and three notebooks cost Rs. 80, while three pens and two notebooks cost Rs. 70. Solving by Cramer's rule, the price of one notebook is",
+    "options": [
+      "Rs. 10",
+      "Rs. 15",
+      "Rs. 20",
+      "Rs. 25"
+    ],
+    "answer": 2,
+    "explanation": "$D = 4 - 9 = -5$ and $D_y = 2(70) - 3(80) = -100$, so a notebook costs $\\frac{-100}{-5} = 20$ rupees (a pen costs 10)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The system $(k + 1)x + 8y = 4k$, $kx + (k + 3)y = 3k - 1$ has no solution when $k$ equals",
+    "options": [
+      "1",
+      "$-1$",
+      "$-3$",
+      "3"
+    ],
+    "answer": 3,
+    "explanation": "The determinant $(k + 1)(k + 3) - 8k = (k - 1)(k - 3)$ is 0 for $k = 1, 3$. For $k = 1$ both equations become $x + 4y = 2$ (infinitely many solutions); for $k = 3$ they become $x + 2y = 3$ and $x + 2y = \\frac{8}{3}$, which clash."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For a system $AX = B$ with $B = \\begin{pmatrix} 1 \\\\ 2 \\\\ 3 \\end{pmatrix}$, it is known that $A^{-1} = \\begin{pmatrix} 1 & 0 & 1 \\\\ 2 & 1 & 0 \\\\ 0 & 1 & 1 \\end{pmatrix}$. The solution $(x, y, z)$ is",
+    "options": [
+      "$(5, 5, 4)$",
+      "$(4, 4, 5)$",
+      "$(3, 4, 5)$",
+      "$(4, 5, 4)$"
+    ],
+    "answer": 1,
+    "explanation": "$X = A^{-1}B$: $x = 1 + 3 = 4$, $y = 2 + 2 = 4$, $z = 2 + 3 = 5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For $A = \\begin{pmatrix} 1 & 2 & 0 \\\\ 0 & 1 & 2 \\\\ 2 & 0 & 1 \\end{pmatrix}$ and $B = \\begin{pmatrix} 1 & -2 & 4 \\\\ 4 & 1 & -2 \\\\ -2 & 4 & 1 \\end{pmatrix}$, the product $AB = kI$, where $I$ is the unit matrix. The value of $k$ is",
+    "options": [
+      "3",
+      "81",
+      "9",
+      "$-9$"
+    ],
+    "answer": 2,
+    "explanation": "$B$ is $\\text{adj}\\,A$, so $AB = |A|I$; $|A| = 1(1 - 0) - 2(0 - 4) + 0 = 9$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Three numbers $x, y, z$ add to 6. The second plus three times the third is 11, and the first plus the third is twice the second. Solving the system, $(x, y, z)$ is",
+    "options": [
+      "$(3, 2, 1)$",
+      "$(2, 1, 3)$",
+      "$(1, 3, 2)$",
+      "$(1, 2, 3)$"
+    ],
+    "answer": 3,
+    "explanation": "From $x + z = 2y$ and $x + y + z = 6$, $3y = 6$ so $y = 2$; then $3z = 11 - 2 = 9$ gives $z = 3$ and $x = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Solving two equations in $x$ and $y$ by Cramer's rule gives $D = 7$, $D_x = 14$ and $D_y = -21$. The solution $(x, y)$ is",
+    "options": [
+      "$(2, -3)$",
+      "$(-3, 2)$",
+      "$\\left(\\frac{1}{2}, -\\frac{1}{3}\\right)$",
+      "$(14, -21)$"
+    ],
+    "answer": 0,
+    "explanation": "$x = \\frac{D_x}{D} = \\frac{14}{7} = 2$ and $y = \\frac{D_y}{D} = \\frac{-21}{7} = -3$."
+  }
+]

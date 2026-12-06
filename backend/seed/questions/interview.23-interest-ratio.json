@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "aptitude",
+    "topic": "Simple Interest",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "At 12.5% per annum simple interest, in how many years will a sum of money amount to $\\frac{7}{4}$ of itself?",
+    "options": [
+      "5 years",
+      "7 years",
+      "8 years",
+      "6 years"
+    ],
+    "answer": 3,
+    "explanation": "The interest must be $\\frac{3}{4}$ of the sum. Each year gives 12.5% = $\\frac{1}{8}$ of it, so time = $\\frac{3}{4} \\div \\frac{1}{8}$ = 6 years."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Simple Interest",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A sum lent at 7.5% per annum simple interest amounts to Rs. 7,800 in 4 years. What was the sum?",
+    "options": [
+      "Rs. 5,460",
+      "Rs. 6,240",
+      "Rs. 6,000",
+      "Rs. 5,850"
+    ],
+    "answer": 2,
+    "explanation": "Four years at 7.5% add 30% of the sum, so 1.3 × sum = 7,800 and sum = Rs. 6,000. (Taking 30% off 7,800 is the common slip.)"
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Simple Interest",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Rs. 14,600 is borrowed on 15 January and repaid on 9 April of the same year, which is not a leap year, at 12.5% per annum simple interest. Counting the day of repayment but not the day of borrowing, and taking a year as 365 days, what is the interest?",
+    "options": [
+      "Rs. 425",
+      "Rs. 420",
+      "Rs. 415",
+      "Rs. 450"
+    ],
+    "answer": 1,
+    "explanation": "Days = 16 (January) + 28 + 31 + 9 = 84. Interest = 14,600 × 0.125 × 84/365 = Rs. 420."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Simple Interest",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Mina pays Rs. 1,000 into a recurring deposit at the start of every month for 12 months. The bank pays simple interest at 6% per annum on each payment from the day it is made until the end of the 12th month. What total interest does she earn?",
+    "options": [
+      "Rs. 360",
+      "Rs. 720",
+      "Rs. 390",
+      "Rs. 330"
+    ],
+    "answer": 2,
+    "explanation": "Each rupee-month earns 0.5%, so each Rs. 1,000 earns Rs. 5 a month. The payments stay in for 12, 11, ..., 1 months, a total of 78 months: 78 × 5 = Rs. 390."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Simple Interest",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Rs. 10,000 is split into two parts. The simple interest on the first part at 8% per annum for 5 years equals the simple interest on the second part at 10% per annum for 6 years. What is the second part?",
+    "options": [
+      "Rs. 4,000",
+      "Rs. 6,000",
+      "Rs. 4,500",
+      "Rs. 5,000"
+    ],
+    "answer": 0,
+    "explanation": "40% of the first part = 60% of the second, so the parts are in the ratio 3 : 2. The second part is $\\frac{2}{5}$ × 10,000 = Rs. 4,000."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Simple Interest",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A bank cuts its fixed-deposit rate from 8% to 6.5% per annum, simple interest. Kamala's yearly interest falls by Rs. 270. How much has she deposited?",
+    "options": [
+      "Rs. 3,375",
+      "Rs. 27,000",
+      "Rs. 1,80,000",
+      "Rs. 18,000"
+    ],
+    "answer": 3,
+    "explanation": "The fall is 1.5% of the deposit: 0.015 × deposit = 270, so deposit = Rs. 18,000."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Simple Interest",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A debt of Rs. 1,092 falls due at the end of 3 years. It is to be paid off by three equal instalments made at the end of each year, and each instalment earns simple interest at 12% per annum from the day it is paid until the debt falls due. What is each instalment?",
+    "options": [
+      "Rs. 325",
+      "Rs. 364",
+      "Rs. 312",
+      "Rs. 350"
+    ],
+    "answer": 0,
+    "explanation": "The first instalment earns 2 years' interest (24%), the second 1 year's (12%), the third none: x(1.24 + 1.12 + 1) = 3.36x = 1,092, so x = Rs. 325."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Simple Interest",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The same sum is lent once for 3 years at 4% per annum and once for 5 years at 6% per annum, both at simple interest. What is the ratio of the first interest to the second?",
+    "options": [
+      "2 : 3",
+      "2 : 5",
+      "3 : 5",
+      "5 : 2"
+    ],
+    "answer": 1,
+    "explanation": "Interest is in the ratio of rate × time: (4 × 3) : (6 × 5) = 12 : 30 = 2 : 5."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Simple Interest",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "On the same day, Asha lends Rs. 2,000 at 10% per annum and Bina lends Rs. 2,400 at 5% per annum, both at simple interest. After how many years will the two amounts be equal?",
+    "options": [
+      "4 years",
+      "6 years",
+      "5 years",
+      "8 years"
+    ],
+    "answer": 2,
+    "explanation": "Asha's amount grows by Rs. 200 a year and Bina's by Rs. 120, so Asha gains Rs. 80 a year on the Rs. 400 gap: 400 ÷ 80 = 5 years (both reach Rs. 3,000)."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Simple Interest",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A sum earns Rs. 1,200 as simple interest in 4 years. Had the rate been 2% per annum higher, it would have earned Rs. 1,680 in the same 4 years. What is the sum?",
+    "options": [
+      "Rs. 24,000",
+      "Rs. 12,000",
+      "Rs. 8,400",
+      "Rs. 6,000"
+    ],
+    "answer": 3,
+    "explanation": "The extra Rs. 480 is 2% a year for 4 years, i.e. 8% of the sum: sum = 480 ÷ 0.08 = Rs. 6,000 (the rate was 5%)."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Simple Interest",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about simple interest is NOT correct?",
+    "options": [
+      "Doubling both the rate and the time doubles the interest.",
+      "The interest is the same for every year of the loan.",
+      "With rate and time fixed, the interest is proportional to the principal.",
+      "The amount increases by equal steps from year to year."
+    ],
+    "answer": 0,
+    "explanation": "Interest = P × R × T / 100, so doubling both R and T makes it four times, not two times. The other three statements are true."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Simple Interest",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "What is the simple interest on Rs. 4,000 at 8% per annum for 3 years 3 months?",
+    "options": [
+      "Rs. 960",
+      "Rs. 1,040",
+      "Rs. 1,056",
+      "Rs. 1,120"
+    ],
+    "answer": 1,
+    "explanation": "3 years 3 months = 3.25 years. Interest = 4,000 × 0.08 × 3.25 = Rs. 1,040."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Simple Interest",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Suman borrows Rs. 10,000 at 10% per annum simple interest. At the end of 2 years she pays Rs. 7,000. The balance then earns simple interest at the same rate. How much must she pay at the end of the 4th year to clear the loan?",
+    "options": [
+      "Rs. 5,000",
+      "Rs. 7,000",
+      "Rs. 5,500",
+      "Rs. 6,000"
+    ],
+    "answer": 3,
+    "explanation": "After 2 years she owes 10,000 + 2,000 = 12,000; after paying 7,000 the balance is 5,000. Two more years at 10% add 1,000, so she pays Rs. 6,000."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Simple Interest",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Assertion (A): At 10% per annum simple interest, a sum doubles itself in 10 years. Reason (R): At 10% per annum compound interest, compounded annually, a sum more than doubles itself in 10 years. Choose the correct option.",
+    "options": [
+      "Both A and R are true, and R explains A",
+      "Both A and R are true, but R does not explain A",
+      "A is true, but R is false",
+      "A is false, but R is true"
+    ],
+    "answer": 1,
+    "explanation": "A is true: 10 years × 10% = 100% of the sum. R is also true, since $1.1^{10}$ ≈ 2.59, but compound growth is not why the simple-interest sum doubles."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Simple Interest",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Rs. 50,000 is invested, part at 8% and the rest at 12% per annum simple interest. The total yearly interest is 9.6% of Rs. 50,000. How much is invested at 12%?",
+    "options": [
+      "Rs. 30,000",
+      "Rs. 25,000",
+      "Rs. 20,000",
+      "Rs. 24,000"
+    ],
+    "answer": 2,
+    "explanation": "Total interest = Rs. 4,800. At 8% on everything it would be 4,000; each rupee moved to 12% adds 4 paise, so 800 ÷ 0.04 = Rs. 20,000 is at 12%."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Simple Interest",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The simple interest on Rs. 3,600 for 2 years equals the simple interest on Rs. 4,800 at the same rate for how long?",
+    "options": [
+      "2 years 8 months",
+      "1 year 4 months",
+      "2 years",
+      "1 year 6 months"
+    ],
+    "answer": 3,
+    "explanation": "At the same rate, principal × time must be equal: 3,600 × 2 = 4,800 × t, so t = 1.5 years = 1 year 6 months."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Simple Interest",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A loan at 13.5% per annum simple interest costs Rs. 225 in interest every month. How much was borrowed?",
+    "options": [
+      "Rs. 1,667",
+      "Rs. 2,000",
+      "Rs. 20,000",
+      "Rs. 24,000"
+    ],
+    "answer": 2,
+    "explanation": "Yearly interest = 225 × 12 = Rs. 2,700 = 13.5% of the loan, so loan = 2,700 ÷ 0.135 = Rs. 20,000."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Simple Interest",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The simple interest on a sum for 5 years is one-fourth of the sum. At the same rate, in how many years will the interest equal the sum?",
+    "options": [
+      "25 years",
+      "20 years",
+      "15 years",
+      "10 years"
+    ],
+    "answer": 1,
+    "explanation": "Each year's interest is $\\frac{1}{20}$ of the sum (5% a year), so it takes 20 years for the interest to equal the sum."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Simple Interest",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Rs. 12,000 is lent at 10% per annum simple interest. After 2 years the rate is raised to 12% per annum. What is the total interest for 5 years?",
+    "options": [
+      "Rs. 6,720",
+      "Rs. 6,000",
+      "Rs. 7,200",
+      "Rs. 6,600"
+    ],
+    "answer": 0,
+    "explanation": "First 2 years: 12,000 × 0.10 × 2 = 2,400. Next 3 years: 12,000 × 0.12 × 3 = 4,320. Total = Rs. 6,720."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Simple Interest",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which deposit earns more simple interest in one year: Rs. 8,000 at 7.5% per annum or Rs. 6,000 at 10% per annum?",
+    "options": [
+      "Both earn the same",
+      "The Rs. 8,000 deposit, by Rs. 50",
+      "The Rs. 6,000 deposit, by Rs. 150",
+      "The Rs. 8,000 deposit, by Rs. 150"
+    ],
+    "answer": 0,
+    "explanation": "8,000 × 0.075 = Rs. 600 and 6,000 × 0.10 = Rs. 600, so both earn Rs. 600."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Simple Interest",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A television costs Rs. 30,000 in cash. It can also be bought for Rs. 12,000 down and Rs. 19,800 one year later. What rate of simple interest is charged on the unpaid balance?",
+    "options": [
+      "6%",
+      "9%",
+      "10%",
+      "15%"
+    ],
+    "answer": 2,
+    "explanation": "The unpaid balance is 30,000 − 12,000 = Rs. 18,000, and Rs. 1,800 extra is paid on it after a year: 1,800/18,000 = 10%."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Simple Interest",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "At simple interest, a sum amounts to 1.3 times itself in 3 years. How many times itself will it amount to in 8 years?",
+    "options": [
+      "2.4 times",
+      "2.0 times",
+      "1.7 times",
+      "1.8 times"
+    ],
+    "answer": 3,
+    "explanation": "Interest for 3 years is 0.3 of the sum, i.e. 0.1 a year. In 8 years the interest is 0.8 of the sum, so the amount is 1.8 times the sum."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Simple Interest",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Under simple interest at 8% per annum, the interest for the third year alone is Rs. 480. What is the sum?",
+    "options": [
+      "Rs. 2,000",
+      "Rs. 6,000",
+      "Rs. 4,800",
+      "Rs. 5,000"
+    ],
+    "answer": 1,
+    "explanation": "Under simple interest every year earns the same interest, 8% of the sum. So 0.08 × sum = 480 and sum = Rs. 6,000. (Rs. 2,000 comes from wrongly treating 480 as three years' interest.)"
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Compound Interest",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Rs. 10,000 is invested at 10% per annum compound interest, compounded annually. For the final half year, simple interest at 10% per annum is added on the amount then due. What is the compound interest for 2½ years?",
+    "options": [
+      "Rs. 2,705",
+      "Rs. 2,500",
+      "Rs. 2,691",
+      "Rs. 2,763"
+    ],
+    "answer": 0,
+    "explanation": "After 2 years the amount is 10,000 × 1.21 = 12,100. Half a year at 10% adds 5%: 12,100 × 1.05 = 12,705, so the interest is Rs. 2,705."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Compound Interest",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The difference between the compound interest (compounded annually) and the simple interest on Rs. 20,000 for 2 years at the same rate is Rs. 72. What is the rate per annum?",
+    "options": [
+      "3.6%",
+      "8%",
+      "4%",
+      "6%"
+    ],
+    "answer": 3,
+    "explanation": "For 2 years the difference is $P(\\frac{R}{100})^2$: $20000(\\frac{R}{100})^2 = 72$, so $(\\frac{R}{100})^2 = 0.0036$ and R = 6."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Compound Interest",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Rs. 8,000 is deposited at 10% per annum compound interest, compounded annually. How much interest is earned in the third year alone?",
+    "options": [
+      "Rs. 800",
+      "Rs. 968",
+      "Rs. 880",
+      "Rs. 2,648"
+    ],
+    "answer": 1,
+    "explanation": "At the start of year 3 the balance is 8,000 × 1.21 = 9,680, and 10% of that is Rs. 968. (Rs. 2,648 is the interest for all three years.)"
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Compound Interest",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A sum of money at compound interest, compounded annually, becomes 1.44 times itself in 2 years. What is the rate per annum?",
+    "options": [
+      "22%",
+      "21%",
+      "20%",
+      "12%"
+    ],
+    "answer": 2,
+    "explanation": "$(1 + \\frac{R}{100})^2 = 1.44$, so $1 + \\frac{R}{100} = 1.2$ and R = 20%. (22% is what simple interest would need.)"
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Compound Interest",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The population of a village is 50,000. It falls by 10% in one year and then rises by 10% the next year. What is the population after the two years?",
+    "options": [
+      "50,000",
+      "49,000",
+      "49,500",
+      "50,500"
+    ],
+    "answer": 2,
+    "explanation": "50,000 × 0.9 = 45,000, then 45,000 × 1.1 = 49,500. The rise is on a smaller base, so the village ends 1% smaller."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Compound Interest",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A machine loses 10% of its value every year, each time on its value at the start of that year. After 3 years it is worth Rs. 72,900. What was it worth when new?",
+    "options": [
+      "Rs. 94,770",
+      "Rs. 1,00,000",
+      "Rs. 1,04,143",
+      "Rs. 97,030"
+    ],
+    "answer": 1,
+    "explanation": "Value after 3 years = original × $0.9^3$ = original × 0.729. So original = 72,900 ÷ 0.729 = Rs. 1,00,000."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Compound Interest",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A loan is repaid in three equal yearly instalments of Rs. 13,310 each, paid at the end of each year, with interest at 10% per annum compounded annually. How much was borrowed?",
+    "options": [
+      "Rs. 33,100",
+      "Rs. 39,930",
+      "Rs. 36,300",
+      "Rs. 30,000"
+    ],
+    "answer": 0,
+    "explanation": "The loan is the present value of the instalments: 13,310/1.1 + 13,310/1.21 + 13,310/1.331 = 12,100 + 11,000 + 10,000 = Rs. 33,100."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Compound Interest",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Rs. 1,00,000 is invested for 1 year at a nominal rate of 12% per annum. How much more interest does quarterly compounding give than half-yearly compounding?",
+    "options": [
+      "Rs. 360.00",
+      "Rs. 550.88",
+      "Rs. 180.00",
+      "Rs. 190.88"
+    ],
+    "answer": 3,
+    "explanation": "Quarterly: $1.03^4$ = 1.1255088, interest Rs. 12,550.88. Half-yearly: $1.06^2$ = 1.1236, interest Rs. 12,360. Difference = Rs. 190.88."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Compound Interest",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The compound interest on a sum for 2 years at 5% per annum, compounded annually, is Rs. 410. What is the simple interest on the same sum for the same time at the same rate?",
+    "options": [
+      "Rs. 400",
+      "Rs. 390",
+      "Rs. 420",
+      "Rs. 405"
+    ],
+    "answer": 0,
+    "explanation": "CI for 2 years at 5% is 10.25% of the sum, so the sum is 410 ÷ 0.1025 = Rs. 4,000. Simple interest = 4,000 × 0.05 × 2 = Rs. 400."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Compound Interest",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Assertion (A): For the same principal and rate and a period longer than one year, compound interest (compounded annually) is more than simple interest. Reason (R): Under compound interest, each year's interest is added to the principal and itself earns interest. Choose the correct option.",
+    "options": [
+      "Both A and R are true, and R explains A",
+      "Both A and R are true, but R does not explain A",
+      "A is true, but R is false",
+      "A is false, but R is true"
+    ],
+    "answer": 0,
+    "explanation": "Both are true, and R is exactly why A holds: interest earned on earlier interest makes the compound total larger after the first year."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Compound Interest",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about compound interest is NOT correct?",
+    "options": [
+      "For one year, annual compounding gives the same interest as simple interest.",
+      "At the same nominal rate, more frequent compounding gives a larger amount.",
+      "The interest for the second year equals the interest for the first year.",
+      "Under annual compounding, the year-end amounts form a geometric progression."
+    ],
+    "answer": 2,
+    "explanation": "The second year's interest is charged on the principal plus the first year's interest, so it is larger. The other three statements are true."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Compound Interest",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "At 10% per annum compound interest, compounded annually, what is the ratio of the interest earned in the second year to the interest earned in the first year?",
+    "options": [
+      "1 : 1",
+      "21 : 10",
+      "10 : 11",
+      "11 : 10"
+    ],
+    "answer": 3,
+    "explanation": "First year: 10% of P = 0.1P. Second year: 10% of 1.1P = 0.11P. Ratio = 0.11 : 0.1 = 11 : 10."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Compound Interest",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A scooter bought for Rs. 1,50,000 loses 20% of its value each year, each time on its value at the start of that year. It is sold at the end of 2 years for Rs. 1,00,000. By how much does the selling price exceed its value at that time?",
+    "options": [
+      "Rs. 10,000",
+      "Rs. 4,000",
+      "Rs. 20,000",
+      "Rs. 6,000"
+    ],
+    "answer": 1,
+    "explanation": "Value after 2 years = 1,50,000 × $0.8^2$ = Rs. 96,000. The selling price exceeds it by Rs. 4,000."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Compound Interest",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A town's population grows by 10% every year, each year's growth being on the population at the start of that year. It is 33,275 now. What was it 3 years ago?",
+    "options": [
+      "23,293",
+      "24,257",
+      "25,596",
+      "25,000"
+    ],
+    "answer": 3,
+    "explanation": "Population now = earlier × $1.1^3$ = earlier × 1.331. So earlier = 33,275 ÷ 1.331 = 25,000."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Compound Interest",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In how many years will Rs. 2,000 amount to Rs. 2,662 at 10% per annum compound interest, compounded annually?",
+    "options": [
+      "2 years",
+      "3 years",
+      "4 years",
+      "3 years 4 months"
+    ],
+    "answer": 1,
+    "explanation": "2,000 → 2,200 → 2,420 → 2,662, so it takes 3 years ($2000 \\times 1.1^3 = 2662$)."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Compound Interest",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Rs. 6,630 is divided between Asmita, aged 13, and Bikash, aged 15, and each share is invested at 10% per annum compound interest, compounded annually. The shares are chosen so that each will receive the same amount on turning 18. What is Bikash's share?",
+    "options": [
+      "Rs. 3,630",
+      "Rs. 3,000",
+      "Rs. 3,315",
+      "Rs. 3,600"
+    ],
+    "answer": 0,
+    "explanation": "Asmita's share grows for 5 years and Bikash's for 3, so Bikash's share = Asmita's × $1.1^2$ = 1.21 × Asmita's. Then 2.21 × Asmita's = 6,630, giving Asmita Rs. 3,000 and Bikash Rs. 3,630."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Compound Interest",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "On Rs. 24,000 at 8% per annum for 1 year, how much more interest is earned when interest is compounded half-yearly than when it is compounded annually?",
+    "options": [
+      "Rs. 76.80",
+      "Rs. 19.20",
+      "Rs. 38.40",
+      "Rs. 96.00"
+    ],
+    "answer": 2,
+    "explanation": "Half-yearly: 24,000 × $1.04^2$ = 25,958.40, interest 1,958.40. Annually: interest 1,920. Difference = Rs. 38.40."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Compound Interest",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Rs. 1,000 is deposited at the start of each of two successive years in an account paying 10% per annum compound interest, compounded annually. What is the balance at the end of the second year?",
+    "options": [
+      "Rs. 2,200",
+      "Rs. 2,310",
+      "Rs. 2,210",
+      "Rs. 2,300"
+    ],
+    "answer": 1,
+    "explanation": "The first deposit grows for 2 years to 1,210 and the second for 1 year to 1,100. Balance = Rs. 2,310."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Compound Interest",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A machine costing Rs. 2,50,000 loses 20% of its value in the first year and 10% of its remaining value in the second year. What is its value after 2 years?",
+    "options": [
+      "Rs. 1,75,000",
+      "Rs. 2,00,000",
+      "Rs. 1,80,000",
+      "Rs. 1,62,000"
+    ],
+    "answer": 2,
+    "explanation": "After year 1: 2,50,000 × 0.8 = 2,00,000. After year 2: 2,00,000 × 0.9 = Rs. 1,80,000."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Compound Interest",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Pramila borrows Rs. 40,000 at 10% per annum compound interest, compounded annually. She repays Rs. 20,000 at the end of the first year. How much must she pay at the end of the second year to clear the loan?",
+    "options": [
+      "Rs. 26,400",
+      "Rs. 28,400",
+      "Rs. 24,000",
+      "Rs. 26,000"
+    ],
+    "answer": 0,
+    "explanation": "After year 1 she owes 44,000; after paying 20,000 she owes 24,000. A year's interest makes it 24,000 × 1.1 = Rs. 26,400."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Compound Interest",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For a certain sum and rate, the difference between the compound interest (compounded annually) and the simple interest for 2 years is exactly 1% of the sum. What is the rate per annum?",
+    "options": [
+      "1%",
+      "5%",
+      "20%",
+      "10%"
+    ],
+    "answer": 3,
+    "explanation": "The 2-year difference is $P(\\frac{R}{100})^2$. Setting it to $\\frac{P}{100}$ gives $\\frac{R}{100} = \\frac{1}{10}$, so R = 10%."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Compound Interest",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "At a certain rate of compound interest, compounded annually, every Rs. 1,000 grows to Rs. 1,331 in 3 years. What will Rs. 5,000 amount to in 2 years at the same rate?",
+    "options": [
+      "Rs. 6,050",
+      "Rs. 6,000",
+      "Rs. 6,655",
+      "Rs. 5,500"
+    ],
+    "answer": 0,
+    "explanation": "1,331/1,000 = $1.1^3$, so the rate is 10%. Then 5,000 × $1.1^2$ = Rs. 6,050."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Compound Interest",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In what time will Rs. 15,625 amount to Rs. 17,576 at 8% per annum, compounded half-yearly?",
+    "options": [
+      "3 years",
+      "1 year",
+      "2 years",
+      "1½ years"
+    ],
+    "answer": 3,
+    "explanation": "Half-yearly the rate is 4% per period, and 17,576/15,625 = $(\\frac{26}{25})^3$ = $1.04^3$. Three half-years = 1½ years."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ratio and Proportion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "What is the sub-duplicate ratio of 49 : 81?",
+    "options": [
+      "2401 : 6561",
+      "9 : 7",
+      "7 : 9",
+      "343 : 729"
+    ],
+    "answer": 2,
+    "explanation": "The sub-duplicate ratio takes the square root of each term: $\\sqrt{49} : \\sqrt{81}$ = 7 : 9."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ratio and Proportion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Rs. 5,400 is divided among Anu, Bina and Chetan in the ratio $\\frac{2}{3} : \\frac{3}{4} : \\frac{5}{6}$. What is Bina's share?",
+    "options": [
+      "Rs. 1,600",
+      "Rs. 1,800",
+      "Rs. 2,000",
+      "Rs. 1,620"
+    ],
+    "answer": 1,
+    "explanation": "Multiply by 12: the ratio is 8 : 9 : 10, 27 parts in all. One part = 5,400/27 = 200, so Bina gets 9 × 200 = Rs. 1,800."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ratio and Proportion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If (a + b) : (a − b) = 7 : 3, what is a : b?",
+    "options": [
+      "7 : 3",
+      "2 : 5",
+      "5 : 2",
+      "5 : 3"
+    ],
+    "answer": 2,
+    "explanation": "Let a + b = 7k and a − b = 3k. Adding gives 2a = 10k, so a = 5k and b = 2k: a : b = 5 : 2."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ratio and Proportion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If a : b = 2 : 3, b : c = 4 : 5 and c : d = 6 : 7, what is a : d?",
+    "options": [
+      "2 : 7",
+      "16 : 35",
+      "12 : 35",
+      "8 : 21"
+    ],
+    "answer": 1,
+    "explanation": "a/d = (a/b)(b/c)(c/d) = $\\frac{2}{3} \\times \\frac{4}{5} \\times \\frac{6}{7} = \\frac{48}{105} = \\frac{16}{35}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ratio and Proportion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A cash box holds Rs. 50, Rs. 100 and Rs. 500 notes. The total values of the three kinds of note are in the ratio 2 : 3 : 5, and there are twelve Rs. 500 notes. How many Rs. 50 notes are there?",
+    "options": [
+      "24",
+      "36",
+      "30",
+      "48"
+    ],
+    "answer": 3,
+    "explanation": "The Rs. 500 notes are worth Rs. 6,000 = 5 parts, so one part is Rs. 1,200. The Rs. 50 notes are worth 2 parts = Rs. 2,400, which is 2,400 ÷ 50 = 48 notes."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ratio and Proportion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Sections A, B and C of a class have 120 students in all, in the ratio 3 : 4 : 5. If 6 students move from section C to section A, what is the new ratio?",
+    "options": [
+      "9 : 10 : 11",
+      "8 : 10 : 11",
+      "9 : 10 : 12",
+      "3 : 4 : 5"
+    ],
+    "answer": 0,
+    "explanation": "The sections had 30, 40 and 50 students. After the move they have 36, 40 and 44, which is 9 : 10 : 11."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ratio and Proportion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of these ratios is the largest?",
+    "options": [
+      "3 : 5",
+      "2 : 3",
+      "5 : 8",
+      "7 : 11"
+    ],
+    "answer": 1,
+    "explanation": "As decimals: 3 : 5 = 0.6, 5 : 8 = 0.625, 7 : 11 ≈ 0.636 and 2 : 3 ≈ 0.667, so 2 : 3 is the largest."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ratio and Proportion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The same positive number is added to both terms of a ratio whose first term is smaller than its second, such as 3 : 7. What happens to the ratio?",
+    "options": [
+      "It increases, moving closer to 1",
+      "It decreases",
+      "It stays the same",
+      "It becomes greater than 1"
+    ],
+    "answer": 0,
+    "explanation": "For a < b and x > 0, (a + x)/(b + x) − a/b = x(b − a)/(b(b + x)) > 0, and the result stays below 1. For example 3 : 7 = 0.43 becomes 8 : 12 = 0.67."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ratio and Proportion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Rs. 1,240 is divided into three shares such that twice the first share, three times the second and five times the third are all equal. What is the smallest share?",
+    "options": [
+      "Rs. 400",
+      "Rs. 600",
+      "Rs. 248",
+      "Rs. 240"
+    ],
+    "answer": 3,
+    "explanation": "The shares are in the ratio $\\frac{1}{2} : \\frac{1}{3} : \\frac{1}{5}$ = 15 : 10 : 6, 31 parts. One part = 1,240/31 = 40, so the smallest share is 6 × 40 = Rs. 240."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ratio and Proportion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Find x if 0.75 : x :: 5 : 8.",
+    "options": [
+      "0.47",
+      "1.25",
+      "1.2",
+      "0.6"
+    ],
+    "answer": 2,
+    "explanation": "Product of the extremes = product of the means: 0.75 × 8 = 5x, so x = 6/5 = 1.2."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ratio and Proportion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "x : y = 3 : 4 and y : z = 6 : 7, and x + y + z = 140. What is z?",
+    "options": [
+      "70",
+      "49",
+      "56",
+      "60"
+    ],
+    "answer": 2,
+    "explanation": "Make y the same in both: x : y = 9 : 12 and y : z = 12 : 14, so x : y : z = 9 : 12 : 14 (35 parts). z = 14 × 140/35 = 56."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ratio and Proportion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two numbers are in the ratio 4 : 7 and their product is 1,008. What is the larger number?",
+    "options": [
+      "24",
+      "49",
+      "56",
+      "42"
+    ],
+    "answer": 3,
+    "explanation": "Let the numbers be 4k and 7k. Then 28k² = 1,008, so k² = 36 and k = 6. The larger number is 42."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ratio and Proportion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The price of 6 kg of sugar equals the price of 9 kg of rice, and 4 kg of rice costs Rs. 360. What is the price of 1 kg of sugar?",
+    "options": [
+      "Rs. 135",
+      "Rs. 60",
+      "Rs. 90",
+      "Rs. 120"
+    ],
+    "answer": 0,
+    "explanation": "Rice costs 360/4 = Rs. 90 per kg, so 9 kg of rice costs Rs. 810. That buys 6 kg of sugar, so sugar costs 810/6 = Rs. 135 per kg."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ratio and Proportion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The salaries of Anil and Bina are in the ratio 5 : 3. Anil spends 80% of his salary and Bina spends 60% of hers. What is the ratio of Anil's savings to Bina's savings?",
+    "options": [
+      "5 : 3",
+      "5 : 6",
+      "20 : 9",
+      "1 : 2"
+    ],
+    "answer": 1,
+    "explanation": "Anil saves 20% of 5 parts = 1 part; Bina saves 40% of 3 parts = 1.2 parts. Ratio = 1 : 1.2 = 5 : 6."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ratio and Proportion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Rs. 7,000 is shared among A, B and C so that A gets two-thirds of what B and C get together, and B gets three-fourths of what A and C get together. What is C's share?",
+    "options": [
+      "Rs. 2,800",
+      "Rs. 1,200",
+      "Rs. 3,000",
+      "Rs. 1,400"
+    ],
+    "answer": 1,
+    "explanation": "A : (B + C) = 2 : 3, so A = $\\frac{2}{5}$ × 7,000 = 2,800. B : (A + C) = 3 : 4, so B = $\\frac{3}{7}$ × 7,000 = 3,000. C = 7,000 − 2,800 − 3,000 = Rs. 1,200."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ratio and Proportion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $(4x^2 - 3y^2) : (2x^2 + 5y^2) = 12 : 19$, where x and y are positive, what is x : y?",
+    "options": [
+      "3 : 2",
+      "9 : 4",
+      "2 : 3",
+      "4 : 3"
+    ],
+    "answer": 0,
+    "explanation": "Cross-multiplying: $76x^2 - 57y^2 = 24x^2 + 60y^2$, so $52x^2 = 117y^2$ and $x^2 : y^2 = 9 : 4$. Hence x : y = 3 : 2."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ratio and Proportion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Rs. 1,800 was to be divided among A, B and C in the ratio 3 : 4 : 5, but by mistake it was divided in the ratio 4 : 5 : 6. Whose share came out the same as it should have been?",
+    "options": [
+      "A's",
+      "C's",
+      "B's",
+      "Every share changed"
+    ],
+    "answer": 2,
+    "explanation": "Correct shares: 450, 600, 750. Shares given: 480, 600, 720. Only B's share, Rs. 600, is unchanged."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ratio and Proportion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two numbers are in the ratio 5 : 8. If the first is increased by 40% and the second is decreased by 20%, what is the new ratio?",
+    "options": [
+      "7 : 6",
+      "5 : 4",
+      "35 : 48",
+      "35 : 32"
+    ],
+    "answer": 3,
+    "explanation": "The terms become 5 × 1.4 = 7 and 8 × 0.8 = 6.4. Ratio 7 : 6.4 = 35 : 32."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ratio and Proportion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Arjun and Binod together have Rs. 9,000. Four-fifteenths of Arjun's money equals two-fifths of Binod's. How much does Binod have?",
+    "options": [
+      "Rs. 5,400",
+      "Rs. 3,000",
+      "Rs. 3,600",
+      "Rs. 4,000"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{4}{15}A = \\frac{2}{5}B$ gives A = 1.5B, so A : B = 3 : 2. Binod has $\\frac{2}{5}$ × 9,000 = Rs. 3,600."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ratio and Proportion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Two numbers are in the ratio 7 : 9 and their average is 48. What is the smaller number?",
+    "options": [
+      "54",
+      "42",
+      "21",
+      "36"
+    ],
+    "answer": 1,
+    "explanation": "Their sum is 2 × 48 = 96 = 16 parts, so one part is 6. The smaller number is 7 × 6 = 42."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ratio and Proportion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $\\frac{a}{3} = \\frac{b}{4} = \\frac{c}{7}$, what is (a + b + c) : c?",
+    "options": [
+      "2 : 1",
+      "14 : 3",
+      "1 : 2",
+      "7 : 3"
+    ],
+    "answer": 0,
+    "explanation": "Let each fraction be k: a = 3k, b = 4k, c = 7k. Then a + b + c = 14k, and 14k : 7k = 2 : 1."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Partnership",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Anil and Bimal start a shop with Rs. 35,000 and Rs. 45,000, and both keep the money in for the whole year. Out of a profit of Rs. 16,000, what is Anil's share?",
+    "options": [
+      "Rs. 9,000",
+      "Rs. 8,000",
+      "Rs. 6,000",
+      "Rs. 7,000"
+    ],
+    "answer": 3,
+    "explanation": "For equal periods, profit is shared in the ratio of capital, 35 : 45 = 7 : 9. Anil gets $\\frac{7}{16}$ × 16,000 = Rs. 7,000."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Partnership",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Asha puts Rs. 60,000 into a business for 12 months, and Bina puts in her money for 8 months. The profit is shared between Asha and Bina in the ratio 5 : 2. How much did Bina invest?",
+    "options": [
+      "Rs. 36,000",
+      "Rs. 24,000",
+      "Rs. 16,000",
+      "Rs. 40,000"
+    ],
+    "answer": 0,
+    "explanation": "(60,000 × 12) : (B × 8) = 5 : 2, so 40B = 14,40,000 and B = Rs. 36,000."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Partnership",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Kiran starts a business with Rs. 45,000. Some months later Laxmi joins with Rs. 30,000. At the end of the year the profit is shared 2 : 1 between Kiran and Laxmi. How many months after the start did Laxmi join?",
+    "options": [
+      "9 months",
+      "4 months",
+      "3 months",
+      "6 months"
+    ],
+    "answer": 2,
+    "explanation": "45,000 × 12 : 30,000 × m = 2 : 1, so 60,000m = 5,40,000 and m = 9. Laxmi's money was in for 9 months, so she joined after 12 − 9 = 3 months."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Partnership",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Ramesh and Sita are partners with capitals in the ratio 3 : 2. Ramesh runs the business and first takes a salary of Rs. 2,000 a month out of the profit; the rest is shared in the ratio of capitals. The year's profit is Rs. 84,000. How much does Ramesh receive in all?",
+    "options": [
+      "Rs. 50,400",
+      "Rs. 36,000",
+      "Rs. 74,400",
+      "Rs. 60,000"
+    ],
+    "answer": 3,
+    "explanation": "Salary for the year = 24,000, leaving 60,000. Ramesh's share of that is $\\frac{3}{5}$ × 60,000 = 36,000, so he gets 24,000 + 36,000 = Rs. 60,000."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Partnership",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Three partners' capitals are in the ratio 2 : 3 : 5, and the periods for which they invest are in the ratio 4 : 3 : 2. In what ratio is the profit shared?",
+    "options": [
+      "2 : 3 : 5",
+      "8 : 9 : 10",
+      "1 : 2 : 5",
+      "6 : 6 : 7"
+    ],
+    "answer": 1,
+    "explanation": "Profit is in the ratio of capital × time: (2 × 4) : (3 × 3) : (5 × 2) = 8 : 9 : 10."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Partnership",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Three partners share the profit in the ratio 2 : 3 : 5, and their money stays in the business for periods in the ratio 5 : 3 : 4. In what ratio did they invest?",
+    "options": [
+      "10 : 9 : 20",
+      "8 : 20 : 25",
+      "2 : 3 : 5",
+      "5 : 3 : 4"
+    ],
+    "answer": 1,
+    "explanation": "Capital = profit share ÷ time: $\\frac{2}{5} : \\frac{3}{3} : \\frac{5}{4}$. Multiplying by 20 gives 8 : 20 : 25."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Partnership",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Gita starts a business with Rs. 40,000 and after 4 months adds another Rs. 20,000. Hari invests Rs. 60,000 for the whole year. Out of the year's profit of Rs. 51,000, what is Gita's share?",
+    "options": [
+      "Rs. 25,500",
+      "Rs. 27,000",
+      "Rs. 20,400",
+      "Rs. 24,000"
+    ],
+    "answer": 3,
+    "explanation": "Gita: 40,000 × 4 + 60,000 × 8 = 6,40,000. Hari: 60,000 × 12 = 7,20,000. Ratio 8 : 9, so Gita gets $\\frac{8}{17}$ × 51,000 = Rs. 24,000."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Partnership",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Mohan and Nabin start a business with Rs. 20,000 and Rs. 30,000. Six months later Om joins with Rs. 50,000. In what ratio is the profit at the end of the year shared among Mohan, Nabin and Om?",
+    "options": [
+      "4 : 6 : 5",
+      "2 : 3 : 5",
+      "4 : 6 : 3",
+      "8 : 12 : 5"
+    ],
+    "answer": 0,
+    "explanation": "Capital × months: 20,000 × 12 = 2,40,000; 30,000 × 12 = 3,60,000; 50,000 × 6 = 3,00,000. Ratio 24 : 36 : 30 = 4 : 6 : 5."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Partnership",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Pooja, Rita and Sunita invest Rs. 30,000, Rs. 40,000 and Rs. 50,000 in a business. After 8 months Sunita takes out all her money. Out of the profit of Rs. 62,000 at the end of the year, what is Sunita's share?",
+    "options": [
+      "Rs. 25,833",
+      "Rs. 24,000",
+      "Rs. 20,000",
+      "Rs. 18,000"
+    ],
+    "answer": 2,
+    "explanation": "Capital × months: 3,60,000 : 4,80,000 : 4,00,000 = 9 : 12 : 10, 31 parts. Sunita gets $\\frac{10}{31}$ × 62,000 = Rs. 20,000."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Partnership",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Two partners invested in the ratio 5 : 3, and the business made a loss of Rs. 12,000. How much of the loss is borne by the partner who invested less?",
+    "options": [
+      "Rs. 4,500",
+      "Rs. 7,500",
+      "Rs. 6,000",
+      "Rs. 4,000"
+    ],
+    "answer": 0,
+    "explanation": "A loss is shared in the same ratio as a profit: $\\frac{3}{8}$ × 12,000 = Rs. 4,500."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Partnership",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a partnership, B is the working partner and first receives 20% of the profit for managing the business. The rest is shared between A and B in the ratio of their capitals, 3 : 2. B receives Rs. 26,000 in all. What was the total profit?",
+    "options": [
+      "Rs. 65,000",
+      "Rs. 52,000",
+      "Rs. 40,000",
+      "Rs. 50,000"
+    ],
+    "answer": 3,
+    "explanation": "B gets 20% + $\\frac{2}{5}$ of 80% = 20% + 32% = 52% of the profit. So 0.52 × profit = 26,000 and profit = Rs. 50,000."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Partnership",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A, B and C invest for the same period and share the profit in the ratio 3 : 4 : 5. B invested Rs. 36,000. What was the total capital?",
+    "options": [
+      "Rs. 1,44,000",
+      "Rs. 1,20,000",
+      "Rs. 1,08,000",
+      "Rs. 96,000"
+    ],
+    "answer": 2,
+    "explanation": "For equal periods, capitals are in the profit ratio. B's 4 parts = 36,000, so one part = 9,000 and the 12 parts total Rs. 1,08,000."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Partnership",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In a partnership, A's capital is twice B's, but B's capital stays in the business three times as long as A's. Out of a profit of Rs. 25,000, what is B's share?",
+    "options": [
+      "Rs. 10,000",
+      "Rs. 15,000",
+      "Rs. 12,500",
+      "Rs. 16,667"
+    ],
+    "answer": 1,
+    "explanation": "Capital × time: A = 2 × 1 = 2, B = 1 × 3 = 3. B gets $\\frac{3}{5}$ × 25,000 = Rs. 15,000."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Partnership",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two partners have put in Rs. 60,000 and Rs. 40,000. Out of the profit, each first gets interest on capital at 10% per annum, and the rest is shared equally. If the year's profit is Rs. 30,000, how much does the first partner get in all?",
+    "options": [
+      "Rs. 18,000",
+      "Rs. 16,000",
+      "Rs. 15,000",
+      "Rs. 12,000"
+    ],
+    "answer": 1,
+    "explanation": "Interest on capital: 6,000 and 4,000, leaving 20,000 to share equally (10,000 each). The first partner gets 6,000 + 10,000 = Rs. 16,000."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Partnership",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A invests three times as much as B, and B invests two-thirds of what C invests, all for the same period. Out of a profit of Rs. 66,000, what is B's share?",
+    "options": [
+      "Rs. 12,000",
+      "Rs. 36,000",
+      "Rs. 18,000",
+      "Rs. 13,200"
+    ],
+    "answer": 0,
+    "explanation": "If B = 2, then A = 6 and C = 3, so A : B : C = 6 : 2 : 3 (11 parts). B gets $\\frac{2}{11}$ × 66,000 = Rs. 12,000."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Partnership",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A and B start a business with capitals in the ratio 3 : 4. After 8 months, A takes out one-third of his capital and B takes out half of hers. In what ratio is the profit at the end of the year shared?",
+    "options": [
+      "3 : 4",
+      "1 : 1",
+      "4 : 5",
+      "6 : 7"
+    ],
+    "answer": 2,
+    "explanation": "Take capitals 3 and 4. A: 3 × 8 + 2 × 4 = 32. B: 4 × 8 + 2 × 4 = 40. Ratio 32 : 40 = 4 : 5."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Partnership",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Deepa starts a business alone. Some months later Esha joins with twice as much money as Deepa put in. At the end of the year their profits are equal. How many months after the start did Esha join?",
+    "options": [
+      "4 months",
+      "8 months",
+      "3 months",
+      "6 months"
+    ],
+    "answer": 3,
+    "explanation": "Deepa: x × 12. Esha: 2x × m. Equal profits give m = 6, so Esha's money was in for 6 months and she joined after 12 − 6 = 6 months."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Partnership",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two partners invest Rs. 25,000 and Rs. 35,000 for a year. The first partner's share of the profit is Rs. 6,000 less than the second's. What is the total profit?",
+    "options": [
+      "Rs. 36,000",
+      "Rs. 30,000",
+      "Rs. 42,000",
+      "Rs. 18,000"
+    ],
+    "answer": 0,
+    "explanation": "Shares are in the ratio 5 : 7; the gap of 2 parts is 6,000, so one part is 3,000 and the 12 parts total Rs. 36,000."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Partnership",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Arun and Bikram start a business with Rs. 24,000 and Rs. 30,000. After 4 months, Chirag joins with Rs. 36,000, and at the same time Arun withdraws Rs. 4,000. Out of a profit of Rs. 1,13,000 at the end of the year, what is Bikram's share?",
+    "options": [
+      "Rs. 32,000",
+      "Rs. 36,000",
+      "Rs. 45,000",
+      "Rs. 37,667"
+    ],
+    "answer": 2,
+    "explanation": "Capital × months: Arun 24,000 × 4 + 20,000 × 8 = 2,56,000; Bikram 3,60,000; Chirag 36,000 × 8 = 2,88,000. Ratio 32 : 45 : 36 (113 parts), so Bikram gets Rs. 45,000."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Partnership",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about partnership is NOT correct?",
+    "options": [
+      "When all capitals are invested for the same period, profit is shared in the ratio of the capitals.",
+      "A loss is shared in the inverse ratio of the capitals.",
+      "When periods differ, profit is shared in the ratio of capital × time.",
+      "A sleeping partner puts in money but does not run the business."
+    ],
+    "answer": 1,
+    "explanation": "A loss is shared in the same ratio as a profit, not the inverse ratio. The other three statements are true."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Partnership",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Ajay invests Rs. 75,000 and Bijay Rs. 50,000. Bijay's money stays in for 12 months, and at the end of the year their profits are in the ratio 9 : 8. For how many months was Ajay's money in the business?",
+    "options": [
+      "8 months",
+      "10 months",
+      "6 months",
+      "9 months"
+    ],
+    "answer": 3,
+    "explanation": "75,000 × m : 50,000 × 12 = 9 : 8, so 6,00,000m = 54,00,000 and m = 9 months."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Partnership",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Three friends set up a café. Anita puts in Rs. 20,000 for 12 months and Binita Rs. 30,000 for 8 months. Chhavi invests for 6 months. If all three get equal shares of the profit, how much did Chhavi invest?",
+    "options": [
+      "Rs. 20,000",
+      "Rs. 30,000",
+      "Rs. 48,000",
+      "Rs. 40,000"
+    ],
+    "answer": 3,
+    "explanation": "Equal shares need equal capital × months. Anita and Binita each have 2,40,000, so Chhavi needs 2,40,000 ÷ 6 = Rs. 40,000."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Partnership",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "P and Q invest in the ratio 5 : 4. At the end of the year 10% of the profit is given to charity, and P's share of the rest is Rs. 9,000. What was the total profit?",
+    "options": [
+      "Rs. 16,200",
+      "Rs. 18,000",
+      "Rs. 20,000",
+      "Rs. 19,800"
+    ],
+    "answer": 1,
+    "explanation": "P gets $\\frac{5}{9}$ of 90% of the profit, which is 50% of it. So the profit is 2 × 9,000 = Rs. 18,000."
+  }
+]

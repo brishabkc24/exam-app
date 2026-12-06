@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "aptitude",
+    "topic": "SQL Queries",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Table Emp(id, name, dept, salary) holds five rows: (1, Asha, IT, 50000), (2, Bikash, HR, 40000), (3, Chhiring, IT, 60000), (4, Dawa, Sales, 45000) and (5, Esha, HR, 55000). What does SELECT COUNT(*) FROM Emp WHERE salary > 45000; return?",
+    "options": [
+      "4",
+      "3",
+      "2",
+      "5"
+    ],
+    "answer": 1,
+    "explanation": "Only 50000, 60000 and 55000 are strictly greater than 45000, so the count is 3; Dawa's 45000 is not greater."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "SQL Queries",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Table Emp(id, name, dept, salary) holds five rows: (1, Asha, IT, 50000), (2, Bikash, HR, 40000), (3, Chhiring, IT, 60000), (4, Dawa, Sales, 45000) and (5, Esha, HR, 55000). How many rows does SELECT dept, COUNT(*) FROM Emp GROUP BY dept HAVING COUNT(*) > 1; return?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "5"
+    ],
+    "answer": 1,
+    "explanation": "Grouping gives IT (2), HR (2) and Sales (1); HAVING keeps only the groups with more than one row, so 2 rows come back."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "SQL Queries",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Table Emp(id, name, dept, salary) holds five rows: (1, Asha, IT, 50000), (2, Bikash, HR, 40000), (3, Chhiring, IT, 60000), (4, Dawa, Sales, 45000) and (5, Esha, HR, 55000). What is the result of SELECT SUM(salary) FROM Emp WHERE dept <> 'IT';?",
+    "options": [
+      "250000",
+      "110000",
+      "95000",
+      "140000"
+    ],
+    "answer": 3,
+    "explanation": "The rows outside IT are Bikash, Dawa and Esha: 40000 + 45000 + 55000 = 140000."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "SQL Queries",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A table Staff(id, bonus) has five rows whose bonus values are 100, NULL, 300, NULL and 200. What does SELECT AVG(bonus) FROM Staff; return?",
+    "options": [
+      "150",
+      "200",
+      "120",
+      "NULL"
+    ],
+    "answer": 1,
+    "explanation": "Aggregate functions skip NULLs, so AVG works on 100, 300 and 200 only: 600 / 3 = 200."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "SQL Queries",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a table Staff(id, bonus), the bonus column holds 100, NULL, 300, NULL and 200 in its five rows. How many rows does the filter WHERE bonus <> 200 keep?",
+    "options": [
+      "2",
+      "5",
+      "4",
+      "3"
+    ],
+    "answer": 0,
+    "explanation": "A comparison with NULL gives UNKNOWN, which WHERE treats as not true, so only the rows with 100 and 300 pass: 2 rows."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "SQL Queries",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Table Emp(id, name, dept, salary) holds five rows: (1, Asha, IT, 50000), (2, Bikash, HR, 40000), (3, Chhiring, IT, 60000), (4, Dawa, Sales, 45000) and (5, Esha, HR, 55000). Using MySQL or PostgreSQL syntax, which name does SELECT name FROM Emp ORDER BY salary DESC LIMIT 1 OFFSET 1; return?",
+    "options": [
+      "Asha",
+      "Esha",
+      "Chhiring",
+      "Bikash"
+    ],
+    "answer": 1,
+    "explanation": "Sorted from the highest salary: Chhiring 60000, Esha 55000, Asha 50000, ...; OFFSET 1 skips the first row and LIMIT 1 returns Esha."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "SQL Queries",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Table Dept(dept_id, dname) has rows (10, IT), (20, HR) and (30, Finance). Table Worker(wid, wname, dept_id) has rows (1, Ram, 10), (2, Sita, 20), (3, Hari, 10), (4, Gita, NULL) and (5, Kiran, 40). How many rows does Worker INNER JOIN Dept ON Worker.dept_id = Dept.dept_id produce?",
+    "options": [
+      "3",
+      "6",
+      "5",
+      "4"
+    ],
+    "answer": 0,
+    "explanation": "Only Ram, Sita and Hari have a dept_id that exists in Dept; Gita (NULL) and Kiran (40) find no match, so 3 rows."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "SQL Queries",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Table Dept(dept_id, dname) has rows (10, IT), (20, HR) and (30, Finance). Table Worker(wid, wname, dept_id) has rows (1, Ram, 10), (2, Sita, 20), (3, Hari, 10), (4, Gita, NULL) and (5, Kiran, 40). How many rows does Dept LEFT JOIN Worker ON Dept.dept_id = Worker.dept_id produce?",
+    "options": [
+      "5",
+      "6",
+      "3",
+      "4"
+    ],
+    "answer": 3,
+    "explanation": "IT matches two workers (2 rows), HR matches one (1 row), and Finance matches none but is still kept once with NULLs: 2 + 1 + 1 = 4."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "SQL Queries",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Table Dept(dept_id, dname) has rows (10, IT), (20, HR) and (30, Finance). Table Worker(wid, wname, dept_id) has rows (1, Ram, 10), (2, Sita, 20), (3, Hari, 10), (4, Gita, NULL) and (5, Kiran, 40). Which result does SELECT d.dname FROM Dept d LEFT JOIN Worker w ON d.dept_id = w.dept_id WHERE w.wid IS NULL; give?",
+    "options": [
+      "No rows",
+      "Finance and a row for Kiran's department 40",
+      "Finance only",
+      "IT and HR"
+    ],
+    "answer": 2,
+    "explanation": "The left join keeps every department; only Finance has no matching worker, so its worker columns are NULL and it alone passes the filter."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "SQL Queries",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Table Emp(id, name, dept, salary) holds five rows: (1, Asha, IT, 50000), (2, Bikash, HR, 40000), (3, Chhiring, IT, 60000), (4, Dawa, Sales, 45000) and (5, Esha, HR, 55000). What does SELECT COUNT(DISTINCT dept) FROM Emp; return?",
+    "options": [
+      "3",
+      "1",
+      "2",
+      "5"
+    ],
+    "answer": 0,
+    "explanation": "The dept column holds IT, HR, IT, Sales, HR, which has 3 different values."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "SQL Queries",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Table Emp(id, name, dept, salary) holds five rows: (1, Asha, IT, 50000), (2, Bikash, HR, 40000), (3, Chhiring, IT, 60000), (4, Dawa, Sales, 45000) and (5, Esha, HR, 55000). Which names does SELECT name FROM Emp WHERE salary > (SELECT AVG(salary) FROM Emp); return?",
+    "options": [
+      "Chhiring and Esha",
+      "Chhiring only",
+      "Asha, Chhiring and Esha",
+      "Asha and Esha"
+    ],
+    "answer": 0,
+    "explanation": "The average is 250000 / 5 = 50000; only 60000 and 55000 are strictly above it, so Chhiring and Esha. Asha's 50000 equals the average and is left out."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "SQL Queries",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Table Product(pname) holds the values Pen, Pencil, Paper, Stapler and Pin. How many rows match WHERE pname LIKE 'P_n%'?",
+    "options": [
+      "4",
+      "3",
+      "1",
+      "2"
+    ],
+    "answer": 1,
+    "explanation": "The pattern means P, then exactly one character, then n, then anything: Pen, Pencil and Pin match, while Paper and Stapler do not."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "SQL Queries",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Table Emp(id, name, dept, salary) holds five rows: (1, Asha, IT, 50000), (2, Bikash, HR, 40000), (3, Chhiring, IT, 60000), (4, Dawa, Sales, 45000) and (5, Esha, HR, 55000). What does SELECT COUNT(*) FROM Emp WHERE salary BETWEEN 45000 AND 55000; return?",
+    "options": [
+      "4",
+      "3",
+      "2",
+      "1"
+    ],
+    "answer": 1,
+    "explanation": "BETWEEN includes both ends, so 45000, 50000 and 55000 all qualify: 3 rows."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "SQL Queries",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Table A has a single column x with values 1, 2, 3 and table B has column x with values 2, 3, 4. How many rows does SELECT x FROM A UNION SELECT x FROM B; return?",
+    "options": [
+      "5",
+      "6",
+      "4",
+      "2"
+    ],
+    "answer": 2,
+    "explanation": "UNION removes duplicates, giving 1, 2, 3, 4 (4 rows); UNION ALL would keep all 6."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "SQL Queries",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Column x of table A contains 1, 2 and 3, and column x of table B contains 2, 3 and 4. What does SELECT x FROM A EXCEPT SELECT x FROM B; return (EXCEPT is called MINUS in Oracle)?",
+    "options": [
+      "The single value 4",
+      "The values 2 and 3",
+      "The single value 1",
+      "The values 1 and 4"
+    ],
+    "answer": 2,
+    "explanation": "EXCEPT keeps the rows of the first query that do not appear in the second; only 1 is in A but not in B."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "SQL Queries",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Table Emp(id, name, dept, salary) holds five rows: (1, Asha, IT, 50000), (2, Bikash, HR, 40000), (3, Chhiring, IT, 60000), (4, Dawa, Sales, 45000) and (5, Esha, HR, 55000). After UPDATE Emp SET salary = salary + 5000 WHERE dept = 'HR'; is run, what does SELECT MAX(salary) FROM Emp; return?",
+    "options": [
+      "60000",
+      "65000",
+      "55000",
+      "120000"
+    ],
+    "answer": 0,
+    "explanation": "Only the HR rows change: Bikash becomes 45000 and Esha 60000. The highest salary is now 60000, shared by Chhiring and Esha."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "SQL Queries",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Table Emp(id, name, dept, salary) holds five rows: (1, Asha, IT, 50000), (2, Bikash, HR, 40000), (3, Chhiring, IT, 60000), (4, Dawa, Sales, 45000) and (5, Esha, HR, 55000). After DELETE FROM Emp WHERE salary < 50000; how many rows remain in Emp?",
+    "options": [
+      "2",
+      "1",
+      "4",
+      "3"
+    ],
+    "answer": 3,
+    "explanation": "The rows with 40000 (Bikash) and 45000 (Dawa) are deleted, leaving 5 - 2 = 3 rows."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "SQL Queries",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Table Emp(id, name, dept, salary) holds five rows: (1, Asha, IT, 50000), (2, Bikash, HR, 40000), (3, Chhiring, IT, 60000), (4, Dawa, Sales, 45000) and (5, Esha, HR, 55000). If the rows are grouped by dept, which department has the highest AVG(salary)?",
+    "options": [
+      "IT",
+      "Sales",
+      "HR and IT, tied",
+      "HR"
+    ],
+    "answer": 0,
+    "explanation": "IT averages (50000 + 60000) / 2 = 55000, HR (40000 + 55000) / 2 = 47500 and Sales 45000, so IT is highest."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "SQL Queries",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In an SQL query, which clause filters groups after the aggregate values have been computed?",
+    "options": [
+      "ORDER BY",
+      "GROUP BY",
+      "WHERE",
+      "HAVING"
+    ],
+    "answer": 3,
+    "explanation": "WHERE filters individual rows before grouping; HAVING filters the groups made by GROUP BY, so it can test aggregates such as COUNT(*) > 1."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Keys and Normal Forms",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A superkey from which no attribute can be removed without losing uniqueness is called a",
+    "options": [
+      "composite key",
+      "candidate key",
+      "surrogate key",
+      "foreign key"
+    ],
+    "answer": 1,
+    "explanation": "A candidate key is a minimal superkey; one of the candidate keys is then chosen as the primary key."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Keys and Normal Forms",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A relation R(A, B, C, D) has the functional dependencies A → B, B → C and C → D. What is its candidate key?",
+    "options": [
+      "{A}",
+      "{B}",
+      "{C, D}",
+      "{A, B}"
+    ],
+    "answer": 0,
+    "explanation": "The closure of A is A → B → C → D, i.e. all four attributes, and A alone is minimal. {A, B} is a superkey but not minimal."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Keys and Normal Forms",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "R(A, B, C, D) has the functional dependencies AB → C, C → D and D → A. How many candidate keys does R have?",
+    "options": [
+      "2",
+      "4",
+      "1",
+      "3"
+    ],
+    "answer": 3,
+    "explanation": "B appears on no right side, so every key holds B. AB, BC and BD each determine all of A, B, C, D, and none contains another: 3 candidate keys."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Keys and Normal Forms",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A relation R(A, B, C, D) has {A} as its only candidate key. How many superkeys does R have?",
+    "options": [
+      "7",
+      "15",
+      "4",
+      "8"
+    ],
+    "answer": 3,
+    "explanation": "Every superkey must contain A, and each of B, C, D may be included or not: 2 × 2 × 2 = 8."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Keys and Normal Forms",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A Customer table stores several phone numbers as one comma-separated value in a single Phone column. Which normal form does this design break first?",
+    "options": [
+      "First normal form (1NF)",
+      "Third normal form (3NF)",
+      "Second normal form (2NF)",
+      "Boyce-Codd normal form (BCNF)"
+    ],
+    "answer": 0,
+    "explanation": "1NF requires every column value to be atomic; a list of numbers in one cell breaks it."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Keys and Normal Forms",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Enrol(StudentID, CourseID, StudentName, Grade) has the key (StudentID, CourseID), and StudentID → StudentName holds. Why is Enrol not in 2NF?",
+    "options": [
+      "Grade depends on the whole key",
+      "The key has more than one attribute",
+      "StudentName depends on only part of the key",
+      "StudentName depends on a non-key attribute"
+    ],
+    "answer": 2,
+    "explanation": "2NF forbids a non-key attribute from depending on part of a composite key; StudentName depends on StudentID alone, a partial dependency."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Keys and Normal Forms",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Emp(EmpID, DeptID, DeptName) has the key EmpID, with EmpID → DeptID and DeptID → DeptName. What is the highest normal form it satisfies?",
+    "options": [
+      "1NF",
+      "3NF",
+      "BCNF",
+      "2NF"
+    ],
+    "answer": 3,
+    "explanation": "With a single-attribute key there can be no partial dependency, so it is in 2NF; DeptName depends on EmpID through DeptID, a transitive dependency, so it is not in 3NF."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Keys and Normal Forms",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "R(A, B, C) has the functional dependencies AB → C and C → B. What is the highest normal form R is in?",
+    "options": [
+      "2NF",
+      "3NF",
+      "BCNF",
+      "1NF"
+    ],
+    "answer": 1,
+    "explanation": "The candidate keys are AB and AC, so B is a prime attribute and C → B is allowed in 3NF. C is not a superkey, so BCNF fails."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Keys and Normal Forms",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which constraint makes sure that every value in Orders.customer_id matches an existing value of Customers.id?",
+    "options": [
+      "FOREIGN KEY",
+      "PRIMARY KEY",
+      "CHECK",
+      "UNIQUE"
+    ],
+    "answer": 0,
+    "explanation": "A foreign key refers to the key of another table and enforces referential integrity between them."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Keys and Normal Forms",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about primary keys is NOT correct?",
+    "options": [
+      "A table may have several UNIQUE constraints besides its primary key",
+      "A table has at most one primary key",
+      "A primary key may be made of two or more columns",
+      "A primary key column may hold NULL in one row"
+    ],
+    "answer": 3,
+    "explanation": "A primary key is unique and NOT NULL in every row; the other three statements are true."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Keys and Normal Forms",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "R(A, B, C, D, E) has the functional dependencies A → B, BC → D and D → E. What is the closure {A, C}⁺?",
+    "options": [
+      "{A, B, C}",
+      "{A, C, E}",
+      "{A, B, C, D}",
+      "{A, B, C, D, E}"
+    ],
+    "answer": 3,
+    "explanation": "Start with A, C; A → B adds B; now B and C give D; D → E adds E. So the closure is all five attributes."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Keys and Normal Forms",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A key made of two or more attributes together, such as (OrderID, ProductID) in an order-line table, is called a",
+    "options": [
+      "alternate key",
+      "super key with one attribute",
+      "foreign key",
+      "composite key"
+    ],
+    "answer": 3,
+    "explanation": "When no single column is unique, the combination of columns forms a composite key."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Keys and Normal Forms",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Assertion: Every relation in BCNF is also in 3NF. Reason: In BCNF the determinant of every non-trivial functional dependency must be a superkey.",
+    "options": [
+      "The assertion is false but the reason is true",
+      "The assertion is true but the reason is false",
+      "Both are true and the reason explains the assertion",
+      "Both are true but the reason does not explain the assertion"
+    ],
+    "answer": 2,
+    "explanation": "3NF allows X → Y when X is a superkey or Y is prime; BCNF demands X be a superkey always, which already meets the 3NF condition."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Keys and Normal Forms",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is the main reason a designer deliberately denormalises some tables?",
+    "options": [
+      "To enforce referential integrity",
+      "To remove update anomalies",
+      "To cut the number of joins in frequent read queries",
+      "To reduce the storage space used"
+    ],
+    "answer": 2,
+    "explanation": "Denormalising adds controlled redundancy so reads need fewer joins; it usually increases storage and the risk of anomalies."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Network Layers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which OSI layer chooses the path that packets take between different networks?",
+    "options": [
+      "Data link layer",
+      "Transport layer",
+      "Session layer",
+      "Network layer"
+    ],
+    "answer": 3,
+    "explanation": "Routing and logical (IP) addressing are network-layer jobs; routers work at this layer."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Network Layers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A basic unmanaged switch forwards frames using MAC addresses. At which OSI layer does it mainly work?",
+    "options": [
+      "Network layer",
+      "Transport layer",
+      "Physical layer",
+      "Data link layer"
+    ],
+    "answer": 3,
+    "explanation": "MAC addresses belong to layer 2, the data link layer; a hub works at layer 1 and a router at layer 3."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Network Layers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of these is NOT a job of the transport layer?",
+    "options": [
+      "Flow control between the two ends",
+      "Splitting data into segments",
+      "Assigning logical IP addresses to hosts",
+      "Delivering data to the right process using port numbers"
+    ],
+    "answer": 2,
+    "explanation": "Logical addressing belongs to the network layer; segmentation, port-to-port delivery and flow control are transport functions."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Network Layers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In the four-layer TCP/IP model, the work of the OSI session, presentation and application layers is done by which layer?",
+    "options": [
+      "Application layer",
+      "Network access layer",
+      "Internet layer",
+      "Transport layer"
+    ],
+    "answer": 0,
+    "explanation": "TCP/IP folds the top three OSI layers into its single application layer."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Network Layers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In the OSI model, what is the unit of data at the data link layer called?",
+    "options": [
+      "Frame",
+      "Segment",
+      "Bit",
+      "Packet"
+    ],
+    "answer": 0,
+    "explanation": "Transport uses segments, network uses packets, data link uses frames and the physical layer carries bits."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Network Layers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Translation of data formats, encryption and compression are functions of which OSI layer?",
+    "options": [
+      "Data link layer",
+      "Presentation layer",
+      "Session layer",
+      "Application layer"
+    ],
+    "answer": 1,
+    "explanation": "The presentation layer (layer 6) deals with how data is represented: encoding, encryption and compression."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Network Layers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "What is the correct order of segments in TCP's three-way handshake?",
+    "options": [
+      "SYN, ACK, SYN-ACK",
+      "SYN, SYN-ACK, ACK",
+      "SYN-ACK, SYN, ACK",
+      "ACK, SYN, SYN-ACK"
+    ],
+    "answer": 1,
+    "explanation": "The client sends SYN, the server answers SYN-ACK, and the client confirms with ACK."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Network Layers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about UDP is NOT correct?",
+    "options": [
+      "It is connectionless",
+      "It does not guarantee the order of delivery",
+      "It retransmits datagrams that are lost",
+      "Its header is 8 bytes long"
+    ],
+    "answer": 2,
+    "explanation": "UDP has no acknowledgements or retransmission; any recovery must be done by the application. The other statements are true."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Network Layers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "How many bits long is an Ethernet MAC address?",
+    "options": [
+      "64",
+      "128",
+      "32",
+      "48"
+    ],
+    "answer": 3,
+    "explanation": "A MAC address is 48 bits, written as six pairs of hexadecimal digits."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Network Layers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A host knows the IP address of another host on its own LAN. Which protocol does it use to learn that host's MAC address?",
+    "options": [
+      "DHCP",
+      "ICMP",
+      "DNS",
+      "ARP"
+    ],
+    "answer": 3,
+    "explanation": "ARP (Address Resolution Protocol) maps a known IPv4 address to a MAC address on the local network."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Network Layers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "As data moves down the layers on a sending host, which is the correct order of encapsulation?",
+    "options": [
+      "Data, packet, segment, frame, bits",
+      "Data, segment, packet, frame, bits",
+      "Data, frame, packet, segment, bits",
+      "Data, segment, frame, packet, bits"
+    ],
+    "answer": 1,
+    "explanation": "Transport adds its header to make a segment, the network layer makes a packet, the data link layer a frame, and the physical layer sends bits."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Network Layers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Assertion: A hub sends a frame arriving on one port out of all its other ports. Reason: A hub keeps a table of the MAC addresses on each port.",
+    "options": [
+      "Both are true and the reason explains the assertion",
+      "The assertion is true but the reason is false",
+      "Both are true but the reason does not explain the assertion",
+      "The assertion is false but the reason is true"
+    ],
+    "answer": 1,
+    "explanation": "A hub is a layer-1 repeater that floods every signal precisely because it keeps no MAC table; switches keep such tables."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Network Layers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A router uses three of its interfaces, each connected to a different switch that has 8 hosts, with no VLANs. How many broadcast domains are there?",
+    "options": [
+      "27",
+      "3",
+      "1",
+      "24"
+    ],
+    "answer": 1,
+    "explanation": "Each router interface bounds a broadcast domain, and switches do not split broadcasts, so there are 3."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Protocols and Ports",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "What is the default TCP port for HTTPS?",
+    "options": [
+      "8080",
+      "80",
+      "22",
+      "443"
+    ],
+    "answer": 3,
+    "explanation": "HTTPS listens on 443 by default; plain HTTP uses 80."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Protocols and Ports",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which default port does SSH use for secure remote login?",
+    "options": [
+      "22",
+      "23",
+      "25",
+      "21"
+    ],
+    "answer": 0,
+    "explanation": "SSH uses 22; 23 is the unencrypted Telnet, 21 FTP control and 25 SMTP."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Protocols and Ports",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "DNS name-resolution queries are sent by default to which port?",
+    "options": [
+      "110",
+      "67",
+      "161",
+      "53"
+    ],
+    "answer": 3,
+    "explanation": "DNS uses port 53; 67 is DHCP server, 110 POP3 and 161 SNMP."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Protocols and Ports",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which protocol does a mail server use to pass outgoing email on to another mail server?",
+    "options": [
+      "SNMP",
+      "SMTP",
+      "POP3",
+      "IMAP"
+    ],
+    "answer": 1,
+    "explanation": "SMTP transfers mail between servers; POP3 and IMAP are for clients reading mail."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Protocols and Ports",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which protocol and default port pair is NOT correctly matched?",
+    "options": [
+      "IMAP and 25",
+      "Telnet and 23",
+      "POP3 and 110",
+      "FTP control and 21"
+    ],
+    "answer": 0,
+    "explanation": "IMAP uses 143; port 25 belongs to SMTP. The other three pairs are correct."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Protocols and Ports",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which protocol gives a host its IP address, subnet mask and default gateway automatically when it joins a network?",
+    "options": [
+      "NAT",
+      "DHCP",
+      "ARP",
+      "DNS"
+    ],
+    "answer": 1,
+    "explanation": "DHCP leases addressing settings to clients; DNS resolves names, ARP finds MAC addresses and NAT translates addresses."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Protocols and Ports",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The ping command tests whether a host can be reached. Which protocol carries its echo request and reply messages?",
+    "options": [
+      "TCP",
+      "ICMP",
+      "ARP",
+      "UDP"
+    ],
+    "answer": 1,
+    "explanation": "Ping sends ICMP Echo Request and receives ICMP Echo Reply; it does not use TCP or UDP ports."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Protocols and Ports",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of these file-transfer or login protocols is carried over UDP?",
+    "options": [
+      "FTP",
+      "Telnet",
+      "SSH",
+      "TFTP"
+    ],
+    "answer": 3,
+    "explanation": "TFTP (port 69) runs on UDP; FTP, SSH and Telnet all run on TCP."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Protocols and Ports",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A user reads mail on a phone and a laptop and wants both to show the same folders and read status. Which protocol suits this best?",
+    "options": [
+      "SNMP",
+      "SMTP",
+      "IMAP",
+      "POP3"
+    ],
+    "answer": 2,
+    "explanation": "IMAP keeps the mail and folders on the server and syncs state across devices; POP3 normally downloads mail to one device."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Protocols and Ports",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which default port does the Remote Desktop Protocol (RDP) listen on?",
+    "options": [
+      "8080",
+      "5900",
+      "3389",
+      "3306"
+    ],
+    "answer": 2,
+    "explanation": "RDP uses 3389; 3306 is MySQL, 5900 VNC and 8080 a common alternate HTTP port."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Protocols and Ports",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is the range of the well-known port numbers set aside for standard services?",
+    "options": [
+      "0 to 1023",
+      "0 to 255",
+      "0 to 65535",
+      "1024 to 49151"
+    ],
+    "answer": 0,
+    "explanation": "Well-known ports are 0-1023; 1024-49151 are registered ports and 49152-65535 dynamic ports."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Protocols and Ports",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which protocol keeps the clocks of computers on a network synchronised?",
+    "options": [
+      "NTP",
+      "SMTP",
+      "SNMP",
+      "RTP"
+    ],
+    "answer": 0,
+    "explanation": "NTP (Network Time Protocol, UDP port 123) synchronises clocks."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Protocols and Ports",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In active-mode FTP, the server listens for commands on port 21. From which server port does it open the data connection?",
+    "options": [
+      "20",
+      "69",
+      "21",
+      "22"
+    ],
+    "answer": 0,
+    "explanation": "Active FTP uses port 21 for control and the server's port 20 for data."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Protocols and Ports",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which protocol is used to monitor and manage network devices such as routers and switches?",
+    "options": [
+      "SNMP",
+      "NTP",
+      "TFTP",
+      "SMTP"
+    ],
+    "answer": 0,
+    "explanation": "SNMP (Simple Network Management Protocol, port 161) reads and sets device information."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "IP Addressing",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "How many usable host addresses does a /26 IPv4 subnet have?",
+    "options": [
+      "64",
+      "30",
+      "126",
+      "62"
+    ],
+    "answer": 3,
+    "explanation": "A /26 leaves 32 - 26 = 6 host bits: 2⁶ - 2 = 62 usable hosts (network and broadcast addresses removed)."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "IP Addressing",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is the network address of the host 192.168.10.77/27?",
+    "options": [
+      "192.168.10.96",
+      "192.168.10.77",
+      "192.168.10.64",
+      "192.168.10.32"
+    ],
+    "answer": 2,
+    "explanation": "A /27 makes blocks of 32: 64-95 contains 77, so the network address is 192.168.10.64."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "IP Addressing",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The host 172.16.5.130 has a /25 prefix. What is the broadcast address of its subnet?",
+    "options": [
+      "172.16.5.127",
+      "172.16.255.255",
+      "172.16.5.128",
+      "172.16.5.255"
+    ],
+    "answer": 3,
+    "explanation": "A /25 splits the last octet into 0-127 and 128-255; 130 lies in the second half, whose broadcast is 172.16.5.255."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "IP Addressing",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which dotted-decimal subnet mask is the same as the prefix /20?",
+    "options": [
+      "255.255.240.0",
+      "255.255.248.0",
+      "255.255.255.240",
+      "255.255.224.0"
+    ],
+    "answer": 0,
+    "explanation": "/20 is 8 + 8 + 4 one-bits: the third octet is 11110000 = 240, giving 255.255.240.0."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "IP Addressing",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "What prefix length matches the mask 255.255.255.248?",
+    "options": [
+      "/30",
+      "/29",
+      "/27",
+      "/28"
+    ],
+    "answer": 1,
+    "explanation": "248 is 11111000, five one-bits in the last octet: 24 + 5 = /29."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "IP Addressing",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of these IPv4 addresses belongs to a private (RFC 1918) range?",
+    "options": [
+      "172.20.1.1",
+      "172.32.1.1",
+      "11.0.0.1",
+      "192.169.1.1"
+    ],
+    "answer": 0,
+    "explanation": "The private ranges are 10.0.0.0/8, 172.16.0.0/12 (172.16-172.31) and 192.168.0.0/16; only 172.20.1.1 falls inside one."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "IP Addressing",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which IPv4 block is reserved for loopback addresses?",
+    "options": [
+      "192.168.0.0/16",
+      "169.254.0.0/16",
+      "127.0.0.0/8",
+      "224.0.0.0/4"
+    ],
+    "answer": 2,
+    "explanation": "127.0.0.0/8 is loopback (127.0.0.1 is the usual one); 169.254/16 is link-local and 224/4 multicast."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "IP Addressing",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A /24 network must be split into at least 6 equal subnets, borrowing as few bits as possible. How many usable hosts will each subnet have?",
+    "options": [
+      "62",
+      "30",
+      "32",
+      "14"
+    ],
+    "answer": 1,
+    "explanation": "6 subnets need 3 borrowed bits (2³ = 8), giving /27 with 5 host bits: 2⁵ - 2 = 30 usable hosts."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "IP Addressing",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which host is in the same subnet as 10.1.1.100/26?",
+    "options": [
+      "10.1.1.130",
+      "10.1.1.60",
+      "10.1.1.70",
+      "10.1.1.128"
+    ],
+    "answer": 2,
+    "explanation": "A /26 makes blocks of 64; 100 lies in 64-127, and of the choices only 10.1.1.70 is in that block."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "IP Addressing",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "How many bits long is an IPv6 address?",
+    "options": [
+      "64",
+      "128",
+      "256",
+      "32"
+    ],
+    "answer": 1,
+    "explanation": "IPv6 addresses are 128 bits, written as eight groups of four hexadecimal digits."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "IP Addressing",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is the last usable host address in 192.168.1.0/28?",
+    "options": [
+      "192.168.1.30",
+      "192.168.1.16",
+      "192.168.1.14",
+      "192.168.1.15"
+    ],
+    "answer": 2,
+    "explanation": "A /28 holds 16 addresses, 192.168.1.0-15; .15 is the broadcast, so the last usable host is .14."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "IP Addressing",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A single subnet must hold 500 hosts. What is the longest prefix (smallest subnet) that can do this?",
+    "options": [
+      "/25",
+      "/23",
+      "/24",
+      "/22"
+    ],
+    "answer": 1,
+    "explanation": "/24 gives only 254 hosts; /23 has 9 host bits, 2⁹ - 2 = 510, which is enough."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "IP Addressing",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Into how many /28 subnets can one /24 network be divided?",
+    "options": [
+      "28",
+      "8",
+      "16",
+      "14"
+    ],
+    "answer": 2,
+    "explanation": "Going from /24 to /28 borrows 4 bits: 2⁴ = 16 subnets."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "IP Addressing",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "What wildcard mask (inverse mask, as used in router access lists) matches the prefix /21?",
+    "options": [
+      "0.0.3.255",
+      "255.255.248.0",
+      "0.0.7.255",
+      "0.0.15.255"
+    ],
+    "answer": 2,
+    "explanation": "The /21 mask is 255.255.248.0; subtracting each octet from 255 gives 0.0.7.255."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "IP Addressing",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which single route summarises exactly the four networks 192.168.4.0/24, 192.168.5.0/24, 192.168.6.0/24 and 192.168.7.0/24?",
+    "options": [
+      "192.168.4.0/22",
+      "192.168.4.0/23",
+      "192.168.4.0/21",
+      "192.168.0.0/21"
+    ],
+    "answer": 0,
+    "explanation": "Four /24s need 2 fewer prefix bits, and 4 is a multiple of 4 in the third octet, so 192.168.4.0/22 covers 4-7 and nothing else."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "IP Addressing",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A Windows PC set to obtain an address automatically finds no DHCP server. From which block does it give itself an address?",
+    "options": [
+      "192.168.0.0/16",
+      "169.254.0.0/16",
+      "10.0.0.0/8",
+      "127.0.0.0/8"
+    ],
+    "answer": 1,
+    "explanation": "This is automatic private IP addressing (APIPA), which uses the link-local block 169.254.0.0/16."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Web and Security",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which HTTP status code means the requested resource was not found on the server?",
+    "options": [
+      "400",
+      "403",
+      "500",
+      "404"
+    ],
+    "answer": 3,
+    "explanation": "404 is Not Found; 400 is Bad Request, 403 Forbidden and 500 Internal Server Error."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Web and Security",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A website has moved a page to a new address for good. Which HTTP status code should the old address return?",
+    "options": [
+      "302 Found",
+      "307 Temporary Redirect",
+      "301 Moved Permanently",
+      "304 Not Modified"
+    ],
+    "answer": 2,
+    "explanation": "301 tells browsers and search engines the move is permanent; 302 and 307 are temporary redirects."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Web and Security",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "HTTP status codes in the 500-599 range indicate",
+    "options": [
+      "an error in the client's request",
+      "a successful request",
+      "an error on the server side",
+      "a redirection"
+    ],
+    "answer": 2,
+    "explanation": "5xx codes are server errors, 4xx client errors, 3xx redirections and 2xx success."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Web and Security",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "According to the HTTP specification, which request method is NOT idempotent?",
+    "options": [
+      "GET",
+      "PUT",
+      "POST",
+      "DELETE"
+    ],
+    "answer": 2,
+    "explanation": "Repeating GET, PUT or DELETE leaves the server in the same state as doing it once; repeating POST may create a new resource each time."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Web and Security",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "HTTP itself is stateless. What does a website most commonly use to recognise the same browser across later requests?",
+    "options": [
+      "A cookie holding a session identifier",
+      "The HTTP method",
+      "The TCP port number",
+      "The DNS cache"
+    ],
+    "answer": 0,
+    "explanation": "The server sets a cookie with a session ID, and the browser sends it back with every request to that site."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Web and Security",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which is the most effective way to protect a login form from SQL injection?",
+    "options": [
+      "Using parameterised queries (prepared statements)",
+      "Hiding error messages from users",
+      "Using HTTPS instead of HTTP",
+      "Limiting the password length"
+    ],
+    "answer": 0,
+    "explanation": "Parameterised queries send user input as data, never as part of the SQL text, so it cannot change the query."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Web and Security",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A comment box shows users' text on a page without escaping it, and an attacker posts a comment containing a script that runs in other visitors' browsers. What is this attack called?",
+    "options": [
+      "SQL injection",
+      "Cross-site request forgery (CSRF)",
+      "Denial of service",
+      "Stored cross-site scripting (XSS)"
+    ],
+    "answer": 3,
+    "explanation": "Script injected into content that the site later serves to others is stored XSS; escaping output prevents it."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Web and Security",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which defence is designed specifically against cross-site request forgery (CSRF)?",
+    "options": [
+      "Hashing passwords with a salt",
+      "A secret per-session token that every state-changing form must send back",
+      "Escaping user output in HTML pages",
+      "Using parameterised SQL queries"
+    ],
+    "answer": 1,
+    "explanation": "CSRF makes a logged-in browser send a forged request; an anti-CSRF token that the attacker cannot read stops the forged request being accepted."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Web and Security",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of these is an asymmetric (public-key) encryption algorithm?",
+    "options": [
+      "DES",
+      "RSA",
+      "Blowfish",
+      "AES"
+    ],
+    "answer": 1,
+    "explanation": "RSA uses a public and private key pair; AES, DES and Blowfish use one shared secret key."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Web and Security",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about a cryptographic hash such as SHA-256 is NOT correct?",
+    "options": [
+      "It is meant to be a one-way function",
+      "The output has a fixed length whatever the input size",
+      "The hash can be decrypted with the right key",
+      "A small change in the input changes the hash greatly"
+    ],
+    "answer": 2,
+    "explanation": "Hashing is one-way and uses no key, so there is nothing to decrypt; the other three statements are true."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Web and Security",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Why is a random salt added to each password before it is hashed for storage?",
+    "options": [
+      "So that the hash becomes shorter",
+      "So that the password can be recovered later",
+      "So that identical passwords give different hashes and precomputed tables are useless",
+      "So that the password travels encrypted over the network"
+    ],
+    "answer": 2,
+    "explanation": "A unique salt makes each stored hash different even for the same password, defeating rainbow tables."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Web and Security",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "With which key does a sender create a digital signature on a message?",
+    "options": [
+      "The receiver's private key",
+      "The receiver's public key",
+      "The sender's public key",
+      "The sender's private key"
+    ],
+    "answer": 3,
+    "explanation": "The sender signs with their own private key; anyone can verify the signature with the sender's public key."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Web and Security",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Under the browser's same-origin policy, which URL has the same origin as https://shop.example.com/cart?",
+    "options": [
+      "https://shop.example.com/login",
+      "https://shop.example.com:8443/cart",
+      "https://example.com/cart",
+      "http://shop.example.com/cart"
+    ],
+    "answer": 0,
+    "explanation": "An origin is the scheme, host and port together; only the /login page keeps https, shop.example.com and the default port 443."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Web and Security",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Ten people each need a separate secret key for private symmetric-key talk with every other person in the group. How many keys are needed in all?",
+    "options": [
+      "20",
+      "90",
+      "45",
+      "100"
+    ],
+    "answer": 2,
+    "explanation": "Each pair needs one key: C(10, 2) = 10 × 9 / 2 = 45."
+  }
+]

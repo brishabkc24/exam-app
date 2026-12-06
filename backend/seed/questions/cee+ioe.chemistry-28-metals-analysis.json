@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "chemistry",
+    "topic": "Metallurgy",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In the Ellingham diagram, the line for the formation of most metal oxides, such as $\\mathrm{2Mg(s) + O_2(g) \\to 2MgO(s)}$, slopes upward, so that $\\Delta G^\\circ$ becomes less negative as the temperature rises. The reason is that",
+    "options": [
+      "gaseous oxygen is used up in the reaction, so its entropy change $\\Delta S^\\circ$ is negative",
+      "the reaction becomes endothermic at high temperature",
+      "the metal oxide melts and absorbs latent heat",
+      "the entropy change of the reaction is positive, because a solid is formed"
+    ],
+    "answer": 0,
+    "explanation": "Since $\\Delta G^\\circ = \\Delta H^\\circ - T\\Delta S^\\circ$ and $\\Delta S^\\circ$ is negative when a gas is consumed to form a solid, $-T\\Delta S^\\circ$ is positive and grows with T, so the line rises."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Metallurgy",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For which of the following reactions does $\\Delta G^\\circ$ become more negative as the temperature is raised, so that its line slopes downward in the Ellingham diagram?",
+    "options": [
+      "$\\mathrm{2CO(g) + O_2(g) \\to 2CO_2(g)}$",
+      "$\\mathrm{2Mg(s) + O_2(g) \\to 2MgO(s)}$",
+      "$\\mathrm{2Zn(s) + O_2(g) \\to 2ZnO(s)}$",
+      "$\\mathrm{2C(s) + O_2(g) \\to 2CO(g)}$"
+    ],
+    "answer": 3,
+    "explanation": "One mole of gas gives two moles of gas, so $\\Delta S^\\circ$ is positive and $\\Delta G^\\circ = \\Delta H^\\circ - T\\Delta S^\\circ$ falls as T rises; this is why carbon reduces many oxides at high temperature."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Metallurgy",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In the thermite reaction, $\\mathrm{Fe_2O_3 + 2Al \\to Al_2O_3 + 2Fe}$. The mass of aluminium powder needed to reduce 80 g of $\\mathrm{Fe_2O_3}$ completely is (Fe = 56, O = 16, Al = 27)",
+    "options": [
+      "13.5 g",
+      "27 g",
+      "54 g",
+      "18 g"
+    ],
+    "answer": 1,
+    "explanation": "80 g of $\\mathrm{Fe_2O_3}$ is 80/160 = 0.5 mol, which needs 2 × 0.5 = 1 mol of Al = 27 g."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Metallurgy",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Zinc blende is roasted: $\\mathrm{2ZnS + 3O_2 \\to 2ZnO + 2SO_2}$. The mass of sulphur dioxide given off when 970 g of pure ZnS is roasted completely is (Zn = 65, S = 32, O = 16)",
+    "options": [
+      "320 g",
+      "640 g",
+      "960 g",
+      "448 g"
+    ],
+    "answer": 1,
+    "explanation": "970 g of ZnS is 970/97 = 10 mol, giving 10 mol of $\\mathrm{SO_2}$ = 10 × 64 = 640 g."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Metallurgy",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Magnesium is obtained by electrolysing fused magnesium chloride: $\\mathrm{Mg^{2+} + 2e^- \\to Mg}$. How long must a current of 10 A flow to deposit 2.4 g of magnesium? (Mg = 24; F = 96500 C/mol)",
+    "options": [
+      "965 s",
+      "3860 s",
+      "193 s",
+      "1930 s"
+    ],
+    "answer": 3,
+    "explanation": "2.4 g is 0.1 mol of Mg and needs 0.2 mol of electrons = 0.2 × 96500 = 19300 C; time = 19300/10 = 1930 s."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Metallurgy",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In zone refining, a narrow molten zone is moved slowly along a rod of impure metal. The method works because",
+    "options": [
+      "the pure metal is more volatile than the impurities and distils out of the molten zone",
+      "the impurities are oxidised by air in the molten zone and float off as a slag",
+      "the impurities have a higher melting point, so they melt first and drain away",
+      "the impurities are more soluble in the molten metal than in the solid, so they travel with the molten zone to one end"
+    ],
+    "answer": 3,
+    "explanation": "As the zone moves on, pure metal crystallises behind it while the impurities stay dissolved in the melt and collect at the far end, which is cut off."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Metallurgy",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of the following statements about the coke used in the blast furnace for iron is NOT correct?",
+    "options": [
+      "It combines with the silica of the ore and removes it as slag",
+      "It burns in the hot air blast and supplies most of the heat",
+      "It forms carbon monoxide, which reduces the iron oxide in the upper part",
+      "It reduces some iron(II) oxide directly in the hotter lower part"
+    ],
+    "answer": 0,
+    "explanation": "Silica is removed by the flux: limestone gives CaO, which forms calcium silicate slag. Coke is the fuel and the reducing agent."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Metallurgy",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of the following ores is a halide?",
+    "options": [
+      "Bauxite",
+      "Haematite",
+      "Cryolite",
+      "Cinnabar"
+    ],
+    "answer": 2,
+    "explanation": "Cryolite is $\\mathrm{Na_3AlF_6}$, a fluoride. Bauxite and haematite are oxides and cinnabar (HgS) is a sulphide."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Metallurgy",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of the following ores is calcined, not roasted, before reduction?",
+    "options": [
+      "Argentite, $\\mathrm{Ag_2S}$",
+      "Siderite, $\\mathrm{FeCO_3}$",
+      "Copper glance, $\\mathrm{Cu_2S}$",
+      "Galena, PbS"
+    ],
+    "answer": 1,
+    "explanation": "Calcination is heating in little or no air to drive off carbon dioxide or water, which suits a carbonate; sulphide ores are roasted in air."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Metallurgy",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A 2.0 kg sample of an iron ore, in which all the iron is present as $\\mathrm{Fe_2O_3}$, gives 0.56 kg of iron when the iron is extracted completely. The percentage of $\\mathrm{Fe_2O_3}$ in the ore is (Fe = 56, O = 16)",
+    "options": [
+      "28%",
+      "40%",
+      "56%",
+      "80%"
+    ],
+    "answer": 1,
+    "explanation": "0.56 kg Fe = 10 mol of Fe, which came from 5 mol of $\\mathrm{Fe_2O_3}$ = 5 × 160 g = 0.80 kg; 0.80/2.0 × 100 = 40%."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Metallurgy",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In the Hall–Héroult cell, the oxygen set free burns the carbon anode. Taking the overall reaction as $\\mathrm{2Al_2O_3 + 3C \\to 4Al + 3CO_2}$, the mass of carbon burnt away while 108 kg of aluminium is produced is (Al = 27, C = 12)",
+    "options": [
+      "36 kg",
+      "27 kg",
+      "72 kg",
+      "48 kg"
+    ],
+    "answer": 0,
+    "explanation": "108 kg Al = 4000 mol; carbon needed = 3/4 × 4000 = 3000 mol = 36 kg."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Metallurgy",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In the Mond process, impure nickel is warmed with carbon monoxide to form volatile $\\mathrm{Ni(CO)_4}$. Pure nickel is then recovered from the carbonyl by",
+    "options": [
+      "passing hydrogen through it at room temperature",
+      "electrolysing it in aqueous solution",
+      "treating it with zinc dust, which displaces nickel",
+      "heating it to a higher temperature than that used to form it, so that it decomposes"
+    ],
+    "answer": 3,
+    "explanation": "The carbonyl forms at about 330–350 K and decomposes into nickel and CO at about 450–470 K; the CO is used again."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Metallurgy",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In the self-reduction step of copper extraction, $\\mathrm{Cu_2S + 2Cu_2O \\to 6Cu + SO_2}$. The volume of sulphur dioxide, at STP, formed while 19.05 g of copper is produced is (Cu = 63.5; molar volume 22.4 L)",
+    "options": [
+      "2.24 L",
+      "3.36 L",
+      "6.72 L",
+      "1.12 L"
+    ],
+    "answer": 3,
+    "explanation": "19.05 g Cu = 0.3 mol; $\\mathrm{SO_2}$ = 0.3/6 = 0.05 mol = 0.05 × 22.4 = 1.12 L."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Metallurgy",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of the following metals is commonly extracted by the electrolysis of an aqueous solution of its salt, rather than of a fused salt?",
+    "options": [
+      "Sodium",
+      "Magnesium",
+      "Zinc",
+      "Aluminium"
+    ],
+    "answer": 2,
+    "explanation": "Zinc is deposited at the cathode from acidified $\\mathrm{ZnSO_4}$ solution because hydrogen has a high overvoltage on zinc. Na, Mg and Al are so electropositive that water would be reduced instead."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Alkali and Alkaline Earth Metals",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Potassium superoxide absorbs carbon dioxide: $\\mathrm{4KO_2 + 2CO_2 \\to 2K_2CO_3 + 3O_2}$. The volume of oxygen, at STP, set free when 44 g of carbon dioxide is absorbed is (C = 12, O = 16; molar volume 22.4 L)",
+    "options": [
+      "22.4 L",
+      "11.2 L",
+      "44.8 L",
+      "33.6 L"
+    ],
+    "answer": 3,
+    "explanation": "44 g $\\mathrm{CO_2}$ = 1 mol; 2 mol $\\mathrm{CO_2}$ give 3 mol $\\mathrm{O_2}$, so 1.5 mol = 1.5 × 22.4 = 33.6 L."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Alkali and Alkaline Earth Metals",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "10 g of a mixture of calcium carbonate and calcium oxide is heated strongly until its mass no longer changes. The loss in mass is 2.2 g. The percentage of calcium carbonate in the mixture was (Ca = 40, C = 12, O = 16)",
+    "options": [
+      "22%",
+      "28%",
+      "78%",
+      "50%"
+    ],
+    "answer": 3,
+    "explanation": "The loss is $\\mathrm{CO_2}$: 2.2/44 = 0.05 mol, which came from 0.05 mol $\\mathrm{CaCO_3}$ = 5.0 g; 5.0/10 × 100 = 50%."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Alkali and Alkaline Earth Metals",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Alkali metals and their salts give characteristic colours to a Bunsen flame because",
+    "options": [
+      "the metal burns with oxygen of the air to form a coloured oxide",
+      "the heat excites the outer electron, which gives out visible light of a definite wavelength as it falls back",
+      "the nucleus of the metal atom gives out radiation when it is heated",
+      "the salt breaks down into a coloured gas in the flame"
+    ],
+    "answer": 1,
+    "explanation": "The flame energy promotes the single ns electron to a higher level; on returning it emits light whose wavelength is typical of the metal."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Alkali and Alkaline Earth Metals",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of the following nitrates gives brown nitrogen dioxide when it is heated strongly?",
+    "options": [
+      "$\\mathrm{LiNO_3}$",
+      "$\\mathrm{NaNO_3}$",
+      "$\\mathrm{KNO_3}$",
+      "$\\mathrm{RbNO_3}$"
+    ],
+    "answer": 0,
+    "explanation": "Like magnesium nitrate, $\\mathrm{LiNO_3}$ decomposes to $\\mathrm{Li_2O}$, $\\mathrm{NO_2}$ and $\\mathrm{O_2}$; the other alkali metal nitrates give the nitrite and oxygen only."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Alkali and Alkaline Earth Metals",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Lithium fluoride is much less soluble in water than the other alkali metal fluorides. The main reason is that",
+    "options": [
+      "$\\mathrm{Li^+}$ has the lowest hydration energy of the alkali metal ions",
+      "lithium fluoride is a covalent molecular compound",
+      "fluoride ions are completely hydrolysed by water",
+      "the small $\\mathrm{Li^+}$ and $\\mathrm{F^-}$ ions give it a very high lattice energy"
+    ],
+    "answer": 3,
+    "explanation": "Both ions are very small, so the lattice energy is so large that even the high hydration energy of $\\mathrm{Li^+}$ cannot overcome it."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Alkali and Alkaline Earth Metals",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In the solid state, beryllium chloride has",
+    "options": [
+      "discrete linear $\\mathrm{Cl-Be-Cl}$ molecules",
+      "an ionic lattice of $\\mathrm{Be^{2+}}$ and $\\mathrm{Cl^-}$ ions like that of sodium chloride",
+      "planar $\\mathrm{Be_3Cl_6}$ rings",
+      "a chain (polymeric) structure in which chlorine atoms bridge neighbouring beryllium atoms"
+    ],
+    "answer": 3,
+    "explanation": "Each Be completes four bonds by accepting lone pairs from bridging Cl atoms, giving an infinite chain; linear molecules exist only in the vapour at high temperature."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Alkali and Alkaline Earth Metals",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of the following alkaline earth metals does not react with water, even when heated?",
+    "options": [
+      "Magnesium",
+      "Calcium",
+      "Beryllium",
+      "Barium"
+    ],
+    "answer": 2,
+    "explanation": "Beryllium has a high ionisation enthalpy and is protected by a thin oxide film; magnesium reacts with hot water and steam, and Ca and Ba with cold water."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Alkali and Alkaline Earth Metals",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "3.6 g of magnesium is heated in nitrogen and changes completely into $\\mathrm{Mg_3N_2}$. The nitride is then treated with water: $\\mathrm{Mg_3N_2 + 6H_2O \\to 3Mg(OH)_2 + 2NH_3}$. The volume of ammonia obtained at STP is (Mg = 24; molar volume 22.4 L)",
+    "options": [
+      "1.12 L",
+      "4.48 L",
+      "2.24 L",
+      "3.36 L"
+    ],
+    "answer": 2,
+    "explanation": "3.6 g Mg = 0.15 mol, giving 0.05 mol $\\mathrm{Mg_3N_2}$, which gives 0.10 mol $\\mathrm{NH_3}$ = 2.24 L."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Alkali and Alkaline Earth Metals",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Limestone containing 90% $\\mathrm{CaCO_3}$ by mass is burnt in a kiln: $\\mathrm{CaCO_3 \\to CaO + CO_2}$. The mass of quicklime obtained from 1000 kg of this limestone (the impurities giving no CaO) is (Ca = 40, C = 12, O = 16)",
+    "options": [
+      "560 kg",
+      "396 kg",
+      "504 kg",
+      "450 kg"
+    ],
+    "answer": 2,
+    "explanation": "900 kg $\\mathrm{CaCO_3}$ gives 900 × 56/100 = 504 kg CaO."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Alkali and Alkaline Earth Metals",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Sodium peroxide is dissolved in ice-cold water. The products are",
+    "options": [
+      "sodium hydroxide and hydrogen",
+      "sodium oxide and oxygen",
+      "sodium hydroxide and ozone",
+      "sodium hydroxide and hydrogen peroxide"
+    ],
+    "answer": 3,
+    "explanation": "$\\mathrm{Na_2O_2 + 2H_2O \\to 2NaOH + H_2O_2}$ in the cold; in warm water the hydrogen peroxide decomposes and oxygen is given off."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Alkali and Alkaline Earth Metals",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which of the following statements about beryllium is NOT correct?",
+    "options": [
+      "Its carbide, $\\mathrm{Be_2C}$, gives methane with water",
+      "Its oxide dissolves in both acids and alkalis",
+      "It shows a coordination number of six in many of its compounds",
+      "Its chloride dissolves in organic solvents"
+    ],
+    "answer": 2,
+    "explanation": "Beryllium has only the 2s and 2p orbitals in its valence shell, so its maximum coordination number is four; the other statements are true."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Alkali and Alkaline Earth Metals",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The second ionisation enthalpy of every alkali metal is very much larger than its first because",
+    "options": [
+      "the second electron is taken from a higher shell",
+      "the second electron must be taken from a stable noble-gas core",
+      "the ion formed after the first ionisation is negatively charged",
+      "the nuclear charge increases after the first electron is lost"
+    ],
+    "answer": 1,
+    "explanation": "After the single ns electron is removed, the $\\mathrm{M^+}$ ion has a noble-gas configuration held tightly by an unshielded nuclear charge."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Alkali and Alkaline Earth Metals",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Dolomite, $\\mathrm{CaCO_3 \\cdot MgCO_3}$, is heated strongly until both carbonates are fully decomposed. The mass of solid left from 18.4 g of pure dolomite is (Ca = 40, Mg = 24, C = 12, O = 16)",
+    "options": [
+      "8.8 g",
+      "9.6 g",
+      "5.6 g",
+      "4.0 g"
+    ],
+    "answer": 1,
+    "explanation": "18.4 g is 0.1 mol of dolomite (184 g/mol), leaving 0.1 mol CaO (5.6 g) and 0.1 mol MgO (4.0 g) = 9.6 g; 8.8 g is the carbon dioxide lost."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Alkali and Alkaline Earth Metals",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Assertion: Lithium salts such as the chloride commonly crystallise as hydrates, whereas the corresponding sodium salts are usually anhydrous. Reason: The very small $\\mathrm{Li^+}$ ion has the highest hydration enthalpy of the alkali metal ions.",
+    "options": [
+      "Both are true, but the reason does not explain the assertion",
+      "The assertion is true, but the reason is false",
+      "Both are true, and the reason correctly explains the assertion",
+      "The assertion is false, but the reason is true"
+    ],
+    "answer": 2,
+    "explanation": "Both statements are true; the strong attraction of the small Li+ ion for water molecules is why its salts hold water of crystallisation (for example LiCl·2H2O)."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Alkali and Alkaline Earth Metals",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Each metal below is burnt in an excess of air. Which pair of metal and main product is correct?",
+    "options": [
+      "Sodium – $\\mathrm{NaO_2}$",
+      "Potassium – $\\mathrm{K_2O}$",
+      "Lithium – $\\mathrm{Li_2O}$",
+      "Rubidium – $\\mathrm{Rb_2O}$"
+    ],
+    "answer": 2,
+    "explanation": "Lithium gives the normal oxide, sodium the peroxide $\\mathrm{Na_2O_2}$, and potassium and rubidium the superoxides $\\mathrm{KO_2}$ and $\\mathrm{RbO_2}$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Alkali and Alkaline Earth Metals",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Potassium superoxide, $\\mathrm{KO_2}$, is paramagnetic. This is because",
+    "options": [
+      "the $\\mathrm{K^+}$ ion has an unpaired electron",
+      "it contains the peroxide ion, $\\mathrm{O_2^{2-}}$, with two unpaired electrons",
+      "the superoxide ion, $\\mathrm{O_2^-}$, has one unpaired electron",
+      "it contains neutral $\\mathrm{O_2}$ molecules trapped in the crystal"
+    ],
+    "answer": 2,
+    "explanation": "$\\mathrm{O_2^-}$ has 13 valence electrons, with one unpaired electron in a $\\pi^*$ orbital; $\\mathrm{K^+}$ and $\\mathrm{O_2^{2-}}$ have all electrons paired."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Heavy Metals",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "5.6 g of iron is dissolved completely in dilute sulphuric acid and the solution is crystallised to give green vitriol, $\\mathrm{FeSO_4 \\cdot 7H_2O}$. The greatest mass of crystals that can be obtained is (Fe = 56, S = 32, O = 16, H = 1)",
+    "options": [
+      "15.2 g",
+      "27.8 g",
+      "13.9 g",
+      "55.6 g"
+    ],
+    "answer": 1,
+    "explanation": "5.6 g Fe = 0.1 mol, giving 0.1 mol of $\\mathrm{FeSO_4 \\cdot 7H_2O}$ (278 g/mol) = 27.8 g; 15.2 g would be the anhydrous salt."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Heavy Metals",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "When iron rusts, a tiny electrochemical cell forms on its surface. The reaction at the anodic region is",
+    "options": [
+      "$\\mathrm{O_2 + 4H^+ + 4e^- \\to 2H_2O}$",
+      "$\\mathrm{Fe \\to Fe^{2+} + 2e^-}$",
+      "$\\mathrm{Fe^{3+} + e^- \\to Fe^{2+}}$",
+      "$\\mathrm{2H_2O \\to O_2 + 4H^+ + 4e^-}$"
+    ],
+    "answer": 1,
+    "explanation": "Oxidation takes place at the anode, where iron loses electrons; oxygen is reduced at the cathodic region and the iron(II) ions are later oxidised to hydrated iron(III) oxide."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Heavy Metals",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Assertion: Once the tin coating on a tin-plated iron sheet is scratched, the exposed iron rusts faster than unplated iron. Reason: Iron is more electropositive than tin, so the iron becomes the anode of the cell formed at the scratch.",
+    "options": [
+      "Both are true, and the reason correctly explains the assertion",
+      "Both are true, but the reason does not explain the assertion",
+      "The assertion is true, but the reason is false",
+      "The assertion is false, but the reason is true"
+    ],
+    "answer": 0,
+    "explanation": "Both are true: at a scratch the iron acts as the anode and corrodes while tin is the cathode, which speeds up rusting. Zinc, being more electropositive than iron, protects it instead."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Heavy Metals",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In the vapour state at moderate temperatures, anhydrous iron(III) chloride exists mainly as",
+    "options": [
+      "$\\mathrm{Fe^{3+}}$ and $\\mathrm{Cl^-}$ ions",
+      "$\\mathrm{Fe_2Cl_6}$ molecules, with two chlorine bridges between the iron atoms",
+      "$\\mathrm{FeCl_2}$ molecules and chlorine",
+      "$\\mathrm{[FeCl_6]^{3-}}$ ions"
+    ],
+    "answer": 1,
+    "explanation": "Like aluminium chloride, it is a covalent dimer in the vapour, each iron completing four bonds through bridging chlorine atoms; it splits into $\\mathrm{FeCl_3}$ only at high temperature."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Heavy Metals",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The percentage of iron by mass in Mohr's salt, $\\mathrm{FeSO_4 \\cdot (NH_4)_2SO_4 \\cdot 6H_2O}$ (molar mass 392 g/mol), is (Fe = 56)",
+    "options": [
+      "14.3%",
+      "38.8%",
+      "28.6%",
+      "7.1%"
+    ],
+    "answer": 0,
+    "explanation": "One mole contains 56 g of iron: 56/392 × 100 = 14.3%."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Heavy Metals",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Ammonia solution is added slowly to copper(II) sulphate solution. A pale blue precipitate forms first and then dissolves in excess ammonia to give a deep blue solution. The deep blue colour is due to",
+    "options": [
+      "$\\mathrm{Cu(OH)_2}$",
+      "$\\mathrm{[Cu(H_2O)_4]^{2+}}$",
+      "$\\mathrm{[Cu(NH_3)_4]^{2+}}$",
+      "$\\mathrm{[Cu(NH_3)_2]^+}$"
+    ],
+    "answer": 2,
+    "explanation": "The precipitate $\\mathrm{Cu(OH)_2}$ dissolves in excess ammonia to form the tetraamminecopper(II) complex ion, which is deep blue."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Heavy Metals",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Copper is heated with concentrated sulphuric acid: $\\mathrm{Cu + 2H_2SO_4 \\to CuSO_4 + SO_2 + 2H_2O}$. The volume of sulphur dioxide, at STP, given off by 3.175 g of copper is (Cu = 63.5; molar volume 22.4 L)",
+    "options": [
+      "2.24 L",
+      "1.12 L",
+      "0.56 L",
+      "3.36 L"
+    ],
+    "answer": 1,
+    "explanation": "3.175 g Cu = 0.05 mol, which gives 0.05 mol $\\mathrm{SO_2}$ = 0.05 × 22.4 = 1.12 L."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Heavy Metals",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A pale blue precipitate of copper(II) hydroxide turns black when the mixture is boiled. The black substance is",
+    "options": [
+      "Copper(I) oxide",
+      "Copper(II) oxide",
+      "Metallic copper",
+      "Copper(II) carbonate"
+    ],
+    "answer": 1,
+    "explanation": "On heating, $\\mathrm{Cu(OH)_2 \\to CuO + H_2O}$; CuO is black, whereas copper(I) oxide is red."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Heavy Metals",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A 10 g sample of brass (an alloy of copper and zinc) is treated with excess dilute hydrochloric acid, and 1.12 L of hydrogen is collected at STP. The percentage of zinc in the brass is (Zn = 65; molar volume 22.4 L)",
+    "options": [
+      "32.5%",
+      "65.0%",
+      "67.5%",
+      "16.3%"
+    ],
+    "answer": 0,
+    "explanation": "Only zinc reacts: $\\mathrm{Zn + 2HCl \\to ZnCl_2 + H_2}$. 1.12 L = 0.05 mol $\\mathrm{H_2}$, so 0.05 mol Zn = 3.25 g, which is 32.5% of 10 g."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Heavy Metals",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Red mercury(II) oxide is heated strongly: $\\mathrm{2HgO \\to 2Hg + O_2}$. The volume of oxygen, at STP, obtained from 43.2 g of HgO is (Hg = 200, O = 16; molar volume 22.4 L)",
+    "options": [
+      "2.24 L",
+      "4.48 L",
+      "1.12 L",
+      "22.4 L"
+    ],
+    "answer": 0,
+    "explanation": "43.2 g HgO = 43.2/216 = 0.2 mol, which gives 0.1 mol $\\mathrm{O_2}$ = 2.24 L."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Heavy Metals",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Mercury is a liquid at room temperature, unlike other metals. The usual explanation is that",
+    "options": [
+      "its 5d subshell is full and its 6s electrons are held tightly, so very few electrons take part in metallic bonding",
+      "its atoms are joined by ionic bonds that break easily",
+      "it exists as $\\mathrm{Hg_2}$ molecules held only by hydrogen bonds",
+      "it has many unpaired d electrons, which repel one another"
+    ],
+    "answer": 0,
+    "explanation": "With a filled 5d10 and an inert 6s2 pair, mercury's metallic bonding is very weak, so it melts at about 234 K."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Heavy Metals",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Sodium hydroxide solution is added to silver nitrate solution. A brown precipitate forms. The precipitate is",
+    "options": [
+      "AgOH",
+      "metallic silver",
+      "$\\mathrm{Ag_2CO_3}$",
+      "$\\mathrm{Ag_2O}$"
+    ],
+    "answer": 3,
+    "explanation": "Silver hydroxide is unstable and loses water at once: $\\mathrm{2Ag^+ + 2OH^- \\to Ag_2O + H_2O}$, giving brown silver oxide."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Heavy Metals",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "0.50 g of a silver alloy is dissolved in nitric acid, and the silver is precipitated completely as silver chloride. The dry precipitate weighs 0.574 g. The percentage of silver in the alloy is (Ag = 108, Cl = 35.5)",
+    "options": [
+      "43.2%",
+      "57.4%",
+      "86.4%",
+      "93.6%"
+    ],
+    "answer": 2,
+    "explanation": "0.574 g AgCl = 0.574/143.5 = 0.004 mol, containing 0.004 × 108 = 0.432 g Ag; 0.432/0.50 × 100 = 86.4%."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Heavy Metals",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Hot copper(II) oxide is reduced completely by hydrogen: $\\mathrm{CuO + H_2 \\to Cu + H_2O}$. The loss in mass of the solid when 7.95 g of CuO is used is (Cu = 63.5, O = 16)",
+    "options": [
+      "1.6 g",
+      "6.35 g",
+      "0.8 g",
+      "3.2 g"
+    ],
+    "answer": 0,
+    "explanation": "7.95 g CuO = 0.1 mol; the solid loses 0.1 mol of oxygen atoms = 1.6 g (6.35 g of copper is left)."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Heavy Metals",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In the cyanide process, silver is precipitated by zinc: $\\mathrm{2Na[Ag(CN)_2] + Zn \\to Na_2[Zn(CN)_4] + 2Ag}$. The mass of zinc needed to precipitate 21.6 g of silver is (Ag = 108, Zn = 65)",
+    "options": [
+      "13.0 g",
+      "3.25 g",
+      "6.5 g",
+      "26.0 g"
+    ],
+    "answer": 2,
+    "explanation": "21.6 g Ag = 0.2 mol, which needs 0.1 mol Zn = 6.5 g."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Heavy Metals",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An aqueous solution of iron(III) chloride turns blue litmus red. This is because",
+    "options": [
+      "the hydrated $\\mathrm{Fe^{3+}}$ ion is hydrolysed, setting free $\\mathrm{H^+}$ ions",
+      "the $\\mathrm{Cl^-}$ ion is hydrolysed, giving HCl",
+      "$\\mathrm{Fe^{3+}}$ is reduced to $\\mathrm{Fe^{2+}}$ by water, setting free $\\mathrm{H^+}$",
+      "dissolved chlorine forms hypochlorous acid"
+    ],
+    "answer": 0,
+    "explanation": "The small, highly charged $\\mathrm{Fe^{3+}}$ polarises its water ligands: $\\mathrm{[Fe(H_2O)_6]^{3+} \\rightleftharpoons [Fe(H_2O)_5(OH)]^{2+} + H^+}$. Chloride, the anion of a strong acid, is not hydrolysed."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Heavy Metals",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "White silver chloride slowly turns grey-violet when it is left in sunlight. This is because it",
+    "options": [
+      "absorbs oxygen and forms silver oxide",
+      "takes up water and forms a hydrate",
+      "reacts with nitrogen of the air",
+      "is decomposed by light into silver and chlorine"
+    ],
+    "answer": 3,
+    "explanation": "$\\mathrm{2AgCl \\xrightarrow{light} 2Ag + Cl_2}$; the finely divided silver is dark."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Heavy Metals",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "An iron rod is dipped in excess copper sulphate solution: $\\mathrm{Fe + CuSO_4 \\to FeSO_4 + Cu}$, and all the copper formed sticks to the rod. After some time the rod is found to have gained 0.75 g. The mass of copper deposited on it is (Fe = 56, Cu = 63.5)",
+    "options": [
+      "5.60 g",
+      "6.35 g",
+      "0.75 g",
+      "12.7 g"
+    ],
+    "answer": 1,
+    "explanation": "Each mole of Fe replaced by Cu adds 63.5 − 56 = 7.5 g; 0.75/7.5 = 0.1 mol, so 0.1 × 63.5 = 6.35 g of copper is deposited."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Transition Metals",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The spin-only magnetic moment of the $\\mathrm{Mn^{2+}}$ ion (Mn: Z = 25) is about",
+    "options": [
+      "4.90 BM",
+      "5.92 BM",
+      "3.87 BM",
+      "6.93 BM"
+    ],
+    "answer": 1,
+    "explanation": "$\\mathrm{Mn^{2+}}$ is $3d^5$ with 5 unpaired electrons: $\\mu = \\sqrt{n(n+2)} = \\sqrt{35} \\approx 5.92$ BM."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Transition Metals",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In acid solution, $\\mathrm{Cr_2O_7^{2-} + 6Fe^{2+} + 14H^+ \\to 2Cr^{3+} + 6Fe^{3+} + 7H_2O}$. The mass of Mohr's salt (molar mass 392 g/mol) oxidised by 2.94 g of $\\mathrm{K_2Cr_2O_7}$ (molar mass 294 g/mol) is",
+    "options": [
+      "23.52 g",
+      "3.92 g",
+      "11.76 g",
+      "19.60 g"
+    ],
+    "answer": 0,
+    "explanation": "2.94 g of dichromate is 0.01 mol, which oxidises 0.06 mol of $\\mathrm{Fe^{2+}}$; 0.06 × 392 = 23.52 g."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Transition Metals",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In the dichromate ion, $\\mathrm{Cr_2O_7^{2-}}$, the two chromium atoms are",
+    "options": [
+      "at the centres of two $\\mathrm{CrO_4}$ tetrahedra that share one corner oxygen atom",
+      "joined directly to each other by a Cr–Cr bond",
+      "at the centres of two octahedra that share an edge",
+      "in a planar ring joined by two bridging oxygen atoms"
+    ],
+    "answer": 0,
+    "explanation": "Each Cr(VI) is tetrahedrally surrounded by four oxygens, and one oxygen forms a Cr–O–Cr bridge between the two tetrahedra."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Transition Metals",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A green solution of potassium manganate is made slightly acidic. It turns purple and a brown precipitate forms. This is because the manganate ion",
+    "options": [
+      "disproportionates into permanganate and manganese dioxide",
+      "is reduced by the acid to $\\mathrm{Mn^{2+}}$",
+      "is oxidised by the acid to permanganate, the acid becoming hydrogen",
+      "combines with the acid to give $\\mathrm{Mn_2O_7}$"
+    ],
+    "answer": 0,
+    "explanation": "$\\mathrm{3MnO_4^{2-} + 4H^+ \\to 2MnO_4^- + MnO_2 + 2H_2O}$: manganese(VI) goes partly to +7 (purple) and partly to +4 (brown)."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Transition Metals",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of the following ions is diamagnetic? (Ti = 22, V = 23, Cu = 29, Zn = 30)",
+    "options": [
+      "$\\mathrm{Zn^{2+}}$",
+      "$\\mathrm{Cu^{2+}}$",
+      "$\\mathrm{Ti^{3+}}$",
+      "$\\mathrm{V^{2+}}$"
+    ],
+    "answer": 0,
+    "explanation": "$\\mathrm{Zn^{2+}}$ is $3d^{10}$ with no unpaired electrons; $\\mathrm{Cu^{2+}}$ ($d^9$), $\\mathrm{Ti^{3+}}$ ($d^1$) and $\\mathrm{V^{2+}}$ ($d^3$) all have unpaired electrons."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Transition Metals",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Across the 3d series, the atomic radii from chromium to copper are nearly the same. This is because",
+    "options": [
+      "the added electrons enter the 4s orbital, which is far from the nucleus",
+      "the nuclear charge stays the same across the series",
+      "the extra nuclear charge is largely balanced by the extra shielding of the added 3d electrons",
+      "these metals all have the same crystal structure"
+    ],
+    "answer": 2,
+    "explanation": "Each new electron goes into the inner 3d subshell and shields the outer 4s electrons, cancelling most of the effect of the extra proton."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Transition Metals",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A gaseous $\\mathrm{M^{3+}}$ ion of a 3d element has a spin-only magnetic moment of 4.90 BM. The element M is",
+    "options": [
+      "Vanadium (Z = 23)",
+      "Manganese (Z = 25)",
+      "Chromium (Z = 24)",
+      "Iron (Z = 26)"
+    ],
+    "answer": 1,
+    "explanation": "4.90 BM = $\\sqrt{24}$, so n = 4 unpaired electrons. $\\mathrm{Mn^{3+}}$ is $3d^4$ (4), while $\\mathrm{V^{3+}}$ is $d^2$, $\\mathrm{Cr^{3+}}$ is $d^3$ and $\\mathrm{Fe^{3+}}$ is $d^5$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Transition Metals",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The $\\mathrm{Mn^{3+}}$ ion is a strong oxidising agent in aqueous solution. The main reason is that",
+    "options": [
+      "on gaining an electron it becomes $\\mathrm{Mn^{2+}}$, which has the stable half-filled $3d^5$ configuration",
+      "on losing an electron it becomes $\\mathrm{Mn^{4+}}$, which is very stable",
+      "$\\mathrm{Mn^{3+}}$ has a completely filled d subshell",
+      "$\\mathrm{Mn^{3+}}$ has no d electrons"
+    ],
+    "answer": 0,
+    "explanation": "$\\mathrm{Mn^{3+}}$ ($d^4$) readily accepts an electron to reach the extra-stable $d^5$ arrangement, so the $\\mathrm{Mn^{3+}/Mn^{2+}}$ potential is high."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Transition Metals",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which pair of catalyst and industrial process is NOT correctly matched?",
+    "options": [
+      "Finely divided iron – Haber process for ammonia",
+      "Nickel – contact process for sulphuric acid",
+      "Vanadium(V) oxide, $\\mathrm{V_2O_5}$ – contact process for sulphuric acid",
+      "Finely divided nickel – hydrogenation of vegetable oils"
+    ],
+    "answer": 1,
+    "explanation": "The contact process uses $\\mathrm{V_2O_5}$ (or platinum); nickel is the catalyst for hardening oils, and iron for the Haber process."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Transition Metals",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of the following 3d metals has the lowest melting point?",
+    "options": [
+      "Titanium",
+      "Iron",
+      "Zinc",
+      "Chromium"
+    ],
+    "answer": 2,
+    "explanation": "Zinc has a filled 3d10 subshell, so no d electrons take part in metallic bonding; it melts at about 693 K, far below the others."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Transition Metals",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The number of unpaired electrons in a ground-state chromium atom (Z = 24) is",
+    "options": [
+      "4",
+      "5",
+      "3",
+      "6"
+    ],
+    "answer": 3,
+    "explanation": "Chromium is $[\\mathrm{Ar}]\\,3d^5\\,4s^1$: five unpaired 3d electrons and one unpaired 4s electron make six."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Transition Metals",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Chromium(II) compounds are readily oxidised and chromium(VI) compounds are readily reduced in aqueous solution. The oxidation state that both tend to change into, the most stable one for chromium in water, is",
+    "options": [
+      "+2",
+      "+4",
+      "+3",
+      "+6"
+    ],
+    "answer": 2,
+    "explanation": "$\\mathrm{Cr^{2+}}$ is a strong reducing agent and dichromate a strong oxidising agent; both end as $\\mathrm{Cr^{3+}}$, whose $t_{2g}^3$ arrangement is especially stable."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Coordination Compounds",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "One mole of a complex of empirical formula $\\mathrm{CoCl_3 \\cdot 4NH_3}$ gives one mole of silver chloride with excess silver nitrate solution. Taking the coordination number of cobalt as six, the complex is",
+    "options": [
+      "$\\mathrm{[Co(NH_3)_4Cl]Cl_2}$",
+      "$\\mathrm{[Co(NH_3)_4]Cl_3}$",
+      "$\\mathrm{[Co(NH_3)_4Cl_2]Cl}$",
+      "$\\mathrm{[Co(NH_3)_3Cl_3] \\cdot NH_3}$"
+    ],
+    "answer": 2,
+    "explanation": "Only chloride outside the coordination sphere is precipitated, so one Cl is ionisable; four NH3 and two Cl then make up the six positions."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Coordination Compounds",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The complex ion $\\mathrm{[Co(en)_3]^{3+}}$, where en is ethane-1,2-diamine, can exist as two forms that are non-superimposable mirror images. This is an example of",
+    "options": [
+      "geometrical (cis–trans) isomerism",
+      "ionisation isomerism",
+      "linkage isomerism",
+      "optical isomerism"
+    ],
+    "answer": 3,
+    "explanation": "The three chelate rings make a propeller-like arrangement that has no plane of symmetry, so it exists as a pair of enantiomers."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Coordination Compounds",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The compounds $\\mathrm{[Cr(H_2O)_6]Cl_3}$ (violet) and $\\mathrm{[Cr(H_2O)_5Cl]Cl_2 \\cdot H_2O}$ (green) have the same formula. They are",
+    "options": [
+      "linkage isomers",
+      "coordination isomers",
+      "hydrate isomers",
+      "optical isomers"
+    ],
+    "answer": 2,
+    "explanation": "They differ in whether a water molecule is inside the coordination sphere as a ligand or outside it as water of crystallisation."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Coordination Compounds",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The compounds $\\mathrm{[Co(NH_3)_6][Cr(CN)_6]}$ and $\\mathrm{[Cr(NH_3)_6][Co(CN)_6]}$ are an example of",
+    "options": [
+      "coordination isomerism",
+      "ionisation isomerism",
+      "hydrate isomerism",
+      "linkage isomerism"
+    ],
+    "answer": 0,
+    "explanation": "Both cation and anion are complexes, and the ligands are exchanged between the two metal centres."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Coordination Compounds",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The number of geometrical isomers of the octahedral complex $\\mathrm{[Co(NH_3)_3Cl_3]}$ is",
+    "options": [
+      "3",
+      "2",
+      "4",
+      "1"
+    ],
+    "answer": 1,
+    "explanation": "An MA3B3 octahedron has two arrangements: fac, with the three Cl on one face, and mer, with them around a meridian."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Coordination Compounds",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In an octahedral crystal field, which d orbitals are raised in energy (the $e_g$ set), because they point straight at the ligands?",
+    "options": [
+      "$d_{xy}$, $d_{yz}$ and $d_{zx}$",
+      "$d_{xy}$ and $d_{x^2-y^2}$",
+      "$d_{x^2-y^2}$ and $d_{z^2}$",
+      "$d_{z^2}$ only"
+    ],
+    "answer": 2,
+    "explanation": "The ligands lie on the x, y and z axes, so the two orbitals with lobes along the axes are repelled more than the three that point between them."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Coordination Compounds",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Ignoring the pairing energy, the crystal field stabilisation energy of a low-spin $d^6$ ion in an octahedral field is",
+    "options": [
+      "$-0.4\\,\\Delta_o$",
+      "$-1.2\\,\\Delta_o$",
+      "$-2.4\\,\\Delta_o$",
+      "$-2.0\\,\\Delta_o$"
+    ],
+    "answer": 2,
+    "explanation": "Low spin puts all six electrons in $t_{2g}$, each worth $-0.4\\,\\Delta_o$: $6 \\times (-0.4) = -2.4\\,\\Delta_o$. (High spin, $t_{2g}^4 e_g^2$, gives $-0.4\\,\\Delta_o$.)"
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Coordination Compounds",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of the following ligands produces the largest crystal-field splitting with a given metal ion?",
+    "options": [
+      "$\\mathrm{NH_3}$",
+      "$\\mathrm{H_2O}$",
+      "$\\mathrm{Cl^-}$",
+      "$\\mathrm{CN^-}$"
+    ],
+    "answer": 3,
+    "explanation": "In the spectrochemical series $\\mathrm{CN^- > NH_3 > H_2O > Cl^-}$, so cyanide is the strongest-field ligand."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Coordination Compounds",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The complex ion $\\mathrm{[NiCl_4]^{2-}}$ (Ni: Z = 28) is best described as",
+    "options": [
+      "$\\mathrm{dsp^2}$ hybridised, square planar and diamagnetic",
+      "$\\mathrm{sp^3}$ hybridised, tetrahedral and paramagnetic",
+      "$\\mathrm{sp^3}$ hybridised, tetrahedral and diamagnetic",
+      "$\\mathrm{dsp^2}$ hybridised, square planar and paramagnetic"
+    ],
+    "answer": 1,
+    "explanation": "$\\mathrm{Ni^{2+}}$ is $3d^8$; weak-field $\\mathrm{Cl^-}$ does not pair the electrons, so two stay unpaired and the 4s and 4p orbitals give a tetrahedral $\\mathrm{sp^3}$ complex."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Coordination Compounds",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The complex ion $\\mathrm{[CoF_6]^{3-}}$ is a high-spin complex. Its spin-only magnetic moment is about (Co: Z = 27)",
+    "options": [
+      "4.90 BM",
+      "0 BM",
+      "3.87 BM",
+      "5.92 BM"
+    ],
+    "answer": 0,
+    "explanation": "$\\mathrm{Co^{3+}}$ is $3d^6$; with weak-field $\\mathrm{F^-}$ it is $t_{2g}^4 e_g^2$ with 4 unpaired electrons, so $\\mu = \\sqrt{24} \\approx 4.90$ BM."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Coordination Compounds",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A nickel(II) complex with ethane-1,2-diamine (en), $\\mathrm{[Ni(en)_3]^{2+}}$, is much more stable than $\\mathrm{[Ni(NH_3)_6]^{2+}}$, although both have six nitrogen donor atoms. This is due to",
+    "options": [
+      "the chelate effect: each en forms a ring with the metal, and fewer free molecules are bound, which favours the entropy",
+      "the higher oxidation state of nickel in the en complex",
+      "the en complex being tetrahedral instead of octahedral",
+      "ammonia being a stronger base than ethane-1,2-diamine"
+    ],
+    "answer": 0,
+    "explanation": "Replacing six NH3 by three en releases more molecules into solution, increasing entropy, and the five-membered chelate rings are stable."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Coordination Compounds",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Equimolar aqueous solutions of the following complexes are compared. Which has the lowest molar conductivity?",
+    "options": [
+      "$\\mathrm{[Co(NH_3)_6]Cl_3}$",
+      "$\\mathrm{[Co(NH_3)_3Cl_3]}$",
+      "$\\mathrm{[Co(NH_3)_5Cl]Cl_2}$",
+      "$\\mathrm{[Co(NH_3)_4Cl_2]Cl}$"
+    ],
+    "answer": 1,
+    "explanation": "All three chlorides are inside the coordination sphere, so it gives no ions in solution; the others give 4, 3 and 2 ions per formula unit."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Qualitative Analysis",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In salt analysis, the test for the $\\mathrm{NH_4^+}$ ion is always done on the original salt, not on the solution left after group separations. The reason is that",
+    "options": [
+      "ammonium ions are destroyed by hydrogen sulphide in group II",
+      "ammonium ions are precipitated as the chloride in group I",
+      "ammonium ions are oxidised to nitrate by the group reagents",
+      "ammonium compounds are added as reagents during the group analysis"
+    ],
+    "answer": 3,
+    "explanation": "$\\mathrm{NH_4Cl}$, $\\mathrm{NH_4OH}$ and $\\mathrm{(NH_4)_2CO_3}$ are used as group reagents, so ammonium would be found in every later solution."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Qualitative Analysis",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of the following metal ions gives a bluish-green colour to a Bunsen flame?",
+    "options": [
+      "$\\mathrm{Ca^{2+}}$",
+      "$\\mathrm{Cu^{2+}}$",
+      "$\\mathrm{Sr^{2+}}$",
+      "$\\mathrm{Na^+}$"
+    ],
+    "answer": 1,
+    "explanation": "Copper salts colour the flame bluish-green; calcium gives brick red, strontium crimson and sodium golden yellow."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Qualitative Analysis",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A green group III hydroxide precipitate is boiled with sodium hydroxide and hydrogen peroxide, giving a yellow solution. This solution, acidified with acetic acid, gives a yellow precipitate with lead acetate. The cation present is",
+    "options": [
+      "$\\mathrm{Cr^{3+}}$",
+      "$\\mathrm{Fe^{3+}}$",
+      "$\\mathrm{Al^{3+}}$",
+      "$\\mathrm{Ni^{2+}}$"
+    ],
+    "answer": 0,
+    "explanation": "$\\mathrm{Cr(OH)_3}$ is oxidised to yellow chromate, which gives yellow lead chromate, $\\mathrm{PbCrO_4}$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Qualitative Analysis",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A salt is warmed with concentrated sulphuric acid. A colourless gas with a sharp smell is given off; it forms dense white fumes with a glass rod dipped in ammonia solution. The acid radical present is",
+    "options": [
+      "carbonate",
+      "nitrate",
+      "bromide",
+      "chloride"
+    ],
+    "answer": 3,
+    "explanation": "Hydrogen chloride is set free and forms ammonium chloride fumes with ammonia. Bromide gives reddish-brown vapours, nitrate brown fumes on heating, and carbon dioxide is odourless."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Qualitative Analysis",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Sodium hydroxide solution is added to a salt solution. A dirty green precipitate forms which slowly turns brown at the surface on standing in air. The cation present is",
+    "options": [
+      "$\\mathrm{Fe^{3+}}$",
+      "$\\mathrm{Cu^{2+}}$",
+      "$\\mathrm{Ni^{2+}}$",
+      "$\\mathrm{Fe^{2+}}$"
+    ],
+    "answer": 3,
+    "explanation": "$\\mathrm{Fe(OH)_2}$ is dirty green and is oxidised by air to reddish-brown $\\mathrm{Fe(OH)_3}$; $\\mathrm{Fe^{3+}}$ gives a brown precipitate at once."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Qualitative Analysis",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A salt solution is warmed with concentrated nitric acid and ammonium molybdate solution. A canary-yellow precipitate forms. The acid radical present is",
+    "options": [
+      "phosphate",
+      "sulphate",
+      "nitrate",
+      "carbonate"
+    ],
+    "answer": 0,
+    "explanation": "Phosphate forms yellow ammonium phosphomolybdate under these conditions."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Qualitative Analysis",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In the borax bead test, a salt gives an amethyst (violet) bead in the oxidising flame, which becomes colourless in the reducing flame. The metal present is",
+    "options": [
+      "manganese",
+      "cobalt",
+      "copper",
+      "nickel"
+    ],
+    "answer": 0,
+    "explanation": "Manganese gives an amethyst bead in the oxidising flame and a colourless one in the reducing flame; cobalt gives deep blue in both."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Qualitative Analysis",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In the charcoal cavity test, a white residue is moistened with cobalt nitrate solution and heated again. A green mass (Rinmann's green) is formed. The cation present is",
+    "options": [
+      "$\\mathrm{Al^{3+}}$",
+      "$\\mathrm{Mg^{2+}}$",
+      "$\\mathrm{Pb^{2+}}$",
+      "$\\mathrm{Zn^{2+}}$"
+    ],
+    "answer": 3,
+    "explanation": "Zinc oxide forms green $\\mathrm{CoO \\cdot ZnO}$; aluminium gives Thenard's blue and magnesium a pink mass."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Qualitative Analysis",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In group V analysis, the reagent used to confirm $\\mathrm{Ca^{2+}}$ by a white precipitate is",
+    "options": [
+      "potassium chromate",
+      "ammonium sulphate",
+      "disodium hydrogen phosphate",
+      "ammonium oxalate"
+    ],
+    "answer": 3,
+    "explanation": "Calcium gives white calcium oxalate. Potassium chromate is used for barium, ammonium sulphate for strontium and disodium hydrogen phosphate for magnesium."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Qualitative Analysis",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A salt is heated with concentrated sulphuric acid and gives violet vapours. The acid radical present is",
+    "options": [
+      "bromide",
+      "chloride",
+      "iodide",
+      "nitrate"
+    ],
+    "answer": 2,
+    "explanation": "Iodide is oxidised by hot concentrated sulphuric acid to iodine, whose vapour is violet."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Noble Gases and Environment",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Itai-itai disease, in which bones become soft and painful, was caused by rice and water contaminated with compounds of",
+    "options": [
+      "mercury",
+      "cadmium",
+      "lead",
+      "arsenic"
+    ],
+    "answer": 1,
+    "explanation": "It occurred in Japan from cadmium released by mining into river water used for rice fields."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Noble Gases and Environment",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Drinking water whose fluoride content is well above the safe limit, taken over many years, causes",
+    "options": [
+      "goitre",
+      "methaemoglobinaemia (blue baby syndrome)",
+      "Minamata disease",
+      "mottling of the teeth and fluorosis of the bones"
+    ],
+    "answer": 3,
+    "explanation": "Excess fluoride stains the tooth enamel and hardens and deforms bones; goitre comes from iodine deficiency and blue baby syndrome from nitrate."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Noble Gases and Environment",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Peroxyacetyl nitrate (PAN), which irritates the eyes, is best described as",
+    "options": [
+      "a primary pollutant given out directly in car exhaust",
+      "a greenhouse gas released from rice fields",
+      "a secondary pollutant formed in photochemical smog",
+      "a pesticide residue found in vegetables"
+    ],
+    "answer": 2,
+    "explanation": "PAN is not emitted directly; it is made in the air by sunlight-driven reactions of hydrocarbons with nitrogen oxides."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Noble Gases and Environment",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Greenhouse gases such as carbon dioxide warm the earth's surface because they",
+    "options": [
+      "absorb the infrared radiation given out by the earth and send part of it back",
+      "absorb the ultraviolet radiation coming from the sun",
+      "reflect visible sunlight back towards the earth",
+      "give out heat by reacting with oxygen in the air"
+    ],
+    "answer": 0,
+    "explanation": "Sunlight passes in, the warmed surface emits infrared, and these gases absorb and re-emit it, trapping heat."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Noble Gases and Environment",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In the catalytic converter of a petrol car, the oxides of nitrogen in the exhaust are changed mainly into",
+    "options": [
+      "ammonia",
+      "nitrous oxide",
+      "nitrogen",
+      "nitric acid"
+    ],
+    "answer": 2,
+    "explanation": "The platinum-group metal catalyst reduces NO to harmless nitrogen while carbon monoxide and hydrocarbons are oxidised to carbon dioxide and water."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Noble Gases and Environment",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Blackfoot disease, a gangrene of the feet, has been linked to long-term drinking of groundwater contaminated with",
+    "options": [
+      "cadmium",
+      "arsenic",
+      "mercury",
+      "fluoride"
+    ],
+    "answer": 1,
+    "explanation": "It was found where well water had a high arsenic content; arsenic also causes skin lesions (arsenicosis)."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Noble Gases and Environment",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Coal containing 84% carbon by mass is burnt completely. The mass of carbon dioxide released by burning 1.0 kg of this coal is (C = 12, O = 16)",
+    "options": [
+      "0.84 kg",
+      "1.96 kg",
+      "3.67 kg",
+      "3.08 kg"
+    ],
+    "answer": 3,
+    "explanation": "840 g of carbon is 70 mol, giving 70 mol of $\\mathrm{CO_2}$ = 70 × 44 = 3080 g = 3.08 kg."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Noble Gases and Environment",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In polluted air, sulphur dioxide is oxidised and dissolves in rain: $\\mathrm{SO_2 \\to SO_3 \\to H_2SO_4}$. The mass of sulphuric acid that can form from 6.4 g of sulphur dioxide is (H = 1, S = 32, O = 16)",
+    "options": [
+      "4.9 g",
+      "9.8 g",
+      "8.2 g",
+      "19.6 g"
+    ],
+    "answer": 1,
+    "explanation": "6.4 g $\\mathrm{SO_2}$ = 0.1 mol, giving 0.1 mol $\\mathrm{H_2SO_4}$ = 9.8 g."
+  }
+]

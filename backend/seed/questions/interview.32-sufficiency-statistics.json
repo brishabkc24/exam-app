@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "aptitude",
+    "topic": "Data Sufficiency",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A list of six whole numbers is 3, 7, 7, 10, 12 and k. What is the mode of the list? Statement I: k is greater than 12. Statement II: k is an odd number. Which of the following is true?",
+    "options": [
+      "Statement I alone is sufficient, but statement II alone is not",
+      "Each statement alone is sufficient",
+      "Both statements together are needed; neither alone is sufficient",
+      "The two statements together are not sufficient"
+    ],
+    "answer": 0,
+    "explanation": "If $k > 12$, k appears once and 7 (twice) is the only mode. If k is odd it may be 3, giving two modes (3 and 7), or 9, giving mode 7."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Sufficiency",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "What is the range of a set of five numbers? Statement I: The smallest number is 12. Statement II: The largest number exceeds the smallest by 30. Which of the following is true?",
+    "options": [
+      "Statement I alone is sufficient, but statement II alone is not",
+      "Statement II alone is sufficient, but statement I alone is not",
+      "Each statement alone is sufficient",
+      "Both statements together are needed; neither alone is sufficient"
+    ],
+    "answer": 1,
+    "explanation": "Range = largest minus smallest, which statement II gives directly as 30. Statement I says nothing about the largest number."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Sufficiency",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A firm has 50 employees: 20 managers and 30 other staff. What is the average monthly salary of all 50? Statement I: The managers' average salary is Rs. 60,000. Statement II: The other staff's average salary is Rs. 35,000. Which of the following is true?",
+    "options": [
+      "Statement I alone is sufficient, but statement II alone is not",
+      "Statement II alone is sufficient, but statement I alone is not",
+      "Each statement alone is sufficient",
+      "Both statements together are needed; neither alone is sufficient"
+    ],
+    "answer": 3,
+    "explanation": "The overall mean is $\\frac{20 \\times 60000 + 30 \\times 35000}{50} = $ Rs. 45,000, which needs both group averages."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Sufficiency",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "x, y and z are positive whole numbers. Is their mean greater than 10? Statement I: x + y = 25 Statement II: z = 4 Which of the following is true?",
+    "options": [
+      "Statement I alone is sufficient, but statement II alone is not",
+      "Statement II alone is sufficient, but statement I alone is not",
+      "Both statements together are needed; neither alone is sufficient",
+      "The two statements together are not sufficient"
+    ],
+    "answer": 2,
+    "explanation": "With I alone the mean is $\\frac{25 + z}{3}$, which exceeds 10 only if $z > 5$. Together the mean is $\\frac{29}{3} \\approx 9.67$, so the answer is a definite no."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Sufficiency",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A trader sold a watch. What was his profit percentage? Statement I: He sold it for Rs. 2,400 and made a profit of Rs. 400. Statement II: Had he sold it for Rs. 1,920, he would have lost 4%. Which of the following is true?",
+    "options": [
+      "Statement I alone is sufficient, but statement II alone is not",
+      "Statement II alone is sufficient, but statement I alone is not",
+      "Each statement alone is sufficient",
+      "The two statements together are not sufficient"
+    ],
+    "answer": 0,
+    "explanation": "From I, cost = 2,400 - 400 = Rs. 2,000 and profit = $\\frac{400}{2000} = 20\\%$. II gives only the cost price (Rs. 2,000), not the actual selling price."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Sufficiency",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is the cost price of a table? Statement I: Selling it for Rs. 690 gives a profit of 15%. Statement II: Selling it for Rs. 540 gives a loss of 10%. Which of the following is true?",
+    "options": [
+      "Statement II alone is sufficient, but statement I alone is not",
+      "Each statement alone is sufficient",
+      "Both statements together are needed; neither alone is sufficient",
+      "The two statements together are not sufficient"
+    ],
+    "answer": 1,
+    "explanation": "I gives $\\frac{690}{1.15} = $ Rs. 600 and II gives $\\frac{540}{0.9} = $ Rs. 600, so each alone answers."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Sufficiency",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "At what rate of simple interest per year was a sum lent? Statement I: The interest for 3 years is Rs. 2,250. Statement II: At this rate the sum doubles itself in 8 years. Which of the following is true?",
+    "options": [
+      "Statement I alone is sufficient, but statement II alone is not",
+      "Statement II alone is sufficient, but statement I alone is not",
+      "Both statements together are needed; neither alone is sufficient",
+      "The two statements together are not sufficient"
+    ],
+    "answer": 1,
+    "explanation": "From II, interest equal to the sum is earned in 8 years, so the rate is $\\frac{100}{8} = 12.5\\%$. I needs the principal."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Sufficiency",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A train passes a signal pole in 12 seconds. What is its speed? Statement I: The train is 240 m long. Statement II: It crosses a 360 m long platform in 30 seconds. Which of the following is true?",
+    "options": [
+      "Statement I alone is sufficient, but statement II alone is not",
+      "Statement II alone is sufficient, but statement I alone is not",
+      "Each statement alone is sufficient",
+      "Both statements together are needed; neither alone is sufficient"
+    ],
+    "answer": 2,
+    "explanation": "I: $\\frac{240}{12} = 20$ m/s. II: $\\frac{L + 360}{30} = \\frac{L}{12}$ gives $L = 240$ m, so again 20 m/s; each alone is enough."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Sufficiency",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In how many days can A alone finish a piece of work? Statement I: A and B working together finish it in 12 days. Statement II: B alone finishes it in 20 days. Which of the following is true?",
+    "options": [
+      "Statement I alone is sufficient, but statement II alone is not",
+      "Statement II alone is sufficient, but statement I alone is not",
+      "Each statement alone is sufficient",
+      "Both statements together are needed; neither alone is sufficient"
+    ],
+    "answer": 3,
+    "explanation": "Together: $\\frac{1}{12} - \\frac{1}{20} = \\frac{1}{30}$, so A takes 30 days. Neither statement alone fixes A's rate."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Sufficiency",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is Hari's present age? Statement I: The sum of the present ages of Hari and his father is 56 years. Statement II: In 4 years, the father will be three times as old as Hari will be then. Which of the following is true?",
+    "options": [
+      "Statement II alone is sufficient, but statement I alone is not",
+      "Each statement alone is sufficient",
+      "Both statements together are needed; neither alone is sufficient",
+      "The two statements together are not sufficient"
+    ],
+    "answer": 2,
+    "explanation": "From both, $F + 4 = 3(H + 4)$ and $F + H = 56$ give $4H + 8 = 56$, so $H = 12$. Each statement alone has two unknowns."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Sufficiency",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Is the positive whole number x a prime number? Statement I: x is odd and lies between 20 and 26. Statement II: x is a factor of 46. Which of the following is true?",
+    "options": [
+      "Statement I alone is sufficient, but statement II alone is not",
+      "Statement II alone is sufficient, but statement I alone is not",
+      "Each statement alone is sufficient",
+      "Both statements together are needed; neither alone is sufficient"
+    ],
+    "answer": 3,
+    "explanation": "I allows 21, 23, 25 (prime and not prime). II allows 1, 2, 23, 46. Together x = 23, which is prime."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Sufficiency",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "x and y are real numbers. What is the value of x + y? Statement I: $2x + 3y = 17$ Statement II: $4x + 6y = 34$ Which of the following is true?",
+    "options": [
+      "Statement II alone is sufficient, but statement I alone is not",
+      "Each statement alone is sufficient",
+      "Both statements together are needed; neither alone is sufficient",
+      "The two statements together are not sufficient"
+    ],
+    "answer": 3,
+    "explanation": "Statement II is statement I doubled, so together they are still one equation in two unknowns; e.g. (x, y) = (1, 5) and (4, 3) give x + y = 6 and 7."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Sufficiency",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "x is a real number. What is the value of x? Statement I: $x^2 - 5x + 6 = 0$ Statement II: $x^2 - 4x + 3 = 0$ Which of the following is true?",
+    "options": [
+      "Statement I alone is sufficient, but statement II alone is not",
+      "Each statement alone is sufficient",
+      "Both statements together are needed; neither alone is sufficient",
+      "The two statements together are not sufficient"
+    ],
+    "answer": 2,
+    "explanation": "I gives x = 2 or 3, and II gives x = 1 or 3. Only x = 3 satisfies both."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Sufficiency",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "n is a positive whole number. What is the remainder when n is divided by 4? Statement I: n leaves a remainder of 3 when divided by 8. Statement II: n is odd. Which of the following is true?",
+    "options": [
+      "Statement I alone is sufficient, but statement II alone is not",
+      "Statement II alone is sufficient, but statement I alone is not",
+      "Each statement alone is sufficient",
+      "Both statements together are needed; neither alone is sufficient"
+    ],
+    "answer": 0,
+    "explanation": "I means $n = 8k + 3 = 4(2k) + 3$, so the remainder is 3. An odd n may leave 1 or 3."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Sufficiency",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is the radius of a circle? Statement I: The number of square centimetres in its area equals the number of centimetres in its circumference. Statement II: A square drawn inside it with all four corners on the circle has a diagonal of 4 cm. Which of the following is true?",
+    "options": [
+      "Statement II alone is sufficient, but statement I alone is not",
+      "Each statement alone is sufficient",
+      "Both statements together are needed; neither alone is sufficient",
+      "The two statements together are not sufficient"
+    ],
+    "answer": 1,
+    "explanation": "I: $\\pi r^2 = 2\\pi r$ gives r = 2 cm. II: the square's diagonal is a diameter, so r = 2 cm. Each alone is enough."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Sufficiency",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is a shopkeeper's profit percentage on a bag? Statement I: He marks the bag 25% above its cost price. Statement II: He gives a discount of Rs. 150 on the marked price. Which of the following is true?",
+    "options": [
+      "Statement I alone is sufficient, but statement II alone is not",
+      "Statement II alone is sufficient, but statement I alone is not",
+      "Both statements together are needed; neither alone is sufficient",
+      "The two statements together are not sufficient"
+    ],
+    "answer": 3,
+    "explanation": "The result depends on the cost: at cost Rs. 1,000 the profit is 10%, at cost Rs. 2,000 it is 17.5%. Neither statement gives a price."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Sufficiency",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "What is Ramesh's monthly salary? Statement I: He saves 20% of his salary, which comes to Rs. 8,000 a month. Statement II: He spends Rs. 32,000 a month and saves the rest. Which of the following is true?",
+    "options": [
+      "Statement I alone is sufficient, but statement II alone is not",
+      "Each statement alone is sufficient",
+      "Both statements together are needed; neither alone is sufficient",
+      "The two statements together are not sufficient"
+    ],
+    "answer": 0,
+    "explanation": "I gives salary = $\\frac{8000}{0.20} = $ Rs. 40,000. II needs the share he saves."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Sufficiency",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "How many pages does a book have? Statement I: Reading 30 pages every day, Sita finishes it on the 12th day, reading only 15 pages on that day. Statement II: Reading 25 pages every day, she would finish it on the 14th day. Which of the following is true?",
+    "options": [
+      "Statement I alone is sufficient, but statement II alone is not",
+      "Statement II alone is sufficient, but statement I alone is not",
+      "Each statement alone is sufficient",
+      "The two statements together are not sufficient"
+    ],
+    "answer": 0,
+    "explanation": "I gives $11 \\times 30 + 15 = 345$ pages. II only says the book has between 326 and 350 pages."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Sufficiency",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "On which day of the week did 1 March fall in a certain year? Statement I: 1 February of that year was a Sunday. Statement II: That year was not a leap year. Which of the following is true?",
+    "options": [
+      "Statement I alone is sufficient, but statement II alone is not",
+      "Statement II alone is sufficient, but statement I alone is not",
+      "Both statements together are needed; neither alone is sufficient",
+      "The two statements together are not sufficient"
+    ],
+    "answer": 2,
+    "explanation": "In a non-leap year February has 28 days, exactly 4 weeks, so 1 March was also a Sunday. Without II it could be Monday."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Sufficiency",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Towns P, Q and R lie on flat ground. How far is P from R? Statement I: P is 6 km due north of Q. Statement II: R is 8 km from Q. Which of the following is true?",
+    "options": [
+      "Statement I alone is sufficient, but statement II alone is not",
+      "Statement II alone is sufficient, but statement I alone is not",
+      "Both statements together are needed; neither alone is sufficient",
+      "The two statements together are not sufficient"
+    ],
+    "answer": 3,
+    "explanation": "R's direction from Q is not given: if R is due east of Q, PR = 10 km; if due north, PR = 2 km."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Sufficiency",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "What is the mean mark of a class in a test? Statement I: The median mark is 60. Statement II: The class has 25 students and their marks add up to 1,550. Which of the following is true?",
+    "options": [
+      "Statement I alone is sufficient, but statement II alone is not",
+      "Statement II alone is sufficient, but statement I alone is not",
+      "Both statements together are needed; neither alone is sufficient",
+      "The two statements together are not sufficient"
+    ],
+    "answer": 1,
+    "explanation": "II gives the mean $\\frac{1550}{25} = 62$. The median alone says nothing about the mean."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Sufficiency",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Five different whole numbers are 10, 20, 30, 40 and p. Is their median 30? Statement I: p is greater than 30. Statement II: p is less than 25. Which of the following is true?",
+    "options": [
+      "Statement I alone is sufficient, but statement II alone is not",
+      "Statement II alone is sufficient, but statement I alone is not",
+      "Each statement alone is sufficient",
+      "Both statements together are needed; neither alone is sufficient"
+    ],
+    "answer": 2,
+    "explanation": "If $p > 30$, the middle value is 30, so yes. If $p < 25$, the middle value is 20 or p, never 30, so the answer is a definite no; each statement alone settles the question."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Sufficiency",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two kinds of rice are mixed. What is the average price per kg of the mixture? Statement I: 30 kg of rice at Rs. 80 per kg is mixed with some rice at Rs. 100 per kg. Statement II: The mixture weighs 50 kg. Which of the following is true?",
+    "options": [
+      "Statement I alone is sufficient, but statement II alone is not",
+      "Each statement alone is sufficient",
+      "Both statements together are needed; neither alone is sufficient",
+      "The two statements together are not sufficient"
+    ],
+    "answer": 2,
+    "explanation": "Together: 20 kg at Rs. 100, so the price is $\\frac{2400 + 2000}{50} = $ Rs. 88 per kg. I lacks the second quantity; II lacks the prices."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Sufficiency",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "What is the marked price of a fan? Statement I: After a discount of 10% on the marked price, it sells for Rs. 2,700. Statement II: The shopkeeper makes a profit of 20% after giving the discount. Which of the following is true?",
+    "options": [
+      "Statement I alone is sufficient, but statement II alone is not",
+      "Statement II alone is sufficient, but statement I alone is not",
+      "Each statement alone is sufficient",
+      "Both statements together are needed; neither alone is sufficient"
+    ],
+    "answer": 0,
+    "explanation": "I gives marked price = $\\frac{2700}{0.9} = $ Rs. 3,000. II gives only a link between cost and selling price."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Sufficiency",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What sum of money was lent? Statement I: The compound interest on it for 2 years at 10% a year, compounded yearly, is Rs. 2,100. Statement II: The simple interest on it for 2 years at 10% a year is Rs. 2,000. Which of the following is true?",
+    "options": [
+      "Statement II alone is sufficient, but statement I alone is not",
+      "Each statement alone is sufficient",
+      "Both statements together are needed; neither alone is sufficient",
+      "The two statements together are not sufficient"
+    ],
+    "answer": 1,
+    "explanation": "I: $P(1.1^2 - 1) = 0.21P = 2100$ gives P = Rs. 10,000. II: $0.2P = 2000$ gives the same. Each alone is enough."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Sufficiency",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "a and b are whole numbers, b is not zero and $a + b$ is not zero. What is the value of $\\frac{a}{b}$? Statement I: $\\frac{a + b}{b} = \\frac{7}{4}$ Statement II: $\\frac{a - b}{a + b} = -\\frac{1}{7}$ Which of the following is true?",
+    "options": [
+      "Statement II alone is sufficient, but statement I alone is not",
+      "Each statement alone is sufficient",
+      "Both statements together are needed; neither alone is sufficient",
+      "The two statements together are not sufficient"
+    ],
+    "answer": 1,
+    "explanation": "I: $\\frac{a}{b} + 1 = \\frac{7}{4}$, so $\\frac{a}{b} = \\frac{3}{4}$. II: with $r = \\frac{a}{b}$, $7(r - 1) = -(r + 1)$ gives $r = \\frac{3}{4}$. Each alone is enough."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Sufficiency",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "x is a non-zero real number. Is x positive? Statement I: $x^3 > x$ Statement II: $x^2 > x$ Which of the following is true?",
+    "options": [
+      "Statement II alone is sufficient, but statement I alone is not",
+      "Each statement alone is sufficient",
+      "Both statements together are needed; neither alone is sufficient",
+      "The two statements together are not sufficient"
+    ],
+    "answer": 3,
+    "explanation": "I holds for $x > 1$ or $-1 < x < 0$; II holds for $x > 1$ or $x < 0$. Both hold for x = 2 and for x = -0.5, so the sign is still unknown."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Sufficiency",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An office has 45 employees. How many of them speak both Nepali and English? Statement I: 20 employees speak only Nepali. Statement II: 30 speak Nepali, 25 speak English, and every employee speaks at least one of the two. Which of the following is true?",
+    "options": [
+      "Statement II alone is sufficient, but statement I alone is not",
+      "Each statement alone is sufficient",
+      "Both statements together are needed; neither alone is sufficient",
+      "The two statements together are not sufficient"
+    ],
+    "answer": 0,
+    "explanation": "II gives both = 30 + 25 - 45 = 10. I alone leaves the English speakers unknown."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Sufficiency",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A and B together finish a job and are paid Rs. 9,000, shared in proportion to the work each does. How much does B get? Statement I: A alone could finish the job in 10 days. Statement II: B alone could finish the job in 15 days. Which of the following is true?",
+    "options": [
+      "Statement I alone is sufficient, but statement II alone is not",
+      "Each statement alone is sufficient",
+      "Both statements together are needed; neither alone is sufficient",
+      "The two statements together are not sufficient"
+    ],
+    "answer": 2,
+    "explanation": "Their daily rates are $\\frac{1}{10}$ and $\\frac{1}{15}$, a ratio of 3 : 2, so B gets $\\frac{2}{5} \\times 9000 = $ Rs. 3,600. Both rates are needed."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Sufficiency",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A car goes from town X to town Y and returns by the same road. What is its average speed for the whole round trip? Statement I: Its average speed from X to Y is 40 km/h. Statement II: Its average speed from Y back to X is 60 km/h. Which of the following is true?",
+    "options": [
+      "Statement I alone is sufficient, but statement II alone is not",
+      "Statement II alone is sufficient, but statement I alone is not",
+      "Each statement alone is sufficient",
+      "Both statements together are needed; neither alone is sufficient"
+    ],
+    "answer": 3,
+    "explanation": "For a distance d each way, average speed = $\\frac{2d}{d/40 + d/60} = 48$ km/h, whatever d is, so the distance is not needed; but both speeds are."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The daily number of visitors to a museum over a week was 23, 41, 17, 35, 29, 44 and 19. What is the range?",
+    "options": [
+      "27",
+      "21",
+      "24",
+      "16"
+    ],
+    "answer": 0,
+    "explanation": "Range = largest - smallest = 44 - 17 = 27."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A survey asks 200 shoppers to name their favourite colour of T-shirt. Which measure of central tendency can describe the most typical answer?",
+    "options": [
+      "Weighted mean",
+      "Mode",
+      "Median",
+      "Mean"
+    ],
+    "answer": 1,
+    "explanation": "Colours are categories with no numbers or order, so only the mode (the most frequent answer) can be found."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "What is the median of the eight values -4, 7, 0, -9, 3, 12, -1 and 5?",
+    "options": [
+      "3",
+      "1.5",
+      "1.625",
+      "0"
+    ],
+    "answer": 1,
+    "explanation": "In order: -9, -4, -1, 0, 3, 5, 7, 12. The median is the mean of the 4th and 5th values, $\\frac{0 + 3}{2} = 1.5$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A clinic records how many patients each doctor sees in an hour. Patients 1, 2, 3, 4, 5 have frequencies 3, 5, 8, 3, 1 respectively. What is the mean number of patients per doctor per hour?",
+    "options": [
+      "2.7",
+      "3.6",
+      "2.5",
+      "3"
+    ],
+    "answer": 0,
+    "explanation": "$\\Sigma fx = 3 + 10 + 24 + 12 + 5 = 54$ and $\\Sigma f = 20$, so the mean is $\\frac{54}{20} = 2.7$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The values 10, 20, 30 and 40 occur with frequencies 4, k, 6 and 2 respectively, and the mean of the distribution is 24. What is k?",
+    "options": [
+      "4",
+      "2",
+      "5",
+      "3"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{40 + 20k + 180 + 80}{12 + k} = 24$ gives $300 + 20k = 288 + 24k$, so $k = 3$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A fund puts 50% of its money in shares that return 8% in a year, 30% in bonds that return 12%, and 20% in a venture that loses 5%. What is the fund's overall return for the year?",
+    "options": [
+      "7.2%",
+      "5%",
+      "6.6%",
+      "8.6%"
+    ],
+    "answer": 2,
+    "explanation": "Weighted mean = $0.5(8) + 0.3(12) + 0.2(-5) = 4 + 3.6 - 1 = 6.6\\%$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A data set has a range of 18. Every value is multiplied by 3 and then 7 is subtracted from it. What is the range of the new data?",
+    "options": [
+      "47",
+      "18",
+      "61",
+      "54"
+    ],
+    "answer": 3,
+    "explanation": "Multiplying by 3 triples the gap between the largest and smallest values; subtracting 7 moves every value equally and changes no gap. New range = $3 \\times 18 = 54$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The median of a set of prices is Rs. 40. Every price is first reduced by 10% and then increased by Rs. 5. What is the new median price?",
+    "options": [
+      "Rs. 40.50",
+      "Rs. 41",
+      "Rs. 45",
+      "Rs. 36"
+    ],
+    "answer": 1,
+    "explanation": "Both steps keep the order of the prices, so the median changes the same way: $40 \\times 0.9 + 5 = $ Rs. 41."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For a moderately skewed distribution the mean is 30 and the median is 27. Using the empirical relation Mode = 3 Median - 2 Mean, what is the mode?",
+    "options": [
+      "57/2",
+      "36",
+      "21",
+      "24"
+    ],
+    "answer": 2,
+    "explanation": "Mode = $3 \\times 27 - 2 \\times 30 = 81 - 60 = 21$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Five numbers are 6, 9, 11, 14 and x, where x is greater than 14. The mean of the five numbers equals their median. What is x?",
+    "options": [
+      "15",
+      "16",
+      "11",
+      "20"
+    ],
+    "answer": 0,
+    "explanation": "With x > 14 the median is 11, so the total must be $5 \\times 11 = 55$, giving $x = 55 - 40 = 15$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student's grade points and course credit hours are: Accounting 3.6 (4 credits), Economics 3.2 (3 credits), Statistics 2.8 (3 credits), English 4.0 (2 credits). What is the credit-weighted grade point average, to two decimal places?",
+    "options": [
+      "3.30",
+      "3.40",
+      "3.45",
+      "3.37"
+    ],
+    "answer": 3,
+    "explanation": "GPA = $\\frac{14.4 + 9.6 + 8.4 + 8.0}{12} = \\frac{40.4}{12} \\approx 3.37$. The plain average 3.40 ignores the credits."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a company the average monthly salary of the men is Rs. 30,000, of the women Rs. 36,000, and of all employees Rs. 32,000. What fraction of the employees are women?",
+    "options": [
+      "One-half",
+      "Two-thirds",
+      "One-third",
+      "One-quarter"
+    ],
+    "answer": 2,
+    "explanation": "If a fraction w are women, $30000(1 - w) + 36000w = 32000$, so $6000w = 2000$ and $w = \\frac{1}{3}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A quality check counts the defects on each of 51 items: 0 defects on 18 items, 1 on 15, 2 on 9, 3 on 5 and 4 on 4. What are the mode and the median number of defects?",
+    "options": [
+      "Mode 0, median 1",
+      "Mode 0, median 2",
+      "Mode 1, median 1",
+      "Mode 18, median 1"
+    ],
+    "answer": 0,
+    "explanation": "The most frequent value is 0 (18 items). The median is the 26th value; the first 18 are 0 and the next 15 are 1, so it is 1."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Group A's scores have a smallest value of 5 and a range of 20. Group B's scores run from 12 to 40. What is the range of the two groups' scores taken together?",
+    "options": [
+      "48",
+      "35",
+      "28",
+      "20"
+    ],
+    "answer": 1,
+    "explanation": "A's largest score is 5 + 20 = 25. Together the smallest is 5 and the largest is 40, so the range is 35."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The monthly salaries of nine staff in a small firm include the owner's very large salary. Which single figure best shows a typical staff salary?",
+    "options": [
+      "The mean",
+      "The mid-range (average of the highest and lowest)",
+      "The range",
+      "The median"
+    ],
+    "answer": 3,
+    "explanation": "The median is not pulled up by one extreme value, while the mean and the mid-range are."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of the following statements about a set of numbers is NOT always true?",
+    "options": [
+      "The median lies between the smallest and the largest values",
+      "The mean lies between the smallest and the largest values",
+      "The mean is one of the values in the set",
+      "A mode, when one exists, is one of the values in the set"
+    ],
+    "answer": 2,
+    "explanation": "The mean of 1 and 2 is 1.5, which is not in the set. The other three statements always hold."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Five positive whole numbers have a mean of 6 and a median of 5, and their only mode is 4. What is the largest possible value of the biggest number?",
+    "options": [
+      "13",
+      "11",
+      "12",
+      "10"
+    ],
+    "answer": 1,
+    "explanation": "The sum is 30; 4 must appear twice below the median, so the list is 4, 4, 5, d, e with $d + e = 17$. d cannot be 5 (that would make 5 a second mode), so $d \\ge 6$ and $e \\le 11$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Seven numbers have a mean of 10 and a range of 0. What is their median?",
+    "options": [
+      "10",
+      "7",
+      "5",
+      "0"
+    ],
+    "answer": 0,
+    "explanation": "A range of 0 means all seven numbers are equal; since their mean is 10, every number, and so the median, is 10."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A household price index uses these weights and group indices: food weight 5, index 120; rent weight 3, index 150; other items weight 2, index 110. What is the weighted index?",
+    "options": [
+      "127",
+      "130",
+      "125",
+      "126.7"
+    ],
+    "answer": 0,
+    "explanation": "Weighted index = $\\frac{5(120) + 3(150) + 2(110)}{10} = \\frac{1270}{10} = 127$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A shopkeeper spends Rs. 600 on lentils at Rs. 20 per kg and another Rs. 600 on lentils at Rs. 30 per kg. What is his average cost per kg?",
+    "options": [
+      "Rs. 25",
+      "Rs. 22.50",
+      "Rs. 26",
+      "Rs. 24"
+    ],
+    "answer": 3,
+    "explanation": "He buys 30 kg + 20 kg = 50 kg for Rs. 1,200, so the average is $\\frac{1200}{50} = $ Rs. 24. Equal money, not equal weights, so the simple mean 25 is wrong."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A judge's scores are 13, 8, 21, 5, 17, 30 and 11. The highest and lowest scores are dropped. What is the mean of the remaining scores?",
+    "options": [
+      "16",
+      "13",
+      "14",
+      "15"
+    ],
+    "answer": 2,
+    "explanation": "Dropping 30 and 5 leaves 8, 11, 13, 17, 21, whose sum is 70, so the mean is $\\frac{70}{5} = 14$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For a set of monthly household incomes the mean is Rs. 52,000 and the median is Rs. 45,000. Which description fits these data best?",
+    "options": [
+      "Symmetric about the mean",
+      "Positively skewed, with a long tail of high incomes",
+      "Most incomes are above Rs. 52,000",
+      "Negatively skewed, with a long tail of low incomes"
+    ],
+    "answer": 1,
+    "explanation": "A mean well above the median is pulled up by a few large values, which is a positive (right) skew."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The mean of 25 observations was found to be 36. Later it was found that the values 42 and 28 had been recorded as 24 and 46. What is the correct mean?",
+    "options": [
+      "35.28",
+      "36.72",
+      "38.8",
+      "36"
+    ],
+    "answer": 3,
+    "explanation": "The correct values total 42 + 28 = 70 and the wrong ones 24 + 46 = 70, so the sum, and the mean 36, do not change."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Machine A makes 60% of a factory's bolts and 2% of them are faulty; machine B makes the other 40% and 5% of them are faulty. What percentage of all the bolts are faulty?",
+    "options": [
+      "7%",
+      "3.5%",
+      "3.2%",
+      "3.8%"
+    ],
+    "answer": 2,
+    "explanation": "Weighted rate = $0.6 \\times 2 + 0.4 \\times 5 = 1.2 + 2 = 3.2\\%$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "What is the mode of the data 3, 5, 5, 8, 9, 9, 12?",
+    "options": [
+      "8",
+      "Both 5 and 9",
+      "9 only",
+      "5 only"
+    ],
+    "answer": 1,
+    "explanation": "5 and 9 each appear twice and no value appears more often, so the data are bimodal."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The highest score in a test is 87 and the range of the scores is 52. What is the lowest score?",
+    "options": [
+      "35",
+      "139",
+      "52",
+      "45"
+    ],
+    "answer": 0,
+    "explanation": "Lowest = highest - range = 87 - 52 = 35."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "48 values are arranged in increasing order. The median is the average of which two values?",
+    "options": [
+      "The 24th and 26th",
+      "The 23rd and 24th",
+      "The 24th and 25th",
+      "The 25th and 26th"
+    ],
+    "answer": 2,
+    "explanation": "For an even count n, the median is the mean of the $\\frac{n}{2}$th and $(\\frac{n}{2} + 1)$th values: the 24th and 25th."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A course mark is 25% assignments, 25% mid-term and 50% final exam. Bina scored 80 in assignments and 66 in the mid-term. What is the lowest final-exam score that gives her a course mark of at least 75?",
+    "options": [
+      "81",
+      "77",
+      "75",
+      "79"
+    ],
+    "answer": 1,
+    "explanation": "$0.25(80) + 0.25(66) = 36.5$, so the final must supply $75 - 36.5 = 38.5$, i.e. $\\frac{38.5}{0.5} = 77$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Group A's waiting times are 3, 8 and 12 minutes; group B's are 5, 9, 15 and 20 minutes. What is the median of all seven times?",
+    "options": [
+      "9",
+      "12",
+      "8",
+      "10"
+    ],
+    "answer": 0,
+    "explanation": "In order: 3, 5, 8, 9, 12, 15, 20. The 4th value, 9, is the median. Averaging the two group medians (8 and 12) gives the wrong 10."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Six positive numbers have a mean of 14 and a median of 12. One of them, 30, is changed to 48. What are the new mean and median?",
+    "options": [
+      "Mean 14, median 12",
+      "Mean 17, median 15",
+      "Mean 32, median 12",
+      "Mean 17, median 12"
+    ],
+    "answer": 3,
+    "explanation": "The sum rises by 18 to 102, so the mean is 17. Since the numbers are positive, 30 must be one of the two largest values, and making it larger leaves the middle pair, and the median 12, unchanged."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Business Arithmetic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A product sells for Rs. 500 and its variable cost is Rs. 350 per unit. What is its contribution margin ratio?",
+    "options": [
+      "70%",
+      "42.9%",
+      "30%",
+      "15%"
+    ],
+    "answer": 2,
+    "explanation": "Contribution = 500 - 350 = Rs. 150 per unit, and $\\frac{150}{500} = 30\\%$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Business Arithmetic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A company's break-even point is 6,000 units and it actually sells 8,000 units. What is its margin of safety as a percentage of actual sales?",
+    "options": [
+      "25%",
+      "33.3%",
+      "75%",
+      "20%"
+    ],
+    "answer": 0,
+    "explanation": "Margin of safety = 8,000 - 6,000 = 2,000 units, and $\\frac{2000}{8000} = 25\\%$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Business Arithmetic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A product sells at Rs. 100 with a variable cost of Rs. 60 per unit, and fixed costs are Rs. 2,00,000. If fixed costs rise by Rs. 40,000, by how many units does the break-even point rise?",
+    "options": [
+      "400",
+      "667",
+      "6,000",
+      "1,000"
+    ],
+    "answer": 3,
+    "explanation": "Contribution is Rs. 40 per unit, so the break-even point rises by $\\frac{40000}{40} = 1000$ units (from 5,000 to 6,000)."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Business Arithmetic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A firm has fixed costs of Rs. 1,50,000 and a variable cost of Rs. 80 per unit. It expects to sell 3,000 units. What selling price per unit lets it just break even?",
+    "options": [
+      "Rs. 50",
+      "Rs. 130",
+      "Rs. 140",
+      "Rs. 120"
+    ],
+    "answer": 1,
+    "explanation": "Each unit must cover Rs. 80 plus $\\frac{150000}{3000} = $ Rs. 50 of fixed cost, so the price is Rs. 130."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Business Arithmetic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A machine costs Rs. 5,00,000, has a useful life of 9 years and a scrap value of Rs. 50,000. What is the yearly depreciation by the straight-line method?",
+    "options": [
+      "Rs. 50,000",
+      "Rs. 60,000",
+      "Rs. 55,556",
+      "Rs. 45,000"
+    ],
+    "answer": 0,
+    "explanation": "Depreciation = $\\frac{500000 - 50000}{9} = $ Rs. 50,000 a year."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Business Arithmetic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A delivery van costs Rs. 4,00,000 and is depreciated at 20% a year on the reducing balance. What is its book value after 3 years?",
+    "options": [
+      "Rs. 1,60,000",
+      "Rs. 1,63,840",
+      "Rs. 2,04,800",
+      "Rs. 2,56,000"
+    ],
+    "answer": 2,
+    "explanation": "Book value = $400000 \\times 0.8^3 = $ Rs. 2,04,800. Taking 20% of the original cost each year gives the wrong Rs. 1,60,000."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Business Arithmetic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A retailer prices goods at a markup of 25% on cost. What is the gross margin as a percentage of the selling price?",
+    "options": [
+      "25%",
+      "75%",
+      "33.3%",
+      "20%"
+    ],
+    "answer": 3,
+    "explanation": "Cost 100 gives a price of 125 and a gross profit of 25, so the margin is $\\frac{25}{125} = 20\\%$ of the selling price."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Business Arithmetic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An item costs Rs. 840. At what price must it be sold so that the gross margin is 30% of the selling price?",
+    "options": [
+      "Rs. 1,120",
+      "Rs. 1,200",
+      "Rs. 1,260",
+      "Rs. 1,092"
+    ],
+    "answer": 1,
+    "explanation": "Cost must be 70% of the price, so price = $\\frac{840}{0.7} = $ Rs. 1,200. Adding 30% to cost (Rs. 1,092) gives a margin of only about 23%."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Business Arithmetic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A trader buys goods for Rs. 2,00,000 plus 13% VAT and sells them for Rs. 3,00,000 plus 13% VAT. How much VAT must he pay to the government?",
+    "options": [
+      "Rs. 26,000",
+      "Rs. 39,000",
+      "Rs. 13,000",
+      "Rs. 11,700"
+    ],
+    "answer": 2,
+    "explanation": "Output VAT 39,000 minus input VAT 26,000 = Rs. 13,000."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Business Arithmetic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An invoice lists goods at Rs. 20,000. The supplier allows a trade discount of 15% and then a further cash discount of 2% for payment within 10 days. How much does a buyer who pays on time pay?",
+    "options": [
+      "Rs. 16,320",
+      "Rs. 16,600",
+      "Rs. 17,000",
+      "Rs. 16,660"
+    ],
+    "answer": 3,
+    "explanation": "After trade discount: 20000 × 0.85 = Rs. 17,000. After cash discount: 17000 × 0.98 = Rs. 16,660."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Business Arithmetic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A project costs Rs. 5,00,000 and brings in Rs. 1,20,000 in year 1, Rs. 1,80,000 in year 2 and Rs. 2,40,000 in year 3, earned evenly through each year. What is its payback period?",
+    "options": [
+      "2 years 10 months",
+      "2 years 8 months",
+      "3 years",
+      "2 years 6 months"
+    ],
+    "answer": 0,
+    "explanation": "After 2 years Rs. 3,00,000 is back; the remaining 2,00,000 takes $\\frac{200000}{240000} \\times 12 = 10$ months of year 3."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Business Arithmetic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A shop owner invested Rs. 8 lakh and earned a net profit of Rs. 1.2 lakh in a year. What was the return on investment?",
+    "options": [
+      "12%",
+      "15%",
+      "1.5%",
+      "18%"
+    ],
+    "answer": 1,
+    "explanation": "ROI = $\\frac{1.2}{8} \\times 100 = 15\\%$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Business Arithmetic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A store's cost of goods sold for a year is Rs. 12,00,000. Its opening stock was Rs. 1,80,000 and its closing stock Rs. 2,20,000. What is its stock turnover ratio, based on average stock?",
+    "options": [
+      "6 times",
+      "5 times",
+      "5.45 times",
+      "6.67 times"
+    ],
+    "answer": 0,
+    "explanation": "Average stock = $\\frac{180000 + 220000}{2} = $ Rs. 2,00,000, so turnover = $\\frac{1200000}{200000} = 6$ times."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Business Arithmetic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A printing press has fixed costs of Rs. 60,000 a month and a variable cost of Rs. 40 per book. What is the average cost per book in a month when it prints 2,000 books?",
+    "options": [
+      "Rs. 30",
+      "Rs. 40",
+      "Rs. 72",
+      "Rs. 70"
+    ],
+    "answer": 3,
+    "explanation": "Total cost = 60,000 + 40 × 2,000 = Rs. 1,40,000, and $\\frac{140000}{2000} = $ Rs. 70."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Business Arithmetic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A bakery spends Rs. 1,80,000 a month on rent and salaries, and each cake uses Rs. 250 of ingredients. How many cakes must it bake in a month to bring its total cost per cake down to Rs. 400?",
+    "options": [
+      "1,800",
+      "1,200",
+      "720",
+      "450"
+    ],
+    "answer": 1,
+    "explanation": "Fixed cost per cake must be 400 - 250 = Rs. 150, so the number of cakes is $\\frac{180000}{150} = 1200$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Business Arithmetic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A company's revenue is Rs. 10 lakh, its cost of goods sold is Rs. 6 lakh and its operating expenses are Rs. 2.5 lakh. What is its net profit margin?",
+    "options": [
+      "35%",
+      "25%",
+      "15%",
+      "40%"
+    ],
+    "answer": 2,
+    "explanation": "Net profit = 10 - 6 - 2.5 = Rs. 1.5 lakh, which is 15% of revenue. 40% is the gross margin."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Business Arithmetic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A product sells at Rs. 50 with a variable cost of Rs. 30 per unit, and fixed costs are Rs. 30,000. Sales rise from 2,000 to 2,200 units, with price and costs per unit unchanged. By what percentage does profit rise?",
+    "options": [
+      "40%",
+      "30%",
+      "10%",
+      "20%"
+    ],
+    "answer": 0,
+    "explanation": "Profit goes from 2,000 × 20 - 30,000 = Rs. 10,000 to 2,200 × 20 - 30,000 = Rs. 14,000, a rise of 40%."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Business Arithmetic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An importer buys goods worth 2,000 US dollars. Taking 1 US dollar = Rs. 130, and adding a customs duty of 10% on the rupee value, what is the total cost in rupees?",
+    "options": [
+      "Rs. 2,72,000",
+      "Rs. 2,60,000",
+      "Rs. 3,12,000",
+      "Rs. 2,86,000"
+    ],
+    "answer": 3,
+    "explanation": "Value = 2,000 × 130 = Rs. 2,60,000; with 10% duty, 2,60,000 × 1.1 = Rs. 2,86,000."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Business Arithmetic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A company pays a dividend of 15% on shares with a face value of Rs. 100. An investor buys the shares at Rs. 250 each. What is the yield on his investment?",
+    "options": [
+      "10%",
+      "6%",
+      "15%",
+      "7.5%"
+    ],
+    "answer": 1,
+    "explanation": "Each share earns 15% of Rs. 100 = Rs. 15, and $\\frac{15}{250} = 6\\%$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Business Arithmetic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "At a price of Rs. 200 a shop sells 500 units of a product a week. For every Re. 1 rise in price it sells 2 fewer units, and for every Re. 1 cut it sells 2 more. At what price is the weekly revenue the greatest?",
+    "options": [
+      "Rs. 450",
+      "Rs. 250",
+      "Rs. 225",
+      "Rs. 200"
+    ],
+    "answer": 2,
+    "explanation": "Units sold = 900 - 2p, so revenue = $900p - 2p^2$, which is greatest at $p = \\frac{900}{4} = 225$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Business Arithmetic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A tailor buys 150 m of cloth at Rs. 240 per metre. 10% of it is lost as waste. At what price per metre must he sell the rest to make a profit of 20% on his total cost?",
+    "options": [
+      "Rs. 310",
+      "Rs. 340",
+      "Rs. 288",
+      "Rs. 320"
+    ],
+    "answer": 3,
+    "explanation": "Cost = Rs. 36,000 and he needs Rs. 43,200 from 135 m of usable cloth: $\\frac{43200}{135} = $ Rs. 320 per metre."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Business Arithmetic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A product sells for Rs. 200 and has a variable cost of Rs. 120 per unit; fixed costs are Rs. 1,80,000. How many units must be sold for the profit to equal 10% of sales revenue?",
+    "options": [
+      "3,600",
+      "2,250",
+      "3,000",
+      "2,000"
+    ],
+    "answer": 2,
+    "explanation": "Profit = 80x - 180000 must equal 0.1 × 200x = 20x, so 60x = 180000 and x = 3,000."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Business Arithmetic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Supplier A charges Rs. 50 per unit. Supplier B charges Rs. 55 per unit but gives 10% off on any order above 500 units. For an order of 800 units, which is cheaper and by how much?",
+    "options": [
+      "B, by Rs. 400",
+      "A, by Rs. 400",
+      "A, by Rs. 4,000",
+      "B, by Rs. 4,000"
+    ],
+    "answer": 0,
+    "explanation": "A: 800 × 50 = Rs. 40,000. B: 800 × 49.50 = Rs. 39,600. B is cheaper by Rs. 400."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Business Arithmetic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A machine costs Rs. 9,00,000, has a scrap value of Rs. 1,00,000 and is expected to run for 40,000 hours in its life. Using the units-of-production method, what is the depreciation for a year in which it runs 6,000 hours?",
+    "options": [
+      "Rs. 1,50,000",
+      "Rs. 1,20,000",
+      "Rs. 1,00,000",
+      "Rs. 1,35,000"
+    ],
+    "answer": 1,
+    "explanation": "Rate = $\\frac{800000}{40000} = $ Rs. 20 per hour, so the year's charge is 20 × 6,000 = Rs. 1,20,000."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Business Arithmetic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A shop's sales for a year are Rs. 7,50,000 and its gross margin is 40% of sales. What is its cost of goods sold?",
+    "options": [
+      "Rs. 3,00,000",
+      "Rs. 5,00,000",
+      "Rs. 5,35,714",
+      "Rs. 4,50,000"
+    ],
+    "answer": 3,
+    "explanation": "Gross profit = 40% of 7,50,000 = Rs. 3,00,000, so cost of goods sold = 7,50,000 - 3,00,000 = Rs. 4,50,000."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Business Arithmetic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "An app has 2,000 paying users who pay Rs. 300 a month each and 6,000 free users. What is the monthly revenue per user, counting all users?",
+    "options": [
+      "Rs. 150",
+      "Rs. 75",
+      "Rs. 100",
+      "Rs. 300"
+    ],
+    "answer": 1,
+    "explanation": "Revenue = 2,000 × 300 = Rs. 6,00,000, spread over 8,000 users: Rs. 75 each."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Business Arithmetic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A café cost Rs. 9,00,000 to set up. Each month its revenue is Rs. 4,00,000 and its running costs are Rs. 3,25,000. In how many months will it earn back its set-up cost?",
+    "options": [
+      "10",
+      "15",
+      "12",
+      "9"
+    ],
+    "answer": 2,
+    "explanation": "Monthly surplus = Rs. 75,000, and $\\frac{900000}{75000} = 12$ months."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Business Arithmetic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A firm sells products A and B in the ratio 3 : 2 by units. A gives a contribution of Rs. 40 per unit and B Rs. 90 per unit; fixed costs are Rs. 1,80,000. How many units of A are sold at break-even?",
+    "options": [
+      "1,800",
+      "3,000",
+      "1,200",
+      "2,250"
+    ],
+    "answer": 0,
+    "explanation": "Average contribution = $\\frac{3(40) + 2(90)}{5} = $ Rs. 60, so break-even is $\\frac{180000}{60} = 3000$ units, of which $\\frac{3}{5}$ (1,800) are A."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Business Arithmetic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A shop buys 500 lamps at Rs. 120 each and pays Rs. 3,000 for transport. 50 lamps arrive broken and cannot be sold. What is the cost of each sellable lamp?",
+    "options": [
+      "Rs. 133",
+      "Rs. 140",
+      "Rs. 120",
+      "Rs. 126"
+    ],
+    "answer": 1,
+    "explanation": "Total cost = 60,000 + 3,000 = Rs. 63,000, spread over 450 good lamps: Rs. 140 each."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Business Arithmetic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A firm makes a profit of Rs. 50,000 when it sells 4,000 units and Rs. 90,000 when it sells 6,000 units, with the same price and costs per unit. What are its fixed costs?",
+    "options": [
+      "Rs. 30,000",
+      "Rs. 50,000",
+      "Rs. 20,000",
+      "Rs. 40,000"
+    ],
+    "answer": 0,
+    "explanation": "Extra 2,000 units add Rs. 40,000, so contribution is Rs. 20 per unit. At 4,000 units: 80,000 - F = 50,000, so F = Rs. 30,000."
+  }
+]

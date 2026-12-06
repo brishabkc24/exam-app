@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A vessel holds a 10 cm layer of mercury (density $13600\\ \\mathrm{kg\\,m^{-3}}$) with a 20 cm layer of water (density $1000\\ \\mathrm{kg\\,m^{-3}}$) resting on it. Taking $g = 10\\ \\mathrm{m\\,s^{-2}}$ and leaving out atmospheric pressure, the pressure the two liquids exert on the bottom of the vessel is",
+    "options": [
+      "13.6 kPa",
+      "15.6 kPa",
+      "3.0 kPa",
+      "40.8 kPa"
+    ],
+    "answer": 1,
+    "explanation": "The pressures of the two layers add: $1000 \\times 10 \\times 0.20 + 13600 \\times 10 \\times 0.10 = 2000 + 13600 = 15600$ Pa."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A beaker of water stands on the floor of a lift that is accelerating downward at $2\\ \\mathrm{m\\,s^{-2}}$. Taking $g = 10\\ \\mathrm{m\\,s^{-2}}$ and the density of water as $1000\\ \\mathrm{kg\\,m^{-3}}$, the pressure due to the water (over and above atmospheric pressure) at a depth of 50 cm is",
+    "options": [
+      "5000 Pa",
+      "6000 Pa",
+      "1000 Pa",
+      "4000 Pa"
+    ],
+    "answer": 3,
+    "explanation": "In the accelerating lift the effective gravity is $g - a = 8\\ \\mathrm{m\\,s^{-2}}$, so $p = \\rho (g - a) h = 1000 \\times 8 \\times 0.5 = 4000$ Pa."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A metal piece of relative density 7.5 weighs 30 N in air. When it hangs from a spring balance fully immersed in water, the balance reads",
+    "options": [
+      "4 N",
+      "34 N",
+      "26 N",
+      "22.5 N"
+    ],
+    "answer": 2,
+    "explanation": "The upthrust is the weight of an equal volume of water, $\\frac{30}{7.5} = 4$ N, so the balance reads $30 - 4 = 26$ N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A hollow sphere is made of metal of density $8000\\ \\mathrm{kg\\,m^{-3}}$, and the air in its sealed cavity has negligible mass. It just floats when wholly submerged in water of density $1000\\ \\mathrm{kg\\,m^{-3}}$. The cavity takes up what fraction of the sphere's outer volume?",
+    "options": [
+      "$\\frac{1}{8}$",
+      "$\\frac{7}{8}$",
+      "$\\frac{8}{9}$",
+      "$\\frac{6}{7}$"
+    ],
+    "answer": 1,
+    "explanation": "Its mass equals that of water of its outer volume $V$: $8000\\,V_m = 1000\\,V$, so the metal fills $\\frac{V}{8}$ and the cavity $\\frac{7}{8}$ of $V$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A balloon holds $10\\ \\mathrm{m^3}$ of helium of density $0.18\\ \\mathrm{kg\\,m^{-3}}$ in air of density $1.30\\ \\mathrm{kg\\,m^{-3}}$. The largest total mass of fabric, basket and load that it can hold up is",
+    "options": [
+      "13.0 kg",
+      "1.8 kg",
+      "14.8 kg",
+      "11.2 kg"
+    ],
+    "answer": 3,
+    "explanation": "Upthrust minus the weight of the helium supports the rest: $m = (1.30 - 0.18) \\times 10 = 11.2$ kg."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of the following does NOT work on Pascal's law of transmission of pressure through a liquid?",
+    "options": [
+      "A hydraulic press",
+      "The hydraulic brakes of a car",
+      "A hydraulic jack",
+      "The lift on the wing of an aeroplane"
+    ],
+    "answer": 3,
+    "explanation": "The lift on a wing comes from the pressure difference of moving air (Bernoulli's principle); the other three pass pressure through an enclosed liquid."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "One arm of an open-tube mercury manometer is joined to a gas cylinder and the other is open to the air. The mercury in the open arm stands 15 cm higher than in the arm joined to the gas. If atmospheric pressure is 76 cm of mercury, the absolute pressure of the gas is",
+    "options": [
+      "91 cm of mercury",
+      "61 cm of mercury",
+      "76 cm of mercury",
+      "15 cm of mercury"
+    ],
+    "answer": 0,
+    "explanation": "The gas pushes the mercury up the open arm, so its pressure exceeds atmospheric by 15 cm of mercury: $76 + 15 = 91$ cm of mercury."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A cube of ice made from pure water floats in a glass filled to some level with salt water. When all the ice has melted (ignore evaporation and temperature changes), the level of liquid in the glass",
+    "options": [
+      "falls",
+      "rises",
+      "stays the same",
+      "first falls and then rises"
+    ],
+    "answer": 1,
+    "explanation": "The floating ice displaces its own weight of the denser salt water, a volume smaller than that of the fresh water it melts into, so the level rises."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Equal masses of two liquids of densities $0.8\\ \\mathrm{g\\,cm^{-3}}$ and $1.2\\ \\mathrm{g\\,cm^{-3}}$ are mixed, and the volume of the mixture equals the sum of the separate volumes. The density of the mixture is",
+    "options": [
+      "$1.00\\ \\mathrm{g\\,cm^{-3}}$",
+      "$0.98\\ \\mathrm{g\\,cm^{-3}}$",
+      "$0.96\\ \\mathrm{g\\,cm^{-3}}$",
+      "$1.04\\ \\mathrm{g\\,cm^{-3}}$"
+    ],
+    "answer": 2,
+    "explanation": "For mass $m$ of each, $\\rho = \\frac{2m}{\\frac{m}{0.8} + \\frac{m}{1.2}} = \\frac{2 \\times 0.8 \\times 1.2}{2.0} = 0.96\\ \\mathrm{g\\,cm^{-3}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A ship sails out of a river into the sea, where the water is denser. Once it is floating at rest again with the same load, the buoyant force on it",
+    "options": [
+      "increases, and the ship floats a little higher",
+      "stays the same, and the ship floats a little higher",
+      "stays the same, and the ship sinks a little deeper",
+      "decreases, and the ship sinks a little deeper"
+    ],
+    "answer": 1,
+    "explanation": "A floating body's upthrust always equals its weight, which has not changed; denser water gives that upthrust with a smaller displaced volume, so the ship rises."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A solid wooden ball of density $500\\ \\mathrm{kg\\,m^{-3}}$ is held deep under water (density $1000\\ \\mathrm{kg\\,m^{-3}}$) and released. Taking $g = 10\\ \\mathrm{m\\,s^{-2}}$ and neglecting viscous drag and the motion of the water, the acceleration of the ball just after release is",
+    "options": [
+      "$5\\ \\mathrm{m\\,s^{-2}}$ upward",
+      "$20\\ \\mathrm{m\\,s^{-2}}$ upward",
+      "$10\\ \\mathrm{m\\,s^{-2}}$ downward",
+      "$10\\ \\mathrm{m\\,s^{-2}}$ upward"
+    ],
+    "answer": 3,
+    "explanation": "Net upward force $= (\\rho_w - \\rho)Vg$, so $a = \\left(\\frac{\\rho_w}{\\rho} - 1\\right)g = (2 - 1) \\times 10 = 10\\ \\mathrm{m\\,s^{-2}}$ upward."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A mercury barometer has a tube 2 m long and reads 76 cm when the tube is vertical. When the tube is tilted until it makes 60° with the vertical, the length of the mercury column measured along the tube is",
+    "options": [
+      "76 cm",
+      "about 88 cm",
+      "152 cm",
+      "38 cm"
+    ],
+    "answer": 2,
+    "explanation": "The vertical height must stay 76 cm, so the length along the tube is $\\frac{76}{\\cos 60^\\circ} = 152$ cm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Standard atmospheric pressure is about",
+    "options": [
+      "$1.013 \\times 10^{5}$ Pa",
+      "$1.013 \\times 10^{3}$ Pa",
+      "$1.013 \\times 10^{6}$ Pa",
+      "$7.6 \\times 10^{4}$ Pa"
+    ],
+    "answer": 0,
+    "explanation": "One standard atmosphere is 101325 Pa, about $1.013 \\times 10^5$ Pa, the pressure of a 76 cm column of mercury."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Assertion: The wall of a dam is built much thicker at the bottom than at the top. Reason: The pressure in a liquid at rest increases with depth.",
+    "options": [
+      "Both assertion and reason are true, and the reason explains the assertion",
+      "Both assertion and reason are true, but the reason does not explain the assertion",
+      "The assertion is true, but the reason is false",
+      "The assertion is false, but the reason is true"
+    ],
+    "answer": 0,
+    "explanation": "Both are true: the water pushes hardest on the lowest part of the wall because pressure grows with depth, which is why that part is made thickest."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A U-tube holds water. Oil, which does not mix with water, is poured into one arm until the oil column is 15 cm long. The water surface in the other arm then stands 12 cm above the level of the oil-water boundary. Taking the density of water as $1000\\ \\mathrm{kg\\,m^{-3}}$, the density of the oil is",
+    "options": [
+      "$800\\ \\mathrm{kg\\,m^{-3}}$",
+      "$1250\\ \\mathrm{kg\\,m^{-3}}$",
+      "$750\\ \\mathrm{kg\\,m^{-3}}$",
+      "$900\\ \\mathrm{kg\\,m^{-3}}$"
+    ],
+    "answer": 0,
+    "explanation": "Pressures at the level of the boundary are equal: $\\rho \\times 15 = 1000 \\times 12$, so $\\rho = 800\\ \\mathrm{kg\\,m^{-3}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A conical flask, narrow at the top, and a straight-sided jar have equal base areas and are filled with water to the same depth. The force of the water on the base of the conical flask is",
+    "options": [
+      "equal to the weight of the water in the flask, and less than the force on the base of the jar",
+      "less than the weight of the water in the flask, and less than the force on the base of the jar",
+      "equal to the weight of the water in the flask, and greater than the force on the base of the jar",
+      "greater than the weight of the water in the flask, and equal to the force on the base of the jar"
+    ],
+    "answer": 3,
+    "explanation": "The force on a base is $\\rho g h A$, the same for both vessels; in the flask it exceeds the water's weight because the sloping walls also push down on the water."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Water rises 3 cm in a clean glass capillary tube of radius 0.5 mm. Taking the angle of contact as zero, the density of water as $1000\\ \\mathrm{kg\\,m^{-3}}$ and $g = 10\\ \\mathrm{m\\,s^{-2}}$, the surface tension of water found from this is",
+    "options": [
+      "$0.15\\ \\mathrm{N\\,m^{-1}}$",
+      "$0.075\\ \\mathrm{N\\,m^{-1}}$",
+      "$0.0375\\ \\mathrm{N\\,m^{-1}}$",
+      "$0.75\\ \\mathrm{N\\,m^{-1}}$"
+    ],
+    "answer": 1,
+    "explanation": "$T = \\frac{h r \\rho g}{2\\cos\\theta} = \\frac{0.03 \\times 0.5 \\times 10^{-3} \\times 1000 \\times 10}{2} = 0.075\\ \\mathrm{N\\,m^{-1}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A liquid in a narrow tube neither rises nor falls above or below the outside level when its angle of contact with the tube is",
+    "options": [
+      "0°",
+      "45°",
+      "90°",
+      "180°"
+    ],
+    "answer": 2,
+    "explanation": "Capillary rise is $h = \\frac{2T\\cos\\theta}{r\\rho g}$, which is zero when $\\cos\\theta = 0$, that is $\\theta = 90^\\circ$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An air bubble of radius 0.2 mm is just below the surface of water. Taking the surface tension of water as $0.072\\ \\mathrm{N\\,m^{-1}}$, the pressure of the air in the bubble exceeds the pressure of the water just outside it by",
+    "options": [
+      "1440 Pa",
+      "720 Pa",
+      "360 Pa",
+      "72 Pa"
+    ],
+    "answer": 1,
+    "explanation": "An air bubble in a liquid has one surface, so the excess pressure is $\\frac{2T}{r} = \\frac{2 \\times 0.072}{0.2 \\times 10^{-3}} = 720$ Pa."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A thin horizontal wire ring of radius 2 cm rests on a water surface and is lifted gently. Taking the surface tension of water as $0.07\\ \\mathrm{N\\,m^{-1}}$ and the angle of contact as zero, the force needed over and above the weight of the ring just to pull it off the surface is",
+    "options": [
+      "$5.6\\pi \\times 10^{-3}$ N",
+      "$2.8\\pi \\times 10^{-3}$ N",
+      "$11.2\\pi \\times 10^{-3}$ N",
+      "$1.4\\pi \\times 10^{-3}$ N"
+    ],
+    "answer": 0,
+    "explanation": "The film pulls on both the inner and the outer edge of the ring: $F = 2 \\times 2\\pi r \\times T = 2 \\times 2\\pi \\times 0.02 \\times 0.07 = 5.6\\pi \\times 10^{-3}$ N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A soap bubble of radius 1 cm is blown up further until its radius is 2 cm. Taking the surface tension of the soap solution as $0.03\\ \\mathrm{N\\,m^{-1}}$ and the temperature as constant, the work done in doing so is",
+    "options": [
+      "$3.6\\pi \\times 10^{-5}$ J",
+      "$2.4\\pi \\times 10^{-5}$ J",
+      "$9.6\\pi \\times 10^{-5}$ J",
+      "$7.2\\pi \\times 10^{-5}$ J"
+    ],
+    "answer": 3,
+    "explanation": "A bubble has two surfaces: $W = 2T \\times 4\\pi(r_2^2 - r_1^2) = 2 \\times 0.03 \\times 4\\pi \\times (4 - 1) \\times 10^{-4} = 7.2\\pi \\times 10^{-5}$ J."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of the following is NOT a result of surface tension?",
+    "options": [
+      "Raindrops are nearly spherical",
+      "A small insect can walk on the surface of a pond",
+      "A heavy steel ship floats on water",
+      "The hairs of a paint brush cling together when it is taken out of the paint"
+    ],
+    "answer": 2,
+    "explanation": "A ship floats because the upthrust (Archimedes' principle) equals its weight; the other three are caused by surface tension."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "As a liquid is heated, its surface tension falls and becomes zero at",
+    "options": [
+      "its boiling point",
+      "its freezing point",
+      "its critical temperature",
+      "the temperature of its maximum density"
+    ],
+    "answer": 2,
+    "explanation": "At the critical temperature liquid and vapour become indistinguishable, so there is no free surface and the surface tension is zero."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Surface tension can be expressed in the unit",
+    "options": [
+      "$\\mathrm{J\\,m^{-2}}$",
+      "$\\mathrm{J\\,m^{-1}}$",
+      "$\\mathrm{N\\,m^{-2}}$",
+      "$\\mathrm{N\\,m}$"
+    ],
+    "answer": 0,
+    "explanation": "Surface tension is force per unit length, $\\mathrm{N\\,m^{-1}}$, which equals energy per unit area, $\\mathrm{J\\,m^{-2}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A mist of tiny water droplets, each of radius $1\\ \\mu\\mathrm{m}$, merges into a single drop of radius 1 mm. Taking the surface tension of water as $0.07\\ \\mathrm{N\\,m^{-1}}$, its density as $1000\\ \\mathrm{kg\\,m^{-3}}$ and its specific heat capacity as $4200\\ \\mathrm{J\\,kg^{-1}\\,K^{-1}}$, and assuming all the surface energy released stays in the water as heat, the rise in temperature is about",
+    "options": [
+      "0.017 °C",
+      "0.05 °C",
+      "0.15 °C",
+      "0.5 °C"
+    ],
+    "answer": 1,
+    "explanation": "Energy released per unit volume is $3T\\left(\\frac{1}{r} - \\frac{1}{R}\\right)$, so $\\Delta\\theta = \\frac{3T}{\\rho c}\\left(\\frac{1}{r} - \\frac{1}{R}\\right) = \\frac{0.21}{4.2 \\times 10^6} \\times 999000 \\approx 0.05$ °C."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two clean glass capillary tubes, of radii 0.2 mm and 0.4 mm, stand vertically in water. Taking the surface tension of water as $0.07\\ \\mathrm{N\\,m^{-1}}$, the angle of contact as zero, the density of water as $1000\\ \\mathrm{kg\\,m^{-3}}$ and $g = 10\\ \\mathrm{m\\,s^{-2}}$, the difference between the heights of the water columns in the two tubes is",
+    "options": [
+      "7.0 cm",
+      "10.5 cm",
+      "1.75 cm",
+      "3.5 cm"
+    ],
+    "answer": 3,
+    "explanation": "$h = \\frac{2T}{r\\rho g}$ gives 7.0 cm for the narrow tube and 3.5 cm for the wide one; the difference is 3.5 cm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The pressure inside a small drop of mercury is 2.4 kPa more than the pressure outside it. Taking the surface tension of mercury as $0.48\\ \\mathrm{N\\,m^{-1}}$, the radius of the drop is",
+    "options": [
+      "0.2 mm",
+      "0.8 mm",
+      "0.4 mm",
+      "4 mm"
+    ],
+    "answer": 2,
+    "explanation": "For a drop, $\\Delta p = \\frac{2T}{r}$, so $r = \\frac{2 \\times 0.48}{2400} = 4 \\times 10^{-4}$ m $= 0.4$ mm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A liquid wets a clean solid surface and spreads over it when",
+    "options": [
+      "the cohesive force within the liquid is stronger than the adhesive force between the liquid and the solid",
+      "the liquid is denser than the solid",
+      "the liquid has a high viscosity",
+      "the adhesive force between the liquid and the solid is stronger than the cohesive force within the liquid"
+    ],
+    "answer": 3,
+    "explanation": "Strong adhesion pulls the liquid onto the solid, giving an acute angle of contact, so the liquid wets and spreads."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Assertion: A dry steel needle laid gently on the surface of still water can stay afloat. Reason: Steel is less dense than water.",
+    "options": [
+      "Both assertion and reason are true, and the reason explains the assertion",
+      "Both assertion and reason are true, but the reason does not explain the assertion",
+      "The assertion is true, but the reason is false",
+      "The assertion is false, but the reason is true"
+    ],
+    "answer": 2,
+    "explanation": "The needle is held up by the surface film (surface tension), not by its density; steel is in fact about eight times as dense as water, so the reason is false."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A soap film is held in a wire frame, one side of which is a sliding wire 5 cm long. Taking the surface tension of the soap solution as $0.03\\ \\mathrm{N\\,m^{-1}}$ and the temperature as constant, the work done in pulling the sliding wire out through 2 cm is",
+    "options": [
+      "$6 \\times 10^{-5}$ J",
+      "$3 \\times 10^{-5}$ J",
+      "$1.2 \\times 10^{-4}$ J",
+      "$1.5 \\times 10^{-5}$ J"
+    ],
+    "answer": 0,
+    "explanation": "The film has two surfaces, so the new area of surface is $2 \\times 0.05 \\times 0.02 = 2 \\times 10^{-3}\\ \\mathrm{m^2}$ and $W = 0.03 \\times 2 \\times 10^{-3} = 6 \\times 10^{-5}$ J."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two soap bubbles of radii 4 cm and 6 cm, blown from the same solution, stick together and share a common film between them. The radius of curvature of the common film is",
+    "options": [
+      "2.4 cm",
+      "12 cm",
+      "2 cm",
+      "10 cm"
+    ],
+    "answer": 1,
+    "explanation": "The pressure difference across the common film is $\\frac{4T}{r_1} - \\frac{4T}{r_2} = \\frac{4T}{R}$, so $R = \\frac{r_1 r_2}{r_2 - r_1} = \\frac{4 \\times 6}{2} = 12$ cm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Water rises in a clean capillary tube and comes to rest. The gravitational potential energy gained by the raised water column is what fraction of the work done on it by the surface tension force?",
+    "options": [
+      "One half",
+      "All of it",
+      "One quarter",
+      "Twice as much"
+    ],
+    "answer": 0,
+    "explanation": "The work done is $(2\\pi r T)h$ while the column's weight $2\\pi r T$ is raised through an average height $\\frac{h}{2}$; the other half of the work becomes heat."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Soap helps water to clean a greasy cloth mainly because it",
+    "options": [
+      "raises the surface tension of the water, so the water forms rounder drops",
+      "raises the boiling point of the water",
+      "lowers the surface tension of the water, so the water spreads and soaks into the fibres",
+      "makes the water more viscous, so it scrubs harder"
+    ],
+    "answer": 2,
+    "explanation": "Soap reduces the surface tension, so the water wets the cloth and gets between the fibres and the grease."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a liquid of viscosity 0.5 Pa s flowing past a fixed wall, the speed of the layers rises evenly from zero at the wall to $6\\ \\mathrm{cm\\,s^{-1}}$ at 3 mm from the wall. The viscous force per unit area between neighbouring layers is",
+    "options": [
+      "1 Pa",
+      "0.01 Pa",
+      "100 Pa",
+      "10 Pa"
+    ],
+    "answer": 3,
+    "explanation": "The velocity gradient is $\\frac{0.06}{0.003} = 20\\ \\mathrm{s^{-1}}$, so the shear stress is $\\eta \\frac{dv}{dx} = 0.5 \\times 20 = 10$ Pa."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Water of density $1000\\ \\mathrm{kg\\,m^{-3}}$ and viscosity $1.0 \\times 10^{-3}$ Pa s flows at $0.1\\ \\mathrm{m\\,s^{-1}}$ through a pipe of diameter 2 cm. Using the diameter as the characteristic length, the Reynolds number of the flow is",
+    "options": [
+      "1000",
+      "2000",
+      "4000",
+      "200"
+    ],
+    "answer": 1,
+    "explanation": "$Re = \\frac{\\rho v D}{\\eta} = \\frac{1000 \\times 0.1 \\times 0.02}{1.0 \\times 10^{-3}} = 2000$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A liquid flows steadily (streamline flow) through a straight horizontal pipe. The layer of liquid that moves fastest is the one",
+    "options": [
+      "in contact with the wall of the pipe",
+      "halfway between the axis and the wall",
+      "at the bottom of the pipe",
+      "along the axis of the pipe"
+    ],
+    "answer": 3,
+    "explanation": "Viscosity holds the layer at the wall nearly at rest, and the speed increases towards the axis, where it is greatest."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two horizontal tubes of the same length, of radii $r$ and $2r$, are joined in parallel between the same two points, and a liquid flows steadily (streamline flow) through both. The fraction of the total flow that passes through the narrower tube is",
+    "options": [
+      "$\\frac{1}{16}$",
+      "$\\frac{1}{17}$",
+      "$\\frac{1}{5}$",
+      "$\\frac{1}{3}$"
+    ],
+    "answer": 1,
+    "explanation": "By Poiseuille's law the flow is proportional to $r^4$ for the same pressure difference, so the flows are in the ratio $1 : 16$ and the narrow tube carries $\\frac{1}{17}$ of the total."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A sphere of radius 2 mm moves at a steady $0.5\\ \\mathrm{m\\,s^{-1}}$ through a liquid of viscosity 0.1 Pa s, the flow round it being streamline. By Stokes' law, the viscous force on it is",
+    "options": [
+      "$6\\pi \\times 10^{-4}$ N",
+      "$3\\pi \\times 10^{-4}$ N",
+      "$12\\pi \\times 10^{-4}$ N",
+      "$2\\pi \\times 10^{-4}$ N"
+    ],
+    "answer": 0,
+    "explanation": "$F = 6\\pi\\eta r v = 6\\pi \\times 0.1 \\times 0.002 \\times 0.5 = 6\\pi \\times 10^{-4}$ N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two solid spheres of the same material, of radii $r$ and $2r$, fall at their terminal velocities through the same viscous liquid. The ratio of the rates at which heat is produced by the viscous force on them (smaller sphere : larger sphere) is",
+    "options": [
+      "1 : 16",
+      "1 : 8",
+      "1 : 32",
+      "1 : 4"
+    ],
+    "answer": 2,
+    "explanation": "Power $= 6\\pi\\eta r v \\times v$ with $v \\propto r^2$, so the power is proportional to $r^5$, giving $1 : 2^5 = 1 : 32$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of the following is NOT one of the conditions under which Bernoulli's equation, in its usual form, holds for a flowing fluid?",
+    "options": [
+      "The fluid is incompressible",
+      "The fluid is non-viscous",
+      "The flow is turbulent",
+      "The flow is steady"
+    ],
+    "answer": 2,
+    "explanation": "Bernoulli's equation is derived for steady, streamline flow of an incompressible, non-viscous fluid; turbulent flow breaks it."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The equation of continuity, $A_1 v_1 = A_2 v_2$, for a liquid flowing through a pipe follows from the conservation of",
+    "options": [
+      "mass",
+      "energy",
+      "linear momentum",
+      "angular momentum"
+    ],
+    "answer": 0,
+    "explanation": "The mass of incompressible liquid entering any section each second must equal the mass leaving the next, so $A v$ is constant."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A closed tank holds water with air above it at a gauge pressure of $3 \\times 10^4$ Pa. A small hole is made in the side of the tank 2 m below the water surface. Taking the density of water as $1000\\ \\mathrm{kg\\,m^{-3}}$, $g = 10\\ \\mathrm{m\\,s^{-2}}$ and treating the water as ideal, the speed of the jet leaving the hole is",
+    "options": [
+      "$6.3\\ \\mathrm{m\\,s^{-1}}$",
+      "$7.7\\ \\mathrm{m\\,s^{-1}}$",
+      "$14.1\\ \\mathrm{m\\,s^{-1}}$",
+      "$10\\ \\mathrm{m\\,s^{-1}}$"
+    ],
+    "answer": 3,
+    "explanation": "Bernoulli's equation gives $v = \\sqrt{2\\left(\\frac{p}{\\rho} + gh\\right)} = \\sqrt{2(30 + 20)} = 10\\ \\mathrm{m\\,s^{-1}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The difference between the pressure at the front opening of a Pitot tube, where the air is brought to rest, and the static pressure of the air stream is 240 Pa. Taking the density of air as $1.2\\ \\mathrm{kg\\,m^{-3}}$, the speed of the air relative to the tube is",
+    "options": [
+      "$14.1\\ \\mathrm{m\\,s^{-1}}$",
+      "$20\\ \\mathrm{m\\,s^{-1}}$",
+      "$400\\ \\mathrm{m\\,s^{-1}}$",
+      "$10\\ \\mathrm{m\\,s^{-1}}$"
+    ],
+    "answer": 1,
+    "explanation": "$\\Delta p = \\frac{1}{2}\\rho v^2$, so $v = \\sqrt{\\frac{2 \\times 240}{1.2}} = 20\\ \\mathrm{m\\,s^{-1}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about viscosity is NOT correct?",
+    "options": [
+      "Viscous forces oppose the relative motion between neighbouring layers of a fluid",
+      "The terminal velocity of a sphere falling through a liquid does not depend on the radius of the sphere",
+      "In a liquid flowing steadily through a pipe, the layer touching the wall is nearly at rest",
+      "Viscous forces turn some of the mechanical energy of a flowing fluid into heat"
+    ],
+    "answer": 1,
+    "explanation": "By Stokes' law the terminal velocity is $\\frac{2r^2(\\rho - \\sigma)g}{9\\eta}$, which grows as the square of the radius; the other statements are correct."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A ball spinning about a vertical axis while it moves through still air curves sideways. This sideways force is explained using",
+    "options": [
+      "Bernoulli's principle",
+      "Pascal's law",
+      "Archimedes' principle",
+      "Stokes' law"
+    ],
+    "answer": 0,
+    "explanation": "The spin makes the air move faster past one side than the other; by Bernoulli's principle the pressure is lower on the faster side, so the ball is pushed that way (the Magnus effect)."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Water flows steadily up a pipe. At a lower point A the pressure is $1.5 \\times 10^5$ Pa and the speed is $2\\ \\mathrm{m\\,s^{-1}}$. At a point B, 2 m higher than A, the cross-sectional area of the pipe is half that at A. Treating the water as ideal, with density $1000\\ \\mathrm{kg\\,m^{-3}}$ and $g = 10\\ \\mathrm{m\\,s^{-2}}$, the pressure at B is",
+    "options": [
+      "$1.44 \\times 10^5$ Pa",
+      "$1.30 \\times 10^5$ Pa",
+      "$1.24 \\times 10^5$ Pa",
+      "$1.36 \\times 10^5$ Pa"
+    ],
+    "answer": 2,
+    "explanation": "Continuity gives $v_B = 4\\ \\mathrm{m\\,s^{-1}}$; then $p_B = 1.5 \\times 10^5 - \\frac{1}{2} \\times 1000 \\times (16 - 4) - 1000 \\times 10 \\times 2 = 1.24 \\times 10^5$ Pa."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Water of viscosity $1.0 \\times 10^{-3}$ Pa s flows steadily (streamline flow) through a horizontal tube 50 cm long with an internal radius of 1 mm, under a pressure difference of 1000 Pa between its ends. By Poiseuille's equation, the volume of water flowing through it each second is about",
+    "options": [
+      "$1.57\\ \\mathrm{cm^3}$",
+      "$3.14\\ \\mathrm{cm^3}$",
+      "$0.39\\ \\mathrm{cm^3}$",
+      "$0.79\\ \\mathrm{cm^3}$"
+    ],
+    "answer": 3,
+    "explanation": "$V = \\frac{\\pi p r^4}{8\\eta l} = \\frac{\\pi \\times 1000 \\times 10^{-12}}{8 \\times 10^{-3} \\times 0.5} = 7.85 \\times 10^{-7}\\ \\mathrm{m^3}$, about $0.79\\ \\mathrm{cm^3}$ each second."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A small steel ball falls at a terminal velocity $v$ through a liquid. In a second liquid of the same density but twice the viscosity, its terminal velocity is",
+    "options": [
+      "$2v$",
+      "$\\frac{v}{2}$",
+      "$\\frac{v}{4}$",
+      "$v$"
+    ],
+    "answer": 1,
+    "explanation": "Terminal velocity $\\frac{2r^2(\\rho - \\sigma)g}{9\\eta}$ is inversely proportional to the viscosity, so it halves."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A thermocouple thermometer measures temperature by means of the",
+    "options": [
+      "change in length of a metal wire",
+      "change in pressure of a gas kept at constant volume",
+      "change in resistance of a platinum wire",
+      "emf set up when its two junctions are at different temperatures"
+    ],
+    "answer": 3,
+    "explanation": "A thermocouple uses the thermoelectric (Seebeck) emf between two junctions of different metals kept at different temperatures."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The reading of a certain temperature on the Fahrenheit scale is 40 degrees higher than its reading on the Celsius scale. The temperature is",
+    "options": [
+      "10 °C",
+      "8 °C",
+      "4.4 °C",
+      "50 °C"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{9}{5}C + 32 = C + 40$ gives $0.8C = 8$, so $C = 10$ °C (which is 50 °F)."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The resistance of a platinum wire varies with Celsius temperature $t$ as $R_t = R_0(1 + \\alpha t)$, where $R_0 = 10\\ \\Omega$ and $\\alpha = 4 \\times 10^{-3}$ per °C. When its resistance is $12\\ \\Omega$, the temperature is",
+    "options": [
+      "500 °C",
+      "20 °C",
+      "50 °C",
+      "80 °C"
+    ],
+    "answer": 2,
+    "explanation": "$t = \\frac{R_t - R_0}{R_0 \\alpha} = \\frac{2}{10 \\times 4 \\times 10^{-3}} = 50$ °C."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "On the ideal-gas temperature scale, absolute zero is the temperature at which",
+    "options": [
+      "pure water freezes at standard pressure",
+      "every substance shrinks to zero volume",
+      "mercury freezes",
+      "the pressure of an ideal gas kept at constant volume would become zero"
+    ],
+    "answer": 3,
+    "explanation": "Extending the straight pressure-temperature line of an ideal gas at constant volume to zero pressure gives absolute zero, 0 K."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Mercury is widely used in liquid-in-glass thermometers. Which of the following is NOT a reason for this choice?",
+    "options": [
+      "It has a high specific heat capacity",
+      "It does not wet glass",
+      "It is opaque and shiny, so the thread is easy to see",
+      "It stays liquid over a wide range of temperatures"
+    ],
+    "answer": 0,
+    "explanation": "Mercury has a low specific heat capacity, which is an advantage because it takes little heat from the body being measured."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In very cold polar regions an alcohol thermometer is used rather than a mercury thermometer because alcohol",
+    "options": [
+      "expands less than mercury for each degree",
+      "has a higher boiling point than mercury",
+      "has a much lower freezing point than mercury",
+      "conducts heat better than mercury"
+    ],
+    "answer": 2,
+    "explanation": "Mercury freezes at about −39 °C, while alcohol stays liquid far below that, so it can still read very low temperatures."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The cubical expansivity of a metal is $6 \\times 10^{-5}$ per °C. A rod of this metal, 2 m long, is heated through 50 °C. Its length increases by",
+    "options": [
+      "6 mm",
+      "2 mm",
+      "4 mm",
+      "0.67 mm"
+    ],
+    "answer": 1,
+    "explanation": "$\\alpha = \\frac{\\gamma}{3} = 2 \\times 10^{-5}$ per °C, so $\\Delta l = 2 \\times 2 \\times 10^{-5} \\times 50 = 2 \\times 10^{-3}$ m $= 2$ mm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A steel wire is fixed taut, with negligible tension, between two rigid supports at 30 °C. Young's modulus of steel is $2 \\times 10^{11}$ Pa and its linear expansivity is $1.2 \\times 10^{-5}$ per °C. When the temperature falls to 10 °C, the tensile stress in the wire is",
+    "options": [
+      "$2.4 \\times 10^7$ Pa",
+      "$9.6 \\times 10^7$ Pa",
+      "$4.8 \\times 10^7$ Pa",
+      "$7.2 \\times 10^7$ Pa"
+    ],
+    "answer": 2,
+    "explanation": "The wire is kept from shortening by the strain $\\alpha\\Delta\\theta$, so the stress is $Y\\alpha\\Delta\\theta = 2 \\times 10^{11} \\times 1.2 \\times 10^{-5} \\times 20 = 4.8 \\times 10^7$ Pa."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A metal plate has a circular hole of radius 2 cm. The linear expansivity of the metal is $2 \\times 10^{-5}$ per °C. When the plate is heated uniformly through 125 °C, the area of the hole increases by",
+    "options": [
+      "$0.02\\pi\\ \\mathrm{cm^2}$",
+      "$0.01\\pi\\ \\mathrm{cm^2}$",
+      "$0.04\\pi\\ \\mathrm{cm^2}$",
+      "$0.03\\pi\\ \\mathrm{cm^2}$"
+    ],
+    "answer": 0,
+    "explanation": "The hole expands like the metal that would fill it: $\\Delta A = \\pi r^2 \\times 2\\alpha\\Delta\\theta = 4\\pi \\times 2 \\times 2 \\times 10^{-5} \\times 125 = 0.02\\pi\\ \\mathrm{cm^2}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A liquid stands in a cylindrical metal can. The linear expansivity of the metal is $1.5 \\times 10^{-5}$ per °C. When the can and the liquid are warmed together, the depth of the liquid in the can does not change. The cubical expansivity of the liquid is",
+    "options": [
+      "$4.5 \\times 10^{-5}$ per °C",
+      "$1.5 \\times 10^{-5}$ per °C",
+      "$7.5 \\times 10^{-6}$ per °C",
+      "$3 \\times 10^{-5}$ per °C"
+    ],
+    "answer": 3,
+    "explanation": "Depth $= \\frac{V}{A}$; the volume grows by the fraction $\\gamma\\Delta\\theta$ and the base area by $2\\alpha\\Delta\\theta$, so the depth is unchanged when $\\gamma = 2\\alpha = 3 \\times 10^{-5}$ per °C."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Steel rods can be set in concrete to strengthen it without the concrete cracking as the temperature changes, because steel and concrete have nearly the same",
+    "options": [
+      "density",
+      "linear expansivity",
+      "specific heat capacity",
+      "thermal conductivity"
+    ],
+    "answer": 1,
+    "explanation": "With nearly equal expansivities the steel and the concrete expand and contract together, so no large stresses build up between them."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "One end of a long steel bridge is often rested on rollers so that",
+    "options": [
+      "the bridge can be moved away during floods",
+      "the bridge can carry heavier loads",
+      "the bridge stays at the same temperature as the ground",
+      "the bridge can expand and contract freely as its temperature changes"
+    ],
+    "answer": 3,
+    "explanation": "Rollers let the bridge lengthen in summer and shorten in winter without pushing on its supports."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A solid metal block hangs from a spring balance, fully immersed in a liquid. The cubical expansivity of the liquid is greater than that of the metal. When the liquid and the block are warmed together, the reading of the balance",
+    "options": [
+      "decreases",
+      "stays the same",
+      "increases",
+      "first decreases and then increases"
+    ],
+    "answer": 2,
+    "explanation": "The upthrust $V\\rho g$ changes in the ratio $\\frac{1 + \\gamma_s\\Delta\\theta}{1 + \\gamma_l\\Delta\\theta}$, which is less than 1, so the upthrust falls and the balance reads more."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The superficial (area) expansivity of a solid is $3.6 \\times 10^{-5}$ per °C. Its cubical expansivity is",
+    "options": [
+      "$7.2 \\times 10^{-5}$ per °C",
+      "$5.4 \\times 10^{-5}$ per °C",
+      "$1.8 \\times 10^{-5}$ per °C",
+      "$1.08 \\times 10^{-4}$ per °C"
+    ],
+    "answer": 1,
+    "explanation": "$\\alpha = \\frac{\\beta}{2} = 1.8 \\times 10^{-5}$ per °C, so $\\gamma = 3\\alpha = 5.4 \\times 10^{-5}$ per °C."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "At 0 °C a brass rod is 100.00 cm long and a steel rod is 100.04 cm long. The linear expansivities of brass and steel are $2.0 \\times 10^{-5}$ and $1.2 \\times 10^{-5}$ per °C. The two rods have equal lengths at about",
+    "options": [
+      "50 °C",
+      "20 °C",
+      "33 °C",
+      "12.5 °C"
+    ],
+    "answer": 0,
+    "explanation": "The brass gains on the steel by about $100 \\times (2.0 - 1.2) \\times 10^{-5} = 8 \\times 10^{-4}$ cm per °C, so it makes up 0.04 cm in about $\\frac{0.04}{8 \\times 10^{-4}} = 50$ °C."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Taking 0 °C as 273 K, the Celsius temperature at which the absolute temperature of a body is twice what it is at 27 °C is",
+    "options": [
+      "327 °C",
+      "54 °C",
+      "600 °C",
+      "300 °C"
+    ],
+    "answer": 0,
+    "explanation": "27 °C is 300 K; twice that is 600 K, which is $600 - 273 = 327$ °C."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A solid copper sphere and a hollow copper sphere have the same outer radius at 20 °C. Both are heated to 80 °C. Compared with the solid sphere, the outer volume of the hollow sphere increases by",
+    "options": [
+      "a smaller amount",
+      "a larger amount",
+      "the same amount",
+      "nothing, because the cavity shrinks"
+    ],
+    "answer": 2,
+    "explanation": "A cavity expands exactly as the material that would fill it, so the outer size of a hollow body changes just as that of a solid one of the same material."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Most solids expand when heated because",
+    "options": [
+      "each atom swells to a larger size",
+      "as the atoms vibrate more strongly, the lopsided shape of the force between neighbouring atoms makes their average separation larger",
+      "the mass of the solid increases slightly",
+      "the atoms stop vibrating and drift apart"
+    ],
+    "answer": 1,
+    "explanation": "The interatomic potential is not symmetric: it rises steeply for close approach and gently for separation, so larger vibrations shift the mean spacing outward."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A constant-volume thermometer containing an ideal gas shows a pressure of $1.00 \\times 10^5$ Pa at 0 °C. Taking 0 °C as 273 K, the pressure it shows at 91 °C is about",
+    "options": [
+      "$1.09 \\times 10^5$ Pa",
+      "$1.25 \\times 10^5$ Pa",
+      "$0.75 \\times 10^5$ Pa",
+      "$1.33 \\times 10^5$ Pa"
+    ],
+    "answer": 3,
+    "explanation": "At constant volume $p \\propto T$: $p = 1.00 \\times 10^5 \\times \\frac{364}{273} = 1.33 \\times 10^5$ Pa."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of the following is NOT used as a thermometric property?",
+    "options": [
+      "The mass of a fixed quantity of liquid",
+      "The length of a mercury thread in a glass capillary",
+      "The electrical resistance of a platinum wire",
+      "The pressure of a gas kept at constant volume"
+    ],
+    "answer": 0,
+    "explanation": "A thermometric property must change steadily with temperature; the mass of a fixed quantity of liquid does not change at all."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Taking 1 calorie as 4.2 J, a quantity of heat of 840 J is equal to",
+    "options": [
+      "3528 cal",
+      "200 cal",
+      "20 cal",
+      "2000 cal"
+    ],
+    "answer": 1,
+    "explanation": "$\\frac{840}{4.2} = 200$ cal."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Hot water at 80 °C is mixed with cold water at 20 °C in an insulated vessel of negligible heat capacity, and the mixture settles at 35 °C. The ratio of the mass of hot water to the mass of cold water is",
+    "options": [
+      "3 : 1",
+      "1 : 4",
+      "4 : 1",
+      "1 : 3"
+    ],
+    "answer": 3,
+    "explanation": "$m_h(80 - 35) = m_c(35 - 20)$, so $\\frac{m_h}{m_c} = \\frac{15}{45} = \\frac{1}{3}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Taking 1 cal = 4.2 J, a specific latent heat of vaporisation of 540 cal per g is equal to about",
+    "options": [
+      "$2.27 \\times 10^{3}\\ \\mathrm{J\\,kg^{-1}}$",
+      "$5.4 \\times 10^{5}\\ \\mathrm{J\\,kg^{-1}}$",
+      "$2.27 \\times 10^{6}\\ \\mathrm{J\\,kg^{-1}}$",
+      "$1.29 \\times 10^{5}\\ \\mathrm{J\\,kg^{-1}}$"
+    ],
+    "answer": 2,
+    "explanation": "$540\\ \\mathrm{cal\\,g^{-1}} = 540 \\times 4.2 \\times 1000\\ \\mathrm{J\\,kg^{-1}} \\approx 2.27 \\times 10^6\\ \\mathrm{J\\,kg^{-1}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Steam at 100 °C and ice at 0 °C are mixed in an insulated vessel of negligible heat capacity, and everything ends as water at 40 °C. Taking the latent heat of vaporisation as 540 cal per g, the latent heat of fusion as 80 cal per g and the specific heat capacity of water as 1 cal per g per °C, the ratio of the mass of steam to the mass of ice is",
+    "options": [
+      "5 : 1",
+      "2 : 9",
+      "1 : 3",
+      "1 : 5"
+    ],
+    "answer": 3,
+    "explanation": "Each gram of steam gives $540 + 60 = 600$ cal and each gram of ice takes $80 + 40 = 120$ cal, so $m_s : m_i = 120 : 600 = 1 : 5$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A body is made of 2 kg of aluminium (specific heat capacity $900\\ \\mathrm{J\\,kg^{-1}\\,K^{-1}}$) firmly joined to 1 kg of copper (specific heat capacity $400\\ \\mathrm{J\\,kg^{-1}\\,K^{-1}}$). The heat capacity of the body is",
+    "options": [
+      "$1300\\ \\mathrm{J\\,K^{-1}}$",
+      "$2200\\ \\mathrm{J\\,K^{-1}}$",
+      "$3900\\ \\mathrm{J\\,K^{-1}}$",
+      "$733\\ \\mathrm{J\\,K^{-1}}$"
+    ],
+    "answer": 1,
+    "explanation": "Heat capacities add: $2 \\times 900 + 1 \\times 400 = 2200\\ \\mathrm{J\\,K^{-1}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a continuous-flow calorimeter, water flows steadily past an electric heater and its temperature rises by 5 °C. With a flow of 10 g per second the heater power needed is 230 W; with 20 g per second and the same temperature rise it is 440 W. The heat lost to the surroundings each second is the same in both runs. The specific heat capacity of water found from these results is",
+    "options": [
+      "$4600\\ \\mathrm{J\\,kg^{-1}\\,K^{-1}}$",
+      "$4400\\ \\mathrm{J\\,kg^{-1}\\,K^{-1}}$",
+      "$4200\\ \\mathrm{J\\,kg^{-1}\\,K^{-1}}$",
+      "$2100\\ \\mathrm{J\\,kg^{-1}\\,K^{-1}}$"
+    ],
+    "answer": 2,
+    "explanation": "Subtracting the two runs removes the loss: $440 - 230 = (0.020 - 0.010) \\times c \\times 5$, so $c = \\frac{210}{0.05} = 4200\\ \\mathrm{J\\,kg^{-1}\\,K^{-1}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Ice at 0 °C is to be melted at a steady rate of 3 kg per hour. Taking the specific latent heat of fusion of ice as $3.36 \\times 10^5\\ \\mathrm{J\\,kg^{-1}}$ and ignoring losses, the heating power needed is",
+    "options": [
+      "280 W",
+      "560 W",
+      "93.3 W",
+      "1008 W"
+    ],
+    "answer": 0,
+    "explanation": "$P = \\frac{3 \\times 3.36 \\times 10^5}{3600} = 280$ W."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Water at 40 °C is added to 20 g of ice at 0 °C in an insulated vessel of negligible heat capacity. Taking the latent heat of fusion of ice as 80 cal per g and the specific heat capacity of water as 1 cal per g per °C, the mass of water needed so that the ice just melts completely and everything ends at 0 °C is",
+    "options": [
+      "40 g",
+      "20 g",
+      "80 g",
+      "10 g"
+    ],
+    "answer": 0,
+    "explanation": "Heat given by the water equals heat to melt the ice: $m \\times 1 \\times 40 = 20 \\times 80$, so $m = 40$ g."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of the following has the greatest specific heat capacity?",
+    "options": [
+      "Copper",
+      "Water",
+      "Iron",
+      "Mercury"
+    ],
+    "answer": 1,
+    "explanation": "Water's specific heat capacity, about $4200\\ \\mathrm{J\\,kg^{-1}\\,K^{-1}}$, is far above those of the metals listed (a few hundred)."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A car of mass 1000 kg moving at $20\\ \\mathrm{m\\,s^{-1}}$ is braked to rest. All its kinetic energy becomes heat in the brake discs, whose total mass is 8 kg and specific heat capacity $500\\ \\mathrm{J\\,kg^{-1}\\,K^{-1}}$. Ignoring heat losses, the rise in temperature of the discs is",
+    "options": [
+      "100 °C",
+      "25 °C",
+      "50 °C",
+      "5 °C"
+    ],
+    "answer": 2,
+    "explanation": "$\\Delta\\theta = \\frac{\\frac{1}{2} \\times 1000 \\times 20^2}{8 \\times 500} = \\frac{200000}{4000} = 50$ °C."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Taking the specific heat capacities of ice and water as 0.5 and 1 cal per g per °C, and the latent heats of fusion and vaporisation as 80 and 540 cal per g, the heat needed to turn 10 g of ice at −20 °C into steam at 100 °C is",
+    "options": [
+      "7200 cal",
+      "6300 cal",
+      "2000 cal",
+      "7300 cal"
+    ],
+    "answer": 3,
+    "explanation": "$10 \\times (0.5 \\times 20 + 80 + 1 \\times 100 + 540) = 10 \\times 730 = 7300$ cal."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of the following does NOT increase the rate at which water evaporates from wet clothes on a line?",
+    "options": [
+      "A rise in the humidity of the air",
+      "A rise in the temperature of the air",
+      "A wind blowing over the clothes",
+      "Spreading the clothes out fully"
+    ],
+    "answer": 0,
+    "explanation": "More humid air already holds more water vapour, so evaporation slows; warmth, wind and a larger exposed area all speed it up."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "At a place high in the mountains, water boils at a temperature below 100 °C because",
+    "options": [
+      "the air there is colder",
+      "gravity there is weaker",
+      "the air there contains less oxygen",
+      "the atmospheric pressure there is lower"
+    ],
+    "answer": 3,
+    "explanation": "The boiling point is the temperature at which the vapour pressure equals the outside pressure; lower air pressure means a lower boiling point."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The specific heat capacity of a substance varies with Celsius temperature $t$ as $c = (0.2 + 0.002t)$ cal per g per °C. The heat needed to warm 100 g of it from 0 °C to 100 °C is",
+    "options": [
+      "4000 cal",
+      "2000 cal",
+      "3000 cal",
+      "2500 cal"
+    ],
+    "answer": 2,
+    "explanation": "$Q = 100\\int_0^{100}(0.2 + 0.002t)\\,dt = 100\\,(20 + 0.001 \\times 100^2) = 100 \\times 30 = 3000$ cal."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A 100 g copper ball (specific heat capacity $400\\ \\mathrm{J\\,kg^{-1}\\,K^{-1}}$) is taken from an oven and dropped into 200 g of water at 20 °C (specific heat capacity $4200\\ \\mathrm{J\\,kg^{-1}\\,K^{-1}}$) in a vessel of negligible heat capacity. The final temperature is 25 °C. Neglecting losses, the temperature of the oven was",
+    "options": [
+      "105 °C",
+      "130 °C",
+      "125 °C",
+      "150 °C"
+    ],
+    "answer": 1,
+    "explanation": "Heat gained by the water is $0.2 \\times 4200 \\times 5 = 4200$ J, so the ball cooled by $\\frac{4200}{0.1 \\times 400} = 105$ °C, from $25 + 105 = 130$ °C."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The heat absorbed when 1 kg of a solid changes completely into liquid at its melting point, with no change of temperature, is called its",
+    "options": [
+      "specific heat capacity",
+      "specific latent heat of fusion",
+      "heat capacity",
+      "specific latent heat of vaporisation"
+    ],
+    "answer": 1,
+    "explanation": "Heat taken in during melting at constant temperature, per unit mass, is the specific latent heat of fusion."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A copper calorimeter of mass 100 g (specific heat capacity 0.1 cal per g per °C) holds 150 g of water at 50 °C. Then 40 g of ice at 0 °C is added. Taking the latent heat of fusion of ice as 80 cal per g and the specific heat capacity of water as 1 cal per g per °C, and neglecting heat losses, the final temperature is",
+    "options": [
+      "22.6 °C",
+      "30 °C",
+      "20 °C",
+      "24 °C"
+    ],
+    "answer": 3,
+    "explanation": "$(100 \\times 0.1 + 150)(50 - T) = 40 \\times 80 + 40T$ gives $8000 - 160T = 3200 + 40T$, so $T = 24$ °C."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Assertion: Places near the sea have smaller daily and yearly ranges of temperature than places far inland. Reason: Water has a high specific heat capacity.",
+    "options": [
+      "Both assertion and reason are true, and the reason explains the assertion",
+      "Both assertion and reason are true, but the reason does not explain the assertion",
+      "The assertion is true, but the reason is false",
+      "The assertion is false, but the reason is true"
+    ],
+    "answer": 0,
+    "explanation": "Because water has a high specific heat capacity, the sea warms and cools slowly and keeps the temperature of nearby land from swinging widely."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "100 g of pure water is supercooled to −10 °C in a clean insulated container. It is then disturbed, part of it freezes suddenly, and the whole settles at 0 °C. Taking the specific heat capacity of the supercooled water as 1 cal per g per °C and the latent heat of fusion as 80 cal per g, the mass of ice formed is",
+    "options": [
+      "12.5 g",
+      "87.5 g",
+      "25 g",
+      "1.25 g"
+    ],
+    "answer": 0,
+    "explanation": "The latent heat given out by the freezing part warms all the water from −10 °C to 0 °C: $80m = 100 \\times 1 \\times 10$, so $m = 12.5$ g."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The dimensional formula of specific heat capacity is",
+    "options": [
+      "$[ML^2T^{-2}K^{-1}]$",
+      "$[L^2T^{-2}]$",
+      "$[L^2T^{-2}K^{-1}]$",
+      "$[MLT^{-2}K^{-1}]$"
+    ],
+    "answer": 2,
+    "explanation": "$c = \\frac{Q}{m\\Delta\\theta}$ has dimensions $\\frac{[ML^2T^{-2}]}{[M][K]} = [L^2T^{-2}K^{-1}]$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Heat is supplied to 0.1 kg of a liquid, and the graph of its temperature against the heat supplied is a straight line of slope $0.005\\ \\mathrm{K\\,J^{-1}}$. The specific heat capacity of the liquid is",
+    "options": [
+      "$200\\ \\mathrm{J\\,kg^{-1}\\,K^{-1}}$",
+      "$20000\\ \\mathrm{J\\,kg^{-1}\\,K^{-1}}$",
+      "$500\\ \\mathrm{J\\,kg^{-1}\\,K^{-1}}$",
+      "$2000\\ \\mathrm{J\\,kg^{-1}\\,K^{-1}}$"
+    ],
+    "answer": 3,
+    "explanation": "The slope is $\\frac{\\Delta\\theta}{Q} = \\frac{1}{mc}$, so $c = \\frac{1}{0.1 \\times 0.005} = 2000\\ \\mathrm{J\\,kg^{-1}\\,K^{-1}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a Joule-type experiment, a 21 kg load falls through 2 m ten times, each time turning paddles in 0.25 kg of water. Taking $g = 10\\ \\mathrm{m\\,s^{-2}}$, the specific heat capacity of water as $4200\\ \\mathrm{J\\,kg^{-1}\\,K^{-1}}$ and assuming all the work heats the water, the rise in temperature of the water is",
+    "options": [
+      "4 °C",
+      "0.4 °C",
+      "1 °C",
+      "8 °C"
+    ],
+    "answer": 0,
+    "explanation": "Work $= 10 \\times 21 \\times 10 \\times 2 = 4200$ J, so $\\Delta\\theta = \\frac{4200}{0.25 \\times 4200} = 4$ °C."
+  }
+]

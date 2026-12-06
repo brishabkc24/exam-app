@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Kinetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For the reaction $\\mathrm{2A + B \\to 3C}$, A is used up at $0.40\\ \\mathrm{mol\\,L^{-1}\\,s^{-1}}$. The rate of the reaction, defined as the rate of change of concentration of any species divided by its stoichiometric coefficient, is",
+    "options": [
+      "$0.40\\ \\mathrm{mol\\,L^{-1}\\,s^{-1}}$",
+      "$0.80\\ \\mathrm{mol\\,L^{-1}\\,s^{-1}}$",
+      "$0.13\\ \\mathrm{mol\\,L^{-1}\\,s^{-1}}$",
+      "$0.20\\ \\mathrm{mol\\,L^{-1}\\,s^{-1}}$"
+    ],
+    "answer": 3,
+    "explanation": "Rate $= -\\frac{1}{2}\\frac{d[\\mathrm{A}]}{dt} = \\frac{0.40}{2} = 0.20\\ \\mathrm{mol\\,L^{-1}\\,s^{-1}}$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Kinetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A first-order reaction has a rate constant of $5.775 \\times 10^{-4}\\ \\mathrm{s^{-1}}$. Its half-life is ($\\ln 2 = 0.693$)",
+    "options": [
+      "20 min",
+      "10 min",
+      "40 min",
+      "1200 min"
+    ],
+    "answer": 0,
+    "explanation": "$t_{1/2} = \\frac{0.693}{k} = \\frac{0.693}{5.775 \\times 10^{-4}} = 1200$ s $= 20$ min."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Kinetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For a second-order gas-phase reaction, the rate is expressed in atm $\\mathrm{s^{-1}}$ and the amounts of the reactants as partial pressures in atm. The unit of the rate constant is",
+    "options": [
+      "$\\mathrm{atm^{-1}\\,s^{-1}}$",
+      "$\\mathrm{atm\\,s^{-1}}$",
+      "$\\mathrm{s^{-1}}$",
+      "$\\mathrm{atm^{-2}\\,s^{-1}}$"
+    ],
+    "answer": 0,
+    "explanation": "Rate $= kp^2$, so $k = \\frac{\\mathrm{atm\\,s^{-1}}}{\\mathrm{atm^2}} = \\mathrm{atm^{-1}\\,s^{-1}}$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Kinetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For a reaction $\\mathrm{A \\to products}$, the half-life doubles when the initial concentration of A is made four times larger. The order of the reaction is",
+    "options": [
+      "0",
+      "$\\frac{1}{2}$",
+      "$\\frac{3}{2}$",
+      "2"
+    ],
+    "answer": 1,
+    "explanation": "$t_{1/2} \\propto [\\mathrm{A}]_0^{\\,1-n}$, so $4^{1-n} = 2$, giving $1 - n = \\frac{1}{2}$ and $n = \\frac{1}{2}$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Kinetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A first-order reaction is 20% complete in 10 min. The percentage of it that is complete in 20 min is",
+    "options": [
+      "40%",
+      "64%",
+      "36%",
+      "32%"
+    ],
+    "answer": 2,
+    "explanation": "In each 10 min the fraction left is multiplied by 0.8, so after 20 min $0.8^2 = 0.64$ is left and 36% has reacted."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Kinetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For a first-order reaction, the ratio of the time needed for 99% completion to the time needed for 90% completion is",
+    "options": [
+      "1.1",
+      "10",
+      "3",
+      "2"
+    ],
+    "answer": 3,
+    "explanation": "$t = \\frac{2.303}{k}\\log\\frac{[\\mathrm{A}]_0}{[\\mathrm{A}]}$: $\\frac{t_{99\\%}}{t_{90\\%}} = \\frac{\\log 100}{\\log 10} = 2$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Kinetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The rate constant of a reaction becomes three times larger when the temperature is raised from 27 °C to 37 °C. The activation energy is about ($R = 8.314\\ \\mathrm{J\\,K^{-1}\\,mol^{-1}}$, $\\ln 3 = 1.0986$)",
+    "options": [
+      "36.9 kJ/mol",
+      "84.9 kJ/mol",
+      "0.91 kJ/mol",
+      "42.5 kJ/mol"
+    ],
+    "answer": 1,
+    "explanation": "$\\ln\\frac{k_2}{k_1} = \\frac{E_a}{R}\\left(\\frac{1}{300} - \\frac{1}{310}\\right)$, so $E_a = \\frac{8.314 \\times 1.0986}{1.075 \\times 10^{-4}} \\approx 84.9$ kJ/mol (temperatures must be in kelvin)."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Kinetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In the Arrhenius equation $k = Ae^{-E_a/RT}$, if the temperature could be raised without limit, the rate constant would approach",
+    "options": [
+      "zero",
+      "the pre-exponential factor $A$",
+      "$\\frac{E_a}{R}$",
+      "an infinitely large value"
+    ],
+    "answer": 1,
+    "explanation": "As $T \\to \\infty$, $\\frac{E_a}{RT} \\to 0$ and $e^{0} = 1$, so $k \\to A$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Kinetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Assertion: the molecularity of a reaction can never be zero. Reason: molecularity is the number of reacting species that collide at the same time in an elementary step. Which is correct?",
+    "options": [
+      "Both are true, and the reason explains the assertion",
+      "Both are true, but the reason does not explain the assertion",
+      "The assertion is true, but the reason is false",
+      "The assertion is false, but the reason is true"
+    ],
+    "answer": 0,
+    "explanation": "At least one species must take part in an elementary step, so molecularity, being a count of colliding species, is a whole number of 1 or more; the reason explains the assertion."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Kinetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For a zero-order reaction, the time needed for the reactant to be used up completely is how many times its half-life?",
+    "options": [
+      "1.5",
+      "4",
+      "2",
+      "10"
+    ],
+    "answer": 2,
+    "explanation": "For zero order $[\\mathrm{A}] = [\\mathrm{A}]_0 - kt$: completion takes $\\frac{[\\mathrm{A}]_0}{k}$ and the half-life is $\\frac{[\\mathrm{A}]_0}{2k}$, a ratio of 2."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Kinetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For a reaction $\\mathrm{A \\to products}$ with rate $= k[\\mathrm{A}]^2$, which plot is a straight line?",
+    "options": [
+      "$[\\mathrm{A}]$ against time",
+      "$\\ln[\\mathrm{A}]$ against time",
+      "$\\frac{1}{[\\mathrm{A}]}$ against time",
+      "$[\\mathrm{A}]^2$ against time"
+    ],
+    "answer": 2,
+    "explanation": "For second order $\\frac{1}{[\\mathrm{A}]} = \\frac{1}{[\\mathrm{A}]_0} + kt$, a straight line of slope $k$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Kinetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Initial rates of $\\mathrm{A + B \\to products}$ at a fixed temperature: $[\\mathrm{A}] = 0.1$, $[\\mathrm{B}] = 0.1$ mol/L, rate $1.0 \\times 10^{-4}$; $[\\mathrm{A}] = 0.2$, $[\\mathrm{B}] = 0.1$, rate $2.0 \\times 10^{-4}$; $[\\mathrm{A}] = 0.1$, $[\\mathrm{B}] = 0.3$, rate $9.0 \\times 10^{-4}\\ \\mathrm{mol\\,L^{-1}\\,s^{-1}}$. The initial rate when $[\\mathrm{A}] = 0.3$ and $[\\mathrm{B}] = 0.2$ mol/L is",
+    "options": [
+      "$1.2 \\times 10^{-3}\\ \\mathrm{mol\\,L^{-1}\\,s^{-1}}$",
+      "$6.0 \\times 10^{-4}\\ \\mathrm{mol\\,L^{-1}\\,s^{-1}}$",
+      "$1.8 \\times 10^{-3}\\ \\mathrm{mol\\,L^{-1}\\,s^{-1}}$",
+      "$3.6 \\times 10^{-3}\\ \\mathrm{mol\\,L^{-1}\\,s^{-1}}$"
+    ],
+    "answer": 0,
+    "explanation": "Doubling A doubles the rate and tripling B makes it 9 times, so rate $= k[\\mathrm{A}][\\mathrm{B}]^2$; the new rate is $1.0 \\times 10^{-4} \\times 3 \\times 2^2 = 1.2 \\times 10^{-3}$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Kinetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of the following does NOT change the rate constant of a given reaction?",
+    "options": [
+      "Raising the temperature",
+      "Doubling the concentrations of the reactants",
+      "Adding a suitable catalyst",
+      "Carrying out the reaction at a much lower temperature"
+    ],
+    "answer": 1,
+    "explanation": "The rate constant depends on temperature and on the reaction path (catalyst), but not on the concentrations of the reactants."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Kinetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The threshold energy of a reaction is 150 kJ/mol and the average energy of the reacting molecules is 90 kJ/mol. The activation energy of the reaction is",
+    "options": [
+      "240 kJ/mol",
+      "150 kJ/mol",
+      "60 kJ/mol",
+      "90 kJ/mol"
+    ],
+    "answer": 2,
+    "explanation": "Activation energy = threshold energy − average energy of the reactants = 150 − 90 = 60 kJ/mol."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Kinetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "When the temperature of a reaction is raised from 20 °C to 50 °C, its rate becomes 27 times larger. Taking the temperature coefficient (ratio of rates for a 10 °C rise) as constant over this range, its value is",
+    "options": [
+      "3",
+      "2",
+      "9",
+      "2.7"
+    ],
+    "answer": 0,
+    "explanation": "The rise is three steps of 10 °C, so $\\mu^3 = 27$ and $\\mu = 3$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Kinetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about a first-order reaction $\\mathrm{A \\to products}$ is NOT correct?",
+    "options": [
+      "Its half-life does not depend on the initial concentration",
+      "Its rate constant has the unit of (time)$^{-1}$",
+      "A plot of $\\ln[\\mathrm{A}]$ against time is a straight line of slope $-k$",
+      "Its rate stays the same as the reaction proceeds"
+    ],
+    "answer": 3,
+    "explanation": "Rate $= k[\\mathrm{A}]$ falls as A is used up; only a zero-order reaction has a constant rate."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Kinetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A plot of $\\log_{10} k$ against $\\frac{1}{T}$ for a reaction is a straight line of slope $-5000$ K. The activation energy is about ($R = 8.314\\ \\mathrm{J\\,K^{-1}\\,mol^{-1}}$)",
+    "options": [
+      "95.7 kJ/mol",
+      "41.6 kJ/mol",
+      "11.5 kJ/mol",
+      "191 kJ/mol"
+    ],
+    "answer": 0,
+    "explanation": "$\\log_{10} k = \\log_{10} A - \\frac{E_a}{2.303RT}$, so $E_a = 2.303 \\times 8.314 \\times 5000 \\approx 95.7$ kJ/mol."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Kinetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "When a reaction takes place in several steps, its overall rate is decided mainly by",
+    "options": [
+      "the fastest step",
+      "the first step, whatever its speed",
+      "the slowest step",
+      "the last step, whatever its speed"
+    ],
+    "answer": 2,
+    "explanation": "The slowest (rate-determining) step limits how fast products can form."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Kinetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A first-order reaction has $k = 0.0693\\ \\mathrm{min^{-1}}$. If the initial concentration of the reactant is 0.80 mol/L, its concentration after 30 min is ($\\ln 2 = 0.693$)",
+    "options": [
+      "0.20 mol/L",
+      "0.27 mol/L",
+      "0.40 mol/L",
+      "0.10 mol/L"
+    ],
+    "answer": 3,
+    "explanation": "$t_{1/2} = \\frac{0.693}{0.0693} = 10$ min; 30 min is three half-lives, so $0.80 \\times \\frac{1}{8} = 0.10$ mol/L."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Kinetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The concentration of a reactant falls from 0.50 mol/L to 0.38 mol/L in 20 min. The average rate at which it is used up over this time is",
+    "options": [
+      "$1.0 \\times 10^{-4}\\ \\mathrm{mol\\,L^{-1}\\,s^{-1}}$",
+      "$6.0 \\times 10^{-3}\\ \\mathrm{mol\\,L^{-1}\\,s^{-1}}$",
+      "$1.9 \\times 10^{-2}\\ \\mathrm{mol\\,L^{-1}\\,s^{-1}}$",
+      "$2.0 \\times 10^{-3}\\ \\mathrm{mol\\,L^{-1}\\,s^{-1}}$"
+    ],
+    "answer": 0,
+    "explanation": "Average rate $= \\frac{0.50 - 0.38}{20 \\times 60} = \\frac{0.12}{1200} = 1.0 \\times 10^{-4}\\ \\mathrm{mol\\,L^{-1}\\,s^{-1}}$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Energetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A gas is compressed by 300 J of work done on it, and during the compression it gives out 450 J of heat to its surroundings. The change in the internal energy of the gas is",
+    "options": [
+      "+150 J",
+      "−150 J",
+      "+750 J",
+      "−750 J"
+    ],
+    "answer": 1,
+    "explanation": "$\\Delta U = q + w = (-450) + (+300) = -150$ J."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Energetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "One mole of an ideal gas expands from 1 L to 10 L into a vacuum (free expansion). The work done by the gas is",
+    "options": [
+      "5.74 kJ at 300 K",
+      "equal to the heat it absorbs, $RT\\ln 10$",
+      "−2.30 kJ at 300 K",
+      "zero, because the external pressure is zero"
+    ],
+    "answer": 3,
+    "explanation": "Work against the surroundings is $p_{ext}\\Delta V$, and $p_{ext} = 0$ in a vacuum, so $w = 0$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Energetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The enthalpies of solution of anhydrous $\\mathrm{CuSO_4}$ and of $\\mathrm{CuSO_4 \\cdot 5H_2O}$ in a large amount of water are $-66.5$ and $+11.7$ kJ/mol. The enthalpy change of $\\mathrm{CuSO_4(s) + 5H_2O(l) \\to CuSO_4 \\cdot 5H_2O(s)}$ is",
+    "options": [
+      "−78.2 kJ/mol",
+      "−54.8 kJ/mol",
+      "+78.2 kJ/mol",
+      "+54.8 kJ/mol"
+    ],
+    "answer": 0,
+    "explanation": "Both salts give the same final solution, so by Hess's law the hydration enthalpy is −66.5 − (+11.7) = −78.2 kJ/mol."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Energetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "0.16 g of methane is burnt completely in a bomb calorimeter whose total heat capacity is 2.5 kJ/K, and the temperature rises by 3.56 K. The internal energy change of combustion of methane is (C = 12, H = 1)",
+    "options": [
+      "−8.9 kJ/mol",
+      "−445 kJ/mol",
+      "−890 kJ/mol",
+      "−1780 kJ/mol"
+    ],
+    "answer": 2,
+    "explanation": "Heat released $= 2.5 \\times 3.56 = 8.9$ kJ for $\\frac{0.16}{16} = 0.01$ mol, so $\\Delta U = -890$ kJ/mol (constant volume)."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Energetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A reaction carried out at 27 °C releases 30 kJ of heat to the surroundings at constant pressure. The entropy change of the surroundings is",
+    "options": [
+      "$-100\\ \\mathrm{J\\,K^{-1}}$",
+      "$+1111\\ \\mathrm{J\\,K^{-1}}$",
+      "$+0.1\\ \\mathrm{J\\,K^{-1}}$",
+      "$+100\\ \\mathrm{J\\,K^{-1}}$"
+    ],
+    "answer": 3,
+    "explanation": "$\\Delta S_{surr} = \\frac{q_{surr}}{T} = \\frac{+30000}{300} = +100\\ \\mathrm{J\\,K^{-1}}$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Energetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For a reaction at 300 K, $\\Delta H = -20$ kJ and $\\Delta S_{system} = -50\\ \\mathrm{J\\,K^{-1}}$. The total entropy change (system plus surroundings) and the nature of the reaction are",
+    "options": [
+      "$+16.7\\ \\mathrm{J\\,K^{-1}}$; spontaneous",
+      "$-116.7\\ \\mathrm{J\\,K^{-1}}$; non-spontaneous",
+      "$-50\\ \\mathrm{J\\,K^{-1}}$; non-spontaneous",
+      "$+66.7\\ \\mathrm{J\\,K^{-1}}$; spontaneous"
+    ],
+    "answer": 0,
+    "explanation": "$\\Delta S_{surr} = \\frac{20000}{300} = +66.7$, so $\\Delta S_{total} = 66.7 - 50 = +16.7\\ \\mathrm{J\\,K^{-1}}$; a positive total means the reaction is spontaneous."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Energetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For a reaction, $\\Delta H = -10$ kJ/mol and $\\Delta S = -40\\ \\mathrm{J\\,K^{-1}\\,mol^{-1}}$. At 27 °C, which statement is correct?",
+    "options": [
+      "$\\Delta G = -8.9$ kJ/mol, so the reaction is spontaneous",
+      "$\\Delta G = -22$ kJ/mol, so the reaction is spontaneous",
+      "$\\Delta G = +2$ kJ/mol, so the reaction is not spontaneous",
+      "$\\Delta G = 0$, so the reaction is at equilibrium"
+    ],
+    "answer": 2,
+    "explanation": "$\\Delta G = \\Delta H - T\\Delta S = -10 - 300 \\times (-0.040) = +2$ kJ/mol, which is positive."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Energetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If the standard Gibbs energy change of a reaction at a given temperature is positive, its equilibrium constant at that temperature is",
+    "options": [
+      "greater than 1",
+      "exactly 1",
+      "less than 1",
+      "negative"
+    ],
+    "answer": 2,
+    "explanation": "$\\Delta G^\\circ = -RT\\ln K$; a positive $\\Delta G^\\circ$ needs $\\ln K < 0$, so $0 < K < 1$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Energetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Using the bond energies H–H 436, O=O 498 and O–H 463 kJ/mol, the standard enthalpy of formation of $\\mathrm{H_2O(g)}$ is about",
+    "options": [
+      "−241 kJ/mol",
+      "−482 kJ/mol",
+      "−463 kJ/mol",
+      "+241 kJ/mol"
+    ],
+    "answer": 0,
+    "explanation": "$\\mathrm{H_2 + \\frac{1}{2}O_2 \\to H_2O}$: $\\Delta H = 436 + \\frac{498}{2} - 2(463) = -241$ kJ/mol."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Energetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "One mole of an ideal gas expands isothermally and reversibly. Which quantity is zero for this process?",
+    "options": [
+      "the heat absorbed, $q$",
+      "the work, $w$",
+      "$\\Delta U$ of the gas",
+      "$\\Delta S$ of the gas"
+    ],
+    "answer": 2,
+    "explanation": "The internal energy of an ideal gas depends only on temperature, so $\\Delta U = 0$ and $q = -w \\neq 0$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Energetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For one mole of an ideal gas, $C_{p,m} - C_{v,m}$ equals",
+    "options": [
+      "$R$",
+      "$\\frac{3}{2}R$",
+      "$\\frac{5}{2}R$",
+      "$\\frac{R}{2}$"
+    ],
+    "answer": 0,
+    "explanation": "For an ideal gas $C_p - C_v = R$ per mole (Mayer's relation)."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Energetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The enthalpy of combustion of propane, $\\mathrm{C_3H_8}$, is $-2220$ kJ/mol. Its calorific value (heat released per gram burnt) is about (C = 12, H = 1)",
+    "options": [
+      "50.5 kJ/g",
+      "2220 kJ/g",
+      "74.0 kJ/g",
+      "46.3 kJ/g"
+    ],
+    "answer": 0,
+    "explanation": "Molar mass $= 44$ g/mol, so calorific value $= \\frac{2220}{44} \\approx 50.5$ kJ/g."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Energetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which pair consists of two intensive properties?",
+    "options": [
+      "Temperature and density",
+      "Mass and volume",
+      "Enthalpy and temperature",
+      "Heat capacity and pressure"
+    ],
+    "answer": 0,
+    "explanation": "Temperature and density do not depend on the amount of matter; mass, volume, enthalpy and heat capacity do."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Energetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Ammonium chloride dissolves in water on its own even though the process absorbs heat and the solution cools. The dissolution is spontaneous because",
+    "options": [
+      "$\\Delta H$ is negative for every dissolution",
+      "the entropy of the system decreases on dissolving",
+      "the entropy increase makes $T\\Delta S$ larger than $\\Delta H$, so $\\Delta G$ is negative",
+      "$\\Delta G$ is positive for every spontaneous process"
+    ],
+    "answer": 2,
+    "explanation": "With $\\Delta H > 0$, the process is spontaneous only because $T\\Delta S > \\Delta H$ (the ions become more disordered), making $\\Delta G < 0$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Energetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Given the standard enthalpies of formation $\\mathrm{Fe_2O_3(s)} = -824$, $\\mathrm{CO(g)} = -110.5$ and $\\mathrm{CO_2(g)} = -393.5$ kJ/mol, the enthalpy change of $\\mathrm{Fe_2O_3(s) + 3CO(g) \\to 2Fe(s) + 3CO_2(g)}$ is",
+    "options": [
+      "+25 kJ",
+      "+541 kJ",
+      "−25 kJ",
+      "−283 kJ"
+    ],
+    "answer": 2,
+    "explanation": "$\\Delta H = 3(-393.5) - [(-824) + 3(-110.5)] = -1180.5 + 1155.5 = -25$ kJ (Fe is an element, 0)."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Energetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For $\\mathrm{3O_2(g) \\to 2O_3(g)}$, $\\Delta H^\\circ = +285$ kJ. The standard enthalpy of formation of ozone is",
+    "options": [
+      "+285 kJ/mol",
+      "+95 kJ/mol",
+      "+142.5 kJ/mol",
+      "−142.5 kJ/mol"
+    ],
+    "answer": 2,
+    "explanation": "The equation forms 2 mol of $\\mathrm{O_3}$, so $\\Delta H_f^\\circ = \\frac{285}{2} = +142.5$ kJ/mol."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Energetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The enthalpy of formation of $\\mathrm{H_2O(l)}$ is $-286$ kJ/mol and the enthalpy of vaporisation of water at 298 K is $+44$ kJ/mol. The enthalpy of formation of $\\mathrm{H_2O(g)}$ at 298 K is",
+    "options": [
+      "−330 kJ/mol",
+      "+242 kJ/mol",
+      "−286 kJ/mol",
+      "−242 kJ/mol"
+    ],
+    "answer": 3,
+    "explanation": "Forming liquid then vaporising it: $-286 + 44 = -242$ kJ/mol."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Energetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Zinc reacts with excess dilute sulphuric acid in an open beaker at 300 K, giving 1 mol of hydrogen gas. The work done by the system in pushing back the atmosphere is about ($R = 8.314\\ \\mathrm{J\\,K^{-1}\\,mol^{-1}}$)",
+    "options": [
+      "zero, since the beaker is open",
+      "24.9 kJ",
+      "5.74 kJ",
+      "2.49 kJ"
+    ],
+    "answer": 3,
+    "explanation": "Work $= p\\Delta V = \\Delta n_{gas}RT = 1 \\times 8.314 \\times 300 \\approx 2.49$ kJ."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Energetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "According to the third law of thermodynamics, the entropy of a perfect crystalline substance at absolute zero is",
+    "options": [
+      "equal to its enthalpy",
+      "negative",
+      "at its largest value",
+      "zero"
+    ],
+    "answer": 3,
+    "explanation": "At 0 K a perfect crystal has only one possible arrangement, so its entropy is zero."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Energetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The bond dissociation enthalpy of $\\mathrm{H_2}$ is 436 kJ/mol. The standard enthalpy of formation of atomic hydrogen, H(g), is",
+    "options": [
+      "+436 kJ/mol",
+      "+218 kJ/mol",
+      "−218 kJ/mol",
+      "0"
+    ],
+    "answer": 1,
+    "explanation": "$\\frac{1}{2}\\mathrm{H_2(g) \\to H(g)}$ needs half the bond enthalpy: $\\frac{436}{2} = +218$ kJ/mol."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Electrochemistry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The galvanic cell in which the reaction $\\mathrm{Cu(s) + 2Ag^+(aq) \\to Cu^{2+}(aq) + 2Ag(s)}$ takes place is correctly written as",
+    "options": [
+      "$\\mathrm{Ag\\,|\\,Ag^+\\,\\|\\,Cu^{2+}\\,|\\,Cu}$",
+      "$\\mathrm{Cu^{2+}\\,|\\,Cu\\,\\|\\,Ag\\,|\\,Ag^+}$",
+      "$\\mathrm{Cu\\,|\\,Cu^{2+}\\,\\|\\,Ag^+\\,|\\,Ag}$",
+      "$\\mathrm{Ag^+\\,|\\,Ag\\,\\|\\,Cu\\,|\\,Cu^{2+}}$"
+    ],
+    "answer": 2,
+    "explanation": "Copper is oxidised (anode, written on the left as metal | ion) and silver ions are reduced (cathode, written on the right as ion | metal)."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Electrochemistry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If the standard EMF of a cell reaction is negative, then for that reaction",
+    "options": [
+      "$\\Delta G^\\circ$ is negative and $K$ is greater than 1",
+      "$\\Delta G^\\circ$ is positive and $K$ is greater than 1",
+      "$\\Delta G^\\circ$ is negative and $K$ is less than 1",
+      "$\\Delta G^\\circ$ is positive and $K$ is less than 1"
+    ],
+    "answer": 3,
+    "explanation": "$\\Delta G^\\circ = -nFE^\\circ$ is positive when $E^\\circ < 0$, and $\\Delta G^\\circ = -RT\\ln K > 0$ means $K < 1$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Electrochemistry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For the cell $\\mathrm{Al\\,|\\,Al^{3+}(0.001\\ M)\\,\\|\\,Ni^{2+}(0.1\\ M)\\,|\\,Ni}$ at 25 °C, $E^\\circ(\\mathrm{Al^{3+}/Al}) = -1.66$ V and $E^\\circ(\\mathrm{Ni^{2+}/Ni}) = -0.25$ V. Taking $\\frac{2.303RT}{F} = 0.0591$ V, the EMF of the cell is about",
+    "options": [
+      "1.41 V",
+      "1.38 V",
+      "1.47 V",
+      "1.44 V"
+    ],
+    "answer": 3,
+    "explanation": "$\\mathrm{2Al + 3Ni^{2+} \\to 2Al^{3+} + 3Ni}$, $n = 6$: $E = 1.41 - \\frac{0.0591}{6}\\log\\frac{(10^{-3})^2}{(10^{-1})^3} = 1.41 + 0.0296 \\approx 1.44$ V."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Electrochemistry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Given $E^\\circ(\\mathrm{Cu^{2+}/Cu^+}) = +0.15$ V and $E^\\circ(\\mathrm{Cu^+/Cu}) = +0.52$ V, the standard EMF of $\\mathrm{2Cu^+(aq) \\to Cu^{2+}(aq) + Cu(s)}$, and what it shows, are",
+    "options": [
+      "$+0.37$ V; $\\mathrm{Cu^+}$ disproportionates in water",
+      "$-0.37$ V; $\\mathrm{Cu^+}$ is stable in water",
+      "$+0.67$ V; $\\mathrm{Cu^+}$ disproportionates in water",
+      "$-0.67$ V; $\\mathrm{Cu^+}$ is stable in water"
+    ],
+    "answer": 0,
+    "explanation": "$\\mathrm{Cu^+}$ is reduced to Cu (cathode, +0.52 V) and oxidised to $\\mathrm{Cu^{2+}}$ (anode, +0.15 V): $E^\\circ = 0.52 - 0.15 = +0.37$ V, positive, so the change is spontaneous."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Electrochemistry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The limiting molar conductivities of the ions $\\mathrm{Ca^{2+}}$ and $\\mathrm{Cl^-}$ in water at 25 °C are 119.0 and 76.3$\\ \\mathrm{S\\,cm^2\\,mol^{-1}}$. The limiting molar conductivity of $\\mathrm{CaCl_2}$ is",
+    "options": [
+      "$195.3\\ \\mathrm{S\\,cm^2\\,mol^{-1}}$",
+      "$314.3\\ \\mathrm{S\\,cm^2\\,mol^{-1}}$",
+      "$271.6\\ \\mathrm{S\\,cm^2\\,mol^{-1}}$",
+      "$390.6\\ \\mathrm{S\\,cm^2\\,mol^{-1}}$"
+    ],
+    "answer": 2,
+    "explanation": "By Kohlrausch's law, $\\Lambda_m^\\circ(\\mathrm{CaCl_2}) = \\lambda^\\circ(\\mathrm{Ca^{2+}}) + 2\\lambda^\\circ(\\mathrm{Cl^-}) = 119.0 + 152.6 = 271.6\\ \\mathrm{S\\,cm^2\\,mol^{-1}}$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Electrochemistry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A conductivity cell has two electrodes, each of area 2.0 $\\mathrm{cm^2}$, placed 1.5 cm apart. When filled with a solution it shows a resistance of 50 Ω. The conductivity of the solution is",
+    "options": [
+      "$0.0267\\ \\mathrm{S\\,cm^{-1}}$",
+      "$6.7 \\times 10^{-3}\\ \\mathrm{S\\,cm^{-1}}$",
+      "$1.5\\ \\mathrm{S\\,cm^{-1}}$",
+      "$0.015\\ \\mathrm{S\\,cm^{-1}}$"
+    ],
+    "answer": 3,
+    "explanation": "Cell constant $= \\frac{l}{A} = \\frac{1.5}{2.0} = 0.75\\ \\mathrm{cm^{-1}}$, so $\\kappa = \\frac{0.75}{50} = 0.015\\ \\mathrm{S\\,cm^{-1}}$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Electrochemistry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The SI unit of molar conductivity is",
+    "options": [
+      "$\\mathrm{S\\,m^{-1}}$",
+      "$\\mathrm{S\\,m^2\\,mol^{-1}}$",
+      "$\\mathrm{S\\,m\\,mol^{-1}}$",
+      "$\\mathrm{S\\,m^{-2}\\,mol}$"
+    ],
+    "answer": 1,
+    "explanation": "$\\Lambda_m = \\frac{\\kappa}{c}$ with $\\kappa$ in $\\mathrm{S\\,m^{-1}}$ and $c$ in $\\mathrm{mol\\,m^{-3}}$ gives $\\mathrm{S\\,m^2\\,mol^{-1}}$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Electrochemistry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A current of 10 A is passed through acidified water. The time needed to set free 5.6 L of oxygen, measured at STP, at the anode is (1 F = 96500 C, molar volume at STP = 22.4 L)",
+    "options": [
+      "4825 s",
+      "19300 s",
+      "2412.5 s",
+      "9650 s"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{5.6}{22.4} = 0.25$ mol $\\mathrm{O_2}$ needs $0.25 \\times 4 = 1$ F $= 96500$ C; $t = \\frac{96500}{10} = 9650$ s."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Electrochemistry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The electrochemical equivalent of copper when it is deposited from $\\mathrm{CuSO_4}$ solution is (Cu = 63.5, 1 F = 96500 C)",
+    "options": [
+      "$6.58 \\times 10^{-4}$ g/C",
+      "$1.52 \\times 10^{-3}$ g/C",
+      "31.75 g/C",
+      "$3.29 \\times 10^{-4}$ g/C"
+    ],
+    "answer": 3,
+    "explanation": "$Z = \\frac{\\text{equivalent mass}}{F} = \\frac{63.5/2}{96500} = 3.29 \\times 10^{-4}$ g/C."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Electrochemistry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the standard hydrogen electrode is NOT correct?",
+    "options": [
+      "The platinum metal itself is oxidised in the electrode reaction",
+      "Its potential is taken as zero by convention",
+      "Hydrogen gas at 1 bar is bubbled over platinum dipped in a solution of $\\mathrm{H^+}$ ions of unit activity",
+      "It can act as either the anode or the cathode, depending on the other electrode"
+    ],
+    "answer": 0,
+    "explanation": "Platinum is only an inert conductor and catalyst; the reaction is $\\mathrm{2H^+ + 2e^- \\rightleftharpoons H_2}$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Electrochemistry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The standard reduction potentials of $\\mathrm{Li^+/Li}$, $\\mathrm{K^+/K}$, $\\mathrm{Na^+/Na}$ and $\\mathrm{Mg^{2+}/Mg}$ are $-3.04$, $-2.93$, $-2.71$ and $-2.37$ V. The strongest reducing agent in aqueous solution among these metals is",
+    "options": [
+      "potassium",
+      "sodium",
+      "magnesium",
+      "lithium"
+    ],
+    "answer": 3,
+    "explanation": "The most negative reduction potential means the greatest tendency to lose electrons, so lithium is the strongest reducing agent in water."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Electrochemistry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In the electrochemical rusting of iron in moist, slightly acidic air, the reaction at the cathodic region is",
+    "options": [
+      "$\\mathrm{Fe \\to Fe^{2+} + 2e^-}$",
+      "$\\mathrm{Fe^{2+} + 2e^- \\to Fe}$",
+      "$\\mathrm{2H_2O \\to O_2 + 4H^+ + 4e^-}$",
+      "$\\mathrm{O_2 + 4H^+ + 4e^- \\to 2H_2O}$"
+    ],
+    "answer": 3,
+    "explanation": "Iron is oxidised at the anodic region; the electrons reduce oxygen at the cathodic region."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Electrochemistry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "At 25 °C the concentration of $\\mathrm{Cu^{2+}}$ ions around a copper electrode is made ten times larger. The reduction potential of the electrode ($\\frac{2.303RT}{F} = 0.0591$ V)",
+    "options": [
+      "rises by about 0.0591 V",
+      "falls by about 0.0296 V",
+      "does not change",
+      "rises by about 0.0296 V"
+    ],
+    "answer": 3,
+    "explanation": "$E = E^\\circ + \\frac{0.0591}{2}\\log[\\mathrm{Cu^{2+}}]$, so a tenfold rise adds $\\frac{0.0591}{2} \\approx 0.0296$ V."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Electrochemistry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of the following is a secondary (rechargeable) cell?",
+    "options": [
+      "Leclanché dry cell",
+      "Nickel–cadmium cell",
+      "Mercury cell",
+      "Daniell cell"
+    ],
+    "answer": 1,
+    "explanation": "In a nickel–cadmium cell the electrode reactions can be reversed by passing current, so it can be recharged; the others are primary cells."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Electrochemistry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The mercury cell gives a nearly constant voltage of about 1.35 V over its whole life because",
+    "options": [
+      "mercury has the highest reduction potential of all metals",
+      "it is recharged continuously while in use",
+      "its overall reaction involves no ions in solution whose concentrations change",
+      "its electrolyte is pure liquid mercury"
+    ],
+    "answer": 2,
+    "explanation": "The overall reaction $\\mathrm{Zn + HgO \\to ZnO + Hg}$ has only solids and liquid mercury, so no concentration term enters the Nernst equation."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Electrochemistry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For a hydrogen–oxygen fuel cell at 298 K, $\\Delta G^\\circ = -237$ kJ and $\\Delta H^\\circ = -286$ kJ per mole of water formed. The maximum (thermodynamic) efficiency of the cell is about",
+    "options": [
+      "100%",
+      "83%",
+      "17%",
+      "121%"
+    ],
+    "answer": 1,
+    "explanation": "Efficiency $= \\frac{\\Delta G^\\circ}{\\Delta H^\\circ} = \\frac{237}{286} \\approx 0.83$, i.e. 83%."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Electrochemistry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A 0.05 M solution of an electrolyte has a molar conductivity of $100\\ \\mathrm{S\\,cm^2\\,mol^{-1}}$. When it fills a conductivity cell of cell constant $1.0\\ \\mathrm{cm^{-1}}$, its resistance is",
+    "options": [
+      "5 Ω",
+      "200 Ω",
+      "20 Ω",
+      "2000 Ω"
+    ],
+    "answer": 1,
+    "explanation": "$\\kappa = \\frac{\\Lambda_m c}{1000} = \\frac{100 \\times 0.05}{1000} = 5 \\times 10^{-3}\\ \\mathrm{S\\,cm^{-1}}$; $R = \\frac{G^*}{\\kappa} = \\frac{1.0}{5 \\times 10^{-3}} = 200$ Ω."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Electrochemistry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a working Daniell cell, the negative ions of the salt bridge move towards",
+    "options": [
+      "the copper half-cell, where $\\mathrm{Cu^{2+}}$ ions are being removed",
+      "the zinc half-cell, where $\\mathrm{Zn^{2+}}$ ions are being formed",
+      "the zinc half-cell, where $\\mathrm{Zn^{2+}}$ ions are being removed",
+      "neither half-cell, since only electrons move in a cell"
+    ],
+    "answer": 1,
+    "explanation": "Zinc dissolves as $\\mathrm{Zn^{2+}}$, building positive charge in the anode compartment, so anions from the salt bridge move there to keep it neutral."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Electrochemistry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A calomel electrode, often used as a reference electrode, contains",
+    "options": [
+      "mercury in contact with mercury(I) chloride and a potassium chloride solution",
+      "silver coated with silver chloride in a potassium chloride solution",
+      "platinum with hydrogen gas in 1 M hydrochloric acid",
+      "zinc dipped in zinc chloride solution"
+    ],
+    "answer": 0,
+    "explanation": "Calomel is $\\mathrm{Hg_2Cl_2}$; the electrode is $\\mathrm{Hg\\,|\\,Hg_2Cl_2(s)\\,|\\,KCl(aq)}$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Electrochemistry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Given $E^\\circ(\\mathrm{Ag^+/Ag}) = +0.80$ V and $E^\\circ(\\mathrm{AgCl/Ag,Cl^-}) = +0.22$ V, the solubility product of AgCl at 25 °C is about ($\\frac{2.303RT}{F} = 0.0591$ V, $10^{0.19} = 1.55$)",
+    "options": [
+      "$6.5 \\times 10^{9}$",
+      "$1.5 \\times 10^{-10}$",
+      "$1.2 \\times 10^{-5}$",
+      "$2.4 \\times 10^{-20}$"
+    ],
+    "answer": 1,
+    "explanation": "For $\\mathrm{AgCl(s) \\rightleftharpoons Ag^+ + Cl^-}$, $E^\\circ = 0.22 - 0.80 = -0.58$ V, so $\\log K_{sp} = \\frac{-0.58}{0.0591} = -9.81$ and $K_{sp} \\approx 1.5 \\times 10^{-10}$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Solutions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Liquids A and B form an ideal solution. At a certain temperature the vapour pressures of pure A and pure B are 120 mmHg and 80 mmHg. If the mole fraction of A in the vapour in equilibrium with the liquid is 0.60, the mole fraction of A in the liquid is",
+    "options": [
+      "0.60",
+      "0.69",
+      "0.50",
+      "0.40"
+    ],
+    "answer": 2,
+    "explanation": "$y_A = \\frac{120x_A}{80 + 40x_A} = 0.60$ gives $120x_A = 48 + 24x_A$, so $x_A = 0.50$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Solutions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "0.585 g of NaCl is dissolved in 100 g of water. Assuming complete dissociation, the freezing point of the solution is ($K_f$ of water $= 1.86\\ \\mathrm{K\\,kg\\,mol^{-1}}$; Na = 23, Cl = 35.5)",
+    "options": [
+      "−0.186 °C",
+      "−0.372 °C",
+      "−0.0372 °C",
+      "−3.72 °C"
+    ],
+    "answer": 1,
+    "explanation": "$m = \\frac{0.01}{0.1} = 0.1$ mol/kg and $i = 2$, so $\\Delta T_f = 2 \\times 1.86 \\times 0.1 = 0.372$ K."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Solutions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The osmotic pressure at 37 °C of a 0.02 M aqueous solution of $\\mathrm{CaCl_2}$, assuming complete dissociation, is about ($R = 0.0821$ L atm $\\mathrm{mol^{-1}\\,K^{-1}}$)",
+    "options": [
+      "0.51 atm",
+      "1.02 atm",
+      "0.18 atm",
+      "1.53 atm"
+    ],
+    "answer": 3,
+    "explanation": "$i = 3$, so $\\pi = iCRT = 3 \\times 0.02 \\times 0.0821 \\times 310 \\approx 1.53$ atm."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Solutions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The Henry's law constant of nitrogen in water, defined by $p = K_H x$, is $8.0 \\times 10^{4}$ atm at a certain temperature. When water is kept under nitrogen at a partial pressure of 0.80 atm, the amount of nitrogen dissolved in 1 L of water (55.5 mol of water) is about",
+    "options": [
+      "$1.0 \\times 10^{-5}$ mol",
+      "$1.8 \\times 10^{-7}$ mol",
+      "$5.6 \\times 10^{-2}$ mol",
+      "$5.6 \\times 10^{-4}$ mol"
+    ],
+    "answer": 3,
+    "explanation": "$x = \\frac{0.80}{8.0 \\times 10^{4}} = 1.0 \\times 10^{-5}$; for so small an $x$, $n \\approx x \\times 55.5 = 5.6 \\times 10^{-4}$ mol."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Solutions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Assertion: a 0.1 molal aqueous solution of NaCl freezes at a lower temperature than a 0.1 molal aqueous solution of glucose. Reason: NaCl dissociates in water, so its solution has more solute particles per kilogram of water.",
+    "options": [
+      "Both are true, but the reason does not explain the assertion",
+      "The assertion is true, but the reason is false",
+      "The assertion is false, but the reason is true",
+      "Both are true, and the reason explains the assertion"
+    ],
+    "answer": 3,
+    "explanation": "Freezing-point depression depends on the number of solute particles; NaCl gives nearly twice as many as glucose, which explains the lower freezing point."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Solutions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A mixture of nitric acid and water of one particular composition boils at a constant temperature that is higher than the boiling points of both pure liquids. Such a mixture",
+    "options": [
+      "is a minimum-boiling azeotrope, formed by liquids that show positive deviation from Raoult's law",
+      "is a maximum-boiling azeotrope, formed by liquids that show negative deviation from Raoult's law",
+      "is an ideal solution that obeys Raoult's law",
+      "is a maximum-boiling azeotrope, formed by liquids that show positive deviation from Raoult's law"
+    ],
+    "answer": 1,
+    "explanation": "Strong attraction between the unlike molecules lowers the vapour pressure (negative deviation), giving a vapour-pressure minimum and so a boiling-point maximum."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Solutions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "39 g of benzene ($\\mathrm{C_6H_6}$) is mixed with 46 g of toluene ($\\mathrm{C_7H_8}$) to form an ideal solution. At a temperature where the vapour pressures of pure benzene and pure toluene are 75 mmHg and 22 mmHg, the vapour pressure of the solution is about (C = 12, H = 1)",
+    "options": [
+      "46.3 mmHg",
+      "48.5 mmHg",
+      "97 mmHg",
+      "53 mmHg"
+    ],
+    "answer": 1,
+    "explanation": "Benzene $= \\frac{39}{78} = 0.5$ mol and toluene $= \\frac{46}{92} = 0.5$ mol, so $p = 0.5(75) + 0.5(22) = 48.5$ mmHg."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Solutions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Dissolving 0.5 mol of a non-volatile non-electrolyte in 1 kg of a solvent lowers its freezing point by 2.5 K. The molal depression constant of the solvent is",
+    "options": [
+      "$1.25\\ \\mathrm{K\\,kg\\,mol^{-1}}$",
+      "$2.5\\ \\mathrm{K\\,kg\\,mol^{-1}}$",
+      "$5.0\\ \\mathrm{K\\,kg\\,mol^{-1}}$",
+      "$0.2\\ \\mathrm{K\\,kg\\,mol^{-1}}$"
+    ],
+    "answer": 2,
+    "explanation": "$K_f = \\frac{\\Delta T_f}{m} = \\frac{2.5}{0.5} = 5.0\\ \\mathrm{K\\,kg\\,mol^{-1}}$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Solutions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Normal saline, which is isotonic with blood, is 0.9% (w/v) NaCl. Red blood cells placed in which of these solutions will swell and may burst?",
+    "options": [
+      "0.4% (w/v) NaCl",
+      "0.9% (w/v) NaCl",
+      "1.5% (w/v) NaCl",
+      "3.0% (w/v) NaCl"
+    ],
+    "answer": 0,
+    "explanation": "A 0.4% solution is hypotonic, so water enters the cells by osmosis and they swell."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Solutions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A 0.010 molal aqueous solution of $\\mathrm{K_2SO_4}$ freezes at $-0.0521$ °C. If $K_f$ of water is $1.86\\ \\mathrm{K\\,kg\\,mol^{-1}}$, the degree of dissociation of $\\mathrm{K_2SO_4}$ is",
+    "options": [
+      "80%",
+      "90%",
+      "93%",
+      "60%"
+    ],
+    "answer": 1,
+    "explanation": "$i = \\frac{0.0521}{1.86 \\times 0.010} = 2.8$; for $\\mathrm{K_2SO_4 \\to 2K^+ + SO_4^{2-}}$, $i = 1 + 2\\alpha$, so $\\alpha = 0.90$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Solutions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For a liquid mixture that shows a negative deviation from Raoult's law,",
+    "options": [
+      "$\\Delta H_{mix} < 0$ and $\\Delta V_{mix} < 0$",
+      "$\\Delta H_{mix} > 0$ and $\\Delta V_{mix} > 0$",
+      "$\\Delta H_{mix} = 0$ and $\\Delta V_{mix} = 0$",
+      "$\\Delta H_{mix} < 0$ and $\\Delta V_{mix} > 0$"
+    ],
+    "answer": 0,
+    "explanation": "Stronger attractions between unlike molecules release heat on mixing and pull the molecules closer, so the volume shrinks."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Solutions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The molal elevation constant ($K_b$) of a solvent is the rise in its boiling point produced by dissolving",
+    "options": [
+      "1 mol of a non-volatile non-electrolyte in 1 L of the solution",
+      "1 mol of a non-volatile non-electrolyte in 1 kg of the solvent",
+      "1 g of a non-volatile solute in 1 kg of the solvent",
+      "1 mol of a strong electrolyte in 1 kg of the solvent"
+    ],
+    "answer": 1,
+    "explanation": "$\\Delta T_b = K_b m$, so $K_b$ is $\\Delta T_b$ for a 1 molal solution of a solute that neither dissociates nor associates."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Solutions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "When two liquids mix to form an ideal solution, which of the following is NOT zero?",
+    "options": [
+      "$\\Delta H_{mix}$",
+      "$\\Delta S_{mix}$",
+      "$\\Delta V_{mix}$",
+      "$\\Delta U_{mix}$"
+    ],
+    "answer": 1,
+    "explanation": "An ideal solution has no heat or volume change on mixing (so $\\Delta U_{mix} = 0$ too), but mixing increases disorder, so $\\Delta S_{mix} > 0$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Solutions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Compared with the liquid, the vapour in equilibrium with an ideal solution of two volatile liquids is",
+    "options": [
+      "richer in the less volatile component",
+      "of exactly the same composition as the liquid",
+      "richer in the more volatile component",
+      "made up only of the more volatile component"
+    ],
+    "answer": 2,
+    "explanation": "The component with the higher vapour pressure contributes a larger share of the total vapour pressure than its share of the liquid."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Solutions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Four gases W, X, Y and Z have Henry's law constants in water ($p = K_H x$) of 0.6, 6, 60 and 600 kbar at the same temperature. At the same partial pressure, the gas least soluble in water is",
+    "options": [
+      "W ($K_H = 0.6$ kbar)",
+      "Z ($K_H = 600$ kbar)",
+      "X ($K_H = 6$ kbar)",
+      "Y ($K_H = 60$ kbar)"
+    ],
+    "answer": 1,
+    "explanation": "$x = \\frac{p}{K_H}$, so the largest $K_H$ gives the smallest mole fraction dissolved."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Solutions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The osmotic pressure of a dilute solution is 2.0 atm at 27 °C. If its concentration does not change, its osmotic pressure at 87 °C is",
+    "options": [
+      "6.4 atm",
+      "2.4 atm",
+      "1.7 atm",
+      "2.0 atm"
+    ],
+    "answer": 1,
+    "explanation": "$\\pi \\propto T$ (in kelvin): $2.0 \\times \\frac{360}{300} = 2.4$ atm."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Solutions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The mass of urea ($\\mathrm{CO(NH_2)_2}$, molar mass 60 g/mol) that must be dissolved in 500 g of water to raise its boiling point by 0.26 K is ($K_b$ of water $= 0.52\\ \\mathrm{K\\,kg\\,mol^{-1}}$)",
+    "options": [
+      "15 g",
+      "30 g",
+      "7.5 g",
+      "60 g"
+    ],
+    "answer": 0,
+    "explanation": "$m = \\frac{0.26}{0.52} = 0.5$ mol/kg; in 0.5 kg that is 0.25 mol, i.e. $0.25 \\times 60 = 15$ g."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Solutions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The mass of ethylene glycol ($\\mathrm{C_2H_6O_2}$, molar mass 62 g/mol) that must be added to 1.0 kg of water to lower its freezing point to −6.0 °C is about ($K_f$ of water $= 1.86\\ \\mathrm{K\\,kg\\,mol^{-1}}$)",
+    "options": [
+      "100 g",
+      "200 g",
+      "400 g",
+      "3.2 g"
+    ],
+    "answer": 1,
+    "explanation": "$m = \\frac{6.0}{1.86} = 3.23$ mol/kg, so mass $= 3.23 \\times 62 \\approx 200$ g."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Surface Chemistry and Colloids",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Starch dispersed in hot water forms a colloid of which type?",
+    "options": [
+      "Multimolecular colloid",
+      "Associated colloid (micelles)",
+      "Macromolecular colloid",
+      "True solution"
+    ],
+    "answer": 2,
+    "explanation": "Each starch molecule is itself large enough to be of colloidal size, so starch forms a macromolecular colloid."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Surface Chemistry and Colloids",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Fog is a colloidal system in which",
+    "options": [
+      "solid particles are dispersed in a gas",
+      "gas bubbles are dispersed in a liquid",
+      "liquid droplets are dispersed in another liquid",
+      "liquid droplets are dispersed in a gas"
+    ],
+    "answer": 3,
+    "explanation": "Fog is an aerosol of water droplets (dispersed phase) in air (dispersion medium)."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Surface Chemistry and Colloids",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "When the particles of a sol are kept from moving and an electric field is applied, the dispersion medium itself moves. This is called",
+    "options": [
+      "electrophoresis",
+      "electrodialysis",
+      "electro-osmosis",
+      "Brownian movement"
+    ],
+    "answer": 2,
+    "explanation": "In electrophoresis the particles move; in electro-osmosis the particles are held still and the medium moves instead."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Surface Chemistry and Colloids",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The Cottrell precipitator removes carbon particles from the smoke of factory chimneys. It works by",
+    "options": [
+      "neutralising the charge on the smoke particles at a highly charged electrode, so that they coagulate and settle",
+      "dissolving the particles in a spray of water",
+      "adsorbing the particles on activated charcoal",
+      "removing the particles by dialysis through a membrane"
+    ],
+    "answer": 0,
+    "explanation": "Smoke is a charged colloid; the electrode neutralises the charge, the particles coagulate and fall out."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Surface Chemistry and Colloids",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A lyophobic sol such as arsenious sulphide sol stays stable mainly because",
+    "options": [
+      "all its particles carry the same kind of charge and repel one another",
+      "its particles are heavier than the dispersion medium",
+      "its particles are strongly solvated by the dispersion medium",
+      "its particles dissolve completely in the medium"
+    ],
+    "answer": 0,
+    "explanation": "Like charges keep lyophobic particles apart; strong solvation is what stabilises lyophilic sols."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Surface Chemistry and Colloids",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "When a positively charged ferric hydroxide sol is mixed in suitable proportion with a negatively charged arsenious sulphide sol,",
+    "options": [
+      "a more stable mixed sol is formed",
+      "only the ferric hydroxide sol is coagulated",
+      "both sols are coagulated",
+      "nothing happens, because both are colloids"
+    ],
+    "answer": 2,
+    "explanation": "The oppositely charged particles neutralise each other's charge, so both coagulate (mutual coagulation)."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Surface Chemistry and Colloids",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of the following is an example of adsorption rather than absorption?",
+    "options": [
+      "Silica gel taking up water vapour from air",
+      "Anhydrous calcium chloride taking up water vapour",
+      "Concentrated sulphuric acid taking up water vapour",
+      "A sponge soaking up water"
+    ],
+    "answer": 0,
+    "explanation": "Water vapour collects only on the surface of silica gel; in the others the water spreads through the bulk of the substance."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Surface Chemistry and Colloids",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In the contact process, traces of arsenic compounds in the gases make a platinum catalyst ineffective. Such a substance is called a",
+    "options": [
+      "promoter",
+      "autocatalyst",
+      "homogeneous catalyst",
+      "catalytic poison"
+    ],
+    "answer": 3,
+    "explanation": "A substance that destroys the activity of a catalyst is a catalytic poison."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Surface Chemistry and Colloids",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The zeolite ZSM-5 converts alcohols directly into petrol-range hydrocarbons. This is an example of",
+    "options": [
+      "shape-selective catalysis",
+      "enzyme catalysis",
+      "homogeneous catalysis",
+      "autocatalysis"
+    ],
+    "answer": 0,
+    "explanation": "The reaction depends on the pore size of the zeolite and the size of the molecules, which is shape-selective catalysis."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Surface Chemistry and Colloids",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A silver iodide sol is made by adding silver nitrate solution slowly to an excess of potassium iodide solution. The sol particles",
+    "options": [
+      "are positively charged, because they adsorb $\\mathrm{Ag^+}$ ions",
+      "are positively charged, because they adsorb $\\mathrm{K^+}$ ions",
+      "are negatively charged, because they adsorb $\\mathrm{I^-}$ ions",
+      "are negatively charged, because they adsorb $\\mathrm{NO_3^-}$ ions"
+    ],
+    "answer": 2,
+    "explanation": "The precipitate adsorbs the ion common to it that is present in excess, here $\\mathrm{I^-}$, giving $\\mathrm{AgI/I^-}$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Surface Chemistry and Colloids",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The size of the particles in a colloidal dispersion usually lies between about",
+    "options": [
+      "0.01 nm and 1 nm",
+      "1 nm and 1000 nm",
+      "1 µm and 1 mm",
+      "1 mm and 1 cm"
+    ],
+    "answer": 1,
+    "explanation": "Particles smaller than about 1 nm form true solutions and those larger than about 1000 nm form suspensions."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Surface Chemistry and Colloids",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The enzyme invertase converts",
+    "options": [
+      "glucose into ethanol and carbon dioxide",
+      "cane sugar (sucrose) into glucose and fructose",
+      "starch into maltose",
+      "urea into ammonia and carbon dioxide"
+    ],
+    "answer": 1,
+    "explanation": "Invertase hydrolyses sucrose; zymase, diastase and urease catalyse the other reactions."
+  }
+]

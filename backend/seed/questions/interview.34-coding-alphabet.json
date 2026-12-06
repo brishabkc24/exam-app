@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "aptitude",
+    "topic": "Coding-Decoding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a code, CODE is written as DQGI. Using the same rule, how is NOTE written?",
+    "options": [
+      "OPUF",
+      "RRVF",
+      "OQWI",
+      "OQWJ"
+    ],
+    "answer": 2,
+    "explanation": "Each letter moves forward by its place in the word: C+1, O+2, D+3, E+4. So N+1 = O, O+2 = Q, T+3 = W, E+4 = I, giving OQWI."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Coding-Decoding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a code, FRAME is written as VNZIU. Using the same rule, how is STOCK written?",
+    "options": [
+      "HGLXP",
+      "KCOTS",
+      "PXLHG",
+      "PXLGH"
+    ],
+    "answer": 3,
+    "explanation": "Each letter is replaced by its opposite letter (A↔Z, B↔Y, ...) and the result is written backwards: FRAME → UIZNV → VNZIU. STOCK → HGLXP → PXLGH."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Coding-Decoding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a code, each letter of a word is replaced by the letter three places before it in the alphabet, and the result is then written backwards. A word in this code reads QPBOLC. What is the word?",
+    "options": [
+      "FORGET",
+      "FOSTER",
+      "FOREST",
+      "FRESCO"
+    ],
+    "answer": 2,
+    "explanation": "Undo the steps in reverse order: write QPBOLC backwards to get CLOBPQ, then move each letter three places forward, which gives FOREST."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Coding-Decoding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a code, CORNER is written as ROCREN. How is TEMPLE written in the same code?",
+    "options": [
+      "ELPMET",
+      "METELP",
+      "PLETEM",
+      "METPLE"
+    ],
+    "answer": 1,
+    "explanation": "The word is split into two halves and each half is written backwards: COR|NER → ROC|REN. So TEM|PLE → MET|ELP, giving METELP."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Coding-Decoding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Letters are coded as digits by this table: B = 4, E = 7, K = 2, M = 9, P = 5, R = 1, T = 8, U = 3, A = 6. Conditions: (i) if the first letter is a vowel and the last letter is a consonant, the codes of the first and last letters are interchanged; (ii) if the first and last letters are both vowels, both of them are coded as #. If no condition applies, the table is used as it is. What is the code for the letter group UMBRAK?",
+    "options": [
+      "394162",
+      "#9416#",
+      "294163",
+      "294136"
+    ],
+    "answer": 2,
+    "explanation": "U is a vowel and K a consonant, so condition (i) applies. The table gives 3 9 4 1 6 2; interchanging the first and last codes gives 294163."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Coding-Decoding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Digits are coded as letters by this table: 1 = K, 2 = D, 3 = R, 4 = M, 5 = A, 6 = W, 7 = P, 8 = H, 9 = E, 0 = T. Conditions: (i) if the first digit is odd and the last digit is even, the codes of the first and last digits are interchanged; (ii) if the first and last digits are both even, the first digit is given the code of the last digit. If neither condition applies, the table is used as it is. What is the code for 627048?",
+    "options": [
+      "WDPTMH",
+      "HDPTMH",
+      "HDPTMW",
+      "WDPTMW"
+    ],
+    "answer": 1,
+    "explanation": "6 and 8 are both even, so condition (ii) applies: the first digit takes the code of 8, which is H. The rest follow the table: D P T M H, giving HDPTMH."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Coding-Decoding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a code language, 'kel tam ro' means 'fresh green tea', 'ro pin sa' means 'tea is hot' and 'sa tam vu' means 'hot green soup'. What is the code for 'hot soup'? (The order of the code words does not matter.)",
+    "options": [
+      "tam vu",
+      "pin vu",
+      "sa vu",
+      "sa pin"
+    ],
+    "answer": 2,
+    "explanation": "'tea' is common to the first two (ro), 'green' to the first and third (tam), and 'hot' to the last two (sa). The remaining word of the third sentence, 'soup', is vu, so 'hot soup' is 'sa vu'."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Coding-Decoding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a code language, 'go te ma' means 'birds fly high', 'ma zu' means 'birds sing' and 'zu ra' means 'sing loudly'. For which of these words can the code NOT be found for certain?",
+    "options": [
+      "birds",
+      "fly",
+      "sing",
+      "loudly"
+    ],
+    "answer": 1,
+    "explanation": "'birds' = ma (first two), 'sing' = zu (last two), so 'loudly' = ra. 'fly' and 'high' share go and te, and nothing tells which is which."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Coding-Decoding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In a certain language, 'chair' is called 'table', 'table' is called 'cupboard', 'cupboard' is called 'bed' and 'bed' is called 'sofa'. In this language, on what does a person sleep?",
+    "options": [
+      "bed",
+      "cupboard",
+      "sofa",
+      "table"
+    ],
+    "answer": 2,
+    "explanation": "A person sleeps on a bed, and a bed is called 'sofa' in this language."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Coding-Decoding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In a certain language, 'red' is called 'blue', 'blue' is called 'white', 'white' is called 'yellow', 'yellow' is called 'green' and 'green' is called 'black'. In this language, what is the colour of a clear daytime sky called?",
+    "options": [
+      "blue",
+      "red",
+      "yellow",
+      "white"
+    ],
+    "answer": 3,
+    "explanation": "A clear daytime sky is blue, and blue is called 'white' in this language."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Coding-Decoding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In a code, MOTHER is written as NPUIFS. Which word is written as TJTUFS in the same code?",
+    "options": [
+      "MISTER",
+      "TASTER",
+      "BUSTER",
+      "SISTER"
+    ],
+    "answer": 3,
+    "explanation": "Each letter is moved one place forward (M→N, O→P, ...). Moving each letter of TJTUFS one place back gives SISTER."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Coding-Decoding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In a code, CAB is written as 6-2-4. Using the same rule, how is FEED written?",
+    "options": [
+      "6-5-5-4",
+      "13-11-11-9",
+      "11-9-9-7",
+      "12-10-10-8"
+    ],
+    "answer": 3,
+    "explanation": "Each letter is written as twice its place in the alphabet: C = 3 → 6, A = 1 → 2, B = 2 → 4. F = 6, E = 5, D = 4 give 12-10-10-8."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Coding-Decoding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a code, BAG is written as 30 and GOLD as 152. Using the same rule, what is the code for HOUSE?",
+    "options": [
+      "68",
+      "272",
+      "340",
+      "408"
+    ],
+    "answer": 2,
+    "explanation": "The code is the sum of the letters' places multiplied by the number of letters: BAG = (2 + 1 + 7) × 3 = 30, GOLD = 38 × 4 = 152. HOUSE = (8 + 15 + 21 + 19 + 5) × 5 = 68 × 5 = 340."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Coding-Decoding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a code, DOG is written as XMU. Using the same rule, how is WIND written?",
+    "options": [
+      "DRMW",
+      "CQLV",
+      "FTOY",
+      "ESNX"
+    ],
+    "answer": 3,
+    "explanation": "Each letter is replaced by its opposite letter (A↔Z) and then moved one place forward: D → W → X, O → L → M, G → T → U. WIND → DRMW → ESNX."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Coding-Decoding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a code, PLANT is written as TMBOP. Using the same rule, how is STORM written?",
+    "options": [
+      "SUPSM",
+      "MUPSS",
+      "MTORS",
+      "NUPST"
+    ],
+    "answer": 1,
+    "explanation": "The first and last letters change places and every letter between them moves one place forward: P…T swap, LAN → MBO. STORM → M + UPS + S = MUPSS."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Coding-Decoding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a code, BAT is written as 3 7 1, TAN as 1 5 7 and NIB as 5 3 9, but the digits are not necessarily in the same order as the letters. What is the code for I?",
+    "options": [
+      "9",
+      "5",
+      "3",
+      "7"
+    ],
+    "answer": 0,
+    "explanation": "T and A are common to BAT and TAN, so they take 1 and 7; then B = 3 and N = 5. In NIB, N = 5 and B = 3, so I = 9."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Coding-Decoding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a code, every vowel is replaced by the next vowel (A→E, E→I, I→O, O→U, U→A) and every consonant by the letter just before it in the alphabet. How is PILOT written?",
+    "options": [
+      "QOMUU",
+      "OEKIS",
+      "OOKUS",
+      "PIKOS"
+    ],
+    "answer": 2,
+    "explanation": "P → O, I → O, L → K, O → U, T → S, giving OOKUS."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Coding-Decoding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a code, each letter of a word moves back in the alphabet by as many places as its position in the word: the first letter by one place, the second by two, and so on. A word in this code reads RRLNH. What is the word?",
+    "options": [
+      "STORE",
+      "STORM",
+      "SHORT",
+      "STARK"
+    ],
+    "answer": 1,
+    "explanation": "Move the letters of RRLNH forward by 1, 2, 3, 4 and 5 places: R→S, R→T, L→O, N→R, H→M, giving STORM."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Coding-Decoding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a code, GROUND is written as QFTNCM. Using the same rule, how is SPIDER written?",
+    "options": [
+      "PSDIRE",
+      "ORCHQD",
+      "ROHCDQ",
+      "QTEJSF"
+    ],
+    "answer": 1,
+    "explanation": "The 1st and 2nd letters change places, then the 3rd and 4th, and so on, and every letter then moves one place back: GROUND → RGUODN → QFTNCM. SPIDER → PSDIRE → ORCHQD."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Coding-Decoding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In a code, every letter is replaced by the letter two places before it in the alphabet. How is HONEY written?",
+    "options": [
+      "FMLCW",
+      "JQPGA",
+      "GNMDX",
+      "FMLBW"
+    ],
+    "answer": 0,
+    "explanation": "H → F, O → M, N → L, E → C, Y → W, giving FMLCW."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Coding-Decoding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a code, COMPUTER is written as CETUPMOR. How is MEDICINE written in the same code?",
+    "options": [
+      "MNICIDEE",
+      "ENICIDEM",
+      "MENICIDE",
+      "EDICINME"
+    ],
+    "answer": 0,
+    "explanation": "The first and last letters stay where they are and the letters between them are written backwards: C|OMPUTE|R → C|ETUPMO|R. So M|EDICIN|E → MNICIDEE."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Coding-Decoding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a code, GO is written as 32 and SHE as 49. Using the same rule, what is the code for SOME?",
+    "options": [
+      "56",
+      "52",
+      "54",
+      "58"
+    ],
+    "answer": 0,
+    "explanation": "Each letter is valued by its place counted from Z (Z = 1, ..., A = 26) and the values are added: G = 20, O = 12 → 32. SOME = 8 + 12 + 14 + 22 = 56."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Coding-Decoding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In a code, the number 2468 is written as DFHJ. Using the same rule, how is 3591 written?",
+    "options": [
+      "CEIA",
+      "DFJB",
+      "EGKD",
+      "EGKC"
+    ],
+    "answer": 3,
+    "explanation": "Each digit d becomes the letter at place d + 2 in the alphabet: 2 → D (4), 4 → F (6). So 3 → E, 5 → G, 9 → K, 1 → C, giving EGKC."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Coding-Decoding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a code, MARKET is written as MREAKT. How is SIGNAL written in the same code?",
+    "options": [
+      "INLSGA",
+      "SGALNI",
+      "SGAINL",
+      "SIGLAN"
+    ],
+    "answer": 2,
+    "explanation": "The letters in the 1st, 3rd and 5th places are written first, then those in the 2nd, 4th and 6th places: M R E + A K T. SIGNAL → SGA + INL = SGAINL."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Coding-Decoding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a code, '247' means 'spread red carpet', '256' means 'dust one carpet' and '687' means 'one red flower'. Which digit stands for 'dust'?",
+    "options": [
+      "2",
+      "6",
+      "5",
+      "4"
+    ],
+    "answer": 2,
+    "explanation": "'carpet' is common to the first two (2), 'red' to the first and third (7), and 'one' to the last two (6). In '256', the digit left for 'dust' is 5."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Coding-Decoding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In a code, each vowel is written as its place in the alphabet and each consonant as the letter just after it. For example, BOAT is written as C-15-1-U. How is LION written?",
+    "options": [
+      "K-9-15-M",
+      "M-9-15-O",
+      "M-10-16-O",
+      "12-I-O-14"
+    ],
+    "answer": 1,
+    "explanation": "L → M, I → 9, O → 15, N → O, giving M-9-15-O."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Coding-Decoding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a code, BAT is written as AZS. Using the same rule, how is ACE written?",
+    "options": [
+      "BDF",
+      "ZBE",
+      "YBD",
+      "ZBD"
+    ],
+    "answer": 3,
+    "explanation": "Each letter is replaced by the one just before it, and A goes round to Z (B → A, A → Z, T → S). So ACE → ZBD."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Coding-Decoding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a code, PLAYER is written as YAPLRE. If the letters of MOTHER are moved in exactly the same way, how is MOTHER written?",
+    "options": [
+      "THMORE",
+      "HTMORE",
+      "HTMOER",
+      "TMHORE"
+    ],
+    "answer": 1,
+    "explanation": "In PLAYER → YAPLRE, the code takes the 4th, 3rd, 1st, 2nd, 6th and 5th letters in turn. MOTHER: H, T, M, O, R, E = HTMORE."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Coding-Decoding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a code, every letter is replaced by the letter two places after it in the alphabet, counting on from A after Z. Which word is shown with its correct code?",
+    "options": [
+      "TOY → VQZ",
+      "KID → MKG",
+      "FOX → HQZ",
+      "SUN → UWQ"
+    ],
+    "answer": 2,
+    "explanation": "F → H, O → Q, X → Z is right. TOY should be VQA (Y goes round to A), KID should be MKF and SUN should be UWP."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Coding-Decoding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a code, CAT is written as FDW and ROSE as VSWI. Using the same rule, how is MANGO written?",
+    "options": [
+      "PDQJR",
+      "QERKS",
+      "RFSLT",
+      "SGTMU"
+    ],
+    "answer": 2,
+    "explanation": "Each letter moves forward by as many places as the word has letters: CAT by 3, ROSE by 4. MANGO has 5 letters, so it becomes RFSLT."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Coding-Decoding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a code, WINTER is written as YGPRGP. How is SUMMER written in the same code?",
+    "options": [
+      "USOKGP",
+      "QWKOCT",
+      "UWOOGT",
+      "USOKGT"
+    ],
+    "answer": 0,
+    "explanation": "Letters in odd places move two places forward and letters in even places move two places back: W+2 = Y, I−2 = G, and so on. SUMMER → USOKGP."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Coding-Decoding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a code language, 'sel bo nar' means 'books are useful', 'nar tik' means 'useful tools' and 'bo tik pem' means 'tools are cheap'. Which of these could be the code for 'cheap books are rare'? (The order of the code words does not matter.)",
+    "options": [
+      "pem sel nar dax",
+      "pem sel bo dax",
+      "pem tik bo dax",
+      "pem sel bo tik"
+    ],
+    "answer": 1,
+    "explanation": "useful = nar, tools = tik, are = bo, so books = sel and cheap = pem. 'rare' is a new word and needs a new code, so 'pem sel bo dax' is the only possible one."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Coding-Decoding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a code, BED is written as DJH. Using the same rule, how is CAGE written?",
+    "options": [
+      "ECIG",
+      "FBNJ",
+      "FCNJ",
+      "GBMJ"
+    ],
+    "answer": 1,
+    "explanation": "Each letter moves forward by its own place in the alphabet: B (2) → D (4), E (5) → J (10), D (4) → H (8). C → F, A → B, G → N, E → J, giving FBNJ."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Coding-Decoding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In a code, RIVER is written as 18-9-22-5-18. Which word is written as 12-1-11-5?",
+    "options": [
+      "LIKE",
+      "LAKE",
+      "LANE",
+      "BAKE"
+    ],
+    "answer": 1,
+    "explanation": "Each letter is written as its place in the alphabet. 12 = L, 1 = A, 11 = K, 5 = E, giving LAKE."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Coding-Decoding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In a code, TEAR is written as @#&% and RATE as %&@#. How is EAT written?",
+    "options": [
+      "&#@",
+      "#@&",
+      "#&@",
+      "@&#"
+    ],
+    "answer": 2,
+    "explanation": "From TEAR, T = @, E = #, A = & and R = %, which RATE confirms. So EAT = #&@."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Coding-Decoding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a code, CAT is written as 24 because C + A + T = 3 + 1 + 20. Which of these words would be written as 27?",
+    "options": [
+      "HEN",
+      "DOG",
+      "ELK",
+      "BEAR"
+    ],
+    "answer": 0,
+    "explanation": "HEN = 8 + 5 + 14 = 27. DOG = 26, ELK = 28 and BEAR = 26."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Alphabet Test",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "How many letters lie between H and Q in the English alphabet?",
+    "options": [
+      "9",
+      "7",
+      "10",
+      "8"
+    ],
+    "answer": 3,
+    "explanation": "H is 8th and Q is 17th, so the letters between them number 17 − 8 − 1 = 8."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Alphabet Test",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If the English alphabet is written backwards, from Z to A, which letter is 6th to the right of the 9th letter from the left?",
+    "options": [
+      "O",
+      "X",
+      "L",
+      "K"
+    ],
+    "answer": 2,
+    "explanation": "Written backwards, the 9th letter from the left is R, and 6 places to its right is the 15th letter of the reversed alphabet, which is L (27 − 15 = 12th letter)."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Alphabet Test",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which letter is 3rd to the left of the letter that lies exactly midway between D and P in the English alphabet?",
+    "options": [
+      "M",
+      "H",
+      "F",
+      "G"
+    ],
+    "answer": 3,
+    "explanation": "D is 4th and P is 16th, so the midway letter is the 10th, J. Three places to its left is G."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Alphabet Test",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In the word BRIGHTEN, how many pairs of letters have as many letters between them in the word as they have between them in the English alphabet? (Count each pair once, whichever way round it reads.)",
+    "options": [
+      "2",
+      "4",
+      "5",
+      "3"
+    ],
+    "answer": 3,
+    "explanation": "The pairs are G-H (side by side in both), I-E (three letters between in both) and I-N (four letters between in both), giving 3."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Alphabet Test",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If the letters of the word GRAVITY are arranged in alphabetical order, how many letters will stay in the same position as before?",
+    "options": [
+      "0",
+      "2",
+      "3",
+      "1"
+    ],
+    "answer": 3,
+    "explanation": "In alphabetical order the letters read AGIRTVY. Comparing with GRAVITY place by place, only Y (7th) stays where it was."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Alphabet Test",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If these words are arranged in the order they appear in a dictionary, which comes last: Measure, Meadow, Mechanic, Meal, Medal?",
+    "options": [
+      "Mechanic",
+      "Meadow",
+      "Medal",
+      "Meal"
+    ],
+    "answer": 2,
+    "explanation": "Dictionary order: Meadow, Meal, Measure, Mechanic, Medal. The third letters c and d come after a, and d comes after c, so Medal is last."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Alphabet Test",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If these words are arranged in reverse dictionary order (from Z towards A), which word comes second: Crane, Crack, Crate, Cradle, Crawl?",
+    "options": [
+      "Crate",
+      "Crawl",
+      "Crane",
+      "Cradle"
+    ],
+    "answer": 0,
+    "explanation": "Reverse dictionary order: Crawl, Crate, Crane, Cradle, Crack. The second word is Crate."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Alphabet Test",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which word can be made from the letters of DEPARTMENT, using each letter no more times than it appears in DEPARTMENT?",
+    "options": [
+      "TRAMPLED",
+      "TAMPERED",
+      "PARTNER",
+      "REPEATED"
+    ],
+    "answer": 1,
+    "explanation": "DEPARTMENT has D, E twice, P, A, R, T twice, M and N. TAMPERED needs only these. TRAMPLED needs L, PARTNER needs R twice and REPEATED needs E three times."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Alphabet Test",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If each letter of the word HONEST is replaced by the letter just after it in the alphabet, how many vowels will the new word contain?",
+    "options": [
+      "1",
+      "3",
+      "2",
+      "4"
+    ],
+    "answer": 1,
+    "explanation": "HONEST becomes IPOFTU, whose vowels are I, O and U: 3 in all."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Alphabet Test",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In the letter sequence B K A E T U P O R I S E L A M, how many letters are immediately preceded by a consonant and immediately followed by a vowel?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 1,
+    "explanation": "Checking each letter with its two neighbours, the ones that qualify are K (between B and A), A (between K and E): 2 in all."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Alphabet Test",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In the sequence S T R A T R M S T R T R P T R S T D T R, how many times is T immediately followed by R but not immediately preceded by S?",
+    "options": [
+      "4",
+      "6",
+      "3",
+      "5"
+    ],
+    "answer": 0,
+    "explanation": "T is followed by R 6 times; in 2 of those cases S comes just before the T, which leaves 4."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Alphabet Test",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If the 1st and 2nd letters of the English alphabet change places, then the 3rd and 4th, and so on to the 25th and 26th, which letter will be 14th from the right?",
+    "options": [
+      "M",
+      "N",
+      "L",
+      "O"
+    ],
+    "answer": 1,
+    "explanation": "14th from the right is 13th from the left. After the swaps, odd places hold the next letter, so the 13th place holds the 14th letter, N."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Alphabet Test",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If the first thirteen letters of the English alphabet are written in reverse order and the remaining letters stay as they are, which letter will be 7th to the left of the 20th letter from the left?",
+    "options": [
+      "M",
+      "A",
+      "B",
+      "N"
+    ],
+    "answer": 1,
+    "explanation": "The 20th letter is still T. Seven places to its left is the 13th place, which now holds A, because A to M were reversed."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Alphabet Test",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which letter is 9th from the right end of the English alphabet?",
+    "options": [
+      "Q",
+      "S",
+      "R",
+      "I"
+    ],
+    "answer": 2,
+    "explanation": "9th from the right is (26 − 9 + 1) = 18th from the left, which is R."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Alphabet Test",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If the word WONDERFUL is written backwards, which letter will be 4th from the left?",
+    "options": [
+      "R",
+      "D",
+      "E",
+      "F"
+    ],
+    "answer": 0,
+    "explanation": "Written backwards it reads LUFREDNOW, whose 4th letter is R."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Alphabet Test",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In which of these words are all the letters already in alphabetical order from left to right?",
+    "options": [
+      "BORDER",
+      "ANGLES",
+      "CHOSEN",
+      "ALMOST"
+    ],
+    "answer": 3,
+    "explanation": "A, L, M, O, S, T run in alphabetical order. BORDER breaks at R → D, ANGLES at N → G and CHOSEN at S → E."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Alphabet Test",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which letter appears in the word RECEIPT but not in the word PRECISE?",
+    "options": [
+      "T",
+      "S",
+      "R",
+      "I"
+    ],
+    "answer": 0,
+    "explanation": "RECEIPT has R, E, C, I, P, T; PRECISE has P, R, E, C, I, S. Only T is missing from PRECISE (S is the one missing from RECEIPT)."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Alphabet Test",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If these words are arranged in dictionary order, which word will be in the middle: Station, Statue, Stature, Static, Status?",
+    "options": [
+      "Station",
+      "Stature",
+      "Status",
+      "Statue"
+    ],
+    "answer": 3,
+    "explanation": "Dictionary order: Static, Station, Statue, Stature, Status. The third (middle) word is Statue."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Alphabet Test",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Find the letter that is 4th to the left of S. Which letter is 10th to the right of that letter?",
+    "options": [
+      "G",
+      "Y",
+      "X",
+      "M"
+    ],
+    "answer": 1,
+    "explanation": "4th to the left of S (19th) is the 15th letter, O. 10 places to the right of O is the 25th letter, Y."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Alphabet Test",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Pair each letter of the English alphabet with its opposite (A with Z, B with Y, and so on). Which letter is paired with the 8th letter?",
+    "options": [
+      "S",
+      "R",
+      "T",
+      "I"
+    ],
+    "answer": 0,
+    "explanation": "The 8th letter is H, and its opposite is the (27 − 8) = 19th letter, S."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Alphabet Test",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Counting repeated letters each time they occur, how many letters of the word CHAMPIONSHIP come from the first half of the English alphabet (A to M)?",
+    "options": [
+      "7",
+      "5",
+      "6",
+      "8"
+    ],
+    "answer": 0,
+    "explanation": "C, H, A, M, I, H, I are from A to M (7 letters); P, O, N, S, P are from the second half."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Alphabet Test",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "How many different letters are used in the word CONSTITUTION, counting each letter only once?",
+    "options": [
+      "6",
+      "7",
+      "8",
+      "12"
+    ],
+    "answer": 1,
+    "explanation": "The different letters are C, O, N, S, T, I and U: 7."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Alphabet Test",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In the word INTERNATIONAL, how many letters lie between the first consonant and the last vowel?",
+    "options": [
+      "10",
+      "9",
+      "11",
+      "8"
+    ],
+    "answer": 1,
+    "explanation": "The first consonant is N (2nd letter) and the last vowel is A (12th letter), so 9 letters lie between them."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Alphabet Test",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which letter occurs most often in the word INDEPENDENCE?",
+    "options": [
+      "E",
+      "N",
+      "D",
+      "I"
+    ],
+    "answer": 0,
+    "explanation": "E occurs 4 times, N 3 times, D 2 times and the others once."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Alphabet Test",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If the words Figure, Fighter, Fig, Fiery and Fight are arranged in dictionary order, which word comes just after Fight?",
+    "options": [
+      "Figure",
+      "Fig",
+      "Fiery",
+      "Fighter"
+    ],
+    "answer": 3,
+    "explanation": "Dictionary order: Fiery, Fig, Fight, Fighter, Figure. A shorter word comes before a longer word that starts with it, so Fighter follows Fight."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Alphabet Test",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In the letter sequence B F K D A M R C G P Q E, how many groups of three neighbouring letters are in alphabetical order (each letter later in the alphabet than the one before it)?",
+    "options": [
+      "4",
+      "3",
+      "5",
+      "6"
+    ],
+    "answer": 0,
+    "explanation": "The groups that qualify are BFK, AMR, CGP, GPQ: 4 in all."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Alphabet Test",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If the five vowels A, E, I, O and U are removed from the English alphabet, which letter will be 15th from the left?",
+    "options": [
+      "R",
+      "T",
+      "S",
+      "O"
+    ],
+    "answer": 2,
+    "explanation": "The remaining letters run B C D F G H J K L M N P Q R S ..., so the 15th is S."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Symbols and Operators",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If × means +, + means ×, − means ÷ and ÷ means −, what is the value of 7 + 4 × 20 − 5 ÷ 3? (Work in the usual order of operations.)",
+    "options": [
+      "25",
+      "29",
+      "26",
+      "31"
+    ],
+    "answer": 1,
+    "explanation": "Rewriting the signs gives 7 × 4 + 20 ÷ 5 − 3 = 28 + 4 − 3 = 29."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Symbols and Operators",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If A means +, B means −, C means × and D means ÷, what is the value of 36 D 4 A 5 C 3 B 7?",
+    "options": [
+      "17",
+      "21",
+      "15",
+      "27"
+    ],
+    "answer": 0,
+    "explanation": "The expression is 36 ÷ 4 + 5 × 3 − 7 = 9 + 15 − 7 = 17."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Symbols and Operators",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If + means −, − means ×, × means ÷ and ÷ means +, which of these equations is correct?",
+    "options": [
+      "12 × 4 + 2 ÷ 6 = 3",
+      "5 − 4 ÷ 9 + 3 = 24",
+      "18 ÷ 6 × 3 − 2 = 9",
+      "8 + 2 − 3 × 6 ÷ 4 = 11"
+    ],
+    "answer": 3,
+    "explanation": "8 + 2 − 3 × 6 ÷ 4 = 11 becomes 8 − 2 × 3 ÷ 6 + 4 = 8 − 1 + 4 = 11, which is true. The others become 7 = 3, 26 = 24 and 22 = 9."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Symbols and Operators",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If the signs + and × are interchanged, which of these equations becomes correct?",
+    "options": [
+      "5 × 3 + 4 − 2 = 17",
+      "6 + 2 × 3 − 4 = 8",
+      "9 × 2 + 3 − 1 = 20",
+      "4 + 5 × 2 − 3 = 19"
+    ],
+    "answer": 3,
+    "explanation": "After the interchange, 4 + 5 × 2 − 3 = 19 reads 4 × 5 + 2 − 3 = 20 + 2 − 3 = 19, which is true. The left sides of the others become 15, 11 and 14, which do not match."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Symbols and Operators",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If the numbers 3 and 6 are interchanged (only where they stand alone as numbers) and the signs ÷ and − are interchanged, which of these equations becomes correct?",
+    "options": [
+      "36 − 3 ÷ 6 + 4 = 7",
+      "6 − 3 + 12 ÷ 2 = 4",
+      "3 − 6 ÷ 2 + 8 = 9",
+      "6 ÷ 3 − 9 + 2 = 2"
+    ],
+    "answer": 0,
+    "explanation": "After the changes, '36 − 3 ÷ 6 + 4 = 7' reads 36 ÷ 6 − 3 + 4 = 7, which is true; none of the others balances."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Symbols and Operators",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If a ★ b = 2a − 3b, what is the value of 5 ★ (2 ★ 1)?",
+    "options": [
+      "7",
+      "5",
+      "4",
+      "13"
+    ],
+    "answer": 0,
+    "explanation": "2 ★ 1 = 4 − 3 = 1, then 5 ★ 1 = 10 − 3 = 7."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Symbols and Operators",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "a Δ b means a + b when a > b, a × b when a < b, and a − b when a = b. What is the value of (3 Δ 5) Δ (8 Δ 2)?",
+    "options": [
+      "25",
+      "150",
+      "18",
+      "15"
+    ],
+    "answer": 0,
+    "explanation": "3 Δ 5 = 3 × 5 = 15 (3 < 5) and 8 Δ 2 = 8 + 2 = 10 (8 > 2). Then 15 Δ 10 = 15 + 10 = 25 (15 > 10)."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Symbols and Operators",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "P ~ Q means P ≤ Q, P & Q means P ≥ Q, P * Q means P > Q, P @ Q means P < Q and P # Q means P = Q. Statements: K * L, L & M, M # N. Conclusions: I. K * N  II. N @ L. Which is right?",
+    "options": [
+      "Only I follows",
+      "Only II follows",
+      "Both I and II follow",
+      "Neither I nor II follows"
+    ],
+    "answer": 0,
+    "explanation": "The statements say K > L ≥ M = N, so K > N (I follows). L could equal N, so N < L is not certain (II does not follow)."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Symbols and Operators",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Given A ≥ B > C and C ≤ D < E, which of these is definitely true?",
+    "options": [
+      "A > C",
+      "B ≥ D",
+      "A > E",
+      "D > B"
+    ],
+    "answer": 0,
+    "explanation": "A ≥ B and B > C give A > C. B and D are both only known to be at least C, so B ≥ D and D > B are not certain, and E is not linked to A at all."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Symbols and Operators",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which sign should fill the blank to make this true? 48 ÷ 6 _ 3 × 4 = 20 (Use the usual order of operations.)",
+    "options": [
+      "+",
+      "−",
+      "×",
+      "÷"
+    ],
+    "answer": 0,
+    "explanation": "48 ÷ 6 = 8 and 3 × 4 = 12, and 8 + 12 = 20. The other signs give −4, 96 and 32/3."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Symbols and Operators",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Let @ stand for +, # for −, % for × and & for ÷. What is the value of 18 & 3 % 4 @ 9 # 7?",
+    "options": [
+      "24",
+      "30",
+      "22",
+      "26"
+    ],
+    "answer": 3,
+    "explanation": "The expression is 18 ÷ 3 × 4 + 9 − 7 = 24 + 9 − 7 = 26."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Symbols and Operators",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If 5 ★ 3 = 34, 4 ★ 2 = 20 and 7 ★ 1 = 50, what is 6 ★ 3?",
+    "options": [
+      "81",
+      "27",
+      "40",
+      "45"
+    ],
+    "answer": 3,
+    "explanation": "In each case a ★ b = a² + b²: 25 + 9 = 34, 16 + 4 = 20, 49 + 1 = 50. So 6 ★ 3 = 36 + 9 = 45."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Symbols and Operators",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If a ◊ b = (a + b) ÷ (a − b), what is the value of (5 ◊ 3) ◊ 2?",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "3"
+    ],
+    "answer": 3,
+    "explanation": "5 ◊ 3 = 8 ÷ 2 = 4, then 4 ◊ 2 = 6 ÷ 2 = 3."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Symbols and Operators",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which two numbers must be interchanged to make this equation correct? 6 × 2 + 8 ÷ 4 − 12 = 20",
+    "options": [
+      "2 and 8",
+      "8 and 12",
+      "2 and 4",
+      "6 and 12"
+    ],
+    "answer": 3,
+    "explanation": "Interchanging 6 and 12 gives 12 × 2 + 8 ÷ 4 − 6 = 24 + 2 − 6 = 20."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Symbols and Operators",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If > means +, < means −, + means ÷ and − means ×, what is the value of 20 + 4 > 3 − 2 < 5? (Use the usual order of operations.)",
+    "options": [
+      "16",
+      "4",
+      "11",
+      "6"
+    ],
+    "answer": 3,
+    "explanation": "The expression becomes 20 ÷ 4 + 3 × 2 − 5 = 5 + 6 − 5 = 6."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Symbols and Operators",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In which of these is the statement 'Q < T' definitely false?",
+    "options": [
+      "Q > R < S = T",
+      "T ≥ R ≥ Q",
+      "Q ≥ R > S = T",
+      "Q = R ≤ S ≥ T"
+    ],
+    "answer": 2,
+    "explanation": "In Q ≥ R > S = T, Q is greater than T, so Q < T can never hold. In each of the others Q < T is possible."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Symbols and Operators",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "a ∇ b means the remainder when a × b is divided by 7. What is the value of (4 ∇ 5) ∇ 6?",
+    "options": [
+      "6",
+      "2",
+      "1",
+      "4"
+    ],
+    "answer": 2,
+    "explanation": "4 × 5 = 20 leaves 6 on division by 7. Then 6 × 6 = 36 leaves 1."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Symbols and Operators",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If 'plus' means multiply, 'minus' means add, 'multiply' means divide and 'divide' means subtract, what is the value of: 12 multiply 4 plus 5 divide 6 minus 2?",
+    "options": [
+      "7",
+      "11",
+      "9",
+      "15"
+    ],
+    "answer": 1,
+    "explanation": "The expression becomes 12 ÷ 4 × 5 − 6 + 2 = 15 − 6 + 2 = 11."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Symbols and Operators",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $m \\odot n = m^n + n^m$, what is the value of $(1 \\odot 2) \\odot 2$?",
+    "options": [
+      "3",
+      "13",
+      "17",
+      "18"
+    ],
+    "answer": 2,
+    "explanation": "$1 \\odot 2 = 1^2 + 2^1 = 3$, then $3 \\odot 2 = 3^2 + 2^3 = 9 + 8 = 17$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Symbols and Operators",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If ÷ means +, + means −, − means × and × means ÷, find x in: 6 − x ÷ 4 + 10 = 18",
+    "options": [
+      "6",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": 2,
+    "explanation": "With the true signs the equation is 6 × x + 4 − 10 = 18, so 6x = 24 and x = 4."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Symbols and Operators",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which set of signs, in order, fills the three blanks to make this true? 10 _ 2 _ 3 _ 4 = 17 (Use the usual order of operations.)",
+    "options": [
+      "×, −, +",
+      "÷, +, ×",
+      "+, ×, −",
+      "−, ×, +"
+    ],
+    "answer": 1,
+    "explanation": "10 ÷ 2 + 3 × 4 = 5 + 12 = 17. The others give 21, 12 and 8."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Symbols and Operators",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Here A × B means A > B, A ÷ B means A < B, A + B means A = B and A − B means A ≥ B. Statements: R ÷ S, S + T, T × U. Conclusions: I. R ÷ T  II. S × U. Which is right?",
+    "options": [
+      "Only I follows",
+      "Only II follows",
+      "Both I and II follow",
+      "Neither I nor II follows"
+    ],
+    "answer": 2,
+    "explanation": "The statements say R < S = T > U. So R < T (I follows) and S > U (II follows)."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Symbols and Operators",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If a ▲ b = a + b + ab, what is the value of x when 3 ▲ x = 23?",
+    "options": [
+      "4",
+      "6",
+      "5",
+      "7"
+    ],
+    "answer": 2,
+    "explanation": "3 + x + 3x = 23, so 4x = 20 and x = 5."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Symbols and Operators",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "'x S y' means 'x subtracted from y' and 'x P y' means 'x divided by y'. What is the value of (4 S 28) P 6?",
+    "options": [
+      "−4",
+      "6",
+      "4",
+      "24"
+    ],
+    "answer": 2,
+    "explanation": "4 S 28 means 28 − 4 = 24, and 24 P 6 means 24 ÷ 6 = 4."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Symbols and Operators",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In the expression M ≥ N ? O > P, which symbol in place of ? makes 'M > P' definitely true and 'N > O' definitely false?",
+    "options": [
+      "=",
+      "≥",
+      ">",
+      "≤"
+    ],
+    "answer": 0,
+    "explanation": "With =, M ≥ N = O > P gives M > P, and N > O is false because N = O. With ≥ or >, N > O may hold; with ≤, M > P is not certain."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Symbols and Operators",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "a ⋆ b means the LCM of a and b divided by their HCF. What is the value of 12 ⋆ 18?",
+    "options": [
+      "6",
+      "36",
+      "3",
+      "216"
+    ],
+    "answer": 0,
+    "explanation": "The LCM of 12 and 18 is 36 and their HCF is 6, so 12 ⋆ 18 = 36 ÷ 6 = 6."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Symbols and Operators",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "a ∗ b means a + 2b. For which pair (a, b) is a ∗ b equal to b ∗ a?",
+    "options": [
+      "(2, 4)",
+      "(4, 2)",
+      "(1, 5)",
+      "(3, 3)"
+    ],
+    "answer": 3,
+    "explanation": "a + 2b = b + 2a only when a = b. For (3, 3) both sides are 9; for (2, 4) they are 10 and 8."
+  }
+]

@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The direction cosines of the line directed from $A(2, -1, 4)$ to $B(4, 3, 0)$ are",
+    "options": [
+      "$\\frac{1}{3}, \\frac{2}{3}, \\frac{2}{3}$",
+      "$\\frac{1}{3}, \\frac{2}{3}, - \\frac{2}{3}$",
+      "$\\frac{2}{3}, \\frac{4}{3}, - \\frac{4}{3}$",
+      "$\\frac{1}{2}, 1, -1$"
+    ],
+    "answer": 1,
+    "explanation": "$\\vec{AB}$ has direction ratios $2, 4, -4$ and length $\\sqrt{4 + 16 + 16} = 6$, so the direction cosines are $\\frac{2}{6}, \\frac{4}{6}, -\\frac{4}{6}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The perpendicular distance of the point $(3, -4, 12)$ from the $z$-axis is",
+    "options": [
+      "$13$",
+      "$12$",
+      "$4 \\sqrt{10}$",
+      "$5$"
+    ],
+    "answer": 3,
+    "explanation": "The foot of the perpendicular on the $z$-axis is $(0, 0, 12)$, so the distance is $\\sqrt{3^2 + (-4)^2} = 5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The sum of the squares of the distances of the point $(2, -1, 3)$ from the three coordinate axes is",
+    "options": [
+      "$28$",
+      "$14$",
+      "$42$",
+      "$21$"
+    ],
+    "answer": 0,
+    "explanation": "The squared distances from the $x$-, $y$- and $z$-axes are $1 + 9 = 10$, $4 + 9 = 13$ and $4 + 1 = 5$, giving $28$, which is $2(x^2 + y^2 + z^2)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In three-dimensional space, the $z$-axis is given by the pair of equations",
+    "options": [
+      "$z = 0$ alone",
+      "$x = 0$ and $z = 0$",
+      "$x = 0$ and $y = 0$",
+      "$x = y = z$"
+    ],
+    "answer": 2,
+    "explanation": "Every point of the $z$-axis has the form $(0, 0, z)$, so $x = 0$ and $y = 0$; the equation $z = 0$ alone is the $xy$-plane."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The foot of the perpendicular drawn from the point $(4, -3, 7)$ to the $y$-axis is",
+    "options": [
+      "$(4, 0, 7)$",
+      "$(0, -3, 7)$",
+      "$(0, -3, 0)$",
+      "$(4, -3, 0)$"
+    ],
+    "answer": 2,
+    "explanation": "The foot on the $y$-axis keeps only the $y$-coordinate: $(0, -3, 0)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A line makes angles $\\alpha$ and $\\beta$ with the positive $x$-axis and the positive $y$-axis. Which pair $(\\alpha, \\beta)$ is NOT possible?",
+    "options": [
+      "$(30^\\circ, 45^\\circ)$",
+      "$(45^\\circ, 60^\\circ)$",
+      "$(60^\\circ, 60^\\circ)$",
+      "$(90^\\circ, 45^\\circ)$"
+    ],
+    "answer": 0,
+    "explanation": "We need $\\cos^2\\alpha + \\cos^2\\beta \\le 1$ so that $\\cos^2\\gamma \\ge 0$; for $(30^\\circ, 45^\\circ)$ it is $\\frac{3}{4} + \\frac{1}{2} > 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The plane $2x - 3y + 6z + 14 = 0$ is written in the normal form $lx + my + nz = p$ with $p > 0$. Then",
+    "options": [
+      "$l, m, n = \\frac{2}{7}, -\\frac{3}{7}, \\frac{6}{7}$ and $p = 2$",
+      "$l, m, n = -2, 3, -6$ and $p = 14$",
+      "$l, m, n = -\\frac{2}{7}, \\frac{3}{7}, -\\frac{6}{7}$ and $p = 14$",
+      "$l, m, n = -\\frac{2}{7}, \\frac{3}{7}, -\\frac{6}{7}$ and $p = 2$"
+    ],
+    "answer": 3,
+    "explanation": "Write it as $-2x + 3y - 6z = 14$ so the right side is positive, then divide by $\\sqrt{4 + 9 + 36} = 7$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The perpendicular from the origin to a plane has length 3, and its foot lies in the direction of the vector $\\hat{i} + 2\\hat{j} + 2\\hat{k}$ from the origin. The plane is",
+    "options": [
+      "$x + 2y + 2z = 3$",
+      "$x + 2y + 2z = 9$",
+      "$x + 2y + 2z = 1$",
+      "$x + 2y + 2z = 27$"
+    ],
+    "answer": 1,
+    "explanation": "The unit normal is $\\frac{1}{3}(1, 2, 2)$, so the plane is $\\frac{x + 2y + 2z}{3} = 3$, that is $x + 2y + 2z = 9$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The foot of the perpendicular drawn from the point $(6, -1, 7)$ to the plane $2x - y + 2z = 9$ is",
+    "options": [
+      "$(-2, 3, -1)$",
+      "$(4, 0, 5)$",
+      "$(2, -1, 3)$",
+      "$(2, 1, 3)$"
+    ],
+    "answer": 3,
+    "explanation": "Along the normal, $(6 + 2t, -1 - t, 7 + 2t)$ lies on the plane when $27 + 9t = 9$, so $t = -2$ and the foot is $(2, 1, 3)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The foot of the perpendicular drawn from the point $(5, 1, -1)$ to the line $\\frac{x - 1}{2} = \\frac{y}{1} = \\frac{z + 1}{2}$ is",
+    "options": [
+      "$(1, 0, -1)$",
+      "$(3, 1, 1)$",
+      "$(5, 2, 3)$",
+      "$(4, 1, 0)$"
+    ],
+    "answer": 1,
+    "explanation": "A general point of the line is $(1 + 2t, t, -1 + 2t)$; joining it to $(5, 1, -1)$ gives $(2t - 4, t - 1, 2t)$, which is perpendicular to $(2, 1, 2)$ when $9t - 9 = 0$, so $t = 1$ and the foot is $(3, 1, 1)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The image (mirror point) of the point $(3, 2, -4)$ in the line $\\frac{x}{1} = \\frac{y - 1}{1} = \\frac{z + 2}{-1}$ is",
+    "options": [
+      "$(2, 3, -4)$",
+      "$(-3, -2, 4)$",
+      "$(1, 4, -4)$",
+      "$(4, 1, -4)$"
+    ],
+    "answer": 2,
+    "explanation": "The foot of the perpendicular is $(t, 1 + t, -2 - t)$ with $(t - 3) + (t - 1) - (2 - t) = 0$, so $t = 2$ and the foot is $(2, 3, -4)$; the image is $2(2, 3, -4) - (3, 2, -4) = (1, 4, -4)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The distance between the parallel lines $\\frac{x - 1}{1} = \\frac{y - 2}{2} = \\frac{z + 1}{2}$ and $\\frac{x - 3}{1} = \\frac{y - 1}{2} = \\frac{z - 2}{2}$ is",
+    "options": [
+      "$\\sqrt{10}$",
+      "$3 \\sqrt{10}$",
+      "$\\sqrt{14}$",
+      "$\\frac{\\sqrt{10}}{3}$"
+    ],
+    "answer": 0,
+    "explanation": "With $\\vec{AB} = (2, -1, 3)$ and $\\vec{d} = (1, 2, 2)$, $\\vec{AB} \\times \\vec{d} = (-8, -1, 5)$ of length $3\\sqrt{10}$; dividing by $|\\vec{d}| = 3$ gives $\\sqrt{10}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The lines $\\frac{x}{1} = \\frac{y}{2} = \\frac{z}{3}$ and $\\frac{x - 4}{2} = \\frac{y - 3}{-1} = \\frac{z - 4}{-2}$ meet at the point",
+    "options": [
+      "$(2, 4, 6)$",
+      "$(1, 2, 3)$",
+      "$(4, 3, 4)$",
+      "$(3, 6, 9)$"
+    ],
+    "answer": 0,
+    "explanation": "Put $(s, 2s, 3s) = (4 + 2u, 3 - u, 4 - 2u)$: the first two coordinates give $s = 2$, $u = -1$, which also fit the third, so the point is $(2, 4, 6)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The lines $\\frac{x - 1}{2} = \\frac{y + 1}{3} = \\frac{z}{1}$ and $\\frac{x}{1} = \\frac{y}{1} = \\frac{z - 2}{1}$",
+    "options": [
+      "intersect at exactly one point",
+      "are parallel and distinct",
+      "are skew: neither parallel nor intersecting",
+      "intersect at right angles"
+    ],
+    "answer": 2,
+    "explanation": "The directions $(2, 3, 1)$ and $(1, 1, 1)$ are not parallel, and $(\\vec{b} - \\vec{a}) \\cdot (\\vec{d_1} \\times \\vec{d_2}) = (-1, 1, 2) \\cdot (2, -1, -1) = -5 \\ne 0$, so the lines do not meet."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The plane through the points $(1, 0, 2)$ and $(2, 1, 0)$ that is parallel to the line $\\frac{x}{1} = \\frac{y}{2} = \\frac{z}{1}$ is",
+    "options": [
+      "$5x + 3y + z = 7$",
+      "$5x - 3y + z = 7$",
+      "$x + 2y + z = 3$",
+      "$5x - 3y + z = 0$"
+    ],
+    "answer": 1,
+    "explanation": "The normal is perpendicular to $(1, 1, -2)$ and $(1, 2, 1)$: $(1, 1, -2) \\times (1, 2, 1) = (5, -3, 1)$. Through $(1, 0, 2)$: $5x - 3y + z = 7$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The plane through $(1, -1, 2)$ that is perpendicular to both the planes $x + y + z = 3$ and $x - 2y + 3z = 4$ is",
+    "options": [
+      "$5x - 2y - 3z = -1$",
+      "$2x - y + 4z = 11$",
+      "$x + y + z = 2$",
+      "$5x - 2y - 3z = 1$"
+    ],
+    "answer": 3,
+    "explanation": "Its normal is $(1, 1, 1) \\times (1, -2, 3) = (5, -2, -3)$, and through $(1, -1, 2)$ the constant is $5 + 2 - 6 = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Of the two planes that bisect the angles between the planes $x + 2y + 2z + 3 = 0$ and $2x - y + 2z + 6 = 0$, the one that bisects the angle containing the origin is",
+    "options": [
+      "$3x + y + 4z + 9 = 0$",
+      "$x - 3y + 3 = 0$",
+      "$x - 3y - 3 = 0$",
+      "$3x + y + 4z + 3 = 0$"
+    ],
+    "answer": 1,
+    "explanation": "Both constants are positive, so the origin's angle is bisected by $\\frac{x + 2y + 2z + 3}{3} = +\\frac{2x - y + 2z + 6}{3}$, which simplifies to $x - 3y + 3 = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The lines $\\frac{x - 1}{1} = \\frac{y}{1} = \\frac{z - 1}{1}$ and $\\frac{x - 2}{1} = \\frac{y + 1}{-1} = \\frac{z - 3}{2}$ intersect. The plane containing both of them is",
+    "options": [
+      "$3x - y - 2z = 0$",
+      "$3x + y - 2z = 1$",
+      "$x + y + z = 2$",
+      "$3x - y - 2z = 1$"
+    ],
+    "answer": 3,
+    "explanation": "The normal is $(1, 1, 1) \\times (1, -1, 2) = (3, -1, -2)$, and the plane passes through $(1, 0, 1)$, giving $3x - y - 2z = 1$; the point $(2, -1, 3)$ also satisfies it."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The line $\\frac{x - 1}{2} = \\frac{y + 1}{1} = \\frac{z - 2}{2}$ is parallel to the plane $x + 2y - 2z = 5$. The distance between the line and the plane is",
+    "options": [
+      "$\\frac{10}{3}$",
+      "$\\frac{5}{3}$",
+      "$\\frac{10}{9}$",
+      "$10$"
+    ],
+    "answer": 0,
+    "explanation": "Every point of the line is equally far from the plane; for $(1, -1, 2)$ it is $\\frac{|1 - 2 - 4 - 5|}{\\sqrt{1 + 4 + 4}} = \\frac{10}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The plane $6x + 4y + 3z = 12$ meets the coordinate axes at $A$, $B$ and $C$. The area of triangle $ABC$ is (in square units)",
+    "options": [
+      "$4$",
+      "$12$",
+      "$\\sqrt{61}$",
+      "$2 \\sqrt{61}$"
+    ],
+    "answer": 2,
+    "explanation": "The intercepts are $2, 3, 4$, so $\\vec{AB} \\times \\vec{AC} = (-2, 3, 0) \\times (-2, 0, 4) = (12, 8, 6)$ of length $\\sqrt{244} = 2\\sqrt{61}$; half of it is $\\sqrt{61}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A variable plane stays at distance 3 from the origin and meets the coordinate axes at $A$, $B$ and $C$. The locus of the centroid of triangle $ABC$ is",
+    "options": [
+      "$\\frac{1}{x^2} + \\frac{1}{y^2} + \\frac{1}{z^2} = 9$",
+      "$\\frac{1}{x^2} + \\frac{1}{y^2} + \\frac{1}{z^2} = \\frac{1}{9}$",
+      "$\\frac{1}{x^2} + \\frac{1}{y^2} + \\frac{1}{z^2} = 1$",
+      "$x^2 + y^2 + z^2 = 1$"
+    ],
+    "answer": 2,
+    "explanation": "For intercepts $a, b, c$, $\\frac{1}{a^2} + \\frac{1}{b^2} + \\frac{1}{c^2} = \\frac{1}{9}$; the centroid is $(\\frac{a}{3}, \\frac{b}{3}, \\frac{c}{3})$, so $\\frac{1}{x^2} + \\frac{1}{y^2} + \\frac{1}{z^2} = 9 \\cdot \\frac{1}{9} = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The locus of a point whose distance from the $z$-axis equals its distance from the $xy$-plane is",
+    "options": [
+      "$x^2 + y^2 = z^2$",
+      "$y^2 + z^2 = x^2$",
+      "$x + y = z$",
+      "$x^2 + y^2 = 2z^2$"
+    ],
+    "answer": 0,
+    "explanation": "The distance from the $z$-axis is $\\sqrt{x^2 + y^2}$ and from the $xy$-plane is $|z|$; equating and squaring gives $x^2 + y^2 = z^2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The angle between a diagonal of a cube (joining opposite corners) and an edge of the cube that meets it is",
+    "options": [
+      "$\\cos^{-1}\\frac{1}{3}$",
+      "$\\cos^{-1}\\sqrt{\\frac{2}{3}}$",
+      "$45^\\circ$",
+      "$\\cos^{-1}\\frac{1}{\\sqrt{3}}$"
+    ],
+    "answer": 3,
+    "explanation": "Take the cube's edges along the axes: the diagonal is along $(1, 1, 1)$ and the edge along $(1, 0, 0)$, so $\\cos\\theta = \\frac{1}{\\sqrt{3}}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "From one corner of a cube, a diagonal of the cube and a diagonal of one of the faces are drawn. The angle between them is",
+    "options": [
+      "$\\cos^{-1}\\frac{1}{\\sqrt{3}}$",
+      "$\\cos^{-1}\\sqrt{\\frac{2}{3}}$",
+      "$\\cos^{-1}\\frac{1}{3}$",
+      "$\\cos^{-1}\\frac{1}{\\sqrt{6}}$"
+    ],
+    "answer": 1,
+    "explanation": "Along $(1, 1, 1)$ and $(1, 1, 0)$: $\\cos\\theta = \\frac{2}{\\sqrt{3}\\sqrt{2}} = \\sqrt{\\frac{2}{3}}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The Cartesian form of the line $\\vec{r} = (2\\hat{i} - \\hat{j} + 3\\hat{k}) + \\lambda(\\hat{i} + 4\\hat{j} - 2\\hat{k})$ is",
+    "options": [
+      "$\\frac{x - 1}{2} = \\frac{y - 4}{-1} = \\frac{z + 2}{3}$",
+      "$\\frac{x + 2}{1} = \\frac{y - 1}{4} = \\frac{z + 3}{-2}$",
+      "$\\frac{x - 2}{1} = \\frac{y + 1}{4} = \\frac{z - 3}{2}$",
+      "$\\frac{x - 2}{1} = \\frac{y + 1}{4} = \\frac{z - 3}{-2}$"
+    ],
+    "answer": 3,
+    "explanation": "The line passes through $(2, -1, 3)$ in the direction $(1, 4, -2)$, so it is $\\frac{x - 2}{1} = \\frac{y + 1}{4} = \\frac{z - 3}{-2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The perpendicular distance of the point $(1, 1, 1)$ from the plane $\\vec{r} \\cdot (2\\hat{i} - \\hat{j} + 2\\hat{k}) = 9$ is",
+    "options": [
+      "$6$",
+      "$2$",
+      "$\\frac{2}{3}$",
+      "$4$"
+    ],
+    "answer": 1,
+    "explanation": "The plane is $2x - y + 2z = 9$, so the distance is $\\frac{|2 - 1 + 2 - 9|}{3} = \\frac{6}{3} = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The planes $2x - 3y + \\lambda z = 5$ and $\\mu x + 6y - 4z = 1$ are parallel when",
+    "options": [
+      "$\\lambda = -2$, $\\mu = 4$",
+      "$\\lambda = 2$, $\\mu = 4$",
+      "$\\lambda = 2$, $\\mu = -4$",
+      "$\\lambda = -2$, $\\mu = -4$"
+    ],
+    "answer": 2,
+    "explanation": "The normals must be proportional: $\\frac{2}{\\mu} = \\frac{-3}{6} = \\frac{\\lambda}{-4}$, so $\\mu = -4$ and $\\lambda = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The line through the point $(2, -3, 5)$ parallel to the $y$-axis is given by",
+    "options": [
+      "$x = 2$ and $z = 5$",
+      "$y = -3$ alone",
+      "$x = 2$ and $y = -3$",
+      "$x = 0$ and $z = 0$"
+    ],
+    "answer": 0,
+    "explanation": "Moving parallel to the $y$-axis changes only $y$, so $x$ stays 2 and $z$ stays 5."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "On the line $\\frac{x - 2}{2} = \\frac{y + 1}{-2} = \\frac{z - 3}{1}$, the points at a distance of 6 units from $(2, -1, 3)$ are",
+    "options": [
+      "$(6, -5, 5)$ and $(-2, 3, 1)$",
+      "$(14, -13, 9)$ and $(-10, 11, -3)$",
+      "$(4, -3, 4)$ and $(0, 1, 2)$",
+      "$(6, -5, 5)$ and $(-2, 3, -1)$"
+    ],
+    "answer": 0,
+    "explanation": "The direction $(2, -2, 1)$ has length 3, so the points are $(2, -1, 3) \\pm 2(2, -2, 1)$, that is $(6, -5, 5)$ and $(-2, 3, 1)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The length of the orthogonal projection of the segment joining $P(1, 0, 2)$ and $Q(5, 5, 4)$ on the plane $x + 2y + 2z = 7$ is",
+    "options": [
+      "$6$",
+      "$3 \\sqrt{5}$",
+      "$3$",
+      "$9$"
+    ],
+    "answer": 2,
+    "explanation": "$|PQ| = \\sqrt{16 + 25 + 4} = 3\\sqrt{5}$ and its component along the normal is $\\frac{4 + 10 + 4}{3} = 6$, so the projection on the plane is $\\sqrt{45 - 36} = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The sphere with centre $(2, -1, 3)$ that touches the plane $2x - y + 2z + 4 = 0$ is",
+    "options": [
+      "$x^2 + y^2 + z^2 - 4x + 2y - 6z + 9 = 0$",
+      "$x^2 + y^2 + z^2 - 4x + 2y - 6z - 11 = 0$",
+      "$x^2 + y^2 + z^2 + 4x - 2y + 6z - 11 = 0$",
+      "$x^2 + y^2 + z^2 - 4x + 2y - 6z + 39 = 0$"
+    ],
+    "answer": 1,
+    "explanation": "The radius is the distance of the centre from the plane, $\\frac{|4 + 1 + 6 + 4|}{3} = 5$, so the constant term is $4 + 1 + 9 - 25 = -11$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The centre and radius of the sphere $2x^2 + 2y^2 + 2z^2 - 8x + 4y + 4z - 6 = 0$ are",
+    "options": [
+      "centre $(4, -2, -2)$, radius $\\sqrt{30}$",
+      "centre $(-2, 1, 1)$, radius $3$",
+      "centre $(2, -1, -1)$, radius $2\\sqrt{3}$",
+      "centre $(2, -1, -1)$, radius $3$"
+    ],
+    "answer": 3,
+    "explanation": "Divide by 2: $x^2 + y^2 + z^2 - 4x + 2y + 2z - 3 = 0$. The centre is $(2, -1, -1)$ and $r^2 = 4 + 1 + 1 + 3 = 9$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The tangent plane to the sphere $x^2 + y^2 + z^2 - 2x - 4y + 2z - 3 = 0$ at the point $(3, 3, 1)$ is",
+    "options": [
+      "$3x + 3y + z = 19$",
+      "$2x + y + 2z = 11$",
+      "$x + 2y - z = 8$",
+      "$2x + y + 2z = 2$"
+    ],
+    "answer": 1,
+    "explanation": "The centre is $(1, 2, -1)$, so the normal at $(3, 3, 1)$ is $(2, 1, 2)$, and the plane is $2x + y + 2z = 6 + 3 + 2 = 11$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The sphere $x^2 + y^2 + z^2 - 6x + 4y - 2z - 7 = 0$ cuts the $x$-axis at two points. The distance between these points is",
+    "options": [
+      "$6$",
+      "$4$",
+      "$2 \\sqrt{21}$",
+      "$8$"
+    ],
+    "answer": 3,
+    "explanation": "Put $y = z = 0$: $x^2 - 6x - 7 = 0$, so $x = 7$ or $x = -1$, and the points are 8 units apart."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which point lies inside the sphere $x^2 + y^2 + z^2 - 2x + 4y - 4z = 0$?",
+    "options": [
+      "$(2, -2, 0)$",
+      "$(0, 0, 0)$",
+      "$(2, 1, 2)$",
+      "$(3, 0, 3)$"
+    ],
+    "answer": 0,
+    "explanation": "A point is inside when the left side is negative. At $(2, -2, 0)$ it is $4 + 4 - 4 - 8 = -4 < 0$; $(0, 0, 0)$ and $(3, 0, 3)$ give 0 (on the sphere) and $(2, 1, 2)$ gives 1 (outside)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The spheres $x^2 + y^2 + z^2 = 16$ and $x^2 + y^2 + z^2 - 6x - 8y + 16 = 0$",
+    "options": [
+      "touch each other externally",
+      "touch each other internally",
+      "cut each other in a circle",
+      "do not meet at all"
+    ],
+    "answer": 2,
+    "explanation": "The radii are 4 and 3 and the centres $(0, 0, 0)$ and $(3, 4, 0)$ are 5 apart; since $4 - 3 < 5 < 4 + 3$, they cut in a circle."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The spheres $x^2 + y^2 + z^2 - 2x + 4y - 4 = 0$ and $x^2 + y^2 + z^2 + 2y - 2z - 7 = 0$ meet in a circle. The plane of this circle is",
+    "options": [
+      "$2x - 2y - 2z + 3 = 0$",
+      "$x - y - z = 0$",
+      "$2x - 2y - 2z - 3 = 0$",
+      "$2x - 6y + 2z + 11 = 0$"
+    ],
+    "answer": 2,
+    "explanation": "Subtracting the equations removes the squares: $-2x + 2y + 2z + 3 = 0$, that is $2x - 2y - 2z - 3 = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The sphere with centre $(2, -3, 6)$ that passes through the origin is",
+    "options": [
+      "$x^2 + y^2 + z^2 - 4x + 6y - 12z = 0$",
+      "$x^2 + y^2 + z^2 - 4x + 6y - 12z - 49 = 0$",
+      "$x^2 + y^2 + z^2 + 4x - 6y + 12z = 0$",
+      "$x^2 + y^2 + z^2 - 2x + 3y - 6z = 0$"
+    ],
+    "answer": 0,
+    "explanation": "$(x - 2)^2 + (y + 3)^2 + (z - 6)^2 = 49$, and since $4 + 9 + 36 = 49$ the constant terms cancel."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The equation $\\vec{r} \\cdot (\\vec{r} - \\vec{a}) = 0$, where $\\vec{a} = 2\\hat{i} + 4\\hat{j} - 4\\hat{k}$, is a sphere with",
+    "options": [
+      "centre $(2, 4, -4)$ and radius 6",
+      "centre $(0, 0, 0)$ and radius 6",
+      "centre $(1, 2, -2)$ and radius 9",
+      "centre $(1, 2, -2)$ and radius 3"
+    ],
+    "answer": 3,
+    "explanation": "It is the sphere on the segment from the origin to $(2, 4, -4)$ as diameter, since the angle in a semicircle is a right angle: centre $(1, 2, -2)$, radius $\\frac{6}{2} = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Assertion: the line $x = y = z$ is perpendicular to the plane $x + y + z = 5$. Reason: a line is perpendicular to a plane when its direction ratios are proportional to the coefficients of $x$, $y$, $z$ in the plane's equation.",
+    "options": [
+      "Both the assertion and the reason are true, and the reason explains the assertion",
+      "Both the assertion and the reason are true, but the reason does not explain the assertion",
+      "The assertion is true, but the reason is false",
+      "The assertion is false, but the reason is true"
+    ],
+    "answer": 0,
+    "explanation": "The line has direction ratios $1, 1, 1$ and the plane's normal is $(1, 1, 1)$; the reason is the true rule that gives the assertion."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The plane that contains the line $\\frac{x - 1}{2} = \\frac{y + 1}{-1} = \\frac{z}{3}$ and is perpendicular to the plane $x + y + z = 4$ is",
+    "options": [
+      "$4x - y - 3z = 0$",
+      "$4x - y - 3z = 5$",
+      "$2x - y + 3z = 3$",
+      "$4x + y + 3z = 3$"
+    ],
+    "answer": 1,
+    "explanation": "Its normal is perpendicular to $(2, -1, 3)$ and $(1, 1, 1)$: $(2, -1, 3) \\times (1, 1, 1) = (-4, 1, 3)$. Through $(1, -1, 0)$: $4x - y - 3z = 5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The angle between the lines $\\vec{r} = (\\hat{i} + \\hat{j}) + \\lambda(2\\hat{i} - \\hat{j} + 2\\hat{k})$ and $\\vec{r} = (2\\hat{j} - \\hat{k}) + \\mu(\\hat{i} + 2\\hat{j} + 2\\hat{k})$ is",
+    "options": [
+      "$\\cos^{-1}\\frac{8}{9}$",
+      "$\\cos^{-1}\\frac{1}{3}$",
+      "$90^\\circ$",
+      "$\\cos^{-1}\\frac{4}{9}$"
+    ],
+    "answer": 3,
+    "explanation": "Only the directions matter: $\\cos\\theta = \\frac{2 - 2 + 4}{3 \\times 3} = \\frac{4}{9}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A line with direction ratios $1, 1, k$ makes an angle of $45^\\circ$ with the positive $z$-axis, its direction being taken along these ratios. Then $k$ equals",
+    "options": [
+      "$- \\sqrt{2}$",
+      "$\\sqrt{2}$",
+      "$2$",
+      "$1$"
+    ],
+    "answer": 1,
+    "explanation": "$\\cos 45^\\circ = \\frac{k}{\\sqrt{2 + k^2}}$ needs $k > 0$ and $2k^2 = 2 + k^2$, so $k = \\sqrt{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The plane that passes through the line of intersection of the planes $x - y + z = 2$ and $2x + y - z = 1$ and is perpendicular to the plane $x + 2y + 3z = 6$ is",
+    "options": [
+      "$5x + y - z = 4$",
+      "$x + y - z = 2$",
+      "$x + y - z = 0$",
+      "$x = 1$"
+    ],
+    "answer": 2,
+    "explanation": "Take $(x - y + z - 2) + \\lambda(2x + y - z - 1) = 0$; perpendicularity gives $(1 + 2\\lambda) + 2(\\lambda - 1) + 3(1 - \\lambda) = 2 + \\lambda = 0$, so $\\lambda = -2$ and the plane is $x + y - z = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In three dimensions, the equation $y = 0$ represents",
+    "options": [
+      "the $zx$-plane",
+      "the $y$-axis",
+      "the $xy$-plane",
+      "a plane parallel to the $zx$-plane at distance 1"
+    ],
+    "answer": 0,
+    "explanation": "$y = 0$ holds for every point $(x, 0, z)$, which fills the plane containing the $x$- and $z$-axes."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $5\\hat{i} + 2\\hat{j} + \\hat{k} = x(\\hat{i} + \\hat{j}) + y(\\hat{j} + \\hat{k}) + z(\\hat{k} + \\hat{i})$, then $(x, y, z)$ is",
+    "options": [
+      "$(3, -1, 2)$",
+      "$(2, -1, 3)$",
+      "$(3, 1, 2)$",
+      "$(-3, 1, -2)$"
+    ],
+    "answer": 0,
+    "explanation": "Comparing components: $x + z = 5$, $x + y = 2$, $y + z = 1$. Adding gives $x + y + z = 4$, so $x = 3$, $y = -1$, $z = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "$\\vec{a}$, $\\vec{b}$ and $\\vec{c}$ are non-coplanar vectors and $x\\vec{a} + y\\vec{b} + z\\vec{c} = \\vec{0}$ for scalars $x$, $y$, $z$. Then",
+    "options": [
+      "$x + y + z = 0$, with the scalars not necessarily zero",
+      "$x = y = z$, of any value",
+      "$x = y = z = 0$",
+      "at least one of $x$, $y$, $z$ is zero, but not necessarily all"
+    ],
+    "answer": 2,
+    "explanation": "Non-coplanar vectors are linearly independent, so the only combination giving the zero vector has every coefficient zero."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Three vectors with $|\\vec{a}| = 3$, $|\\vec{b}| = 5$ and $|\\vec{c}| = 7$ satisfy $\\vec{a} + \\vec{b} + \\vec{c} = \\vec{0}$. The angle between $\\vec{a}$ and $\\vec{b}$ is",
+    "options": [
+      "$120^\\circ$",
+      "$60^\\circ$",
+      "$30^\\circ$",
+      "$45^\\circ$"
+    ],
+    "answer": 1,
+    "explanation": "$\\vec{a} + \\vec{b} = -\\vec{c}$ gives $9 + 25 + 2\\vec{a} \\cdot \\vec{b} = 49$, so $\\vec{a} \\cdot \\vec{b} = \\frac{15}{2}$ and $\\cos\\theta = \\frac{15/2}{15} = \\frac{1}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $|\\vec{a}| = 3$, $|\\vec{b}| = 5$ and $|\\vec{a} + \\vec{b}| = 7$, then $|\\vec{a} - \\vec{b}|$ equals",
+    "options": [
+      "$\\sqrt{13}$",
+      "$\\sqrt{21}$",
+      "$1$",
+      "$\\sqrt{19}$"
+    ],
+    "answer": 3,
+    "explanation": "$|\\vec{a} + \\vec{b}|^2 + |\\vec{a} - \\vec{b}|^2 = 2(|\\vec{a}|^2 + |\\vec{b}|^2) = 68$, so $|\\vec{a} - \\vec{b}|^2 = 68 - 49 = 19$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For non-zero vectors $\\vec{a}$ and $\\vec{b}$ with $|\\vec{a} + \\vec{b}| = |\\vec{a}|$, which statement must be true?",
+    "options": [
+      "$\\vec{a}$ is perpendicular to $\\vec{b}$",
+      "$2\\vec{a} + \\vec{b}$ is perpendicular to $\\vec{b}$",
+      "$\\vec{a} + \\vec{b}$ is perpendicular to $\\vec{b}$",
+      "$\\vec{a} + 2\\vec{b}$ is perpendicular to $\\vec{a}$"
+    ],
+    "answer": 1,
+    "explanation": "Squaring, $|\\vec{a}|^2 + 2\\vec{a} \\cdot \\vec{b} + |\\vec{b}|^2 = |\\vec{a}|^2$, so $(2\\vec{a} + \\vec{b}) \\cdot \\vec{b} = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $\\vec{a} = \\hat{i} + 2\\hat{j}$, $\\vec{b} = \\hat{j} + \\hat{k}$, $\\vec{c} = \\hat{i} + \\hat{k}$ and $\\vec{d} = 2\\hat{i} + \\hat{j}$, the value of $(\\vec{a} \\times \\vec{b}) \\cdot (\\vec{c} \\times \\vec{d})$ is",
+    "options": [
+      "$3$",
+      "$5$",
+      "$-1$",
+      "$-3$"
+    ],
+    "answer": 3,
+    "explanation": "$(\\vec{a} \\times \\vec{b}) \\cdot (\\vec{c} \\times \\vec{d}) = (\\vec{a} \\cdot \\vec{c})(\\vec{b} \\cdot \\vec{d}) - (\\vec{a} \\cdot \\vec{d})(\\vec{b} \\cdot \\vec{c}) = (1)(1) - (4)(1) = -3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For any three vectors, $\\vec{a} \\times (\\vec{b} \\times \\vec{c})$ equals",
+    "options": [
+      "$(\\vec{a} \\cdot \\vec{c})\\vec{b} - (\\vec{a} \\cdot \\vec{b})\\vec{c}$",
+      "$(\\vec{a} \\cdot \\vec{b})\\vec{c} - (\\vec{a} \\cdot \\vec{c})\\vec{b}$",
+      "$(\\vec{a} \\cdot \\vec{c})\\vec{b} - (\\vec{b} \\cdot \\vec{c})\\vec{a}$",
+      "$(\\vec{a} \\cdot \\vec{b})\\vec{c} - (\\vec{b} \\cdot \\vec{c})\\vec{a}$"
+    ],
+    "answer": 0,
+    "explanation": "The vector triple product lies in the plane of $\\vec{b}$ and $\\vec{c}$: $\\vec{a} \\times (\\vec{b} \\times \\vec{c}) = (\\vec{a} \\cdot \\vec{c})\\vec{b} - (\\vec{a} \\cdot \\vec{b})\\vec{c}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the scalar triple product is NOT correct for all vectors $\\vec{a}$, $\\vec{b}$, $\\vec{c}$?",
+    "options": [
+      "$[\\vec{a}\\ \\vec{b}\\ \\vec{c}] = [\\vec{b}\\ \\vec{c}\\ \\vec{a}]$",
+      "$[\\vec{a}\\ \\vec{b}\\ \\vec{c}] = -[\\vec{b}\\ \\vec{a}\\ \\vec{c}]$",
+      "$[\\vec{a}\\ \\vec{b}\\ \\vec{c}] = [\\vec{a}\\ \\vec{c}\\ \\vec{b}]$",
+      "$[\\vec{a}\\ \\vec{a}\\ \\vec{b}] = 0$"
+    ],
+    "answer": 2,
+    "explanation": "A cyclic change keeps the value, and swapping two vectors changes its sign; so $[\\vec{a}\\ \\vec{c}\\ \\vec{b}] = -[\\vec{a}\\ \\vec{b}\\ \\vec{c}]$, not $+$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "$\\vec{a}$, $\\vec{b}$ and $\\vec{c}$ are unit vectors, and the angle between each pair of them is $60^\\circ$. The volume of the parallelepiped with these three vectors as coterminous edges is",
+    "options": [
+      "$\\frac{1}{2}$",
+      "$\\frac{\\sqrt{3}}{2}$",
+      "$\\frac{1}{\\sqrt{2}}$",
+      "$\\frac{1}{2\\sqrt{2}}$"
+    ],
+    "answer": 2,
+    "explanation": "$[\\vec{a}\\ \\vec{b}\\ \\vec{c}]^2$ equals the determinant whose rows are $(1, \\frac{1}{2}, \\frac{1}{2})$, $(\\frac{1}{2}, 1, \\frac{1}{2})$, $(\\frac{1}{2}, \\frac{1}{2}, 1)$, which is $\\frac{3}{4} - \\frac{1}{8} - \\frac{1}{8} = \\frac{1}{2}$; so the volume is $\\frac{1}{\\sqrt{2}}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "As $\\vec{a}$, $\\vec{b}$ and $\\vec{c}$ range over all unit vectors, the greatest value of $[\\vec{a}\\ \\vec{b}\\ \\vec{c}]$ is",
+    "options": [
+      "$1$",
+      "$\\sqrt{3}$",
+      "$3$",
+      "$\\frac{1}{6}$"
+    ],
+    "answer": 0,
+    "explanation": "$[\\vec{a}\\ \\vec{b}\\ \\vec{c}] = (\\vec{a} \\times \\vec{b}) \\cdot \\vec{c} \\le |\\vec{a} \\times \\vec{b}||\\vec{c}| \\le 1$, and the value 1 is reached by $\\hat{i}, \\hat{j}, \\hat{k}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For $\\vec{a} = 2\\hat{i} + \\hat{k}$, $\\vec{b} = \\hat{i} + \\hat{j}$ and $\\vec{c} = \\hat{i} + 2\\hat{j} + 2\\hat{k}$, the vector $\\vec{r}$ with $\\vec{r} \\times \\vec{b} = \\vec{c} \\times \\vec{b}$ and $\\vec{r} \\cdot \\vec{a} = 0$ is",
+    "options": [
+      "$3\\hat{i} + 4\\hat{j} + 2\\hat{k}$",
+      "$\\hat{i} + 2\\hat{j} + 2\\hat{k}$",
+      "$-2\\hat{i} - 2\\hat{j}$",
+      "$-\\hat{i} + 2\\hat{k}$"
+    ],
+    "answer": 3,
+    "explanation": "$(\\vec{r} - \\vec{c}) \\times \\vec{b} = \\vec{0}$ gives $\\vec{r} = \\vec{c} + t\\vec{b}$; then $\\vec{c} \\cdot \\vec{a} + t(\\vec{b} \\cdot \\vec{a}) = 4 + 2t = 0$, so $t = -2$ and $\\vec{r} = -\\hat{i} + 2\\hat{k}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A vector $\\vec{r}$ satisfies $\\vec{r} \\cdot (\\hat{i} + \\hat{j}) = 3$, $\\vec{r} \\cdot (\\hat{j} + \\hat{k}) = 5$ and $\\vec{r} \\cdot (\\hat{k} + \\hat{i}) = 4$. Then $\\vec{r}$ is",
+    "options": [
+      "$3\\hat{i} + 2\\hat{j} + \\hat{k}$",
+      "$\\hat{i} + 2\\hat{j} + 3\\hat{k}$",
+      "$2\\hat{i} + \\hat{j} + 3\\hat{k}$",
+      "$\\hat{i} + 3\\hat{j} + 2\\hat{k}$"
+    ],
+    "answer": 1,
+    "explanation": "With $\\vec{r} = x\\hat{i} + y\\hat{j} + z\\hat{k}$: $x + y = 3$, $y + z = 5$, $z + x = 4$; adding, $x + y + z = 6$, so $x = 1$, $y = 2$, $z = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The vertices of a plane quadrilateral are $A(0, 0, 2)$, $B(4, 0, 2)$, $C(5, 3, 2)$ and $D(1, 4, 2)$, in this order. Its area is (in square units)",
+    "options": [
+      "$29$",
+      "$\\frac{11}{2}$",
+      "$\\frac{17}{2}$",
+      "$\\frac{29}{2}$"
+    ],
+    "answer": 3,
+    "explanation": "The area is $\\frac{1}{2}|\\vec{AC} \\times \\vec{BD}| = \\frac{1}{2}|(5, 3, 0) \\times (-3, 4, 0)| = \\frac{1}{2}(20 + 9) = \\frac{29}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "$G$ is the centroid of triangle $ABC$. The vector $\\vec{GA} + \\vec{GB} + \\vec{GC}$ equals",
+    "options": [
+      "$\\vec{AB} + \\vec{AC}$",
+      "$\\vec{0}$",
+      "$\\frac{1}{3}(\\vec{AB} + \\vec{AC})$",
+      "$3\\vec{AG}$"
+    ],
+    "answer": 1,
+    "explanation": "With position vectors, $\\vec{GA} + \\vec{GB} + \\vec{GC} = (\\vec{a} + \\vec{b} + \\vec{c}) - 3\\vec{g} = \\vec{0}$, because $\\vec{g} = \\frac{1}{3}(\\vec{a} + \\vec{b} + \\vec{c})$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "$ABCDEF$ is a regular hexagon. The vector $\\vec{AB} + \\vec{AC} + \\vec{AD} + \\vec{AE} + \\vec{AF}$ equals",
+    "options": [
+      "$2\\vec{AD}$",
+      "$4\\vec{AD}$",
+      "$3\\vec{AD}$",
+      "$\\vec{0}$"
+    ],
+    "answer": 2,
+    "explanation": "With centre $O$, $ABOF$ is a rhombus, so $\\vec{AB} + \\vec{AF} = \\vec{AO} = \\frac{1}{2}\\vec{AD}$; $\\vec{AC} + \\vec{AE}$ is twice the vector to the midpoint of $CE$, which is $\\frac{3}{2}\\vec{AD}$. The total is $(\\frac{1}{2} + \\frac{3}{2} + 1)\\vec{AD} = 3\\vec{AD}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The vertices of a triangle have position vectors $\\vec{a}$, $\\vec{b}$ and $\\vec{c}$. Its area is",
+    "options": [
+      "$\\frac{1}{2}|\\vec{a} \\times \\vec{b} + \\vec{b} \\times \\vec{c} + \\vec{c} \\times \\vec{a}|$",
+      "$|\\vec{a} \\times \\vec{b} + \\vec{b} \\times \\vec{c} + \\vec{c} \\times \\vec{a}|$",
+      "$\\frac{1}{2}[\\vec{a}\\ \\vec{b}\\ \\vec{c}]$",
+      "$\\frac{1}{2}|\\vec{a} \\times \\vec{b} - \\vec{b} \\times \\vec{c} + \\vec{c} \\times \\vec{a}|$"
+    ],
+    "answer": 0,
+    "explanation": "The area is $\\frac{1}{2}|(\\vec{b} - \\vec{a}) \\times (\\vec{c} - \\vec{a})|$, and expanding the cross product gives $\\vec{a} \\times \\vec{b} + \\vec{b} \\times \\vec{c} + \\vec{c} \\times \\vec{a}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Vectors satisfy $\\vec{a} \\times \\vec{b} = \\vec{c} \\times \\vec{d}$ and $\\vec{a} \\times \\vec{c} = \\vec{b} \\times \\vec{d}$. Which of these must be true?",
+    "options": [
+      "$\\vec{a} - \\vec{d}$ is parallel to $\\vec{b} - \\vec{c}$",
+      "$\\vec{a} - \\vec{d}$ is perpendicular to $\\vec{b} - \\vec{c}$",
+      "$\\vec{a} - \\vec{b}$ is parallel to $\\vec{c} - \\vec{d}$",
+      "$\\vec{a} + \\vec{d}$ is parallel to $\\vec{b} + \\vec{c}$"
+    ],
+    "answer": 0,
+    "explanation": "$(\\vec{a} - \\vec{d}) \\times (\\vec{b} - \\vec{c}) = \\vec{a} \\times \\vec{b} - \\vec{a} \\times \\vec{c} - \\vec{d} \\times \\vec{b} + \\vec{d} \\times \\vec{c} = \\vec{c} \\times \\vec{d} - \\vec{b} \\times \\vec{d} + \\vec{b} \\times \\vec{d} - \\vec{c} \\times \\vec{d} = \\vec{0}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$\\vec{a}$, $\\vec{b}$ and $\\vec{c}$ are mutually perpendicular with $|\\vec{a}| = 1$, $|\\vec{b}| = 2$ and $|\\vec{c}| = 3$. The angle between $\\vec{a} + \\vec{b} + \\vec{c}$ and $\\vec{a}$ is",
+    "options": [
+      "$\\cos^{-1}\\frac{1}{14}$",
+      "$\\cos^{-1}\\frac{1}{\\sqrt{6}}$",
+      "$\\cos^{-1}\\frac{1}{\\sqrt{14}}$",
+      "$\\cos^{-1}\\frac{1}{\\sqrt{3}}$"
+    ],
+    "answer": 2,
+    "explanation": "$(\\vec{a} + \\vec{b} + \\vec{c}) \\cdot \\vec{a} = |\\vec{a}|^2 = 1$ and $|\\vec{a} + \\vec{b} + \\vec{c}| = \\sqrt{1 + 4 + 9} = \\sqrt{14}$, so $\\cos\\theta = \\frac{1}{\\sqrt{14}}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A vector $\\vec{a}$ satisfies $\\vec{a} \\cdot \\hat{i} = \\vec{a} \\cdot (\\hat{i} + \\hat{j}) = \\vec{a} \\cdot (\\hat{i} + \\hat{j} + \\hat{k}) = 1$. Then $\\vec{a}$ is",
+    "options": [
+      "$\\hat{i} + \\hat{j} + \\hat{k}$",
+      "$\\hat{i}$",
+      "$\\hat{k}$",
+      "$\\hat{i} - \\hat{j}$"
+    ],
+    "answer": 1,
+    "explanation": "The conditions give $x = 1$, $x + y = 1$ and $x + y + z = 1$, so $y = 0$, $z = 0$ and $\\vec{a} = \\hat{i}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A unit vector that lies in the plane of $\\hat{i} + \\hat{j}$ and $\\hat{j} + \\hat{k}$ and is perpendicular to $\\hat{i} + \\hat{k}$ is",
+    "options": [
+      "$\\frac{1}{\\sqrt{2}}(\\hat{i} + \\hat{k})$",
+      "$\\frac{1}{\\sqrt{3}}(\\hat{i} - \\hat{j} + \\hat{k})$",
+      "$\\frac{1}{\\sqrt{6}}(\\hat{i} + 2\\hat{j} + \\hat{k})$",
+      "$\\frac{1}{\\sqrt{2}}(\\hat{i} - \\hat{k})$"
+    ],
+    "answer": 3,
+    "explanation": "Take $x(\\hat{i} + \\hat{j}) + y(\\hat{j} + \\hat{k}) = x\\hat{i} + (x + y)\\hat{j} + y\\hat{k}$; its dot product with $\\hat{i} + \\hat{k}$ is $x + y = 0$, giving the direction $\\hat{i} - \\hat{k}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The vectors $\\hat{i} + \\hat{j}$ and $\\hat{k} - \\hat{i}$ are drawn from the same point. The angle between them is",
+    "options": [
+      "$60^\\circ$",
+      "$120^\\circ$",
+      "$135^\\circ$",
+      "$150^\\circ$"
+    ],
+    "answer": 1,
+    "explanation": "Their dot product is $-1$ and each has length $\\sqrt{2}$, so $\\cos\\theta = -\\frac{1}{2}$ and $\\theta = 120^\\circ$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The distance between the parallel planes $\\vec{r} \\cdot (\\hat{i} + 2\\hat{j} - 2\\hat{k}) = 3$ and $\\vec{r} \\cdot (-2\\hat{i} - 4\\hat{j} + 4\\hat{k}) = 12$ is",
+    "options": [
+      "$1$",
+      "$5$",
+      "$9$",
+      "$3$"
+    ],
+    "answer": 3,
+    "explanation": "The second plane is $\\vec{r} \\cdot (\\hat{i} + 2\\hat{j} - 2\\hat{k}) = -6$, so the distance is $\\frac{|3 - (-6)|}{3} = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two vectors satisfy both $\\vec{a} \\cdot \\vec{b} = 0$ and $\\vec{a} \\times \\vec{b} = \\vec{0}$. Then",
+    "options": [
+      "$\\vec{a} = \\vec{0}$ or $\\vec{b} = \\vec{0}$",
+      "$\\vec{a}$ and $\\vec{b}$ are non-zero and perpendicular",
+      "$\\vec{a}$ and $\\vec{b}$ are non-zero and parallel",
+      "$|\\vec{a}| = |\\vec{b}|$"
+    ],
+    "answer": 0,
+    "explanation": "$|\\vec{a} \\times \\vec{b}|^2 + (\\vec{a} \\cdot \\vec{b})^2 = |\\vec{a}|^2|\\vec{b}|^2$, so $|\\vec{a}||\\vec{b}| = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The vector $\\hat{i} \\times \\hat{j} + \\hat{j} \\times \\hat{k} + \\hat{k} \\times \\hat{i}$ equals",
+    "options": [
+      "$\\vec{0}$",
+      "$-\\hat{i} - \\hat{j} - \\hat{k}$",
+      "$\\hat{i} + \\hat{j} + \\hat{k}$",
+      "$3\\hat{k}$"
+    ],
+    "answer": 2,
+    "explanation": "$\\hat{i} \\times \\hat{j} = \\hat{k}$, $\\hat{j} \\times \\hat{k} = \\hat{i}$ and $\\hat{k} \\times \\hat{i} = \\hat{j}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The line $\\vec{r} = (\\hat{i} + 2\\hat{j} - \\hat{k}) + t(2\\hat{i} - \\hat{j} + 2\\hat{k})$ meets the plane $\\vec{r} \\cdot (\\hat{i} + \\hat{j} + \\hat{k}) = 5$ at the point whose position vector is",
+    "options": [
+      "$5\\hat{i} + 3\\hat{k}$",
+      "$\\hat{i} + 2\\hat{j} - \\hat{k}$",
+      "$3\\hat{i} + \\hat{j} + \\hat{k}$",
+      "$-\\hat{i} + 3\\hat{j} - 3\\hat{k}$"
+    ],
+    "answer": 2,
+    "explanation": "$(1 + 2t) + (2 - t) + (-1 + 2t) = 2 + 3t = 5$ gives $t = 1$, so the point is $3\\hat{i} + \\hat{j} + \\hat{k}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The shortest distance between the lines $\\vec{r} = \\hat{i} + \\lambda(\\hat{i} + \\hat{j})$ and $\\vec{r} = (\\hat{j} + 3\\hat{k}) + \\mu(\\hat{j} + \\hat{k})$ is",
+    "options": [
+      "$\\frac{1}{\\sqrt{3}}$",
+      "$1$",
+      "$\\sqrt{3}$",
+      "$\\frac{1}{3}$"
+    ],
+    "answer": 0,
+    "explanation": "$(\\hat{i} + \\hat{j}) \\times (\\hat{j} + \\hat{k}) = \\hat{i} - \\hat{j} + \\hat{k}$ and $(\\vec{a_2} - \\vec{a_1}) \\cdot (1, -1, 1) = (-1, 1, 3) \\cdot (1, -1, 1) = 1$, so the distance is $\\frac{1}{\\sqrt{3}}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The angle between the planes $\\vec{r} \\cdot (2\\hat{i} + \\hat{j} - 2\\hat{k}) = 5$ and $\\vec{r} \\cdot (3\\hat{i} - 6\\hat{j} - 2\\hat{k}) = 7$ is",
+    "options": [
+      "$\\cos^{-1}\\frac{16}{21}$",
+      "$90^\\circ$",
+      "$\\cos^{-1}\\frac{5}{21}$",
+      "$\\cos^{-1}\\frac{4}{21}$"
+    ],
+    "answer": 3,
+    "explanation": "The angle between the planes is the angle between the normals: $\\cos\\theta = \\frac{6 - 6 + 4}{3 \\times 7} = \\frac{4}{21}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The vector $\\hat{i} \\times (2\\hat{i} + 3\\hat{j} - \\hat{k})$ equals",
+    "options": [
+      "$-\\hat{j} + 3\\hat{k}$",
+      "$\\hat{j} + 3\\hat{k}$",
+      "$\\hat{j} - 3\\hat{k}$",
+      "$2\\hat{i} + 3\\hat{k}$"
+    ],
+    "answer": 1,
+    "explanation": "$\\hat{i} \\times \\hat{i} = \\vec{0}$, $3(\\hat{i} \\times \\hat{j}) = 3\\hat{k}$ and $-(\\hat{i} \\times \\hat{k}) = \\hat{j}$, giving $\\hat{j} + 3\\hat{k}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A tetrahedron has the vectors $\\vec{a}$, $\\vec{b}$ and $\\vec{c}$ as three edges from one vertex. Its volume is",
+    "options": [
+      "$\\frac{1}{3}|[\\vec{a}\\ \\vec{b}\\ \\vec{c}]|$",
+      "$\\frac{1}{2}|[\\vec{a}\\ \\vec{b}\\ \\vec{c}]|$",
+      "$|[\\vec{a}\\ \\vec{b}\\ \\vec{c}]|$",
+      "$\\frac{1}{6}|[\\vec{a}\\ \\vec{b}\\ \\vec{c}]|$"
+    ],
+    "answer": 3,
+    "explanation": "The tetrahedron is one-sixth of the parallelepiped on the same three edges, whose volume is $|[\\vec{a}\\ \\vec{b}\\ \\vec{c}]|$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A constant force $\\vec{F}$ moves a particle from $A$ to $B$, then to $C$, and then back to $A$. The total work done by $\\vec{F}$ is",
+    "options": [
+      "$|\\vec{F}|(AB + BC + CA)$",
+      "$0$",
+      "$\\vec{F} \\cdot (\\vec{AB} + \\vec{BC})$",
+      "$|\\vec{F}||\\vec{AB}|$"
+    ],
+    "answer": 1,
+    "explanation": "The work is $\\vec{F} \\cdot (\\vec{AB} + \\vec{BC} + \\vec{CA}) = \\vec{F} \\cdot \\vec{0} = 0$, since the total displacement is zero."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$|\\vec{a}| = 1$, $|\\vec{b}| = 2$ and $|\\vec{c}| = 3$; $\\vec{a}$ is perpendicular to both $\\vec{b}$ and $\\vec{c}$, and the angle between $\\vec{b}$ and $\\vec{c}$ is $60^\\circ$. Then $|\\vec{a} + \\vec{b} + \\vec{c}|$ equals",
+    "options": [
+      "$\\sqrt{14}$",
+      "$\\sqrt{17}$",
+      "$2 \\sqrt{5}$",
+      "$\\sqrt{23}$"
+    ],
+    "answer": 2,
+    "explanation": "$|\\vec{a} + \\vec{b} + \\vec{c}|^2 = 1 + 4 + 9 + 2\\vec{b} \\cdot \\vec{c} = 14 + 2(3) = 20$, so the magnitude is $2\\sqrt{5}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "$\\hat{a}$ and $\\hat{b}$ are perpendicular unit vectors. The angle between $\\hat{a}$ and $\\hat{a} + \\hat{b}$ is",
+    "options": [
+      "$45^\\circ$",
+      "$60^\\circ$",
+      "$30^\\circ$",
+      "$90^\\circ$"
+    ],
+    "answer": 0,
+    "explanation": "$\\hat{a} \\cdot (\\hat{a} + \\hat{b}) = 1$ and $|\\hat{a} + \\hat{b}| = \\sqrt{2}$, so $\\cos\\theta = \\frac{1}{\\sqrt{2}}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The value of $[\\hat{i} + \\hat{j}\\ \\ \\hat{j} + \\hat{k}\\ \\ \\hat{k} + \\hat{i}]$ is",
+    "options": [
+      "$2$",
+      "$0$",
+      "$1$",
+      "$-2$"
+    ],
+    "answer": 0,
+    "explanation": "It is the determinant with rows $(1, 1, 0)$, $(0, 1, 1)$, $(1, 0, 1)$, which is $1(1 - 0) - 1(0 - 1) + 0 = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Assertion: for any two vectors, $|\\vec{a} \\cdot \\vec{b}| \\le |\\vec{a}||\\vec{b}|$. Reason: $\\vec{a} \\cdot \\vec{b} = |\\vec{a}||\\vec{b}|\\cos\\theta$ and $|\\cos\\theta| \\le 1$.",
+    "options": [
+      "Both the assertion and the reason are true, and the reason explains the assertion",
+      "Both the assertion and the reason are true, but the reason does not explain the assertion",
+      "The assertion is true, but the reason is false",
+      "The assertion is false, but the reason is true"
+    ],
+    "answer": 0,
+    "explanation": "Both are true, and the bound on $\\cos\\theta$ is exactly why the dot product cannot exceed $|\\vec{a}||\\vec{b}|$ in size."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Assertion: $\\vec{a} \\times \\vec{b} = \\vec{b} \\times \\vec{a}$ for all vectors $\\vec{a}$ and $\\vec{b}$. Reason: $|\\vec{a} \\times \\vec{b}| = |\\vec{b} \\times \\vec{a}|$ for all vectors $\\vec{a}$ and $\\vec{b}$.",
+    "options": [
+      "Both the assertion and the reason are true, and the reason explains the assertion",
+      "Both the assertion and the reason are true, but the reason does not explain the assertion",
+      "The assertion is true, but the reason is false",
+      "The assertion is false, but the reason is true"
+    ],
+    "answer": 3,
+    "explanation": "The cross product is anticommutative, $\\vec{a} \\times \\vec{b} = -\\vec{b} \\times \\vec{a}$, so the assertion is false, though the two magnitudes are equal."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Assertion: the vectors $\\hat{i} + \\hat{j}$ and $\\hat{i} - \\hat{j}$ are perpendicular. Reason: two non-zero vectors are perpendicular when their cross product is the zero vector.",
+    "options": [
+      "Both the assertion and the reason are true, and the reason explains the assertion",
+      "Both the assertion and the reason are true, but the reason does not explain the assertion",
+      "The assertion is true, but the reason is false",
+      "The assertion is false, but the reason is true"
+    ],
+    "answer": 2,
+    "explanation": "$(\\hat{i} + \\hat{j}) \\cdot (\\hat{i} - \\hat{j}) = 0$, so the assertion is true; a zero cross product means the vectors are parallel, not perpendicular."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Assertion: $[\\hat{i}\\ \\hat{j}\\ \\hat{k}] = 1$. Reason: $\\hat{i} \\times \\hat{i} = \\vec{0}$.",
+    "options": [
+      "Both the assertion and the reason are true, and the reason explains the assertion",
+      "Both the assertion and the reason are true, but the reason does not explain the assertion",
+      "The assertion is true, but the reason is false",
+      "The assertion is false, but the reason is true"
+    ],
+    "answer": 1,
+    "explanation": "$[\\hat{i}\\ \\hat{j}\\ \\hat{k}] = \\hat{i} \\cdot (\\hat{j} \\times \\hat{k}) = \\hat{i} \\cdot \\hat{i} = 1$. The reason is true but plays no part in this working."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A unit vector perpendicular to the plane through $A(1, 1, 0)$, $B(2, 0, 1)$ and $C(0, 2, 3)$ is",
+    "options": [
+      "$\\frac{1}{\\sqrt{2}}(\\hat{i} - \\hat{j})$",
+      "$\\frac{1}{\\sqrt{3}}(\\hat{i} - \\hat{j} + \\hat{k})$",
+      "$\\frac{1}{\\sqrt{2}}(\\hat{i} + \\hat{j})$",
+      "$\\frac{1}{\\sqrt{3}}(\\hat{i} + \\hat{j} + \\hat{k})$"
+    ],
+    "answer": 2,
+    "explanation": "$\\vec{AB} \\times \\vec{AC} = (1, -1, 1) \\times (-1, 1, 3) = (-4, -4, 0)$, which is along $\\hat{i} + \\hat{j}$; dividing by $\\sqrt{2}$ gives a unit vector."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "$|\\vec{a}| = 2$, $|\\vec{b}| = 3$ and $|\\vec{c}| = 4$, and each of the three vectors is perpendicular to the sum of the other two. Then $|\\vec{a} + \\vec{b} + \\vec{c}|$ equals",
+    "options": [
+      "$9$",
+      "$\\sqrt{29}$",
+      "$\\sqrt{21}$",
+      "$29$"
+    ],
+    "answer": 1,
+    "explanation": "Adding $\\vec{a} \\cdot (\\vec{b} + \\vec{c}) = 0$ and the two similar equations gives $2(\\vec{a} \\cdot \\vec{b} + \\vec{b} \\cdot \\vec{c} + \\vec{c} \\cdot \\vec{a}) = 0$, so $|\\vec{a} + \\vec{b} + \\vec{c}|^2 = 4 + 9 + 16 = 29$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$\\vec{a}$ and $\\vec{b}$ have the same magnitude, and $|\\vec{a} + \\vec{b}| = \\sqrt{3}\\,|\\vec{a} - \\vec{b}|$. The angle between $\\vec{a}$ and $\\vec{b}$ is",
+    "options": [
+      "$30^\\circ$",
+      "$120^\\circ$",
+      "$45^\\circ$",
+      "$60^\\circ$"
+    ],
+    "answer": 3,
+    "explanation": "With $|\\vec{a}| = |\\vec{b}| = k$: $2k^2(1 + \\cos\\theta) = 3 \\cdot 2k^2(1 - \\cos\\theta)$, so $4\\cos\\theta = 2$ and $\\cos\\theta = \\frac{1}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In triangle $ABC$, $\\vec{AB} = 2\\hat{i} - \\hat{j} + 4\\hat{k}$ and $\\vec{AC} = 4\\hat{i} + 3\\hat{j} + 2\\hat{k}$. The length of the median through $A$ is",
+    "options": [
+      "$2 \\sqrt{19}$",
+      "$\\sqrt{19}$",
+      "$\\sqrt{21}$",
+      "$\\sqrt{29}$"
+    ],
+    "answer": 1,
+    "explanation": "The median is $\\vec{AM} = \\frac{1}{2}(\\vec{AB} + \\vec{AC}) = 3\\hat{i} + \\hat{j} + 3\\hat{k}$, of length $\\sqrt{9 + 1 + 9} = \\sqrt{19}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The angle between the vector $\\hat{i} + \\hat{j} + \\hat{k}$ and the $xy$-plane is",
+    "options": [
+      "$\\cos^{-1}\\frac{1}{\\sqrt{3}}$",
+      "$45^\\circ$",
+      "$60^\\circ$",
+      "$\\sin^{-1}\\frac{1}{\\sqrt{3}}$"
+    ],
+    "answer": 3,
+    "explanation": "The normal to the $xy$-plane is $\\hat{k}$, and the angle $\\phi$ with the plane has $\\sin\\phi = \\frac{\\vec{v} \\cdot \\hat{k}}{|\\vec{v}|} = \\frac{1}{\\sqrt{3}}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A rectangular box has edges of lengths 3, 4 and 12. The cosine of the angle between a long diagonal of the box and the edge of length 12 that meets it is",
+    "options": [
+      "$\\frac{12}{13}$",
+      "$\\frac{5}{13}$",
+      "$\\frac{3}{13}$",
+      "$\\frac{4}{13}$"
+    ],
+    "answer": 0,
+    "explanation": "The diagonal is $\\sqrt{9 + 16 + 144} = 13$, and its component along the edge of length 12 is 12, so $\\cos\\theta = \\frac{12}{13}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A non-zero vector $\\vec{a}$ satisfies $\\vec{a} \\cdot \\vec{b} = \\vec{a} \\cdot \\vec{c}$. Which conclusion is correct?",
+    "options": [
+      "$\\vec{b} = \\vec{c}$",
+      "$\\vec{a}$ is parallel to $\\vec{b} - \\vec{c}$",
+      "$\\vec{a}$ is perpendicular to $\\vec{b} - \\vec{c}$",
+      "$\\vec{b}$ is perpendicular to $\\vec{c}$"
+    ],
+    "answer": 2,
+    "explanation": "$\\vec{a} \\cdot (\\vec{b} - \\vec{c}) = 0$, so $\\vec{a}$ is perpendicular to $\\vec{b} - \\vec{c}$ (or $\\vec{b} - \\vec{c} = \\vec{0}$); $\\vec{b}$ need not equal $\\vec{c}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$\\hat{a}$ and $\\hat{b}$ are unit vectors with $|\\hat{a} \\times \\hat{b}| = \\frac{1}{2}$. The angle between them can be",
+    "options": [
+      "$30^\\circ$ only",
+      "$60^\\circ$ or $120^\\circ$",
+      "$30^\\circ$ or $150^\\circ$",
+      "$60^\\circ$ only"
+    ],
+    "answer": 2,
+    "explanation": "$|\\hat{a} \\times \\hat{b}| = \\sin\\theta = \\frac{1}{2}$ with $0^\\circ \\le \\theta \\le 180^\\circ$, so $\\theta = 30^\\circ$ or $150^\\circ$."
+  }
+]

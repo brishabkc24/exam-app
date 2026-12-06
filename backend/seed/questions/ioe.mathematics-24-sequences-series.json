@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The sum of the first 20 terms of the arithmetic progression $7, 11, 15, \\ldots$ is",
+    "options": [
+      "860",
+      "900",
+      "940",
+      "1800"
+    ],
+    "answer": 1,
+    "explanation": "$S_{20} = \\frac{20}{2}[2(7) + 19(4)] = 10 \\times 90 = 900$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The 10th term from the end of the arithmetic progression $4, 9, 14, \\ldots, 254$ is",
+    "options": [
+      "209",
+      "204",
+      "49",
+      "214"
+    ],
+    "answer": 0,
+    "explanation": "Read backwards, the progression starts at 254 with common difference $-5$, so the 10th term from the end is $254 - 9 \\times 5 = 209$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The sums of the first $n$ terms of two arithmetic progressions are in the ratio $(7n + 1) : (4n + 27)$ for every $n$. The ratio of their 11th terms is",
+    "options": [
+      "$4 : 3$",
+      "$78 : 71$",
+      "$7 : 4$",
+      "$3 : 4$"
+    ],
+    "answer": 0,
+    "explanation": "Since $S_{21} = 21\\,t_{11}$ for any arithmetic progression, $t_{11} : t'_{11} = S_{21} : S'_{21}$; putting $n = 21$ gives $148 : 111 = 4 : 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In an arithmetic progression the $m$th term is $\\frac{1}{n}$ and the $n$th term is $\\frac{1}{m}$, where $m \\ne n$. The sum of its first $mn$ terms is",
+    "options": [
+      "$\\frac{mn - 1}{2}$",
+      "$\\frac{mn}{2}$",
+      "$\\frac{mn + 1}{2}$",
+      "$1$"
+    ],
+    "answer": 2,
+    "explanation": "Subtracting the two conditions gives $d = \\frac{1}{mn}$, and then $a = \\frac{1}{mn}$. So $S_{mn} = \\frac{mn}{2}\\left[\\frac{2}{mn} + \\frac{mn - 1}{mn}\\right] = \\frac{mn + 1}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The sum of all odd natural numbers between 100 and 200 is",
+    "options": [
+      "7500",
+      "7350",
+      "7650",
+      "15000"
+    ],
+    "answer": 0,
+    "explanation": "They are $101, 103, \\ldots, 199$: 50 terms, so the sum is $\\frac{50}{2}(101 + 199) = 7500$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $x + 1$, $3x$ and $4x + 2$ are consecutive terms of an arithmetic progression, then $x$ equals",
+    "options": [
+      "1",
+      "2",
+      "5",
+      "3"
+    ],
+    "answer": 3,
+    "explanation": "The middle term is the mean of the other two: $6x = 5x + 3$, so $x = 3$ (the terms are 4, 9, 14)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Three numbers in arithmetic progression have sum 24 and product 440. The largest of the three is",
+    "options": [
+      "10",
+      "9",
+      "13",
+      "11"
+    ],
+    "answer": 3,
+    "explanation": "Take them as $8 - d$, $8$, $8 + d$. Then $8(64 - d^2) = 440$, so $d^2 = 9$ and the numbers are 5, 8, 11."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The sum of the first $n$ terms of a sequence is $pn^2 + qn + r$ for every $n$, where $p$, $q$, $r$ are constants and $r \\ne 0$. The sequence",
+    "options": [
+      "is an arithmetic progression from its first term",
+      "is a geometric progression",
+      "has no three consecutive terms in arithmetic progression",
+      "is an arithmetic progression from its second term onward, but not from its first term"
+    ],
+    "answer": 3,
+    "explanation": "For $n \\ge 2$, $t_n = S_n - S_{n-1} = 2pn + q - p$, which is linear in $n$. But $t_1 = p + q + r$, so $t_2 - t_1 = 2p - r \\ne 2p$: only the terms from the second on form an arithmetic progression."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In an arithmetic progression, $t_1 + t_5 + t_{10} + t_{15} + t_{20} + t_{24} = 225$, where $t_k$ is the $k$th term. The sum of its first 24 terms is",
+    "options": [
+      "450",
+      "900",
+      "1800",
+      "675"
+    ],
+    "answer": 1,
+    "explanation": "The pairs $(t_1, t_{24})$, $(t_5, t_{20})$, $(t_{10}, t_{15})$ each have sum $t_1 + t_{24}$, so $t_1 + t_{24} = 75$ and $S_{24} = \\frac{24}{2} \\times 75 = 900$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The middle term of the arithmetic progression $3, 7, 11, \\ldots, 403$ is",
+    "options": [
+      "203",
+      "199",
+      "207",
+      "201"
+    ],
+    "answer": 0,
+    "explanation": "There are $\\frac{403 - 3}{4} + 1 = 101$ terms, so the middle one is the 51st: $3 + 50 \\times 4 = 203$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The interior angles of a convex polygon are in arithmetic progression. The smallest angle is $120^\\circ$ and the common difference is $5^\\circ$. The number of sides is",
+    "options": [
+      "16",
+      "12",
+      "8",
+      "9"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{n}{2}[240 + 5(n - 1)] = 180(n - 2)$ gives $n^2 - 25n + 144 = 0$, so $n = 9$ or $16$. With 16 sides the largest angle would be $195^\\circ$, impossible in a convex polygon, so $n = 9$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $a$, $b$, $c$ are in arithmetic progression, then $(a - c)^2$ equals",
+    "options": [
+      "$4(b^2 + ac)$",
+      "$4(b^2 - ac)$",
+      "$b^2 - ac$",
+      "$2(b^2 - ac)$"
+    ],
+    "answer": 1,
+    "explanation": "With $2b = a + c$, $4b^2 - 4ac = (a + c)^2 - 4ac = (a - c)^2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A person saves Rs. 200 in the first month and, in every later month, Rs. 40 more than in the month before. The total savings first reach Rs. 8,000 at the end of month number",
+    "options": [
+      "16",
+      "20",
+      "25",
+      "15"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{n}{2}[400 + 40(n - 1)] = 8000$ gives $n^2 + 9n - 400 = 0$, so $(n - 16)(n + 25) = 0$ and $n = 16$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The sum of all natural numbers from 1 to 100 that are divisible by 3 or by 5 is",
+    "options": [
+      "2733",
+      "2103",
+      "1683",
+      "2418"
+    ],
+    "answer": 3,
+    "explanation": "Multiples of 3 add to 1683 and multiples of 5 to 1050; multiples of 15 (total 315) were counted twice, so the sum is $1683 + 1050 - 315 = 2418$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In the geometric progression $2, 2\\sqrt{2}, 4, \\ldots$, the number 128 appears as the",
+    "options": [
+      "12th term",
+      "7th term",
+      "13th term",
+      "14th term"
+    ],
+    "answer": 2,
+    "explanation": "$2(\\sqrt{2})^{n-1} = 128$ gives $2^{(n-1)/2} = 2^6$, so $n - 1 = 12$ and $n = 13$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The 8th term of a geometric progression of positive terms is 2. The product of its first 15 terms is",
+    "options": [
+      "$2^{8}$",
+      "$2^{30}$",
+      "$2^{15}$",
+      "$2^{16}$"
+    ],
+    "answer": 2,
+    "explanation": "The terms pair up from the ends: $t_1 t_{15} = t_2 t_{14} = \\cdots = t_8^2$. So the product is $t_8^{15} = 2^{15}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The sum of the first 3 terms of a geometric progression of real numbers is 13 and the sum of its first 6 terms is 364. Its common ratio is",
+    "options": [
+      "27",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{S_6}{S_3} = \\frac{1 - r^6}{1 - r^3} = 1 + r^3 = 28$, so $r^3 = 27$ and $r = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $a$, $b$, $c$, $d$ are in geometric progression, then $(b - c)^2 + (c - a)^2 + (d - b)^2$ equals",
+    "options": [
+      "$(a + d)^2$",
+      "$(a - d)^2$",
+      "$a^2 - d^2$",
+      "$2(a - d)^2$"
+    ],
+    "answer": 1,
+    "explanation": "Put $b = ar$, $c = ar^2$, $d = ar^3$: the sum becomes $a^2(1 - r^3)^2$, which is $(a - d)^2$. (Using $b^2 = ac$, $c^2 = bd$, $bc = ad$ gives the same result directly.)"
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The sum to infinity of the series $5 - \\frac{10}{3} + \\frac{20}{9} - \\frac{40}{27} + \\cdots$ is",
+    "options": [
+      "15",
+      "3",
+      "$\\frac{5}{3}$",
+      "9"
+    ],
+    "answer": 1,
+    "explanation": "It is geometric with $a = 5$ and $r = -\\frac{2}{3}$, so the sum is $\\frac{5}{1 + \\frac{2}{3}} = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The number $0.4\\overline{23}$, that is $0.4232323\\ldots$ with the block 23 repeating, written as a fraction is",
+    "options": [
+      "$\\frac{423}{990}$",
+      "$\\frac{419}{999}$",
+      "$\\frac{419}{990}$",
+      "$\\frac{423}{999}$"
+    ],
+    "answer": 2,
+    "explanation": "$0.4\\overline{23} = \\frac{4}{10} + \\frac{23}{990} = \\frac{396 + 23}{990} = \\frac{419}{990}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A ball is dropped from a height of 12 m. Each time it hits the floor it rises to $\\frac{2}{3}$ of the height it fell from. The total distance it travels before coming to rest is",
+    "options": [
+      "36 m",
+      "60 m",
+      "72 m",
+      "48 m"
+    ],
+    "answer": 1,
+    "explanation": "Distance $= 12 + 2\\left(8 + \\frac{16}{3} + \\cdots\\right) = 12 + 2 \\times \\frac{8}{1 - \\frac{2}{3}} = 12 + 48 = 60$ m."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a geometric progression of positive terms, the $(p + q)$th term is $m$ and the $(p - q)$th term is $n$. The $p$th term is",
+    "options": [
+      "$\\frac{m + n}{2}$",
+      "$\\frac{2mn}{m + n}$",
+      "$\\sqrt{mn}$",
+      "$\\sqrt{\\frac{m}{n}}$"
+    ],
+    "answer": 2,
+    "explanation": "$t_{p+q}\\,t_{p-q} = a^2 r^{2p - 2} = (t_p)^2$, so $t_p = \\sqrt{mn}$: it is the geometric mean of the two terms equally spaced on either side."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A geometric progression with common ratio 2 has last term 128, and the sum of all its terms is 255. The number of terms is",
+    "options": [
+      "7",
+      "9",
+      "6",
+      "8"
+    ],
+    "answer": 3,
+    "explanation": "$S = \\frac{lr - a}{r - 1} = 256 - a = 255$, so $a = 1$; then $2^{n-1} = 128$ gives $n = 8$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For a geometric progression of $n$ positive terms, let $S$ be the sum of the terms, $P$ their product and $R$ the sum of their reciprocals. Then $P^2$ equals",
+    "options": [
+      "$\\left(\\frac{R}{S}\\right)^n$",
+      "$\\left(\\frac{S}{R}\\right)^n$",
+      "$(SR)^n$",
+      "$\\left(\\frac{S}{R}\\right)^{n/2}$"
+    ],
+    "answer": 1,
+    "explanation": "$\\frac{S}{R} = \\frac{a(r^n - 1)/(r - 1)}{(r^n - 1)/(a r^{n-1}(r - 1))} = a^2 r^{n-1}$, and $P^2 = a^{2n} r^{n(n-1)} = (a^2 r^{n-1})^n$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The sum of the first $n$ terms of the series $7 + 77 + 777 + 7777 + \\cdots$ is",
+    "options": [
+      "$\\frac{7}{9}\\left(10^{n+1} - 9n - 10\\right)$",
+      "$\\frac{7}{9}\\left(10^{n} - 1\\right)$",
+      "$\\frac{7}{81}\\left(10^{n+1} - 9n - 10\\right)$",
+      "$\\frac{7}{81}\\left(10^{n} - 9n - 1\\right)$"
+    ],
+    "answer": 2,
+    "explanation": "The $k$th term is $\\frac{7}{9}(10^k - 1)$, so $S_n = \\frac{7}{9}\\left[\\frac{10(10^n - 1)}{9} - n\\right] = \\frac{7}{81}(10^{n+1} - 9n - 10)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Five positive geometric means are inserted between 3 and 48. Their product is",
+    "options": [
+      "$12^5$",
+      "$144^5$",
+      "$12^4$",
+      "$12^6$"
+    ],
+    "answer": 0,
+    "explanation": "The product of $n$ geometric means between $a$ and $b$ is $(\\sqrt{ab})^n$; here $\\sqrt{3 \\times 48} = 12$, so the product is $12^5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An infinite geometric series with a positive common ratio has sum to infinity 20, and the sum of its first two terms is 15. Its first term is",
+    "options": [
+      "30",
+      "5",
+      "15",
+      "10"
+    ],
+    "answer": 3,
+    "explanation": "$a = 20(1 - r)$ and $a(1 + r) = 15$ give $20(1 - r^2) = 15$, so $r = \\frac{1}{2}$ (positive) and $a = 10$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The 10th term of the harmonic progression $2, \\frac{12}{5}, 3, \\ldots$ is",
+    "options": [
+      "$-4$",
+      "$4$",
+      "$-6$",
+      "$12$"
+    ],
+    "answer": 0,
+    "explanation": "The reciprocals $\\frac{1}{2}, \\frac{5}{12}, \\frac{1}{3}, \\ldots$ form an arithmetic progression with difference $-\\frac{1}{12}$; the 10th is $\\frac{1}{2} - \\frac{9}{12} = -\\frac{1}{4}$, so the term is $-4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $a$, $b$, $c$ are distinct numbers in harmonic progression, then $\\frac{b + a}{b - a} + \\frac{b + c}{b - c}$ equals",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "$-2$"
+    ],
+    "answer": 2,
+    "explanation": "With $b = \\frac{2ac}{a + c}$: $\\frac{b + a}{b - a} = \\frac{3c + a}{c - a}$ and $\\frac{b + c}{b - c} = \\frac{3a + c}{a - c}$; their sum is $\\frac{2c - 2a}{c - a} = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The geometric mean and the harmonic mean of two positive numbers are 12 and $\\frac{48}{5}$. The larger of the two numbers is",
+    "options": [
+      "20",
+      "24",
+      "18",
+      "15"
+    ],
+    "answer": 1,
+    "explanation": "$A = \\frac{G^2}{H} = \\frac{144}{48/5} = 15$, so the numbers are the roots of $x^2 - 30x + 144 = 0$, namely 24 and 6."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two harmonic means are inserted between 3 and 12. They are",
+    "options": [
+      "6 and 9",
+      "4 and 6",
+      "$3\\sqrt[3]{4}$ and $3\\sqrt[3]{16}$",
+      "5 and 8"
+    ],
+    "answer": 1,
+    "explanation": "The reciprocals $\\frac{1}{3}, \\cdot, \\cdot, \\frac{1}{12}$ form an arithmetic progression with difference $-\\frac{1}{12}$, giving $\\frac{1}{4}$ and $\\frac{1}{6}$; the means are 4 and 6."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two arithmetic means $A_1$, $A_2$, two geometric means $G_1$, $G_2$ and two harmonic means $H_1$, $H_2$ are inserted between the same two positive numbers $a$ and $b$. Then $\\frac{G_1 G_2}{H_1 H_2}$ equals",
+    "options": [
+      "$\\frac{A_1 + A_2}{H_1 + H_2}$",
+      "$\\frac{H_1 + H_2}{A_1 + A_2}$",
+      "$\\frac{A_1 A_2}{H_1 H_2}$",
+      "$\\frac{A_1 + A_2}{G_1 + G_2}$"
+    ],
+    "answer": 0,
+    "explanation": "$G_1 G_2 = ab$, $A_1 + A_2 = a + b$ and $\\frac{1}{H_1} + \\frac{1}{H_2} = \\frac{1}{a} + \\frac{1}{b}$, so $H_1 H_2 = \\frac{ab(H_1 + H_2)}{a + b}$. Hence $\\frac{G_1 G_2}{H_1 H_2} = \\frac{a + b}{H_1 + H_2} = \\frac{A_1 + A_2}{H_1 + H_2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For two distinct positive numbers $a$ and $b$, the expression $\\frac{a^{n+1} + b^{n+1}}{a^n + b^n}$ equals their geometric mean when $n$ equals",
+    "options": [
+      "$-\\frac{1}{2}$",
+      "$0$",
+      "$-1$",
+      "$\\frac{1}{2}$"
+    ],
+    "answer": 0,
+    "explanation": "Put $n = -\\frac{1}{2}$: $\\frac{\\sqrt{a} + \\sqrt{b}}{\\frac{1}{\\sqrt{a}} + \\frac{1}{\\sqrt{b}}} = \\sqrt{ab}$. ($n = 0$ gives the arithmetic mean and $n = -1$ the harmonic mean.)"
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The arithmetic mean of the squares of the first $n$ natural numbers is",
+    "options": [
+      "$\\frac{n(n + 1)(2n + 1)}{6}$",
+      "$\\frac{(n + 1)(2n + 1)}{6}$",
+      "$\\frac{n + 1}{2}$",
+      "$\\frac{(n + 1)^2}{4}$"
+    ],
+    "answer": 1,
+    "explanation": "The sum of the squares is $\\frac{n(n + 1)(2n + 1)}{6}$; dividing by $n$ gives $\\frac{(n + 1)(2n + 1)}{6}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Three non-zero real numbers $a$, $b$, $c$ are in arithmetic progression and also in geometric progression. Then",
+    "options": [
+      "they are in harmonic progression but not all equal",
+      "their common difference is 1",
+      "$a = b = c$",
+      "their common ratio is $-1$"
+    ],
+    "answer": 2,
+    "explanation": "$2b = a + c$ and $b^2 = ac$ give $\\left(\\frac{a + c}{2}\\right)^2 = ac$, i.e. $(a - c)^2 = 0$. So $a = c$ and then $b = a$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Positive numbers $a$, $b$, $c$, $d$, $e$ with $a \\ne b$ are such that $a$, $b$, $c$ are in arithmetic progression, $b$, $c$, $d$ are in geometric progression and $c$, $d$, $e$ are in harmonic progression. Then $a$, $c$, $e$ are in",
+    "options": [
+      "arithmetic progression",
+      "harmonic progression",
+      "geometric progression",
+      "arithmetic and geometric progression at once"
+    ],
+    "answer": 2,
+    "explanation": "$d = \\frac{c^2}{b}$ and $d = \\frac{2ce}{c + e}$ give $e = \\frac{cd}{2c - d}$. Using $2b = a + c$ this simplifies to $e = \\frac{c^2}{a}$, so $c^2 = ae$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $a$, $b$, $c$ are in harmonic progression, then $\\frac{a}{b + c}$, $\\frac{b}{c + a}$, $\\frac{c}{a + b}$ are in",
+    "options": [
+      "harmonic progression",
+      "arithmetic progression",
+      "geometric progression",
+      "neither arithmetic, geometric nor harmonic progression"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{1}{a}, \\frac{1}{b}, \\frac{1}{c}$ are in AP; multiply by $a + b + c$ and subtract 1: $\\frac{b + c}{a}, \\frac{c + a}{b}, \\frac{a + b}{c}$ are in AP, so their reciprocals are in harmonic progression."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The arithmetic mean of two positive numbers is $A$ and their geometric mean is $G$. The two numbers are",
+    "options": [
+      "$A \\pm \\sqrt{A^2 - G^2}$",
+      "$A \\pm \\sqrt{G^2 - A^2}$",
+      "$G \\pm \\sqrt{A^2 - G^2}$",
+      "$\\frac{A}{2} \\pm \\sqrt{A^2 - G^2}$"
+    ],
+    "answer": 0,
+    "explanation": "The numbers have sum $2A$ and product $G^2$, so they are the roots of $x^2 - 2Ax + G^2 = 0$, namely $A \\pm \\sqrt{A^2 - G^2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The ratio of the arithmetic mean to the harmonic mean of 4 and 16 is",
+    "options": [
+      "$5 : 4$",
+      "$16 : 25$",
+      "$4 : 5$",
+      "$25 : 16$"
+    ],
+    "answer": 3,
+    "explanation": "$A = 10$ and $H = \\frac{2 \\times 4 \\times 16}{20} = \\frac{32}{5}$, so $A : H = 10 : \\frac{32}{5} = 25 : 16$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The sum $1^2 + 3^2 + 5^2 + \\cdots + (2n - 1)^2$ equals",
+    "options": [
+      "$\\frac{n(2n - 1)(2n + 1)}{6}$",
+      "$\\frac{n(2n + 1)(4n + 1)}{3}$",
+      "$\\frac{n(2n - 1)(2n + 1)}{3}$",
+      "$n^2(2n^2 - 1)$"
+    ],
+    "answer": 2,
+    "explanation": "$\\sum (2k - 1)^2 = 4\\sum k^2 - 4\\sum k + n = \\frac{2n(n + 1)(2n + 1)}{3} - 2n(n + 1) + n = \\frac{n(4n^2 - 1)}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The sum of the first $n$ terms of the series $1 \\cdot 2 \\cdot 3 + 2 \\cdot 3 \\cdot 4 + 3 \\cdot 4 \\cdot 5 + \\cdots$ is",
+    "options": [
+      "$\\frac{n(n + 1)(n + 2)(n + 3)}{4}$",
+      "$\\frac{n(n + 1)(n + 2)(n + 3)}{6}$",
+      "$\\frac{n(n + 1)(n + 2)(n + 3)}{24}$",
+      "$\\frac{n(n + 1)(n + 2)(n + 3)}{12}$"
+    ],
+    "answer": 0,
+    "explanation": "$k(k + 1)(k + 2) = \\frac{1}{4}[k(k + 1)(k + 2)(k + 3) - (k - 1)k(k + 1)(k + 2)]$, so the sum telescopes to $\\frac{n(n + 1)(n + 2)(n + 3)}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The terms of the series $1 + 5 + 12 + 22 + 35 + \\cdots$ have differences $4, 7, 10, 13, \\ldots$. The sum of its first $n$ terms is",
+    "options": [
+      "$\\frac{n(n + 1)^2}{2}$",
+      "$\\frac{n(n + 1)(2n + 1)}{4}$",
+      "$\\frac{n^2(n + 1)}{4}$",
+      "$\\frac{n^2(n + 1)}{2}$"
+    ],
+    "answer": 3,
+    "explanation": "The differences form an AP, so $t_k = \\frac{3k^2 - k}{2}$. Then $S_n = \\frac{1}{2}\\left[\\frac{n(n + 1)(2n + 1)}{2} - \\frac{n(n + 1)}{2}\\right] = \\frac{n^2(n + 1)}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For a natural number $n$, the sum $1 \\cdot n + 2(n - 1) + 3(n - 2) + \\cdots + n \\cdot 1$ equals",
+    "options": [
+      "$\\frac{n(n + 1)(n + 2)}{3}$",
+      "$\\frac{n(n + 1)(n + 2)}{6}$",
+      "$\\frac{n(n + 1)(n + 2)}{2}$",
+      "$\\frac{n(n + 1)(2n + 1)}{6}$"
+    ],
+    "answer": 1,
+    "explanation": "The $k$th term is $k(n + 1 - k)$, so the sum is $(n + 1)\\frac{n(n + 1)}{2} - \\frac{n(n + 1)(2n + 1)}{6} = \\frac{n(n + 1)(n + 2)}{6}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The value of $\\frac{1}{\\sqrt{1} + \\sqrt{2}} + \\frac{1}{\\sqrt{2} + \\sqrt{3}} + \\frac{1}{\\sqrt{3} + \\sqrt{4}} + \\cdots + \\frac{1}{\\sqrt{99} + \\sqrt{100}}$ is",
+    "options": [
+      "10",
+      "$\\sqrt{99}$",
+      "9",
+      "99"
+    ],
+    "answer": 2,
+    "explanation": "Rationalising, $\\frac{1}{\\sqrt{k} + \\sqrt{k + 1}} = \\sqrt{k + 1} - \\sqrt{k}$, so the sum telescopes to $\\sqrt{100} - \\sqrt{1} = 9$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The sum of the first 10 terms of the series $(2 + 3) + (4 + 6) + (8 + 9) + (16 + 12) + \\cdots$ is",
+    "options": [
+      "2196",
+      "2211",
+      "1187",
+      "4259"
+    ],
+    "answer": 1,
+    "explanation": "The $k$th term is $2^k + 3k$. So the sum is $(2^{11} - 2) + 3 \\times 55 = 2046 + 165 = 2211$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Adding the cubes of the first ten odd natural numbers, $1^3 + 3^3 + 5^3 + \\cdots + 19^3$, gives",
+    "options": [
+      "44100",
+      "19900",
+      "24200",
+      "18900"
+    ],
+    "answer": 1,
+    "explanation": "Cubes of 1 to 20 add to $210^2 = 44100$; the even cubes add to $8 \\times 55^2 = 24200$; the odd ones give $44100 - 24200 = 19900$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The sum of the products $i \\times j$ over all pairs of natural numbers with $1 \\le i < j \\le 10$ is",
+    "options": [
+      "1320",
+      "2640",
+      "1705",
+      "3025"
+    ],
+    "answer": 0,
+    "explanation": "$\\sum_{i<j} ij = \\frac{1}{2}\\left[\\left(\\sum i\\right)^2 - \\sum i^2\\right] = \\frac{1}{2}(55^2 - 385) = \\frac{3025 - 385}{2} = 1320$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The sum of the first $n$ terms of a series is $n(n + 1)(n + 2)$ for every $n$. The sum to infinity of the reciprocals of its terms is",
+    "options": [
+      "$\\frac{1}{6}$",
+      "1",
+      "$\\frac{1}{3}$",
+      "$\\frac{2}{3}$"
+    ],
+    "answer": 2,
+    "explanation": "$t_n = S_n - S_{n-1} = 3n(n + 1)$ (also true for $n = 1$). So $\\sum \\frac{1}{3n(n + 1)} = \\frac{1}{3}\\sum\\left(\\frac{1}{n} - \\frac{1}{n + 1}\\right) = \\frac{1}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The sum to infinity of the series $\\sum_{k=1}^{\\infty} \\frac{k}{1 + k^2 + k^4}$ is",
+    "options": [
+      "1",
+      "$\\frac{1}{4}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{1}{3}$"
+    ],
+    "answer": 2,
+    "explanation": "Since $1 + k^2 + k^4 = (k^2 - k + 1)(k^2 + k + 1)$, the term is $\\frac{1}{2}\\left[\\frac{1}{k^2 - k + 1} - \\frac{1}{k^2 + k + 1}\\right]$. The sum telescopes to $\\frac{1}{2}\\left(1 - \\frac{1}{n^2 + n + 1}\\right) \\to \\frac{1}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Positive numbers $a$, $b$, $c$, all different from 1, are in geometric progression with common ratio not equal to 1, and $x$ is positive with $x \\ne 1$. Then $\\log_a x$, $\\log_b x$, $\\log_c x$ are in",
+    "options": [
+      "harmonic progression",
+      "arithmetic progression",
+      "geometric progression",
+      "arithmetico-geometric progression"
+    ],
+    "answer": 0,
+    "explanation": "Their reciprocals are $\\log_x a$, $\\log_x b$, $\\log_x c$, which are in arithmetic progression because $b^2 = ac$ gives $2\\log_x b = \\log_x a + \\log_x c$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The $p$th, $q$th and $r$th terms of a non-constant arithmetic progression, where $p$, $q$, $r$ are distinct, are in geometric progression. The common ratio of this geometric progression is",
+    "options": [
+      "$\\frac{p - q}{q - r}$",
+      "$\\frac{q - r}{p - q}$",
+      "$\\frac{r - q}{p - q}$",
+      "$\\frac{p - r}{q - r}$"
+    ],
+    "answer": 1,
+    "explanation": "If $\\frac{t_q}{t_p} = \\frac{t_r}{t_q} = R$, then also $R = \\frac{t_q - t_r}{t_p - t_q} = \\frac{(q - r)d}{(p - q)d} = \\frac{q - r}{p - q}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "To prove by mathematical induction that a statement $P(n)$ holds for every natural number $n$, one shows that",
+    "options": [
+      "$P(1)$ and $P(2)$ are true",
+      "$P(k + 1)$ true implies $P(k)$ true for every natural $k$",
+      "$P(k)$ true implies $P(k + 1)$ true for every natural $k$, with no starting case needed",
+      "$P(1)$ is true, and $P(k)$ true implies $P(k + 1)$ true for every natural $k$"
+    ],
+    "answer": 3,
+    "explanation": "Induction needs both a base case, $P(1)$, and the inductive step $P(k) \\Rightarrow P(k + 1)$; either alone proves nothing."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is the greatest natural number that is a factor of $3^{2n} + 7$ for all natural numbers $n$?",
+    "options": [
+      "8",
+      "16",
+      "4",
+      "2"
+    ],
+    "answer": 0,
+    "explanation": "For $n = 1$ the value is 16 and for $n = 2$ it is 88; $\\gcd(16, 88) = 8$. And $9^n \\equiv 1 \\pmod 8$, so $9^n + 7$ is always a multiple of 8."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The greatest number that divides the product of every four consecutive natural numbers is",
+    "options": [
+      "12",
+      "48",
+      "120",
+      "24"
+    ],
+    "answer": 3,
+    "explanation": "The first such product is $1 \\cdot 2 \\cdot 3 \\cdot 4 = 24$, and every product of four consecutive integers equals $24\\binom{n+3}{4}$, so 24 always divides it and nothing larger divides 24."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The highest common factor of all the numbers $10^n + 3 \\cdot 4^{n+2} + 5$, for $n = 1, 2, 3, \\ldots$, is",
+    "options": [
+      "3",
+      "27",
+      "7",
+      "9"
+    ],
+    "answer": 3,
+    "explanation": "For $n = 1$ the number is $207 = 9 \\times 23$ and for $n = 2$ it is $873 = 9 \\times 97$, whose HCF is 9; induction then shows every term is a multiple of 9."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For every natural number $n$, the number $n^3 + 2n$ is divisible by",
+    "options": [
+      "3",
+      "2",
+      "6",
+      "9"
+    ],
+    "answer": 0,
+    "explanation": "$n^3 + 2n = (n^3 - n) + 3n = (n - 1)n(n + 1) + 3n$, and a product of three consecutive integers is a multiple of 3. For $n = 1$ the value is 3, so 2, 6 and 9 fail."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The expression $n^2 + n + 41$ is prime for many natural numbers $n$, which shows that checking a few cases is not a proof. The smallest natural number $n$ for which it is NOT prime is",
+    "options": [
+      "41",
+      "40",
+      "39",
+      "42"
+    ],
+    "answer": 1,
+    "explanation": "For $n = 40$: $40^2 + 40 + 41 = 40 \\times 41 + 41 = 41^2 = 1681$, which is composite; all smaller values give primes."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For every real $x > -1$ and every natural number $n$, mathematical induction proves that $(1 + x)^n$ is greater than or equal to",
+    "options": [
+      "$1 + x^n$",
+      "$n(1 + x)$",
+      "$1 + nx^2$",
+      "$1 + nx$"
+    ],
+    "answer": 3,
+    "explanation": "This is Bernoulli's inequality: if $(1 + x)^k \\ge 1 + kx$, multiplying by $1 + x > 0$ gives $(1 + x)^{k+1} \\ge 1 + (k + 1)x + kx^2 \\ge 1 + (k + 1)x$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In the induction proof of $1 + 3 + 5 + \\cdots + (2n - 1) = n^2$, the statement for $n = k + 1$ is obtained from the statement for $n = k$ by adding, to both sides, the number",
+    "options": [
+      "$2k - 1$",
+      "$2k + 3$",
+      "$2k + 1$",
+      "$k + 1$"
+    ],
+    "answer": 2,
+    "explanation": "The $(k + 1)$th odd number is $2(k + 1) - 1 = 2k + 1$, and indeed $k^2 + (2k + 1) = (k + 1)^2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Positive numbers $x$ and $y$ satisfy $xy = 36$. The least possible value of $x + 4y$ is",
+    "options": [
+      "12",
+      "20",
+      "26",
+      "24"
+    ],
+    "answer": 3,
+    "explanation": "By AM-GM, $x + 4y \\ge 2\\sqrt{4xy} = 2\\sqrt{144} = 24$, with equality when $x = 4y$, i.e. $x = 12$, $y = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Positive numbers $x$, $y$, $z$ have product $xyz = 8$. The least possible value of $x + 2y + 4z$ is",
+    "options": [
+      "7",
+      "12",
+      "6",
+      "14"
+    ],
+    "answer": 1,
+    "explanation": "By AM-GM on $x$, $2y$, $4z$: $x + 2y + 4z \\ge 3\\sqrt[3]{8xyz} = 3\\sqrt[3]{64} = 12$, with equality when $x = 2y = 4z = 4$, i.e. $x = 4$, $y = 2$, $z = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Positive numbers $a$, $b$, $c$ satisfy $a + b + c = 1$. The greatest possible value of $ab + bc + ca$ is",
+    "options": [
+      "$\\frac{1}{3}$",
+      "$\\frac{1}{9}$",
+      "$\\frac{1}{27}$",
+      "$\\frac{1}{2}$"
+    ],
+    "answer": 0,
+    "explanation": "$a^2 + b^2 + c^2 \\ge ab + bc + ca$, so $1 = (a + b + c)^2 \\ge 3(ab + bc + ca)$. Equality at $a = b = c = \\frac{1}{3}$ gives the maximum $\\frac{1}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For positive real numbers $a$ and $b$, the least value of $(a + b)\\left(\\frac{1}{a} + \\frac{4}{b}\\right)$ is",
+    "options": [
+      "8",
+      "5",
+      "9",
+      "4"
+    ],
+    "answer": 2,
+    "explanation": "Expanding gives $5 + \\frac{b}{a} + \\frac{4a}{b} \\ge 5 + 2\\sqrt{4} = 9$, with equality when $b = 2a$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Positive numbers $x$ and $y$ satisfy $x + y = 3$. The greatest possible value of $x^2 y$ is",
+    "options": [
+      "2",
+      "$\\frac{27}{8}$",
+      "4",
+      "3"
+    ],
+    "answer": 2,
+    "explanation": "Apply AM-GM to $\\frac{x}{2}, \\frac{x}{2}, y$, whose sum is 3: $\\frac{x}{2} \\cdot \\frac{x}{2} \\cdot y \\le 1$, so $x^2 y \\le 4$, reached at $x = 2$, $y = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For positive real numbers $a$, $b$, $c$, the least value of $\\frac{(a + b)(b + c)(c + a)}{abc}$ is",
+    "options": [
+      "6",
+      "9",
+      "27",
+      "8"
+    ],
+    "answer": 3,
+    "explanation": "By AM-GM, $a + b \\ge 2\\sqrt{ab}$, $b + c \\ge 2\\sqrt{bc}$, $c + a \\ge 2\\sqrt{ca}$; multiplying gives $(a + b)(b + c)(c + a) \\ge 8abc$, with equality when $a = b = c$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of the following is NOT true for every pair of positive real numbers $a$ and $b$?",
+    "options": [
+      "$a^2 + b^2 \\ge 2ab$",
+      "$a^3 + b^3 \\ge \\frac{(a + b)^3}{2}$",
+      "$\\frac{a + b}{2} \\ge \\frac{2ab}{a + b}$",
+      "$\\frac{a}{b} + \\frac{b}{a} \\ge 2$"
+    ],
+    "answer": 1,
+    "explanation": "For $a = b = 1$ the first gives $2 \\ge 4$, which is false; the correct inequality is $a^3 + b^3 \\ge \\frac{(a + b)^3}{4}$. The other three are forms of $(a - b)^2 \\ge 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of the following statements is true for every natural number $n$?",
+    "options": [
+      "$n! \\ge 2^n$",
+      "$n^2 \\ge 2n + 1$",
+      "$2^n \\ge n^2$",
+      "$2^n \\ge n + 1$"
+    ],
+    "answer": 3,
+    "explanation": "$2^1 = 2 \\ge 2$, and if $2^k \\ge k + 1$ then $2^{k+1} \\ge 2k + 2 \\ge k + 2$. The others fail: $n! < 2^n$ for $n = 1, 2, 3$; $n^2 < 2n + 1$ for $n = 1, 2$; $2^3 < 3^2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The sum of the infinite series $1 - \\frac{1}{1!} + \\frac{1}{2!} - \\frac{1}{3!} + \\cdots$ is",
+    "options": [
+      "$e$",
+      "$\\frac{1}{e}$",
+      "$-\\frac{1}{e}$",
+      "$0$"
+    ],
+    "answer": 1,
+    "explanation": "It is $e^x = \\sum \\frac{x^n}{n!}$ with $x = -1$, so the sum is $e^{-1}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The sum of the infinite series $1 + \\frac{3}{2!} + \\frac{5}{3!} + \\frac{7}{4!} + \\cdots$ is",
+    "options": [
+      "$e - 1$",
+      "$2e - 1$",
+      "$e$",
+      "$e + 1$"
+    ],
+    "answer": 3,
+    "explanation": "The $n$th term is $\\frac{2n - 1}{n!} = \\frac{2}{(n - 1)!} - \\frac{1}{n!}$. Summing from $n = 1$: $2e - (e - 1) = e + 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The coefficient of $x^4$ in the expansion of $\\frac{e^x + e^{-x}}{2}$ in ascending powers of $x$ is",
+    "options": [
+      "$\\frac{1}{12}$",
+      "$\\frac{1}{24}$",
+      "$0$",
+      "$\\frac{1}{4}$"
+    ],
+    "answer": 1,
+    "explanation": "$\\frac{e^x + e^{-x}}{2} = 1 + \\frac{x^2}{2!} + \\frac{x^4}{4!} + \\cdots$, so the coefficient is $\\frac{1}{4!} = \\frac{1}{24}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For $|x| < 1$, the coefficient of $x^6$ in the expansion of $\\ln(1 - x^2)$ is",
+    "options": [
+      "$\\frac{1}{3}$",
+      "$-\\frac{1}{6}$",
+      "$-\\frac{1}{2}$",
+      "$-\\frac{1}{3}$"
+    ],
+    "answer": 3,
+    "explanation": "$\\ln(1 - t) = -t - \\frac{t^2}{2} - \\frac{t^3}{3} - \\cdots$; with $t = x^2$ the $x^6$ term is $-\\frac{x^6}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The sum of the infinite series $1 + \\frac{1}{3 \\cdot 2^2} + \\frac{1}{5 \\cdot 2^4} + \\frac{1}{7 \\cdot 2^6} + \\cdots$ is",
+    "options": [
+      "$\\ln 3$",
+      "$\\ln 2$",
+      "$2\\ln 3$",
+      "$\\frac{1}{2}\\ln 3$"
+    ],
+    "answer": 0,
+    "explanation": "$\\ln\\frac{1 + y}{1 - y} = 2\\left(y + \\frac{y^3}{3} + \\frac{y^5}{5} + \\cdots\\right)$. With $y = \\frac{1}{2}$, dividing by $2y = 1$: the series equals $\\ln\\frac{3/2}{1/2} = \\ln 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The sum $\\sum_{n=0}^{\\infty} \\frac{(n + 1)\\,3^n}{n!}$ equals",
+    "options": [
+      "$3e^3$",
+      "$4e^3$",
+      "$e^3$",
+      "$4e^4$"
+    ],
+    "answer": 1,
+    "explanation": "$\\sum \\frac{n\\,3^n}{n!} = 3\\sum \\frac{3^{n-1}}{(n - 1)!} = 3e^3$ and $\\sum \\frac{3^n}{n!} = e^3$; together $4e^3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The sum of the infinite series $1 + \\frac{\\ln 3}{1!} + \\frac{(\\ln 3)^2}{2!} + \\frac{(\\ln 3)^3}{3!} + \\cdots$ is",
+    "options": [
+      "$e^3$",
+      "$\\ln 3$",
+      "$\\frac{1}{3}$",
+      "3"
+    ],
+    "answer": 3,
+    "explanation": "It is the exponential series $e^x$ with $x = \\ln 3$, so the sum is $e^{\\ln 3} = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $|x| < 1$ and $y = x - \\frac{x^2}{2} + \\frac{x^3}{3} - \\frac{x^4}{4} + \\cdots$, then $x$ equals",
+    "options": [
+      "$y - \\frac{y^2}{2!} + \\frac{y^3}{3!} - \\cdots$",
+      "$y + \\frac{y^2}{2} + \\frac{y^3}{3} + \\cdots$",
+      "$y + \\frac{y^2}{2!} + \\frac{y^3}{3!} + \\cdots$",
+      "$1 + y + \\frac{y^2}{2!} + \\frac{y^3}{3!} + \\cdots$"
+    ],
+    "answer": 2,
+    "explanation": "The given series is $\\ln(1 + x)$, so $1 + x = e^y$ and $x = e^y - 1 = y + \\frac{y^2}{2!} + \\frac{y^3}{3!} + \\cdots$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The sum of the infinite series $\\frac{1}{1 \\cdot 2} + \\frac{1}{3 \\cdot 4} + \\frac{1}{5 \\cdot 6} + \\cdots$ is",
+    "options": [
+      "$\\ln 2$",
+      "$1 - \\ln 2$",
+      "$2\\ln 2$",
+      "$\\frac{1}{2}\\ln 2$"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{1}{(2k - 1)2k} = \\frac{1}{2k - 1} - \\frac{1}{2k}$, so the sum is $1 - \\frac{1}{2} + \\frac{1}{3} - \\frac{1}{4} + \\cdots = \\ln 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For $|x| < 1$, the coefficient of $x^n$ in the expansion of $\\ln(1 + x)$ is",
+    "options": [
+      "$\\frac{(-1)^n}{n}$",
+      "$\\frac{(-1)^{n-1}}{n}$",
+      "$\\frac{1}{n}$",
+      "$\\frac{(-1)^{n-1}}{n!}$"
+    ],
+    "answer": 1,
+    "explanation": "$\\ln(1 + x) = x - \\frac{x^2}{2} + \\frac{x^3}{3} - \\cdots$: the signs alternate starting with $+$, and the $x^n$ term has divisor $n$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The value of $\\log_{10} e \\times \\ln 10$ is",
+    "options": [
+      "1",
+      "10",
+      "$e$",
+      "0"
+    ],
+    "answer": 0,
+    "explanation": "$\\log_{10} e = \\frac{1}{\\log_e 10}$, so the product is 1."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The value of $5^{\\log_3 7} - 7^{\\log_3 5}$ is",
+    "options": [
+      "2",
+      "1",
+      "0",
+      "$-2$"
+    ],
+    "answer": 2,
+    "explanation": "$a^{\\log_b c} = c^{\\log_b a}$, because both have logarithm (base $b$) equal to $\\log_b a \\cdot \\log_b c$. So the two terms are equal and the difference is 0."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The value of $\\frac{1}{\\log_2 120} + \\frac{1}{\\log_3 120} + \\frac{1}{\\log_4 120} + \\frac{1}{\\log_5 120}$ is",
+    "options": [
+      "1",
+      "4",
+      "120",
+      "0"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{1}{\\log_k 120} = \\log_{120} k$, so the sum is $\\log_{120}(2 \\times 3 \\times 4 \\times 5) = \\log_{120} 120 = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $\\log_2 3 = t$, then $\\log_8 9$ equals",
+    "options": [
+      "$\\frac{2t}{3}$",
+      "$\\frac{3t}{2}$",
+      "$\\frac{t}{3}$",
+      "$2t$"
+    ],
+    "answer": 0,
+    "explanation": "$\\log_8 9 = \\frac{\\log_2 9}{\\log_2 8} = \\frac{2\\log_2 3}{3} = \\frac{2t}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The coefficient of $x^n$ in the expansion of $\\frac{a + bx}{e^x}$ in ascending powers of $x$ is",
+    "options": [
+      "$\\frac{(-1)^n (a + nb)}{n!}$",
+      "$\\frac{(-1)^n (a - nb)}{n!}$",
+      "$\\frac{a - nb}{n!}$",
+      "$\\frac{(-1)^n (b - na)}{n!}$"
+    ],
+    "answer": 1,
+    "explanation": "$(a + bx)e^{-x}$: the $x^n$ coefficient is $a\\frac{(-1)^n}{n!} + b\\frac{(-1)^{n-1}}{(n - 1)!} = \\frac{(-1)^n}{n!}(a - nb)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For $|x| < 1$, the sum of the series $x + \\frac{x^2}{2} + \\frac{x^3}{3} + \\frac{x^4}{4} + \\cdots$ is",
+    "options": [
+      "$\\ln(1 - x)$",
+      "$\\ln(1 + x)$",
+      "$-\\ln(1 + x)$",
+      "$-\\ln(1 - x)$"
+    ],
+    "answer": 3,
+    "explanation": "$\\ln(1 - x) = -x - \\frac{x^2}{2} - \\frac{x^3}{3} - \\cdots$, so the given series equals $-\\ln(1 - x)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Adding the reciprocals of the factorials of all even numbers from 2 on, $\\frac{1}{2!} + \\frac{1}{4!} + \\frac{1}{6!} + \\frac{1}{8!} + \\cdots$, gives",
+    "options": [
+      "$\\frac{(e - 1)^2}{2e}$",
+      "$\\frac{(e + 1)^2}{2e}$",
+      "$\\frac{e^2 + 1}{2e}$",
+      "$\\frac{e^2 - 1}{2e}$"
+    ],
+    "answer": 0,
+    "explanation": "$1 + \\frac{1}{2!} + \\frac{1}{4!} + \\cdots = \\frac{e + e^{-1}}{2}$; removing the 1 leaves $\\frac{e^2 + 1 - 2e}{2e} = \\frac{(e - 1)^2}{2e}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The value of $\\log_2\\left(1 + \\frac{1}{1}\\right) + \\log_2\\left(1 + \\frac{1}{2}\\right) + \\log_2\\left(1 + \\frac{1}{3}\\right) + \\cdots + \\log_2\\left(1 + \\frac{1}{63}\\right)$ is",
+    "options": [
+      "5",
+      "63",
+      "6",
+      "7"
+    ],
+    "answer": 2,
+    "explanation": "The sum is $\\log_2\\left(\\frac{2}{1} \\cdot \\frac{3}{2} \\cdot \\frac{4}{3} \\cdots \\frac{64}{63}\\right) = \\log_2 64 = 6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $\\log_{10} x + \\log_{10} x^2 + \\log_{10} x^3 + \\cdots + \\log_{10} x^{10} = 110$, then $x$ equals",
+    "options": [
+      "10",
+      "1000",
+      "20",
+      "100"
+    ],
+    "answer": 3,
+    "explanation": "The left side is $(1 + 2 + \\cdots + 10)\\log_{10} x = 55\\log_{10} x$, so $\\log_{10} x = 2$ and $x = 100$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about the number $e$ is NOT correct?",
+    "options": [
+      "$e = 1 + \\frac{1}{1!} + \\frac{1}{2!} + \\frac{1}{3!} + \\cdots$",
+      "$2 < e < 3$",
+      "$\\ln e = 1$",
+      "$e$ is a rational number"
+    ],
+    "answer": 3,
+    "explanation": "$e$ is irrational (indeed transcendental). The other three are true: $e$ is the sum of the exponential series at $x = 1$, about 2.718."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The sum of the infinite series $\\sum_{n=1}^{\\infty} \\frac{1}{(n + 2)\\, n!}$ is",
+    "options": [
+      "$e - 2$",
+      "1",
+      "$\\frac{1}{2}$",
+      "$e - \\frac{5}{2}$"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{1}{(n + 2)n!} = \\frac{n + 1}{(n + 2)!} = \\frac{1}{(n + 1)!} - \\frac{1}{(n + 2)!}$, so the sum telescopes to $\\frac{1}{2!} = \\frac{1}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The value of $\\log_2 3 \\times \\log_3 4 \\times \\log_4 5 \\times \\cdots \\times \\log_{31} 32$ is",
+    "options": [
+      "6",
+      "30",
+      "5",
+      "32"
+    ],
+    "answer": 2,
+    "explanation": "By the change of base, the product is $\\frac{\\ln 3}{\\ln 2} \\cdot \\frac{\\ln 4}{\\ln 3} \\cdots \\frac{\\ln 32}{\\ln 31} = \\frac{\\ln 32}{\\ln 2} = \\log_2 32 = 5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For $|x| < 1$ and $n \\ge 2$, the coefficient of $x^n$ in the expansion of $(1 + x)\\ln(1 + x)$ is",
+    "options": [
+      "$\\frac{(-1)^{n-1}}{n(n - 1)}$",
+      "$\\frac{(-1)^n}{n(n - 1)}$",
+      "$\\frac{1}{n(n - 1)}$",
+      "$\\frac{(-1)^n (2n - 1)}{n(n - 1)}$"
+    ],
+    "answer": 1,
+    "explanation": "The coefficient is $\\frac{(-1)^{n-1}}{n} + \\frac{(-1)^{n-2}}{n - 1} = (-1)^n\\left[\\frac{1}{n - 1} - \\frac{1}{n}\\right] = \\frac{(-1)^n}{n(n - 1)}$."
+  }
+]

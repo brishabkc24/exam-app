@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "botany",
+    "topic": "Biomolecules",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of the following is a heteropolysaccharide, built from more than one kind of sugar unit?",
+    "options": [
+      "Starch",
+      "Hemicellulose",
+      "Cellulose",
+      "Glycogen"
+    ],
+    "answer": 1,
+    "explanation": "Hemicellulose contains several sugars such as xylose, arabinose and mannose. Starch, cellulose and glycogen are all polymers of glucose alone."
+  },
+  {
+    "subject": "botany",
+    "topic": "Biomolecules",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of the following sugars is an aldopentose?",
+    "options": [
+      "Ribose",
+      "Fructose",
+      "Glucose",
+      "Ribulose"
+    ],
+    "answer": 0,
+    "explanation": "Ribose has five carbon atoms and an aldehyde group. Glucose is an aldohexose, fructose a ketohexose and ribulose a ketopentose."
+  },
+  {
+    "subject": "botany",
+    "topic": "Biomolecules",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Using the 20 standard amino acids, and allowing the same amino acid to be used more than once, how many different tripeptides (different sequences) are possible?",
+    "options": [
+      "8,000",
+      "6,840",
+      "1,140",
+      "60"
+    ],
+    "answer": 0,
+    "explanation": "Each of the three positions can hold any of 20 amino acids, so the number is $20^3 = 8000$. The value 6,840 would apply only if no amino acid could repeat."
+  },
+  {
+    "subject": "botany",
+    "topic": "Biomolecules",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "How many molecules of water are used up in the complete hydrolysis of 5 molecules of a triglyceride into glycerol and fatty acids?",
+    "options": [
+      "5",
+      "15",
+      "3",
+      "10"
+    ],
+    "answer": 1,
+    "explanation": "Each triglyceride has three ester bonds, and breaking each one uses one water molecule, so $5 \\times 3 = 15$ molecules of water are used."
+  },
+  {
+    "subject": "botany",
+    "topic": "Biomolecules",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Assertion: The activity of an enzyme falls sharply when the pH moves away from its optimum on either side. Reason: A change of pH alters the charges on groups of the active site and of the substrate.",
+    "options": [
+      "Both are true, and the reason explains the assertion",
+      "Both are true, but the reason does not explain the assertion",
+      "The assertion is true, but the reason is false",
+      "The assertion is false, but the reason is true"
+    ],
+    "answer": 0,
+    "explanation": "Both statements are true. Changing the ionisation of groups in the active site upsets substrate binding and catalysis, which is why activity falls on both sides of the optimum pH."
+  },
+  {
+    "subject": "botany",
+    "topic": "Biomolecules",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The coenzyme FAD, which carries hydrogen in respiration, is made from which vitamin?",
+    "options": [
+      "Thiamine (vitamin $\\mathrm{B_1}$)",
+      "Niacin",
+      "Pantothenic acid",
+      "Riboflavin (vitamin $\\mathrm{B_2}$)"
+    ],
+    "answer": 3,
+    "explanation": "FAD (flavin adenine dinucleotide) contains riboflavin. Niacin gives NAD and NADP, and pantothenic acid gives coenzyme A."
+  },
+  {
+    "subject": "botany",
+    "topic": "Biomolecules",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A phospholipid molecule differs from a triglyceride in that one of the three fatty acids is replaced by",
+    "options": [
+      "A phosphate group linked to a small polar group such as choline",
+      "A second molecule of glycerol",
+      "A sugar such as galactose",
+      "A long-chain alcohol"
+    ],
+    "answer": 0,
+    "explanation": "In a phospholipid such as lecithin, glycerol carries two fatty acids and a phosphate group joined to a polar group like choline. A sugar in that place would make a glycolipid."
+  },
+  {
+    "subject": "botany",
+    "topic": "Biomolecules",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A food sample turns violet when treated with sodium hydroxide and a little copper sulphate solution (the biuret test). The test has detected",
+    "options": [
+      "Free aldehyde groups of reducing sugars",
+      "Amylose of starch",
+      "Ester bonds of fats",
+      "Peptide bonds of proteins"
+    ],
+    "answer": 3,
+    "explanation": "In the biuret test, copper ions in alkaline solution form a violet complex with peptide bonds, so it shows the presence of proteins."
+  },
+  {
+    "subject": "botany",
+    "topic": "Biomolecules",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "An enzyme has $K_m = 2$ mM and works at a substrate concentration of 2 mM. A competitive inhibitor is added that raises the apparent $K_m$ to 6 mM without changing $V_{max}$. Using $v = \\frac{V_{max}[S]}{K_m + [S]}$, the rate changes from",
+    "options": [
+      "1/2 of $V_{max}$ to 1/3 of $V_{max}$",
+      "1/2 of $V_{max}$ to 1/6 of $V_{max}$",
+      "1/4 of $V_{max}$ to 1/8 of $V_{max}$",
+      "1/2 of $V_{max}$ to 1/4 of $V_{max}$"
+    ],
+    "answer": 3,
+    "explanation": "Before: $v = \\frac{2}{2+2}V_{max} = \\frac{1}{2}V_{max}$. After: $v = \\frac{2}{6+2}V_{max} = \\frac{1}{4}V_{max}$."
+  },
+  {
+    "subject": "botany",
+    "topic": "Biomolecules",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "How many high-energy phosphoanhydride bonds are present in one molecule of ATP?",
+    "options": [
+      "2",
+      "3",
+      "1",
+      "4"
+    ],
+    "answer": 0,
+    "explanation": "ATP has three phosphate groups. The bond joining the sugar to the first phosphate is an ester bond; the two bonds linking the second and third phosphates are the high-energy phosphoanhydride bonds."
+  },
+  {
+    "subject": "botany",
+    "topic": "Biomolecules",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The mixture of glucose and fructose obtained by hydrolysing sucrose is called invert sugar because",
+    "options": [
+      "The optical rotation of the solution changes from dextrorotatory to laevorotatory",
+      "All the glucose is changed into fructose",
+      "The glycosidic bond changes from the $\\alpha$ to the $\\beta$ form",
+      "The mixture can no longer reduce Benedict's solution"
+    ],
+    "answer": 0,
+    "explanation": "Sucrose turns plane-polarised light to the right, but the mixture formed turns it to the left because fructose is strongly laevorotatory. Both products are reducing sugars."
+  },
+  {
+    "subject": "botany",
+    "topic": "Cell Biology",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A protein that will be secreted from a cell is made on a ribosome that becomes attached to the endoplasmic reticulum. The ribosome is directed to the ER by",
+    "options": [
+      "A sequence at the C-terminal end of the finished protein",
+      "The 5' cap of its mRNA",
+      "A signal sequence at the N-terminal end of the growing polypeptide",
+      "The nucleolus, which marks the ribosome before export"
+    ],
+    "answer": 2,
+    "explanation": "The first amino acids made form a signal peptide; a signal recognition particle binds it and brings the ribosome to a receptor on the rough ER."
+  },
+  {
+    "subject": "botany",
+    "topic": "Cell Biology",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the nucleolus is NOT correct?",
+    "options": [
+      "It is formed at the nucleolar organiser regions of certain chromosomes",
+      "It is rich in RNA and protein",
+      "It usually disappears during prophase of cell division",
+      "It is enclosed by a double membrane of its own"
+    ],
+    "answer": 3,
+    "explanation": "The nucleolus is a dense region of the nucleus with no membrane around it. It assembles ribosomal subunits at the nucleolar organiser regions and disappears in prophase."
+  },
+  {
+    "subject": "botany",
+    "topic": "Cell Biology",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The limit of resolution of a light microscope is given by $d = \\frac{0.61\\lambda}{NA}$. For green light of wavelength 550 nm and an oil-immersion objective with numerical aperture 1.4, $d$ is about",
+    "options": [
+      "240 nm",
+      "470 nm",
+      "390 nm",
+      "340 nm"
+    ],
+    "answer": 0,
+    "explanation": "$d = \\frac{0.61 \\times 550}{1.4} \\approx 240$ nm. Two points closer than this cannot be seen as separate."
+  },
+  {
+    "subject": "botany",
+    "topic": "Cell Biology",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The hardness and strength of the secondary walls of xylem vessels and fibres come mainly from the deposition of",
+    "options": [
+      "Pectin",
+      "Callose",
+      "Lignin",
+      "Cutin"
+    ],
+    "answer": 2,
+    "explanation": "Lignin is laid down in the secondary wall of xylem elements and fibres, making it hard and rigid. Pectin forms the middle lamella and cutin covers the epidermis."
+  },
+  {
+    "subject": "botany",
+    "topic": "Cell Biology",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The digestion of a cell's own worn-out organelles, such as old mitochondria, by its lysosomes is called",
+    "options": [
+      "Autophagy",
+      "Autolysis",
+      "Heterophagy",
+      "Exocytosis"
+    ],
+    "answer": 0,
+    "explanation": "In autophagy a lysosome digests parts of the cell's own cytoplasm. Autolysis is the breakdown of the whole cell, and heterophagy is digestion of material taken in from outside."
+  },
+  {
+    "subject": "botany",
+    "topic": "Cell Biology",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Seen in cross-section, the wall of a microtubule is made of how many protofilaments of tubulin?",
+    "options": [
+      "13",
+      "9",
+      "11",
+      "27"
+    ],
+    "answer": 0,
+    "explanation": "A microtubule is a hollow tube of about 25 nm diameter whose wall is formed by 13 protofilaments of tubulin dimers."
+  },
+  {
+    "subject": "botany",
+    "topic": "Cell Biology",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "When phloem is loaded, sucrose enters the companion cells together with hydrogen ions through the same carrier protein, both moving in the same direction. Such a carrier is",
+    "options": [
+      "An antiporter",
+      "A uniporter",
+      "A symporter",
+      "An ion channel"
+    ],
+    "answer": 2,
+    "explanation": "A carrier that moves two solutes across a membrane together in the same direction is a symporter; an antiporter moves them in opposite directions."
+  },
+  {
+    "subject": "botany",
+    "topic": "Cell Biology",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A stage micrometer has 100 divisions in 1 mm. With a certain objective, 40 divisions of the ocular (eyepiece) micrometer exactly cover 10 divisions of the stage micrometer. A cell measures 24 ocular divisions. Its actual length is",
+    "options": [
+      "240 µm",
+      "96 µm",
+      "60 µm",
+      "6 µm"
+    ],
+    "answer": 2,
+    "explanation": "One stage division is 10 µm, so 40 ocular divisions = 100 µm and one ocular division = 2.5 µm. The cell is $24 \\times 2.5 = 60$ µm long."
+  },
+  {
+    "subject": "botany",
+    "topic": "Cell Biology",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The special ends of a eukaryotic chromosome, which protect it and stop it from joining with other chromosomes, are called",
+    "options": [
+      "Centromeres",
+      "Satellites",
+      "Chromomeres",
+      "Telomeres"
+    ],
+    "answer": 3,
+    "explanation": "Telomeres are repeated DNA sequences at the tips of chromosomes; they seal the ends and keep chromosomes separate."
+  },
+  {
+    "subject": "botany",
+    "topic": "Cell Biology",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of the following is NOT a function of the Golgi apparatus?",
+    "options": [
+      "Adding sugar groups to proteins to form glycoproteins",
+      "Packing secretory products into vesicles",
+      "Making proteins on ribosomes attached to its cisternae",
+      "Supplying vesicles for the cell plate in a dividing plant cell"
+    ],
+    "answer": 2,
+    "explanation": "The Golgi apparatus carries no ribosomes; proteins reach it from the rough ER. It modifies, sorts and packs them and supplies cell plate vesicles."
+  },
+  {
+    "subject": "botany",
+    "topic": "Cell Biology",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Assertion: Prokaryotic cells have no membrane-bound organelles such as mitochondria. Reason: The ribosomes of prokaryotic cells are of the 70S type.",
+    "options": [
+      "Both are true, and the reason explains the assertion",
+      "Both are true, but the reason does not explain the assertion",
+      "The assertion is true, but the reason is false",
+      "The assertion is false, but the reason is true"
+    ],
+    "answer": 1,
+    "explanation": "Both statements are true, but the size of the ribosomes has nothing to do with the absence of membrane-bound organelles."
+  },
+  {
+    "subject": "botany",
+    "topic": "Cell Biology",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The needle-shaped crystals called raphides, seen in cells of plants such as Pistia and Colocasia, are made of",
+    "options": [
+      "Calcium carbonate",
+      "Silica",
+      "Calcium oxalate",
+      "Protein"
+    ],
+    "answer": 2,
+    "explanation": "Raphides are bundles of needle-like calcium oxalate crystals. Calcium carbonate forms cystoliths, as in Ficus leaves."
+  },
+  {
+    "subject": "botany",
+    "topic": "Cell Division",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "How many meiotic divisions are needed to produce 400 pollen grains?",
+    "options": [
+      "400",
+      "200",
+      "50",
+      "100"
+    ],
+    "answer": 3,
+    "explanation": "Each pollen mother cell divides once by meiosis to give a tetrad of four microspores, each becoming a pollen grain, so $400 \\div 4 = 100$ meioses."
+  },
+  {
+    "subject": "botany",
+    "topic": "Cell Division",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a flowering plant, each seed develops from one ovule fertilised by one pollen grain. Counting the meioses that produce both the embryo sacs and the pollen grains, how many meiotic divisions are needed to form 100 seeds?",
+    "options": [
+      "125",
+      "100",
+      "150",
+      "200"
+    ],
+    "answer": 0,
+    "explanation": "100 embryo sacs need 100 megaspore mother cell meioses (only one megaspore survives each). 100 pollen grains need $100 \\div 4 = 25$ meioses. Total $100 + 25 = 125$."
+  },
+  {
+    "subject": "botany",
+    "topic": "Cell Division",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A flowering plant has $2n = 18$. The numbers of chromosomes in a cell of the nucellus, in the egg cell and in an endosperm cell are, respectively,",
+    "options": [
+      "9, 9 and 27",
+      "18, 9 and 18",
+      "18, 18 and 27",
+      "18, 9 and 27"
+    ],
+    "answer": 3,
+    "explanation": "The nucellus is sporophytic tissue (2n = 18), the egg is haploid (n = 9) and the endosperm is triploid (3n = 27)."
+  },
+  {
+    "subject": "botany",
+    "topic": "Cell Division",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "At the start of anaphase, the sister chromatids separate because the protein complex that holds them together, cohesin, is cut by the enzyme",
+    "options": [
+      "Helicase",
+      "Topoisomerase",
+      "Recombinase",
+      "Separase"
+    ],
+    "answer": 3,
+    "explanation": "Once every kinetochore is attached to the spindle, separase is activated and cleaves cohesin, letting the sister chromatids move apart."
+  },
+  {
+    "subject": "botany",
+    "topic": "Cell Division",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Assertion: Meiosis I is a reductional division. Reason: The sister chromatids of each chromosome separate from each other during anaphase I.",
+    "options": [
+      "Both are true, and the reason explains the assertion",
+      "Both are true, but the reason does not explain the assertion",
+      "The assertion is true, but the reason is false",
+      "The assertion is false, but the reason is true"
+    ],
+    "answer": 2,
+    "explanation": "Meiosis I halves the chromosome number because whole homologous chromosomes separate at anaphase I. Sister chromatids stay joined until anaphase II, so the reason is false."
+  },
+  {
+    "subject": "botany",
+    "topic": "Cell Division",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a dividing plant cell, the framework of microtubules on which Golgi vesicles gather to build the cell plate is the",
+    "options": [
+      "Preprophase band",
+      "Phragmoplast",
+      "Spindle pole body",
+      "Centrosome"
+    ],
+    "answer": 1,
+    "explanation": "At telophase, microtubules between the two daughter nuclei form the phragmoplast, which guides Golgi vesicles to the middle where they fuse into the cell plate."
+  },
+  {
+    "subject": "botany",
+    "topic": "Cell Division",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In animal cells, the cleavage furrow that divides the cytoplasm is pulled in by a contractile ring made of",
+    "options": [
+      "Microtubules and dynein",
+      "Keratin filaments",
+      "Cellulose microfibrils",
+      "Actin and myosin filaments"
+    ],
+    "answer": 3,
+    "explanation": "During cytokinesis of animal cells, a ring of actin and myosin under the plasma membrane contracts and pinches the cell in two."
+  },
+  {
+    "subject": "botany",
+    "topic": "Cell Division",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a plant with $2n = 12$, one homologous pair fails to separate at anaphase I of meiosis, but meiosis II is normal in both cells. The chromosome numbers of the four gametes formed are",
+    "options": [
+      "7, 7, 5 and 5",
+      "6, 6, 7 and 5",
+      "7, 7, 6 and 6",
+      "13, 13, 11 and 11"
+    ],
+    "answer": 0,
+    "explanation": "Both homologues go to one cell, which gets $6 + 1 = 7$ chromosomes, and the other gets 5. Meiosis II then gives two gametes with 7 and two with 5."
+  },
+  {
+    "subject": "botany",
+    "topic": "Cell Division",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A culture of plant cells doubles its number every 18 hours. Starting with $5 \\times 10^4$ cells, about how many cells will there be after 3 days, if none die?",
+    "options": [
+      "$4 \\times 10^5$",
+      "$2 \\times 10^5$",
+      "$8 \\times 10^5$",
+      "$1.6 \\times 10^6$"
+    ],
+    "answer": 2,
+    "explanation": "3 days = 72 hours = 4 doublings, so the number becomes $5 \\times 10^4 \\times 2^4 = 8 \\times 10^5$."
+  },
+  {
+    "subject": "botany",
+    "topic": "Cell Division",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which stage of meiosis usually lasts the longest?",
+    "options": [
+      "Metaphase I",
+      "Prophase I",
+      "Anaphase II",
+      "Telophase II"
+    ],
+    "answer": 1,
+    "explanation": "Prophase I includes leptotene, zygotene, pachytene, diplotene and diakinesis, during which pairing and crossing over occur, so it is much the longest stage."
+  },
+  {
+    "subject": "botany",
+    "topic": "Cell Division",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A cell whose DNA is damaged after it has been replicated is normally kept from starting mitosis by the",
+    "options": [
+      "Restriction point in early $\\mathrm{G_1}$",
+      "$\\mathrm{G_2}$/M checkpoint",
+      "Spindle checkpoint at metaphase",
+      "Checkpoint at the start of the S phase"
+    ],
+    "answer": 1,
+    "explanation": "The $\\mathrm{G_2}$/M checkpoint checks that DNA replication is complete and undamaged before the cell is allowed to enter the M phase."
+  },
+  {
+    "subject": "botany",
+    "topic": "Genetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A plant $AaBbCc$ is crossed with a plant $aaBbCC$. The three genes assort independently and each shows complete dominance. What fraction of the offspring shows the dominant form of all three characters?",
+    "options": [
+      "3/8",
+      "27/64",
+      "9/32",
+      "3/16"
+    ],
+    "answer": 0,
+    "explanation": "$P(A\\_) = \\frac{1}{2}$, $P(B\\_) = \\frac{3}{4}$ and $P(C\\_) = 1$, so the fraction is $\\frac{1}{2} \\times \\frac{3}{4} \\times 1 = \\frac{3}{8}$."
+  },
+  {
+    "subject": "botany",
+    "topic": "Genetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In the cross $AaBbCc \\times AaBbcc$, with independent assortment and complete dominance, the numbers of different genotypes and different phenotypes among the offspring are",
+    "options": [
+      "27 genotypes and 8 phenotypes",
+      "18 genotypes and 8 phenotypes",
+      "18 genotypes and 6 phenotypes",
+      "12 genotypes and 8 phenotypes"
+    ],
+    "answer": 1,
+    "explanation": "Genotypes: $3 \\times 3 \\times 2 = 18$ (Cc x cc gives only Cc and cc). Phenotypes: $2 \\times 2 \\times 2 = 8$."
+  },
+  {
+    "subject": "botany",
+    "topic": "Genetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a plant, the dominant allele C is needed for coloured flowers, but the dominant allele I of another gene stops colour from forming. A plant $CcIi$ is test-crossed with $ccii$. The ratio of white to coloured offspring is",
+    "options": [
+      "1 : 1",
+      "3 : 1",
+      "13 : 3",
+      "1 : 3"
+    ],
+    "answer": 1,
+    "explanation": "Only $Ccii$ offspring (1 in 4) are coloured; $CcIi$, $ccIi$ and $ccii$ are white. So white : coloured = 3 : 1."
+  },
+  {
+    "subject": "botany",
+    "topic": "Genetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Plant height is controlled by two gene pairs with equal, additive effects. An $aabb$ plant is 100 cm tall and each dominant allele adds 5 cm. What is the height of the tallest plant possible among the offspring of $AaBb \\times Aabb$?",
+    "options": [
+      "120 cm",
+      "110 cm",
+      "115 cm",
+      "105 cm"
+    ],
+    "answer": 2,
+    "explanation": "The most dominant alleles an offspring can get is $AABb$: two A alleles and one B, since the second parent has no B. Height $= 100 + 3 \\times 5 = 115$ cm."
+  },
+  {
+    "subject": "botany",
+    "topic": "Genetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In which of the following is crossing over normally absent, so that linked genes show complete linkage?",
+    "options": [
+      "Female Drosophila",
+      "Maize",
+      "Garden pea",
+      "Male Drosophila"
+    ],
+    "answer": 3,
+    "explanation": "Crossing over does not normally occur in male fruit flies, so genes on the same chromosome are inherited together completely in them. Females show crossing over."
+  },
+  {
+    "subject": "botany",
+    "topic": "Genetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Genes A and B are linked and show 20% recombination in both male and female gametes. A plant $AB/ab$ is self-pollinated. What percentage of the offspring is expected to be $aabb$?",
+    "options": [
+      "4%",
+      "6.25%",
+      "40%",
+      "16%"
+    ],
+    "answer": 3,
+    "explanation": "Parental gametes AB and ab are 40% each, so $ab$ = 0.4 from each parent and $aabb = 0.4 \\times 0.4 = 0.16$, that is 16%."
+  },
+  {
+    "subject": "botany",
+    "topic": "Genetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Assertion: The recombination frequency between two genes on the same chromosome cannot normally go above 50%. Reason: When crossing over takes place at a point in a bivalent, only two of the four chromatids take part in it.",
+    "options": [
+      "Both are true, and the reason explains the assertion",
+      "Both are true, but the reason does not explain the assertion",
+      "The assertion is true, but the reason is false",
+      "The assertion is false, but the reason is true"
+    ],
+    "answer": 0,
+    "explanation": "Both are true. Even if a crossover occurs between two genes in every meiocyte, only two of the four chromatids are recombinant, so at most half the gametes are recombinant."
+  },
+  {
+    "subject": "botany",
+    "topic": "Genetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A man shows a character caused by a dominant allele on the X chromosome; his wife does not have it. Among their children, the character is expected in",
+    "options": [
+      "All the sons and none of the daughters",
+      "Half the sons and half the daughters",
+      "All the daughters and none of the sons",
+      "All the children"
+    ],
+    "answer": 2,
+    "explanation": "The father gives his only X, carrying the dominant allele, to every daughter and his Y to every son. The mother gives only normal X chromosomes."
+  },
+  {
+    "subject": "botany",
+    "topic": "Genetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In pea, tall ($T$) is dominant over dwarf ($t$). Five seeds taken at random from a self-pollinated $Tt$ plant are sown. What is the probability that at least one of them grows into a dwarf plant?",
+    "options": [
+      "243/1024",
+      "405/1024",
+      "781/1024",
+      "1023/1024"
+    ],
+    "answer": 2,
+    "explanation": "The chance that a seed is tall is 3/4, so all five are tall with probability $(3/4)^5 = 243/1024$. At least one dwarf: $1 - \\frac{243}{1024} = \\frac{781}{1024}$."
+  },
+  {
+    "subject": "botany",
+    "topic": "Genetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement correctly tells multiple alleles apart from polygenes?",
+    "options": [
+      "Multiple alleles are three or more forms of one gene at one locus; polygenes are several genes at different loci adding to one character",
+      "Multiple alleles are several genes at different loci; polygenes are many forms of one gene",
+      "A diploid plant can carry all the multiple alleles of a gene at once, but only two polygenes",
+      "Multiple alleles always show continuous variation; polygenes show sharp classes"
+    ],
+    "answer": 0,
+    "explanation": "Multiple alleles are alternative forms of a single gene, of which one diploid carries at most two. Polygenes are separate genes whose small additive effects give continuous variation."
+  },
+  {
+    "subject": "botany",
+    "topic": "Genetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In summer squash, fruits are disc-shaped when at least one dominant allele of each of two genes A and B is present. A plant $AaBb$ is self-pollinated. Among its disc-fruited offspring, what fraction will breed true for disc shape?",
+    "options": [
+      "1/9",
+      "1/16",
+      "4/9",
+      "1/4"
+    ],
+    "answer": 0,
+    "explanation": "Disc plants are the 9 of 16 that are $A\\_B\\_$. Only $AABB$ (1 of 16) breeds true, so the fraction among disc plants is $\\frac{1}{9}$."
+  },
+  {
+    "subject": "botany",
+    "topic": "Genetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A plant heterozygous for genes A and B is test-crossed with $aabb$. The offspring are $Aabb$ 205, $aaBb$ 195, $AaBb$ 55 and $aabb$ 45. The arrangement of the alleles in the heterozygous parent and the distance between the genes are",
+    "options": [
+      "$AB/ab$ (coupling), 20 map units",
+      "$Ab/aB$ (repulsion), 20 map units",
+      "$Ab/aB$ (repulsion), 80 map units",
+      "$AB/ab$ (coupling), 40 map units"
+    ],
+    "answer": 1,
+    "explanation": "The commonest classes, $Aabb$ and $aaBb$, are parental, so A and b lay together (repulsion). Recombinants: $\\frac{55 + 45}{500} = 20\\%$, giving 20 map units."
+  },
+  {
+    "subject": "botany",
+    "topic": "Genetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Mendel's law of independent assortment is explained at the level of chromosomes by",
+    "options": [
+      "The separation of sister chromatids at anaphase II",
+      "Crossing over at pachytene",
+      "The random orientation of different bivalents at metaphase I of meiosis",
+      "The replication of DNA in the S phase"
+    ],
+    "answer": 2,
+    "explanation": "Each bivalent lines up at metaphase I independently of the others, so genes on different chromosome pairs reach the gametes in all combinations."
+  },
+  {
+    "subject": "botany",
+    "topic": "Genetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Self-sterility in tobacco (Nicotiana), controlled by a series of S alleles of one gene, is an example of",
+    "options": [
+      "Polygenic inheritance",
+      "Pleiotropy",
+      "Linkage",
+      "Multiple alleles"
+    ],
+    "answer": 3,
+    "explanation": "The self-incompatibility gene of Nicotiana has many alleles ($S_1, S_2, S_3$ and so on) in the population, which makes it a case of multiple alleles."
+  },
+  {
+    "subject": "botany",
+    "topic": "Genetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Epistasis differs from dominance in that",
+    "options": [
+      "Epistasis is the masking of one gene's effect by a different gene, while dominance is between two alleles of the same gene",
+      "Epistasis is between two alleles of the same gene, while dominance is between different genes",
+      "Epistasis occurs only in linked genes",
+      "Epistasis gives the 3 : 1 ratio in a monohybrid F2"
+    ],
+    "answer": 0,
+    "explanation": "In epistasis a gene at one locus hides the expression of a gene at another locus. Dominance describes how two alleles at the same locus interact."
+  },
+  {
+    "subject": "botany",
+    "topic": "Genetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Genes A and B are completely linked. A plant $AB/ab$ (both dominant alleles on one chromosome) is self-pollinated. The phenotypic ratio among the offspring is",
+    "options": [
+      "9 : 3 : 3 : 1",
+      "1 : 2 : 1",
+      "3 : 1",
+      "1 : 1"
+    ],
+    "answer": 2,
+    "explanation": "With no crossing over the plant forms only $AB$ and $ab$ gametes, 1 : 1. Selfing gives $AB/AB$, $AB/ab$, $AB/ab$, $ab/ab$: three showing both dominant traits and one showing both recessive traits."
+  },
+  {
+    "subject": "botany",
+    "topic": "Genetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about two closely linked genes is NOT correct?",
+    "options": [
+      "They tend to be inherited together",
+      "In a test cross they give more parental-type than recombinant offspring",
+      "They give a 9 : 3 : 3 : 1 ratio in the F2 of a dihybrid cross",
+      "They lie on the same chromosome"
+    ],
+    "answer": 2,
+    "explanation": "Closely linked genes do not assort independently, so the F2 departs from 9 : 3 : 3 : 1, with an excess of the parental combinations."
+  },
+  {
+    "subject": "botany",
+    "topic": "Genetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An F1 hybrid $Tt$ is crossed with its dwarf parent $tt$. This cross is",
+    "options": [
+      "A back cross but not a test cross",
+      "Both a back cross and a test cross",
+      "A test cross but not a back cross",
+      "A reciprocal cross"
+    ],
+    "answer": 1,
+    "explanation": "Crossing the F1 with a parent is a back cross, and crossing with the homozygous recessive is a test cross, so this cross is both."
+  },
+  {
+    "subject": "botany",
+    "topic": "Molecular Biology",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A eukaryotic chromosome of $6 \\times 10^7$ base pairs has replication origins every 100,000 base pairs, each origin sitting in the middle of its 100,000 bp unit. All origins fire together and each fork moves at 50 base pairs per second in both directions. Replication of the chromosome takes about",
+    "options": [
+      "33 minutes",
+      "17 minutes",
+      "7 days",
+      "2 minutes"
+    ],
+    "answer": 1,
+    "explanation": "Each unit is copied by two forks, each covering 50,000 bp: $50000 \\div 50 = 1000$ s, about 17 minutes. With a single origin it would take about 7 days."
+  },
+  {
+    "subject": "botany",
+    "topic": "Molecular Biology",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The DNA strand whose base sequence is the same as that of the mRNA, with T in place of U, is called the",
+    "options": [
+      "Template (antisense) strand",
+      "Lagging strand",
+      "Leading strand",
+      "Coding (sense) strand"
+    ],
+    "answer": 3,
+    "explanation": "RNA polymerase reads the template strand, so the mRNA matches the other, coding strand except that U replaces T."
+  },
+  {
+    "subject": "botany",
+    "topic": "Molecular Biology",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In the first step of charging a tRNA, the enzyme aminoacyl-tRNA synthetase makes the amino acid react with ATP to form",
+    "options": [
+      "Aminoacyl-ADP and phosphate",
+      "Aminoacyl-AMP and pyrophosphate",
+      "Peptidyl-tRNA",
+      "Amino acid phosphate and ADP"
+    ],
+    "answer": 1,
+    "explanation": "The amino acid is activated as aminoacyl adenylate (aminoacyl-AMP), releasing pyrophosphate; the aminoacyl group is then passed to the 3' end of the tRNA."
+  },
+  {
+    "subject": "botany",
+    "topic": "Molecular Biology",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "By the usual textbook count, how many high-energy phosphate bonds are spent to add one amino acid to a growing polypeptide chain?",
+    "options": [
+      "2",
+      "4",
+      "3",
+      "1"
+    ],
+    "answer": 1,
+    "explanation": "Two are used in charging the tRNA (ATP to AMP), one GTP when the aminoacyl-tRNA enters the A site and one GTP for translocation, making four."
+  },
+  {
+    "subject": "botany",
+    "topic": "Molecular Biology",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a bacterial promoter, the conserved sequence TATAAT, about 10 base pairs upstream of the start of transcription, is called the",
+    "options": [
+      "Hogness box",
+      "Pribnow box",
+      "CAAT box",
+      "Shine-Dalgarno sequence"
+    ],
+    "answer": 1,
+    "explanation": "The -10 sequence of bacterial promoters is the Pribnow box. The Hogness (TATA) box and CAAT box are in eukaryotic promoters."
+  },
+  {
+    "subject": "botany",
+    "topic": "Molecular Biology",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In bacteria, the small ribosomal subunit finds the correct start codon because its 16S rRNA pairs with a purine-rich stretch of the mRNA a few bases before AUG. This stretch is the",
+    "options": [
+      "Shine-Dalgarno sequence",
+      "Pribnow box",
+      "Operator",
+      "Poly-A tail"
+    ],
+    "answer": 0,
+    "explanation": "The Shine-Dalgarno sequence is the ribosome-binding site of bacterial mRNA, complementary to the 3' end of 16S rRNA."
+  },
+  {
+    "subject": "botany",
+    "topic": "Molecular Biology",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In the trp operon of E. coli, the repressor protein can bind to the operator only when",
+    "options": [
+      "It is combined with tryptophan",
+      "It is combined with allolactose",
+      "The cell is short of tryptophan",
+      "RNA polymerase is already bound to the promoter"
+    ],
+    "answer": 0,
+    "explanation": "The trp repressor is made inactive; tryptophan acts as a corepressor that activates it, so the operon shuts off when tryptophan is plentiful."
+  },
+  {
+    "subject": "botany",
+    "topic": "Molecular Biology",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Of mRNA, rRNA and tRNA, which kind of RNA has the smallest molecules, usually of about 75 to 90 nucleotides?",
+    "options": [
+      "tRNA",
+      "mRNA",
+      "23S rRNA",
+      "16S rRNA"
+    ],
+    "answer": 0,
+    "explanation": "Transfer RNA molecules are short, about 75 to 90 nucleotides, while rRNAs and most mRNAs are much longer."
+  },
+  {
+    "subject": "botany",
+    "topic": "Molecular Biology",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Assertion: DNA rich in A-T pairs separates into single strands at a higher temperature than DNA rich in G-C pairs. Reason: A G-C pair is held by three hydrogen bonds, but an A-T pair by only two.",
+    "options": [
+      "Both are true, and the reason explains the assertion",
+      "Both are true, but the reason does not explain the assertion",
+      "The assertion is true, but the reason is false",
+      "The assertion is false, but the reason is true"
+    ],
+    "answer": 3,
+    "explanation": "The reason is true, and it is why G-C rich DNA is the more stable and melts at the higher temperature. The assertion states the opposite, so it is false."
+  },
+  {
+    "subject": "botany",
+    "topic": "Molecular Biology",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In eukaryotes, a regulatory DNA sequence that raises the rate of transcription of a gene even when it lies thousands of base pairs away, upstream or downstream, is called",
+    "options": [
+      "A promoter",
+      "An enhancer",
+      "An operator",
+      "A terminator"
+    ],
+    "answer": 1,
+    "explanation": "Enhancers bind activator proteins and work at a distance and in either orientation; a promoter lies just upstream of the gene where RNA polymerase binds."
+  },
+  {
+    "subject": "botany",
+    "topic": "Molecular Biology",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "During DNA replication, the two separated strands are kept from pairing again by",
+    "options": [
+      "Helicase",
+      "Single-strand binding proteins",
+      "Topoisomerase",
+      "Primase"
+    ],
+    "answer": 1,
+    "explanation": "Single-strand binding proteins coat the unwound strands and keep them apart. Helicase unwinds the helix, and topoisomerase relieves the twisting ahead of the fork."
+  },
+  {
+    "subject": "botany",
+    "topic": "Molecular Biology",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In one strand of a DNA double helix, 20% of the bases are adenine and 30% are thymine. What percentage of all the bases of the double-stranded molecule is adenine?",
+    "options": [
+      "20%",
+      "30%",
+      "50%",
+      "25%"
+    ],
+    "answer": 3,
+    "explanation": "The other strand has adenine equal to the 30% thymine of the first. For the whole molecule, adenine $= \\frac{20 + 30}{2} = 25\\%$."
+  },
+  {
+    "subject": "botany",
+    "topic": "Molecular Biology",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about gene expression is correct?",
+    "options": [
+      "In eukaryotes, mRNA is translated inside the nucleus while it is being transcribed",
+      "Bacterial mRNA must be capped and spliced before translation",
+      "Most eukaryotic mRNAs carry the codes of several proteins (polycistronic)",
+      "In bacteria, ribosomes can begin translating an mRNA while it is still being transcribed"
+    ],
+    "answer": 3,
+    "explanation": "Bacteria have no nuclear envelope, so transcription and translation are coupled. In eukaryotes the mRNA is processed and sent to the cytoplasm first, and is usually monocistronic."
+  },
+  {
+    "subject": "botany",
+    "topic": "Biotechnology",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A linear DNA molecule 12 kb long has one site for enzyme X and one for enzyme Y. X alone gives fragments of 5 kb and 7 kb, the 5 kb piece being the left end. Y alone gives 3 kb and 9 kb. X and Y together give 3, 2 and 7 kb. How far from the left end is the Y site?",
+    "options": [
+      "9 kb",
+      "3 kb",
+      "2 kb",
+      "8 kb"
+    ],
+    "answer": 1,
+    "explanation": "X cuts at 5 kb. Y must cut at 3 or 9 kb. At 3 kb the double digest gives 3, 2 and 7 kb, as seen; at 9 kb it would give 5, 4 and 3 kb."
+  },
+  {
+    "subject": "botany",
+    "topic": "Biotechnology",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A PCR is started with one double-stranded DNA molecule much longer than the target region. After 3 cycles there are 8 double-stranded molecules. How many of them have both strands exactly the length of the target region, from one primer to the other?",
+    "options": [
+      "8",
+      "2",
+      "6",
+      "4"
+    ],
+    "answer": 1,
+    "explanation": "The original strands stay long, and their first copies have one fixed end only. Molecules with both ends fixed by primers first appear in cycle 3, when 2 of the 8 molecules are of exact length."
+  },
+  {
+    "subject": "botany",
+    "topic": "Biotechnology",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which cloning vector can carry the largest piece of foreign DNA?",
+    "options": [
+      "Plasmid pBR322",
+      "Bacteriophage lambda",
+      "Yeast artificial chromosome (YAC)",
+      "Cosmid"
+    ],
+    "answer": 2,
+    "explanation": "YACs can hold inserts of hundreds of kilobases up to about a megabase, far more than plasmids, lambda or cosmids."
+  },
+  {
+    "subject": "botany",
+    "topic": "Biotechnology",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Golden rice was developed to help reduce deficiency of",
+    "options": [
+      "Iron, as its grains make extra haemoglobin",
+      "Vitamin C, as its grains make ascorbic acid",
+      "Iodine, as its grains store iodide",
+      "Vitamin A, as its grains make $\\beta$-carotene"
+    ],
+    "answer": 3,
+    "explanation": "Golden rice carries genes for the $\\beta$-carotene pathway in the endosperm; $\\beta$-carotene is converted to vitamin A in the body and gives the grain its yellow colour."
+  },
+  {
+    "subject": "botany",
+    "topic": "Biotechnology",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which blotting technique is correctly matched with the kind of molecule it detects?",
+    "options": [
+      "Southern blot: protein",
+      "Western blot: DNA",
+      "Northern blot: RNA",
+      "Northern blot: protein"
+    ],
+    "answer": 2,
+    "explanation": "Southern blots detect DNA, Northern blots RNA and Western blots proteins."
+  },
+  {
+    "subject": "botany",
+    "topic": "Biotechnology",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "DNA fingerprinting compares individuals mainly by the differences in",
+    "options": [
+      "The exons of genes coding for enzymes",
+      "The number of repeats in variable number tandem repeats (VNTRs)",
+      "The genetic code used by their tRNAs",
+      "The histone proteins of their chromatin"
+    ],
+    "answer": 1,
+    "explanation": "VNTRs are short sequences repeated in tandem a different number of times in different people, so they give each person a distinctive band pattern."
+  },
+  {
+    "subject": "botany",
+    "topic": "Biotechnology",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Protoplasts are isolated from plant cells by digesting their cell walls with the enzymes",
+    "options": [
+      "Cellulase and pectinase",
+      "Lysozyme and protease",
+      "Chitinase and lipase",
+      "DNase and RNase"
+    ],
+    "answer": 0,
+    "explanation": "The plant cell wall is mainly cellulose held together by pectin, so cellulase and pectinase remove it and leave naked protoplasts."
+  },
+  {
+    "subject": "botany",
+    "topic": "Biotechnology",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In somatic hybridisation, the fusion of isolated plant protoplasts is commonly brought about with",
+    "options": [
+      "Colchicine",
+      "Ethidium bromide",
+      "Agarose",
+      "Polyethylene glycol (PEG)"
+    ],
+    "answer": 3,
+    "explanation": "Polyethylene glycol makes the membranes of neighbouring protoplasts stick and fuse. Colchicine doubles chromosomes and ethidium bromide stains DNA."
+  },
+  {
+    "subject": "botany",
+    "topic": "Biotechnology",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a callus culture, a medium with a high ratio of cytokinin to auxin mainly favours",
+    "options": [
+      "The formation of roots",
+      "The formation of shoots",
+      "The death of the callus",
+      "The formation of haploid embryos"
+    ],
+    "answer": 1,
+    "explanation": "A high cytokinin to auxin ratio promotes shoot buds, a high auxin to cytokinin ratio promotes roots, and a balanced ratio keeps the callus growing."
+  },
+  {
+    "subject": "botany",
+    "topic": "Biotechnology",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Haploid plants are raised in tissue culture by culturing",
+    "options": [
+      "The shoot apical meristem",
+      "The endosperm",
+      "The nucellus",
+      "Anthers or pollen grains"
+    ],
+    "answer": 3,
+    "explanation": "Pollen grains are haploid, so plants developed from cultured anthers or pollen are haploid. Endosperm gives triploid and nucellus diploid plants."
+  },
+  {
+    "subject": "botany",
+    "topic": "Biotechnology",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Synthetic (artificial) seeds are made by enclosing somatic embryos in a gel of",
+    "options": [
+      "Agarose",
+      "Paraffin wax",
+      "Sodium alginate",
+      "Gelatin"
+    ],
+    "answer": 2,
+    "explanation": "Somatic embryos are coated with sodium alginate, which hardens into calcium alginate beads in calcium chloride solution."
+  },
+  {
+    "subject": "botany",
+    "topic": "Biotechnology",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Hairy root cultures, used to obtain useful chemicals from roots, are raised by infecting plant tissue with",
+    "options": [
+      "Agrobacterium rhizogenes",
+      "Agrobacterium tumefaciens",
+      "Bacillus thuringiensis",
+      "Rhizobium leguminosarum"
+    ],
+    "answer": 0,
+    "explanation": "The Ri plasmid of Agrobacterium rhizogenes causes hairy root disease; A. tumefaciens carries the Ti plasmid and causes crown gall."
+  },
+  {
+    "subject": "botany",
+    "topic": "Biotechnology",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In producing human insulin by recombinant DNA technology, the DNA sequences for chains A and B were expressed in separate cultures of E. coli. The purified chains were then joined by forming",
+    "options": [
+      "Peptide bonds",
+      "Disulphide bonds",
+      "Glycosidic bonds",
+      "Phosphodiester bonds"
+    ],
+    "answer": 1,
+    "explanation": "Insulin's two polypeptide chains are held together by disulphide bridges between cysteine residues, which form when the separately made chains are combined."
+  },
+  {
+    "subject": "botany",
+    "topic": "Microbiology",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In the growth curve of a bacterial culture, the phase in which the number of new cells formed equals the number of cells dying, so the count stays constant, is the",
+    "options": [
+      "Lag phase",
+      "Log (exponential) phase",
+      "Stationary phase",
+      "Decline (death) phase"
+    ],
+    "answer": 2,
+    "explanation": "In the stationary phase, nutrients run short and wastes build up, so the rate of division just balances the rate of death."
+  },
+  {
+    "subject": "botany",
+    "topic": "Microbiology",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which method is used to sterilise a heat-sensitive solution, such as a solution of an antibiotic or a vitamin?",
+    "options": [
+      "Autoclaving",
+      "Heating in a hot-air oven",
+      "Pasteurisation",
+      "Filtration through a membrane filter with very fine pores"
+    ],
+    "answer": 3,
+    "explanation": "Membrane filters with pores of about 0.2 µm hold back bacteria without heating the liquid. Autoclaving and dry heat would destroy the heat-sensitive substance."
+  },
+  {
+    "subject": "botany",
+    "topic": "Microbiology",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of the following bacteria is Gram-negative?",
+    "options": [
+      "Bacillus subtilis",
+      "Staphylococcus aureus",
+      "Escherichia coli",
+      "Clostridium tetani"
+    ],
+    "answer": 2,
+    "explanation": "E. coli has a thin peptidoglycan wall with an outer membrane and stains pink. The other three are Gram-positive."
+  },
+  {
+    "subject": "botany",
+    "topic": "Microbiology",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of the following is NOT one of Koch's postulates for proving that a microbe causes a disease?",
+    "options": [
+      "The microbe must be present in every case of the disease",
+      "The microbe must be grown in pure culture from a diseased host",
+      "The microbe must form spores that survive boiling",
+      "The pure culture must cause the same disease when put into a healthy host"
+    ],
+    "answer": 2,
+    "explanation": "Koch's postulates require the microbe to be found in every case, grown in pure culture, to cause the disease in a healthy host and to be recovered again. Spore formation is not one of them."
+  },
+  {
+    "subject": "botany",
+    "topic": "Microbiology",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of the following viruses has double-stranded RNA as its genetic material?",
+    "options": [
+      "Tobacco mosaic virus",
+      "Bacteriophage $\\phi$X174",
+      "Reovirus",
+      "Cauliflower mosaic virus"
+    ],
+    "answer": 2,
+    "explanation": "Reoviruses have double-stranded RNA. TMV has single-stranded RNA, $\\phi$X174 single-stranded DNA and cauliflower mosaic virus double-stranded DNA."
+  },
+  {
+    "subject": "botany",
+    "topic": "Microbiology",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The S (smooth) strain of Streptococcus pneumoniae causes disease while the R strain does not, mainly because the S strain has",
+    "options": [
+      "Flagella that let it swim through the blood",
+      "A polysaccharide capsule that protects it from the host's white blood cells",
+      "Endospores that resist the host's defences",
+      "A thicker peptidoglycan cell wall"
+    ],
+    "answer": 1,
+    "explanation": "The capsule gives S colonies their smooth look and prevents phagocytosis; R cells lack it and are destroyed by the host."
+  },
+  {
+    "subject": "botany",
+    "topic": "Microbiology",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Microorganisms such as Halobacterium, which live in very salty water and salt pans, are",
+    "options": [
+      "Archaebacteria",
+      "Cyanobacteria",
+      "Mycoplasmas",
+      "Actinomycetes"
+    ],
+    "answer": 0,
+    "explanation": "Extreme halophiles belong to the archaebacteria, along with methanogens and thermoacidophiles."
+  },
+  {
+    "subject": "botany",
+    "topic": "Microbiology",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The bacterium Clostridium acetobutylicum is used in industry to produce",
+    "options": [
+      "Citric acid",
+      "Acetic acid (vinegar)",
+      "Acetone and butanol",
+      "Lactic acid"
+    ],
+    "answer": 2,
+    "explanation": "Clostridium acetobutylicum ferments starch and sugars to acetone and butanol. Vinegar is made by Acetobacter and lactic acid by Lactobacillus."
+  },
+  {
+    "subject": "botany",
+    "topic": "Microbiology",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Bacterial leaf blight of rice is caused by",
+    "options": [
+      "Pyricularia oryzae, a fungus",
+      "A virus carried by aphids",
+      "A mycoplasma-like organism",
+      "Xanthomonas oryzae, a bacterium"
+    ],
+    "answer": 3,
+    "explanation": "Bacterial blight of rice is caused by Xanthomonas oryzae. Pyricularia oryzae is the fungus that causes blast of rice."
+  },
+  {
+    "subject": "botany",
+    "topic": "Microbiology",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Penicillin kills bacteria that are actively growing because it",
+    "options": [
+      "Blocks protein synthesis on 70S ribosomes",
+      "Dissolves the lipids of the plasma membrane",
+      "Stops the replication of plasmids only",
+      "Prevents the cross-linking of peptidoglycan as new cell wall is made"
+    ],
+    "answer": 3,
+    "explanation": "Penicillin inhibits the enzyme that cross-links peptidoglycan chains, so the wall of a growing cell is weak and the cell bursts by osmosis."
+  },
+  {
+    "subject": "botany",
+    "topic": "Microbiology",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Assertion: Gram-negative bacteria are in general less sensitive to penicillin than Gram-positive bacteria. Reason: The outer membrane of Gram-negative bacteria limits the entry of penicillin to the peptidoglycan layer.",
+    "options": [
+      "Both are true, and the reason explains the assertion",
+      "Both are true, but the reason does not explain the assertion",
+      "The assertion is true, but the reason is false",
+      "The assertion is false, but the reason is true"
+    ],
+    "answer": 0,
+    "explanation": "Both are true. In Gram-negative bacteria the lipopolysaccharide outer membrane acts as a barrier, so less penicillin reaches the thin peptidoglycan layer."
+  },
+  {
+    "subject": "botany",
+    "topic": "Microbiology",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A bacteriophage, such as phage lambda, that can either destroy its host by the lytic cycle or join its DNA into the host chromosome in the lysogenic cycle is called",
+    "options": [
+      "A virulent phage",
+      "A temperate phage",
+      "A prophage",
+      "A retrovirus"
+    ],
+    "answer": 1,
+    "explanation": "Temperate phages can follow either cycle. Virulent phages only lyse the host, and the prophage is the phage DNA once it has been integrated."
+  }
+]

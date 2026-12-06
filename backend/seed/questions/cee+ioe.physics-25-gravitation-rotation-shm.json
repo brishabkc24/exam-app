@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "physics",
+    "topic": "Gravitation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The SI unit of gravitational field intensity, newton per kilogram, is the same as",
+    "options": [
+      "$\\mathrm{J\\,kg^{-1}}$",
+      "$\\mathrm{N\\,m^{2}\\,kg^{-2}}$",
+      "$\\mathrm{m\\,s^{-2}}$",
+      "$\\mathrm{kg\\,m\\,s^{-2}}$"
+    ],
+    "answer": 2,
+    "explanation": "Field intensity is force per unit mass: $1\\ \\mathrm{N\\,kg^{-1}} = 1\\ \\mathrm{kg\\,m\\,s^{-2}}/\\mathrm{kg} = 1\\ \\mathrm{m\\,s^{-2}}$, the unit of acceleration. $\\mathrm{J\\,kg^{-1}}$ is the unit of potential."
+  },
+  {
+    "subject": "physics",
+    "topic": "Gravitation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Treating the Earth as a uniform sphere of radius $R$, the acceleration due to gravity at a depth $\\frac{R}{2}$ below the surface equals its value at a height $h$ above the surface. Using the exact inverse-square law, $h$ is",
+    "options": [
+      "$\\frac{R}{2}$",
+      "$(\\sqrt{2} - 1)R$",
+      "$\\sqrt{2}\\,R$",
+      "$(2 - \\sqrt{2})R$"
+    ],
+    "answer": 1,
+    "explanation": "At depth $\\frac{R}{2}$, $g' = g\\left(1 - \\frac{1}{2}\\right) = \\frac{g}{2}$. At height $h$, $\\frac{g}{(1 + h/R)^2} = \\frac{g}{2}$ gives $1 + \\frac{h}{R} = \\sqrt{2}$, so $h = (\\sqrt{2} - 1)R$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Gravitation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The escape speed from the Earth's surface is $v_e$. A satellite moves in a circular orbit at a height of $3R$ above the surface, where $R$ is the radius of the Earth. Its orbital speed is",
+    "options": [
+      "$\\frac{v_e}{\\sqrt{2}}$",
+      "$\\frac{v_e}{2}$",
+      "$\\frac{v_e}{2\\sqrt{2}}$",
+      "$\\frac{v_e}{4}$"
+    ],
+    "answer": 2,
+    "explanation": "The orbit radius is $4R$, so $v = \\sqrt{\\frac{GM}{4R}}$, while $v_e = \\sqrt{\\frac{2GM}{R}}$. Dividing, $\\frac{v}{v_e} = \\sqrt{\\frac{1}{8}} = \\frac{1}{2\\sqrt{2}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Gravitation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about a thin uniform spherical shell of mass $M$ and radius $R$ is NOT correct?",
+    "options": [
+      "The gravitational field at every point inside it is zero.",
+      "The gravitational potential at every point inside it is zero.",
+      "The gravitational potential at every point inside it equals its value at the surface.",
+      "Just outside its surface the field has magnitude $\\frac{GM}{R^2}$."
+    ],
+    "answer": 1,
+    "explanation": "Inside the shell the field is zero, so the potential does not change from point to point; it keeps its surface value $-\\frac{GM}{R}$, which is not zero."
+  },
+  {
+    "subject": "physics",
+    "topic": "Gravitation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Because of the Earth's rotation, the effective acceleration due to gravity at latitude $\\lambda$ is $g' = g - \\omega^2 R\\cos^2\\lambda$. The reduction in $g$ due to rotation at latitude 60° is what fraction of the reduction at the equator?",
+    "options": [
+      "$\\frac{1}{2}$",
+      "$\\frac{3}{4}$",
+      "$\\frac{\\sqrt{3}}{2}$",
+      "$\\frac{1}{4}$"
+    ],
+    "answer": 3,
+    "explanation": "The reduction is $\\omega^2R\\cos^2\\lambda$. At 60° it is $\\omega^2R \\times \\frac{1}{4}$ and at the equator $\\omega^2R$, so the fraction is $\\cos^2 60° = \\frac{1}{4}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Gravitation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A body of mass $m$ is raised slowly from the Earth's surface to a height $2R$ above it, where $R$ is the radius of the Earth and $g$ the acceleration due to gravity at the surface. The work done against gravity is",
+    "options": [
+      "$\\frac{2}{3}mgR$",
+      "$\\frac{1}{2}mgR$",
+      "$\\frac{1}{3}mgR$",
+      "$\\frac{3}{4}mgR$"
+    ],
+    "answer": 0,
+    "explanation": "$W = GMm\\left(\\frac{1}{R} - \\frac{1}{3R}\\right) = \\frac{2}{3}\\frac{GMm}{R} = \\frac{2}{3}mgR$, using $GM = gR^2$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Gravitation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two identical uniform solid spheres made of the same material touch each other, and the gravitational force between them is $F$. If two spheres of the same material, each of twice the radius, are placed touching each other, the force between them is",
+    "options": [
+      "$4F$",
+      "$8F$",
+      "$16F$",
+      "$64F$"
+    ],
+    "answer": 2,
+    "explanation": "The mass of each sphere grows as $r^3$ and the centre-to-centre distance is $2r$, so $F = \\frac{Gm^2}{4r^2} \\propto \\frac{r^6}{r^2} = r^4$. Doubling $r$ multiplies the force by $2^4 = 16$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Gravitation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two planets move round the Sun in circular orbits with periods in the ratio 1 : 8. The ratio of their centripetal accelerations (inner planet to outer planet) is",
+    "options": [
+      "1 : 16",
+      "16 : 1",
+      "4 : 1",
+      "64 : 1"
+    ],
+    "answer": 1,
+    "explanation": "By Kepler's third law $r^3 \\propto T^2$, so the radii are in the ratio $1 : 8^{2/3} = 1 : 4$. The acceleration $\\frac{GM}{r^2}$ is then in the ratio $4^2 : 1 = 16 : 1$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Gravitation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For a uniform solid sphere of radius $R$, the ratio of the gravitational field at a distance $\\frac{R}{2}$ from its centre to the field at a distance $2R$ from its centre is",
+    "options": [
+      "1 : 2",
+      "1 : 1",
+      "2 : 1",
+      "4 : 1"
+    ],
+    "answer": 2,
+    "explanation": "Inside, the field grows in proportion to the distance, so at $\\frac{R}{2}$ it is $\\frac{g}{2}$; outside it falls as $\\frac{1}{r^2}$, so at $2R$ it is $\\frac{g}{4}$. The ratio is $\\frac{1}{2} : \\frac{1}{4} = 2 : 1$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Gravitation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A geostationary satellite orbits at a height above the Earth's surface of about",
+    "options": [
+      "3,600 km",
+      "36,000 km",
+      "6,400 km",
+      "384,000 km"
+    ],
+    "answer": 1,
+    "explanation": "A 24-hour circular orbit has a radius of about 42,000 km from the Earth's centre, which is about 36,000 km above the surface."
+  },
+  {
+    "subject": "physics",
+    "topic": "Gravitation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A planet has a radius of 3200 km, and the acceleration due to gravity at its surface is $4\\ \\mathrm{m\\,s^{-2}}$. The escape speed from its surface is about",
+    "options": [
+      "5.1 km/s",
+      "3.6 km/s",
+      "7.2 km/s",
+      "2.5 km/s"
+    ],
+    "answer": 0,
+    "explanation": "$v_e = \\sqrt{2gR} = \\sqrt{2 \\times 4 \\times 3.2 \\times 10^6} = \\sqrt{2.56 \\times 10^7} \\approx 5.06 \\times 10^3\\ \\mathrm{m\\,s^{-1}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Gravitation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Taking $g = 9.8\\ \\mathrm{m\\,s^{-2}}$ at the Earth's surface, the Earth's radius as $6.4 \\times 10^{6}$ m and $G = 6.67 \\times 10^{-11}\\ \\mathrm{N\\,m^2\\,kg^{-2}}$, the mass of the Earth works out to about",
+    "options": [
+      "$6.0 \\times 10^{18}$ kg",
+      "$9.4 \\times 10^{17}$ kg",
+      "$6.0 \\times 10^{27}$ kg",
+      "$6.0 \\times 10^{24}$ kg"
+    ],
+    "answer": 3,
+    "explanation": "From $g = \\frac{GM}{R^2}$, $M = \\frac{gR^2}{G} = \\frac{9.8 \\times (6.4 \\times 10^6)^2}{6.67 \\times 10^{-11}} \\approx 6.0 \\times 10^{24}$ kg."
+  },
+  {
+    "subject": "physics",
+    "topic": "Gravitation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In terms of the acceleration due to gravity $g$ at its surface, its radius $R$ and the gravitational constant $G$, the mean density of the Earth is",
+    "options": [
+      "$\\frac{4\\pi GR}{3g}$",
+      "$\\frac{3g}{4\\pi GR}$",
+      "$\\frac{3g}{4\\pi GR^2}$",
+      "$\\frac{g}{4\\pi GR}$"
+    ],
+    "answer": 1,
+    "explanation": "$g = \\frac{GM}{R^2} = \\frac{G}{R^2}\\cdot\\frac{4}{3}\\pi R^3\\rho = \\frac{4}{3}\\pi GR\\rho$, so $\\rho = \\frac{3g}{4\\pi GR}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Gravitation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Assertion: Neglecting air resistance and the Earth's rotation, the escape speed from the Earth's surface is the same whatever the direction in which the body is projected. Reason: The condition for escape compares the body's kinetic energy with its gravitational potential energy, and both are scalar quantities.",
+    "options": [
+      "Both are true, but the reason does not explain the assertion.",
+      "The assertion is true, but the reason is false.",
+      "Both are true, and the reason correctly explains the assertion.",
+      "The assertion is false, but the reason is true."
+    ],
+    "answer": 2,
+    "explanation": "Escape needs $\\frac{1}{2}mv^2 \\ge \\frac{GMm}{R}$; energy has no direction, so only the speed matters. The reason is the explanation."
+  },
+  {
+    "subject": "physics",
+    "topic": "Gravitation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The radius of a satellite's circular orbit round the Earth is increased by 1%. Its period of revolution increases by about",
+    "options": [
+      "1%",
+      "1.5%",
+      "3%",
+      "0.5%"
+    ],
+    "answer": 1,
+    "explanation": "$T \\propto r^{3/2}$, so for a small change $\\frac{\\Delta T}{T} = \\frac{3}{2}\\cdot\\frac{\\Delta r}{r} = 1.5\\%$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Gravitation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Taking the radius of the Earth as 6400 km and $g = 10\\ \\mathrm{m\\,s^{-2}}$, the period of a satellite in a circular orbit just above the Earth's surface is about",
+    "options": [
+      "84 minutes",
+      "42 minutes",
+      "24 hours",
+      "168 minutes"
+    ],
+    "answer": 0,
+    "explanation": "$T = 2\\pi\\sqrt{\\frac{R}{g}} = 2\\pi\\sqrt{\\frac{6.4 \\times 10^6}{10}} = 2\\pi \\times 800 \\approx 5030$ s, about 84 minutes."
+  },
+  {
+    "subject": "physics",
+    "topic": "Gravitation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Taking the Earth's radius as 6400 km, $g = 10\\ \\mathrm{m\\,s^{-2}}$ at its surface, and the potential to be zero at infinity, the gravitational potential at the Earth's surface is",
+    "options": [
+      "$+6.4 \\times 10^{7}\\ \\mathrm{J\\,kg^{-1}}$",
+      "$-6.4 \\times 10^{4}\\ \\mathrm{J\\,kg^{-1}}$",
+      "$-1.28 \\times 10^{8}\\ \\mathrm{J\\,kg^{-1}}$",
+      "$-6.4 \\times 10^{7}\\ \\mathrm{J\\,kg^{-1}}$"
+    ],
+    "answer": 3,
+    "explanation": "$V = -\\frac{GM}{R} = -gR = -10 \\times 6.4 \\times 10^6 = -6.4 \\times 10^7\\ \\mathrm{J\\,kg^{-1}}$. It is negative because the zero is at infinity."
+  },
+  {
+    "subject": "physics",
+    "topic": "Gravitation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For a uniform solid sphere of radius $R$, the graph of the gravitational field $g$ against the distance $r$ from its centre",
+    "options": [
+      "rises linearly from zero at the centre to a maximum at $r = R$, then falls off as $\\frac{1}{r^2}$",
+      "is constant inside the sphere and falls off as $\\frac{1}{r^2}$ outside",
+      "falls off as $\\frac{1}{r^2}$ everywhere, being largest at the centre",
+      "is zero inside the sphere and falls off as $\\frac{1}{r}$ outside"
+    ],
+    "answer": 0,
+    "explanation": "Inside, only the mass within radius $r$ attracts, giving $g \\propto r$; outside, the sphere acts like a point mass, giving $g \\propto \\frac{1}{r^2}$. The peak is at the surface."
+  },
+  {
+    "subject": "physics",
+    "topic": "Gravitation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A body is released from rest at a height $3R$ above the Earth's surface, where $R = 6400$ km is the Earth's radius. Allowing for the change of $g$ with height, taking $g = 10\\ \\mathrm{m\\,s^{-2}}$ at the surface and neglecting air resistance, its speed on reaching the surface is about",
+    "options": [
+      "8.0 km/s",
+      "11.3 km/s",
+      "6.9 km/s",
+      "9.8 km/s"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{1}{2}v^2 = GM\\left(\\frac{1}{R} - \\frac{1}{4R}\\right) = \\frac{3}{4}gR$, so $v = \\sqrt{1.5gR} = \\sqrt{9.6 \\times 10^7} \\approx 9.8$ km/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Gravitation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Suppose the radius of the Earth's circular orbit round the Sun were halved, the Sun's mass staying the same. Taking the present year as 365 days, the year would become about",
+    "options": [
+      "183 days",
+      "129 days",
+      "91 days",
+      "258 days"
+    ],
+    "answer": 1,
+    "explanation": "$T \\propto r^{3/2}$, so $T' = \\frac{365}{2^{3/2}} = \\frac{365}{2.83} \\approx 129$ days."
+  },
+  {
+    "subject": "physics",
+    "topic": "Gravitation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two point masses, each $M$, are fixed a distance $2a$ apart. At the midpoint between them, the gravitational field and the gravitational potential (zero at infinity) are respectively",
+    "options": [
+      "zero and zero",
+      "$\\frac{2GM}{a^2}$ and $-\\frac{2GM}{a}$",
+      "zero and $-\\frac{GM}{a}$",
+      "zero and $-\\frac{2GM}{a}$"
+    ],
+    "answer": 3,
+    "explanation": "The two equal fields at the midpoint point in opposite directions and cancel. Potential is a scalar, so the two contributions $-\\frac{GM}{a}$ add to $-\\frac{2GM}{a}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Gravitation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A planet has twice the Earth's radius, and the acceleration due to gravity at its surface is the same as on the Earth. The escape speed from the planet is how many times that from the Earth?",
+    "options": [
+      "$\\sqrt{2}$",
+      "2",
+      "1",
+      "4"
+    ],
+    "answer": 0,
+    "explanation": "$v_e = \\sqrt{2gR}$; with $g$ unchanged and $R$ doubled, $v_e$ grows by a factor $\\sqrt{2}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Gravitation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A satellite of fixed mass is moved from one circular orbit round the Earth to another of four times the radius. Its angular momentum about the Earth's centre becomes",
+    "options": [
+      "2 times as large",
+      "half as large",
+      "4 times as large",
+      "unchanged"
+    ],
+    "answer": 0,
+    "explanation": "$L = mvr$ with $v = \\sqrt{\\frac{GM}{r}}$, so $L = m\\sqrt{GMr} \\propto \\sqrt{r}$; four times the radius gives twice the angular momentum."
+  },
+  {
+    "subject": "physics",
+    "topic": "Rotational Dynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The radius of gyration of a thin uniform rod of length $L$ about an axis through one end, perpendicular to the rod, is",
+    "options": [
+      "$\\frac{L}{2\\sqrt{3}}$",
+      "$\\frac{L}{2}$",
+      "$\\frac{L}{\\sqrt{3}}$",
+      "$\\frac{L}{3}$"
+    ],
+    "answer": 2,
+    "explanation": "$I = \\frac{ML^2}{3} = Mk^2$, so $k = \\frac{L}{\\sqrt{3}}$. The value $\\frac{L}{2\\sqrt{3}}$ is for an axis through the centre."
+  },
+  {
+    "subject": "physics",
+    "topic": "Rotational Dynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A uniform disc rolls without slipping on a level floor. The ratio of its rotational kinetic energy to its translational kinetic energy is",
+    "options": [
+      "1 : 2",
+      "1 : 1",
+      "2 : 5",
+      "2 : 1"
+    ],
+    "answer": 0,
+    "explanation": "$K_{rot} = \\frac{1}{2}\\cdot\\frac{1}{2}MR^2\\cdot\\frac{v^2}{R^2} = \\frac{1}{4}Mv^2$ and $K_{tr} = \\frac{1}{2}Mv^2$, so the ratio is 1 : 2."
+  },
+  {
+    "subject": "physics",
+    "topic": "Rotational Dynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A wheel speeds up uniformly from 120 revolutions per minute to 360 revolutions per minute in 8 s. The number of revolutions it makes in these 8 s is",
+    "options": [
+      "16",
+      "32",
+      "48",
+      "64"
+    ],
+    "answer": 1,
+    "explanation": "With uniform angular acceleration, the average speed is $\\frac{120 + 360}{2} = 240$ rev/min $= 4$ rev/s, so it makes $4 \\times 8 = 32$ revolutions."
+  },
+  {
+    "subject": "physics",
+    "topic": "Rotational Dynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A motor delivers 2 kW of mechanical power to a shaft turning steadily at 1200 revolutions per minute. The torque it exerts on the shaft is about",
+    "options": [
+      "1.67 N m",
+      "100 N m",
+      "15.9 N m",
+      "31.8 N m"
+    ],
+    "answer": 2,
+    "explanation": "$\\omega = \\frac{1200 \\times 2\\pi}{60} = 40\\pi \\approx 125.7$ rad/s and $P = \\tau\\omega$, so $\\tau = \\frac{2000}{125.7} \\approx 15.9$ N m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Rotational Dynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The moment of inertia of a thin uniform ring of mass $M$ and radius $R$ about a tangent to the ring that is perpendicular to its plane is",
+    "options": [
+      "$\\frac{3}{2}MR^2$",
+      "$MR^2$",
+      "$2MR^2$",
+      "$\\frac{1}{2}MR^2$"
+    ],
+    "answer": 2,
+    "explanation": "About the central axis perpendicular to its plane $I = MR^2$; the parallel axis theorem moves it a distance $R$: $I = MR^2 + MR^2 = 2MR^2$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Rotational Dynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The moment of inertia of a thin uniform spherical shell of mass $M$ and radius $R$ about a tangent to its surface is",
+    "options": [
+      "$\\frac{7}{5}MR^2$",
+      "$\\frac{2}{3}MR^2$",
+      "$\\frac{5}{3}MR^2$",
+      "$\\frac{5}{2}MR^2$"
+    ],
+    "answer": 2,
+    "explanation": "About a diameter $I = \\frac{2}{3}MR^2$; by the parallel axis theorem, $I = \\frac{2}{3}MR^2 + MR^2 = \\frac{5}{3}MR^2$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Rotational Dynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Small balls of mass 2 kg and 3 kg are fixed to the ends of a light rigid rod 1 m long. The moment of inertia of the system about an axis through its centre of mass, perpendicular to the rod, is",
+    "options": [
+      "$1.2\\ \\mathrm{kg\\,m^2}$",
+      "$1.25\\ \\mathrm{kg\\,m^2}$",
+      "$5.0\\ \\mathrm{kg\\,m^2}$",
+      "$0.6\\ \\mathrm{kg\\,m^2}$"
+    ],
+    "answer": 0,
+    "explanation": "The centre of mass is 0.6 m from the 2 kg ball and 0.4 m from the 3 kg ball, so $I = 2(0.6)^2 + 3(0.4)^2 = 0.72 + 0.48 = 1.2\\ \\mathrm{kg\\,m^2}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Rotational Dynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A uniform solid sphere and a thin hollow sphere roll down the same incline without slipping. The ratio of the linear acceleration of the solid sphere to that of the hollow sphere is",
+    "options": [
+      "21 : 25",
+      "7 : 5",
+      "5 : 3",
+      "25 : 21"
+    ],
+    "answer": 3,
+    "explanation": "For rolling, $a = \\frac{g\\sin\\theta}{1 + k^2/R^2}$. With $\\frac{k^2}{R^2} = \\frac{2}{5}$ and $\\frac{2}{3}$, the ratio is $\\frac{5/7}{3/5} = \\frac{25}{21}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Rotational Dynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A wheel rolls without slipping on a level road, its centre moving at speed $v$. A point on the rim that is level with the centre has a speed relative to the road of",
+    "options": [
+      "$v$",
+      "$2v$",
+      "$\\sqrt{2}\\,v$",
+      "zero"
+    ],
+    "answer": 2,
+    "explanation": "That point has velocity $v$ forward from the motion of the centre and $\\omega R = v$ vertically from the rotation; these are at right angles, giving $\\sqrt{v^2 + v^2} = \\sqrt{2}\\,v$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Rotational Dynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A uniform solid sphere is released from rest at the top of a perfectly smooth (frictionless) incline of vertical height $h$. At the bottom it",
+    "options": [
+      "rolls without slipping, with speed $\\sqrt{\\frac{10}{7}gh}$",
+      "rotates, but slower than for rolling, with speed between $\\sqrt{\\frac{10}{7}gh}$ and $\\sqrt{2gh}$",
+      "has not started to rotate, and its speed is $\\sqrt{\\frac{10}{7}gh}$",
+      "has not started to rotate, and its speed is $\\sqrt{2gh}$"
+    ],
+    "answer": 3,
+    "explanation": "On a smooth incline there is no friction, and gravity and the normal force both act through the centre, so there is no torque about the centre. The sphere slides without turning and all the lost potential energy becomes translational: $v = \\sqrt{2gh}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Rotational Dynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Two bodies have the same angular momentum about their axes of rotation, and their moments of inertia are in the ratio 1 : 2. The ratio of their rotational kinetic energies is",
+    "options": [
+      "1 : 2",
+      "1 : 4",
+      "4 : 1",
+      "2 : 1"
+    ],
+    "answer": 3,
+    "explanation": "$K = \\frac{L^2}{2I}$; with $L$ the same, $K \\propto \\frac{1}{I}$, so the ratio is 2 : 1."
+  },
+  {
+    "subject": "physics",
+    "topic": "Rotational Dynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Blocks of 3 kg and 1 kg hang from the two ends of a light string that passes over a pulley in the form of a uniform disc of mass 2 kg turning on a frictionless axle. The string does not slip on the pulley. Taking $g = 10\\ \\mathrm{m\\,s^{-2}}$, the acceleration of the blocks is",
+    "options": [
+      "$5\\ \\mathrm{m\\,s^{-2}}$",
+      "$\\frac{10}{3}\\ \\mathrm{m\\,s^{-2}}$",
+      "$4\\ \\mathrm{m\\,s^{-2}}$",
+      "$2.5\\ \\mathrm{m\\,s^{-2}}$"
+    ],
+    "answer": 2,
+    "explanation": "The disc adds an effective mass $\\frac{I}{R^2} = \\frac{M}{2} = 1$ kg, so $a = \\frac{(3 - 1)g}{3 + 1 + 1} = \\frac{20}{5} = 4\\ \\mathrm{m\\,s^{-2}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Rotational Dynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A light string is wound round a uniform disc of mass 0.6 kg. The free end of the string is held fixed and the disc is released, so that it falls with the string unwinding and staying vertical. Taking $g = 10\\ \\mathrm{m\\,s^{-2}}$, the tension in the string is",
+    "options": [
+      "3 N",
+      "4 N",
+      "2 N",
+      "6 N"
+    ],
+    "answer": 2,
+    "explanation": "$mg - T = ma$ and $TR = \\frac{1}{2}mR^2\\cdot\\frac{a}{R}$ give $T = \\frac{ma}{2}$, so $a = \\frac{2g}{3}$ and $T = \\frac{mg}{3} = \\frac{0.6 \\times 10}{3} = 2$ N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Rotational Dynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A uniform disc of mass $M$ and radius $R$ spins freely about its central axis, perpendicular to its plane. A thin ring of the same mass and radius, not rotating, is placed gently on it coaxially and soon turns with it. The fraction of the original kinetic energy that is lost is",
+    "options": [
+      "$\\frac{1}{3}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{3}{4}$",
+      "$\\frac{2}{3}$"
+    ],
+    "answer": 3,
+    "explanation": "$I$ grows from $\\frac{1}{2}MR^2$ to $\\frac{3}{2}MR^2$, so by conservation of angular momentum $\\omega$ falls to $\\frac{\\omega}{3}$. $K = \\frac{L^2}{2I}$ with $L$ fixed falls to $\\frac{1}{3}$ of its value, so $\\frac{2}{3}$ is lost."
+  },
+  {
+    "subject": "physics",
+    "topic": "Rotational Dynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about a couple (two equal, opposite, parallel forces not in the same line) acting on a rigid body is NOT correct?",
+    "options": [
+      "Its moment equals one of the forces multiplied by the perpendicular distance between them.",
+      "The vector sum of its two forces is zero.",
+      "It cannot be balanced by a single force.",
+      "Its moment depends on the point about which the moment is taken."
+    ],
+    "answer": 3,
+    "explanation": "The moment of a couple is the same about every point, $\\tau = Fd$. Since its resultant force is zero, a single force cannot balance it; only another couple can."
+  },
+  {
+    "subject": "physics",
+    "topic": "Rotational Dynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Taking one rotation of the Earth about its axis as 24 hours, the angular speed of this rotation is about",
+    "options": [
+      "$4.4 \\times 10^{-3}$ rad/s",
+      "$7.3 \\times 10^{-5}$ rad/s",
+      "$1.2 \\times 10^{-5}$ rad/s",
+      "$2.0 \\times 10^{-7}$ rad/s"
+    ],
+    "answer": 1,
+    "explanation": "$\\omega = \\frac{2\\pi}{24 \\times 3600} = \\frac{6.28}{86400} \\approx 7.3 \\times 10^{-5}$ rad/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Rotational Dynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A wheel starts from rest and turns with a constant angular acceleration of $2\\ \\mathrm{rad\\,s^{-2}}$. The angle it turns through during the third second of its motion is",
+    "options": [
+      "5 rad",
+      "9 rad",
+      "4 rad",
+      "6 rad"
+    ],
+    "answer": 0,
+    "explanation": "$\\theta = \\frac{1}{2}\\alpha t^2 = t^2$, so the angle in the third second is $\\theta(3) - \\theta(2) = 9 - 4 = 5$ rad."
+  },
+  {
+    "subject": "physics",
+    "topic": "Rotational Dynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A wheel of radius 0.3 m turns at 300 revolutions per minute about a fixed axle. The speed of a point on its rim is about",
+    "options": [
+      "$90\\ \\mathrm{m\\,s^{-1}}$",
+      "$1.5\\ \\mathrm{m\\,s^{-1}}$",
+      "$4.7\\ \\mathrm{m\\,s^{-1}}$",
+      "$9.4\\ \\mathrm{m\\,s^{-1}}$"
+    ],
+    "answer": 3,
+    "explanation": "$\\omega = \\frac{300 \\times 2\\pi}{60} = 10\\pi$ rad/s, so $v = \\omega r = 10\\pi \\times 0.3 = 3\\pi \\approx 9.4\\ \\mathrm{m\\,s^{-1}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Rotational Dynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the theorem of perpendicular axes, $I_z = I_x + I_y$, is correct?",
+    "options": [
+      "It applies to any rigid body, of any shape, about any three mutually perpendicular axes.",
+      "It applies only when one of the axes passes through the centre of mass.",
+      "It applies to a plane lamina only when all three axes lie in the plane of the lamina.",
+      "It applies only to a plane lamina, with the $x$- and $y$-axes in its plane and the $z$-axis perpendicular to it through their meeting point."
+    ],
+    "answer": 3,
+    "explanation": "The theorem uses $x^2 + y^2 = r^2$ for points lying in one plane, so it holds only for a flat lamina, with the $z$-axis normal to it through the point where the other two axes meet."
+  },
+  {
+    "subject": "physics",
+    "topic": "Rotational Dynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A uniform solid sphere rolls without slipping on a level floor. Its translational kinetic energy is 20 J. Its rotational kinetic energy is",
+    "options": [
+      "20 J",
+      "10 J",
+      "8 J",
+      "4 J"
+    ],
+    "answer": 2,
+    "explanation": "$K_{rot} = \\frac{1}{2}\\cdot\\frac{2}{5}MR^2\\cdot\\frac{v^2}{R^2} = \\frac{2}{5}\\cdot\\frac{1}{2}Mv^2 = \\frac{2}{5} \\times 20 = 8$ J."
+  },
+  {
+    "subject": "physics",
+    "topic": "Rotational Dynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A horizontal wheel turns anticlockwise as seen from above. The direction of its angular velocity vector is",
+    "options": [
+      "vertically downward along the axis",
+      "vertically upward along the axis",
+      "along the tangent to the rim",
+      "horizontal, along a radius"
+    ],
+    "answer": 1,
+    "explanation": "By the right-hand rule, curling the fingers anticlockwise (seen from above) makes the thumb point up along the axis."
+  },
+  {
+    "subject": "physics",
+    "topic": "Rotational Dynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A force of 20 N is applied to a door at a point 0.8 m from the line of its hinges, the force making an angle of 30° with the plane of the door and lying in a horizontal plane. The torque of the force about the hinge line is",
+    "options": [
+      "8 N m",
+      "16 N m",
+      "13.9 N m",
+      "25 N m"
+    ],
+    "answer": 0,
+    "explanation": "$\\tau = rF\\sin\\theta = 0.8 \\times 20 \\times \\sin 30° = 8$ N m, where $\\theta$ is the angle between the force and the line from the hinge."
+  },
+  {
+    "subject": "physics",
+    "topic": "Rotational Dynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A thread is wound round a uniform disc of mass $M$ that stands upright on a rough level floor. The thread leaves the top of the disc horizontally and is pulled with a steady horizontal force $F$, and the disc rolls without slipping. The acceleration of its centre is",
+    "options": [
+      "$\\frac{2F}{3M}$",
+      "$\\frac{F}{M}$",
+      "$\\frac{2F}{M}$",
+      "$\\frac{4F}{3M}$"
+    ],
+    "answer": 3,
+    "explanation": "With friction $f$ forward, $F + f = Ma$ and $(F - f)R = \\frac{1}{2}MR^2\\cdot\\frac{a}{R}$, so $F - f = \\frac{Ma}{2}$. Adding, $2F = \\frac{3Ma}{2}$, giving $a = \\frac{4F}{3M}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The displacement of a particle is $x = 0.05\\cos\\left(4\\pi t + \\frac{\\pi}{4}\\right)$, with $x$ in metres and $t$ in seconds. The frequency of its oscillation is",
+    "options": [
+      "4 Hz",
+      "0.5 Hz",
+      "2 Hz",
+      "$4\\pi$ Hz"
+    ],
+    "answer": 2,
+    "explanation": "The angular frequency is $\\omega = 4\\pi$ rad/s, so $f = \\frac{\\omega}{2\\pi} = 2$ Hz."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In simple harmonic motion, the phase difference between the displacement of the particle and its acceleration is",
+    "options": [
+      "zero",
+      "$\\frac{\\pi}{2}$ rad",
+      "$\\pi$ rad",
+      "$\\frac{\\pi}{4}$ rad"
+    ],
+    "answer": 2,
+    "explanation": "$a = -\\omega^2x$: the acceleration is always opposite to the displacement, a phase difference of $\\pi$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A uniform rod 1.5 m long hangs from a horizontal axis through one end and swings with small oscillations in a vertical plane. Taking $g = \\pi^2\\ \\mathrm{m\\,s^{-2}}$, its period is",
+    "options": [
+      "2.45 s",
+      "1.73 s",
+      "2.00 s",
+      "1.41 s"
+    ],
+    "answer": 2,
+    "explanation": "For a physical pendulum $T = 2\\pi\\sqrt{\\frac{I}{Mgd}}$ with $I = \\frac{ML^2}{3}$ and $d = \\frac{L}{2}$, so $T = 2\\pi\\sqrt{\\frac{2L}{3g}} = 2\\pi\\sqrt{\\frac{1}{\\pi^2}} = 2$ s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A pendulum clock keeps correct time. Its pendulum, treated as a simple pendulum, is then made 0.1% longer. In each day (86,400 s of correct time) the clock now",
+    "options": [
+      "loses about 43 s",
+      "loses about 86 s",
+      "gains about 43 s",
+      "loses about 22 s"
+    ],
+    "answer": 0,
+    "explanation": "$T \\propto \\sqrt{l}$, so the period grows by about $\\frac{1}{2} \\times 0.1\\% = 0.05\\%$. The clock ticks slower and loses $86400 \\times 0.0005 \\approx 43$ s a day."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A block on a horizontal spring oscillates with an amplitude of 0.2 m, and the total energy of the oscillation is 8 J. The force constant of the spring is",
+    "options": [
+      "$200\\ \\mathrm{N\\,m^{-1}}$",
+      "$80\\ \\mathrm{N\\,m^{-1}}$",
+      "$40\\ \\mathrm{N\\,m^{-1}}$",
+      "$400\\ \\mathrm{N\\,m^{-1}}$"
+    ],
+    "answer": 3,
+    "explanation": "$E = \\frac{1}{2}kA^2$, so $k = \\frac{2E}{A^2} = \\frac{16}{0.04} = 400\\ \\mathrm{N\\,m^{-1}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A block of mass $m$ rests on a smooth plane inclined at an angle $\\theta$ to the horizontal, held by a light spring of force constant $k$ fixed at the top of the plane and parallel to it. When displaced along the plane and released, the block oscillates with period",
+    "options": [
+      "$2\\pi\\sqrt{\\frac{m}{k\\sin\\theta}}$",
+      "$2\\pi\\sqrt{\\frac{m\\sin\\theta}{k}}$",
+      "$2\\pi\\sqrt{\\frac{m}{k}}$, whatever the angle $\\theta$",
+      "$2\\pi\\sqrt{\\frac{m}{k\\cos\\theta}}$"
+    ],
+    "answer": 2,
+    "explanation": "The constant component $mg\\sin\\theta$ only shifts the equilibrium position; about it, the net restoring force is still $-kx$, so $T = 2\\pi\\sqrt{\\frac{m}{k}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A body of mass $m_1$ hung on a light spring oscillates with a period of 3 s, and a body of mass $m_2$ on the same spring with a period of 4 s. If both bodies are hung together on the spring, the period is",
+    "options": [
+      "7 s",
+      "3.5 s",
+      "2.4 s",
+      "5 s"
+    ],
+    "answer": 3,
+    "explanation": "$T^2 \\propto m$, so $T^2 = T_1^2 + T_2^2 = 9 + 16 = 25$, giving $T = 5$ s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A particle in simple harmonic motion has a speed of 8 cm/s when it is 3 cm from its mean position and a speed of 6 cm/s when it is 4 cm from its mean position. Its amplitude is",
+    "options": [
+      "5 cm",
+      "7 cm",
+      "2.5 cm",
+      "10 cm"
+    ],
+    "answer": 0,
+    "explanation": "$v^2 = \\omega^2(A^2 - x^2)$ gives $64 = \\omega^2(A^2 - 9)$ and $36 = \\omega^2(A^2 - 16)$. Subtracting, $28 = 7\\omega^2$, so $\\omega = 2$ rad/s and $A^2 = 9 + 16 = 25$, $A = 5$ cm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about a lightly damped oscillator is NOT correct?",
+    "options": [
+      "Its amplitude decreases with time.",
+      "Its mechanical energy is gradually turned into heat by resistive forces.",
+      "Its total mechanical energy stays constant.",
+      "Its frequency is slightly less than its natural frequency without damping."
+    ],
+    "answer": 2,
+    "explanation": "Damping forces such as friction and air resistance do negative work, so the mechanical energy, and with it the amplitude, steadily decrease."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Soldiers marching across a light bridge are ordered to break step. This is done to avoid",
+    "options": [
+      "resonance",
+      "damping",
+      "beats",
+      "interference"
+    ],
+    "answer": 0,
+    "explanation": "If the frequency of their steps matched a natural frequency of the bridge, resonance could build up very large oscillations."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A system with natural frequency $f_0$ is acted on by a periodic force of frequency $f$, where $f \\ne f_0$. Once the steady state is reached, the system oscillates with frequency",
+    "options": [
+      "$f_0$",
+      "$f$",
+      "$f + f_0$",
+      "$|f - f_0|$"
+    ],
+    "answer": 1,
+    "explanation": "In forced oscillations, once the natural (transient) motion has died away, the system vibrates at the frequency of the driving force."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A simple pendulum has a solid bob of density $4000\\ \\mathrm{kg\\,m^{-3}}$ and a period $T$ in air. It is made to swing with the bob fully immersed in water of density $1000\\ \\mathrm{kg\\,m^{-3}}$. Neglecting the viscous drag of the water and the buoyancy of air, its period becomes",
+    "options": [
+      "$\\frac{\\sqrt{3}\\,T}{2}$",
+      "$\\frac{2T}{\\sqrt{3}}$",
+      "$T$",
+      "$\\frac{4T}{3}$"
+    ],
+    "answer": 1,
+    "explanation": "Buoyancy reduces the effective weight, so $g_{eff} = g\\left(1 - \\frac{1000}{4000}\\right) = \\frac{3g}{4}$. Then $T' = T\\sqrt{\\frac{4}{3}} = \\frac{2T}{\\sqrt{3}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A block on a light spring of force constant $k$ oscillates with period $T$. The spring is cut into two equal halves, and the block is attached to both halves joined side by side (in parallel). The new period is",
+    "options": [
+      "$\\frac{T}{2}$",
+      "$\\frac{T}{4}$",
+      "$\\frac{T}{\\sqrt{2}}$",
+      "$2T$"
+    ],
+    "answer": 0,
+    "explanation": "Each half has force constant $2k$; in parallel they give $4k$. Since $T \\propto \\frac{1}{\\sqrt{k}}$, the period becomes $\\frac{T}{2}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For a particle in simple harmonic motion, the ratio of its average speed over one complete oscillation to its greatest speed is",
+    "options": [
+      "$\\frac{1}{2}$",
+      "$\\frac{1}{\\sqrt{2}}$",
+      "$\\frac{2}{\\pi}$",
+      "$\\frac{\\pi}{4}$"
+    ],
+    "answer": 2,
+    "explanation": "In one period $T = \\frac{2\\pi}{\\omega}$ it covers a distance $4A$, so the average speed is $\\frac{4A\\omega}{2\\pi} = \\frac{2A\\omega}{\\pi}$. The greatest speed is $A\\omega$, giving $\\frac{2}{\\pi}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A particle executes simple harmonic motion with a period of 1.2 s. The least time it takes to go from the point at half the amplitude on one side of the mean position to the point at half the amplitude on the other side is",
+    "options": [
+      "0.1 s",
+      "0.4 s",
+      "0.3 s",
+      "0.2 s"
+    ],
+    "answer": 3,
+    "explanation": "From the mean position to $\\frac{A}{2}$ takes $\\frac{T}{12}$ (since $\\sin\\omega t = \\frac{1}{2}$ gives $\\omega t = \\frac{\\pi}{6}$). Across both halves it takes $\\frac{T}{6} = 0.2$ s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A particle of mass 0.2 kg moves along the $x$-axis with potential energy $U = 10x^2$, where $U$ is in joules and $x$ in metres. Its period of oscillation is",
+    "options": [
+      "$\\frac{\\pi}{5}$ s",
+      "$\\frac{\\sqrt{2}\\,\\pi}{5}$ s",
+      "$\\frac{\\pi}{10}$ s",
+      "$\\frac{2\\pi}{5}$ s"
+    ],
+    "answer": 0,
+    "explanation": "$U = \\frac{1}{2}kx^2$ gives $k = 20\\ \\mathrm{N\\,m^{-1}}$, so $\\omega = \\sqrt{\\frac{20}{0.2}} = 10$ rad/s and $T = \\frac{2\\pi}{10} = \\frac{\\pi}{5}$ s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For a particle in simple harmonic motion, the graph of potential energy against displacement from the mean position is",
+    "options": [
+      "a parabola with its highest point at the mean position",
+      "a straight line through the origin",
+      "a parabola with its lowest point at the mean position",
+      "a horizontal straight line"
+    ],
+    "answer": 2,
+    "explanation": "$U = \\frac{1}{2}kx^2$, an upward parabola that is zero (least) at $x = 0$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A particle is acted on at the same time by two simple harmonic motions along the same line, $x_1 = A\\sin\\omega t$ and $x_2 = A\\sin\\left(\\omega t + \\frac{\\pi}{3}\\right)$. The amplitude of the resulting motion is",
+    "options": [
+      "$2A$",
+      "$\\sqrt{3}\\,A$",
+      "$A$",
+      "$\\sqrt{2}\\,A$"
+    ],
+    "answer": 1,
+    "explanation": "$A_R = \\sqrt{A^2 + A^2 + 2A^2\\cos\\frac{\\pi}{3}} = \\sqrt{3A^2} = \\sqrt{3}\\,A$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The amplitude of a particle in simple harmonic motion is halved and its frequency is doubled. Its greatest acceleration becomes",
+    "options": [
+      "4 times as large",
+      "2 times as large",
+      "unchanged",
+      "half as large"
+    ],
+    "answer": 1,
+    "explanation": "$a_{max} = \\omega^2A$; this changes by $2^2 \\times \\frac{1}{2} = 2$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The bob of a simple pendulum is a small sphere of diameter 4 cm, hung on a light string 98 cm long measured from the support to the top of the sphere. Taking $g = \\pi^2\\ \\mathrm{m\\,s^{-2}}$, its period for small oscillations is",
+    "options": [
+      "1.98 s",
+      "2.00 s",
+      "2.02 s",
+      "1.41 s"
+    ],
+    "answer": 1,
+    "explanation": "The effective length runs to the centre of the bob: $l = 98 + 2 = 100$ cm. Then $T = 2\\pi\\sqrt{\\frac{1}{\\pi^2}} = 2$ s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A torsion pendulum (a disc hung on a wire) oscillates with period $T$. The disc is replaced by one with twice the moment of inertia about the wire, the wire being unchanged. The new period is",
+    "options": [
+      "$2T$",
+      "$\\sqrt{2}\\,T$",
+      "$\\frac{T}{\\sqrt{2}}$",
+      "$\\frac{T}{2}$"
+    ],
+    "answer": 1,
+    "explanation": "$T = 2\\pi\\sqrt{\\frac{I}{C}}$, where $C$ is the torsional constant of the wire, so doubling $I$ multiplies $T$ by $\\sqrt{2}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A particle in simple harmonic motion along the $x$-axis, with amplitude $A$ and angular frequency $\\omega$, is at $x = \\frac{A}{2}$ and moving in the positive $x$ direction at $t = 0$. Its displacement is given by",
+    "options": [
+      "$x = A\\sin\\left(\\omega t + \\frac{\\pi}{6}\\right)$",
+      "$x = A\\sin\\left(\\omega t + \\frac{5\\pi}{6}\\right)$",
+      "$x = A\\sin\\left(\\omega t + \\frac{\\pi}{3}\\right)$",
+      "$x = A\\cos\\left(\\omega t + \\frac{\\pi}{6}\\right)$"
+    ],
+    "answer": 0,
+    "explanation": "At $t = 0$, $A\\sin\\frac{\\pi}{6} = \\frac{A}{2}$ and the velocity $A\\omega\\cos\\frac{\\pi}{6}$ is positive. The phase $\\frac{5\\pi}{6}$ also gives $\\frac{A}{2}$ but with negative velocity."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A simple pendulum 1.6 m long swings with a small angular amplitude of 0.05 rad. Taking $g = 10\\ \\mathrm{m\\,s^{-2}}$, the greatest speed of its bob is",
+    "options": [
+      "$0.4\\ \\mathrm{m\\,s^{-1}}$",
+      "$0.8\\ \\mathrm{m\\,s^{-1}}$",
+      "$0.02\\ \\mathrm{m\\,s^{-1}}$",
+      "$0.2\\ \\mathrm{m\\,s^{-1}}$"
+    ],
+    "answer": 3,
+    "explanation": "The linear amplitude is $A = l\\theta_0 = 0.08$ m and $\\omega = \\sqrt{\\frac{g}{l}} = 2.5$ rad/s, so $v_{max} = A\\omega = 0.2\\ \\mathrm{m\\,s^{-1}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A small block rests loosely on a horizontal platform that moves up and down in simple harmonic motion with an angular frequency of 10 rad/s. Taking $g = 10\\ \\mathrm{m\\,s^{-2}}$, the largest amplitude for which the block never loses contact with the platform is",
+    "options": [
+      "1 m",
+      "0.1 m",
+      "0.01 m",
+      "0.05 m"
+    ],
+    "answer": 1,
+    "explanation": "Contact is lost at the top if the downward acceleration there, $\\omega^2A$, exceeds $g$. So $A_{max} = \\frac{g}{\\omega^2} = \\frac{10}{100} = 0.1$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A wire of diameter 2 mm carries a load of 314 N. Taking $\\pi = 3.14$, the tensile stress in the wire is",
+    "options": [
+      "$2.5 \\times 10^{7}\\ \\mathrm{N\\,m^{-2}}$",
+      "$4 \\times 10^{8}\\ \\mathrm{N\\,m^{-2}}$",
+      "$1 \\times 10^{2}\\ \\mathrm{N\\,m^{-2}}$",
+      "$1 \\times 10^{8}\\ \\mathrm{N\\,m^{-2}}$"
+    ],
+    "answer": 3,
+    "explanation": "The radius is 1 mm, so $A = \\pi r^2 = 3.14 \\times 10^{-6}\\ \\mathrm{m^2}$ and stress $= \\frac{314}{3.14 \\times 10^{-6}} = 1 \\times 10^8\\ \\mathrm{N\\,m^{-2}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An ideal gas at a pressure of $1 \\times 10^{5}$ Pa is compressed slowly, its temperature being kept constant. Its bulk modulus for this isothermal compression is",
+    "options": [
+      "$1 \\times 10^{5}$ Pa",
+      "$1 \\times 10^{-5}$ Pa",
+      "$2 \\times 10^{5}$ Pa",
+      "$5 \\times 10^{4}$ Pa"
+    ],
+    "answer": 0,
+    "explanation": "For isothermal change $PV$ is constant, so $P\\,dV + V\\,dP = 0$ and $K = -V\\frac{dP}{dV} = P = 1 \\times 10^5$ Pa."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The SI unit of compressibility is",
+    "options": [
+      "$\\mathrm{N\\,m^{-2}}$",
+      "$\\mathrm{m^2\\,N^{-1}}$",
+      "$\\mathrm{N\\,m}$",
+      "$\\mathrm{m^{3}}$"
+    ],
+    "answer": 1,
+    "explanation": "Compressibility is the reciprocal of the bulk modulus, whose unit is $\\mathrm{N\\,m^{-2}}$; so its unit is $\\mathrm{m^2\\,N^{-1}}$ (that is, $\\mathrm{Pa^{-1}}$)."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A uniform wire of weight $W$ hangs from a rigid support. Compare the extension it gets from its own weight alone with the extension that a load $W$ hung at its lower end would give it (treat the wire as weightless in the second case). The ratio of the first to the second is",
+    "options": [
+      "1 : 1",
+      "1 : 2",
+      "2 : 1",
+      "1 : 4"
+    ],
+    "answer": 1,
+    "explanation": "The tension grows from zero at the bottom to $W$ at the top, so its average is $\\frac{W}{2}$ and the extension is $\\frac{WL}{2AY}$, half of $\\frac{WL}{AY}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two wires of the same material and the same length, of radii $r$ and $2r$, are joined end to end and hung vertically with a load at the bottom (ignore their own weights). The ratio of the extension of the thinner wire to that of the thicker wire is",
+    "options": [
+      "2 : 1",
+      "4 : 1",
+      "1 : 4",
+      "1 : 2"
+    ],
+    "answer": 1,
+    "explanation": "Both carry the same tension, and the extension $\\frac{FL}{AY}$ is inversely proportional to the area, which goes as $r^2$, so the ratio is $4 : 1$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A wire whose material has a Poisson's ratio of 0.25 is stretched so that its length increases by 0.2%. Treating the strains as small, its volume",
+    "options": [
+      "decreases by about 0.1%",
+      "increases by about 0.2%",
+      "stays the same",
+      "increases by about 0.1%"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{\\Delta V}{V} = \\varepsilon(1 - 2\\sigma) = 0.2\\% \\times (1 - 0.5) = 0.1\\%$, an increase."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For a metal, Young's modulus is $2 \\times 10^{11}\\ \\mathrm{N\\,m^{-2}}$ and Poisson's ratio is 0.25. Using $Y = 3K(1 - 2\\sigma)$, its bulk modulus $K$ is about",
+    "options": [
+      "$2.67 \\times 10^{11}\\ \\mathrm{N\\,m^{-2}}$",
+      "$6.7 \\times 10^{10}\\ \\mathrm{N\\,m^{-2}}$",
+      "$4.0 \\times 10^{11}\\ \\mathrm{N\\,m^{-2}}$",
+      "$1.33 \\times 10^{11}\\ \\mathrm{N\\,m^{-2}}$"
+    ],
+    "answer": 3,
+    "explanation": "$K = \\frac{Y}{3(1 - 2\\sigma)} = \\frac{2 \\times 10^{11}}{3 \\times 0.5} \\approx 1.33 \\times 10^{11}\\ \\mathrm{N\\,m^{-2}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "After the deforming force is removed, some materials, such as glass fibres and quartz, take a noticeable time to return fully to their original shape. This delay is called",
+    "options": [
+      "elastic after-effect",
+      "elastic fatigue",
+      "plasticity",
+      "ductility"
+    ],
+    "answer": 0,
+    "explanation": "The slow, delayed recovery of a body after the stress is removed is the elastic after-effect; elastic fatigue is the loss of strength under repeated loading."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The rope of a crane is made of many thin steel wires twisted together rather than a single thick steel rod of the same total cross-section. The main reason is that the stranded rope",
+    "options": [
+      "has a much larger Young's modulus",
+      "weighs much less for the same length and cross-section",
+      "is much more flexible while being about as strong",
+      "keeps obeying Hooke's law beyond the elastic limit"
+    ],
+    "answer": 2,
+    "explanation": "A thick rod is stiff to bend; many thin strands bend easily over pulleys and drums while their total cross-section, and so their strength, is nearly the same."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two shafts of the same material, length and mass are compared: one a solid cylinder, the other a hollow cylinder of larger outer radius. Against twisting, the hollow shaft is",
+    "options": [
+      "stiffer and stronger than the solid one",
+      "weaker than the solid one",
+      "exactly as stiff as the solid one",
+      "stiffer only if it is longer"
+    ],
+    "answer": 0,
+    "explanation": "The torque needed for a given twist grows with the fourth power of radius; in the hollow shaft the material sits farther from the axis, so it resists twisting more for the same mass."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A wire 1 m long with a cross-sectional area of $1\\ \\mathrm{mm^2}$ is made of a metal of Young's modulus $2 \\times 10^{11}\\ \\mathrm{N\\,m^{-2}}$. The work done in stretching it slowly by 1 mm is",
+    "options": [
+      "0.2 J",
+      "0.05 J",
+      "0.1 J",
+      "1 J"
+    ],
+    "answer": 2,
+    "explanation": "The force needed for 1 mm is $F = \\frac{YAx}{L} = 200$ N, and $W = \\frac{1}{2}Fx = \\frac{1}{2} \\times 200 \\times 10^{-3} = 0.1$ J."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A wire 4 m long, of cross-sectional area $2\\ \\mathrm{mm^2}$ and Young's modulus $2 \\times 10^{11}\\ \\mathrm{N\\,m^{-2}}$, is used as a stiff spring (load against extension). Its force constant is",
+    "options": [
+      "$1 \\times 10^{5}\\ \\mathrm{N\\,m^{-1}}$",
+      "$4 \\times 10^{5}\\ \\mathrm{N\\,m^{-1}}$",
+      "$1.6 \\times 10^{6}\\ \\mathrm{N\\,m^{-1}}$",
+      "$2.5 \\times 10^{4}\\ \\mathrm{N\\,m^{-1}}$"
+    ],
+    "answer": 0,
+    "explanation": "From $F = \\frac{YA}{L}x$, $k = \\frac{YA}{L} = \\frac{2 \\times 10^{11} \\times 2 \\times 10^{-6}}{4} = 1 \\times 10^5\\ \\mathrm{N\\,m^{-1}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "As the stress on a ductile metal wire is increased steadily, which order do the following points on its stress-strain curve occur in?",
+    "options": [
+      "proportional limit, elastic limit, yield point, breaking point",
+      "elastic limit, proportional limit, yield point, breaking point",
+      "proportional limit, yield point, elastic limit, breaking point",
+      "yield point, proportional limit, elastic limit, breaking point"
+    ],
+    "answer": 0,
+    "explanation": "Hooke's law holds up to the proportional limit; a little beyond it is the elastic limit; then the wire yields, flows plastically and finally breaks."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Strain, the change in a dimension divided by the original dimension, has",
+    "options": [
+      "the same unit as stress",
+      "no unit and no dimensions",
+      "the unit metre",
+      "the unit $\\mathrm{N\\,m^{-1}}$"
+    ],
+    "answer": 1,
+    "explanation": "Strain is a ratio of two like quantities (two lengths or two volumes), so it is a pure number."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Assertion: Under the same tensile stress, a steel wire stretches far less than a rubber cord of the same length. Reason: The Young's modulus of steel is much greater than that of rubber.",
+    "options": [
+      "Both are true, and the reason correctly explains the assertion.",
+      "Both are true, but the reason does not explain the assertion.",
+      "The assertion is true, but the reason is false.",
+      "The assertion is false, but the reason is true."
+    ],
+    "answer": 0,
+    "explanation": "Strain $= \\frac{\\text{stress}}{Y}$; for the same stress, the much larger $Y$ of steel gives a much smaller strain, so the reason explains the assertion."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "When the pressure on 2 litres of an oil is increased by $1.2 \\times 10^{6}$ Pa, its volume decreases by $0.6\\ \\mathrm{cm^3}$. The bulk modulus of the oil is",
+    "options": [
+      "$4 \\times 10^{6}$ Pa",
+      "$4 \\times 10^{9}$ Pa",
+      "$2 \\times 10^{9}$ Pa",
+      "$8 \\times 10^{9}$ Pa"
+    ],
+    "answer": 1,
+    "explanation": "2 litres $= 2000\\ \\mathrm{cm^3}$, so the volume strain is $\\frac{0.6}{2000} = 3 \\times 10^{-4}$ and $K = \\frac{1.2 \\times 10^6}{3 \\times 10^{-4}} = 4 \\times 10^9$ Pa."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Wires A and B are made of the same metal, and the diameter of A is twice that of B. Each carries the same load. The ratio of the stress in A to the stress in B is",
+    "options": [
+      "1 : 2",
+      "4 : 1",
+      "2 : 1",
+      "1 : 4"
+    ],
+    "answer": 3,
+    "explanation": "Stress $= \\frac{F}{A}$ and the area goes as the square of the diameter, so A, with 4 times the area, has $\\frac{1}{4}$ of the stress."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A catapult uses a rubber cord 0.4 m long with a cross-sectional area of $4\\ \\mathrm{mm^2}$; Young's modulus of the rubber is $5 \\times 10^{8}\\ \\mathrm{N\\,m^{-2}}$. The cord is stretched by 0.1 m and released to throw a stone of mass 20 g. Assuming Hooke's law holds and all the stored energy goes to the stone, the stone leaves at",
+    "options": [
+      "$35.4\\ \\mathrm{m\\,s^{-1}}$",
+      "$25\\ \\mathrm{m\\,s^{-1}}$",
+      "$500\\ \\mathrm{m\\,s^{-1}}$",
+      "$50\\ \\mathrm{m\\,s^{-1}}$"
+    ],
+    "answer": 3,
+    "explanation": "$k = \\frac{YA}{L} = \\frac{5 \\times 10^8 \\times 4 \\times 10^{-6}}{0.4} = 5000\\ \\mathrm{N\\,m^{-1}}$, the stored energy is $\\frac{1}{2}kx^2 = 25$ J, and $\\frac{1}{2}(0.02)v^2 = 25$ gives $v = 50\\ \\mathrm{m\\,s^{-1}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "When a wire is stretched, the ratio of the lateral strain (fractional decrease in diameter) to the longitudinal strain (fractional increase in length) is called",
+    "options": [
+      "the bulk strain",
+      "Poisson's ratio",
+      "the shear strain",
+      "compressibility"
+    ],
+    "answer": 1,
+    "explanation": "Poisson's ratio is defined as $\\sigma = \\frac{\\text{lateral strain}}{\\text{longitudinal strain}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A load $W$ hung from one wire stretches it by $x$. The same load is shared equally by two identical wires of the same kind hung side by side. Each of these wires stretches by",
+    "options": [
+      "$\\frac{x}{2}$",
+      "$x$",
+      "$2x$",
+      "$\\frac{x}{4}$"
+    ],
+    "answer": 0,
+    "explanation": "Each wire now carries $\\frac{W}{2}$, and the extension is proportional to the load, so each stretches by $\\frac{x}{2}$."
+  }
+]

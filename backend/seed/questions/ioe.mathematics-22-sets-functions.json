@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $A$ is the set of prime numbers less than 20, then $n(A)$ equals",
+    "options": [
+      "9",
+      "7",
+      "8",
+      "10"
+    ],
+    "answer": 2,
+    "explanation": "The primes below 20 are 2, 3, 5, 7, 11, 13, 17 and 19, so $n(A) = 8$; 1 is not a prime."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For $A = \\{1, 2, 3, 4, 6\\}$ and $B = \\{2, 4, 5, 7\\}$, the symmetric difference $A \\,\\Delta\\, B = (A - B) \\cup (B - A)$ is",
+    "options": [
+      "$\\{2, 4\\}$",
+      "$\\{1, 3, 5, 6, 7\\}$",
+      "$\\{1, 3, 6\\}$",
+      "$\\{1, 2, 3, 4, 5, 6, 7\\}$"
+    ],
+    "answer": 1,
+    "explanation": "$A - B = \\{1, 3, 6\\}$ and $B - A = \\{5, 7\\}$; their union is $\\{1, 3, 5, 6, 7\\}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $n(A) = 40$, $n(A \\cup B) = 65$ and $n(A \\cap B) = 12$, then $n(B - A)$ equals",
+    "options": [
+      "37",
+      "25",
+      "28",
+      "53"
+    ],
+    "answer": 1,
+    "explanation": "$n(B - A) = n(A \\cup B) - n(A) = 65 - 40 = 25$. (Here $n(B) = 37$, of which 12 are also in $A$.)"
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The number of subsets of $\\{1, 2, 3, \\ldots, 8\\}$ that have an odd number of elements is",
+    "options": [
+      "256",
+      "127",
+      "64",
+      "128"
+    ],
+    "answer": 3,
+    "explanation": "Exactly half of the $2^8 = 256$ subsets have an odd number of elements, so the count is 128."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Sets $A$ and $B$ satisfy $A \\subseteq B$, $n(A) = 3$ and $n(B) = 7$. The number of sets $C$ with $A \\subseteq C \\subseteq B$ is",
+    "options": [
+      "8",
+      "128",
+      "16",
+      "15"
+    ],
+    "answer": 2,
+    "explanation": "$C$ must contain the 3 elements of $A$ and may contain any of the other $7 - 3 = 4$ elements of $B$, giving $2^4 = 16$ sets."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For any two subsets $A$ and $B$ of a universal set, $(A \\cup B)'$ equals",
+    "options": [
+      "$A' \\cup B'$",
+      "$A' \\cap B'$",
+      "$A \\cap B'$",
+      "$(A \\cap B)'$"
+    ],
+    "answer": 1,
+    "explanation": "By De Morgan's law, an element lies outside $A \\cup B$ exactly when it lies outside both $A$ and $B$, so $(A \\cup B)' = A' \\cap B'$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For any two sets $A$ and $B$, the set $(A \\cup B) - (A \\cap B)$ is equal to",
+    "options": [
+      "$A - B$",
+      "$A \\cup B$",
+      "$(A - B) \\cap (B - A)$",
+      "$(A - B) \\cup (B - A)$"
+    ],
+    "answer": 3,
+    "explanation": "Removing the common part from $A \\cup B$ leaves the elements that are in exactly one of the sets, which is $(A - B) \\cup (B - A)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For three sets, $n(A) = 25$, $n(B) = 20$, $n(C) = 15$, $n(A \\cap B) = 8$, $n(B \\cap C) = 6$, $n(C \\cap A) = 5$ and $n(A \\cap B \\cap C) = 3$. The number of elements that belong to exactly one of the three sets is",
+    "options": [
+      "44",
+      "31",
+      "10",
+      "28"
+    ],
+    "answer": 1,
+    "explanation": "Only in $A$: $25 - 5 - 2 - 3 = 15$; only in $B$: $20 - 5 - 3 - 3 = 9$; only in $C$: $15 - 3 - 2 - 3 = 7$. Total $15 + 9 + 7 = 31$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Given $n(A) = 4$, $n(B) = 3$, $n(C) = 5$ and $n(B \\cap C) = 2$, the number of elements in $(A \\times B) \\cap (A \\times C)$ is",
+    "options": [
+      "12",
+      "20",
+      "60",
+      "8"
+    ],
+    "answer": 3,
+    "explanation": "$(A \\times B) \\cap (A \\times C) = A \\times (B \\cap C)$, which has $4 \\times 2 = 8$ elements."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The number of subsets of the set $\\{a, \\{b, c\\}\\}$ is",
+    "options": [
+      "4",
+      "8",
+      "3",
+      "2"
+    ],
+    "answer": 0,
+    "explanation": "The set has only two elements, $a$ and $\\{b, c\\}$, so it has $2^2 = 4$ subsets."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Of 200 people, 120 read an English daily and 90 read a Nepali daily. The greatest possible number of people who read neither paper is",
+    "options": [
+      "10",
+      "80",
+      "90",
+      "110"
+    ],
+    "answer": 1,
+    "explanation": "Readers of at least one paper number at least 120 (when every Nepali reader also reads English), so at most $200 - 120 = 80$ read neither."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "$A = (-2, 5]$ and $B = [1, 7)$ are intervals of real numbers. The set $A - B$ is",
+    "options": [
+      "$(-2, 1]$",
+      "$[5, 7)$",
+      "$(-2, 1) \\cup (5, 7)$",
+      "$(-2, 1)$"
+    ],
+    "answer": 3,
+    "explanation": "$A - B$ keeps the points of $A$ that are not in $B$; since $B$ starts at 1 (included), this is $(-2, 1)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In the set of real numbers, the complement of $[-1, 3) \\cup (5, \\infty)$ is",
+    "options": [
+      "$(-\\infty, -1) \\cup [3, 5]$",
+      "$(-\\infty, -1] \\cup (3, 5)$",
+      "$(-\\infty, -1) \\cup (3, 5]$",
+      "$(-\\infty, -1] \\cup [3, 5]$"
+    ],
+    "answer": 0,
+    "explanation": "An endpoint included in the set is excluded from its complement and the reverse, so the complement is $(-\\infty, -1) \\cup [3, 5]$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Set $A$ has $m$ elements and set $B$ has $k$ elements, and $A$ has 56 more subsets than $B$. Then $m + k$ equals",
+    "options": [
+      "9",
+      "8",
+      "10",
+      "11"
+    ],
+    "answer": 0,
+    "explanation": "$2^m - 2^k = 2^k(2^{m-k} - 1) = 56 = 8 \\times 7$, so $2^k = 8$ and $2^{m-k} = 8$: $k = 3$, $m = 6$, and $m + k = 9$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $A$ is the set of positive divisors of 36 and $B$ is the set of positive divisors of 48, then $n(A \\cap B)$ equals",
+    "options": [
+      "9",
+      "6",
+      "10",
+      "4"
+    ],
+    "answer": 1,
+    "explanation": "The common divisors of 36 and 48 are the divisors of their HCF 12: 1, 2, 3, 4, 6, 12, so $n(A \\cap B) = 6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "On the set $\\{1, 2, 3, 4, 5, 6\\}$, the relation $R = \\{(a, b) : b = a + 2\\}$ is defined. The range of $R$ is",
+    "options": [
+      "$\\{3, 4, 5, 6\\}$",
+      "$\\{1, 2, 3, 4\\}$",
+      "$\\{1, 2, 3, 4, 5, 6\\}$",
+      "$\\{3, 4, 5, 6, 7, 8\\}$"
+    ],
+    "answer": 0,
+    "explanation": "$R = \\{(1, 3), (2, 4), (3, 5), (4, 6)\\}$, so its range (set of second entries) is $\\{3, 4, 5, 6\\}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "On the set $\\mathbb{N} = \\{1, 2, 3, \\ldots\\}$ of natural numbers, $R = \\{(x, y) : x + 2y = 10\\}$. The number of ordered pairs in $R$ is",
+    "options": [
+      "4",
+      "5",
+      "3",
+      "9"
+    ],
+    "answer": 0,
+    "explanation": "$x = 10 - 2y$ must be at least 1, so $y = 1, 2, 3, 4$, giving $(8, 1), (6, 2), (4, 3), (2, 4)$: four pairs."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "On $A = \\{1, 2, 3\\}$ the relation $R = \\{(1, 1), (2, 2), (1, 2), (2, 1)\\}$ is",
+    "options": [
+      "an equivalence relation",
+      "reflexive and symmetric but not transitive",
+      "symmetric and transitive but not reflexive",
+      "symmetric but neither reflexive nor transitive"
+    ],
+    "answer": 2,
+    "explanation": "Every pair has its reverse and every chain closes up, but $(3, 3) \\notin R$, so $R$ is not reflexive."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "On the set of real numbers, the relation $R$ is defined by $a\\,R\\,b$ if and only if $|a - b| \\le 1$. Then $R$ is",
+    "options": [
+      "reflexive and symmetric but not transitive",
+      "an equivalence relation",
+      "reflexive and transitive but not symmetric",
+      "symmetric and transitive but not reflexive"
+    ],
+    "answer": 0,
+    "explanation": "$|a - a| = 0$ and $|a - b| = |b - a|$, but $0\\,R\\,1$ and $1\\,R\\,2$ while $|0 - 2| = 2 > 1$, so transitivity fails."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "On the set of natural numbers, $a\\,R\\,b$ means that $a$ divides $b$. Which property does $R$ NOT have?",
+    "options": [
+      "reflexivity",
+      "transitivity",
+      "symmetry",
+      "antisymmetry"
+    ],
+    "answer": 2,
+    "explanation": "2 divides 4 but 4 does not divide 2, so $R$ is not symmetric; it is reflexive, transitive and antisymmetric."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A relation $R$ on a set is antisymmetric if $(a, b) \\in R$ and $(b, a) \\in R$ together imply $a = b$. The number of antisymmetric relations on $\\{1, 2, 3\\}$ is",
+    "options": [
+      "64",
+      "512",
+      "27",
+      "216"
+    ],
+    "answer": 3,
+    "explanation": "Each of the 3 pairs $(a, a)$ is free (2 ways), and each of the 3 couples $\\{(a, b), (b, a)\\}$ with $a \\ne b$ allows 3 choices (neither, one or the other), so $2^3 \\times 3^3 = 216$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The number of relations on $\\{1, 2, 3\\}$ that are both symmetric and transitive, whether reflexive or not, is",
+    "options": [
+      "5",
+      "8",
+      "15",
+      "10"
+    ],
+    "answer": 2,
+    "explanation": "Such a relation is an equivalence relation on some subset $S$ of $\\{1, 2, 3\\}$. Counting partitions: $1 + 3 \\times 1 + 3 \\times 2 + 5 = 15$ for $|S| = 0, 1, 2, 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The smallest equivalence relation on $\\{1, 2, 3, 4\\}$ that contains the pairs $(1, 2)$ and $(3, 4)$ has how many ordered pairs?",
+    "options": [
+      "6",
+      "4",
+      "8",
+      "10"
+    ],
+    "answer": 2,
+    "explanation": "It needs the 4 pairs $(a, a)$, the given pairs and their reverses $(2, 1)$ and $(4, 3)$: $4 + 4 = 8$ pairs, and this set is already transitive."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "On $\\{1, 2, 3, \\ldots, 12\\}$, $a\\,R\\,b$ if and only if $a - b$ is divisible by 4. The equivalence class of 3 is",
+    "options": [
+      "$\\{3, 6, 9, 12\\}$",
+      "$\\{1, 3, 5, 7, 9, 11\\}$",
+      "$\\{3, 7\\}$",
+      "$\\{3, 7, 11\\}$"
+    ],
+    "answer": 3,
+    "explanation": "The class of 3 holds the numbers that leave remainder 3 on division by 4: 3, 7 and 11."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "On $\\{1, 2, 3\\}$, let $R = \\{(1, 2), (2, 3), (3, 1)\\}$ and $S = \\{(2, 1), (3, 3), (1, 2)\\}$. The relation made of all pairs $(a, c)$ for which some $b$ has $(a, b) \\in R$ and $(b, c) \\in S$ is",
+    "options": [
+      "$\\{(2, 2), (3, 1), (1, 3)\\}$",
+      "$\\{(1, 2), (2, 3), (3, 1)\\}$",
+      "$\\{(1, 1), (2, 2), (3, 3)\\}$",
+      "$\\{(1, 1), (2, 3), (3, 2)\\}$"
+    ],
+    "answer": 3,
+    "explanation": "$(1, 2)$ then $(2, 1)$ gives $(1, 1)$; $(2, 3)$ then $(3, 3)$ gives $(2, 3)$; $(3, 1)$ then $(1, 2)$ gives $(3, 2)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The number of relations on $\\{1, 2, 3, 4\\}$ that are both reflexive and antisymmetric is",
+    "options": [
+      "729",
+      "64",
+      "4096",
+      "1024"
+    ],
+    "answer": 0,
+    "explanation": "All 4 pairs $(a, a)$ are forced in; each of the $\\binom{4}{2} = 6$ couples $\\{(a, b), (b, a)\\}$ has 3 allowed choices, so $3^6 = 729$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $f(x) = x^2 - 3x + 2$, then $f(a + 1) - f(a)$ equals",
+    "options": [
+      "$2a - 2$",
+      "$2a - 4$",
+      "$2a + 1$",
+      "$a^2 - 2$"
+    ],
+    "answer": 0,
+    "explanation": "$f(a + 1) - f(a) = [(a + 1)^2 - a^2] - 3[(a + 1) - a] = (2a + 1) - 3 = 2a - 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $f(x) = \\frac{x - 1}{x}$ for $x \\ne 0, 1$, then $f(f(f(x)))$ equals",
+    "options": [
+      "$\\frac{x - 1}{x}$",
+      "$\\frac{1}{1 - x}$",
+      "$-\\frac{1}{x}$",
+      "$x$"
+    ],
+    "answer": 3,
+    "explanation": "$f(f(x)) = 1 - \\frac{x}{x - 1} = \\frac{1}{1 - x}$, and then $f\\left(\\frac{1}{1 - x}\\right) = 1 - (1 - x) = x$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The function $f: \\mathbb{R} \\to \\mathbb{R}$ given by $f(x) = \\frac{e^x - e^{-x}}{2}$ is one-one and onto. Its inverse $f^{-1}(x)$ is",
+    "options": [
+      "$\\ln\\left(x + \\sqrt{x^2 - 1}\\right)$",
+      "$\\ln\\left(x + \\sqrt{x^2 + 1}\\right)$",
+      "$\\frac{1}{2}\\ln\\frac{1 + x}{1 - x}$",
+      "$\\ln\\left(\\sqrt{x^2 + 1} - x\\right)$"
+    ],
+    "answer": 1,
+    "explanation": "From $y = \\frac{e^x - e^{-x}}{2}$: $e^{2x} - 2ye^x - 1 = 0$, so $e^x = y + \\sqrt{y^2 + 1}$ (the positive root) and $x = \\ln\\left(y + \\sqrt{y^2 + 1}\\right)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The function $f: \\mathbb{R} \\to \\mathbb{R}$ defined by $f(x) = \\frac{x}{1 + |x|}$ is",
+    "options": [
+      "one-one and onto",
+      "onto but not one-one",
+      "neither one-one nor onto",
+      "one-one but not onto"
+    ],
+    "answer": 3,
+    "explanation": "On each side of 0 the derivative is $\\frac{1}{(1 + |x|)^2} > 0$, so $f$ is strictly increasing (one-one); its values fill only $(-1, 1)$, so it is not onto $\\mathbb{R}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The function $f: \\mathbb{R} \\to \\mathbb{R}$ defined by $f(x) = x + |x|$ is",
+    "options": [
+      "neither one-one nor onto",
+      "one-one but not onto",
+      "onto but not one-one",
+      "one-one and onto"
+    ],
+    "answer": 0,
+    "explanation": "$f(x) = 0$ for every $x \\le 0$, so $f$ is not one-one, and $f(x) \\ge 0$ always, so negative numbers are never reached."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The number of onto functions $f: \\{1, 2, 3, 4, 5\\} \\to \\{1, 2, 3\\}$ with $f(1) = 1$ is",
+    "options": [
+      "150",
+      "81",
+      "36",
+      "50"
+    ],
+    "answer": 3,
+    "explanation": "The images of 2, 3, 4, 5 must include both 2 and 3: $3^4 - 2 \\times 2^4 + 1 = 81 - 32 + 1 = 50$ by inclusion and exclusion."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The number of functions $f: \\{1, 2, 3\\} \\to \\{1, 2, 3\\}$ that satisfy $f(f(x)) = f(x)$ for every $x$ is",
+    "options": [
+      "27",
+      "10",
+      "6",
+      "7"
+    ],
+    "answer": 1,
+    "explanation": "$f$ must fix every value in its range. Range of size 1: 3 functions; size 2: $3 \\times 2 = 6$; size 3: only the identity. Total $3 + 6 + 1 = 10$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The function $f(x) = \\sin x + \\cos x$ of the real variable $x$ is",
+    "options": [
+      "even",
+      "odd",
+      "neither even nor odd",
+      "both even and odd"
+    ],
+    "answer": 2,
+    "explanation": "$f(-x) = \\cos x - \\sin x$, which equals neither $f(x)$ nor $-f(x)$ for all $x$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $f$ is an odd function and $g$ is an even function, both defined for all real numbers, then the composite $f \\circ g$ is",
+    "options": [
+      "always odd",
+      "neither even nor odd in general",
+      "even only when $f(0) = 0$",
+      "always even"
+    ],
+    "answer": 3,
+    "explanation": "$(f \\circ g)(-x) = f(g(-x)) = f(g(x)) = (f \\circ g)(x)$, using only that $g$ is even, so $f \\circ g$ is even."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "What is the smallest positive number $T$ for which $f(x + T) = f(x)$ at every $x$ where $f(x) = \\tan 3x + \\sin 2x$ is defined?",
+    "options": [
+      "$\\frac{\\pi}{3}$",
+      "$2\\pi$",
+      "$\\frac{\\pi}{6}$",
+      "$\\pi$"
+    ],
+    "answer": 3,
+    "explanation": "$\\tan 3x$ has period $\\frac{\\pi}{3}$ and $\\sin 2x$ has period $\\pi$; the least common multiple of $\\frac{\\pi}{3}$ and $\\pi$ is $\\pi$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A function $f$ defined on the positive real numbers satisfies $f(xy) = f(x) + f(y)$ for all positive $x$ and $y$, and $f(2) = 1$. The value of $f\\left(\\frac{1}{4}\\right)$ is",
+    "options": [
+      "$2$",
+      "$\\frac{1}{4}$",
+      "$-2$",
+      "$-\\frac{1}{2}$"
+    ],
+    "answer": 2,
+    "explanation": "$f(1) = 2f(1)$ gives $f(1) = 0$; $f(4) = 2f(2) = 2$, and $f(4) + f\\left(\\frac{1}{4}\\right) = f(1) = 0$, so $f\\left(\\frac{1}{4}\\right) = -2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A function satisfies $2f(x) - f(1 - x) = x^2$ for every real $x$. The value of $f(3)$ is",
+    "options": [
+      "7",
+      "3",
+      "$\\frac{17}{3}$",
+      "$\\frac{22}{3}$"
+    ],
+    "answer": 3,
+    "explanation": "Putting $x = 3$ and $x = -2$: $2f(3) - f(-2) = 9$ and $2f(-2) - f(3) = 4$. Solving, $3f(3) = 18 + 4 = 22$, so $f(3) = \\frac{22}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $f(x) = \\sqrt{x}$ and $g(x) = x^2 - 1$, the domain of the real function $f \\circ g$ is",
+    "options": [
+      "$[1, \\infty)$",
+      "$[-1, 1]$",
+      "$(-\\infty, -1] \\cup [1, \\infty)$",
+      "$[0, \\infty)$"
+    ],
+    "answer": 2,
+    "explanation": "$(f \\circ g)(x) = \\sqrt{x^2 - 1}$ needs $x^2 - 1 \\ge 0$, that is $|x| \\ge 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For a linear function $f(x) = ax + b$ it is known that $f(2) = 7$ and $f^{-1}(1) = -1$. The value of $f(1)$ is",
+    "options": [
+      "3",
+      "5",
+      "4",
+      "6"
+    ],
+    "answer": 1,
+    "explanation": "$f^{-1}(1) = -1$ means $f(-1) = 1$. So $2a + b = 7$ and $-a + b = 1$, giving $a = 2$, $b = 3$ and $f(1) = 5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For real $x$, $[x]$ is the greatest integer not exceeding $x$. If $x$ is not an integer, then $[x] + [-x]$ equals",
+    "options": [
+      "$-1$",
+      "0",
+      "1",
+      "$-2$"
+    ],
+    "answer": 0,
+    "explanation": "If $n < x < n + 1$ then $[x] = n$ and $-n - 1 < -x < -n$, so $[-x] = -n - 1$; the sum is $-1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "With $[x]$ the greatest integer not exceeding $x$, the set of real $x$ for which $[2x - 1] = 3$ is",
+    "options": [
+      "$\\left(2, \\frac{5}{2}\\right]$",
+      "$\\left[2, \\frac{5}{2}\\right)$",
+      "$[2, 3)$",
+      "$\\left[\\frac{3}{2}, 2\\right)$"
+    ],
+    "answer": 1,
+    "explanation": "$[2x - 1] = 3$ means $3 \\le 2x - 1 < 4$, so $4 \\le 2x < 5$ and $2 \\le x < \\frac{5}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "With $[x]$ the greatest integer not exceeding $x$, the value of $[\\sqrt{1}] + [\\sqrt{2}] + [\\sqrt{3}] + \\cdots + [\\sqrt{15}]$ is",
+    "options": [
+      "34",
+      "31",
+      "36",
+      "30"
+    ],
+    "answer": 0,
+    "explanation": "Terms 1 to 3 give 1 each, terms 4 to 8 give 2 each, terms 9 to 15 give 3 each: $3 + 10 + 21 = 34$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $f(x) = \\frac{1}{1 - x}$, the domain of the real function $f \\circ f$, that is of $f(f(x))$, is",
+    "options": [
+      "$\\mathbb{R} - \\{1\\}$",
+      "$\\mathbb{R} - \\{0, 1\\}$",
+      "$\\mathbb{R} - \\{0\\}$",
+      "$\\mathbb{R} - \\{1, 2\\}$"
+    ],
+    "answer": 1,
+    "explanation": "$f(x)$ needs $x \\ne 1$, and $f(f(x))$ needs $f(x) \\ne 1$, which fails at $x = 0$; so the domain is $\\mathbb{R} - \\{0, 1\\}$ even though $f(f(x))$ simplifies to $\\frac{x - 1}{x}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The domain of the real function $f(x) = \\frac{1}{\\sqrt{x^2 - x - 6}}$ is",
+    "options": [
+      "$(-\\infty, -2] \\cup [3, \\infty)$",
+      "$(-2, 3)$",
+      "$(-\\infty, -2) \\cup (3, \\infty)$",
+      "$(-\\infty, -3) \\cup (2, \\infty)$"
+    ],
+    "answer": 2,
+    "explanation": "We need $x^2 - x - 6 = (x - 3)(x + 2) > 0$ (strictly, as it sits under a root in the denominator), so $x < -2$ or $x > 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The range of the real function $f(x) = \\sqrt{x - 1} + \\sqrt{5 - x}$ is",
+    "options": [
+      "$[2, 2\\sqrt{2}]$",
+      "$[0, 2\\sqrt{2}]$",
+      "$[2, 4]$",
+      "$[\\sqrt{2}, 2]$"
+    ],
+    "answer": 0,
+    "explanation": "On $[1, 5]$, $f^2 = 4 + 2\\sqrt{(x - 1)(5 - x)}$, and $(x - 1)(5 - x)$ runs from 0 (at the ends) to 4 (at $x = 3$); so $f^2 \\in [4, 8]$ and $f \\in [2, 2\\sqrt{2}]$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The domain of the real function $f(x) = \\frac{1}{\\ln(2 - x)}$ is",
+    "options": [
+      "$(-\\infty, 2)$",
+      "$(-\\infty, 1) \\cup (1, 2)$",
+      "$(1, 2)$",
+      "$(-\\infty, 1)$"
+    ],
+    "answer": 1,
+    "explanation": "We need $2 - x > 0$ for the logarithm and $\\ln(2 - x) \\ne 0$, that is $x \\ne 1$; so $x < 2$, $x \\ne 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The domain of the real function $f(x) = \\sqrt{|x| - 3}$ is",
+    "options": [
+      "$[3, \\infty)$",
+      "$[-3, 3]$",
+      "$(-\\infty, -3] \\cup [3, \\infty)$",
+      "$(-\\infty, -3) \\cup (3, \\infty)$"
+    ],
+    "answer": 2,
+    "explanation": "We need $|x| - 3 \\ge 0$, that is $x \\le -3$ or $x \\ge 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The domain of the real function $f(x) = \\frac{\\sqrt{x + 3}}{x^2 - 4}$ is",
+    "options": [
+      "$[-3, -2) \\cup (-2, 2) \\cup (2, \\infty)$",
+      "$[-3, \\infty)$",
+      "$(-3, -2) \\cup (-2, 2) \\cup (2, \\infty)$",
+      "$(-\\infty, -2) \\cup (-2, 2) \\cup (2, \\infty)$"
+    ],
+    "answer": 0,
+    "explanation": "We need $x + 3 \\ge 0$ and $x^2 - 4 \\ne 0$: $x \\ge -3$ with $x \\ne \\pm 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The domain of the real function $f(x) = \\log_2\\left(\\log_3(x - 2)\\right)$ is",
+    "options": [
+      "$(2, \\infty)$",
+      "$[3, \\infty)$",
+      "$(2, 3)$",
+      "$(3, \\infty)$"
+    ],
+    "answer": 3,
+    "explanation": "We need $x - 2 > 0$ and $\\log_3(x - 2) > 0$, that is $x - 2 > 1$; so $x > 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The domain of the real function $f(x) = \\sqrt{\\frac{x^2 - 1}{x^2 - 4}}$ is",
+    "options": [
+      "$(-\\infty, -2] \\cup [-1, 1] \\cup [2, \\infty)$",
+      "$(-2, -1] \\cup [1, 2)$",
+      "$(-\\infty, -2) \\cup [-1, 1] \\cup (2, \\infty)$",
+      "$[-1, 1]$"
+    ],
+    "answer": 2,
+    "explanation": "The fraction must be $\\ge 0$ with $x^2 \\ne 4$: both parts positive gives $|x| > 2$, numerator zero or both negative gives $|x| \\le 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The range of $f(x) = x^2 + 2x + 3$ for $-2 \\le x \\le 1$ is",
+    "options": [
+      "$[3, 6]$",
+      "$[2, \\infty)$",
+      "$[2, 6]$",
+      "$[2, 3]$"
+    ],
+    "answer": 2,
+    "explanation": "$f(x) = (x + 1)^2 + 2$ has its least value 2 at $x = -1$ (inside the interval) and its greatest value $f(1) = 6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The range of $f(x) = \\frac{3}{2 - x^2}$, defined for all real $x$ with $x^2 \\ne 2$, is",
+    "options": [
+      "$\\left[\\frac{3}{2}, \\infty\\right)$",
+      "$\\mathbb{R} - \\{0\\}$",
+      "$(-\\infty, 0) \\cup \\left(\\frac{3}{2}, \\infty\\right)$",
+      "$(-\\infty, 0) \\cup \\left[\\frac{3}{2}, \\infty\\right)$"
+    ],
+    "answer": 3,
+    "explanation": "For $x^2 < 2$ the denominator lies in $(0, 2]$, giving values $\\ge \\frac{3}{2}$ (equal at $x = 0$); for $x^2 > 2$ it is negative, giving every negative value."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The range of $f(x) = \\frac{x^2 - 1}{x^2 + 1}$, where $x$ is any real number, is",
+    "options": [
+      "$[-1, 1)$",
+      "$[-1, 1]$",
+      "$(-1, 1)$",
+      "$[0, 1)$"
+    ],
+    "answer": 0,
+    "explanation": "$f(x) = 1 - \\frac{2}{x^2 + 1}$; as $x^2 + 1$ runs over $[1, \\infty)$, $\\frac{2}{x^2 + 1}$ runs over $(0, 2]$, so $f$ takes $[-1, 1)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The range of $f(x) = e^{-x^2}$, where $x$ is any real number, is",
+    "options": [
+      "$(0, 1]$",
+      "$(0, \\infty)$",
+      "$[0, 1]$",
+      "$(0, 1)$"
+    ],
+    "answer": 0,
+    "explanation": "$-x^2$ takes every value in $(-\\infty, 0]$, and $e^t$ maps this onto $(0, 1]$: the value 1 at $x = 0$, never 0."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The range of $f(x) = \\frac{|x|}{1 + |x|}$, where $x$ is any real number, is",
+    "options": [
+      "$(-1, 1)$",
+      "$[0, 1]$",
+      "$[0, 1)$",
+      "$(0, 1)$"
+    ],
+    "answer": 2,
+    "explanation": "With $t = |x| \\ge 0$, $\\frac{t}{1 + t} = 1 - \\frac{1}{1 + t}$ starts at 0 (when $t = 0$) and approaches but never reaches 1."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The range of $f(x) = \\frac{1}{x^2 - 2x + 5}$, where $x$ is any real number, is",
+    "options": [
+      "$\\left[\\frac{1}{4}, \\infty\\right)$",
+      "$\\left(0, \\frac{1}{4}\\right]$",
+      "$\\left(0, \\frac{1}{5}\\right]$",
+      "$\\left[0, \\frac{1}{4}\\right]$"
+    ],
+    "answer": 1,
+    "explanation": "$x^2 - 2x + 5 = (x - 1)^2 + 4$ takes every value in $[4, \\infty)$, so its reciprocal takes every value in $\\left(0, \\frac{1}{4}\\right]$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "With $[x]$ the greatest integer not exceeding $x$, the domain of the real function $f(x) = \\frac{1}{[x] - 2}$ is",
+    "options": [
+      "$\\mathbb{R} - \\{2\\}$",
+      "$\\mathbb{R} - [2, 3)$",
+      "$\\mathbb{R} - (2, 3]$",
+      "$\\mathbb{R} - [2, 3]$"
+    ],
+    "answer": 1,
+    "explanation": "The denominator is zero when $[x] = 2$, which happens for every $x$ with $2 \\le x < 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Let $p$ be the statement \"$2 + 2 = 4$\" and $q$ the statement \"$3 > 5$\". Which of the following compound statements is true?",
+    "options": [
+      "$p \\wedge q$",
+      "$q \\rightarrow p$",
+      "$p \\rightarrow q$",
+      "$p \\leftrightarrow q$"
+    ],
+    "answer": 1,
+    "explanation": "$p$ is true and $q$ is false. A conditional with a false hypothesis is true, so $q \\rightarrow p$ is true; the other three are false."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The statement $p \\rightarrow (q \\rightarrow r)$ is logically equivalent to",
+    "options": [
+      "$(p \\wedge q) \\rightarrow r$",
+      "$(p \\rightarrow q) \\rightarrow r$",
+      "$(p \\vee q) \\rightarrow r$",
+      "$p \\wedge (q \\rightarrow r)$"
+    ],
+    "answer": 0,
+    "explanation": "$p \\rightarrow (q \\rightarrow r) \\equiv \\neg p \\vee \\neg q \\vee r \\equiv \\neg(p \\wedge q) \\vee r \\equiv (p \\wedge q) \\rightarrow r$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The negation of the statement \"Some prime numbers are even\" is",
+    "options": [
+      "No prime number is even",
+      "Some prime numbers are not even",
+      "All prime numbers are even",
+      "Some even numbers are not prime"
+    ],
+    "answer": 0,
+    "explanation": "\"Some $A$ are $B$\" is denied by \"No $A$ is $B$\", so the negation is \"No prime number is even\"."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The negation of \"For every real number $x$ there is a real number $y$ with $y > x$\" is",
+    "options": [
+      "There is a real number $x$ such that $y \\le x$ for every real number $y$",
+      "For every real number $x$ there is a real number $y$ with $y \\le x$",
+      "There is a real number $x$ and a real number $y$ with $y \\le x$",
+      "For every real number $x$ and every real number $y$, $y < x$"
+    ],
+    "answer": 0,
+    "explanation": "Negation turns \"for every\" into \"there is\", \"there is\" into \"for every\", and $y > x$ into $y \\le x$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The statement $\\neg(p \\leftrightarrow q)$ is logically equivalent to",
+    "options": [
+      "$\\neg p \\leftrightarrow \\neg q$",
+      "$\\neg p \\wedge \\neg q$",
+      "$p \\leftrightarrow \\neg q$",
+      "$\\neg p \\vee \\neg q$"
+    ],
+    "answer": 2,
+    "explanation": "$\\neg(p \\leftrightarrow q)$ is true exactly when $p$ and $q$ differ, which is exactly when $p$ agrees with $\\neg q$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The statement $\\neg(p \\vee \\neg q) \\vee (\\neg p \\wedge \\neg q)$ simplifies to",
+    "options": [
+      "$\\neg q$",
+      "$\\neg p$",
+      "$p \\wedge q$",
+      "$p \\vee \\neg q$"
+    ],
+    "answer": 1,
+    "explanation": "$\\neg(p \\vee \\neg q) = \\neg p \\wedge q$, and $(\\neg p \\wedge q) \\vee (\\neg p \\wedge \\neg q) = \\neg p \\wedge (q \\vee \\neg q) = \\neg p$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of the following is a contingency, that is, neither a tautology nor a contradiction?",
+    "options": [
+      "$p \\vee \\neg p$",
+      "$p \\wedge \\neg p$",
+      "$(p \\wedge q) \\rightarrow (p \\vee q)$",
+      "$p \\rightarrow q$"
+    ],
+    "answer": 3,
+    "explanation": "$p \\rightarrow q$ is false when $p$ is true and $q$ false, and true otherwise. $p \\vee \\neg p$ and $(p \\wedge q) \\rightarrow (p \\vee q)$ are always true; $p \\wedge \\neg p$ is always false."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The compound statement $p \\rightarrow (q \\wedge r)$ is false and $q$ is true. Then",
+    "options": [
+      "$p$ is true and $r$ is false",
+      "$p$ is false and $r$ is true",
+      "$p$ is true and $r$ is true",
+      "$p$ is false and $r$ is false"
+    ],
+    "answer": 0,
+    "explanation": "A conditional is false only when its hypothesis $p$ is true and its conclusion $q \\wedge r$ is false; with $q$ true, $r$ must be false."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In the truth table of $(p \\wedge q) \\vee r$, the number of rows (out of 8) in which the statement is true is",
+    "options": [
+      "4",
+      "5",
+      "3",
+      "6"
+    ],
+    "answer": 1,
+    "explanation": "It is true in the 4 rows with $r$ true, and in 1 more row ($p$, $q$ true, $r$ false): 5 rows."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Consider the statement \"If a natural number is divisible by 6, then it is divisible by 3.\" Which of the following is correct?",
+    "options": [
+      "The statement and its converse are both true",
+      "The statement is true but its contrapositive is false",
+      "The converse and the contrapositive are both false",
+      "The statement and its contrapositive are both true"
+    ],
+    "answer": 3,
+    "explanation": "The statement is true, so its contrapositive is true too. The converse fails for 3, which is divisible by 3 but not by 6."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Using two simple statements $p$ and $q$, the number of compound statements with different truth tables that can be formed is",
+    "options": [
+      "16",
+      "4",
+      "8",
+      "32"
+    ],
+    "answer": 0,
+    "explanation": "A truth table in $p$ and $q$ has 4 rows, each of which can be T or F, so there are $2^4 = 16$ different truth tables."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The statement $p \\vee (p \\wedge q)$ is logically equivalent to",
+    "options": [
+      "$q$",
+      "$p \\wedge q$",
+      "$p \\vee q$",
+      "$p$"
+    ],
+    "answer": 3,
+    "explanation": "By the absorption law $p \\vee (p \\wedge q) \\equiv p$: if $p$ is true both sides are true, and if $p$ is false both are false."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The statement $\\neg(p \\rightarrow q) \\vee (q \\rightarrow p)$ is logically equivalent to",
+    "options": [
+      "$p \\rightarrow q$",
+      "$p \\wedge \\neg q$",
+      "$p \\leftrightarrow q$",
+      "$q \\rightarrow p$"
+    ],
+    "answer": 3,
+    "explanation": "$\\neg(p \\rightarrow q) \\equiv p \\wedge \\neg q$ and $q \\rightarrow p \\equiv \\neg q \\vee p$; since $p \\wedge \\neg q$ already implies $\\neg q \\vee p$, the whole is $\\neg q \\vee p \\equiv q \\rightarrow p$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The set of real $x$ for which $(x - 1)(x + 2)(x - 4) > 0$ is",
+    "options": [
+      "$(-\\infty, -2) \\cup (1, 4)$",
+      "$(-2, 1) \\cup (4, \\infty)$",
+      "$(4, \\infty)$",
+      "$(-2, 4)$"
+    ],
+    "answer": 1,
+    "explanation": "The product is positive for large $x$ and changes sign at $-2$, 1 and 4, so it is positive on $(-2, 1)$ and $(4, \\infty)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The set of real $x$ that satisfy $\\frac{x + 3}{x - 2} \\le 0$ is",
+    "options": [
+      "$[-3, 2)$",
+      "$[-3, 2]$",
+      "$(-3, 2)$",
+      "$(-\\infty, -3] \\cup (2, \\infty)$"
+    ],
+    "answer": 0,
+    "explanation": "The fraction is negative between $-3$ and 2, zero at $x = -3$ and undefined at $x = 2$, giving $[-3, 2)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The set of real $x$ that satisfy $\\frac{2x - 1}{x + 1} \\ge 1$ is",
+    "options": [
+      "$[2, \\infty)$",
+      "$(-1, 2]$",
+      "$(-\\infty, -1) \\cup [2, \\infty)$",
+      "$(-\\infty, -1] \\cup [2, \\infty)$"
+    ],
+    "answer": 2,
+    "explanation": "Subtracting 1: $\\frac{x - 2}{x + 1} \\ge 0$, true for $x < -1$ or $x \\ge 2$ ($x = -1$ is excluded). Multiplying across by $x + 1$ without care would lose $x < -1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The real numbers $x$ that satisfy both $x^2 - 6x + 5 \\le 0$ and $x^2 - 9x + 18 < 0$ form the set",
+    "options": [
+      "$[1, 6)$",
+      "$[3, 5]$",
+      "$(3, 6)$",
+      "$(3, 5]$"
+    ],
+    "answer": 3,
+    "explanation": "The first gives $1 \\le x \\le 5$ and the second $3 < x < 6$; their common part is $(3, 5]$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The quadratic $x^2 + kx + 9$ is positive for every real $x$ exactly when",
+    "options": [
+      "$-3 < k < 3$",
+      "$k > 6$",
+      "$-6 \\le k \\le 6$",
+      "$-6 < k < 6$"
+    ],
+    "answer": 3,
+    "explanation": "With a positive leading coefficient, it is positive for all $x$ when the discriminant $k^2 - 36 < 0$. At $k = \\pm 6$ it touches zero, so those values are excluded."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The set of real $x$ that satisfy $\\left(\\frac{1}{3}\\right)^{x - 1} > 9$ is",
+    "options": [
+      "$x > 3$",
+      "$x < -1$",
+      "$x < 3$",
+      "$x > -1$"
+    ],
+    "answer": 1,
+    "explanation": "$\\left(\\frac{1}{3}\\right)^{x - 1} = 3^{1 - x} > 3^2$, so $1 - x > 2$ and $x < -1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The set of real $x$ that satisfy $\\log_2(x^2 - 3x) \\le 2$ is",
+    "options": [
+      "$[-1, 0) \\cup (3, 4]$",
+      "$[-1, 4]$",
+      "$(-\\infty, 0) \\cup (3, \\infty)$",
+      "$[-1, 0] \\cup [3, 4]$"
+    ],
+    "answer": 0,
+    "explanation": "We need $x^2 - 3x > 0$ (so $x < 0$ or $x > 3$) and $x^2 - 3x \\le 4$ (so $-1 \\le x \\le 4$). Together: $[-1, 0) \\cup (3, 4]$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $a$ and $b$ are real numbers with $a < b < 0$, which of the following is true?",
+    "options": [
+      "$a^2 < b^2$",
+      "$|a| < |b|$",
+      "$\\frac{1}{a} > \\frac{1}{b}$",
+      "$ab < 0$"
+    ],
+    "answer": 2,
+    "explanation": "$ab > 0$, so dividing $a < b$ by $ab$ keeps the sign: $\\frac{1}{b} < \\frac{1}{a}$. Also $|a| > |b|$, so $a^2 > b^2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The set of real $x$ that satisfy $\\sqrt{x + 2} > x$ is",
+    "options": [
+      "$(-1, 2)$",
+      "$[-2, 2)$",
+      "$[0, 2)$",
+      "$[-2, -1) \\cup (2, \\infty)$"
+    ],
+    "answer": 1,
+    "explanation": "The root needs $x \\ge -2$. For $-2 \\le x < 0$ it holds at once; for $x \\ge 0$ square: $x + 2 > x^2$, so $0 \\le x < 2$. Together $[-2, 2)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The condition $-2 < x < 8$ on a real number $x$ can be written as",
+    "options": [
+      "$|x - 3| < 5$",
+      "$|x - 5| < 3$",
+      "$|x + 3| < 5$",
+      "$|x - 3| < 10$"
+    ],
+    "answer": 0,
+    "explanation": "The centre of $(-2, 8)$ is $\\frac{-2 + 8}{2} = 3$ and its half-length is 5, so the condition is $|x - 3| < 5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The real solutions of $|x - 1| = |x - 5|$ are",
+    "options": [
+      "$x = 1$ and $x = 5$",
+      "$x = 3$ only",
+      "$x = -3$ only",
+      "every real $x$ with $1 \\le x \\le 5$"
+    ],
+    "answer": 1,
+    "explanation": "$x$ is equally far from 1 and 5 only at their midpoint 3."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The set of real $x$ that satisfy $|3x - 2| \\le x$ is",
+    "options": [
+      "$[0, 1]$",
+      "$\\left[\\frac{1}{2}, 1\\right]$",
+      "$\\left(-\\infty, \\frac{1}{2}\\right] \\cup [1, \\infty)$",
+      "$\\left[\\frac{1}{2}, \\infty\\right)$"
+    ],
+    "answer": 1,
+    "explanation": "$-x \\le 3x - 2 \\le x$: the left part gives $x \\ge \\frac{1}{2}$ and the right part gives $x \\le 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The set of all real solutions of $x|x| = 4x$ is",
+    "options": [
+      "$\\{0, 4\\}$",
+      "$\\{-4, 4\\}$",
+      "$\\{-2, 0, 2\\}$",
+      "$\\{-4, 0, 4\\}$"
+    ],
+    "answer": 3,
+    "explanation": "$x = 0$ works. Otherwise $|x| = 4$, and both $x = 4$ and $x = -4$ satisfy it ($-4 \\cdot 4 = -16 = 4 \\cdot (-4)$)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The least value of $|x - 1| + |x - 2| + |x - 3|$, where $x$ is any real number, is",
+    "options": [
+      "0",
+      "3",
+      "2",
+      "1"
+    ],
+    "answer": 2,
+    "explanation": "The sum is least at the middle point $x = 2$, where it equals $1 + 0 + 1 = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which real numbers $x$ satisfy $|2x - 1| > x + 2$?",
+    "options": [
+      "$(3, \\infty)$",
+      "$\\left(-\\frac{1}{3}, 3\\right)$",
+      "$\\left(-\\infty, -\\frac{1}{3}\\right) \\cup (3, \\infty)$",
+      "$(-\\infty, -1) \\cup (3, \\infty)$"
+    ],
+    "answer": 2,
+    "explanation": "Either $2x - 1 > x + 2$, giving $x > 3$, or $2x - 1 < -(x + 2)$, giving $3x < -1$ and $x < -\\frac{1}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For real numbers $a$ and $b$, the equality $|a + b| = |a| + |b|$ holds exactly when",
+    "options": [
+      "$ab \\le 0$",
+      "$a = b$",
+      "$ab \\ge 0$",
+      "$a + b \\ge 0$"
+    ],
+    "answer": 2,
+    "explanation": "Squaring both sides gives $2ab = 2|ab|$, which is true exactly when $ab \\ge 0$ (same sign, or one of them zero)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $x < -2$, the expression $|x + 2| + |x - 1|$ equals",
+    "options": [
+      "$2x + 1$",
+      "$3$",
+      "$-2x - 1$",
+      "$-2x + 1$"
+    ],
+    "answer": 2,
+    "explanation": "For $x < -2$ both $x + 2$ and $x - 1$ are negative, so the sum is $-(x + 2) - (x - 1) = -2x - 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of the following numbers is irrational?",
+    "options": [
+      "$\\frac{\\sqrt{8}}{\\sqrt{2}}$",
+      "$\\sqrt{12}$",
+      "$0.\\overline{12}$",
+      "$\\sqrt{\\frac{49}{16}}$"
+    ],
+    "answer": 1,
+    "explanation": "$\\sqrt{12} = 2\\sqrt{3}$ is irrational, while $\\frac{\\sqrt{8}}{\\sqrt{2}} = 2$, $0.\\overline{12} = \\frac{4}{33}$ and $\\sqrt{\\frac{49}{16}} = \\frac{7}{4}$ are rational."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The recurring decimal $0.2\\overline{45} = 0.24545\\ldots$, written as a fraction in lowest terms, is",
+    "options": [
+      "$\\frac{49}{198}$",
+      "$\\frac{245}{999}$",
+      "$\\frac{27}{110}$",
+      "$\\frac{27}{100}$"
+    ],
+    "answer": 2,
+    "explanation": "$0.2\\overline{45} = \\frac{245 - 2}{990} = \\frac{243}{990} = \\frac{27}{110}$."
+  }
+]

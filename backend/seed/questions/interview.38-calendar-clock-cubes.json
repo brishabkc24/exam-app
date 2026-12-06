@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "aptitude",
+    "topic": "Calendar and Clock",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of these century years is a leap year in the Gregorian calendar?",
+    "options": [
+      "2000",
+      "1900",
+      "1800",
+      "1700"
+    ],
+    "answer": 0,
+    "explanation": "A century year is a leap year only when it is divisible by 400. Of these, only 2000 is (2000 = 400 × 5)."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Calendar and Clock",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In the Gregorian calendar, how many days make up any run of 400 consecutive years?",
+    "options": [
+      "146,097",
+      "146,100",
+      "146,096",
+      "146,098"
+    ],
+    "answer": 0,
+    "explanation": "400 years contain 97 leap years (100 years divisible by 4, less the 3 century years not divisible by 400), so the total is 400 × 365 + 97 = 146,097 days."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Calendar and Clock",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A leap year begins on a Monday (1 January is a Monday). On which day of the week does that year end (31 December)?",
+    "options": [
+      "Tuesday",
+      "Monday",
+      "Wednesday",
+      "Sunday"
+    ],
+    "answer": 0,
+    "explanation": "31 December is 365 days after 1 January in a leap year. 365 = 52 weeks + 1 day, so it falls one day after Monday: Tuesday."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Calendar and Clock",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In a year that is not a leap year, which of these months always begins on the same day of the week as January?",
+    "options": [
+      "April",
+      "July",
+      "September",
+      "October"
+    ],
+    "answer": 3,
+    "explanation": "From 1 January to 1 October there are 273 days in a common year, and 273 = 39 × 7, so 1 October falls on the same weekday as 1 January."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Calendar and Clock",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a leap year, February begins on the same day of the week as which of these months?",
+    "options": [
+      "March",
+      "August",
+      "November",
+      "May"
+    ],
+    "answer": 1,
+    "explanation": "From 1 February to 1 August of a leap year there are 29 + 31 + 30 + 31 + 30 + 31 = 182 days, which is exactly 26 weeks."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Calendar and Clock",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A leap year starts on a Saturday. Which two days of the week occur 53 times in that year?",
+    "options": [
+      "Friday and Saturday",
+      "Saturday and Sunday",
+      "Sunday and Monday",
+      "Saturday and Monday"
+    ],
+    "answer": 1,
+    "explanation": "A leap year has 52 weeks and 2 extra days. The extra days are the first two days of the year, Saturday and Sunday, so each of these occurs 53 times."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Calendar and Clock",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a certain leap year, 1 March falls on a Sunday. On which day of the week did 1 January of the same year fall?",
+    "options": [
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Tuesday"
+    ],
+    "answer": 0,
+    "explanation": "From 1 January to 1 March of a leap year there are 31 + 29 = 60 days, and 60 = 8 weeks + 4 days. Four days before Sunday is Wednesday."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Calendar and Clock",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "1 January 2001 was a Monday. On which day of the week did 1 January 2010 fall?",
+    "options": [
+      "Thursday",
+      "Saturday",
+      "Wednesday",
+      "Friday"
+    ],
+    "answer": 3,
+    "explanation": "From 2001 to 2009 there are 9 years, two of them leap years (2004 and 2008), giving 9 + 2 = 11 odd days, which leaves 4. Monday + 4 days = Friday."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Calendar and Clock",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In the Gregorian calendar, on which day of the week can the last day of a century (31 December of a year such as 2000, 2100 or 2200) never fall?",
+    "options": [
+      "Monday",
+      "Wednesday",
+      "Tuesday",
+      "Friday"
+    ],
+    "answer": 2,
+    "explanation": "100, 200, 300 and 400 years contain 5, 3, 1 and 0 odd days, so the last day of a century can only be Friday, Wednesday, Monday or Sunday. It is never Tuesday, Thursday or Saturday."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Calendar and Clock",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "How many days are there from 5 March to 20 May of the same year, counting both 5 March and 20 May?",
+    "options": [
+      "77",
+      "76",
+      "78",
+      "75"
+    ],
+    "answer": 0,
+    "explanation": "March gives 27 days (5th to 31st), April 30 and May 20: 27 + 30 + 20 = 77."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Calendar and Clock",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A job starts on Monday, 3 March, and needs 45 working days. Only Monday to Friday are working days, there are no holidays, and 3 March counts as the first working day. On which date is the last working day of the job?",
+    "options": [
+      "Friday, 25 April",
+      "Monday, 5 May",
+      "Thursday, 1 May",
+      "Friday, 2 May"
+    ],
+    "answer": 3,
+    "explanation": "45 working days are exactly 9 weeks of five days, so the job ends on the Friday of the ninth week: 3 March + 8 weeks + 4 days = 3 March + 60 days = 2 May."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Calendar and Clock",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A committee meets every 9 days. Its 1st meeting is on a Monday. On which day of the week is its 12th meeting held?",
+    "options": [
+      "Tuesday",
+      "Monday",
+      "Wednesday",
+      "Thursday"
+    ],
+    "answer": 0,
+    "explanation": "Between the 1st and the 12th meeting there are 11 gaps of 9 days = 99 days. 99 = 14 weeks + 1 day, so the 12th meeting is one day after Monday: Tuesday."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Calendar and Clock",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A month of 30 days has five Saturdays and five Sundays. On which day of the week is the 20th of that month?",
+    "options": [
+      "Friday",
+      "Wednesday",
+      "Saturday",
+      "Thursday"
+    ],
+    "answer": 3,
+    "explanation": "A 30-day month has 4 weeks and 2 days, so only the weekdays of the 1st and 2nd occur five times; the 1st is therefore a Saturday. The 20th is 19 days later, and 19 = 2 weeks + 5 days, giving Thursday."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Calendar and Clock",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "February has five Sundays in a year exactly when which of these is true?",
+    "options": [
+      "1 February is a Sunday, whether or not the year is a leap year",
+      "The year is a leap year and 1 February is a Saturday",
+      "The year is a leap year and 1 February is a Sunday",
+      "The year is not a leap year and 28 February is a Sunday"
+    ],
+    "answer": 2,
+    "explanation": "A day occurs five times in February only if February has 29 days, and then only the weekday of the 1st (which is also the 29th) repeats five times."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Calendar and Clock",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a leap year, which two months have exactly the same calendar (same first weekday and same number of days)?",
+    "options": [
+      "January and April",
+      "January and July",
+      "April and July",
+      "February and August"
+    ],
+    "answer": 1,
+    "explanation": "In a leap year January, April and July all begin on the same weekday, but April has only 30 days; February and August start together but differ in length. Only January and July, both of 31 days, match completely."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Calendar and Clock",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "How many complete weeks and extra days are there in a leap year?",
+    "options": [
+      "52 weeks and 1 day",
+      "53 weeks",
+      "52 weeks and 3 days",
+      "52 weeks and 2 days"
+    ],
+    "answer": 3,
+    "explanation": "A leap year has 366 days, and 366 = 52 × 7 + 2."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Calendar and Clock",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In the Gregorian calendar, on which day of the week did 1 January 1901 fall? (Use the facts that 1600 years leave no odd days and that 1900 was not a leap year.)",
+    "options": [
+      "Monday",
+      "Wednesday",
+      "Tuesday",
+      "Sunday"
+    ],
+    "answer": 2,
+    "explanation": "The first 1600 years give 0 odd days and the next 300 years give 1 odd day (5 + 5 + 5 = 15, which leaves 1), so 31 December 1900 was a Monday and 1 January 1901 a Tuesday."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Calendar and Clock",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a 30-day month the third Wednesday falls on the 17th. What is the date of the last Friday of that month?",
+    "options": [
+      "24",
+      "27",
+      "26",
+      "29"
+    ],
+    "answer": 2,
+    "explanation": "The Wednesdays are the 3rd, 10th, 17th and 24th, so the Fridays are the 5th, 12th, 19th and 26th; the next Friday would be the 33rd, which does not exist."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Calendar and Clock",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Asha remembers that her interview is after 18 March but before 22 March. Her brother remembers that it is after 20 March but before 25 March. Both of them are right. On which date is the interview?",
+    "options": [
+      "21 March",
+      "20 March",
+      "22 March",
+      "19 March"
+    ],
+    "answer": 0,
+    "explanation": "Asha's range is 19 to 21 March and her brother's is 21 to 24 March; the only date in both is 21 March."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Calendar and Clock",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "How many times does the date 29 February occur from 1 January 2001 to 31 December 2100 in the Gregorian calendar?",
+    "options": [
+      "24",
+      "25",
+      "23",
+      "26"
+    ],
+    "answer": 0,
+    "explanation": "The leap years are 2004, 2008, ..., 2096, which is 24 years; 2100 is not a leap year because it is not divisible by 400."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Calendar and Clock",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "How many times between 12 noon and 12 midnight are the hour hand and the minute hand of a clock exactly at right angles to each other?",
+    "options": [
+      "24",
+      "22",
+      "44",
+      "11"
+    ],
+    "answer": 1,
+    "explanation": "The minute hand gains 360 degrees on the hour hand 11 times in 12 hours, and in each such lap the hands are at right angles twice: 11 × 2 = 22."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Calendar and Clock",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "By how many degrees does the minute hand of a clock gain on the hour hand in one minute?",
+    "options": [
+      "6 degrees",
+      "5.5 degrees",
+      "0.5 degrees",
+      "6.5 degrees"
+    ],
+    "answer": 1,
+    "explanation": "The minute hand turns 6 degrees a minute and the hour hand 0.5 degrees a minute, so the gain is 6 − 0.5 = 5.5 degrees a minute."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Calendar and Clock",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The minute hand of a wall clock is 6 cm long. How far does its tip travel in 35 minutes? (Take $\\pi = \\frac{22}{7}$.)",
+    "options": [
+      "11 cm",
+      "44 cm",
+      "22 cm",
+      "33 cm"
+    ],
+    "answer": 2,
+    "explanation": "In 35 minutes the tip covers $\\frac{35}{60}$ of a circle of radius 6 cm: $2 \\times \\frac{22}{7} \\times 6 \\times \\frac{35}{60} = 22$ cm."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Calendar and Clock",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A clock strikes once at 1 o'clock, twice at 2 o'clock and so on up to 12 times at 12 o'clock, and it also strikes once at every half hour. How many strikes does it make in a full day of 24 hours?",
+    "options": [
+      "156",
+      "90",
+      "168",
+      "180"
+    ],
+    "answer": 3,
+    "explanation": "In 12 hours it makes 1 + 2 + ... + 12 = 78 strikes on the hours and 12 at the half hours, 90 in all; in 24 hours it makes 2 × 90 = 180."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Calendar and Clock",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A clock takes 6 seconds to strike 4 o'clock, timed from the first stroke to the last. At the same pace, how long does it take to strike 10 o'clock?",
+    "options": [
+      "15 seconds",
+      "18 seconds",
+      "24 seconds",
+      "20 seconds"
+    ],
+    "answer": 1,
+    "explanation": "4 strokes have 3 gaps, so each gap is 2 seconds. 10 strokes have 9 gaps: 9 × 2 = 18 seconds."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Calendar and Clock",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a correct clock, the minute hand and the hour hand lie on top of each other at regular intervals. How long is each interval?",
+    "options": [
+      "60 minutes",
+      "$54\\frac{6}{11}$ minutes",
+      "$66\\frac{6}{11}$ minutes",
+      "$65\\frac{5}{11}$ minutes"
+    ],
+    "answer": 3,
+    "explanation": "The minute hand must gain 360 degrees on the hour hand at 5.5 degrees a minute: $360 \\div 5.5 = 65\\frac{5}{11}$ minutes."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Calendar and Clock",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a faulty clock, the minute hand passes over the hour hand every 64 minutes of correct time. How does the clock behave over a full day of 24 hours of correct time?",
+    "options": [
+      "It loses $32\\frac{8}{11}$ minutes",
+      "It gains 24 minutes",
+      "It loses 24 minutes",
+      "It gains $32\\frac{8}{11}$ minutes"
+    ],
+    "answer": 3,
+    "explanation": "On a correct clock the hands meet every $65\\frac{5}{11}$ minutes, so this clock shows $65\\frac{5}{11}$ minutes in 64 real minutes and gains $\\frac{16}{11}$ minutes each time. A day holds $1440 \\div 64 = 22.5$ such periods: $22.5 \\times \\frac{16}{11} = 32\\frac{8}{11}$ minutes gained."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Calendar and Clock",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "At which of these times is the smaller angle between the hour hand and the minute hand of a clock the largest?",
+    "options": [
+      "9:15",
+      "4:50",
+      "11:25",
+      "6:30"
+    ],
+    "answer": 0,
+    "explanation": "The angles are 9:15: 172.5°, 11:25: 167.5°, 4:50: 155° and 6:30: 15°, so 9:15 gives the largest angle."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Calendar and Clock",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A clock that gains 2 minutes every hour (of correct time) is set right at noon. After how long will it next show the correct time again?",
+    "options": [
+      "30 days",
+      "6 days",
+      "12 days",
+      "15 days"
+    ],
+    "answer": 3,
+    "explanation": "It shows the correct time again when it has gained a full 12 hours = 720 minutes, which takes 720 ÷ 2 = 360 hours = 15 days."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Calendar and Clock",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two clocks are set right together at noon. One gains 1 minute every hour and the other loses 1 minute every hour (both per hour of correct time). After how many hours of correct time will their readings differ by exactly 1 hour?",
+    "options": [
+      "60 hours",
+      "15 hours",
+      "24 hours",
+      "30 hours"
+    ],
+    "answer": 3,
+    "explanation": "The readings move apart by 1 + 1 = 2 minutes every hour, so a gap of 60 minutes takes 60 ÷ 2 = 30 hours."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Calendar and Clock",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Through how many degrees does the hour hand of a clock turn from 10:15 a.m. to 2:45 p.m. on the same day?",
+    "options": [
+      "120 degrees",
+      "150 degrees",
+      "135 degrees",
+      "112.5 degrees"
+    ],
+    "answer": 2,
+    "explanation": "The time that passes is 4 hours 30 minutes = 270 minutes, and the hour hand turns 0.5 degrees a minute: 270 × 0.5 = 135 degrees."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Calendar and Clock",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "How many times strictly between 2 o'clock and 3 o'clock (not counting 2:00 or 3:00 themselves) are the hands of a clock at right angles?",
+    "options": [
+      "2",
+      "0",
+      "1",
+      "3"
+    ],
+    "answer": 2,
+    "explanation": "The hands are at right angles at $27\\frac{3}{11}$ minutes past 2. The next right angle comes at exactly 3:00, which is not counted, so there is only one."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Calendar and Clock",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A night bus leaves at 10:45 p.m. and the journey takes 9 hours 40 minutes. At what time does it arrive?",
+    "options": [
+      "7:25 a.m.",
+      "8:25 p.m.",
+      "8:25 a.m.",
+      "8:05 a.m."
+    ],
+    "answer": 2,
+    "explanation": "10:45 p.m. + 9 hours = 7:45 a.m., and 40 more minutes gives 8:25 a.m. the next morning."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Calendar and Clock",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The minute hand of a clock points exactly at the 8, and the hour hand lies between the 4 and the 5. What is the smaller angle between the two hands?",
+    "options": [
+      "100 degrees",
+      "120 degrees",
+      "110 degrees",
+      "90 degrees"
+    ],
+    "answer": 0,
+    "explanation": "The time is 4:40. The hour hand is at 4 × 30 + 40 × 0.5 = 140 degrees from 12 and the minute hand at 240 degrees, so the angle is 100 degrees."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Calendar and Clock",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "At what time between 1 o'clock and 2 o'clock are the hour hand and the minute hand equally far from the 12, on opposite sides of the line through 12 and 6?",
+    "options": [
+      "55 minutes past 1",
+      "$54\\frac{6}{11}$ minutes past 1",
+      "$49\\frac{1}{11}$ minutes past 1",
+      "$50\\frac{10}{13}$ minutes past 1"
+    ],
+    "answer": 3,
+    "explanation": "After m minutes the hour hand is at 30 + 0.5m degrees and the minute hand at 6m degrees. They are mirror images about the 12-6 line when (30 + 0.5m) + 6m = 360, so $m = \\frac{330}{6.5} = 50\\frac{10}{13}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Calendar and Clock",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The hour hand of a correct clock has turned 165 degrees past the 12. What time does the clock show?",
+    "options": [
+      "5:15",
+      "5:30",
+      "5:45",
+      "6:30"
+    ],
+    "answer": 1,
+    "explanation": "The hour hand moves 30 degrees per hour. 165 = 5 × 30 + 15, and the extra 15 degrees take 30 minutes, so the time is 5:30."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Calendar and Clock",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "While the hour hand of a clock turns through 15 degrees, through how many degrees does the minute hand turn?",
+    "options": [
+      "90 degrees",
+      "180 degrees",
+      "15 degrees",
+      "360 degrees"
+    ],
+    "answer": 1,
+    "explanation": "The minute hand turns 12 times as fast as the hour hand (6 against 0.5 degrees a minute): 15 × 12 = 180 degrees."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Calendar and Clock",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "After 12 o'clock, when is the angle between the hour hand and the minute hand 110 degrees for the first time?",
+    "options": [
+      "12:18",
+      "12:22",
+      "12:20",
+      "12:40"
+    ],
+    "answer": 2,
+    "explanation": "Starting together at 12, the minute hand gains 5.5 degrees a minute, so it is 110 degrees ahead after 110 ÷ 5.5 = 20 minutes."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Calendar and Clock",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A digital clock shows the time in 24-hour form from 00:00 to 23:59. How many times in one day do all four digits on the display read the same (such as 11:11)?",
+    "options": [
+      "3",
+      "4",
+      "2",
+      "6"
+    ],
+    "answer": 0,
+    "explanation": "Only 00:00, 11:11 and 22:22 are possible: 33:33 and above are not valid times."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Cubes and Dice",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A cube painted on all its faces is cut into identical smaller cubes. Exactly 8 of the smaller cubes have no paint on them. How many smaller cubes are there in all?",
+    "options": [
+      "27",
+      "125",
+      "216",
+      "64"
+    ],
+    "answer": 3,
+    "explanation": "The unpainted cubes form an inner cube of side n − 2. $(n-2)^3 = 8$ gives n − 2 = 2, so n = 4 and there are $4^3 = 64$ small cubes."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Cubes and Dice",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A large cube is painted on every face and then cut into identical small cubes. 60 of the small cubes have paint on exactly two faces. How many of the small cubes have paint on exactly one face?",
+    "options": [
+      "96",
+      "216",
+      "150",
+      "125"
+    ],
+    "answer": 2,
+    "explanation": "Two-face cubes lie along the 12 edges: 12(n − 2) = 60, so n = 7. One-face cubes number $6(n-2)^2 = 6 \\times 25 = 150$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Cubes and Dice",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A cube resting on a table is painted on its top and its four side faces, but not on the bottom face. It is then cut into 27 identical small cubes. How many of the small cubes have no paint at all?",
+    "options": [
+      "1",
+      "3",
+      "4",
+      "2"
+    ],
+    "answer": 3,
+    "explanation": "A small cube is unpainted only if it is in the middle column across both directions and is not in the top layer. That leaves the middle cube of the middle layer and the middle cube of the bottom layer: 2 cubes."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Cubes and Dice",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A solid wooden block of 5 cm × 4 cm × 3 cm is painted on all its faces and then cut into 1 cm cubes. How many of the 1 cm cubes have no paint on any face?",
+    "options": [
+      "12",
+      "24",
+      "6",
+      "10"
+    ],
+    "answer": 2,
+    "explanation": "The unpainted cubes form an inner block of (5 − 2) × (4 − 2) × (3 − 2) = 3 × 2 × 1 = 6 cubes."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Cubes and Dice",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A cube painted on all faces is cut into 27 identical small cubes, and one small cube is picked at random. What is the probability that it has paint on exactly two faces?",
+    "options": [
+      "$\\frac{2}{9}$",
+      "$\\frac{8}{27}$",
+      "$\\frac{4}{9}$",
+      "$\\frac{1}{3}$"
+    ],
+    "answer": 2,
+    "explanation": "The edge-middle cubes have exactly two painted faces: one on each of the 12 edges, so 12 of the 27 cubes. $\\frac{12}{27} = \\frac{4}{9}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Cubes and Dice",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "What is the least number of straight cuts needed to divide a cube into 27 identical smaller cubes, if the pieces are not moved between cuts?",
+    "options": [
+      "9",
+      "8",
+      "6",
+      "26"
+    ],
+    "answer": 2,
+    "explanation": "Two cuts in each of the three directions split each edge into 3 parts: 2 + 2 + 2 = 6 cuts give 3 × 3 × 3 = 27 cubes."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Cubes and Dice",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "On an ordinary die the numbers on opposite faces always add up to 7. Which numbers are on the faces next to (sharing an edge with) the face showing 2?",
+    "options": [
+      "1, 3, 4 and 5",
+      "3, 4, 5 and 6",
+      "1, 4, 5 and 6",
+      "1, 3, 4 and 6"
+    ],
+    "answer": 3,
+    "explanation": "Every face touches all others except the one opposite it. The face opposite 2 is 5, so 2 touches 1, 3, 4 and 6."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Cubes and Dice",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A cube has the numbers 1 to 6 on its faces, but not necessarily in the pattern of an ordinary die. It is put on a table twice. The first time, 2 is on top, 1 faces you and 3 is on your right. The second time, 2 is again on top, 4 faces you and 6 is on your right. Which number is on the face opposite 6?",
+    "options": [
+      "1",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": 1,
+    "explanation": "With 2 on top both times, the faces 1, 3, 4, 6 run round the sides in a fixed order. The first view gives 1 then 3, and for 4 to be followed by 6 the order must be 1, 3, 4, 6. Faces two steps apart in this ring are opposite, so 1 is opposite 4 and 3 is opposite 6."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Cubes and Dice",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Three photographs of the same numbered cube each show the three faces that meet at one corner. The first shows 1, 4 and 5; the second 2, 4 and 6; the third 3, 5 and 6. Which pair of numbers is on opposite faces?",
+    "options": [
+      "1 and 5",
+      "4 and 6",
+      "3 and 5",
+      "2 and 5"
+    ],
+    "answer": 3,
+    "explanation": "Faces seen together at a corner are never opposite. 5 is seen with 1, 4, 3 and 6, so the only face it can be opposite is 2."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Cubes and Dice",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "An ordinary die, on which opposite faces add up to 7, rests on a table with 2 on its top face. What is the sum of the numbers on its four side faces?",
+    "options": [
+      "12",
+      "14",
+      "16",
+      "19"
+    ],
+    "answer": 1,
+    "explanation": "The six faces total 1 + 2 + ... + 6 = 21. The top is 2 and the bottom is 7 − 2 = 5, so the sides add up to 21 − 2 − 5 = 14."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Cubes and Dice",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An ordinary die (opposite faces add up to 7) lies with 1 on top, 2 facing you and 3 on your right. It is tipped one quarter turn to the right, so that the face that was on top now faces right. Which number is now on top?",
+    "options": [
+      "3",
+      "6",
+      "4",
+      "5"
+    ],
+    "answer": 2,
+    "explanation": "Tipping to the right brings the left face up to the top. The left face is opposite 3, so it shows 7 − 3 = 4."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Cubes and Dice",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The flat pattern below is folded along the lines to make a cube. Which letter ends up on the face opposite D? [[fig 180 140: R 50 10 40 40; T 66 35 E; R 10 50 40 40; T 26 75 A; R 50 50 40 40; T 66 75 B; R 90 50 40 40; T 106 75 C; R 130 50 40 40; T 146 75 D; R 50 90 40 40; T 66 115 F]]",
+    "options": [
+      "B",
+      "A",
+      "E",
+      "C"
+    ],
+    "answer": 0,
+    "explanation": "In a straight row of four squares, the first and third squares become opposite faces, and so do the second and fourth. So D is opposite B (and A is opposite C)."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Cubes and Dice",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The flat pattern below is folded along the lines to make a cube. Which letter ends up on the face opposite Q? [[fig 220 100: R 10 10 40 40; T 26 35 P; R 50 10 40 40; T 66 35 Q; R 90 10 40 40; T 106 35 R; R 90 50 40 40; T 106 75 S; R 130 50 40 40; T 146 75 T; R 170 50 40 40; T 186 75 U]]",
+    "options": [
+      "T",
+      "P",
+      "S",
+      "U"
+    ],
+    "answer": 0,
+    "explanation": "P and R are opposite (two apart in the top row) and S and U are opposite (two apart in the bottom row). The two faces left, Q and T, must then be opposite each other."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Cubes and Dice",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A 3 × 3 × 3 cube is built from 27 unit cubes. The 8 unit cubes at its corners are removed. Taking the area of one face of a unit cube as 1 square unit, what is the total surface area of the solid that is left?",
+    "options": [
+      "48",
+      "30",
+      "42",
+      "54"
+    ],
+    "answer": 3,
+    "explanation": "Removing a corner cube takes away 3 outer unit squares but uncovers 3 new ones of its neighbours, so the surface area does not change: it stays 6 × 9 = 54."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Cubes and Dice",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A cube painted on all faces is cut into 64 identical small cubes. How many of the small cubes have paint on an odd number of faces?",
+    "options": [
+      "24",
+      "32",
+      "8",
+      "56"
+    ],
+    "answer": 1,
+    "explanation": "Small cubes with one painted face number 6 × 2 × 2 = 24 and those with three painted faces (the corners) number 8. 24 + 8 = 32."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Cubes and Dice",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The three faces of a cube that meet at one corner are painted red and the other three faces are painted green. The cube is then cut into 27 identical small cubes. How many of the small cubes carry both red and green paint?",
+    "options": [
+      "12",
+      "6",
+      "8",
+      "18"
+    ],
+    "answer": 0,
+    "explanation": "19 small cubes touch a red face and 19 touch a green face, while only the centre cube touches neither, so 26 touch at least one colour. Those with both colours are 19 + 19 − 26 = 12."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Cubes and Dice",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The six faces of a cube are painted in six different colours. Red is opposite green, blue is opposite yellow, and white is opposite black. Which colour never shares an edge with red?",
+    "options": [
+      "Green",
+      "Blue",
+      "White",
+      "Yellow"
+    ],
+    "answer": 0,
+    "explanation": "A face shares an edge with every face except the one opposite it, and green is opposite red."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Cubes and Dice",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A cube of side 4 cm is painted on all faces and then cut into 1 cm cubes. Counting the painted square faces on all the small cubes together, how many painted 1 cm squares are there?",
+    "options": [
+      "64",
+      "56",
+      "96",
+      "48"
+    ],
+    "answer": 2,
+    "explanation": "The painted squares are just the original surface cut into 1 cm squares: 6 faces × 16 = 96."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Sets and Venn Diagrams",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In an office of 80 people, 50 drink tea and 45 drink coffee. What is the greatest possible number of people who drink neither?",
+    "options": [
+      "15",
+      "30",
+      "35",
+      "25"
+    ],
+    "answer": 1,
+    "explanation": "Neither is largest when the overlap is largest, that is, when all 45 coffee drinkers also drink tea. Then 50 drink at least one, and 80 − 50 = 30 drink neither."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Sets and Venn Diagrams",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "How many whole numbers from 1 to 200 are divisible by 3 or by 7 (or by both)?",
+    "options": [
+      "94",
+      "76",
+      "85",
+      "66"
+    ],
+    "answer": 2,
+    "explanation": "66 are divisible by 3 and 28 by 7, while 9 are divisible by 21 and are counted twice: 66 + 28 − 9 = 85."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Sets and Venn Diagrams",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Every member of a team uses at least one of e-mail, phone and chat. 52 use e-mail, 48 use phone and 40 use chat. 20 members use exactly two of these, and 8 use all three. How many members are in the team?",
+    "options": [
+      "140",
+      "104",
+      "112",
+      "96"
+    ],
+    "answer": 1,
+    "explanation": "Adding the three totals counts each one-tool member once, each two-tool member twice and each three-tool member three times: 140 = x + 2 × 20 + 3 × 8, so x = 76. Members = 76 + 20 + 8 = 104."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Sets and Venn Diagrams",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In a canteen survey, 60 staff like momo, 45 like chowmein and 20 like both. What percentage of the staff who like momo also like chowmein?",
+    "options": [
+      "20%",
+      "$33\\frac{1}{3}$%",
+      "$44\\frac{4}{9}$%",
+      "25%"
+    ],
+    "answer": 1,
+    "explanation": "Of the 60 momo lovers, 20 also like chowmein: $\\frac{20}{60} \\times 100 = 33\\frac{1}{3}$%."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Sets and Venn Diagrams",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In an examination, 40% of the students failed in Physics, 30% failed in Chemistry and 12% failed in both. If 210 students passed in both subjects, how many students sat the examination?",
+    "options": [
+      "500",
+      "420",
+      "350",
+      "600"
+    ],
+    "answer": 0,
+    "explanation": "Students who failed in at least one subject = 40 + 30 − 12 = 58%, so 42% passed in both. 42% of the total is 210, giving 210 ÷ 0.42 = 500."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Sets and Venn Diagrams",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a group, 70 people speak Nepali, 60 speak English and 40 speak Hindi. 35 speak Nepali and English, 20 speak English and Hindi, 25 speak Nepali and Hindi, and 15 speak all three. How many speak Hindi only?",
+    "options": [
+      "15",
+      "5",
+      "10",
+      "20"
+    ],
+    "answer": 2,
+    "explanation": "Hindi only = 40 − 20 − 25 + 15 = 10; the 15 who speak all three are taken away twice in the subtraction, so they are added back once."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Sets and Venn Diagrams",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Each of the 45 students in a class studies French or German or both. 25 study French and 8 study both. How many study German?",
+    "options": [
+      "20",
+      "33",
+      "28",
+      "12"
+    ],
+    "answer": 2,
+    "explanation": "45 = 25 + G − 8, so G = 28."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Sets and Venn Diagrams",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a group, $\\frac{3}{5}$ of the people like tea, $\\frac{1}{2}$ like coffee and $\\frac{1}{4}$ like both. What fraction like neither?",
+    "options": [
+      "$\\frac{1}{4}$",
+      "$\\frac{1}{5}$",
+      "$\\frac{1}{10}$",
+      "$\\frac{3}{20}$"
+    ],
+    "answer": 3,
+    "explanation": "At least one: $\\frac{3}{5} + \\frac{1}{2} - \\frac{1}{4} = \\frac{17}{20}$, so neither is $1 - \\frac{17}{20} = \\frac{3}{20}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Sets and Venn Diagrams",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Of 100 employees, 80 own a smartphone, 75 own a laptop and 70 own a tablet. What is the least possible number of employees who own all three?",
+    "options": [
+      "70",
+      "25",
+      "45",
+      "5"
+    ],
+    "answer": 1,
+    "explanation": "80 + 75 + 70 = 225 ownerships. If nobody owned all three, each person could account for at most 2 of them, i.e. 200; the extra 225 − 200 = 25 must come from people owning all three, and 25 can be reached."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Sets and Venn Diagrams",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Among the staff of a firm, 60 can use Excel, 50 can use Word and 40 can use PowerPoint. 20 can use Excel and Word, 15 Word and PowerPoint, 10 Excel and PowerPoint, and 5 can use all three. How many can use exactly one of the three programs?",
+    "options": [
+      "80",
+      "65",
+      "90",
+      "75"
+    ],
+    "answer": 3,
+    "explanation": "Excel only = 60 − 20 − 10 + 5 = 35, Word only = 50 − 20 − 15 + 5 = 20, PowerPoint only = 40 − 15 − 10 + 5 = 20. Total 35 + 20 + 20 = 75."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Sets and Venn Diagrams",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In a group of 50 people, 20 drink only tea, 15 drink only coffee and 5 drink neither. How many drink both tea and coffee?",
+    "options": [
+      "15",
+      "5",
+      "10",
+      "20"
+    ],
+    "answer": 2,
+    "explanation": "50 − 20 − 15 − 5 = 10 people are left, and they must drink both."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Sets and Venn Diagrams",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "How many whole numbers from 1 to 120 are divisible by 4 but not by 6?",
+    "options": [
+      "10",
+      "30",
+      "25",
+      "20"
+    ],
+    "answer": 3,
+    "explanation": "30 numbers are divisible by 4. Those also divisible by 6 are the multiples of 12, of which there are 10. So 30 − 10 = 20."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Sets and Venn Diagrams",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "How many whole numbers from 1 to 300 are divisible by at least one of 2, 3 and 5?",
+    "options": [
+      "80",
+      "210",
+      "230",
+      "220"
+    ],
+    "answer": 3,
+    "explanation": "150 + 100 + 60 − 50 − 30 − 20 + 10 = 220 by inclusion and exclusion (the pairs give multiples of 6, 10 and 15, and all three give multiples of 30)."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Sets and Venn Diagrams",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a group of 50 people, 30 like cricket and 35 like football. Which of these could NOT be the number of people who like both?",
+    "options": [
+      "12",
+      "15",
+      "24",
+      "30"
+    ],
+    "answer": 0,
+    "explanation": "Both is at least 30 + 35 − 50 = 15 (everyone in at least one) and at most 30 (all cricket fans like football). 12 lies outside this range."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Sets and Venn Diagrams",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Each of 50 people speaks at least one of three languages. 20 speak exactly one of them and 12 speak all three. How many speak exactly two?",
+    "options": [
+      "18",
+      "30",
+      "6",
+      "26"
+    ],
+    "answer": 0,
+    "explanation": "50 − 20 − 12 = 18."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Sets and Venn Diagrams",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Of 500 phone users, 320 use app X, 260 use app Y and 90 use both. One person is chosen at random from those who use at least one of the two apps. What is the probability that this person uses only app X?",
+    "options": [
+      "$\\frac{23}{49}$",
+      "$\\frac{23}{50}$",
+      "$\\frac{32}{49}$",
+      "$\\frac{9}{49}$"
+    ],
+    "answer": 0,
+    "explanation": "Users of at least one app = 320 + 260 − 90 = 490; users of only X = 320 − 90 = 230. Probability = $\\frac{230}{490} = \\frac{23}{49}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Sets and Venn Diagrams",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A training centre has 150 trainees. 75 learn Nepali typing, 60 learn English typing and 50 learn accounting. 25 learn both kinds of typing, 20 learn English typing and accounting, 15 learn Nepali typing and accounting, and 10 learn none of the three. How many learn all three?",
+    "options": [
+      "10",
+      "25",
+      "15",
+      "5"
+    ],
+    "answer": 2,
+    "explanation": "150 − 10 = 140 learn at least one, so 140 = 75 + 60 + 50 − 25 − 20 − 15 + x = 125 + x, giving x = 15."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Truth and Lies",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Bina and Chetan each either always tell the truth or always lie. Bina says, \"At least one of us two is a liar.\" Which is correct?",
+    "options": [
+      "Bina tells the truth and Chetan lies",
+      "Both of them lie",
+      "Both of them tell the truth",
+      "Bina lies and Chetan tells the truth"
+    ],
+    "answer": 0,
+    "explanation": "If Bina lied, her statement would be true (she herself is a liar), which is impossible. So Bina tells the truth, and then at least one of them is a liar: it must be Chetan."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Truth and Lies",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Ram lies on Mondays, Tuesdays and Wednesdays and tells the truth on the other days. Shyam lies on Thursdays, Fridays and Saturdays and tells the truth on the other days. On the same day each of them says, \"Yesterday was one of my lying days.\" What day is it?",
+    "options": [
+      "Monday",
+      "Thursday",
+      "Sunday",
+      "Wednesday"
+    ],
+    "answer": 1,
+    "explanation": "Ram can say it only on Monday (a lie) or Thursday (true); Shyam can say it only on Sunday (true) or Thursday (a lie). The common day is Thursday."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Truth and Lies",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Of Arun, Binod and Chhiring, one always tells the truth, one always lies, and one (the joker) may either tell the truth or lie. Arun says, \"Chhiring is the liar.\" Binod says, \"Arun is the truth-teller.\" Chhiring says, \"I am the joker.\" Who is the liar?",
+    "options": [
+      "Arun",
+      "Chhiring",
+      "Binod",
+      "It cannot be decided"
+    ],
+    "answer": 1,
+    "explanation": "Chhiring cannot be the truth-teller, since that would make his claim false. If Arun were not the truth-teller, Binod would have to be, but Binod's claim would then be false. So Arun tells the truth, Chhiring is the liar and Binod is the joker."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Truth and Lies",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Gold is hidden in exactly one of three boxes. Box 1 says, \"The gold is in this box.\" Box 2 says, \"The gold is not in this box.\" Box 3 says, \"The gold is not in Box 1.\" Exactly one of the three labels is true. Which box holds the gold?",
+    "options": [
+      "Box 2",
+      "Box 1",
+      "Box 3",
+      "It cannot be decided"
+    ],
+    "answer": 0,
+    "explanation": "Gold in Box 1 makes labels 1 and 2 true; gold in Box 3 makes labels 2 and 3 true. Only gold in Box 2 leaves exactly one true label (Box 3's)."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Truth and Lies",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Three clerks guess how many files are on a desk. Anil says, \"There are at least five.\" Bimal says, \"There are fewer than five.\" Chandni says, \"There is at least one.\" Exactly one of them is right. How many files are on the desk?",
+    "options": [
+      "5",
+      "4",
+      "0",
+      "1"
+    ],
+    "answer": 2,
+    "explanation": "If there were 1 to 4 files, both Bimal and Chandni would be right; with 5 or more, both Anil and Chandni would be. Only with 0 files is Bimal alone right."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Truth and Lies",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "On an island every person either always tells the truth or always lies. Which of these sentences could no person on the island ever say?",
+    "options": [
+      "\"I am a truth-teller.\"",
+      "\"My neighbour is a liar.\"",
+      "\"The sea is salty.\"",
+      "\"I am a liar.\""
+    ],
+    "answer": 3,
+    "explanation": "A truth-teller cannot say it, because it would be false, and a liar cannot say it, because it would be true. Each of the other sentences can be said by one type or the other."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Truth and Lies",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Each of Asha, Bikash and Charu either always tells the truth or always lies. Asha says, \"Bikash is a liar.\" Bikash says, \"Charu is a liar.\" Charu says, \"Asha and Bikash are both liars.\" Who tells the truth?",
+    "options": [
+      "Only Bikash",
+      "Only Asha",
+      "Only Charu",
+      "Asha and Charu"
+    ],
+    "answer": 0,
+    "explanation": "If Charu were truthful, Asha and Bikash would both be liars, but then Asha's claim that Bikash lies would be true, a contradiction. So Charu lies, Bikash's statement is true, and Asha, who calls Bikash a liar, lies."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Truth and Lies",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "P, Q and R ran a race with no ties. Of these three statements, exactly one is true: \"P came first\", \"Q did not come first\", \"R did not come last\". In which order did they finish, from first to last?",
+    "options": [
+      "P, Q, R",
+      "Q, R, P",
+      "R, P, Q",
+      "Q, P, R"
+    ],
+    "answer": 1,
+    "explanation": "Q, R, P is the only order with exactly one true statement: P is not first, Q is first (so the second is false), and R is second (so the third is true). For example P, Q, R makes the first two true, and Q, P, R makes none true."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Truth and Lies",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Exactly one of Kiran, Laxman and Maya always tells the truth; the other two always lie. Kiran says, \"Laxman is the truth-teller.\" Laxman says, \"Maya is not the truth-teller.\" Maya says, \"Kiran is lying.\" Who is the truth-teller?",
+    "options": [
+      "Kiran",
+      "Maya",
+      "Laxman",
+      "It cannot be decided"
+    ],
+    "answer": 1,
+    "explanation": "Kiran cannot be truthful, since he names Laxman. If Laxman were truthful, Kiran's statement would be true, but Kiran must lie. With Maya truthful, all three statements fit: Kiran and Laxman both say false things and Maya rightly says Kiran lies."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Truth and Lies",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two doors lead out of a room; only one opens to the exit. Each door has a guard: one guard always tells the truth and the other always lies, and you do not know which is which. You may ask one guard one question. Which plan always finds the exit?",
+    "options": [
+      "Ask, \"Which door would the other guard say leads to the exit?\" and take that door",
+      "Ask, \"Which door leads to the exit?\" and take that door",
+      "Ask, \"Which door would the other guard say leads to the exit?\" and take the other door",
+      "Ask, \"Which door leads to the exit?\" and take the other door"
+    ],
+    "answer": 2,
+    "explanation": "Whichever guard you ask, the answer passes through exactly one liar, so it always points to the wrong door. Taking the other door is therefore always right; a direct question fails because you do not know whom you asked."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Truth and Lies",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Five clerks each make one statement. The first says, \"Exactly one of us five is lying.\" The second says, \"Exactly two of us are lying,\" and so on, up to the fifth, who says, \"Exactly five of us are lying.\" Each clerk is either telling the truth or lying. How many of them are telling the truth?",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "4"
+    ],
+    "answer": 1,
+    "explanation": "The statements contradict each other, so at most one is true. If none were true, all five would be lying and the fifth would be right, a contradiction. So exactly one is true: the fourth clerk, with the other four lying."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Truth and Lies",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "One of Asmita, Bikram, Chirag and Dinesh ate a colleague's lunch. Asmita says, \"Bikram or Chirag ate it.\" Bikram says, \"I did not eat it.\" Chirag says, \"Dinesh ate it.\" Dinesh says, \"Chirag did not eat it.\" Exactly one of the four statements is false. Who ate the lunch?",
+    "options": [
+      "Asmita",
+      "Bikram",
+      "Chirag",
+      "Dinesh"
+    ],
+    "answer": 3,
+    "explanation": "If Dinesh ate it, only Asmita's statement is false. Each other choice makes two statements false: for example, if Chirag ate it, both Chirag's and Dinesh's statements are false."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Truth and Lies",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Sanjay tells the truth only on Sundays and lies on every other day. One day he says, \"I told the truth yesterday.\" On which of these days could he NOT have said this?",
+    "options": [
+      "Tuesday",
+      "Monday",
+      "Thursday",
+      "Saturday"
+    ],
+    "answer": 1,
+    "explanation": "On Monday the statement would be true (he was truthful on Sunday), but he lies on Mondays, so he cannot say it. On Tuesday, Thursday or Saturday the statement is false and he is lying, which fits."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Truth and Lies",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Each of A and B either always tells the truth or always lies. A says, \"B and I are of the same type.\" What can be concluded for certain?",
+    "options": [
+      "B lies",
+      "B tells the truth",
+      "A tells the truth",
+      "A lies"
+    ],
+    "answer": 1,
+    "explanation": "If A is truthful, B is of the same type, so B is truthful. If A lies, B is of the other type, so again B is truthful. A's own type cannot be decided."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Truth and Lies",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Ravi tells the truth on Tuesdays, Thursdays and Saturdays and lies on every other day. One day he says, \"I told the truth yesterday.\" On which day of the week did he say it?",
+    "options": [
+      "Monday",
+      "Tuesday",
+      "Sunday",
+      "Wednesday"
+    ],
+    "answer": 0,
+    "explanation": "On his truthful days the day before is a lying day, so the statement would be false: impossible. On a lying day the statement must be false, so the day before must also be a lying day; only Monday (after Sunday) fits."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Truth and Lies",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Each of A and B either always tells the truth or always lies. A says, \"I am a liar or B is a truth-teller.\" What are A and B?",
+    "options": [
+      "A tells the truth and B lies",
+      "Both are truth-tellers",
+      "A lies and B tells the truth",
+      "Both are liars"
+    ],
+    "answer": 1,
+    "explanation": "If A were a liar, the first part \"I am a liar\" would make the statement true, which a liar cannot say. So A is truthful, the first part is false, and the second part must be true: B is a truth-teller."
+  }
+]

@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Seven people, including A and B, stand in a row. The number of arrangements in which A stands immediately to the left of B, with no one between them, is",
+    "options": [
+      "1440",
+      "5040",
+      "720",
+      "360"
+    ],
+    "answer": 2,
+    "explanation": "Treat A followed by B as one unit; the 6 units can be arranged in $6! = 720$ ways, and the order inside the unit is fixed."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Three vertices of a regular polygon with 12 sides are joined to form a triangle. The number of such triangles that have exactly one side in common with the polygon is",
+    "options": [
+      "96",
+      "120",
+      "108",
+      "72"
+    ],
+    "answer": 0,
+    "explanation": "Choose the common side in 12 ways; the third vertex must not be either end of that side or next to them, leaving $12 - 4 = 8$ choices, so $12 \\times 8 = 96$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The letters of the word BHAKTAPUR are arranged so that the six consonants B, H, K, T, P, R keep this same order from left to right (not necessarily next to each other). The number of such arrangements is",
+    "options": [
+      "504",
+      "126",
+      "84",
+      "252"
+    ],
+    "answer": 3,
+    "explanation": "Choose the 3 places for the vowels A, A, U in $C(9, 3) = 84$ ways and arrange them in $\\frac{3!}{2!} = 3$ ways; the consonants then fill the rest in the fixed order: $84 \\times 3 = 252$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The letters of the word SAGARMATHA are arranged in a row so that no two A's stand next to each other. The number of such arrangements is",
+    "options": [
+      "146160",
+      "25200",
+      "10800",
+      "5040"
+    ],
+    "answer": 1,
+    "explanation": "Arrange S, G, R, M, T, H in $6! = 720$ ways; the four A's go into 4 of the 7 gaps in $C(7, 4) = 35$ ways, giving $720 \\times 35 = 25200$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Four cards are chosen from an ordinary pack of 52 playing cards so that there is exactly one card of each suit. The number of such selections is",
+    "options": [
+      "270725",
+      "28561",
+      "685464",
+      "17160"
+    ],
+    "answer": 1,
+    "explanation": "One card is chosen from each suit of 13 cards, and the order of choosing does not matter: $13^4 = 28561$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Five-digit numbers are formed using each of the digits 1, 2, 3, 4 and 5 exactly once. The number of these that are divisible by 4 is",
+    "options": [
+      "30",
+      "48",
+      "18",
+      "24"
+    ],
+    "answer": 3,
+    "explanation": "The last two digits must form a multiple of 4: 12, 24, 32 or 52, which is 4 choices; the other three digits fill the first three places in $3! = 6$ ways, so $4 \\times 6 = 24$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A shopkeeper takes 6 coins from a large supply of Rs. 1, Rs. 2 and Rs. 5 coins, where coins of the same value are alike. The number of different selections of 6 coins is",
+    "options": [
+      "28",
+      "729",
+      "20",
+      "21"
+    ],
+    "answer": 0,
+    "explanation": "This is the number of non-negative solutions of $a + b + c = 6$, which is $C(6 + 2, 2) = C(8, 2) = 28$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The number of one-one functions from the set $\\{1, 2, 3\\}$ to the set $\\{a, b, c, d, e\\}$ is",
+    "options": [
+      "125",
+      "10",
+      "60",
+      "243"
+    ],
+    "answer": 2,
+    "explanation": "The images of 1, 2 and 3 must be different: $5 \\times 4 \\times 3 = P(5, 3) = 60$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Nine different books are to be tied into three bundles of 3 books each, and the bundles are not labelled. The number of ways of doing this is",
+    "options": [
+      "1680",
+      "84",
+      "560",
+      "280"
+    ],
+    "answer": 3,
+    "explanation": "Labelled bundles could be filled in $C(9, 3) \\times C(6, 3) = 1680$ ways; since the 3 bundles are not labelled, divide by $3! = 6$ to get 280."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "There are 12 points in a plane. Five of them lie on one straight line, and no three of the others, nor any two of the others with one of the five, are collinear. The number of different straight lines that pass through at least two of the points is",
+    "options": [
+      "66",
+      "56",
+      "57",
+      "52"
+    ],
+    "answer": 2,
+    "explanation": "$C(12, 2) = 66$ pairs counts the one line of the 5 points $C(5, 2) = 10$ times, so the number of lines is $66 - 10 + 1 = 57$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The greatest possible number of points of intersection of 5 circles and 4 straight lines drawn in a plane is",
+    "options": [
+      "66",
+      "46",
+      "26",
+      "56"
+    ],
+    "answer": 0,
+    "explanation": "Two circles meet in at most 2 points: $2C(5, 2) = 20$; two lines in 1 point: $C(4, 2) = 6$; a line and a circle in 2 points: $2 \\times 5 \\times 4 = 40$. Total $20 + 6 + 40 = 66$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A signal is made by hanging 9 flags one above another: 4 identical red flags, 3 identical blue flags and 2 identical green flags, all used each time. The number of different signals is",
+    "options": [
+      "362880",
+      "1260",
+      "2520",
+      "288"
+    ],
+    "answer": 1,
+    "explanation": "The number of arrangements is $\\frac{9!}{4!\\,3!\\,2!} = \\frac{362880}{288} = 1260$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Signals are made by hoisting one or more of 5 different flags one above another, where the order of the flags matters. The number of different signals is",
+    "options": [
+      "31",
+      "120",
+      "325",
+      "205"
+    ],
+    "answer": 2,
+    "explanation": "Using $k$ flags gives $P(5, k)$ signals: $5 + 20 + 60 + 120 + 120 = 325$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Eight people, including P, Q and R, sit at a round table, and arrangements that differ only by a rotation are counted as the same. The number of arrangements in which P, Q and R sit in three neighbouring seats is",
+    "options": [
+      "720",
+      "4320",
+      "1440",
+      "5040"
+    ],
+    "answer": 0,
+    "explanation": "Treat P, Q, R as one block: 6 units round a table give $(6 - 1)! = 120$ arrangements, and the block can be ordered in $3! = 6$ ways, so $720$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $P(n, 5) = 42\\,P(n, 3)$, where $P(n, r)$ is the number of permutations of $n$ different things taken $r$ at a time, then $n$ equals",
+    "options": [
+      "9",
+      "7",
+      "12",
+      "10"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{P(n, 5)}{P(n, 3)} = (n - 3)(n - 4) = 42 = 7 \\times 6$, so $n - 3 = 7$ and $n = 10$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $2 \\le r \\le n$, where $C(n, r)$ is the number of combinations of $n$ things taken $r$ at a time, the sum $C(n, r) + 2C(n, r - 1) + C(n, r - 2)$ equals",
+    "options": [
+      "$C(n + 1, r)$",
+      "$C(n + 2, r)$",
+      "$C(n + 2, r - 1)$",
+      "$2C(n + 1, r)$"
+    ],
+    "answer": 1,
+    "explanation": "Group it as $[C(n, r) + C(n, r - 1)] + [C(n, r - 1) + C(n, r - 2)] = C(n + 1, r) + C(n + 1, r - 1) = C(n + 2, r)$ by Pascal's rule twice."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The number of different 4-letter arrangements that can be made from the letters of the word BALLOON (each letter used at most as often as it appears in the word) is",
+    "options": [
+      "840",
+      "270",
+      "210",
+      "264"
+    ],
+    "answer": 1,
+    "explanation": "All different (from B, A, L, O, N): $P(5, 4) = 120$; one pair (LL or OO) with two other different letters: $2 \\times C(4, 2) \\times \\frac{4!}{2!} = 144$; LL and OO: $\\frac{4!}{2!\\,2!} = 6$. Total $270$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The number of three-digit numbers whose digits add up to 10 is",
+    "options": [
+      "55",
+      "45",
+      "63",
+      "54"
+    ],
+    "answer": 3,
+    "explanation": "With hundreds digit $a$ from 1 to 9, the other two digits add to $10 - a$, which can be done in $11 - a$ ways: $10 + 9 + \\cdots + 2 = 54$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The number of squares of all sizes whose sides lie along the lines of an ordinary $8 \\times 8$ chessboard is",
+    "options": [
+      "204",
+      "64",
+      "1296",
+      "140"
+    ],
+    "answer": 0,
+    "explanation": "There are $(9 - k)^2$ squares of side $k$, so the total is $1^2 + 2^2 + \\cdots + 8^2 = 204$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Four people take seats in a row of 9 chairs so that no two of them sit in neighbouring chairs. The number of ways of seating them is",
+    "options": [
+      "15",
+      "1440",
+      "360",
+      "3024"
+    ],
+    "answer": 2,
+    "explanation": "The 5 empty chairs leave 6 gaps, from which 4 are chosen in $C(6, 4) = 15$ ways; the 4 people can then be placed in $4! = 24$ ways, giving 360."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A committee of 4 is to be formed from 8 people, and one of the 4 members is to be named chairperson. The number of ways of doing this is",
+    "options": [
+      "70",
+      "1680",
+      "56",
+      "280"
+    ],
+    "answer": 3,
+    "explanation": "Choose the 4 members in $C(8, 4) = 70$ ways and the chairperson among them in 4 ways: $70 \\times 4 = 280$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A token moves from $(0, 0)$ to $(4, 4)$ in unit steps, each step one unit to the right or one unit up. The number of routes that do NOT pass through the point $(2, 2)$ is",
+    "options": [
+      "36",
+      "70",
+      "34",
+      "40"
+    ],
+    "answer": 2,
+    "explanation": "All routes: $C(8, 4) = 70$; routes through $(2, 2)$: $C(4, 2) \\times C(4, 2) = 36$; so $70 - 36 = 34$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A test has 6 questions, each with 4 choices. A candidate may leave any question unanswered but must answer at least one. The number of ways the candidate can fill in the test is",
+    "options": [
+      "15624",
+      "4095",
+      "15625",
+      "4096"
+    ],
+    "answer": 0,
+    "explanation": "Each question can be handled in 5 ways (4 choices or blank): $5^6 = 15625$; removing the all-blank case leaves $15624$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The highest power of 3 that divides $30!$ exactly is",
+    "options": [
+      "10",
+      "14",
+      "13",
+      "15"
+    ],
+    "answer": 1,
+    "explanation": "Count the factors of 3: $\\lfloor 30/3 \\rfloor + \\lfloor 30/9 \\rfloor + \\lfloor 30/27 \\rfloor = 10 + 3 + 1 = 14$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The numbers 1, 2, 3, 4 and 5 are arranged in a row. The number of arrangements in which 1 is not in the first place and 5 is not in the last place is",
+    "options": [
+      "72",
+      "96",
+      "78",
+      "66"
+    ],
+    "answer": 2,
+    "explanation": "By inclusion-exclusion: $5! - 4! - 4! + 3! = 120 - 24 - 24 + 6 = 78$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two squares are chosen from an ordinary $8 \\times 8$ chessboard (the order of choosing does not matter). The number of choices in which the two squares are neither in the same row nor in the same column is",
+    "options": [
+      "1568",
+      "3136",
+      "2016",
+      "1344"
+    ],
+    "answer": 0,
+    "explanation": "The first square has 64 choices and the second $7 \\times 7 = 49$; as the order does not matter, $\\frac{64 \\times 49}{2} = 1568$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The letters of the word DAUGHTER are arranged in a row. The number of arrangements in which the three vowels do NOT all come together is",
+    "options": [
+      "4320",
+      "40320",
+      "14400",
+      "36000"
+    ],
+    "answer": 3,
+    "explanation": "All arrangements: $8! = 40320$; vowels together: $6! \\times 3! = 4320$; so $40320 - 4320 = 36000$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Three different numbers are chosen from $1, 2, 3, \\ldots, 21$. The number of choices in which the sum of the three numbers is even is",
+    "options": [
+      "665",
+      "670",
+      "120",
+      "550"
+    ],
+    "answer": 1,
+    "explanation": "There are 10 even and 11 odd numbers. The sum is even for three evens, $C(10, 3) = 120$, or two odds and one even, $C(11, 2) \\times 10 = 550$; total $670$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A cricket team of 11 is to be chosen from 15 players, of whom 5 are bowlers. The number of teams that contain at least 4 bowlers is",
+    "options": [
+      "600",
+      "810",
+      "1365",
+      "210"
+    ],
+    "answer": 1,
+    "explanation": "Exactly 4 bowlers: $C(5, 4) C(10, 7) = 5 \\times 120 = 600$; all 5 bowlers: $C(10, 6) = 210$; total $810$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Six-digit numbers are formed using only the digits 1, 2 and 3, with repetition allowed. The number of them in which each of the three digits appears at least once is",
+    "options": [
+      "729",
+      "537",
+      "90",
+      "540"
+    ],
+    "answer": 3,
+    "explanation": "By inclusion-exclusion: $3^6 - 3 \\times 2^6 + 3 \\times 1^6 = 729 - 192 + 3 = 540$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The coefficient of $x^{-2}$ in the expansion of $\\left(x - \\frac{2}{x^2}\\right)^7$ is",
+    "options": [
+      "$-280$",
+      "280",
+      "$-560$",
+      "84"
+    ],
+    "answer": 0,
+    "explanation": "$T_{r+1} = C(7, r)\\, x^{7 - r} (-2)^r x^{-2r}$; $7 - 3r = -2$ gives $r = 3$, so the coefficient is $35 \\times (-8) = -280$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The coefficient of $x^6$ in the expansion of $(1 + x^2)^5 (1 + x)^4$ is",
+    "options": [
+      "70",
+      "65",
+      "75",
+      "80"
+    ],
+    "answer": 2,
+    "explanation": "Take $x^{2j}$ from the first factor and $x^k$ from the second with $2j + k = 6$: $C(5, 1)C(4, 4) + C(5, 2)C(4, 2) + C(5, 3)C(4, 0) = 5 + 60 + 10 = 75$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The coefficient of $x^5$ in $(1 + x)^{21} + (1 + x)^{22} + \\cdots + (1 + x)^{30}$, where $C(n, r)$ is the number of combinations of $n$ things taken $r$ at a time, is",
+    "options": [
+      "$C(31, 5) - C(21, 5)$",
+      "$C(30, 6) - C(20, 6)$",
+      "$C(30, 5) - C(21, 5)$",
+      "$C(31, 6) - C(21, 6)$"
+    ],
+    "answer": 3,
+    "explanation": "The sum is a geometric series equal to $\\frac{(1 + x)^{31} - (1 + x)^{21}}{x}$, so the coefficient of $x^5$ is that of $x^6$ in the numerator: $C(31, 6) - C(21, 6)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The value of $\\sum_{r=0}^{5} r^2\\, C(5, r)$, where $C(5, r)$ is a binomial coefficient, is",
+    "options": [
+      "80",
+      "160",
+      "240",
+      "120"
+    ],
+    "answer": 2,
+    "explanation": "$\\sum r^2 C(n, r) = n(n + 1)2^{n - 2}$; for $n = 5$ this is $5 \\times 6 \\times 8 = 240$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "When $x = 1$, the greatest term in the expansion of $(3 + 2x)^8$ in ascending powers of $x$ is the",
+    "options": [
+      "4th term",
+      "3rd term",
+      "5th term",
+      "6th term"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{T_{r+1}}{T_r} = \\frac{9 - r}{r} \\cdot \\frac{2}{3} \\ge 1$ only while $r \\le 3.6$, so the terms rise up to $T_4$ and fall after it."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Writing $3^{100} = 9^{50} = (10 - 1)^{50}$ and using the binomial theorem, the last two digits of $3^{100}$ are",
+    "options": [
+      "49",
+      "01",
+      "43",
+      "81"
+    ],
+    "answer": 1,
+    "explanation": "$(10 - 1)^{50} = 1 - 50 \\times 10 + (\\text{multiples of } 100)$, and $1 - 500 \\equiv 1 \\pmod{100}$, so the number ends in 01."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Using the binomial theorem, the value of $(1.02)^8$ correct to three decimal places is",
+    "options": [
+      "1.160",
+      "1.168",
+      "1.172",
+      "1.176"
+    ],
+    "answer": 2,
+    "explanation": "$(1 + 0.02)^8 = 1 + 8(0.02) + 28(0.0004) + 56(0.000008) + \\cdots = 1 + 0.16 + 0.0112 + 0.000448 + \\cdots \\approx 1.172$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $|x| < 1$, the coefficient of $x^3$ in the expansion of $\\frac{1 + x}{(1 - x)^2}$ is",
+    "options": [
+      "7",
+      "4",
+      "6",
+      "8"
+    ],
+    "answer": 0,
+    "explanation": "$(1 - x)^{-2} = 1 + 2x + 3x^2 + 4x^3 + \\cdots$; multiplying by $1 + x$, the coefficient of $x^3$ is $4 + 3 = 7$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The binomial expansion of $(2 + 3x)^{-1}$ in ascending powers of $x$ is valid only when",
+    "options": [
+      "$|x| < \\frac{3}{2}$",
+      "$|x| < 1$",
+      "$|x| < \\frac{1}{3}$",
+      "$|x| < \\frac{2}{3}$"
+    ],
+    "answer": 3,
+    "explanation": "$(2 + 3x)^{-1} = \\frac{1}{2}\\left(1 + \\frac{3x}{2}\\right)^{-1}$, which needs $\\left|\\frac{3x}{2}\\right| < 1$, that is $|x| < \\frac{2}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Taking only the first two terms of the binomial expansion, the value of $\\sqrt[3]{1001}$ correct to four decimal places is",
+    "options": [
+      "10.0010",
+      "10.0033",
+      "10.0333",
+      "10.0300"
+    ],
+    "answer": 1,
+    "explanation": "$\\sqrt[3]{1001} = 10(1 + 0.001)^{1/3} \\approx 10\\left(1 + \\frac{0.001}{3}\\right) = 10.0033$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The term independent of $x$ in the expansion of $(1 + x)^4 \\left(1 + \\frac{1}{x}\\right)^5$ is",
+    "options": [
+      "252",
+      "126",
+      "120",
+      "210"
+    ],
+    "answer": 1,
+    "explanation": "The constant term is $\\sum_k C(4, k)C(5, k) = 1 + 20 + 60 + 40 + 5 = 126$ (equal to $C(9, 4)$)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In the expansion of $(1 + x)^{43}$, the coefficients of the $(2r + 1)$th term and the $(r + 2)$th term are equal, and these are two different terms. Then $r$ equals",
+    "options": [
+      "13",
+      "15",
+      "21",
+      "14"
+    ],
+    "answer": 3,
+    "explanation": "The coefficients are $C(43, 2r)$ and $C(43, r + 1)$; for different terms they are equal when $2r + (r + 1) = 43$, so $r = 14$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The coefficient of $x^{10}$ in the expansion of $(1 + x)(1 - x)^{10}$ is",
+    "options": [
+      "$-9$",
+      "11",
+      "$-11$",
+      "9"
+    ],
+    "answer": 0,
+    "explanation": "It is $C(10, 10) + (-1)^9 C(10, 9) = 1 - 10 = -9$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "After simplification, the coefficient of $x^3$ in $\\left(x + \\sqrt{x^2 - 1}\\right)^5 + \\left(x - \\sqrt{x^2 - 1}\\right)^5$ is",
+    "options": [
+      "40",
+      "$-20$",
+      "$-40$",
+      "32"
+    ],
+    "answer": 2,
+    "explanation": "Only the even powers of $\\sqrt{x^2 - 1}$ remain: $2[x^5 + 10x^3(x^2 - 1) + 5x(x^2 - 1)^2] = 32x^5 - 40x^3 + 10x$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The integer part of $(2 + \\sqrt{3})^4$ is",
+    "options": [
+      "194",
+      "192",
+      "195",
+      "193"
+    ],
+    "answer": 3,
+    "explanation": "$(2 + \\sqrt{3})^4 + (2 - \\sqrt{3})^4 = 194$ by the binomial theorem, and $0 < (2 - \\sqrt{3})^4 < 1$, so the integer part is $194 - 1 = 193$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In the expansion of $\\left(ax + \\frac{1}{x}\\right)^n$, where $a$ is real, the 4th term does not contain $x$ and is equal to $\\frac{5}{2}$. Then $a$ equals",
+    "options": [
+      "2",
+      "$\\frac{1}{4}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{1}{8}$"
+    ],
+    "answer": 2,
+    "explanation": "$T_4 = C(n, 3)\\, a^{n - 3} x^{n - 6}$ is free of $x$ only for $n = 6$; then $20a^3 = \\frac{5}{2}$, so $a^3 = \\frac{1}{8}$ and $a = \\frac{1}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In the expansion of $(x + a)^n$, let $P$ be the sum of the odd-numbered terms (1st, 3rd, 5th, ...) and $Q$ the sum of the even-numbered terms (2nd, 4th, ...). Then $P^2 - Q^2$ equals",
+    "options": [
+      "$(x^2 - a^2)^n$",
+      "$(x^2 + a^2)^n$",
+      "$(x - a)^{2n}$",
+      "$(x + a)^{2n} - (x - a)^{2n}$"
+    ],
+    "answer": 0,
+    "explanation": "$P + Q = (x + a)^n$ and $P - Q = (x - a)^n$, so $P^2 - Q^2 = (P + Q)(P - Q) = (x^2 - a^2)^n$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Comparing the numbers with the help of the binomial theorem, which statement is correct?",
+    "options": [
+      "$101^{50} < 99^{50} + 100^{50}$",
+      "$101^{50} > 99^{50} + 100^{50}$",
+      "$101^{50} = 99^{50} + 100^{50}$",
+      "$101^{50} > 2 \\times 100^{50}$"
+    ],
+    "answer": 1,
+    "explanation": "$101^{50} - 99^{50} = 2[C(50, 1)100^{49} + C(50, 3)100^{47} + \\cdots] > 2 \\times 50 \\times 100^{49} = 100^{50}$, so $101^{50} > 99^{50} + 100^{50}$ (while $1.01^{50} < 2$)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The value of $\\sum_{r=1}^{10} r \\cdot \\frac{C(10, r)}{C(10, r - 1)}$, where $C(10, r)$ is a binomial coefficient, is",
+    "options": [
+      "45",
+      "110",
+      "55",
+      "65"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{C(n, r)}{C(n, r - 1)} = \\frac{n - r + 1}{r}$, so each term is $11 - r$, and the sum is $10 + 9 + \\cdots + 1 = 55$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The value of $C(5, 0)C(5, 1) + C(5, 1)C(5, 2) + C(5, 2)C(5, 3) + C(5, 3)C(5, 4) + C(5, 4)C(5, 5)$ is",
+    "options": [
+      "210",
+      "252",
+      "120",
+      "126"
+    ],
+    "answer": 0,
+    "explanation": "The sum equals $C(10, 4)$ (compare coefficients of $x^4$ in $(1 + x)^5 (x + 1)^5$): $5 + 50 + 100 + 50 + 5 = 210$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For $|x| < 1$, the coefficient of $x^r$ in the expansion of $(1 - x)^{-2}$ is",
+    "options": [
+      "$(-1)^r (r + 1)$",
+      "$r$",
+      "$2r$",
+      "$r + 1$"
+    ],
+    "answer": 3,
+    "explanation": "$(1 - x)^{-2} = 1 + 2x + 3x^2 + 4x^3 + \\cdots$, so the coefficient of $x^r$ is $r + 1$, with every sign positive."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The 3rd term from the end in the expansion of $\\left(2x - \\frac{1}{x}\\right)^7$ is",
+    "options": [
+      "$\\frac{84}{x^3}$",
+      "$-\\frac{84}{x^3}$",
+      "$672x^3$",
+      "$-560x$"
+    ],
+    "answer": 1,
+    "explanation": "There are 8 terms, so the 3rd from the end is $T_6 = C(7, 5)(2x)^2\\left(-\\frac{1}{x}\\right)^5 = 21 \\times 4 \\times (-1)\\, x^{-3} = -\\frac{84}{x^3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $x > 0$, the coefficient of $x$ in the expansion of $\\left(\\sqrt{x} + \\frac{1}{2\\sqrt[4]{x}}\\right)^8$ is",
+    "options": [
+      "70",
+      "$\\frac{35}{8}$",
+      "$\\frac{35}{4}$",
+      "7"
+    ],
+    "answer": 1,
+    "explanation": "$T_{r+1} = C(8, r)\\left(\\frac{1}{2}\\right)^r x^{\\frac{8 - r}{2} - \\frac{r}{4}}$; $\\frac{16 - 3r}{4} = 1$ gives $r = 4$, so the coefficient is $\\frac{70}{16} = \\frac{35}{8}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In the expansion of $(a + b)^n$ in descending powers of $a$, the $(r + 1)$th term is",
+    "options": [
+      "$C(n, r + 1)\\, a^{n - r - 1} b^{r + 1}$",
+      "$C(n, r - 1)\\, a^{n - r + 1} b^{r - 1}$",
+      "$C(n, r)\\, a^{r} b^{n - r}$",
+      "$C(n, r)\\, a^{n - r} b^{r}$"
+    ],
+    "answer": 3,
+    "explanation": "The general term is $T_{r+1} = C(n, r)\\, a^{n - r} b^r$, for $r = 0, 1, \\ldots, n$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The expansion of $(x + y)^n$ has 13 terms. Its middle term is the",
+    "options": [
+      "7th term",
+      "6th term",
+      "8th term",
+      "6th and 7th terms"
+    ],
+    "answer": 0,
+    "explanation": "13 terms means $n = 12$, which is even, so there is one middle term, $T_{\\frac{12}{2} + 1} = T_7$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In the expansion of $(1 + x)^n$, the coefficients of $x^p$ and $x^q$ are equal, where $p \\ne q$. Then",
+    "options": [
+      "$p - q = n$",
+      "$p + q = n + 1$",
+      "$p + q = n$",
+      "$p = q + 1$"
+    ],
+    "answer": 2,
+    "explanation": "$C(n, p) = C(n, q)$ with $p \\ne q$ is possible only when $q = n - p$, so $p + q = n$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The coefficient of $x^{50}$ in $(1 + x)^{1000} + 2x(1 + x)^{999} + 3x^2(1 + x)^{998} + \\cdots + 1001x^{1000}$, where $C(n, r)$ is a binomial coefficient, is",
+    "options": [
+      "$C(1001, 50)$",
+      "$C(1000, 50)$",
+      "$C(1002, 51)$",
+      "$C(1002, 50)$"
+    ],
+    "answer": 3,
+    "explanation": "The sum is $\\sum_{k=0}^{1000} (k + 1)x^k(1 + x)^{1000 - k}$, which equals $(1 + x)^{1002} - (\\text{terms of degree above } 1000)$ after summing the arithmetic-geometric series, so the coefficient of $x^{50}$ is $C(1002, 50)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the expansion of $(1 + x)^{-2}$ for $|x| < 1$ is NOT correct?",
+    "options": [
+      "It has infinitely many terms",
+      "The coefficient of $x^r$ is $(-1)^r (r + 1)$",
+      "Putting $x = 1$ shows that its coefficients add up to $\\frac{1}{4}$",
+      "Its first two terms are $1 - 2x$"
+    ],
+    "answer": 2,
+    "explanation": "The expansion $1 - 2x + 3x^2 - 4x^3 + \\cdots$ holds only for $|x| < 1$, so $x = 1$ may not be put in (the series $1 - 2 + 3 - \\cdots$ does not converge); the other three statements are true."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $|x| < 1$, the coefficient of $x^4$ in the expansion of $\\left(\\frac{1 + x}{1 - x}\\right)^2$ is",
+    "options": [
+      "16",
+      "9",
+      "12",
+      "25"
+    ],
+    "answer": 0,
+    "explanation": "$(1 + 2x + x^2)(1 + 2x + 3x^2 + 4x^3 + 5x^4 + \\cdots)$ gives the coefficient of $x^4$ as $5 + 2 \\times 4 + 3 = 16$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In the expansion of $(1 + x)^{15}$, the terms with the greatest binomial coefficient are the",
+    "options": [
+      "7th and 8th terms",
+      "8th and 9th terms",
+      "8th term only",
+      "9th and 10th terms"
+    ],
+    "answer": 1,
+    "explanation": "For odd $n = 15$ the greatest coefficients are $C(15, 7) = C(15, 8)$, which belong to $T_8$ and $T_9$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Three fair dice are thrown together. The probability that the sum of the numbers shown is 10 is",
+    "options": [
+      "$\\frac{5}{36}$",
+      "$\\frac{1}{6}$",
+      "$\\frac{1}{8}$",
+      "$\\frac{25}{216}$"
+    ],
+    "answer": 2,
+    "explanation": "The number of outcomes with sum 10 is 27 out of $6^3 = 216$, so the probability is $\\frac{27}{216} = \\frac{1}{8}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A point is chosen at random inside a circle of radius 2. The probability that it lies within a distance 1 of the centre is",
+    "options": [
+      "$\\frac{1}{4}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{3}{4}$",
+      "$\\frac{1}{8}$"
+    ],
+    "answer": 0,
+    "explanation": "The probability is the ratio of areas: $\\frac{\\pi \\cdot 1^2}{\\pi \\cdot 2^2} = \\frac{1}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two numbers $x$ and $y$ are chosen independently and uniformly at random from the interval $[0, 1]$. The probability that $x + y < \\frac{1}{2}$ is",
+    "options": [
+      "$\\frac{1}{4}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{1}{16}$",
+      "$\\frac{1}{8}$"
+    ],
+    "answer": 3,
+    "explanation": "In the unit square the region $x + y < \\frac{1}{2}$ is a right triangle with legs $\\frac{1}{2}$, of area $\\frac{1}{2} \\times \\frac{1}{2} \\times \\frac{1}{2} = \\frac{1}{8}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A man throws a fair die and announces whether or not it shows a six. He tells the truth 3 times out of 4. He announces that it is a six. The probability that it really is a six is",
+    "options": [
+      "$\\frac{1}{8}$",
+      "$\\frac{3}{8}$",
+      "$\\frac{3}{4}$",
+      "$\\frac{1}{6}$"
+    ],
+    "answer": 1,
+    "explanation": "By Bayes' theorem: $\\frac{\\frac{1}{6} \\cdot \\frac{3}{4}}{\\frac{1}{6} \\cdot \\frac{3}{4} + \\frac{5}{6} \\cdot \\frac{1}{4}} = \\frac{3}{3 + 5} = \\frac{3}{8}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A tells the truth in 80% of cases and B in 75% of cases, independently of each other. The probability that they contradict each other when stating the same fact is",
+    "options": [
+      "$\\frac{13}{20}$",
+      "$\\frac{7}{20}$",
+      "$\\frac{3}{5}$",
+      "$\\frac{1}{5}$"
+    ],
+    "answer": 1,
+    "explanation": "They contradict when exactly one tells the truth: $0.8 \\times 0.25 + 0.2 \\times 0.75 = 0.2 + 0.15 = 0.35 = \\frac{7}{20}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Five cards are drawn together at random from a well-shuffled pack of 52 playing cards. The probability that all five are spades is",
+    "options": [
+      "$\\frac{1}{1024}$",
+      "$\\frac{1}{66640}$",
+      "$\\frac{33}{6664}$",
+      "$\\frac{33}{66640}$"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{C(13, 5)}{C(52, 5)} = \\frac{1287}{2598960} = \\frac{33}{66640}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two fair dice are thrown again and again until a sum of 7 or a sum of 8 appears. The probability that a sum of 7 appears before a sum of 8 is",
+    "options": [
+      "$\\frac{6}{11}$",
+      "$\\frac{5}{11}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{1}{6}$"
+    ],
+    "answer": 0,
+    "explanation": "Only the deciding throw matters: sum 7 has 6 outcomes and sum 8 has 5, so the probability is $\\frac{6}{6 + 5} = \\frac{6}{11}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Two fair dice are thrown. The expected value of the sum of the two numbers shown is",
+    "options": [
+      "6",
+      "$\\frac{7}{2}$",
+      "7",
+      "8"
+    ],
+    "answer": 2,
+    "explanation": "Each die has expected value $\\frac{1 + 2 + \\cdots + 6}{6} = \\frac{7}{2}$, so the sum has expected value $\\frac{7}{2} + \\frac{7}{2} = 7$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A random variable $X$ takes the values 1, 2 and 3 with $P(X = x) = kx^2$. The value of $k$ is",
+    "options": [
+      "$\\frac{1}{6}$",
+      "$\\frac{1}{12}$",
+      "$\\frac{1}{36}$",
+      "$\\frac{1}{14}$"
+    ],
+    "answer": 3,
+    "explanation": "The probabilities add to 1: $k(1 + 4 + 9) = 14k = 1$, so $k = \\frac{1}{14}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A binomial distribution has 5 trials, and the sum of its mean and its variance is 4.8. The probability of success in each trial is",
+    "options": [
+      "$\\frac{1}{5}$",
+      "$\\frac{3}{5}$",
+      "$\\frac{4}{5}$",
+      "$\\frac{2}{5}$"
+    ],
+    "answer": 2,
+    "explanation": "$5p + 5p(1 - p) = 4.8$ gives $5p^2 - 10p + 4.8 = 0$, so $p = 0.8$ or $1.2$; only $p = 0.8 = \\frac{4}{5}$ is a probability."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "$A$ and $B$ are independent events with $P(A) = 0.35$ and $P(B) = 0.6$. The value of $P(A \\mid B')$ is",
+    "options": [
+      "0.35",
+      "0.14",
+      "0.875",
+      "0.65"
+    ],
+    "answer": 0,
+    "explanation": "If $A$ and $B$ are independent, so are $A$ and $B'$, hence $P(A \\mid B') = P(A) = 0.35$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Two cards are drawn one after the other, without replacement, from a pack of 52 playing cards. Given that the first card is a spade, the probability that the second card is also a spade is",
+    "options": [
+      "$\\frac{1}{4}$",
+      "$\\frac{4}{17}$",
+      "$\\frac{1}{17}$",
+      "$\\frac{3}{13}$"
+    ],
+    "answer": 1,
+    "explanation": "After one spade is removed, 12 spades are left among 51 cards: $\\frac{12}{51} = \\frac{4}{17}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A fair coin is tossed repeatedly until the first head appears. The probability that the first head appears on an even-numbered toss is",
+    "options": [
+      "$\\frac{1}{2}$",
+      "$\\frac{2}{3}$",
+      "$\\frac{1}{3}$",
+      "$\\frac{1}{4}$"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{1}{4} + \\frac{1}{16} + \\frac{1}{64} + \\cdots = \\frac{1/4}{1 - 1/4} = \\frac{1}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Four letters are put at random into their four addressed envelopes, one letter in each envelope. The probability that exactly one letter goes into its correct envelope is",
+    "options": [
+      "$\\frac{1}{3}$",
+      "$\\frac{3}{8}$",
+      "$\\frac{1}{4}$",
+      "$\\frac{1}{6}$"
+    ],
+    "answer": 0,
+    "explanation": "Choose the correct letter in 4 ways; the other 3 must all be wrong, which happens in 2 ways; so $\\frac{4 \\times 2}{4!} = \\frac{8}{24} = \\frac{1}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Three different numbers are chosen at random from $1, 2, 3, \\ldots, 20$. The probability that they can be arranged to form an arithmetic progression is",
+    "options": [
+      "$\\frac{1}{19}$",
+      "$\\frac{3}{19}$",
+      "$\\frac{9}{190}$",
+      "$\\frac{3}{38}$"
+    ],
+    "answer": 3,
+    "explanation": "The first and third numbers (smallest and largest) must have the same parity, and the middle one is then fixed: $2C(10, 2) = 90$ choices out of $C(20, 3) = 1140$, so $\\frac{90}{1140} = \\frac{3}{38}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A number is chosen at random from 1 to 100. The probability that it is a perfect square or a perfect cube is",
+    "options": [
+      "$\\frac{7}{50}$",
+      "$\\frac{3}{25}$",
+      "$\\frac{1}{10}$",
+      "$\\frac{1}{25}$"
+    ],
+    "answer": 1,
+    "explanation": "There are 10 squares and 4 cubes, and 1 and 64 are both, so $10 + 4 - 2 = 12$ numbers: $\\frac{12}{100} = \\frac{3}{25}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$A$, $B$ and $C$ are mutually exclusive and exhaustive events with $P(A) = 2P(B) = 3P(C)$. The value of $P(A)$ is",
+    "options": [
+      "$\\frac{3}{11}$",
+      "$\\frac{6}{11}$",
+      "$\\frac{2}{11}$",
+      "$\\frac{1}{2}$"
+    ],
+    "answer": 1,
+    "explanation": "Put $P(A) = k$: then $k + \\frac{k}{2} + \\frac{k}{3} = 1$, so $\\frac{11k}{6} = 1$ and $k = \\frac{6}{11}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The odds in favour of an event $A$ are $2 : 3$ and the odds against an independent event $B$ are $3 : 4$. The probability that at least one of $A$ and $B$ happens is",
+    "options": [
+      "$\\frac{8}{35}$",
+      "$\\frac{9}{35}$",
+      "$\\frac{18}{35}$",
+      "$\\frac{26}{35}$"
+    ],
+    "answer": 3,
+    "explanation": "$P(A) = \\frac{2}{5}$ and $P(B) = \\frac{4}{7}$, so the probability is $1 - \\frac{3}{5} \\cdot \\frac{3}{7} = 1 - \\frac{9}{35} = \\frac{26}{35}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A fair die is thrown again and again until a six appears. The expected number of throws needed is",
+    "options": [
+      "6",
+      "5",
+      "$\\frac{7}{2}$",
+      "36"
+    ],
+    "answer": 0,
+    "explanation": "The number of throws is geometric with $p = \\frac{1}{6}$, and its mean is $\\frac{1}{p} = 6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A fair coin is tossed 100 times. The standard deviation of the number of heads is",
+    "options": [
+      "25",
+      "50",
+      "5",
+      "10"
+    ],
+    "answer": 2,
+    "explanation": "Variance $= npq = 100 \\times \\frac{1}{2} \\times \\frac{1}{2} = 25$, so the standard deviation is $\\sqrt{25} = 5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Six people sit at random round a circular table with six seats. The probability that two particular people sit next to each other is",
+    "options": [
+      "$\\frac{1}{3}$",
+      "$\\frac{1}{5}$",
+      "$\\frac{1}{15}$",
+      "$\\frac{2}{5}$"
+    ],
+    "answer": 3,
+    "explanation": "Seat the first of the two anywhere; of the 5 seats left for the second, 2 are next to the first, so the probability is $\\frac{2}{5}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The probability that a student passes Mathematics is $\\frac{2}{3}$, that he passes both Mathematics and English is $\\frac{14}{45}$, and that he passes at least one of them is $\\frac{4}{5}$. The probability that he passes English is",
+    "options": [
+      "$\\frac{5}{9}$",
+      "$\\frac{2}{9}$",
+      "$\\frac{4}{9}$",
+      "$\\frac{1}{3}$"
+    ],
+    "answer": 2,
+    "explanation": "$P(E) = P(M \\cup E) - P(M) + P(M \\cap E) = \\frac{36}{45} - \\frac{30}{45} + \\frac{14}{45} = \\frac{20}{45} = \\frac{4}{9}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Two fair dice are thrown. The probability that the two numbers shown differ by exactly 2 is",
+    "options": [
+      "$\\frac{2}{9}$",
+      "$\\frac{1}{9}$",
+      "$\\frac{1}{6}$",
+      "$\\frac{5}{18}$"
+    ],
+    "answer": 0,
+    "explanation": "The pairs are (1, 3), (2, 4), (3, 5), (4, 6) and their reverses, 8 outcomes out of 36: $\\frac{8}{36} = \\frac{2}{9}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For events $A$ and $B$, $P(A) = \\frac{1}{4}$, $P(B \\mid A) = \\frac{1}{2}$ and $P(A \\mid B) = \\frac{1}{4}$. Which statement is NOT correct?",
+    "options": [
+      "$A$ and $B$ are independent",
+      "$A$ and $B$ are mutually exclusive",
+      "$P(A' \\mid B) = \\frac{3}{4}$",
+      "$P(B) = \\frac{1}{2}$"
+    ],
+    "answer": 1,
+    "explanation": "$P(A \\cap B) = \\frac{1}{4} \\cdot \\frac{1}{2} = \\frac{1}{8}$, so $P(B) = \\frac{1/8}{1/4} = \\frac{1}{2}$ and $P(A)P(B) = \\frac{1}{8}$: the events are independent, and since $P(A \\cap B) \\ne 0$ they are not mutually exclusive."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Assertion: If $A$ and $B$ are mutually exclusive events with $P(B) > 0$, then $P(A \\mid B) = 0$. Reason: For mutually exclusive events, $P(A \\cap B) = 0$.",
+    "options": [
+      "Both are true, but the reason does not explain the assertion",
+      "The assertion is true, but the reason is false",
+      "Both are true, and the reason explains the assertion",
+      "The assertion is false, but the reason is true"
+    ],
+    "answer": 2,
+    "explanation": "$P(A \\mid B) = \\frac{P(A \\cap B)}{P(B)}$, and mutually exclusive events have $P(A \\cap B) = 0$, so the reason gives the assertion directly."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Three cards are drawn one at a time, with replacement, from a pack of 52 playing cards. The probability that exactly one of them is an ace is",
+    "options": [
+      "$\\frac{432}{2197}$",
+      "$\\frac{144}{2197}$",
+      "$\\frac{1}{13}$",
+      "$\\frac{3}{13}$"
+    ],
+    "answer": 0,
+    "explanation": "Binomial with $n = 3$, $p = \\frac{1}{13}$: $3 \\times \\frac{1}{13} \\times \\left(\\frac{12}{13}\\right)^2 = \\frac{432}{2197}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A bag has 4 white and 6 red balls. A ball is drawn at random, its colour is noted, and it is put back together with 2 more balls of the same colour. A second ball is then drawn at random. The probability that the second ball is white is",
+    "options": [
+      "$\\frac{1}{3}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{3}{10}$",
+      "$\\frac{2}{5}$"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{4}{10} \\cdot \\frac{6}{12} + \\frac{6}{10} \\cdot \\frac{4}{12} = \\frac{24 + 24}{120} = \\frac{2}{5}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A random variable $X$ takes the values $-1$, 0 and 2 with probabilities 0.3, 0.2 and 0.5. The value of $E(X^2)$ is",
+    "options": [
+      "0.7",
+      "2.3",
+      "1.81",
+      "0.49"
+    ],
+    "answer": 1,
+    "explanation": "$E(X^2) = (-1)^2(0.3) + 0^2(0.2) + 2^2(0.5) = 0.3 + 2 = 2.3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A fair die is thrown twice; the first number is $p$ and the second is $q$. The probability that the equation $x^2 + px + q = 0$ has real roots (equal roots included) is",
+    "options": [
+      "$\\frac{17}{36}$",
+      "$\\frac{19}{36}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{5}{9}$"
+    ],
+    "answer": 1,
+    "explanation": "Real roots need $p^2 \\ge 4q$: $p = 2$ gives 1 value of $q$, $p = 3$ gives 2, $p = 4$ gives 4, and $p = 5, 6$ give 6 each; $1 + 2 + 4 + 6 + 6 = 19$ out of 36."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Two fair dice are thrown. The probability that the sum of the numbers shown is a multiple of 4 is",
+    "options": [
+      "$\\frac{1}{3}$",
+      "$\\frac{2}{9}$",
+      "$\\frac{1}{6}$",
+      "$\\frac{1}{4}$"
+    ],
+    "answer": 3,
+    "explanation": "Sums 4, 8 and 12 occur in $3 + 5 + 1 = 9$ ways out of 36, so the probability is $\\frac{9}{36} = \\frac{1}{4}$."
+  }
+]

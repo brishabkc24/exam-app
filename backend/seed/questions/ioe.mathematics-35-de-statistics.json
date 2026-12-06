@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of the following differential equations has order 2 and degree 3?",
+    "options": [
+      "$\\frac{d^3y}{dx^3} + \\left(\\frac{dy}{dx}\\right)^2 = 0$",
+      "$\\left(\\frac{d^2y}{dx^2}\\right)^3 + \\frac{dy}{dx} = x$",
+      "$\\left(\\frac{dy}{dx}\\right)^3 + y = \\frac{d^2y}{dx^2}$",
+      "$\\frac{d^2y}{dx^2} = \\left(1 + \\frac{dy}{dx}\\right)^3$"
+    ],
+    "answer": 1,
+    "explanation": "The order is that of the highest derivative and the degree is the power of that derivative. Only in $\\left(\\frac{d^2y}{dx^2}\\right)^3 + \\frac{dy}{dx} = x$ is the highest derivative the second one, raised to the power 3; the others have degree 1."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The order and degree of the differential equation $\\left(\\frac{d^3y}{dx^3}\\right)^{\\frac{1}{2}} = \\left(\\frac{dy}{dx}\\right)^{\\frac{1}{3}}$ are respectively",
+    "options": [
+      "3 and 2",
+      "3 and 6",
+      "3 and 3",
+      "1 and 2"
+    ],
+    "answer": 2,
+    "explanation": "Raising both sides to the power 6 clears the fractional powers: $\\left(\\frac{d^3y}{dx^3}\\right)^3 = \\left(\\frac{dy}{dx}\\right)^2$. The highest derivative is the third, and it appears to the power 3."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The general solution of a differential equation of order 3 contains how many independent arbitrary constants?",
+    "options": [
+      "1",
+      "3",
+      "2",
+      "4"
+    ],
+    "answer": 1,
+    "explanation": "The general solution of an equation of order $n$ contains exactly $n$ independent arbitrary constants, so here 3."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A particular solution of a differential equation is obtained from its general solution by",
+    "options": [
+      "differentiating it once more",
+      "adding one more arbitrary constant",
+      "squaring both sides of it",
+      "giving particular values to the arbitrary constants"
+    ],
+    "answer": 3,
+    "explanation": "A particular solution has no arbitrary constants; it comes from the general solution when the constants are given definite values, usually from given conditions."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Eliminating the arbitrary constants $A$ and $B$ from $y = A\\cos 3x + B\\sin 3x$ gives the differential equation",
+    "options": [
+      "$\\frac{d^2y}{dx^2} - 9y = 0$",
+      "$\\frac{d^2y}{dx^2} + 9y = 0$",
+      "$\\frac{d^2y}{dx^2} + 3y = 0$",
+      "$\\frac{d^2y}{dx^2} + 9\\frac{dy}{dx} = 0$"
+    ],
+    "answer": 1,
+    "explanation": "$\\frac{dy}{dx} = -3A\\sin 3x + 3B\\cos 3x$ and $\\frac{d^2y}{dx^2} = -9(A\\cos 3x + B\\sin 3x) = -9y$, so $\\frac{d^2y}{dx^2} + 9y = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The differential equation of all circles whose centres lie on the $x$-axis (with both the centre and the radius arbitrary) is",
+    "options": [
+      "$y \\frac{d^2y}{dx^2} + \\left(\\frac{dy}{dx}\\right)^2 - 1 = 0$",
+      "$y \\frac{d^2y}{dx^2} + \\frac{dy}{dx} + 1 = 0$",
+      "$x + y \\frac{dy}{dx} = 0$",
+      "$y \\frac{d^2y}{dx^2} + \\left(\\frac{dy}{dx}\\right)^2 + 1 = 0$"
+    ],
+    "answer": 3,
+    "explanation": "The circles are $(x - h)^2 + y^2 = a^2$. Differentiating, $(x - h) + y \\frac{dy}{dx} = 0$; differentiating again, $1 + \\left(\\frac{dy}{dx}\\right)^2 + y \\frac{d^2y}{dx^2} = 0$, which is free of $h$ and $a$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which differential equation has $y = Ae^{x} + Be^{2x}$, with $A$ and $B$ arbitrary constants, as its general solution?",
+    "options": [
+      "$\\frac{d^2y}{dx^2} + 3\\frac{dy}{dx} + 2y = 0$",
+      "$\\frac{d^2y}{dx^2} - 3\\frac{dy}{dx} - 2y = 0$",
+      "$\\frac{d^2y}{dx^2} - 3\\frac{dy}{dx} + 2y = 0$",
+      "$\\frac{d^2y}{dx^2} - 2\\frac{dy}{dx} + y = 0$"
+    ],
+    "answer": 2,
+    "explanation": "The exponents 1 and 2 must be the roots of the auxiliary equation $m^2 - 3m + 2 = 0$, which gives $\\frac{d^2y}{dx^2} - 3\\frac{dy}{dx} + 2y = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Every curve of a second family meets each hyperbola $x^2 - y^2 = c$ at right angles. That second family is",
+    "options": [
+      "$x^2 + y^2 = k$",
+      "$xy = k$",
+      "$y = kx$",
+      "$x^2 + 2y^2 = k$"
+    ],
+    "answer": 1,
+    "explanation": "For $x^2 - y^2 = c$, $\\frac{dy}{dx} = \\frac{x}{y}$, so the perpendicular curves satisfy $\\frac{dy}{dx} = -\\frac{y}{x}$, that is $\\frac{dy}{y} = -\\frac{dx}{x}$, giving $xy = k$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The general solution of $\\frac{dy}{dx} = \\frac{\\cos x}{\\sin y}$ is",
+    "options": [
+      "$\\sin x + \\cos y = C$",
+      "$\\sin x - \\cos y = C$",
+      "$\\cos x + \\sin y = C$",
+      "$\\sin y = \\sin x + C$"
+    ],
+    "answer": 0,
+    "explanation": "Separating, $\\sin y\\,dy = \\cos x\\,dx$, so $-\\cos y = \\sin x - C$, that is $\\sin x + \\cos y = C$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The general solution of $x\\,dy + y\\,dx = 0$ is",
+    "options": [
+      "$y = Cx$",
+      "$x + y = C$",
+      "$xy = C$",
+      "$x^2 + y^2 = C$"
+    ],
+    "answer": 2,
+    "explanation": "$x\\,dy + y\\,dx$ is the differential of $xy$, so $d(xy) = 0$ and $xy = C$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For $x > 0$, the solution of $\\frac{dy}{dx} = \\frac{y}{x(x + 1)}$ with $y(1) = 1$ has $y(3)$ equal to",
+    "options": [
+      "1.5",
+      "0.75",
+      "2",
+      "3"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{dy}{y} = \\left(\\frac{1}{x} - \\frac{1}{x + 1}\\right)dx$ gives $y = \\frac{Cx}{x + 1}$; $y(1) = 1$ gives $C = 2$, so $y(3) = \\frac{6}{4} = \\frac{3}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $0 < x < \\frac{\\pi}{2}$ and $0 < y < \\frac{\\pi}{2}$, the general solution of $\\sec^2 x\\tan y\\,dx + \\sec^2 y\\tan x\\,dy = 0$ is",
+    "options": [
+      "$\\tan x = C\\tan y$",
+      "$\\tan x + \\tan y = C$",
+      "$\\tan x\\tan y = C$",
+      "$\\sin x\\sin y = C$"
+    ],
+    "answer": 2,
+    "explanation": "Dividing by $\\tan x\\tan y$: $\\frac{\\sec^2 x}{\\tan x}dx + \\frac{\\sec^2 y}{\\tan y}dy = 0$, so $\\ln\\tan x + \\ln\\tan y = \\ln C$, that is $\\tan x\\tan y = C$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Using the substitution $x + y = v$, the general solution of $\\frac{dy}{dx} = (x + y)^2$ is",
+    "options": [
+      "$\\tan^{-1}(x + y) = y + C$",
+      "$x + y = \\tan x + C$",
+      "$\\tan^{-1}(x + y) = x + y + C$",
+      "$\\tan^{-1}(x + y) = x + C$"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{dv}{dx} = 1 + \\frac{dy}{dx} = 1 + v^2$, so $\\frac{dv}{1 + v^2} = dx$ and $\\tan^{-1}v = x + C$, that is $\\tan^{-1}(x + y) = x + C$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $x > 0$ and $y > 0$, the general solution of $\\frac{dy}{dx} = \\frac{y}{x} + \\frac{x}{y}$ is",
+    "options": [
+      "$y^2 = x^2(\\ln x + C)$",
+      "$y^2 = x^2(2\\ln x + C)$",
+      "$y^2 = 2x^2\\ln x + C$",
+      "$y = x(\\ln x + C)$"
+    ],
+    "answer": 1,
+    "explanation": "Put $y = vx$: $v + x\\frac{dv}{dx} = v + \\frac{1}{v}$, so $v\\,dv = \\frac{dx}{x}$ and $\\frac{v^2}{2} = \\ln x + \\frac{C}{2}$; hence $y^2 = x^2(2\\ln x + C)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For $x > 0$, the general solution of $x \\frac{dy}{dx} = y + xe^{\\frac{y}{x}}$ is",
+    "options": [
+      "$e^{\\frac{y}{x}} + \\ln x = C$",
+      "$e^{-\\frac{y}{x}} = \\ln x + C$",
+      "$e^{-\\frac{y}{x}} + \\ln x = C$",
+      "$e^{\\frac{y}{x}} = \\ln x + C$"
+    ],
+    "answer": 2,
+    "explanation": "With $y = vx$: $x\\frac{dv}{dx} = e^{v}$, so $e^{-v}dv = \\frac{dx}{x}$ and $-e^{-v} = \\ln x - C$, that is $e^{-\\frac{y}{x}} + \\ln x = C$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A homogeneous differential equation $\\frac{dy}{dx} = f\\left(\\frac{y}{x}\\right)$ is reduced to variables separable form by the substitution",
+    "options": [
+      "$y = v + x$",
+      "$y = x^{v}$",
+      "$y = vx$",
+      "$y = \\frac{x}{v}$"
+    ],
+    "answer": 2,
+    "explanation": "Putting $y = vx$ gives $\\frac{dy}{dx} = v + x\\frac{dv}{dx} = f(v)$, in which $v$ and $x$ separate."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of the following differential equations is homogeneous?",
+    "options": [
+      "$\\frac{dy}{dx} = \\frac{x + y + 1}{x - y}$",
+      "$\\frac{dy}{dx} = \\frac{x^2 + y^2}{xy}$",
+      "$\\frac{dy}{dx} = \\frac{x^2 + y}{x}$",
+      "$\\frac{dy}{dx} = \\frac{x + y^2}{xy}$"
+    ],
+    "answer": 1,
+    "explanation": "Replacing $x, y$ by $kx, ky$ leaves $\\frac{x^2 + y^2}{xy}$ unchanged (numerator and denominator both of degree 2); each of the others changes."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For $0 < x < \\pi$, an integrating factor of $\\frac{dy}{dx} + y\\cot x = \\cos x$ is",
+    "options": [
+      "$\\cos x$",
+      "$\\sin x$",
+      "$\\csc x$",
+      "$\\sec x$"
+    ],
+    "answer": 1,
+    "explanation": "IF $= e^{\\int \\cot x\\,dx} = e^{\\ln\\sin x} = \\sin x$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The general solution of $\\frac{dy}{dx} - 2y = 4x$ is",
+    "options": [
+      "$y = Ce^{2x} - 2x - 1$",
+      "$y = Ce^{2x} - 2x$",
+      "$y = Ce^{-2x} - 2x - 1$",
+      "$y = Ce^{2x} + 2x + 1$"
+    ],
+    "answer": 0,
+    "explanation": "IF $= e^{-2x}$: $ye^{-2x} = \\int 4xe^{-2x}dx = -2xe^{-2x} - e^{-2x} + C$, so $y = Ce^{2x} - 2x - 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $x > 0$, the general solution of $x \\frac{dy}{dx} - 3y = x^4$ is",
+    "options": [
+      "$y = \\frac{x^4}{4} + Cx^3$",
+      "$y = x^4 + Cx^3$",
+      "$y = x^4 + \\frac{C}{x^3}$",
+      "$y = x^3 + Cx^4$"
+    ],
+    "answer": 1,
+    "explanation": "In standard form $\\frac{dy}{dx} - \\frac{3}{x}y = x^3$; IF $= x^{-3}$, so $\\frac{y}{x^3} = \\int 1\\,dx = x + C$ and $y = x^4 + Cx^3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Treating $x$ as a function of $y$, the general solution of $(1 + y^2)\\,dx = (\\tan^{-1}y - x)\\,dy$ is",
+    "options": [
+      "$x = \\tan^{-1}y - 1 + Ce^{-\\tan^{-1}y}$",
+      "$x = \\tan^{-1}y + 1 + Ce^{-\\tan^{-1}y}$",
+      "$x = \\tan^{-1}y - 1 + Ce^{\\tan^{-1}y}$",
+      "$xe^{\\tan^{-1}y} = \\tan^{-1}y + C$"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{dx}{dy} + \\frac{x}{1 + y^2} = \\frac{\\tan^{-1}y}{1 + y^2}$ has IF $e^{\\tan^{-1}y}$; with $t = \\tan^{-1}y$, $xe^{t} = \\int te^{t}dt = (t - 1)e^{t} + C$, so $x = \\tan^{-1}y - 1 + Ce^{-\\tan^{-1}y}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For $x > 0$, putting $v = \\frac{1}{y}$ in $\\frac{dy}{dx} + \\frac{y}{x} = xy^2$ leads to the general solution",
+    "options": [
+      "$\\frac{1}{y} = Cx + x^2$",
+      "$\\frac{1}{y} = Cx - x^2$",
+      "$\\frac{1}{y} = Cx - \\frac{x^2}{2}$",
+      "$y = Cx - x^2$"
+    ],
+    "answer": 1,
+    "explanation": "Dividing by $y^2$ and putting $v = \\frac{1}{y}$ gives $\\frac{dv}{dx} - \\frac{v}{x} = -x$; IF $= \\frac{1}{x}$, so $\\frac{v}{x} = -x + C$, that is $\\frac{1}{y} = Cx - x^2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $\\frac{dy}{dx} + y = x$ and $y(0) = 0$, then $y(1)$ equals",
+    "options": [
+      "$1 - \\frac{1}{e}$",
+      "$e - 2$",
+      "$\\frac{2}{e}$",
+      "$\\frac{1}{e}$"
+    ],
+    "answer": 3,
+    "explanation": "IF $= e^{x}$: $ye^{x} = (x - 1)e^{x} + C$; $y(0) = 0$ gives $C = 1$, so $y = x - 1 + e^{-x}$ and $y(1) = \\frac{1}{e}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The equation $\\frac{dy}{dx} + P(x)y = Q(x)y^{n}$ is already linear in $y$ when",
+    "options": [
+      "$n = 2$ only",
+      "$n = 0$ or $n = 1$",
+      "$n = -1$ only",
+      "$n$ is any integer"
+    ],
+    "answer": 1,
+    "explanation": "For $n = 0$ the right side is $Q(x)$, and for $n = 1$ the term $Q(x)y$ moves to the left; for other $n$ the term $y^{n}$ makes it non-linear."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Solve $(y\\cos x + 2x)\\,dx + (\\sin x + 3)\\,dy = 0$. Its general solution is",
+    "options": [
+      "$y\\sin x + x^2 = C$",
+      "$y\\cos x + x^2 + 3y = C$",
+      "$y\\sin x + x^2 + 3xy = C$",
+      "$y\\sin x + x^2 + 3y = C$"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{\\partial M}{\\partial y} = \\cos x = \\frac{\\partial N}{\\partial x}$, so it is exact. Integrating $M$ in $x$ gives $y\\sin x + x^2$, and the term of $N$ free of $x$ adds $3y$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The expression $\\frac{x\\,dy - y\\,dx}{x^2}$ is the exact differential of",
+    "options": [
+      "$\\frac{x}{y}$",
+      "$\\ln(xy)$",
+      "$\\frac{y}{x}$",
+      "$\\tan^{-1}\\frac{y}{x}$"
+    ],
+    "answer": 2,
+    "explanation": "By the quotient rule, $d\\left(\\frac{y}{x}\\right) = \\frac{x\\,dy - y\\,dx}{x^2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For $x > 0$, the general solution of $x\\,dy - y\\,dx = (x^2 + y^2)\\,dx$ is",
+    "options": [
+      "$\\tan^{-1}\\frac{y}{x} = \\ln x + C$",
+      "$\\tan^{-1}\\frac{x}{y} = x + C$",
+      "$\\tan^{-1}\\frac{y}{x} = x + C$",
+      "$\\frac{y}{x} = x + C$"
+    ],
+    "answer": 2,
+    "explanation": "Dividing by $x^2 + y^2$: $\\frac{x\\,dy - y\\,dx}{x^2 + y^2} = dx$. The left side is $d\\left(\\tan^{-1}\\frac{y}{x}\\right)$, so $\\tan^{-1}\\frac{y}{x} = x + C$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The general solution of $\\frac{d^2y}{dx^2} - 5\\frac{dy}{dx} + 6y = 0$ is",
+    "options": [
+      "$y = Ae^{-2x} + Be^{-3x}$",
+      "$y = Ae^{x} + Be^{6x}$",
+      "$y = Ae^{2x} + Be^{3x}$",
+      "$y = (A + Bx)e^{2x}$"
+    ],
+    "answer": 2,
+    "explanation": "The auxiliary equation $m^2 - 5m + 6 = 0$ has roots $m = 2, 3$, so $y = Ae^{2x} + Be^{3x}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The auxiliary equation of $\\frac{d^2y}{dx^2} - 2\\frac{dy}{dx} + 5y = 0$ has complex roots. With $A$ and $B$ arbitrary constants, the equation is solved in general by",
+    "options": [
+      "$y = e^{x}(A\\cos 2x + B\\sin 2x)$",
+      "$y = e^{2x}(A\\cos x + B\\sin x)$",
+      "$y = e^{-x}(A\\cos 2x + B\\sin 2x)$",
+      "$y = (A + Bx)e^{x}$"
+    ],
+    "answer": 0,
+    "explanation": "The auxiliary equation $m^2 - 2m + 5 = 0$ gives $m = 1 \\pm 2i$, so $y = e^{x}(A\\cos 2x + B\\sin 2x)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The normal at every point of a curve passes through the origin, and the curve passes through $(3, 4)$. The curve is",
+    "options": [
+      "$y = \\frac{4}{3}x$",
+      "$xy = 12$",
+      "$x^2 - y^2 = -7$",
+      "$x^2 + y^2 = 25$"
+    ],
+    "answer": 3,
+    "explanation": "The normal at $(x, y)$ has slope $\\frac{y}{x}$, so the tangent has slope $\\frac{dy}{dx} = -\\frac{x}{y}$. Then $x\\,dx + y\\,dy = 0$ gives $x^2 + y^2 = C$, and $(3, 4)$ gives $C = 25$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A particle moves on a straight line so that its displacement $x$ at time $t$ satisfies $\\frac{d^2x}{dt^2} = -4x$. It starts from rest at $x = 3$. Then $x$ equals",
+    "options": [
+      "$3\\sin 2t$",
+      "$3\\cos 2t$",
+      "$3\\cos 4t$",
+      "$\\frac{3}{2}\\cos 2t$"
+    ],
+    "answer": 1,
+    "explanation": "The general solution is $x = A\\cos 2t + B\\sin 2t$. $x(0) = 3$ gives $A = 3$, and starting from rest ($\\frac{dx}{dt} = 0$ at $t = 0$) gives $B = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A tank holds 100 litres of brine containing 20 kg of salt. Pure water flows in at 5 litres per minute and the well-stirred mixture flows out at 5 litres per minute. The salt left in the tank after 20 minutes is (in kg)",
+    "options": [
+      "10",
+      "$\\frac{20}{e^{2}}$",
+      "$20e^{-\\frac{1}{4}}$",
+      "$\\frac{20}{e}$"
+    ],
+    "answer": 3,
+    "explanation": "The volume stays 100 L, so $\\frac{dS}{dt} = -\\frac{5S}{100} = -\\frac{S}{20}$, giving $S = 20e^{-\\frac{t}{20}}$; at $t = 20$, $S = \\frac{20}{e}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A body moving in a straight line has velocity $v$ (in m/s) with $\\frac{dv}{dt} = -2v$ and $v = 10$ at $t = 0$. The total distance it covers from $t = 0$ onwards is (in metres)",
+    "options": [
+      "10",
+      "5",
+      "20",
+      "2.5"
+    ],
+    "answer": 1,
+    "explanation": "$v = 10e^{-2t}$, so the distance is $\\int_0^{\\infty}10e^{-2t}\\,dt = \\frac{10}{2} = 5$ m."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of the following is NOT a solution of $\\frac{d^2y}{dx^2} = y$?",
+    "options": [
+      "$y = e^{x}$",
+      "$y = 3e^{-x}$",
+      "$y = e^{x} + e^{-x}$",
+      "$y = \\cos x$"
+    ],
+    "answer": 3,
+    "explanation": "For $y = \\cos x$, $\\frac{d^2y}{dx^2} = -\\cos x = -y$, not $y$. Each of the others gives $\\frac{d^2y}{dx^2} = y$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The order of the differential equation of all circles of radius 5 in a plane is",
+    "options": [
+      "1",
+      "3",
+      "2",
+      "5"
+    ],
+    "answer": 2,
+    "explanation": "The circles $(x - h)^2 + (y - k)^2 = 25$ have two arbitrary constants $h$ and $k$; the radius is fixed. So the equation has order 2."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The differential equation of all non-vertical straight lines $y = mx + c$ in a plane, where $m$ and $c$ are arbitrary constants, is",
+    "options": [
+      "$\\frac{dy}{dx} = 0$",
+      "$\\frac{d^2y}{dx^2} + y = 0$",
+      "$\\frac{dy}{dx} = y$",
+      "$\\frac{d^2y}{dx^2} = 0$"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{dy}{dx} = m$ and then $\\frac{d^2y}{dx^2} = 0$, which contains neither $m$ nor $c$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $x > 0$ and $y > 1$, the general solution of $\\frac{dy}{dx} = \\frac{y\\ln y}{x}$ is",
+    "options": [
+      "$y = Cx$",
+      "$y\\ln y = Cx$",
+      "$\\ln y = Cx$",
+      "$\\ln y = x + C$"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{dy}{y\\ln y} = \\frac{dx}{x}$ gives $\\ln(\\ln y) = \\ln x + \\ln C$, so $\\ln y = Cx$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $x > 0$, the general solution of $\\frac{dy}{dx} + \\frac{y}{x} = e^{x}$ is",
+    "options": [
+      "$xy = xe^{x} + C$",
+      "$xy = (x - 1)e^{x} + C$",
+      "$xy = (x + 1)e^{x} + C$",
+      "$y = (x - 1)e^{x} + Cx$"
+    ],
+    "answer": 1,
+    "explanation": "IF $= e^{\\int \\frac{dx}{x}} = x$, so $xy = \\int xe^{x}dx = (x - 1)e^{x} + C$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Assertion: $y = e^{-x}$ is a solution of $\\frac{dy}{dx} + y = 0$. Reason: every solution of a first-order differential equation contains one arbitrary constant. Which is correct?",
+    "options": [
+      "Both are true, and the reason explains the assertion",
+      "Both are true, but the reason does not explain the assertion",
+      "The assertion is false, but the reason is true",
+      "The assertion is true, but the reason is false"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{dy}{dx} + y = -e^{-x} + e^{-x} = 0$, so the assertion is true. The reason is false: a particular solution such as $y = e^{-x}$ has no arbitrary constant."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For $0 < x < \\frac{\\pi}{2}$, the general solution of $\\frac{dy}{dx} + 2y\\tan x = \\sin x$ is",
+    "options": [
+      "$y = \\cos x + C\\sec^2 x$",
+      "$y = -\\cos x + C\\cos^2 x$",
+      "$y = \\cos x + C\\cos^2 x$",
+      "$y = \\sin x + C\\cos^2 x$"
+    ],
+    "answer": 2,
+    "explanation": "IF $= e^{2\\int\\tan x\\,dx} = \\sec^2 x$, so $y\\sec^2 x = \\int \\sin x\\sec^2 x\\,dx = \\sec x + C$; multiplying by $\\cos^2 x$ gives $y = \\cos x + C\\cos^2 x$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $x > 0$ and $0 < y < \\frac{\\pi}{2}$, the general solution of $e^{x}\\tan y\\,dx + (1 - e^{x})\\sec^2 y\\,dy = 0$ is",
+    "options": [
+      "$\\tan y = C(1 + e^{x})$",
+      "$(1 - e^{x})\\tan y = C$",
+      "$\\tan y = Ce^{x}$",
+      "$\\tan y = C(1 - e^{x})$"
+    ],
+    "answer": 3,
+    "explanation": "Separating: $\\frac{\\sec^2 y}{\\tan y}dy = \\frac{e^{x}}{e^{x} - 1}dx$, so $\\ln\\tan y = \\ln(e^{x} - 1) + \\text{const}$, that is $\\tan y = C(1 - e^{x})$ with a constant $C$ of either sign."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The general solution of $\\frac{dy}{dx} = 2^{x + y}$ is",
+    "options": [
+      "$2^{x} + 2^{-y} = C$",
+      "$2^{x} - 2^{-y} = C$",
+      "$2^{x} + 2^{y} = C$",
+      "$2^{x} - 2^{y} = C$"
+    ],
+    "answer": 0,
+    "explanation": "$2^{-y}dy = 2^{x}dx$ gives $-\\frac{2^{-y}}{\\ln 2} = \\frac{2^{x}}{\\ln 2} - \\frac{C}{\\ln 2}$, that is $2^{x} + 2^{-y} = C$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The general solution of $\\frac{d^2y}{dx^2} - \\frac{dy}{dx} = 0$ is",
+    "options": [
+      "$y = A + Be^{-x}$",
+      "$y = Ae^{x} + Be^{-x}$",
+      "$y = A + Be^{x}$",
+      "$y = (A + Bx)e^{x}$"
+    ],
+    "answer": 2,
+    "explanation": "The auxiliary equation $m^2 - m = 0$ has roots $m = 0$ and $m = 1$, so $y = Ae^{0} + Be^{x} = A + Be^{x}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The function $y = e^{mx}$ satisfies $\\frac{d^2y}{dx^2} + \\frac{dy}{dx} - 6y = 0$ exactly when $m$ is",
+    "options": [
+      "$2$ or $-3$",
+      "$-2$ or $3$",
+      "$1$ or $-6$",
+      "$2$ or $3$"
+    ],
+    "answer": 0,
+    "explanation": "Substituting gives $(m^2 + m - 6)e^{mx} = 0$, so $(m - 2)(m + 3) = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Eliminating the arbitrary constants $a$ and $b$ from $y^2 = a(x - b)$ gives",
+    "options": [
+      "$y \\frac{d^2y}{dx^2} - \\left(\\frac{dy}{dx}\\right)^2 = 0$",
+      "$y \\frac{d^2y}{dx^2} + \\left(\\frac{dy}{dx}\\right)^2 = 0$",
+      "$y \\frac{d^2y}{dx^2} + \\left(\\frac{dy}{dx}\\right)^2 + 1 = 0$",
+      "$\\frac{d^2y}{dx^2} + \\frac{dy}{dx} = 0$"
+    ],
+    "answer": 1,
+    "explanation": "Differentiating, $2y \\frac{dy}{dx} = a$; differentiating again, $2\\left(\\frac{dy}{dx}\\right)^2 + 2y \\frac{d^2y}{dx^2} = 0$, that is $y \\frac{d^2y}{dx^2} + \\left(\\frac{dy}{dx}\\right)^2 = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The values 2, 4, 6 and 8 occur with frequencies 1, 3, 4 and 2 respectively. The mean deviation about the mean is",
+    "options": [
+      "1.4",
+      "2",
+      "1.68",
+      "1.52"
+    ],
+    "answer": 3,
+    "explanation": "Mean $= \\frac{2 + 12 + 24 + 16}{10} = 5.4$. Mean deviation $= \\frac{1(3.4) + 3(1.4) + 4(0.6) + 2(2.6)}{10} = \\frac{15.2}{10} = 1.52$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Five students score 35, 48, 52, 40 and 60 in mathematics and 42, 50, 38, 45 and 58 in physics (in the same student order). Spearman's rank correlation coefficient between the two sets of marks is",
+    "options": [
+      "0.6",
+      "0.4",
+      "$-0.4$",
+      "0.8"
+    ],
+    "answer": 1,
+    "explanation": "Ranks in mathematics: 1, 3, 4, 2, 5; in physics: 2, 4, 1, 3, 5. The differences $-1, -1, 3, -1, 0$ give $\\sum d^2 = 12$, so $r_s = 1 - \\frac{6 \\times 12}{5 \\times 24} = 0.4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For 9 pairs of ranks with no ties, Spearman's rank correlation coefficient is 0.5. The sum of the squares of the rank differences is",
+    "options": [
+      "60",
+      "120",
+      "30",
+      "40"
+    ],
+    "answer": 0,
+    "explanation": "$0.5 = 1 - \\frac{6\\sum d^2}{9(81 - 1)}$ gives $\\frac{6\\sum d^2}{720} = 0.5$, so $\\sum d^2 = 60$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If the coefficient of correlation between two variables is 0, the two lines of regression are",
+    "options": [
+      "perpendicular to each other",
+      "coincident",
+      "parallel to each other",
+      "both through the origin"
+    ],
+    "answer": 0,
+    "explanation": "With $r = 0$ the lines become $y = \\bar{y}$ and $x = \\bar{x}$, one parallel to each axis, so they cut at right angles."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The two lines of regression of a set of paired data intersect at the point",
+    "options": [
+      "$(\\bar{x}, \\bar{y})$",
+      "$(0, 0)$",
+      "$(\\sigma_x, \\sigma_y)$",
+      "$(\\bar{y}, \\bar{x})$"
+    ],
+    "answer": 0,
+    "explanation": "Both lines $y - \\bar{y} = b_{yx}(x - \\bar{x})$ and $x - \\bar{x} = b_{xy}(y - \\bar{y})$ pass through $(\\bar{x}, \\bar{y})$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The lines of regression of two variables are $3x + 2y = 26$ and $6x + y = 31$, and the variance of $x$ is 25. The standard deviation of $y$ is",
+    "options": [
+      "30",
+      "15",
+      "75",
+      "3.75"
+    ],
+    "answer": 1,
+    "explanation": "Taking $3x + 2y = 26$ as $y$ on $x$ gives $b_{yx} = -\\frac{3}{2}$ and $b_{xy} = -\\frac{1}{6}$ (product $\\frac{1}{4} \\le 1$; the other choice gives 4). So $r = -\\frac{1}{2}$ and $\\sigma_y = \\frac{b_{yx}\\sigma_x}{r} = \\frac{(-1.5)(5)}{-0.5} = 15$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The covariance (divisor $n$) of the paired data $x$: 1, 2, 3, 4 and $y$: 3, 5, 4, 8 is",
+    "options": [
+      "7",
+      "1.75",
+      "14.25",
+      "1.25"
+    ],
+    "answer": 1,
+    "explanation": "$\\bar{x} = 2.5$, $\\bar{y} = 5$ and $\\frac{\\sum xy}{n} = \\frac{57}{4} = 14.25$, so $\\text{cov} = 14.25 - 2.5 \\times 5 = 1.75$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For the classes 0-10, 10-20, 20-30, 30-40 and 40-50 with frequencies 4, 6, 10, 8 and 2, using $Q_3 = L + \\frac{\\frac{3N}{4} - c}{f} \\times h$ (with $c$ the cumulative frequency before the quartile class), the third quartile is",
+    "options": [
+      "32.5",
+      "35",
+      "31.25",
+      "33.125"
+    ],
+    "answer": 3,
+    "explanation": "$N = 30$, $\\frac{3N}{4} = 22.5$; the cumulative frequencies 4, 10, 20, 28, 30 put $Q_3$ in 30-40, so $Q_3 = 30 + \\frac{22.5 - 20}{8} \\times 10 = 33.125$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The numbers of students scoring less than 10, 20, 30 and 40 marks are 3, 9, 17 and 20, and nobody scores below 0. Using $L + \\frac{\\frac{N}{2} - c}{f} \\times h$, the median mark is",
+    "options": [
+      "20",
+      "21.25",
+      "22.5",
+      "25"
+    ],
+    "answer": 1,
+    "explanation": "Class frequencies are 3, 6, 8, 3 and $\\frac{N}{2} = 10$ falls in 20-30, so median $= 20 + \\frac{10 - 9}{8} \\times 10 = 21.25$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For a set of observations $x_1, x_2, \\ldots, x_n$, the sum $\\sum |x_i - a|$ is least when $a$ is",
+    "options": [
+      "the arithmetic mean",
+      "the mode",
+      "the midpoint of the range",
+      "the median"
+    ],
+    "answer": 3,
+    "explanation": "The sum of absolute deviations is least when taken about the median (the sum of squared deviations is least about the mean)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The coefficient of correlation $r$ between two variables always satisfies",
+    "options": [
+      "$0 \\le r \\le 1$",
+      "$-\\infty < r < \\infty$",
+      "$-1 \\le r \\le 1$",
+      "$0 \\le r < \\infty$"
+    ],
+    "answer": 2,
+    "explanation": "By the Cauchy-Schwarz inequality $|\\text{cov}(x, y)| \\le \\sigma_x\\sigma_y$, so $-1 \\le r \\le 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Assertion: if $b_{yx} = 0.9$ and $b_{xy} = 0.4$, the coefficient of correlation is 0.6. Reason: $r^2 = b_{yx}b_{xy}$, and $r$ has the same sign as the regression coefficients. Which is correct?",
+    "options": [
+      "Both are true, and the reason explains the assertion",
+      "Both are true, but the reason does not explain the assertion",
+      "The assertion is true, but the reason is false",
+      "The assertion is false, but the reason is true"
+    ],
+    "answer": 0,
+    "explanation": "$r^2 = 0.9 \\times 0.4 = 0.36$, and both coefficients are positive, so $r = 0.6$. The reason is exactly the rule that gives this value."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The regression coefficient of $y$ on $x$ is 0.8. If $u = 2x$ and $v = 3y$, the regression coefficient of $v$ on $u$ is",
+    "options": [
+      "$\\frac{8}{15}$",
+      "4.8",
+      "0.8",
+      "1.2"
+    ],
+    "answer": 3,
+    "explanation": "$b_{vu} = \\frac{\\text{cov}(u, v)}{\\sigma_u^2} = \\frac{6\\,\\text{cov}(x, y)}{4\\sigma_x^2} = \\frac{3}{2}b_{yx} = 1.2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the two regression coefficients of a set of paired data is NOT correct?",
+    "options": [
+      "They do not change when the scale of measurement changes",
+      "Both have the same sign as the coefficient of correlation",
+      "They do not change when the origin is shifted",
+      "Their product cannot exceed 1"
+    ],
+    "answer": 0,
+    "explanation": "Regression coefficients are independent of a change of origin but not of scale: with $u = \\frac{x}{p}$, $v = \\frac{y}{q}$, $b_{vu} = \\frac{p}{q}b_{yx}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The values 10, 20 and 30 occur with frequencies 2, 5 and 3. Their standard deviation (divisor equal to the total frequency) is",
+    "options": [
+      "49",
+      "$5\\sqrt{2}$",
+      "6",
+      "7"
+    ],
+    "answer": 3,
+    "explanation": "Mean $= \\frac{20 + 100 + 90}{10} = 21$; mean of squares $= \\frac{200 + 2000 + 2700}{10} = 490$; variance $= 490 - 441 = 49$, so SD $= 7$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Five observations have mean 6 and variance 8 (divisor $n$). Three of them are 2, 4 and 10. The other two are",
+    "options": [
+      "5 and 9",
+      "6 and 8",
+      "4 and 10",
+      "7 and 7"
+    ],
+    "answer": 1,
+    "explanation": "The other two sum to $30 - 16 = 14$, and their squares sum to $5(8 + 36) - 120 = 100$. Then their product is $\\frac{196 - 100}{2} = 48$, so they are 6 and 8."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a frequency table the values 10, 20, 30 and 40 occur 3, 2, 4 and 1 times. Taking the median as the mean of the two middle observations (the total frequency is even), the median is",
+    "options": [
+      "20",
+      "30",
+      "25",
+      "22.5"
+    ],
+    "answer": 2,
+    "explanation": "There are 10 observations; the cumulative frequencies 3, 5, 9, 10 make the 5th value 20 and the 6th value 30, so the median is 25."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $\\bar{x}$ and $\\sigma$ are the mean and standard deviation of $x$, the variable $z = \\frac{x - \\bar{x}}{\\sigma}$ has mean and variance respectively",
+    "options": [
+      "0 and 1",
+      "1 and 0",
+      "0 and $\\sigma$",
+      "$\\bar{x}$ and 1"
+    ],
+    "answer": 0,
+    "explanation": "Subtracting $\\bar{x}$ makes the mean 0, and dividing by $\\sigma$ divides the variance $\\sigma^2$ by $\\sigma^2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For 6 pairs of values, with deviations taken from the respective means, $\\sum d_xd_y = 24$, $\\sum d_x^2 = 36$ and $\\sum d_y^2 = 25$. The coefficient of correlation is",
+    "options": [
+      "0.96",
+      "$\\frac{2}{3}$",
+      "0.4",
+      "0.8"
+    ],
+    "answer": 3,
+    "explanation": "$r = \\frac{\\sum d_xd_y}{\\sqrt{\\sum d_x^2 \\sum d_y^2}} = \\frac{24}{6 \\times 5} = 0.8$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A distribution has mean 50, mode 45 and standard deviation 10. Karl Pearson's coefficient of skewness, (mean - mode) / standard deviation, is",
+    "options": [
+      "0.5",
+      "$-0.5$",
+      "1.5",
+      "0.05"
+    ],
+    "answer": 0,
+    "explanation": "$S_k = \\frac{50 - 45}{10} = 0.5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A distribution has $Q_1 = 20$, median 30 and $Q_3 = 45$. Bowley's coefficient of skewness is",
+    "options": [
+      "$-0.2$",
+      "$\\frac{5}{13}$",
+      "0.2",
+      "0.5"
+    ],
+    "answer": 2,
+    "explanation": "$S_B = \\frac{Q_3 + Q_1 - 2Q_2}{Q_3 - Q_1} = \\frac{45 + 20 - 60}{25} = 0.2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Each observation $x_i$ is replaced by its deviation $x_i - \\bar{x}$ from the mean. The mean of these deviations is",
+    "options": [
+      "$\\bar{x}$",
+      "1",
+      "$\\sigma$",
+      "0"
+    ],
+    "answer": 3,
+    "explanation": "$\\sum (x_i - \\bar{x}) = \\sum x_i - n\\bar{x} = 0$, so their mean is 0."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The values $0, 1, 2, \\ldots, n$ occur with frequencies $\\binom{n}{0}, \\binom{n}{1}, \\ldots, \\binom{n}{n}$ respectively. The variance of this distribution (divisor equal to the total frequency $2^n$) is",
+    "options": [
+      "$\\frac{n}{2}$",
+      "$\\frac{n^2}{4}$",
+      "$\\frac{n}{4}$",
+      "$\\frac{n(n + 2)}{12}$"
+    ],
+    "answer": 2,
+    "explanation": "$\\sum k\\binom{n}{k} = n2^{n-1}$ gives mean $\\frac{n}{2}$, and $\\sum k^2\\binom{n}{k} = n(n + 1)2^{n-2}$ gives mean of squares $\\frac{n(n + 1)}{4}$; variance $= \\frac{n(n + 1)}{4} - \\frac{n^2}{4} = \\frac{n}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Each of the values $1, 2, 3, \\ldots, n$ occurs as many times as its own value (so $k$ occurs $k$ times). The mean of the distribution is",
+    "options": [
+      "$\\frac{n + 1}{2}$",
+      "$\\frac{n(n + 1)}{2}$",
+      "$\\frac{2n + 1}{3}$",
+      "$\\frac{2n + 1}{6}$"
+    ],
+    "answer": 2,
+    "explanation": "Mean $= \\frac{\\sum k^2}{\\sum k} = \\frac{n(n + 1)(2n + 1)/6}{n(n + 1)/2} = \\frac{2n + 1}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For the paired data $x$: 1, 2, 3, 4, 5 and $y$: 2, 3, 5, 4, 6, the least-squares line of regression of $y$ on $x$ is",
+    "options": [
+      "$y = 0.9x + 1.3$",
+      "$y = 0.9x + 1.5$",
+      "$y = 1.1x + 0.7$",
+      "$x = 0.9y - 0.6$"
+    ],
+    "answer": 0,
+    "explanation": "$\\bar{x} = 3$, $\\bar{y} = 4$, $\\sum d_xd_y = 9$, $\\sum d_x^2 = 10$, so $b_{yx} = 0.9$ and $y - 4 = 0.9(x - 3)$, that is $y = 0.9x + 1.3$. (The last option is the line of $x$ on $y$.)"
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For two variables, $r = 0.8$ and $b_{yx} = 1.2$. The regression coefficient $b_{xy}$ is",
+    "options": [
+      "$\\frac{2}{3}$",
+      "1.5",
+      "$\\frac{8}{15}$",
+      "0.96"
+    ],
+    "answer": 2,
+    "explanation": "$b_{yx}b_{xy} = r^2$, so $b_{xy} = \\frac{0.64}{1.2} = \\frac{8}{15}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For two variables, $\\text{Var}(x) = 25$, $\\text{Var}(y) = 16$ and $\\text{Var}(x - y) = 21$. The coefficient of correlation between $x$ and $y$ is",
+    "options": [
+      "$-0.5$",
+      "0.25",
+      "0.4",
+      "0.5"
+    ],
+    "answer": 3,
+    "explanation": "$\\text{Var}(x - y) = \\text{Var}(x) + \\text{Var}(y) - 2\\,\\text{cov}(x, y)$ gives $\\text{cov} = \\frac{25 + 16 - 21}{2} = 10$, so $r = \\frac{10}{5 \\times 4} = 0.5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which statement about a set of observations is NOT correct?",
+    "options": [
+      "The variance is never negative",
+      "The mean deviation about the mean is never smaller than the standard deviation",
+      "The variance is zero only when all the observations are equal",
+      "The variance does not change when the same constant is added to every observation"
+    ],
+    "answer": 1,
+    "explanation": "The mean deviation about the mean never exceeds the standard deviation. For 0, 0, 3: mean deviation $= \\frac{4}{3}$ while SD $= \\sqrt{2} \\approx 1.41$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two variables have equal standard deviations and coefficient of correlation 0.5. The acute angle between the two lines of regression is",
+    "options": [
+      "$\\tan^{-1}\\frac{3}{2}$",
+      "$\\tan^{-1}\\frac{3}{4}$",
+      "$\\tan^{-1}\\frac{4}{3}$",
+      "$\\frac{\\pi}{4}$"
+    ],
+    "answer": 1,
+    "explanation": "With $\\sigma_x = \\sigma_y$ the slopes are $r = 0.5$ and $\\frac{1}{r} = 2$, so $\\tan\\theta = \\frac{2 - 0.5}{1 + 0.5 \\times 2} = \\frac{3}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Eleven different numbers are arranged in increasing order. If the largest of them is increased by 10, their median",
+    "options": [
+      "increases by 10",
+      "increases by $\\frac{10}{11}$",
+      "does not change",
+      "decreases"
+    ],
+    "answer": 2,
+    "explanation": "The median is the 6th number in order; raising the largest number does not change which number is 6th or its value."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A cumulative frequency curve (ogive) is used to find graphically the",
+    "options": [
+      "median",
+      "mean",
+      "standard deviation",
+      "coefficient of correlation"
+    ],
+    "answer": 0,
+    "explanation": "The median is read from an ogive as the value whose cumulative frequency is $\\frac{N}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The variance (divisor $n$) of the $n$ numbers $a, a + d, a + 2d, \\ldots, a + (n - 1)d$ is",
+    "options": [
+      "$\\frac{d^2(n^2 + 1)}{12}$",
+      "$\\frac{d(n^2 - 1)}{12}$",
+      "$\\frac{d^2(n - 1)^2}{12}$",
+      "$\\frac{d^2(n^2 - 1)}{12}$"
+    ],
+    "answer": 3,
+    "explanation": "The variance does not depend on $a$, and $d$ scales it by $d^2$; the variance of $0, 1, \\ldots, n - 1$ is $\\frac{n^2 - 1}{12}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The mean of the first $n$ natural numbers is 15. The value of $n$ is",
+    "options": [
+      "30",
+      "15",
+      "29",
+      "31"
+    ],
+    "answer": 2,
+    "explanation": "The mean of $1, 2, \\ldots, n$ is $\\frac{n + 1}{2} = 15$, so $n = 29$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For two variables, $r = 0.6$, $\\sigma_x = 4$, $\\sigma_y = 5$, $\\bar{x} = 10$ and $\\bar{y} = 20$. The line of regression of $x$ on $y$ is",
+    "options": [
+      "$x = 0.48y + 0.4$",
+      "$x = 0.75y - 5$",
+      "$y = 0.75x + 12.5$",
+      "$x = 0.48y + 10$"
+    ],
+    "answer": 0,
+    "explanation": "$b_{xy} = r\\frac{\\sigma_x}{\\sigma_y} = 0.6 \\times \\frac{4}{5} = 0.48$, so $x - 10 = 0.48(y - 20)$, that is $x = 0.48y + 0.4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The classes 0-10, 10-20 and 20-30 have frequencies 2, 6 and 2. Using class mid-points, the standard deviation (divisor $N$) is",
+    "options": [
+      "$2\\sqrt{10}$",
+      "40",
+      "$\\sqrt{10}$",
+      "$2\\sqrt{5}$"
+    ],
+    "answer": 0,
+    "explanation": "Mid-points 5, 15, 25 give mean 15; variance $= \\frac{2(100) + 6(0) + 2(100)}{10} = 40$, so SD $= \\sqrt{40} = 2\\sqrt{10}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For any set of $n$ observations, $\\frac{\\sum x_i^2}{n} - \\left(\\frac{\\sum x_i}{n}\\right)^2$ equals",
+    "options": [
+      "the standard deviation",
+      "the mean deviation about the mean",
+      "zero",
+      "the variance (divisor $n$)"
+    ],
+    "answer": 3,
+    "explanation": "Expanding $\\frac{1}{n}\\sum (x_i - \\bar{x})^2$ gives $\\frac{\\sum x_i^2}{n} - \\bar{x}^2$, which is the variance."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The variance of $x$ is 9 and $y = 3 - 2x$. The covariance of $x$ and $y$ is",
+    "options": [
+      "18",
+      "$-18$",
+      "$-6$",
+      "36"
+    ],
+    "answer": 1,
+    "explanation": "$\\text{cov}(x, 3 - 2x) = -2\\,\\text{cov}(x, x) = -2\\,\\text{Var}(x) = -18$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For two variables, $\\sigma_x = 3$, $\\sigma_y = 4$ and $r = 0.5$. The variance of $x + y$ is",
+    "options": [
+      "25",
+      "13",
+      "49",
+      "37"
+    ],
+    "answer": 3,
+    "explanation": "$\\text{Var}(x + y) = \\sigma_x^2 + \\sigma_y^2 + 2r\\sigma_x\\sigma_y = 9 + 16 + 12 = 37$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Assertion: adding the same constant to every observation does not change the standard deviation. Reason: adding the same constant to every observation does not change the mean. Which is correct?",
+    "options": [
+      "The assertion is true, but the reason is false",
+      "Both are true, and the reason explains the assertion",
+      "Both are true, but the reason does not explain the assertion",
+      "The assertion is false, but the reason is true"
+    ],
+    "answer": 0,
+    "explanation": "Every deviation $x_i - \\bar{x}$ stays the same, so the SD is unchanged: the assertion is true. The mean, however, increases by that constant, so the reason is false."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The regression coefficient of $y$ on $x$ is 1.6. The largest possible value of the regression coefficient of $x$ on $y$ is",
+    "options": [
+      "0.625",
+      "1.6",
+      "0.8",
+      "1"
+    ],
+    "answer": 0,
+    "explanation": "$b_{yx}b_{xy} = r^2 \\le 1$, so $b_{xy} \\le \\frac{1}{1.6} = 0.625$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The line of regression of $x$ on $y$ is $x - \\bar{x} = b_{xy}(y - \\bar{y})$ with $b_{xy} \\ne 0$. Drawn with $x$ horizontal and $y$ vertical, its slope is",
+    "options": [
+      "$\\frac{1}{b_{xy}}$",
+      "$b_{xy}$",
+      "$b_{yx}$",
+      "$-b_{xy}$"
+    ],
+    "answer": 0,
+    "explanation": "Solving for $y$: $y - \\bar{y} = \\frac{1}{b_{xy}}(x - \\bar{x})$, so the slope is $\\frac{1}{b_{xy}}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The arithmetic mean of the first $n$ odd natural numbers $1, 3, 5, \\ldots, (2n - 1)$ is",
+    "options": [
+      "$2n - 1$",
+      "$n^2$",
+      "$n$",
+      "$\\frac{n + 1}{2}$"
+    ],
+    "answer": 2,
+    "explanation": "Their sum is $n^2$, so the mean is $\\frac{n^2}{n} = n$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The four numbers 5, $x$, 9 and 12 are in increasing order and their median is 8. The value of $x$ is",
+    "options": [
+      "8",
+      "7",
+      "6",
+      "9"
+    ],
+    "answer": 1,
+    "explanation": "The median of four numbers in order is the mean of the middle two: $\\frac{x + 9}{2} = 8$, so $x = 7$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For the paired data $x$: 1, 2, 3, 4 and $y$: 1, 3, 2, 4, which statement is correct?",
+    "options": [
+      "Pearson's coefficient is 0.8 and Spearman's rank coefficient is 0.6",
+      "Pearson's coefficient is 0.6 and Spearman's rank coefficient is 0.8",
+      "Pearson's coefficient and Spearman's rank coefficient are both 0.8",
+      "Pearson's coefficient and Spearman's rank coefficient are both 0.6"
+    ],
+    "answer": 2,
+    "explanation": "Deviations from the means 2.5 give $\\sum d_xd_y = 4$ and $\\sum d_x^2 = \\sum d_y^2 = 5$, so $r = 0.8$. The values are their own ranks, $\\sum d^2 = 2$, so $r_s = 1 - \\frac{12}{60} = 0.8$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For 10 observations, $\\sum x = 200$ and $\\sum x^2 = 4360$. Their coefficient of variation (SD with divisor $n$) is, in per cent,",
+    "options": [
+      "30",
+      "180",
+      "15",
+      "60"
+    ],
+    "answer": 0,
+    "explanation": "Mean $= 20$, variance $= 436 - 400 = 36$, SD $= 6$, so CV $= \\frac{6}{20} \\times 100 = 30$."
+  }
+]

@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The directrix of the parabola $x^2 + 6x - 4y + 1 = 0$ is",
+    "options": [
+      "$y = -1$",
+      "$y = -3$",
+      "$x = -4$",
+      "$y = -2$"
+    ],
+    "answer": 1,
+    "explanation": "Completing the square gives $(x + 3)^2 = 4(y + 2)$: vertex $(-3, -2)$, $a = 1$, opening upward. The directrix is $y = -2 - 1 = -3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The curve $x = 3t^2$, $y = 6t$, where $t$ is a real parameter, is a parabola whose focus is",
+    "options": [
+      "$(0, 3)$",
+      "$(6, 0)$",
+      "$(12, 0)$",
+      "$(3, 0)$"
+    ],
+    "answer": 3,
+    "explanation": "Eliminating $t$: $y^2 = 36t^2 = 12x$, so $4a = 12$, $a = 3$ and the focus is $(3, 0)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The tangents to the parabola $y^2 = 8x$ at the points $(2, 4)$ and $(18, 12)$ intersect at",
+    "options": [
+      "$(10, 8)$",
+      "$(8, 6)$",
+      "$(-6, 8)$",
+      "$(6, 8)$"
+    ],
+    "answer": 3,
+    "explanation": "The tangent at $(x_1, y_1)$ is $yy_1 = 4(x + x_1)$: these are $y = x + 2$ and $3y = x + 18$. Solving, $x = 6$, $y = 8$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "One end of a focal chord of the parabola $y^2 = 4x$ is $(4, 4)$. The length of this focal chord is",
+    "options": [
+      "$\\frac{17}{4}$",
+      "$5$",
+      "$\\frac{25}{2}$",
+      "$\\frac{25}{4}$"
+    ],
+    "answer": 3,
+    "explanation": "With $a = 1$, $(4, 4)$ has $t = 2$, so the other end has $t = -\\frac{1}{2}$, i.e. $\\left(\\frac{1}{4}, -1\\right)$. Length $= (x_1 + a) + (x_2 + a) = 5 + \\frac{5}{4} = \\frac{25}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The focus divides a focal chord of the parabola $y^2 = 12x$ into two parts. One part is $4$ units long. The other part is",
+    "options": [
+      "$6$",
+      "$8$",
+      "$3$",
+      "$12$"
+    ],
+    "answer": 3,
+    "explanation": "For $y^2 = 4ax$ the two parts satisfy $\\frac{1}{SP} + \\frac{1}{SQ} = \\frac{1}{a}$. With $a = 3$: $\\frac{1}{4} + \\frac{1}{SQ} = \\frac{1}{3}$, so $SQ = 12$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The area of the triangle whose corners are the vertex of the parabola $y^2 = 16x$ and the two ends of its latus rectum is",
+    "options": [
+      "$32$",
+      "$64$",
+      "$16$",
+      "$128$"
+    ],
+    "answer": 0,
+    "explanation": "Here $a = 4$; the latus rectum joins $(4, 8)$ and $(4, -8)$, length $16$, at distance $4$ from the vertex. Area $= \\frac{1}{2} \\times 16 \\times 4 = 32$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The parabola with vertex $(1, 2)$ and focus $(3, 2)$ has the equation",
+    "options": [
+      "$(y - 2)^2 = 4(x - 1)$",
+      "$(x - 1)^2 = 8(y - 2)$",
+      "$(y - 2)^2 = 8(x - 1)$",
+      "$(y - 2)^2 = 8(x - 3)$"
+    ],
+    "answer": 2,
+    "explanation": "The axis is $y = 2$ and the focus is $a = 2$ to the right of the vertex, so $(y - 2)^2 = 4 \\cdot 2 (x - 1) = 8(x - 1)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The shortest distance between the parabola $y^2 = 8x$ and the line $x - y + 4 = 0$ is",
+    "options": [
+      "$1$",
+      "$2$",
+      "$\\sqrt{2}$",
+      "$2\\sqrt{2}$"
+    ],
+    "answer": 2,
+    "explanation": "The nearest point is where the tangent has slope $1$: $y = x + \\frac{a}{m}$ with $a = 2$, at $(2, 4)$. Its distance from the line is $\\frac{|2 - 4 + 4|}{\\sqrt{2}} = \\sqrt{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The tangent to the parabola $x^2 = 4y$ that is parallel to the line $3x - y + 5 = 0$ is",
+    "options": [
+      "$3x - y - 9 = 0$",
+      "$3x - y + 9 = 0$",
+      "$3x - y - 3 = 0$",
+      "$9x - 3y + 1 = 0$"
+    ],
+    "answer": 0,
+    "explanation": "Put $y = 3x + c$ in $x^2 = 4y$: $x^2 - 12x - 4c = 0$. Equal roots need $144 + 16c = 0$, so $c = -9$ and the tangent is $3x - y - 9 = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The equation of the latus rectum of the parabola $y^2 = -12x$ is",
+    "options": [
+      "$x = -3$",
+      "$x = 3$",
+      "$y = -3$",
+      "$x = -12$"
+    ],
+    "answer": 0,
+    "explanation": "$y^2 = -12x$ is $y^2 = -4ax$ with $a = 3$, opening to the left. Its focus is $(-3, 0)$, and the latus rectum is the line $x = -3$ through it."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The chord of the parabola $y^2 = 8x$ whose mid-point is $(2, 3)$ lies along the line",
+    "options": [
+      "$4x - 3y + 1 = 0$",
+      "$3x - 4y + 6 = 0$",
+      "$4x - 3y - 1 = 0$",
+      "$4x + 3y - 17 = 0$"
+    ],
+    "answer": 0,
+    "explanation": "Using $T = S_1$: $3y - 4(x + 2) = 9 - 16$, which simplifies to $4x - 3y + 1 = 0$. (Its slope $\\frac{4}{3}$ also equals $\\frac{2a}{y_1} = \\frac{4}{3}$.)"
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The line $y = 2x - 4$ cuts the parabola $y^2 = 4x$ in a chord of length",
+    "options": [
+      "$5$",
+      "$3\\sqrt{5}$",
+      "$6$",
+      "$3\\sqrt{2}$"
+    ],
+    "answer": 1,
+    "explanation": "$(2x - 4)^2 = 4x$ gives $x^2 - 5x + 4 = 0$, so $x = 1, 4$ and the ends are $(1, -2)$ and $(4, 4)$. Length $= \\sqrt{3^2 + 6^2} = 3\\sqrt{5}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "At every point of the parabola $y^2 = 12x$ other than the vertex, the length of the subnormal is",
+    "options": [
+      "$6$",
+      "$3$",
+      "$12$",
+      "$24$"
+    ],
+    "answer": 0,
+    "explanation": "Subnormal $= y\\frac{dy}{dx}$. From $2y\\frac{dy}{dx} = 12$ it equals $6$, i.e. $2a$, the same at every point."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two tangents are drawn from the point $(-2, 5)$ to the parabola $y^2 = 8x$. The angle between them is",
+    "options": [
+      "$60^\\circ$",
+      "$90^\\circ$",
+      "$45^\\circ$",
+      "$30^\\circ$"
+    ],
+    "answer": 1,
+    "explanation": "A tangent $y = mx + \\frac{2}{m}$ through $(-2, 5)$ gives $2m^2 + 5m - 2 = 0$, so $m_1 m_2 = -1$. The point lies on the directrix $x = -2$, and tangents from such a point are perpendicular."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A parabola has its vertex at $(2, -1)$ and its focus at $(2, 3)$. Its directrix is",
+    "options": [
+      "$y = -4$",
+      "$y = 7$",
+      "$x = -2$",
+      "$y = -5$"
+    ],
+    "answer": 3,
+    "explanation": "The vertex is midway between the focus and the directrix. The focus is $4$ above the vertex, so the directrix is $4$ below it: $y = -5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A parabola whose axis is parallel to the $y$-axis passes through $(0, 1)$, $(1, 0)$ and $(2, 1)$. Its vertex is",
+    "options": [
+      "$(0, 1)$",
+      "$(1, 0)$",
+      "$(1, 1)$",
+      "$(2, 1)$"
+    ],
+    "answer": 1,
+    "explanation": "Writing $y = Ax^2 + Bx + C$ and using the three points gives $C = 1$, $A = 1$, $B = -2$, so $y = (x - 1)^2$ with vertex $(1, 0)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For the parabola $y^2 = 4ax$ with $a > 0$, the distance of the point $(at^2, 2at)$ from the focus is",
+    "options": [
+      "$a(1 + t)^2$",
+      "$a(t^2 - 1)$",
+      "$a(1 + t^2)$",
+      "$2at$"
+    ],
+    "answer": 2,
+    "explanation": "The focal distance of a point on $y^2 = 4ax$ equals its distance from the directrix $x = -a$, which is $at^2 + a = a(1 + t^2)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A parabola has focus $(2, 3)$ and directrix $x = -4$. Its vertex is",
+    "options": [
+      "$(-3, 3)$",
+      "$(1, 3)$",
+      "$(-1, 3)$",
+      "$(-1, 0)$"
+    ],
+    "answer": 2,
+    "explanation": "The vertex is the mid-point of the focus and the foot of the perpendicular from it to the directrix, $(-4, 3)$: $\\left(\\frac{2 - 4}{2}, 3\\right) = (-1, 3)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The slopes of the two tangents drawn from the point $(1, 4)$ to the parabola $y^2 = 12x$ are",
+    "options": [
+      "$-1$ and $-3$",
+      "$1$ and $-3$",
+      "$1$ and $3$",
+      "$\\frac{1}{2}$ and $\\frac{3}{2}$"
+    ],
+    "answer": 2,
+    "explanation": "A tangent of slope $m$ is $y = mx + \\frac{3}{m}$. Through $(1, 4)$: $m^2 - 4m + 3 = 0$, so $m = 1$ or $3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The tangents at the two ends of the latus rectum of the parabola $y^2 = 20x$ meet at",
+    "options": [
+      "$(5, 0)$",
+      "$(0, 0)$",
+      "$(-5, 0)$",
+      "$(-10, 0)$"
+    ],
+    "answer": 2,
+    "explanation": "The ends are $(5, \\pm 10)$ and the tangents are $\\pm 10y = 10(x + 5)$, i.e. $y = \\pm(x + 5)$. They meet at $(-5, 0)$, where the directrix cuts the axis."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A ray of light travelling parallel to the axis of a concave parabolic mirror strikes the mirror. After reflection it passes through",
+    "options": [
+      "the vertex",
+      "the focus",
+      "the point where the directrix cuts the axis",
+      "an end of the latus rectum"
+    ],
+    "answer": 1,
+    "explanation": "The tangent at any point of a parabola makes equal angles with the focal radius and with the line parallel to the axis, so every ray parallel to the axis is reflected through the focus."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The equation $kx^2 + 12xy + 9y^2 + 2x + 3 = 0$ represents a parabola. The value of $k$ is",
+    "options": [
+      "$4$",
+      "$16$",
+      "$9$",
+      "$\\frac{1}{4}$"
+    ],
+    "answer": 0,
+    "explanation": "A second-degree equation is a parabola when $h^2 = ab$ (and it is not a line pair). Here $h = 6$, so $36 = 9k$ and $k = 4$; the determinant is then $-9 \\neq 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "With respect to the parabola $y^2 = 8x$, the point $(3, 5)$ lies",
+    "options": [
+      "inside the parabola",
+      "on the parabola",
+      "on the axis of the parabola",
+      "outside the parabola"
+    ],
+    "answer": 3,
+    "explanation": "$S_1 = y_1^2 - 8x_1 = 25 - 24 = 1 > 0$, so the point lies outside (on the side away from the focus)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The common tangent of the parabolas $y^2 = 4x$ and $x^2 = 4y$ is",
+    "options": [
+      "$x - y + 1 = 0$",
+      "$x + y - 1 = 0$",
+      "$x - y - 1 = 0$",
+      "$x + y + 1 = 0$"
+    ],
+    "answer": 3,
+    "explanation": "$y = mx + \\frac{1}{m}$ touches $y^2 = 4x$; putting it in $x^2 = 4y$ gives $x^2 - 4mx - \\frac{4}{m} = 0$, which has equal roots when $m^3 = -1$, so $m = -1$ and the tangent is $y = -x - 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A parabola has its focus at $(3, 4)$ and its directrix along $3x + 4y = 0$. The length of its latus rectum is",
+    "options": [
+      "$10$",
+      "$5$",
+      "$20$",
+      "$\\frac{25}{2}$"
+    ],
+    "answer": 0,
+    "explanation": "The distance from the focus to the directrix is $\\frac{|9 + 16|}{5} = 5 = 2a$. The latus rectum is $4a = 2 \\times 5 = 10$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The circle drawn on any focal chord of a parabola as its diameter always",
+    "options": [
+      "touches the directrix",
+      "touches the tangent at the vertex",
+      "passes through the vertex",
+      "touches the axis of the parabola"
+    ],
+    "answer": 0,
+    "explanation": "The centre's distance from the directrix is the average of the distances of the chord's ends from it, which equals half the sum of their focal distances, i.e. the radius. So the circle touches the directrix."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The tangent to the parabola $y^2 = 12x$ at $(12, 12)$ meets the axis of the parabola at $T$. If $S$ is the focus, the length $ST$ is",
+    "options": [
+      "$12$",
+      "$9$",
+      "$15$",
+      "$24$"
+    ],
+    "answer": 2,
+    "explanation": "The tangent $12y = 6(x + 12)$ meets $y = 0$ at $T(-12, 0)$, and $S = (3, 0)$, so $ST = 15$. (This equals the focal distance $SP = 12 + 3$.)"
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The focus of the parabola $x = y^2 - 4y + 3$ is",
+    "options": [
+      "$\\left(-\\frac{3}{4}, 2\\right)$",
+      "$(-1, 2)$",
+      "$\\left(-\\frac{5}{4}, 2\\right)$",
+      "$(0, 2)$"
+    ],
+    "answer": 0,
+    "explanation": "$x + 1 = (y - 2)^2$, so the vertex is $(-1, 2)$ and $4a = 1$, $a = \\frac{1}{4}$. The parabola opens to the right, so the focus is $\\left(-1 + \\frac{1}{4}, 2\\right)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Tangents are drawn to a parabola at the two ends of a focal chord. These tangents",
+    "options": [
+      "meet at right angles on the axis",
+      "are parallel to each other",
+      "meet at right angles on the directrix",
+      "meet on the tangent at the vertex"
+    ],
+    "answer": 2,
+    "explanation": "For $y^2 = 4ax$ the ends have parameters $t$ and $-\\frac{1}{t}$. The tangents have slopes $\\frac{1}{t}$ and $-t$ (product $-1$) and meet at $\\left(-a, a\\left(t - \\frac{1}{t}\\right)\\right)$, on the directrix $x = -a$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A chord of the parabola $y^2 = 4x$ passes through the vertex and makes an angle of $45^\\circ$ with the axis. Its length is",
+    "options": [
+      "$4$",
+      "$4\\sqrt{2}$",
+      "$8$",
+      "$2\\sqrt{2}$"
+    ],
+    "answer": 1,
+    "explanation": "The chord lies along $y = x$, which meets $y^2 = 4x$ again at $(4, 4)$. Its length is $\\sqrt{16 + 16} = 4\\sqrt{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The mid-points of all chords of the parabola $y^2 = 4x$ that are parallel to the line $y = 2x$ lie on the line",
+    "options": [
+      "$y = 1$",
+      "$y = 2$",
+      "$x = 1$",
+      "$y = \\frac{1}{2}$"
+    ],
+    "answer": 0,
+    "explanation": "A chord $y = 2x + c$ meets the parabola where $y^2 - 2y + 2c = 0$, so its mid-point has $y = \\frac{2}{2} = 1$ whatever $c$ is. In general the line is $y = \\frac{2a}{m}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of the following statements about the eccentricity $e$ of a conic is NOT correct?",
+    "options": [
+      "For every parabola, $e = 1$",
+      "For every ellipse that is not a circle, $0 < e < 1$",
+      "For every hyperbola, $e > 1$",
+      "For every rectangular hyperbola, $e = 2$"
+    ],
+    "answer": 3,
+    "explanation": "A rectangular hyperbola has $b = a$, so $e = \\sqrt{1 + \\frac{b^2}{a^2}} = \\sqrt{2}$, not $2$. The other three statements are true."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A double cone is cut by a plane that does not pass through its vertex and is parallel to one generator of the cone. The section is",
+    "options": [
+      "an ellipse",
+      "a hyperbola",
+      "a parabola",
+      "a circle"
+    ],
+    "answer": 2,
+    "explanation": "A plane parallel to exactly one generator cuts only one nappe and the curve does not close: the section is a parabola."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The latus rectum of an ellipse is two-thirds of the length of its minor axis. The eccentricity of the ellipse is",
+    "options": [
+      "$\\frac{2}{3}$",
+      "$\\frac{1}{3}$",
+      "$\\frac{\\sqrt{2}}{3}$",
+      "$\\frac{\\sqrt{5}}{3}$"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{2b^2}{a} = \\frac{2}{3}(2b)$ gives $\\frac{b}{a} = \\frac{2}{3}$. Then $e = \\sqrt{1 - \\frac{4}{9}} = \\frac{\\sqrt{5}}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "An ellipse has its foci at $(\\pm 2, 0)$ and passes through the point $(2, 3)$. Its equation is",
+    "options": [
+      "$\\frac{x^2}{16} + \\frac{y^2}{12} = 1$",
+      "$\\frac{x^2}{12} + \\frac{y^2}{16} = 1$",
+      "$\\frac{x^2}{8} + \\frac{y^2}{4} = 1$",
+      "$\\frac{x^2}{13} + \\frac{y^2}{9} = 1$"
+    ],
+    "answer": 0,
+    "explanation": "$a^2 - b^2 = 4$ and $\\frac{4}{a^2} + \\frac{9}{b^2} = 1$. Putting $a^2 = b^2 + 4$ gives $b^4 - 9b^2 - 36 = 0$, so $b^2 = 12$, $a^2 = 16$. (Indeed $(2, 3)$ is an end of a latus rectum: $\\frac{b^2}{a} = 3$.)"
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The foci of the ellipse $9x^2 + 4y^2 - 36x + 8y + 4 = 0$ are",
+    "options": [
+      "$(2 \\pm \\sqrt{5}, -1)$",
+      "$(-2, 1 \\pm \\sqrt{5})$",
+      "$(2, -1 \\pm \\sqrt{5})$",
+      "$(2, -1 \\pm \\sqrt{13})$"
+    ],
+    "answer": 2,
+    "explanation": "$9(x - 2)^2 + 4(y + 1)^2 = 36$, i.e. $\\frac{(x - 2)^2}{4} + \\frac{(y + 1)^2}{9} = 1$. The major axis is vertical with $c = \\sqrt{9 - 4} = \\sqrt{5}$, so the foci are $(2, -1 \\pm \\sqrt{5})$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The auxiliary circle of the ellipse $\\frac{x^2}{25} + \\frac{y^2}{9} = 1$ is",
+    "options": [
+      "$x^2 + y^2 = 9$",
+      "$x^2 + y^2 = 34$",
+      "$x^2 + y^2 = 25$",
+      "$x^2 + y^2 = 16$"
+    ],
+    "answer": 2,
+    "explanation": "The auxiliary circle is the circle on the major axis as diameter, $x^2 + y^2 = a^2$, here $x^2 + y^2 = 25$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For an ellipse $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$ with $a > b$, the distance from either end of the minor axis to either focus is",
+    "options": [
+      "$b$",
+      "$a$",
+      "$ae$",
+      "$\\frac{a}{e}$"
+    ],
+    "answer": 1,
+    "explanation": "The distance from $(0, b)$ to $(ae, 0)$ is $\\sqrt{a^2e^2 + b^2} = \\sqrt{(a^2 - b^2) + b^2} = a$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The tangent to the ellipse $\\frac{x^2}{9} + \\frac{y^2}{4} = 1$ at the point whose eccentric angle is $\\frac{\\pi}{3}$ is",
+    "options": [
+      "$3x + 2\\sqrt{3}\\,y = 12$",
+      "$2x + 3\\sqrt{3}\\,y = 12$",
+      "$2\\sqrt{3}\\,x + 3y = 12$",
+      "$2x + 3\\sqrt{3}\\,y = 6$"
+    ],
+    "answer": 1,
+    "explanation": "The tangent at eccentric angle $\\theta$ is $\\frac{x\\cos\\theta}{3} + \\frac{y\\sin\\theta}{2} = 1$. With $\\theta = \\frac{\\pi}{3}$: $\\frac{x}{6} + \\frac{\\sqrt{3}\\,y}{4} = 1$, i.e. $2x + 3\\sqrt{3}\\,y = 12$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The equation of the normal to the ellipse $\\frac{x^2}{18} + \\frac{y^2}{8} = 1$ at the point $(3, 2)$ is",
+    "options": [
+      "$2x + 3y = 12$",
+      "$3x + 2y = 13$",
+      "$2x - 3y = 0$",
+      "$3x - 2y = 5$"
+    ],
+    "answer": 3,
+    "explanation": "The normal at $(x_1, y_1)$ is $\\frac{a^2x}{x_1} - \\frac{b^2y}{y_1} = a^2 - b^2$: $6x - 4y = 10$, i.e. $3x - 2y = 5$. ($2x + 3y = 12$ is the tangent there.)"
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Tangents are drawn to the ellipse $\\frac{x^2}{9} + \\frac{y^2}{5} = 1$ at the four ends of its two latera recta. The area of the quadrilateral they form is",
+    "options": [
+      "$\\frac{27}{2}$",
+      "$18$",
+      "$27$",
+      "$54$"
+    ],
+    "answer": 2,
+    "explanation": "Here $e = \\frac{2}{3}$ and one end is $\\left(2, \\frac{5}{3}\\right)$; its tangent $\\frac{2x}{9} + \\frac{y}{3} = 1$ cuts the axes at $\\frac{9}{2}$ and $3$. The four tangents form a rhombus with diagonals $9$ and $6$, area $\\frac{1}{2} \\times 9 \\times 6 = 27$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The four ends of the major and minor axes of the ellipse $4x^2 + 9y^2 = 36$ are joined in order. The area of the quadrilateral formed is",
+    "options": [
+      "$24$",
+      "$6$",
+      "$36$",
+      "$12$"
+    ],
+    "answer": 3,
+    "explanation": "The ellipse is $\\frac{x^2}{9} + \\frac{y^2}{4} = 1$, so the quadrilateral is a rhombus with diagonals $6$ and $4$: area $\\frac{1}{2} \\times 6 \\times 4 = 12$ ($= 2ab$)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An ellipse has a minor axis of length $8$, and the distance between its foci is $6$. The length of its latus rectum is",
+    "options": [
+      "$\\frac{32}{5}$",
+      "$\\frac{16}{5}$",
+      "$\\frac{18}{5}$",
+      "$\\frac{25}{2}$"
+    ],
+    "answer": 0,
+    "explanation": "$b = 4$, $ae = 3$, so $a = \\sqrt{16 + 9} = 5$. Latus rectum $= \\frac{2b^2}{a} = \\frac{32}{5}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The least and the greatest distances of points of an ellipse from one of its foci are $1$ and $9$. The length of the minor axis of the ellipse is",
+    "options": [
+      "$8$",
+      "$3$",
+      "$10$",
+      "$6$"
+    ],
+    "answer": 3,
+    "explanation": "The extreme focal distances are $a - ae = 1$ and $a + ae = 9$, so $a = 5$, $ae = 4$ and $b = \\sqrt{25 - 16} = 3$. The minor axis is $2b = 6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The greatest distance of a point of the ellipse $\\frac{x^2}{16} + \\frac{y^2}{25} = 1$ from its centre is",
+    "options": [
+      "$4$",
+      "$5$",
+      "$10$",
+      "$3$"
+    ],
+    "answer": 1,
+    "explanation": "The farthest points are the ends of the major axis. Here the major axis lies along the $y$-axis with semi-length $5$, so the greatest distance is $5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the line $y = x + 6$ and the ellipse $\\frac{x^2}{16} + \\frac{y^2}{9} = 1$ is correct?",
+    "options": [
+      "The line cuts the ellipse at two points",
+      "The line touches the ellipse",
+      "The line does not meet the ellipse",
+      "The line passes through the centre of the ellipse"
+    ],
+    "answer": 2,
+    "explanation": "A line $y = x + c$ touches this ellipse when $c^2 = a^2m^2 + b^2 = 16 + 9 = 25$. Here $c^2 = 36 > 25$, so the line misses the ellipse."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of the following points lies inside the ellipse $\\frac{x^2}{16} + \\frac{y^2}{9} = 1$?",
+    "options": [
+      "$(3, 2)$",
+      "$(2, 2)$",
+      "$(4, 1)$",
+      "$(0, 3)$"
+    ],
+    "answer": 1,
+    "explanation": "A point is inside when $\\frac{x^2}{16} + \\frac{y^2}{9} < 1$. For $(2, 2)$: $\\frac{1}{4} + \\frac{4}{9} = \\frac{25}{36} < 1$. For $(3, 2)$ the sum is $\\frac{9}{16} + \\frac{4}{9} > 1$, $(4, 1)$ gives more than $1$, and $(0, 3)$ is on the ellipse."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The chord of the ellipse $\\frac{x^2}{16} + \\frac{y^2}{9} = 1$ that is bisected at the point $(2, 1)$ lies along",
+    "options": [
+      "$9x + 8y = 26$",
+      "$8x + 9y = 25$",
+      "$9x + 8y = 25$",
+      "$x + 2y = 4$"
+    ],
+    "answer": 0,
+    "explanation": "$T = S_1$: $\\frac{2x}{16} + \\frac{y}{9} = \\frac{4}{16} + \\frac{1}{9}$. Multiplying by $144$: $18x + 16y = 36 + 16 = 52$, i.e. $9x + 8y = 26$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The area of the ellipse $\\frac{x^2}{25} + \\frac{y^2}{16} = 1$ divided by the area of its auxiliary circle is",
+    "options": [
+      "$\\frac{16}{25}$",
+      "$\\frac{4}{5}$",
+      "$\\frac{3}{5}$",
+      "$\\frac{5}{4}$"
+    ],
+    "answer": 1,
+    "explanation": "The ratio is $\\frac{\\pi ab}{\\pi a^2} = \\frac{b}{a} = \\frac{4}{5}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The tangent to the ellipse $\\frac{x^2}{25} + \\frac{y^2}{9} = 1$ at $\\left(4, \\frac{9}{5}\\right)$, an end of a latus rectum, meets the $x$-axis at",
+    "options": [
+      "$(4, 0)$",
+      "$(5, 0)$",
+      "$\\left(\\frac{25}{4}, 0\\right)$",
+      "$\\left(\\frac{25}{3}, 0\\right)$"
+    ],
+    "answer": 2,
+    "explanation": "The tangent is $\\frac{4x}{25} + \\frac{y}{5} = 1$; at $y = 0$, $x = \\frac{25}{4}$. This is $\\frac{a}{e}$, so the point lies on the directrix."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The ellipse $\\frac{x^2}{k} + \\frac{y^2}{4} = 1$ has its foci on the $x$-axis and eccentricity $\\frac{1}{2}$. The value of $k$ is",
+    "options": [
+      "$3$",
+      "$\\frac{16}{3}$",
+      "$5$",
+      "$8$"
+    ],
+    "answer": 1,
+    "explanation": "Foci on the $x$-axis means $k > 4$ and $e^2 = 1 - \\frac{4}{k}$. So $1 - \\frac{4}{k} = \\frac{1}{4}$ and $k = \\frac{16}{3}$. ($k = 3$ would put the foci on the $y$-axis.)"
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The locus of the foot of the perpendicular drawn from a focus of an ellipse to a variable tangent is",
+    "options": [
+      "the director circle",
+      "the corresponding directrix",
+      "the auxiliary circle",
+      "the minor axis"
+    ],
+    "answer": 2,
+    "explanation": "For $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$ the foot of the perpendicular from $(ae, 0)$ to any tangent satisfies $x^2 + y^2 = a^2$, the auxiliary circle."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The minor axis of an ellipse subtends an angle of $120^\\circ$ at one of its foci. The eccentricity of the ellipse is",
+    "options": [
+      "$\\frac{\\sqrt{3}}{2}$",
+      "$\\frac{1}{\\sqrt{3}}$",
+      "$\\frac{1}{\\sqrt{2}}$",
+      "$\\frac{1}{2}$"
+    ],
+    "answer": 3,
+    "explanation": "Half the angle is $60^\\circ$, so $\\tan 60^\\circ = \\frac{b}{ae}$, $b = \\sqrt{3}\\,ae$. Then $a^2 = b^2 + a^2e^2 = 4a^2e^2$, giving $e = \\frac{1}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "$P$ and $Q$ are points of the ellipse $\\frac{x^2}{4} + \\frac{y^2}{12} = 1$ such that $OP$ is perpendicular to $OQ$, where $O$ is the centre. Then $\\frac{1}{OP^2} + \\frac{1}{OQ^2}$ equals",
+    "options": [
+      "$\\frac{1}{4}$",
+      "$\\frac{1}{12}$",
+      "$3$",
+      "$\\frac{1}{3}$"
+    ],
+    "answer": 3,
+    "explanation": "In polar form $\\frac{1}{r^2} = \\frac{\\cos^2\\theta}{4} + \\frac{\\sin^2\\theta}{12}$. Adding the values for $\\theta$ and $\\theta + 90^\\circ$ gives $\\frac{1}{4} + \\frac{1}{12} = \\frac{1}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The number of points common to the circle $x^2 + y^2 = 9$ and the ellipse $\\frac{x^2}{16} + \\frac{y^2}{4} = 1$ is",
+    "options": [
+      "$4$",
+      "$2$",
+      "$0$",
+      "$1$"
+    ],
+    "answer": 0,
+    "explanation": "Putting $y^2 = 9 - x^2$ in the ellipse gives $x^2 = \\frac{20}{3}$ and then $y^2 = \\frac{7}{3} > 0$, so there are four points. (The radius $3$ lies between $b = 2$ and $a = 4$.)"
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An ellipse has its vertices at $(-1, 3)$ and $(5, 3)$ and one focus at $(4, 3)$. Its equation is",
+    "options": [
+      "$\\frac{(x - 2)^2}{9} + \\frac{(y - 3)^2}{4} = 1$",
+      "$\\frac{(x - 2)^2}{9} + \\frac{(y - 3)^2}{5} = 1$",
+      "$\\frac{(x - 2)^2}{9} + \\frac{(y - 3)^2}{13} = 1$",
+      "$\\frac{(x - 3)^2}{9} + \\frac{(y - 2)^2}{5} = 1$"
+    ],
+    "answer": 1,
+    "explanation": "The centre is the mid-point $(2, 3)$, $a = 3$ and $c = 4 - 2 = 2$, so $b^2 = 9 - 4 = 5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The directrices of the ellipse $25x^2 + 16y^2 - 150x - 175 = 0$ are",
+    "options": [
+      "$x = 3 \\pm \\frac{25}{3}$",
+      "$y = \\pm\\frac{25}{3}$",
+      "$y = \\pm\\frac{16}{3}$",
+      "$y = \\pm\\frac{25}{4}$"
+    ],
+    "answer": 1,
+    "explanation": "$25(x - 3)^2 + 16y^2 = 400$, i.e. $\\frac{(x - 3)^2}{16} + \\frac{y^2}{25} = 1$: centre $(3, 0)$, major axis vertical, $a = 5$, $e = \\frac{3}{5}$. The directrices are $y = \\pm\\frac{a}{e} = \\pm\\frac{25}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The greatest value of $x + y$ for points $(x, y)$ on the ellipse $\\frac{x^2}{9} + \\frac{y^2}{16} = 1$ is",
+    "options": [
+      "$7$",
+      "$\\sqrt{7}$",
+      "$5$",
+      "$4\\sqrt{2}$"
+    ],
+    "answer": 2,
+    "explanation": "Write $x = 3\\cos\\theta$, $y = 4\\sin\\theta$. Then $x + y = 3\\cos\\theta + 4\\sin\\theta$, whose greatest value is $\\sqrt{9 + 16} = 5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The normal at an end of a latus rectum of an ellipse passes through an end of its minor axis. If $e$ is the eccentricity, then $e^2$ equals",
+    "options": [
+      "$\\frac{\\sqrt{5} - 1}{4}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{\\sqrt{3} - 1}{2}$",
+      "$\\frac{\\sqrt{5} - 1}{2}$"
+    ],
+    "answer": 3,
+    "explanation": "The normal at $\\left(ae, \\frac{b^2}{a}\\right)$ is $\\frac{x}{e} - y = ae^2$. Through $(0, -b)$ this needs $b = ae^2$, so $1 - e^2 = e^4$ and $e^2 = \\frac{\\sqrt{5} - 1}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The line $y = x$ cuts the ellipse $\\frac{x^2}{16} + \\frac{y^2}{9} = 1$ in a chord of length",
+    "options": [
+      "$\\frac{24\\sqrt{2}}{5}$",
+      "$\\frac{12\\sqrt{2}}{5}$",
+      "$\\frac{24}{5}$",
+      "$\\frac{5\\sqrt{2}}{2}$"
+    ],
+    "answer": 0,
+    "explanation": "$x^2\\left(\\frac{1}{16} + \\frac{1}{9}\\right) = 1$ gives $x = \\pm\\frac{12}{5}$, so the ends are $\\pm\\left(\\frac{12}{5}, \\frac{12}{5}\\right)$ and the length is $2 \\times \\frac{12}{5}\\sqrt{2} = \\frac{24\\sqrt{2}}{5}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The vertices of the hyperbola $\\frac{(x - 1)^2}{9} - \\frac{(y + 2)^2}{16} = 1$ are",
+    "options": [
+      "$(1, 2)$ and $(1, -6)$",
+      "$(6, -2)$ and $(-4, -2)$",
+      "$(4, -2)$ and $(-2, -2)$",
+      "$(4, 2)$ and $(-2, 2)$"
+    ],
+    "answer": 2,
+    "explanation": "The centre is $(1, -2)$ and the transverse axis is horizontal with $a = 3$, so the vertices are $(1 \\pm 3, -2)$. ($(6, -2)$ and $(-4, -2)$ are the foci.)"
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A hyperbola has its vertices at $(\\pm 3, 0)$ and eccentricity $2$. Its equation is",
+    "options": [
+      "$\\frac{x^2}{9} - \\frac{y^2}{27} = 1$",
+      "$\\frac{x^2}{9} - \\frac{y^2}{36} = 1$",
+      "$\\frac{x^2}{9} - \\frac{y^2}{18} = 1$",
+      "$\\frac{x^2}{9} - \\frac{y^2}{9} = 1$"
+    ],
+    "answer": 0,
+    "explanation": "$a = 3$ and $b^2 = a^2(e^2 - 1) = 9 \\times 3 = 27$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The length of the conjugate axis of the hyperbola $4x^2 - 9y^2 = 36$ is",
+    "options": [
+      "$4$",
+      "$6$",
+      "$2$",
+      "$2\\sqrt{13}$"
+    ],
+    "answer": 0,
+    "explanation": "Dividing by $36$: $\\frac{x^2}{9} - \\frac{y^2}{4} = 1$, so $b = 2$ and the conjugate axis is $2b = 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The length of the transverse axis of the rectangular hyperbola $xy = 18$ is",
+    "options": [
+      "$6$",
+      "$12$",
+      "$6\\sqrt{2}$",
+      "$3\\sqrt{2}$"
+    ],
+    "answer": 1,
+    "explanation": "The transverse axis lies along $y = x$, which meets $xy = 18$ at the vertices $\\pm(3\\sqrt{2}, 3\\sqrt{2})$. Each is $6$ from the centre, so the axis is $12$ long."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The equation of the normal to the rectangular hyperbola $xy = 4$ at the point $(4, 1)$ is",
+    "options": [
+      "$x + 4y = 8$",
+      "$x - 4y = 0$",
+      "$4x - y = 15$",
+      "$4x + y = 17$"
+    ],
+    "answer": 2,
+    "explanation": "$y = \\frac{4}{x}$ gives $\\frac{dy}{dx} = -\\frac{4}{x^2} = -\\frac{1}{4}$ at $x = 4$, so the normal has slope $4$: $y - 1 = 4(x - 4)$, i.e. $4x - y = 15$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The combined equation of the asymptotes of the hyperbola $2x^2 + 5xy + 2y^2 - 11x - 7y - 4 = 0$ is",
+    "options": [
+      "$2x^2 + 5xy + 2y^2 - 11x - 7y - 5 = 0$",
+      "$2x^2 + 5xy + 2y^2 - 11x - 7y + 5 = 0$",
+      "$2x^2 + 5xy + 2y^2 - 11x - 7y + 4 = 0$",
+      "$2x^2 + 5xy + 2y^2 - 11x - 7y = 0$"
+    ],
+    "answer": 1,
+    "explanation": "The asymptotes differ from the hyperbola only in the constant: $2x^2 + 5xy + 2y^2 - 11x - 7y + k = 0$ must be a line pair, so its determinant $\\frac{90}{8} - \\frac{9k}{4} = 0$, giving $k = 5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The line $lx + my + n = 0$ touches the hyperbola $\\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1$ if",
+    "options": [
+      "$a^2l^2 - b^2m^2 = n^2$",
+      "$a^2l^2 + b^2m^2 = n^2$",
+      "$a^2m^2 - b^2l^2 = n^2$",
+      "$\\frac{l^2}{a^2} - \\frac{m^2}{b^2} = n^2$"
+    ],
+    "answer": 0,
+    "explanation": "Writing the line as $y = -\\frac{l}{m}x - \\frac{n}{m}$ and using $c^2 = a^2m'^2 - b^2$ with $m' = -\\frac{l}{m}$, $c = -\\frac{n}{m}$ gives $\\frac{n^2}{m^2} = \\frac{a^2l^2}{m^2} - b^2$, i.e. $a^2l^2 - b^2m^2 = n^2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$P$ is a point of the hyperbola $\\frac{x^2}{16} - \\frac{y^2}{9} = 1$ whose $x$-coordinate is $8$. The sum of the distances of $P$ from the two foci is",
+    "options": [
+      "$8$",
+      "$10$",
+      "$16$",
+      "$20$"
+    ],
+    "answer": 3,
+    "explanation": "Here $e = \\frac{5}{4}$ and the focal distances are $ex - a = 6$ and $ex + a = 14$; their sum is $2ex = 20$. (Their difference is $2a = 8$.)"
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The distance between the foci of the hyperbola $25x^2 - 9y^2 = 225$ is",
+    "options": [
+      "$8$",
+      "$\\sqrt{34}$",
+      "$4$",
+      "$2\\sqrt{34}$"
+    ],
+    "answer": 3,
+    "explanation": "Dividing by $225$: $\\frac{x^2}{9} - \\frac{y^2}{25} = 1$, so $c = \\sqrt{9 + 25} = \\sqrt{34}$ and the foci are $2\\sqrt{34}$ apart."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The eccentricity of a hyperbola is $2$. The eccentricity of its conjugate hyperbola is",
+    "options": [
+      "$\\frac{\\sqrt{3}}{2}$",
+      "$\\frac{1}{2}$",
+      "$\\sqrt{3}$",
+      "$\\frac{2}{\\sqrt{3}}$"
+    ],
+    "answer": 3,
+    "explanation": "For a hyperbola and its conjugate, $\\frac{1}{e_1^2} + \\frac{1}{e_2^2} = 1$. So $\\frac{1}{e_2^2} = 1 - \\frac{1}{4} = \\frac{3}{4}$ and $e_2 = \\frac{2}{\\sqrt{3}}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A hyperbola has its foci at $(\\pm 4, 0)$ and passes through the point $(4, 6)$. Its equation is",
+    "options": [
+      "$\\frac{x^2}{12} - \\frac{y^2}{4} = 1$",
+      "$\\frac{x^2}{9} - \\frac{y^2}{7} = 1$",
+      "$\\frac{x^2}{4} - \\frac{y^2}{12} = 1$",
+      "$\\frac{x^2}{2} - \\frac{y^2}{14} = 1$"
+    ],
+    "answer": 2,
+    "explanation": "The distances of $(4, 6)$ from the foci are $\\sqrt{64 + 36} = 10$ and $6$; their difference $4 = 2a$, so $a^2 = 4$ and $b^2 = 16 - 4 = 12$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The tangent to the hyperbola $\\frac{x^2}{9} - \\frac{y^2}{4} = 1$ at the point $\\left(5, \\frac{8}{3}\\right)$ is",
+    "options": [
+      "$6x - 5y = 9$",
+      "$5x + 6y = 41$",
+      "$5x - 6y = 9$",
+      "$5x - 6y = 1$"
+    ],
+    "answer": 2,
+    "explanation": "The tangent at $(x_1, y_1)$ is $\\frac{xx_1}{9} - \\frac{yy_1}{4} = 1$: $\\frac{5x}{9} - \\frac{2y}{3} = 1$, i.e. $5x - 6y = 9$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The equation of the normal to the hyperbola $\\frac{x^2}{4} - \\frac{y^2}{12} = 1$ at the point $(4, 6)$ is",
+    "options": [
+      "$x + 2y = 16$",
+      "$2x - y = 2$",
+      "$x + 2y = 8$",
+      "$2x + y = 14$"
+    ],
+    "answer": 0,
+    "explanation": "The normal at $(x_1, y_1)$ is $\\frac{a^2x}{x_1} + \\frac{b^2y}{y_1} = a^2 + b^2$: $x + 2y = 16$. ($2x - y = 2$ is the tangent there.)"
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Tangents are drawn from the point $(1, 2)$ to the hyperbola $x^2 - 4y^2 = 4$. The line joining their points of contact is",
+    "options": [
+      "$x - 8y = 4$",
+      "$x + 8y = 4$",
+      "$x - 2y = 4$",
+      "$4x - 2y = 1$"
+    ],
+    "answer": 0,
+    "explanation": "The chord of contact from $(x_1, y_1)$ is $T = 0$: $xx_1 - 4yy_1 = 4$, i.e. $x - 8y = 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For any point of the hyperbola $\\frac{x^2}{16} - \\frac{y^2}{9} = 1$, the product of its perpendicular distances from the two asymptotes is",
+    "options": [
+      "$\\frac{144}{25}$",
+      "$\\frac{12}{5}$",
+      "$\\frac{144}{7}$",
+      "$\\frac{25}{144}$"
+    ],
+    "answer": 0,
+    "explanation": "The asymptotes are $3x \\pm 4y = 0$. The product is $\\frac{|9x^2 - 16y^2|}{25} = \\frac{144}{25}$, since $9x^2 - 16y^2 = 144$ on the curve. In general it is $\\frac{a^2b^2}{a^2 + b^2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two perpendicular tangents are drawn to the hyperbola $\\frac{x^2}{16} - \\frac{y^2}{9} = 1$. Their point of intersection lies on",
+    "options": [
+      "$x^2 + y^2 = 25$",
+      "$x^2 + y^2 = 16$",
+      "$x^2 + y^2 = 9$",
+      "$x^2 + y^2 = 7$"
+    ],
+    "answer": 3,
+    "explanation": "A tangent $y = mx \\pm \\sqrt{16m^2 - 9}$ through $(h, k)$ gives $(h^2 - 16)m^2 - 2hkm + k^2 + 9 = 0$. Product of slopes $-1$: $k^2 + 9 = 16 - h^2$, so $h^2 + k^2 = 7$ ($= a^2 - b^2$)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For the rectangular hyperbola $x^2 - y^2 = a^2$ with $a > 0$, the length of the latus rectum is equal to",
+    "options": [
+      "the length of the semi-transverse axis",
+      "the length of the transverse axis",
+      "the distance between the foci",
+      "the distance between the directrices"
+    ],
+    "answer": 1,
+    "explanation": "Here $b = a$, so the latus rectum is $\\frac{2b^2}{a} = 2a$, the transverse axis. The foci are $2\\sqrt{2}\\,a$ apart and the directrices $\\sqrt{2}\\,a$ apart."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The equation $x^2 - y^2 + 2x + 4y - 3 = 0$ represents",
+    "options": [
+      "a hyperbola with centre $(-1, 2)$",
+      "a rectangular hyperbola with centre $(1, -2)$",
+      "an ellipse with centre $(-1, 2)$",
+      "a pair of straight lines meeting at $(-1, 2)$"
+    ],
+    "answer": 3,
+    "explanation": "Completing squares: $(x + 1)^2 - (y - 2)^2 = 3 + 1 - 4 = 0$, so $(x + 1 - y + 2)(x + 1 + y - 2) = 0$: the lines $x - y + 3 = 0$ and $x + y - 1 = 0$, meeting at $(-1, 2)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A hyperbola has asymptotes $y = \\pm\\frac{3}{4}x$ and foci $(\\pm 10, 0)$. Its equation is",
+    "options": [
+      "$\\frac{x^2}{36} - \\frac{y^2}{64} = 1$",
+      "$\\frac{x^2}{64} - \\frac{y^2}{36} = 1$",
+      "$\\frac{x^2}{16} - \\frac{y^2}{9} = 1$",
+      "$\\frac{x^2}{100} - \\frac{y^2}{36} = 1$"
+    ],
+    "answer": 1,
+    "explanation": "$\\frac{b}{a} = \\frac{3}{4}$ and $a^2 + b^2 = 100$. Taking $a = 4t$, $b = 3t$: $25t^2 = 100$, $t = 2$, so $a = 8$, $b = 6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The perpendicular distance from a focus of the hyperbola $\\frac{x^2}{16} - \\frac{y^2}{9} = 1$ to either of its asymptotes is",
+    "options": [
+      "$4$",
+      "$3$",
+      "$5$",
+      "$\\frac{12}{5}$"
+    ],
+    "answer": 1,
+    "explanation": "The focus $(5, 0)$ is at distance $\\frac{|3 \\cdot 5 - 4 \\cdot 0|}{5} = 3$ from the asymptote $3x - 4y = 0$. In general this distance is $b$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a hyperbola, the distance between the two foci is three times the distance between the two directrices. The eccentricity of the hyperbola is",
+    "options": [
+      "$3$",
+      "$\\sqrt{2}$",
+      "$\\frac{3}{2}$",
+      "$\\sqrt{3}$"
+    ],
+    "answer": 3,
+    "explanation": "The foci are $2ae$ apart and the directrices $\\frac{2a}{e}$ apart. $2ae = 3 \\cdot \\frac{2a}{e}$ gives $e^2 = 3$, $e = \\sqrt{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The four foci of the hyperbola $\\frac{x^2}{9} - \\frac{y^2}{16} = 1$ and of its conjugate hyperbola all lie on the circle",
+    "options": [
+      "$x^2 + y^2 = 9$",
+      "$x^2 + y^2 = 16$",
+      "$x^2 + y^2 = 25$",
+      "$x^2 + y^2 = 7$"
+    ],
+    "answer": 2,
+    "explanation": "Both hyperbolas have $c^2 = a^2 + b^2 = 25$: the foci are $(\\pm 5, 0)$ and $(0, \\pm 5)$, all on $x^2 + y^2 = 25$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A hyperbola has its vertices at $(1, 2)$ and $(7, 2)$ and its foci at $(0, 2)$ and $(8, 2)$. Its equation is",
+    "options": [
+      "$\\frac{(x - 4)^2}{9} - \\frac{(y - 2)^2}{25} = 1$",
+      "$\\frac{(x - 4)^2}{9} - \\frac{(y - 2)^2}{7} = 1$",
+      "$\\frac{(x - 4)^2}{16} - \\frac{(y - 2)^2}{9} = 1$",
+      "$\\frac{(x - 2)^2}{9} - \\frac{(y - 4)^2}{7} = 1$"
+    ],
+    "answer": 1,
+    "explanation": "The centre is $(4, 2)$, $a = 3$ and $c = 4$, so $b^2 = c^2 - a^2 = 7$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which of the following lines through the origin meets the hyperbola $\\frac{x^2}{9} - \\frac{y^2}{4} = 1$?",
+    "options": [
+      "$y = \\frac{2x}{3}$",
+      "$y = x$",
+      "$y = \\frac{x}{2}$",
+      "$y = 2x$"
+    ],
+    "answer": 2,
+    "explanation": "$y = mx$ gives $x^2\\left(\\frac{1}{9} - \\frac{m^2}{4}\\right) = 1$, which has real roots only when $|m| < \\frac{2}{3}$. Only $m = \\frac{1}{2}$ qualifies; $y = \\frac{2x}{3}$ is an asymptote."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A hyperbola has its centre at the origin, its transverse axis along the $x$-axis and eccentricity $\\sqrt{3}$. Its asymptotes are",
+    "options": [
+      "$y = \\pm\\sqrt{3}\\,x$",
+      "$y = \\pm\\sqrt{2}\\,x$",
+      "$y = \\pm\\frac{x}{\\sqrt{2}}$",
+      "$y = \\pm 2x$"
+    ],
+    "answer": 1,
+    "explanation": "$\\frac{b^2}{a^2} = e^2 - 1 = 2$, so the asymptotes $y = \\pm\\frac{b}{a}x$ are $y = \\pm\\sqrt{2}\\,x$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A tangent to the rectangular hyperbola $xy = 8$ at any point in the first quadrant forms a triangle with the coordinate axes. The area of this triangle is",
+    "options": [
+      "$16$",
+      "$8$",
+      "$32$",
+      "$4$"
+    ],
+    "answer": 0,
+    "explanation": "At $(p, \\frac{8}{p})$ the tangent is $\\frac{8x}{p} + py = 16$, cutting the axes at $2p$ and $\\frac{16}{p}$. Area $= \\frac{1}{2} \\cdot 2p \\cdot \\frac{16}{p} = 16$, the same for every $p$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A point $P$ of the hyperbola $\\frac{x^2}{25} - \\frac{y^2}{11} = 1$ is $3$ units from one focus. Its distance from the other focus is",
+    "options": [
+      "$13$",
+      "$7$",
+      "$8$",
+      "$10$"
+    ],
+    "answer": 0,
+    "explanation": "$c = \\sqrt{25 + 11} = 6$, so a point is at least $c - a = 1$ from the near focus and at least $c + a = 11$ from the far one; $3$ is the near focus. The difference is $2a = 10$, so the other distance is $13$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A hyperbola and its conjugate hyperbola always have the same",
+    "options": [
+      "foci",
+      "vertices",
+      "eccentricity",
+      "asymptotes"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{x^2}{a^2} - \\frac{y^2}{b^2} = \\pm 1$ both have the asymptotes $y = \\pm\\frac{b}{a}x$; their foci and vertices lie on different axes, and their eccentricities differ unless $a = b$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The number of tangents of slope $1$ that can be drawn to the hyperbola $\\frac{x^2}{9} - \\frac{y^2}{16} = 1$ is",
+    "options": [
+      "$1$",
+      "$0$",
+      "$2$",
+      "$4$"
+    ],
+    "answer": 1,
+    "explanation": "$y = x + c$ is a tangent when $c^2 = a^2m^2 - b^2 = 9 - 16 = -7$, which no real $c$ satisfies. Such lines are less steep than the asymptotes (slope $\\frac{4}{3}$), so each one cuts the hyperbola and none touches it."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $0 < \\alpha < \\frac{\\pi}{2}$, the foci of the hyperbola $\\frac{x^2}{\\cos^2\\alpha} - \\frac{y^2}{\\sin^2\\alpha} = 1$ are",
+    "options": [
+      "$(\\pm\\cos\\alpha, 0)$",
+      "$(\\pm 1, 0)$",
+      "$(0, \\pm 1)$",
+      "$(\\pm\\sec\\alpha, 0)$"
+    ],
+    "answer": 1,
+    "explanation": "$c^2 = a^2 + b^2 = \\cos^2\\alpha + \\sin^2\\alpha = 1$, so the foci are $(\\pm 1, 0)$ for every such $\\alpha$."
+  }
+]

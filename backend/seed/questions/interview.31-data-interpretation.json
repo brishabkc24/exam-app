@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A cinema hall sold these numbers of tickets on four days: Sunday 340, Monday 210, Tuesday 185, Wednesday 265. How many tickets did it sell over the four days?",
+    "options": [
+      "990",
+      "1,000",
+      "1,010",
+      "965"
+    ],
+    "answer": 1,
+    "explanation": "340 + 210 + 185 + 265 = 1,000."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A pie chart of a charity's spending gives Education a sector of 108°, Health 90°, Relief 72° and Administration the rest of the circle. What percentage of the spending goes to Administration?",
+    "options": [
+      "20%",
+      "30%",
+      "22.5%",
+      "25%"
+    ],
+    "answer": 3,
+    "explanation": "Administration gets 360° − 270° = 90°, and 90/360 × 100 = 25%."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Results of two schools in a board examination: School A: 160 appeared, 136 passed; School B: 240 appeared, 192 passed. What is the pass percentage of the two schools taken together?",
+    "options": [
+      "82%",
+      "82.5%",
+      "84%",
+      "80%"
+    ],
+    "answer": 0,
+    "explanation": "Passed 136 + 192 = 328 out of 160 + 240 = 400, so 328/400 = 82%. Averaging the two rates (85% and 80%) ignores the different sizes."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A line graph shows the 6 a.m. temperature at a hill station: Monday 4 °C, Tuesday −2 °C, Wednesday 1 °C, Thursday 5 °C. Between which two consecutive days did the temperature change the most?",
+    "options": [
+      "Monday to Tuesday",
+      "Tuesday to Wednesday",
+      "Wednesday to Thursday",
+      "The change was equal on all three pairs of days"
+    ],
+    "answer": 0,
+    "explanation": "The changes are 6 °C (Monday to Tuesday), 3 °C (Tuesday to Wednesday) and 4 °C (Wednesday to Thursday); a fall counts as a change as much as a rise."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A bank's total loans were Rs. 500 crore in Year 1 and Rs. 600 crore in Year 2. Farm loans made up 12% of the total in Year 1 and 15% in Year 2. By what percentage did the amount of farm loans rise?",
+    "options": [
+      "25%",
+      "3%",
+      "20%",
+      "50%"
+    ],
+    "answer": 3,
+    "explanation": "Farm loans were 12% of 500 = Rs. 60 crore and 15% of 600 = Rs. 90 crore; the rise is 30/60 = 50%."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A pharmacy's sales (Rs. thousand) were Kartik 240, Mangsir 275, Poush (missing from the table) and Magh 310. The average for the four months was Rs. 280 thousand. What were the sales in Poush?",
+    "options": [
+      "Rs. 285 thousand",
+      "Rs. 290 thousand",
+      "Rs. 305 thousand",
+      "Rs. 295 thousand"
+    ],
+    "answer": 3,
+    "explanation": "The four months total 280 × 4 = 1,120, so Poush = 1,120 − (240 + 275 + 310) = 295."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A survey of tourists at a hotel recorded their country of origin: India 252, China 144, USA 108, Others 216. If the data are drawn as a pie chart, what is the central angle of the China sector?",
+    "options": [
+      "72°",
+      "60°",
+      "80°",
+      "54°"
+    ],
+    "answer": 0,
+    "explanation": "The total is 720; China's angle is 144/720 × 360° = 72°."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A shop's sales of tea and coffee (kg) were: Year 1: tea 300, coffee 100; Year 2: tea 330, coffee 150; Year 3: tea 360, coffee 180. In which year was coffee's share of the combined tea-and-coffee sales the highest?",
+    "options": [
+      "Year 1",
+      "Year 2",
+      "Year 3",
+      "It was the same in Years 2 and 3"
+    ],
+    "answer": 2,
+    "explanation": "Coffee's share was 100/400 = 25%, 150/480 = 31.25% and 180/540 ≈ 33.3%, so Year 3 is highest."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A factory's production index takes Year 1 as 100. The index was 115 in Year 2 and 138 in Year 3. By what percentage did production rise from Year 2 to Year 3?",
+    "options": [
+      "20%",
+      "23%",
+      "38%",
+      "16 2/3%"
+    ],
+    "answer": 0,
+    "explanation": "Production in Year 3 is 138/115 = 1.2 times that of Year 2, a rise of 20%; the 23-point gap in the index is not a 23% rise."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A cooperative's income and expenditure (Rs. lakh) were: Year 1: 45 and 36; Year 2: 52 and 40; Year 3: 60 and 48; Year 4: 66 and 55. In how many of these years was expenditure more than 80% of income?",
+    "options": [
+      "0",
+      "2",
+      "3",
+      "1"
+    ],
+    "answer": 3,
+    "explanation": "Expenditure as a share of income was exactly 80% in Years 1 and 3, about 76.9% in Year 2 and about 83.3% in Year 4, so only Year 4 is more than 80%."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A bar chart shows saplings planted by four clubs: Green Club 150, Hill Club 225, River Club 180, Sun Club 195. Hill Club planted what percentage more saplings than Green Club?",
+    "options": [
+      "33 1/3%",
+      "75%",
+      "50%",
+      "25%"
+    ],
+    "answer": 2,
+    "explanation": "Hill Club planted 75 more, and 75/150 × 100 = 50%; dividing by 225 instead gives the 33 1/3% slip."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A pie chart splits a hostel's monthly budget of Rs. 240,000: Food 45%, Staff 25%, Electricity 12%, Maintenance 8%, Others 10%. Next month only the electricity cost goes up, by 25%. What is the new monthly total?",
+    "options": [
+      "Rs. 300,000",
+      "Rs. 268,800",
+      "Rs. 247,200",
+      "Rs. 252,000"
+    ],
+    "answer": 2,
+    "explanation": "Electricity is 12% of 240,000 = Rs. 28,800; 25% of that is Rs. 7,200, so the total becomes Rs. 247,200."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Voters in four wards of a municipality (men, women): Ward 1: 1,200, 1,300; Ward 2: 950, 1,050; Ward 3: 1,400, 1,600; Ward 4: 850, 650. In how many of these wards do women voters outnumber men voters?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 2,
+    "explanation": "Women outnumber men in Wards 1, 2 and 3; Ward 4 has more men."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A company sold 2,000, 2,500, 3,000 and 2,500 units in quarters Q1 to Q4. The price was Rs. 400 a unit in Q1 and Q2 and Rs. 440 a unit in Q3 and Q4. By what percentage was the revenue of the second half-year higher than that of the first half-year?",
+    "options": [
+      "34 4/9%",
+      "22 2/9%",
+      "10%",
+      "33 1/3%"
+    ],
+    "answer": 0,
+    "explanation": "First half: 4,500 × 400 = Rs. 18 lakh; second half: 5,500 × 440 = Rs. 24.2 lakh; the rise is 6.2/18 = 34 4/9%."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A bus covered these distances in four successive hours: 40 km, 55 km, 50 km and 35 km. What percentage of the total distance did it cover in the first two hours?",
+    "options": [
+      "50%",
+      "47 2/9%",
+      "55%",
+      "52 7/9%"
+    ],
+    "answer": 3,
+    "explanation": "First two hours: 95 km out of 180 km, and 95/180 × 100 = 52 7/9%."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A table shows daily wages at a brick kiln: 8 workers earn Rs. 600, 12 earn Rs. 700, 15 earn Rs. 800 and 5 earn Rs. 900. What is the average daily wage per worker?",
+    "options": [
+      "Rs. 750",
+      "Rs. 725",
+      "Rs. 742.5",
+      "Rs. 760"
+    ],
+    "answer": 2,
+    "explanation": "Total wages = 4,800 + 8,400 + 12,000 + 4,500 = 29,700 for 40 workers, so the average is Rs. 742.5. The plain average of the four wage rates (Rs. 750) ignores the numbers of workers."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In a survey of families in a village, the number of children per family was: none 5 families, one 14, two 18, three 9, four 4. What percentage of the families have at least three children?",
+    "options": [
+      "18%",
+      "8%",
+      "26%",
+      "62%"
+    ],
+    "answer": 2,
+    "explanation": "At least three means three or four children: 9 + 4 = 13 of 50 families = 26%."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The water level in a reservoir on the first day of four successive months was 42 m, 38 m, 33 m and 27 m. What was the average fall in level per month over this period?",
+    "options": [
+      "3.75 m",
+      "5 m",
+      "6 m",
+      "4.5 m"
+    ],
+    "answer": 1,
+    "explanation": "The level fell 42 − 27 = 15 m over three month-long gaps, so 15/3 = 5 m a month."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two pie charts show a company's expenses: Rs. 80 lakh in Year 1 with salaries at 40%, and Rs. 100 lakh in Year 2 with salaries at 36%. What happened to the amount spent on salaries?",
+    "options": [
+      "It rose by 12.5%",
+      "It fell by 4%",
+      "It rose by 25%",
+      "It fell by 10%"
+    ],
+    "answer": 0,
+    "explanation": "Salaries were 40% of 80 = Rs. 32 lakh and 36% of 100 = Rs. 36 lakh, a rise of 4/32 = 12.5% even though the share fell."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Output and defective pieces of four machines in a day: A: 1,200 made, 18 defective; B: 800 made, 16 defective; C: 1,500 made, 15 defective; D: 500 made, 11 defective. What percentage of the day's total output was defective?",
+    "options": [
+      "1 27/40%",
+      "1.25%",
+      "1.5%",
+      "2%"
+    ],
+    "answer": 2,
+    "explanation": "Defective pieces are 60 out of 4,000 made, which is 1.5%. Averaging the four machines' rates gives 1.675%, which ignores their different outputs."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A graph shows the cumulative sales of a new book at the end of each week: Week 1: 400, Week 2: 1,000, Week 3: 1,450, Week 4: 1,800. In which week were the most copies sold?",
+    "options": [
+      "Week 1",
+      "Week 2",
+      "Week 3",
+      "Week 4"
+    ],
+    "answer": 1,
+    "explanation": "Sales in each week are 400, 600, 450 and 350, so Week 2 had the most; the cumulative total is naturally highest at Week 4."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A table gives the class size and the ratio of boys to girls in four classes: Class 6: 40 students, 3 : 2; Class 7: 45 students, 5 : 4; Class 8: 50 students, 1 : 1; Class 9: 36 students, 4 : 5. How many girls are there in the four classes together?",
+    "options": [
+      "79",
+      "84",
+      "90",
+      "81"
+    ],
+    "answer": 3,
+    "explanation": "Girls: 2/5 × 40 = 16, 4/9 × 45 = 20, 1/2 × 50 = 25 and 5/9 × 36 = 20, a total of 81."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A chart shows only percentage changes in a shop's yearly sales: down 20% from Year 1 to Year 2, then up 25% from Year 2 to Year 3. How do Year 3 sales compare with Year 1 sales?",
+    "options": [
+      "5% higher",
+      "5% lower",
+      "4% lower",
+      "They are the same"
+    ],
+    "answer": 3,
+    "explanation": "Year 3 = Year 1 × 0.80 × 1.25 = Year 1 × 1, so there is no change; the 25% rise is on a smaller base."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Population and number of drinking-water wells in four villages: A: 1,200 people, 8 wells; B: 900 people, 5 wells; C: 1,500 people, 12 wells; D: 700 people, 4 wells. Which village has the fewest people per well?",
+    "options": [
+      "Village A",
+      "Village B",
+      "Village D",
+      "Village C"
+    ],
+    "answer": 3,
+    "explanation": "People per well: A 150, B 180, C 125, D 175, so Village C is lowest."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A family's monthly income is Rs. 72,000. In a pie chart of how it is used, savings take a sector of 54°. How much does the family save each month?",
+    "options": [
+      "Rs. 10,800",
+      "Rs. 5,400",
+      "Rs. 12,000",
+      "Rs. 9,720"
+    ],
+    "answer": 0,
+    "explanation": "54° is 54/360 = 15% of the circle, and 15% of 72,000 = Rs. 10,800."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A test was taken by three sections: Section A, 40 students, average 62; Section B, 35 students, average 70; Section C, 25 students, average 58. What is the average mark of all the students together?",
+    "options": [
+      "63 1/3",
+      "64.5",
+      "62.8",
+      "63.8"
+    ],
+    "answer": 3,
+    "explanation": "Total marks = 2,480 + 2,450 + 1,450 = 6,380 for 100 students, so the average is 63.8; 63 1/3 is the plain average of the three section averages."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A country's exports and imports (Rs. billion) were: Year 1: 10 and 90; Year 2: 15 and 100; Year 3: 18 and 108; Year 4: 20 and 120. The trade deficit is imports minus exports. By what percentage was the deficit in Year 4 larger than in Year 1?",
+    "options": [
+      "20%",
+      "33 1/3%",
+      "25%",
+      "100%"
+    ],
+    "answer": 2,
+    "explanation": "The deficit grew from 90 − 10 = 80 to 120 − 20 = 100, a rise of 20/80 = 25%."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Basic monthly salary and allowance (as a percentage of basic) of four officers: Arjun: Rs. 30,000, 40%; Bina: Rs. 36,000, 30%; Chandra: Rs. 25,000, 50%; Deepa: Rs. 32,000, 35%. Who receives the highest total of basic salary plus allowance?",
+    "options": [
+      "Arjun",
+      "Chandra",
+      "Deepa",
+      "Bina"
+    ],
+    "answer": 3,
+    "explanation": "Totals: Arjun Rs. 42,000, Bina Rs. 46,800, Chandra Rs. 37,500, Deepa Rs. 43,200."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A running log shows: Pema 12 km in 1 h 30 min; Quinn 10 km in 1 h 15 min; Rita 15 km in 2 h; Sagar 9 km in 1 h. Who had the highest average speed?",
+    "options": [
+      "Sagar",
+      "Pema",
+      "Quinn",
+      "Rita"
+    ],
+    "answer": 0,
+    "explanation": "Speeds: Pema 8 km/h, Quinn 8 km/h, Rita 7.5 km/h, Sagar 9 km/h."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Admissions to a training centre by course in two years (first year, second year): Accounting 120, 150; Computer 200, 240; Language 80, 72; Tailoring 50, 65. Which statement is NOT correct?",
+    "options": [
+      "Tailoring admissions grew by 30%",
+      "Language admissions fell by 10%",
+      "Computer admissions grew faster in percentage terms than Accounting admissions",
+      "Total admissions rose by more than 15%"
+    ],
+    "answer": 2,
+    "explanation": "Computer grew 40/200 = 20% while Accounting grew 30/120 = 25%. The others are true: Tailoring 15/50 = 30%, Language −8/80 = −10%, total 450 to 527 ≈ 17.1%."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A pie chart shows how the 1,440 students of a school travel: walking 130°, bus 100°, bicycle 70°, other means 60°. How many more students walk than cycle?",
+    "options": [
+      "240",
+      "60",
+      "200",
+      "260"
+    ],
+    "answer": 0,
+    "explanation": "The difference is 130° − 70° = 60°, which is 60/360 of 1,440 = 240 students."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A household used 120, 150 and 90 units of electricity in three months. Each month the tariff is Rs. 10 a unit for the first 100 units and Rs. 14 a unit for every unit above 100 in that month. What was the total bill for the three months?",
+    "options": [
+      "Rs. 3,600",
+      "Rs. 3,880",
+      "Rs. 5,040",
+      "Rs. 3,740"
+    ],
+    "answer": 1,
+    "explanation": "Bills: 1,000 + 20 × 14 = 1,280; 1,000 + 50 × 14 = 1,700; and 90 × 10 = 900; total Rs. 3,880."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A bar chart shows the output (tonnes) of two mills over three years: Mill X: 240, 300, 360; Mill Y: 180, 270, 330. What is the ratio of Mill X's three-year output to Mill Y's?",
+    "options": [
+      "15 : 13",
+      "13 : 15",
+      "4 : 3",
+      "6 : 5"
+    ],
+    "answer": 0,
+    "explanation": "X produced 900 tonnes and Y 780 tonnes, and 900 : 780 = 15 : 13."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A company has 600 staff. A table shows that 45% of them work in production, and that women make up 40% of the production staff and 60% of all the other staff. How many women work in the company?",
+    "options": [
+      "306",
+      "300",
+      "294",
+      "324"
+    ],
+    "answer": 0,
+    "explanation": "Production has 270 staff (108 women) and the rest 330 (198 women), so 108 + 198 = 306."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A trekking agency's bookings over four years were 3,200, 800, 1,200 and 3,000. What was the largest percentage rise from one year to the next?",
+    "options": [
+      "250%",
+      "60%",
+      "50%",
+      "150%"
+    ],
+    "answer": 3,
+    "explanation": "The rises are 50% (800 to 1,200) and 150% (1,200 to 3,000); the 1,800 rise on a base of 1,200 is 150%."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Of 200 students who sat an examination, 30 passed with distinction, 70 in first division, 60 in second division and 25 in third division; the rest failed. What was the failure rate?",
+    "options": [
+      "15%",
+      "7.5%",
+      "12.5%",
+      "5%"
+    ],
+    "answer": 1,
+    "explanation": "185 passed, so 15 failed, and 15/200 = 7.5%."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A courier firm's target and actual deliveries (hundreds) were: Shrawan 50 and 46; Bhadra 60 and 57; Ashwin 40 and 36; Kartik 70 and 62. In how many of these months did it reach at least 90% of its target?",
+    "options": [
+      "1",
+      "3",
+      "2",
+      "4"
+    ],
+    "answer": 1,
+    "explanation": "Achievement was 92% in Shrawan, 95% in Bhadra, exactly 90% in Ashwin and about 88.6% in Kartik, so three months reached 90%."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A chart gives a firm's Year 1 sales as Rs. 400 lakh and then only the yearly changes: up 15% in Year 2, up 20% in Year 3 and down 10% in Year 4 (each change on the year before). What were the sales in Year 4?",
+    "options": [
+      "Rs. 500 lakh",
+      "Rs. 480 lakh",
+      "Rs. 504 lakh",
+      "Rs. 496.8 lakh"
+    ],
+    "answer": 3,
+    "explanation": "400 × 1.15 = 460, × 1.20 = 552, × 0.90 = 496.8. Adding the percentages (+25%) to get 500 ignores that each change acts on a new base."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A health post recorded these numbers of patients: Sunday 64, Monday 58, Tuesday 71, Wednesday 49. What is the difference between the busiest and the quietest of these days?",
+    "options": [
+      "13",
+      "15",
+      "22",
+      "9"
+    ],
+    "answer": 2,
+    "explanation": "Busiest is Tuesday (71) and quietest is Wednesday (49): 71 − 49 = 22."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Households in a ward by main cooking fuel: LPG 220, firewood 120, biogas 40, electric 20. By how many percentage points does LPG's share of all households exceed firewood's share?",
+    "options": [
+      "25 percentage points",
+      "100 percentage points",
+      "83 1/3 percentage points",
+      "45 percentage points"
+    ],
+    "answer": 0,
+    "explanation": "LPG is 220/400 = 55% and firewood 120/400 = 30%, a gap of 25 percentage points. LPG having 83 1/3% more households than firewood is a different measure."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Deposits (Rs. crore) of two bank branches: Branch A rose from 200 to 240 and Branch B from 50 to 65. Assertion: Branch B's deposits grew faster in percentage terms. Reason: Branch B's deposits rose by a larger amount. Choose the right option.",
+    "options": [
+      "Both are true and the reason explains the assertion",
+      "Both are true but the reason does not explain the assertion",
+      "The assertion is true but the reason is false",
+      "The assertion is false but the reason is true"
+    ],
+    "answer": 2,
+    "explanation": "B grew 15/50 = 30% against A's 40/200 = 20%, so the assertion is true; but B rose by Rs. 15 crore against A's Rs. 40 crore, so the reason is false."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A pie chart of a phone's mobile data use in a month gives video apps a 162° sector and social media a 108° sector. Video apps used 4.5 GB. How much data did social media use?",
+    "options": [
+      "2.7 GB",
+      "3.6 GB",
+      "3 GB",
+      "4.5 GB"
+    ],
+    "answer": 2,
+    "explanation": "162° is 45% of the circle, so the month's total is 4.5/0.45 = 10 GB; social media's 108° is 30% of it, 3 GB."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student's marks with the full marks of each paper: Nepali 72 out of 100, Maths 45 out of 50, Science 60 out of 75, Computer 38 out of 50. In which paper did the student score the highest percentage?",
+    "options": [
+      "Nepali",
+      "Science",
+      "Computer",
+      "Maths"
+    ],
+    "answer": 3,
+    "explanation": "The percentages are Nepali 72%, Maths 90%, Science 80% and Computer 76%."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Sales (units) of four salespersons in two months: Month 1: Anu 30, Bal 25, Charu 40, Dil 25. Month 2: Anu 36, Bal 30, Charu not shown, Dil 28; the Month 2 total was 144. By what percentage did Charu's sales grow?",
+    "options": [
+      "20%",
+      "25%",
+      "10%",
+      "33 1/3%"
+    ],
+    "answer": 1,
+    "explanation": "Charu's Month 2 sales = 144 − (36 + 30 + 28) = 50, a rise of 10/40 = 25%. The 20% slip is the growth of the whole team (120 to 144)."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Enrolment in a bachelor programme was 120 in 2019, 150 in 2020, 180 in 2021 and 210 in 2022. If the same yearly increase in numbers continues, what will the enrolment be in 2024?",
+    "options": [
+      "240",
+      "300",
+      "252",
+      "270"
+    ],
+    "answer": 3,
+    "explanation": "Enrolment rises by 30 a year, so 2023 has 240 and 2024 has 270."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A dealer's quarterly sales of scooters and motorcycles were: Q1: 40 scooters, 60 motorcycles; Q2: 50, 70; Q3: 35, 65; Q4: 55, 75. What percentage of all the two-wheelers sold in the year were scooters?",
+    "options": [
+      "66 2/3%",
+      "40%",
+      "45%",
+      "37.5%"
+    ],
+    "answer": 1,
+    "explanation": "Scooters 180, motorcycles 270, total 450; 180/450 = 40%. 66 2/3% is scooters as a share of motorcycles, not of all."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Product P had revenue of Rs. 5 lakh with profit equal to 12% of revenue; Product Q had revenue of Rs. 4 lakh with profit equal to 18% of revenue. Which product made more profit, and by how much?",
+    "options": [
+      "Q, by Rs. 12,000",
+      "P, by Rs. 12,000",
+      "Q, by Rs. 6,000",
+      "P, by Rs. 100,000"
+    ],
+    "answer": 0,
+    "explanation": "P's profit is 12% of 500,000 = Rs. 60,000 and Q's is 18% of 400,000 = Rs. 72,000, so Q made Rs. 12,000 more."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A newspaper asked 1,200 readers for their favourite section: News 35%, Sports 25%, Entertainment 30%, Business 10%. How many readers chose either Sports or Business?",
+    "options": [
+      "300",
+      "420",
+      "360",
+      "480"
+    ],
+    "answer": 1,
+    "explanation": "Sports and Business together are 35% of 1,200 = 420."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A college had 640 students in Science and Management in the ratio 3 : 5. The next year Science students rose by 20% and Management students by 10%. What is the new ratio of Science to Management students?",
+    "options": [
+      "18 : 25",
+      "3 : 5",
+      "36 : 55",
+      "33 : 50"
+    ],
+    "answer": 2,
+    "explanation": "Science went from 240 to 288 and Management from 400 to 440, and 288 : 440 = 36 : 55."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Four packing teams worked one shift each: Team A: 6 workers, 8 hours, 960 boxes; Team B: 5 workers, 9 hours, 990 boxes; Team C: 8 workers, 7 hours, 1,008 boxes; Team D: 4 workers, 10 hours, 760 boxes. Which team packed the most boxes per worker-hour?",
+    "options": [
+      "Team A",
+      "Team B",
+      "Team C",
+      "Team D"
+    ],
+    "answer": 1,
+    "explanation": "Boxes per worker-hour: A 960/48 = 20, B 990/45 = 22, C 1,008/56 = 18, D 760/40 = 19."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Seats and booked passengers on four flights: Flight 1: 180 seats, 165 booked; Flight 2: 150 seats, 120 booked; Flight 3: 120 seats, 100 booked; Flight 4: 200 seats, 176 booked. Which flight has the most empty seats?",
+    "options": [
+      "Flight 1",
+      "Flight 3",
+      "Flight 4",
+      "Flight 2"
+    ],
+    "answer": 3,
+    "explanation": "Empty seats: 15, 30, 20 and 24, so Flight 2."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A district's road accidents fell by 10% from Year 1 to Year 2. Year 3 had 205 accidents, which was 20 fewer than Year 2. How many accidents were there in Year 1?",
+    "options": [
+      "247.5",
+      "245",
+      "250",
+      "230"
+    ],
+    "answer": 2,
+    "explanation": "Year 2 had 225, which is 90% of Year 1, so Year 1 = 225/0.9 = 250. Adding 10% to 225 (247.5) uses the wrong base."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Sales of two shops from Monday to Thursday: Shop P: 20, 35, 25, 40; Shop Q: 30, 25, 30, 35. Which statement is correct?",
+    "options": [
+      "Q sold more than P on three of the four days",
+      "Both shops have the same average daily sale",
+      "P's best day was 15 more than Q's best day",
+      "P sold more than Q on both Tuesday and Wednesday"
+    ],
+    "answer": 1,
+    "explanation": "Each shop sold 120 in four days, an average of 30. Q beat P on only Monday and Wednesday, P's best (40) is 5 more than Q's (35), and P sold less than Q on Wednesday."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A pie chart of a rural municipality's land use gives agriculture 162°, forest 117°, settlement 45° and other uses 36°. Agricultural land is 450 hectares more than forest land. What is the total area?",
+    "options": [
+      "3,600 hectares",
+      "1,800 hectares",
+      "4,050 hectares",
+      "3,240 hectares"
+    ],
+    "answer": 0,
+    "explanation": "The 45° gap stands for 450 ha, so each degree is 10 ha and the full 360° is 3,600 ha."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A bar chart shows laptops sold by a shop: Monday 30, Tuesday 24, Wednesday 36, Thursday 48, Friday 42. On which day were the sales exactly half of Thursday's?",
+    "options": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Friday"
+    ],
+    "answer": 1,
+    "explanation": "Half of Thursday's 48 is 24, which is Tuesday's figure."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A town's population in three successive census years was 40,000, 46,000 and 52,900. If it grows at the same rate in the next census period, what will the population be?",
+    "options": [
+      "60,835",
+      "59,800",
+      "60,000",
+      "61,200"
+    ],
+    "answer": 0,
+    "explanation": "Each period the population rises by 15% (6,000/40,000 and 6,900/46,000), so next is 52,900 × 1.15 = 60,835. Adding a flat 6,900 again gives 59,800."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A country's imports (Rs. billion) were: fuel 100, vehicles 120, electronics 80, others 100. If fuel imports double and the other items stay the same, what share of total imports will fuel then have?",
+    "options": [
+      "50%",
+      "25%",
+      "33 1/3%",
+      "40%"
+    ],
+    "answer": 3,
+    "explanation": "Fuel becomes 200 and the total 500, so the share is 200/500 = 40%; 200/400 = 50% forgets that the total also grows."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Visitors in one week to four sites in a town: Temple 2,400, Fort 900, Museum 1,500, Garden 1,800. What is the ratio of visitors at the busiest site to those at the quietest site?",
+    "options": [
+      "3 : 8",
+      "8 : 5",
+      "8 : 3",
+      "4 : 3"
+    ],
+    "answer": 2,
+    "explanation": "Busiest is the Temple (2,400) and quietest the Fort (900): 2,400 : 900 = 8 : 3."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Deposits (Rs. crore) of four branches in Year 1 and Year 2: A: 300, 380; B: 250, 300; C: 200, 250; D: 150, 170. What percentage of the total rise in deposits came from Branch A?",
+    "options": [
+      "26 2/3%",
+      "38%",
+      "40%",
+      "25%"
+    ],
+    "answer": 2,
+    "explanation": "The total rose by 80 + 50 + 50 + 20 = 200, of which A gave 80, so 40%. 26 2/3% is A's own growth rate."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A firm's quarterly revenue (Rs. lakh) was Q1 36, Q2 42, Q3 45 and Q4 63. What was its average revenue per month in the second half of the year?",
+    "options": [
+      "Rs. 54 lakh",
+      "Rs. 15.5 lakh",
+      "Rs. 27 lakh",
+      "Rs. 18 lakh"
+    ],
+    "answer": 3,
+    "explanation": "The second half (Q3 + Q4) brought 45 + 63 = 108 lakh over 6 months, so 18 lakh a month. Rs. 54 lakh is the average per quarter."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In a pie chart of a municipality's yearly budget, the roads sector has a central angle of 81°. What percentage of the budget goes to roads?",
+    "options": [
+      "81%",
+      "20.25%",
+      "22.5%",
+      "25%"
+    ],
+    "answer": 2,
+    "explanation": "81/360 × 100 = 22.5%."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A company of 800 employees has 30% in Department A, 25% in B, 25% in C and 20% in D. The fraction of women is 1/4 in A, 2/5 in B, 1/2 in C and 3/8 in D. What percentage of all the employees are women?",
+    "options": [
+      "38 1/8%",
+      "40%",
+      "35%",
+      "37.5%"
+    ],
+    "answer": 3,
+    "explanation": "Women: 60 + 80 + 100 + 60 = 300 of 800 = 37.5%. The plain average of the four fractions (38.125%) ignores the department sizes."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Marks of a student in four papers (each out of 100) are 68, 82, 74 and 79. One more paper, also out of 100, remains. What is the least mark needed in it for an aggregate of 75% over all five papers?",
+    "options": [
+      "75",
+      "72",
+      "71",
+      "76"
+    ],
+    "answer": 1,
+    "explanation": "75% of 500 is 375; the four papers give 303, so at least 375 − 303 = 72 is needed."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A cooperative's membership at the end of Years 1 to 4 was 120, 150, 195 and 255. In which year was the percentage rise in membership the highest?",
+    "options": [
+      "Year 2",
+      "Year 3",
+      "Year 4",
+      "It was the same in Years 3 and 4"
+    ],
+    "answer": 2,
+    "explanation": "Rises: Year 2: 30/120 = 25%, Year 3: 45/150 = 30%, Year 4: 60/195 ≈ 30.8%, so Year 4 is highest, though only just."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A library counted 84, 96, 72, 108 and 90 visitors from Sunday to Thursday. Friday's count equalled the average of those five days. How many visitors came over the six days?",
+    "options": [
+      "450",
+      "530",
+      "560",
+      "540"
+    ],
+    "answer": 3,
+    "explanation": "The five days give 450, an average of 90; adding Friday's 90 makes 540."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A company's sales grew by 10% each year from Year 1, and a chart gives Year 3 sales as Rs. 72.6 lakh. What were the sales in Year 1?",
+    "options": [
+      "Rs. 60.5 lakh",
+      "Rs. 60 lakh",
+      "Rs. 58.08 lakh",
+      "Rs. 66 lakh"
+    ],
+    "answer": 1,
+    "explanation": "Year 1 × 1.1 × 1.1 = 72.6, so Year 1 = 72.6/1.21 = 60 lakh. Taking off 20% (58.08) treats the two rises as one 20% rise."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Yearly sales (thousand units) of four soap brands in a city: A 450, B 300, C 150, D 100. If Brand D leaves the market and all its buyers switch to Brand B, what will B's market share be?",
+    "options": [
+      "30%",
+      "44 4/9%",
+      "40%",
+      "33 1/3%"
+    ],
+    "answer": 2,
+    "explanation": "The market stays at 1,000 thousand units and B now sells 400, a share of 40%."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Marks in Accounts and Economics: Asha 82 and 79; Bimal 85 and 88; Chhiring 90 and 78; Dawa 76 and 91. Who scored above 80 in both subjects?",
+    "options": [
+      "Asha",
+      "Bimal",
+      "Chhiring",
+      "Dawa"
+    ],
+    "answer": 1,
+    "explanation": "Only Bimal (85 and 88) is above 80 in both; each of the others falls below 80 in one subject."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Plant X produced 500 tonnes with 25 workers and Plant Y produced 720 tonnes with 40 workers. Assertion: Plant X has the higher output per worker. Reason: Plant X has fewer workers than Plant Y. Choose the right option.",
+    "options": [
+      "Both are true and the reason explains the assertion",
+      "Both are true but the reason does not explain the assertion",
+      "The assertion is true but the reason is false",
+      "The assertion is false but the reason is true"
+    ],
+    "answer": 1,
+    "explanation": "Output per worker is 20 t at X and 18 t at Y, so the assertion is true, and X does have fewer workers; but fewer workers alone does not make output per worker higher."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A training day is split as follows: lectures 3.5 hours, lab work 2.5 hours, group work 1.5 hours and breaks 0.5 hours. What percentage of the day's schedule is lab work?",
+    "options": [
+      "31.25%",
+      "25%",
+      "41 2/3%",
+      "35%"
+    ],
+    "answer": 0,
+    "explanation": "The schedule totals 8 hours, and 2.5/8 × 100 = 31.25%."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A firm's exports grew from Rs. 80 crore to Rs. 125 crore over two years, growing at the same percentage rate in each year. What was the yearly growth rate?",
+    "options": [
+      "28 1/8%",
+      "22.5%",
+      "25%",
+      "20%"
+    ],
+    "answer": 2,
+    "explanation": "80 × 1.25 = 100 and 100 × 1.25 = 125, so the rate is 25%. Halving the total rise of 56.25% (28.125%) ignores compounding."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A company's sales (Rs. lakh) by region in two years: East 120, 150; West 180, 198; North 100, 130; South 100, 122. Sales rose in every region. Which region's share of the company's total sales fell?",
+    "options": [
+      "East",
+      "West",
+      "North",
+      "South"
+    ],
+    "answer": 1,
+    "explanation": "Totals rose from 500 to 600 (20%). West grew only 10%, so its share fell from 36% to 33%; every other region grew by more than 20%."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A timetable for four buses on the same route (same day): Bus A leaves 6:30 a.m., arrives 1:15 p.m.; Bus B leaves 7:00 a.m., arrives 2:10 p.m.; Bus C leaves 8:15 a.m., arrives 2:50 p.m.; Bus D leaves 9:00 a.m., arrives 3:50 p.m. Which bus takes the least time?",
+    "options": [
+      "Bus A",
+      "Bus C",
+      "Bus B",
+      "Bus D"
+    ],
+    "answer": 1,
+    "explanation": "Journey times: A 6 h 45 min, B 7 h 10 min, C 6 h 35 min, D 6 h 50 min."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A café's daily sales of Rs. 48,000 are shown in a pie chart: tea 120°, coffee 150°, snacks 60°, juice 30°. What were the sales of snacks and juice together?",
+    "options": [
+      "Rs. 8,000",
+      "Rs. 12,000",
+      "Rs. 16,000",
+      "Rs. 10,800"
+    ],
+    "answer": 1,
+    "explanation": "Snacks and juice take 90°, a quarter of the circle: 48,000/4 = Rs. 12,000."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a district, 40% of the schools are community schools, 35% are institutional schools and the rest are of other types. There are 84 institutional schools. How many schools are of other types?",
+    "options": [
+      "96",
+      "60",
+      "75",
+      "50"
+    ],
+    "answer": 1,
+    "explanation": "84 is 35% of the total, so there are 84/0.35 = 240 schools, and 25% of 240 = 60."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Population and births in a year in four towns: A: 25,000 people, 450 births; B: 18,000, 360; C: 32,000, 512; D: 15,000, 285. Which town had the highest number of births per thousand people?",
+    "options": [
+      "Town A",
+      "Town C",
+      "Town D",
+      "Town B"
+    ],
+    "answer": 3,
+    "explanation": "Births per thousand: A 18, B 20, C 16, D 19."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A household buys 60 kg of rice and 20 kg of lentils every month. The price of rice rose from Rs. 80 to Rs. 90 a kg and that of lentils from Rs. 160 to Rs. 190 a kg. By what percentage did its monthly spending on these two items rise?",
+    "options": [
+      "15%",
+      "15 5/8%",
+      "12.5%",
+      "18.75%"
+    ],
+    "answer": 0,
+    "explanation": "Spending went from 4,800 + 3,200 = 8,000 to 5,400 + 3,800 = 9,200, a rise of 15%. Averaging the two price rises (12.5% and 18.75%) gives the wrong 15.625%."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Of 400 trainees who enrolled in a three-level course, 320 passed Level 1, 256 passed Level 2 and 192 passed Level 3 (only those who pass a level go on to the next). What was the pass rate at Level 3?",
+    "options": [
+      "75%",
+      "48%",
+      "60%",
+      "80%"
+    ],
+    "answer": 0,
+    "explanation": "256 trainees took Level 3 and 192 passed: 192/256 = 75%. 48% is the share of all enrolled trainees who finished."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Marks of four students in a first and a second test: Anil 55 then 70; Binu 72 then 80; Chet 60 then 72; Dipesh 48 then 65. Whose mark went up by the most marks?",
+    "options": [
+      "Dipesh",
+      "Anil",
+      "Binu",
+      "Chet"
+    ],
+    "answer": 0,
+    "explanation": "Increases: Anil 15, Binu 8, Chet 12, Dipesh 17."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Doctors and nurses in four hospitals: H1: 20 doctors, 60 nurses; H2: 15 doctors, 54 nurses; H3: 25 doctors, 70 nurses; H4: 12 doctors, 42 nurses. Which hospital has the most nurses per doctor?",
+    "options": [
+      "H1",
+      "H3",
+      "H4",
+      "H2"
+    ],
+    "answer": 3,
+    "explanation": "Nurses per doctor: H1 3, H2 3.6, H3 2.8, H4 3.5."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Sales and profit (Rs. lakh) of four products: P: 120 and 15; Q: 90 and 12; R: 150 and 12; S: 110 and 13.2. How many products have sales above Rs. 100 lakh and also a profit of more than 10% of sales?",
+    "options": [
+      "2",
+      "1",
+      "3",
+      "4"
+    ],
+    "answer": 0,
+    "explanation": "Margins are P 12.5%, Q about 13.3%, R 8% and S 12%. Q fails the sales test and R the margin test, leaving P and S."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A pie chart shows how a company spends Rs. 2.4 crore. The sector for research has a central angle of 54°. How much is spent on research?",
+    "options": [
+      "Rs. 36 lakh",
+      "Rs. 3.6 lakh",
+      "Rs. 54 lakh",
+      "Rs. 40 lakh"
+    ],
+    "answer": 0,
+    "explanation": "54° is 15% of the circle, and 15% of Rs. 2.4 crore is Rs. 0.36 crore = Rs. 36 lakh."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A line graph shows the populations (thousands) of two towns over four years: Town A: 50, 55, 60, 65; Town B: 40, 46, 53, 61. In which year was the gap between the two towns' populations the smallest?",
+    "options": [
+      "Year 1",
+      "Year 4",
+      "Year 2",
+      "Year 3"
+    ],
+    "answer": 1,
+    "explanation": "The gaps are 10, 9, 7 and 4 thousand, so Year 4."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A family's monthly spending was rent Rs. 15,000, food Rs. 20,000, travel Rs. 5,000 and others Rs. 10,000. Next year rent rose 10%, food fell 5%, travel rose 20% and others did not change. By what percentage did total spending change?",
+    "options": [
+      "Rose by 3%",
+      "Rose by 6.25%",
+      "Rose by 25%",
+      "Rose by 5%"
+    ],
+    "answer": 0,
+    "explanation": "New total = 16,500 + 19,000 + 6,000 + 10,000 = 51,500 against 50,000, a rise of 3%. 6.25% is the plain average of the four changes."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A tea estate's exports in thousand kg by quarter were 120, 135, 150 and 95. How much did it export in the year?",
+    "options": [
+      "5 lakh kg",
+      "50 lakh kg",
+      "50,000 kg",
+      "5 crore kg"
+    ],
+    "answer": 0,
+    "explanation": "The total is 500 thousand kg = 5,00,000 kg = 5 lakh kg."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Four small power plants have these capacities and average outputs (MW): P: 20 and 14; Q: 12 and 9; R: 30 and 19.5; S: 8 and 6.5. What is the combined output of the four plants as a percentage of their combined capacity?",
+    "options": [
+      "72 13/16%",
+      "75%",
+      "65%",
+      "70%"
+    ],
+    "answer": 3,
+    "explanation": "Output 49 MW out of 70 MW capacity is 70%. Averaging the plants' own rates (70%, 75%, 65%, 81.25%) gives 72.8125%, which overweights small Plant S."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A shop's sales (Rs. thousand) were Baisakh 48, Jestha 62, Asar 55 and Shrawan 59. Which month had the second-highest sales?",
+    "options": [
+      "Jestha",
+      "Shrawan",
+      "Asar",
+      "Baisakh"
+    ],
+    "answer": 1,
+    "explanation": "In order: Jestha 62, Shrawan 59, Asar 55, Baisakh 48."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A pie chart of a machine's 24-hour day gives production 270° and maintenance 30°; the rest of the day it stands idle. For how many hours a day is it idle?",
+    "options": [
+      "6 hours",
+      "4 hours",
+      "2 hours",
+      "3 hours"
+    ],
+    "answer": 1,
+    "explanation": "Idle time takes 360° − 300° = 60°, which is 60/360 × 24 = 4 hours."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A company's revenue (Rs. lakh) for Years 1 to 4 was 200, 230, 253 and 290. In which year did revenue grow by exactly 10% over the year before?",
+    "options": [
+      "Year 2",
+      "Year 4",
+      "Year 3",
+      "In none of these years"
+    ],
+    "answer": 2,
+    "explanation": "Growth: Year 2 30/200 = 15%, Year 3 23/230 = 10%, Year 4 37/253 ≈ 14.6%."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A family's income and expenses (Rs. thousand) were: Shrawan 60 and 52; Bhadra 55 and 49; Ashwin 70 and 58; Kartik 65 and 61. In which month did it save the largest fraction of its income?",
+    "options": [
+      "Shrawan",
+      "Bhadra",
+      "Ashwin",
+      "Kartik"
+    ],
+    "answer": 2,
+    "explanation": "Savings as a fraction of income: Shrawan 8/60 ≈ 13.3%, Bhadra 6/55 ≈ 10.9%, Ashwin 12/70 ≈ 17.1%, Kartik 4/65 ≈ 6.2%."
+  }
+]

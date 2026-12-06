@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Charges of $+2$ μC at A and $-2$ μC at B are fixed 6 cm apart in air. Taking $\\frac{1}{4\\pi\\varepsilon_0} = 9 \\times 10^9\\ \\mathrm{N\\,m^2\\,C^{-2}}$, the electric field at a point on the perpendicular bisector of AB, 4 cm from its midpoint, is",
+    "options": [
+      "$8.64 \\times 10^{6}$ N/C, perpendicular to AB",
+      "$1.44 \\times 10^{7}$ N/C, parallel to AB and pointing from A towards B",
+      "$1.15 \\times 10^{7}$ N/C, perpendicular to AB",
+      "$8.64 \\times 10^{6}$ N/C, parallel to AB and pointing from A towards B"
+    ],
+    "answer": 3,
+    "explanation": "Each charge is 5 cm away and gives $E = \\frac{9 \\times 10^9 \\times 2 \\times 10^{-6}}{0.05^2} = 7.2 \\times 10^6$ N/C. The components along the bisector cancel and those parallel to AB add: $2 \\times 7.2 \\times 10^6 \\times \\frac{3}{5} = 8.64 \\times 10^6$ N/C, from $+$ towards $-$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "At a certain point near an isolated point charge, the electric field is 500 N/C and the electric potential is 3000 V. Taking $\\frac{1}{4\\pi\\varepsilon_0} = 9 \\times 10^9\\ \\mathrm{N\\,m^2\\,C^{-2}}$, the distance of the point from the charge and the size of the charge are",
+    "options": [
+      "6 m and 2 μC",
+      "6 m and 12 μC",
+      "36 m and 2 μC",
+      "0.17 m and 2 μC"
+    ],
+    "answer": 0,
+    "explanation": "$r = \\frac{V}{E} = \\frac{3000}{500} = 6$ m, and $q = \\frac{Vr}{k} = \\frac{3000 \\times 6}{9 \\times 10^9} = 2 \\times 10^{-6}$ C."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Assertion: A charged plastic comb rubbed through dry hair attracts small bits of paper lying on a table. Reason: The bits of paper carry a net charge opposite in sign to that of the comb.",
+    "options": [
+      "Both the assertion and the reason are true, and the reason explains the assertion",
+      "Both the assertion and the reason are true, but the reason does not explain the assertion",
+      "The assertion is true, but the reason is false",
+      "The assertion is false, but the reason is true"
+    ],
+    "answer": 2,
+    "explanation": "The paper bits are neutral; the comb polarises them, and the nearer, oppositely charged side is attracted more strongly than the farther side is repelled. So the assertion is true but the reason is false."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a region the electric potential is $V = 2x^2 + 3y$, with $V$ in volts and $x$, $y$ in metres. The magnitude of the electric field at the point (1 m, 2 m) is",
+    "options": [
+      "5 V/m",
+      "8 V/m",
+      "1 V/m",
+      "7 V/m"
+    ],
+    "answer": 0,
+    "explanation": "$E_x = -\\frac{\\partial V}{\\partial x} = -4x = -4$ V/m and $E_y = -\\frac{\\partial V}{\\partial y} = -3$ V/m, so $E = \\sqrt{4^2 + 3^2} = 5$ V/m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "An electron enters the uniform electric field of $1 \\times 10^{4}$ N/C between two parallel plates, moving at $2 \\times 10^{7}$ m/s at right angles to the field. The plates are 4 cm long and far enough apart that it does not strike them. Taking the specific charge of the electron as $1.76 \\times 10^{11}\\ \\mathrm{C\\,kg^{-1}}$, its sideways deflection on leaving the plates is about",
+    "options": [
+      "3.52 mm",
+      "35.2 mm",
+      "1.76 mm",
+      "7.04 mm"
+    ],
+    "answer": 0,
+    "explanation": "Time between the plates $t = \\frac{0.04}{2 \\times 10^7} = 2 \\times 10^{-9}$ s and acceleration $a = 1.76 \\times 10^{11} \\times 10^4 = 1.76 \\times 10^{15}\\ \\mathrm{m\\,s^{-2}}$, so $y = \\frac{1}{2}at^2 = 3.52 \\times 10^{-3}$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A large non-conducting plane sheet carries a uniform surface charge density of $8.85 \\times 10^{-7}\\ \\mathrm{C\\,m^{-2}}$. Taking $\\varepsilon_0 = 8.85 \\times 10^{-12}\\ \\mathrm{C^2\\,N^{-1}\\,m^{-2}}$, the electric field near the sheet, away from its edges, is",
+    "options": [
+      "$5 \\times 10^{4}$ N/C",
+      "$1 \\times 10^{5}$ N/C",
+      "$2.5 \\times 10^{4}$ N/C",
+      "$1 \\times 10^{-5}$ N/C"
+    ],
+    "answer": 0,
+    "explanation": "For an infinite sheet $E = \\frac{\\sigma}{2\\varepsilon_0} = \\frac{8.85 \\times 10^{-7}}{2 \\times 8.85 \\times 10^{-12}} = 5 \\times 10^4$ N/C."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about equipotential surfaces is NOT correct?",
+    "options": [
+      "No work is done by the field when a charge moves along one of them",
+      "Electric field lines meet them at right angles",
+      "They lie closer together where the electric field is stronger",
+      "Two equipotential surfaces at different potentials can cut each other"
+    ],
+    "answer": 3,
+    "explanation": "If two surfaces at different potentials met, the common point would have two potentials, which is impossible. The other three statements are true."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A thin ring of radius $R$ carries a charge spread uniformly round it. The electric potential at a point on its axis at a distance $\\sqrt{3}R$ from its centre is what fraction of the potential at its centre?",
+    "options": [
+      "$\\frac{1}{2}$",
+      "$\\frac{1}{\\sqrt{3}}$",
+      "$\\frac{1}{4}$",
+      "$\\frac{1}{8}$"
+    ],
+    "answer": 0,
+    "explanation": "Every bit of the ring is $\\sqrt{R^2 + 3R^2} = 2R$ from the point, so $V = \\frac{kQ}{2R}$, half of $\\frac{kQ}{R}$ at the centre."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A solid insulating sphere of radius $R$ carries a charge spread uniformly through its volume. The ratio of the electric field at a distance $\\frac{R}{2}$ from its centre to that at a distance $2R$ from its centre is",
+    "options": [
+      "1 : 2",
+      "2 : 1",
+      "8 : 1",
+      "1 : 1"
+    ],
+    "answer": 1,
+    "explanation": "Inside, $E = \\frac{kQr}{R^3}$, giving $\\frac{kQ}{2R^2}$ at $\\frac{R}{2}$; outside, $E = \\frac{kQ}{r^2}$, giving $\\frac{kQ}{4R^2}$ at $2R$. The ratio is 2 : 1."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An electric dipole of moment $4 \\times 10^{-9}$ C m is held at 60° to a uniform electric field of $5 \\times 10^{4}$ N/C. Its potential energy in the field is",
+    "options": [
+      "$+1 \\times 10^{-4}$ J",
+      "$-1 \\times 10^{-4}$ J",
+      "$-1.73 \\times 10^{-4}$ J",
+      "$+1.73 \\times 10^{-4}$ J"
+    ],
+    "answer": 1,
+    "explanation": "$U = -pE\\cos\\theta = -4 \\times 10^{-9} \\times 5 \\times 10^4 \\times 0.5 = -1 \\times 10^{-4}$ J."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The dimensional formula of the permittivity of free space, $\\varepsilon_0$, is",
+    "options": [
+      "$[ML^{3}T^{-4}A^{-2}]$",
+      "$[M^{-1}L^{-3}T^{4}A^{2}]$",
+      "$[M^{-1}L^{-2}T^{4}A^{2}]$",
+      "$[M^{-1}L^{-3}T^{3}A^{2}]$"
+    ],
+    "answer": 1,
+    "explanation": "From $F = \\frac{q^2}{4\\pi\\varepsilon_0 r^2}$, $\\varepsilon_0 = \\frac{q^2}{Fr^2}$, whose dimensions are $\\frac{A^2T^2}{MLT^{-2} \\cdot L^2} = M^{-1}L^{-3}T^4A^2$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two isolated conducting spheres of radii 2 cm and 6 cm are charged and then joined by a long thin wire. The ratio of the electric field just outside the surface of the smaller sphere to that just outside the larger sphere is",
+    "options": [
+      "9 : 1",
+      "1 : 3",
+      "3 : 1",
+      "1 : 1"
+    ],
+    "answer": 2,
+    "explanation": "Joined spheres share one potential, so $\\frac{kq}{r}$ is the same and $q \\propto r$. The surface field $\\frac{kq}{r^2}$ is then proportional to $\\frac{1}{r}$, giving $6 : 2 = 3 : 1$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A uniform electric field $\\vec{E} = (3\\hat{i} + 4\\hat{j})$ N/C acts in a region. The electric flux through a flat surface of area $0.2\\ \\mathrm{m^2}$ lying in the x-z plane is",
+    "options": [
+      "$1.0\\ \\mathrm{N\\,m^2\\,C^{-1}}$",
+      "$0.8\\ \\mathrm{N\\,m^2\\,C^{-1}}$",
+      "$1.4\\ \\mathrm{N\\,m^2\\,C^{-1}}$",
+      "$0.6\\ \\mathrm{N\\,m^2\\,C^{-1}}$"
+    ],
+    "answer": 1,
+    "explanation": "A surface in the x-z plane has its normal along $\\hat{j}$, so only $E_y$ counts: $\\phi = 4 \\times 0.2 = 0.8\\ \\mathrm{N\\,m^2\\,C^{-1}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A 5 μF capacitor is charged to 100 V, disconnected from the supply, and then joined across an uncharged capacitor. The potential difference across the pair settles at 40 V. The capacitance of the second capacitor is",
+    "options": [
+      "3.3 μF",
+      "2 μF",
+      "12.5 μF",
+      "7.5 μF"
+    ],
+    "answer": 3,
+    "explanation": "The charge $5 \\times 100 = 500$ μC is shared, so the total capacitance is $\\frac{500}{40} = 12.5$ μF and the second capacitor is $12.5 - 5 = 7.5$ μF."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A dielectric slab 3 mm thick is placed between the plates of a parallel-plate air capacitor whose plates are 5 mm apart, the slab covering the full plate area. To bring the capacitance back to its first value, the plates have to be moved 2 mm further apart. The dielectric constant of the slab is",
+    "options": [
+      "1.5",
+      "3",
+      "5",
+      "2.5"
+    ],
+    "answer": 1,
+    "explanation": "With the slab, the effective gap is $d - t + \\frac{t}{K}$. Restoring it needs an extra separation $x = t\\left(1 - \\frac{1}{K}\\right)$, so $2 = 3\\left(1 - \\frac{1}{K}\\right)$ and $K = 3$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The dimensional formula of capacitance is",
+    "options": [
+      "$[M^{-1}L^{-2}T^{3}A^{2}]$",
+      "$[ML^{2}T^{-3}A^{-1}]$",
+      "$[M^{-1}L^{-3}T^{4}A^{2}]$",
+      "$[M^{-1}L^{-2}T^{4}A^{2}]$"
+    ],
+    "answer": 3,
+    "explanation": "$C = \\frac{Q}{V}$, and $V$ has dimensions $ML^2T^{-3}A^{-1}$, so $C$ has $\\frac{AT}{ML^2T^{-3}A^{-1}} = M^{-1}L^{-2}T^4A^2$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An uncharged capacitor is being charged through a resistor from a battery. Taking $e^{-2} = 0.135$, the charge on the capacitor after a time equal to two time constants is what percentage of its final charge?",
+    "options": [
+      "86.5%",
+      "13.5%",
+      "73%",
+      "63%"
+    ],
+    "answer": 0,
+    "explanation": "$q = q_0(1 - e^{-t/RC})$; at $t = 2RC$, $q = q_0(1 - 0.135) = 0.865\\,q_0$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A 2 μF capacitor and an unknown capacitor are joined in series across a 12 V battery. The potential difference across the 2 μF capacitor is found to be 8 V. The unknown capacitance is",
+    "options": [
+      "4 μF",
+      "3 μF",
+      "1 μF",
+      "6 μF"
+    ],
+    "answer": 0,
+    "explanation": "The charge on each is $2 \\times 8 = 16$ μC. The other capacitor has $12 - 8 = 4$ V across it, so its capacitance is $\\frac{16}{4} = 4$ μF."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Assertion: When a dielectric slab is slid into the gap of a charged parallel-plate capacitor that has been disconnected from its battery, the potential difference between the plates falls. Reason: Charges induced on the faces of the slab set up a field opposite to the field of the plates, so the field in the gap is reduced.",
+    "options": [
+      "Both the assertion and the reason are true, and the reason explains the assertion",
+      "Both the assertion and the reason are true, but the reason does not explain the assertion",
+      "The assertion is true, but the reason is false",
+      "The assertion is false, but the reason is true"
+    ],
+    "answer": 0,
+    "explanation": "With the charge fixed, the induced (bound) surface charges of the slab weaken the field, and since $V = Ed$ the potential difference falls. Both are true and the reason explains the assertion."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An uncharged 50 μF capacitor is connected through a 6 kΩ resistor to a 12 V battery of negligible internal resistance. Taking $e^{-1} = 0.37$, the charging current 0.3 s after the switch is closed is",
+    "options": [
+      "2 mA",
+      "0.74 mA",
+      "1.26 mA",
+      "0.27 mA"
+    ],
+    "answer": 1,
+    "explanation": "$\\tau = RC = 6000 \\times 50 \\times 10^{-6} = 0.3$ s, and the starting current is $\\frac{12}{6000} = 2$ mA. After one time constant $I = 2 \\times 0.37 = 0.74$ mA."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A 2 μF air-filled parallel-plate capacitor stays connected to a 100 V battery while a slab of dielectric constant 4 is pushed in to fill the gap between its plates. The work done by the battery during this process is",
+    "options": [
+      "0.03 J",
+      "0.08 J",
+      "0.06 J",
+      "0.04 J"
+    ],
+    "answer": 2,
+    "explanation": "The capacitance rises from 2 μF to 8 μF, so an extra charge of $6 \\times 10^{-6} \\times 100 = 600$ μC flows from the battery, which does work $QV = 6 \\times 10^{-4} \\times 100 = 0.06$ J (only half of this, 0.03 J, adds to the stored energy)."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The two plates of an isolated parallel-plate capacitor are given charges of $+5$ μC and $-1$ μC. The charge on the inner face of the plate carrying $+5$ μC is",
+    "options": [
+      "$+3$ μC",
+      "$+2$ μC",
+      "$+5$ μC",
+      "$+6$ μC"
+    ],
+    "answer": 0,
+    "explanation": "The outer faces each carry $\\frac{Q_1 + Q_2}{2} = \\frac{5 - 1}{2} = +2$ μC, so the inner face of the first plate carries $5 - 2 = +3$ μC (and the facing inner face $-3$ μC)."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Taking $\\frac{1}{4\\pi\\varepsilon_0} = 9 \\times 10^9\\ \\mathrm{N\\,m^2\\,C^{-2}}$, the radius an isolated conducting sphere in air would need to have a capacitance of 1 F is",
+    "options": [
+      "$9 \\times 10^{9}$ m",
+      "$1.1 \\times 10^{-10}$ m",
+      "$9 \\times 10^{6}$ m",
+      "$3 \\times 10^{4}$ m"
+    ],
+    "answer": 0,
+    "explanation": "$C = 4\\pi\\varepsilon_0 R$, so $R = \\frac{C}{4\\pi\\varepsilon_0} = 1 \\times 9 \\times 10^9 = 9 \\times 10^9$ m, far larger than the Earth; the farad is a very large unit."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A steady current of 5 A flows along a wire of uniform cross-sectional area $2\\ \\mathrm{mm^2}$. The current density in the wire is",
+    "options": [
+      "$2.5 \\times 10^{6}\\ \\mathrm{A\\,m^{-2}}$",
+      "$2.5\\ \\mathrm{A\\,m^{-2}}$",
+      "$1 \\times 10^{-5}\\ \\mathrm{A\\,m^{-2}}$",
+      "$1 \\times 10^{7}\\ \\mathrm{A\\,m^{-2}}$"
+    ],
+    "answer": 0,
+    "explanation": "$J = \\frac{I}{A} = \\frac{5}{2 \\times 10^{-6}} = 2.5 \\times 10^6\\ \\mathrm{A\\,m^{-2}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A metal has $8.5 \\times 10^{28}$ free electrons per $\\mathrm{m^3}$, and their mean time between collisions (relaxation time) is $2.5 \\times 10^{-14}$ s. Taking the electron's mass as $9.1 \\times 10^{-31}$ kg and its charge as $1.6 \\times 10^{-19}$ C, the resistivity of the metal is about",
+    "options": [
+      "$2.68 \\times 10^{-27}\\ \\Omega$ m",
+      "$4.2 \\times 10^{-9}\\ \\Omega$ m",
+      "$1.67 \\times 10^{-8}\\ \\Omega$ m",
+      "$6.0 \\times 10^{7}\\ \\Omega$ m"
+    ],
+    "answer": 2,
+    "explanation": "$\\rho = \\frac{m}{ne^2\\tau} = \\frac{9.1 \\times 10^{-31}}{8.5 \\times 10^{28} \\times (1.6 \\times 10^{-19})^2 \\times 2.5 \\times 10^{-14}} \\approx 1.67 \\times 10^{-8}\\ \\Omega$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two resistors have a combined resistance of 9 Ω when joined in series and 2 Ω when joined in parallel. Their values are",
+    "options": [
+      "3 Ω and 6 Ω",
+      "2 Ω and 7 Ω",
+      "1 Ω and 8 Ω",
+      "4 Ω and 5 Ω"
+    ],
+    "answer": 0,
+    "explanation": "$R_1 + R_2 = 9$ and $\\frac{R_1R_2}{R_1 + R_2} = 2$, so $R_1R_2 = 18$. The numbers with sum 9 and product 18 are 3 and 6."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A 12 V battery of negligible internal resistance has two branches connected across it. In one branch a 4 Ω resistor is joined to the positive terminal and a 2 Ω resistor to the negative terminal, with point A between them. In the other branch two 3 Ω resistors are in series, with point B between them. The potential difference between A and B is",
+    "options": [
+      "zero",
+      "4 V, with B at the higher potential",
+      "2 V, with A at the higher potential",
+      "2 V, with B at the higher potential"
+    ],
+    "answer": 3,
+    "explanation": "Taking the negative terminal as 0 V, A is at $12 \\times \\frac{2}{6} = 4$ V and B is at $12 \\times \\frac{3}{6} = 6$ V, so B is 2 V higher."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a metre-bridge experiment the resistances are chosen so that the null point lies near the middle of the wire. The main reason is that",
+    "options": [
+      "the bridge can only balance when the two gap resistances are equal",
+      "the errors from the end resistances and from reading the lengths then have the least effect on the result",
+      "the wire heats least when the jockey touches its middle",
+      "the current through the galvanometer is then greatest"
+    ],
+    "answer": 1,
+    "explanation": "Near the middle, both balancing lengths are large, so a fixed error in locating the point, and the small end resistances at the brass strips, cause the smallest percentage error."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Two cells are compared one at a time on the same potentiometer. The first balances against 60 cm of the wire and the second against 40 cm. The ratio of the emf of the first cell to that of the second is",
+    "options": [
+      "9 : 4",
+      "5 : 1",
+      "3 : 2",
+      "2 : 3"
+    ],
+    "answer": 2,
+    "explanation": "At balance, emf is proportional to the balancing length: $\\frac{E_1}{E_2} = \\frac{60}{40} = 3 : 2$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A potentiometer wire has a potential gradient of 0.004 V/cm. The potential difference across a standard 2 Ω resistor carrying a current balances against 45 cm of the wire. The current in the resistor is",
+    "options": [
+      "0.045 A",
+      "0.36 A",
+      "0.18 A",
+      "0.09 A"
+    ],
+    "answer": 3,
+    "explanation": "$V = 45 \\times 0.004 = 0.18$ V, so $I = \\frac{V}{R} = \\frac{0.18}{2} = 0.09$ A."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A 6 V cell of negligible internal resistance drives a current through a 2.5 Ω resistor. An ammeter of resistance 0.5 Ω is put in series to measure the current. The ammeter reading, and the current that flows when the ammeter is not there, are",
+    "options": [
+      "2.4 A and 2.4 A",
+      "2 A and 2.4 A",
+      "2 A and 2 A",
+      "2.4 A and 2 A"
+    ],
+    "answer": 1,
+    "explanation": "With the ammeter, $I = \\frac{6}{2.5 + 0.5} = 2$ A; without it, $I = \\frac{6}{2.5} = 2.4$ A. A real ammeter lowers the current it measures."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A carbon resistor has the colour bands yellow, violet and orange, followed by a gold band. Its resistance is",
+    "options": [
+      "4.7 kΩ $\\pm$ 5%",
+      "47 kΩ $\\pm$ 5%",
+      "47 kΩ $\\pm$ 10%",
+      "470 kΩ $\\pm$ 5%"
+    ],
+    "answer": 1,
+    "explanation": "Yellow = 4, violet = 7 and orange is the multiplier $10^3$, giving $47 \\times 10^3$ Ω; a gold band means a tolerance of $\\pm$5%."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Five identical cells, each of emf 2 V and internal resistance 1 Ω, are joined in parallel, and the combination is connected across a 0.8 Ω resistor. The current in the resistor is",
+    "options": [
+      "2 A",
+      "1.11 A",
+      "0.4 A",
+      "10 A"
+    ],
+    "answer": 0,
+    "explanation": "In parallel the emf stays 2 V and the internal resistance becomes $\\frac{1}{5} = 0.2$ Ω, so $I = \\frac{2}{0.8 + 0.2} = 2$ A."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A cell of emf 1.5 V gives a current of 3 A when its terminals are joined by a thick wire of negligible resistance. When it is connected instead across a 2.5 Ω resistor, the current is",
+    "options": [
+      "0.5 A",
+      "1 A",
+      "3 A",
+      "0.6 A"
+    ],
+    "answer": 0,
+    "explanation": "The short-circuit current gives $r = \\frac{1.5}{3} = 0.5$ Ω, so $I = \\frac{1.5}{2.5 + 0.5} = 0.5$ A."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The SI unit of electrical conductivity is",
+    "options": [
+      "siemens per metre",
+      "siemens metre",
+      "ohm per metre",
+      "ohm metre"
+    ],
+    "answer": 0,
+    "explanation": "Conductivity is the reciprocal of resistivity ($\\Omega$ m), so its unit is $\\Omega^{-1}\\,\\mathrm{m^{-1}}$, that is, siemens per metre."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two wires are made of the same metal and have the same mass, but the first is half as long as the second. The ratio of the resistance of the first wire to that of the second is",
+    "options": [
+      "1 : 4",
+      "1 : 2",
+      "4 : 1",
+      "1 : 8"
+    ],
+    "answer": 0,
+    "explanation": "With the same mass and density, $A = \\frac{m}{dl}$, so $R = \\frac{\\rho l}{A} = \\frac{\\rho d l^2}{m} \\propto l^2$, giving $\\left(\\frac{1}{2}\\right)^2 = 1 : 4$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The free electrons in a connecting wire drift at only a fraction of a millimetre per second, yet a lamp lights almost at once when its switch is closed. This is because",
+    "options": [
+      "the electric field is set up along the whole circuit almost at once, so electrons everywhere in it start drifting together",
+      "the electrons leave the switch at nearly the speed of light",
+      "the lamp filament holds a store of free electrons that need no field to move",
+      "the drift speed rises to a very high value for an instant when the switch closes"
+    ],
+    "answer": 0,
+    "explanation": "The field travels along the wires at nearly the speed of light, so the free electrons already in the filament begin to drift at once, even though each moves very slowly."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A 6 V battery of negligible internal resistance, a variable resistor $R$ and a 10 Ω resistor are joined in a series loop. A 2 V cell in series with a galvanometer is connected across the 10 Ω resistor, with like terminals joined. The galvanometer shows no deflection when $R$ is",
+    "options": [
+      "20 Ω",
+      "10 Ω",
+      "30 Ω",
+      "5 Ω"
+    ],
+    "answer": 0,
+    "explanation": "No deflection means the p.d. across the 10 Ω resistor is 2 V, so the loop current is 0.2 A. Then the total resistance is $\\frac{6}{0.2} = 30$ Ω and $R = 30 - 10 = 20$ Ω."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A uniform wire of resistance 12 Ω is bent into a circle. The resistance measured between two points P and Q on the circle is 2.25 Ω. The angle that the shorter arc PQ subtends at the centre is",
+    "options": [
+      "60°",
+      "90°",
+      "120°",
+      "45°"
+    ],
+    "answer": 1,
+    "explanation": "If the shorter arc is a fraction $x$ of the circle, its two arcs $12x$ and $12(1-x)$ are in parallel: $12x(1-x) = 2.25$, so $x = \\frac{1}{4}$ and the angle is $\\frac{360°}{4} = 90°$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heating Effect and Electrical Power",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A 60 W lamp and a 40 W lamp, both rated for 220 V, are connected in parallel to a 220 V supply. The total current drawn from the supply is about",
+    "options": [
+      "0.18 A",
+      "0.45 A",
+      "0.27 A",
+      "2.2 A"
+    ],
+    "answer": 1,
+    "explanation": "Both run at their rated power, so the total is 100 W and $I = \\frac{100}{220} \\approx 0.45$ A."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heating Effect and Electrical Power",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The current through a fixed resistor is halved and the time for which it flows is doubled. The heat produced in the resistor becomes",
+    "options": [
+      "the same",
+      "half as much",
+      "twice as much",
+      "one quarter as much"
+    ],
+    "answer": 1,
+    "explanation": "$H = I^2Rt$, so the heat changes by $\\left(\\frac{1}{2}\\right)^2 \\times 2 = \\frac{1}{2}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heating Effect and Electrical Power",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A current of 3 A divides between a 2 Ω resistor and a 4 Ω resistor joined in parallel. The heat produced per second in the 4 Ω resistor is",
+    "options": [
+      "36 W",
+      "4 W",
+      "16 W",
+      "8 W"
+    ],
+    "answer": 1,
+    "explanation": "The current splits inversely as the resistances: the 4 Ω resistor carries $3 \\times \\frac{2}{6} = 1$ A, so the power in it is $1^2 \\times 4 = 4$ W."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heating Effect and Electrical Power",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A generator delivers 50 kW at a terminal voltage of 250 V into a pair of supply lines whose total resistance is 0.1 Ω. The voltage at the far end of the lines is",
+    "options": [
+      "230 V",
+      "200 V",
+      "270 V",
+      "249.6 V"
+    ],
+    "answer": 0,
+    "explanation": "The line current is $\\frac{50\\,000}{250} = 200$ A, the voltage drop in the lines is $200 \\times 0.1 = 20$ V, so $250 - 20 = 230$ V reaches the far end."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heating Effect and Electrical Power",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "One kilowatt-hour of electrical energy is equal to",
+    "options": [
+      "$6 \\times 10^{4}$ J",
+      "$3.6 \\times 10^{3}$ J",
+      "$1 \\times 10^{3}$ J",
+      "$3.6 \\times 10^{6}$ J"
+    ],
+    "answer": 3,
+    "explanation": "$1\\ \\mathrm{kWh} = 1000\\ \\mathrm{W} \\times 3600\\ \\mathrm{s} = 3.6 \\times 10^6$ J."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heating Effect and Electrical Power",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A battery of emf 12 V and internal resistance 2 Ω is connected across a 4 Ω resistor. The heat produced per second inside the battery is",
+    "options": [
+      "72 W",
+      "16 W",
+      "24 W",
+      "8 W"
+    ],
+    "answer": 3,
+    "explanation": "$I = \\frac{12}{4 + 2} = 2$ A, so the power wasted in the internal resistance is $I^2r = 2^2 \\times 2 = 8$ W."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heating Effect and Electrical Power",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A lamp rated 60 W, 220 V works normally. Taking the electronic charge as $1.6 \\times 10^{-19}$ C, the number of electrons that pass through its filament each second is about",
+    "options": [
+      "$3.75 \\times 10^{20}$",
+      "$1.7 \\times 10^{18}$",
+      "$5.9 \\times 10^{17}$",
+      "$1.7 \\times 10^{16}$"
+    ],
+    "answer": 1,
+    "explanation": "$I = \\frac{60}{220} \\approx 0.273$ A, so the number per second is $\\frac{0.273}{1.6 \\times 10^{-19}} \\approx 1.7 \\times 10^{18}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heating Effect and Electrical Power",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A heater has two coils of 20 Ω and 30 Ω that can be connected either in series or in parallel across the same supply. The ratio of the power with the coils in parallel to the power with them in series is",
+    "options": [
+      "3 : 2",
+      "5 : 1",
+      "6 : 25",
+      "25 : 6"
+    ],
+    "answer": 3,
+    "explanation": "$P = \\frac{V^2}{R}$. In series $R = 50$ Ω; in parallel $R = \\frac{20 \\times 30}{50} = 12$ Ω. The ratio is $\\frac{50}{12} = 25 : 6$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetic Effect of Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Taking $\\mu_0 = 4\\pi \\times 10^{-7}\\ \\mathrm{T\\,m\\,A^{-1}}$, the magnetic field at a point 5 cm from the midpoint of a straight wire 10 cm long carrying 10 A, on the perpendicular bisector of the wire, is about",
+    "options": [
+      "$1.41 \\times 10^{-5}$ T",
+      "$4.0 \\times 10^{-5}$ T",
+      "$5.66 \\times 10^{-5}$ T",
+      "$2.83 \\times 10^{-5}$ T"
+    ],
+    "answer": 3,
+    "explanation": "For a finite wire $B = \\frac{\\mu_0 I}{4\\pi d}(\\sin\\alpha + \\sin\\beta)$ with $\\alpha = \\beta = 45°$: $B = \\frac{10^{-7} \\times 10}{0.05} \\times \\sqrt{2} \\approx 2.83 \\times 10^{-5}$ T."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetic Effect of Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "An electron enters a uniform magnetic field of 0.5 T moving at $1 \\times 10^{6}$ m/s exactly along the direction of the field. Inside the field it",
+    "options": [
+      "is slowed down steadily by the field",
+      "feels no magnetic force and goes on in a straight line at the same speed",
+      "moves in a circle in a plane at right angles to the field",
+      "moves along a helix whose axis is along the field"
+    ],
+    "answer": 1,
+    "explanation": "$F = qvB\\sin\\theta$ and $\\theta = 0$, so the force is zero and the velocity does not change."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetic Effect of Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An electron moving at $3.52 \\times 10^{6}$ m/s enters a uniform magnetic field of 1 mT at right angles to it. Taking the specific charge of the electron as $1.76 \\times 10^{11}\\ \\mathrm{C\\,kg^{-1}}$, the radius of its circular path is",
+    "options": [
+      "2 cm",
+      "0.5 cm",
+      "2 mm",
+      "20 cm"
+    ],
+    "answer": 0,
+    "explanation": "$r = \\frac{mv}{eB} = \\frac{v}{(e/m)B} = \\frac{3.52 \\times 10^6}{1.76 \\times 10^{11} \\times 10^{-3}} = 0.02$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetic Effect of Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A charged particle moves in a circle at right angles to a uniform magnetic field. If its speed is doubled, the radius of its path and its time of revolution become",
+    "options": [
+      "four times as large and unchanged",
+      "twice as large and unchanged",
+      "unchanged and half as long",
+      "twice as large and twice as long"
+    ],
+    "answer": 1,
+    "explanation": "$r = \\frac{mv}{qB}$ grows in proportion to $v$, but $T = \\frac{2\\pi m}{qB}$ does not depend on the speed."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetic Effect of Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Two long straight parallel wires are placed 1 m apart in vacuum, and each carries a steady current of 1 A. The force on each metre length of either wire is",
+    "options": [
+      "$2 \\times 10^{-7}$ N",
+      "$1 \\times 10^{-7}$ N",
+      "$2\\pi \\times 10^{-7}$ N",
+      "$4\\pi \\times 10^{-7}$ N"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{F}{l} = \\frac{\\mu_0 I_1 I_2}{2\\pi d} = \\frac{4\\pi \\times 10^{-7} \\times 1 \\times 1}{2\\pi \\times 1} = 2 \\times 10^{-7}$ N/m; this result is the basis of the definition of the ampere."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetic Effect of Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A flat coil of magnetic moment $0.5\\ \\mathrm{A\\,m^2}$ rests with its moment along a uniform magnetic field of 0.4 T. The work needed to turn it slowly until its moment is at right angles to the field is",
+    "options": [
+      "0.1 J",
+      "0.4 J",
+      "0.2 J",
+      "zero"
+    ],
+    "answer": 2,
+    "explanation": "$W = mB(\\cos 0° - \\cos 90°) = 0.5 \\times 0.4 \\times (1 - 0) = 0.2$ J."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetic Effect of Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A galvanometer of resistance 90 Ω is to be shunted so that only one-tenth of the main current passes through it. The resistance of the shunt must be",
+    "options": [
+      "900 Ω",
+      "10 Ω",
+      "9 Ω",
+      "81 Ω"
+    ],
+    "answer": 1,
+    "explanation": "The shunt carries nine-tenths of the current at the same p.d., so $S \\times 0.9I = 90 \\times 0.1I$, giving $S = \\frac{90}{9} = 10$ Ω."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetic Effect of Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An electron moves towards the east through a region where a uniform magnetic field points vertically upward. The magnetic force on the electron points towards the",
+    "options": [
+      "west",
+      "east",
+      "south",
+      "north"
+    ],
+    "answer": 3,
+    "explanation": "$\\vec{F} = q\\vec{v} \\times \\vec{B}$. For east $\\times$ up the cross product points south; the electron's charge is negative, so the force points north."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetic Effect of Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a simple model of the hydrogen atom the electron moves round the nucleus at $2.2 \\times 10^{6}$ m/s in a circle of radius $0.53 \\times 10^{-10}$ m. Taking $e = 1.6 \\times 10^{-19}$ C, the magnetic moment of this orbiting electron is about",
+    "options": [
+      "$1.9 \\times 10^{-23}\\ \\mathrm{A\\,m^2}$",
+      "$1.06 \\times 10^{-3}\\ \\mathrm{A\\,m^2}$",
+      "$2.9 \\times 10^{-24}\\ \\mathrm{A\\,m^2}$",
+      "$9.3 \\times 10^{-24}\\ \\mathrm{A\\,m^2}$"
+    ],
+    "answer": 3,
+    "explanation": "The orbit acts as a loop with $I = \\frac{ev}{2\\pi r}$ and area $\\pi r^2$, so $m = \\frac{evr}{2} = \\frac{1.6 \\times 10^{-19} \\times 2.2 \\times 10^6 \\times 0.53 \\times 10^{-10}}{2} \\approx 9.3 \\times 10^{-24}\\ \\mathrm{A\\,m^2}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetic Effect of Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two long straight wires lie along the x-axis and the y-axis, insulated from each other where they cross at the origin. Each carries 5 A, one in the $+x$ direction and the other in the $+y$ direction. The magnetic field at the point (2 cm, 2 cm) in the x-y plane is",
+    "options": [
+      "zero",
+      "$1 \\times 10^{-4}$ T",
+      "$7.07 \\times 10^{-5}$ T",
+      "$5 \\times 10^{-5}$ T"
+    ],
+    "answer": 0,
+    "explanation": "Each wire is 2 cm away and gives $\\frac{\\mu_0 I}{2\\pi d} = 5 \\times 10^{-5}$ T. By the right-hand rule the wire along $x$ gives a field along $+z$ there and the wire along $y$ gives one along $-z$, so they cancel."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetic Effect of Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A moving-coil galvanometer has a coil of 100 turns, each of area $2 \\times 10^{-4}\\ \\mathrm{m^2}$, in a radial field of 0.2 T. The torsional constant of its suspension is $1 \\times 10^{-6}$ N m per radian. Its current sensitivity is",
+    "options": [
+      "4 rad per mA",
+      "4 rad per A",
+      "0.25 rad per mA",
+      "40 rad per mA"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{\\theta}{I} = \\frac{NBA}{k} = \\frac{100 \\times 0.2 \\times 2 \\times 10^{-4}}{10^{-6}} = 4000$ rad/A, that is, 4 rad per mA."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetic Effect of Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A proton and an electron enter the same uniform magnetic field with the same speed, both moving at right angles to the field. Taking the mass of the proton as 1836 times that of the electron, the ratio of the radius of the proton's path to that of the electron's path is",
+    "options": [
+      "about 43 : 1",
+      "1 : 1",
+      "1 : 1836",
+      "1836 : 1"
+    ],
+    "answer": 3,
+    "explanation": "$r = \\frac{mv}{eB}$; the charges have the same size and the speeds are equal, so $r \\propto m$ and the ratio is 1836 : 1."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetic Effect of Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The current in a circular loop is doubled and its radius is also doubled. The magnetic field at its centre",
+    "options": [
+      "is halved",
+      "becomes four times as large",
+      "stays the same",
+      "doubles"
+    ],
+    "answer": 2,
+    "explanation": "$B = \\frac{\\mu_0 I}{2R}$, so doubling both $I$ and $R$ leaves $B$ unchanged."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetism",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A bar magnet of magnetic moment $2\\ \\mathrm{A\\,m^2}$ is held at 60° to a uniform magnetic field of 0.5 T. Its potential energy in the field is",
+    "options": [
+      "$-0.5$ J",
+      "$+0.5$ J",
+      "$-0.87$ J",
+      "$-1.0$ J"
+    ],
+    "answer": 0,
+    "explanation": "$U = -MB\\cos\\theta = -2 \\times 0.5 \\times \\cos 60° = -0.5$ J."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetism",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A thin bar magnet makes small oscillations with period $T$ in a uniform horizontal magnetic field. It is cut into two equal halves by a cut at right angles to its length. One half, swinging in the same field, has a period of",
+    "options": [
+      "$\\frac{T}{\\sqrt{2}}$",
+      "$2T$",
+      "$T$",
+      "$\\frac{T}{2}$"
+    ],
+    "answer": 3,
+    "explanation": "Each half has half the magnetic moment, and its moment of inertia is $\\frac{1}{2} \\times \\frac{1}{4} = \\frac{1}{8}$ of the original. Since $T = 2\\pi\\sqrt{\\frac{I}{MB}}$, the period becomes $T\\sqrt{\\frac{1/8}{1/2}} = \\frac{T}{2}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetism",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The angle between the geographic meridian and the magnetic meridian at a place is called the",
+    "options": [
+      "angle of dip",
+      "angle of inclination",
+      "angle of declination",
+      "magnetic latitude"
+    ],
+    "answer": 2,
+    "explanation": "Declination is the angle between the true (geographic) north-south line and the direction in which a freely pivoted compass needle settles."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetism",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A small rod of a diamagnetic material is hung freely by its middle in a uniform horizontal magnetic field. It comes to rest with its length",
+    "options": [
+      "at 45° to the field",
+      "along the field",
+      "at right angles to the field",
+      "vertical"
+    ],
+    "answer": 2,
+    "explanation": "A diamagnetic substance is weakly magnetised opposite to the field, so the rod turns to lie across the field, whereas a paramagnetic rod settles along it."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetism",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A material of magnetic susceptibility $2 \\times 10^{-3}$ is placed in a magnetising field of 5000 A/m. The intensity of magnetisation produced in it is",
+    "options": [
+      "5010 A/m",
+      "10 A/m",
+      "$2.5 \\times 10^{6}$ A/m",
+      "$4 \\times 10^{-7}$ A/m"
+    ],
+    "answer": 1,
+    "explanation": "$I = \\chi H = 2 \\times 10^{-3} \\times 5000 = 10$ A/m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetism",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The B-H hysteresis loop of the iron core of a transformer encloses an area that represents $250\\ \\mathrm{J\\,m^{-3}}$ per cycle. The core has a volume of $1 \\times 10^{-3}\\ \\mathrm{m^3}$ and the supply frequency is 50 Hz. The power lost as hysteresis heat in the core is",
+    "options": [
+      "5 W",
+      "250 W",
+      "12.5 W",
+      "0.25 W"
+    ],
+    "answer": 2,
+    "explanation": "Energy lost per cycle is $250 \\times 10^{-3} = 0.25$ J, and there are 50 cycles each second, so the power lost is $0.25 \\times 50 = 12.5$ W."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetism",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of the following substances is paramagnetic?",
+    "options": [
+      "Nickel",
+      "Aluminium",
+      "Bismuth",
+      "Copper"
+    ],
+    "answer": 1,
+    "explanation": "Aluminium has a small positive susceptibility (paramagnetic); copper and bismuth are diamagnetic, and nickel is ferromagnetic."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetism",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A thin bar magnet of magnetic moment $M$ is bent at its middle into an L shape, the two arms being at right angles. Its new magnetic moment is",
+    "options": [
+      "$\\sqrt{2}M$",
+      "$\\frac{2M}{\\pi}$",
+      "$\\frac{M}{2}$",
+      "$\\frac{M}{\\sqrt{2}}$"
+    ],
+    "answer": 3,
+    "explanation": "The pole strength stays the same, but the distance between the poles becomes $\\sqrt{\\left(\\frac{l}{2}\\right)^2 + \\left(\\frac{l}{2}\\right)^2} = \\frac{l}{\\sqrt{2}}$, so the moment becomes $\\frac{M}{\\sqrt{2}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electromagnetic Induction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The magnetic flux through a single closed loop of resistance 5 Ω falls steadily by 0.02 Wb in 0.1 s. The current induced in the loop is",
+    "options": [
+      "0.04 A",
+      "1 A",
+      "0.2 A",
+      "0.004 A"
+    ],
+    "answer": 0,
+    "explanation": "$\\varepsilon = \\frac{\\Delta\\Phi}{\\Delta t} = \\frac{0.02}{0.1} = 0.2$ V, so $I = \\frac{0.2}{5} = 0.04$ A."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electromagnetic Induction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A metal rod 0.5 m long, of resistance 1 Ω, slides at 5 m/s along two parallel rails joined at one end by a 3 Ω resistor. A uniform magnetic field of 0.4 T acts at right angles to the plane of the rails. Neglecting the resistance of the rails, the potential difference between the ends of the rod is",
+    "options": [
+      "1 V",
+      "1.33 V",
+      "0.25 V",
+      "0.75 V"
+    ],
+    "answer": 3,
+    "explanation": "$\\varepsilon = Blv = 0.4 \\times 0.5 \\times 5 = 1$ V, so $I = \\frac{1}{1 + 3} = 0.25$ A, and the p.d. across the ends of the rod is $\\varepsilon - Ir = 1 - 0.25 = 0.75$ V."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electromagnetic Induction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A small circular loop of radius 1 cm lies at the centre of a large circular loop of radius 20 cm, in the same plane. Taking $\\mu_0 = 4\\pi \\times 10^{-7}\\ \\mathrm{T\\,m\\,A^{-1}}$ and $\\pi^2 = 9.87$, the mutual inductance of the pair is about",
+    "options": [
+      "$9.87 \\times 10^{-10}$ H",
+      "$3.14 \\times 10^{-8}$ H",
+      "$4.93 \\times 10^{-10}$ H",
+      "$1.97 \\times 10^{-9}$ H"
+    ],
+    "answer": 0,
+    "explanation": "A current $I$ in the large loop gives $B = \\frac{\\mu_0 I}{2R}$ at its centre, nearly uniform over the small loop, so $M = \\frac{\\mu_0 \\pi r^2}{2R} = \\frac{4\\pi \\times 10^{-7} \\times \\pi \\times 10^{-4}}{0.4} = \\pi^2 \\times 10^{-10} \\approx 9.87 \\times 10^{-10}$ H."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electromagnetic Induction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two coils of self-inductance 0.2 H and 0.8 H, with a coefficient of coupling of 0.5, are joined in series so that their magnetic fluxes help each other. The equivalent inductance is",
+    "options": [
+      "0.6 H",
+      "1.2 H",
+      "1.4 H",
+      "1.0 H"
+    ],
+    "answer": 2,
+    "explanation": "$M = k\\sqrt{L_1L_2} = 0.5 \\times \\sqrt{0.16} = 0.2$ H, and in series aiding $L = L_1 + L_2 + 2M = 0.2 + 0.8 + 0.4 = 1.4$ H."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electromagnetic Induction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A light aluminium ring is slipped over the iron core of a solenoid, which stands upright. When an alternating current is switched on in the solenoid, the ring jumps up. This happens because",
+    "options": [
+      "the heat produced in the ring makes it expand and spring off",
+      "the current induced in the ring opposes the change in flux, so the ring is repelled by the solenoid",
+      "aluminium is ferromagnetic and is pushed away by the iron core",
+      "the ring becomes a permanent magnet with its poles like those of the solenoid"
+    ],
+    "answer": 1,
+    "explanation": "By Lenz's law the induced current in the ring flows so as to oppose the growing flux, which makes the ring and the solenoid repel each other."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electromagnetic Induction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A d.c. motor with an armature resistance of 1.5 Ω runs from a 240 V supply and takes a current of 8 A. Ignoring friction and all losses other than the heating of the armature, the efficiency of the motor is",
+    "options": [
+      "5%",
+      "90%",
+      "50%",
+      "95%"
+    ],
+    "answer": 3,
+    "explanation": "The back emf is $240 - 8 \\times 1.5 = 228$ V. Mechanical power is $E_bI$ and input power is $VI$, so the efficiency is $\\frac{228}{240} = 95\\%$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electromagnetic Induction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The coil of a moving-coil galvanometer is wound on a light metal frame. The main purpose of the metal frame is to",
+    "options": [
+      "increase the magnetic field through the coil",
+      "let eddy currents in it bring the coil quickly to rest at its final deflection",
+      "make the deflection proportional to the current",
+      "protect the coil from the heating effect of the current"
+    ],
+    "answer": 1,
+    "explanation": "When the frame moves in the field, eddy currents are induced in it which oppose the motion, so the coil settles quickly without swinging (electromagnetic damping)."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electromagnetic Induction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A wheel with 10 metal spokes, each 0.5 m long, turns at 2 revolutions per second in a plane at right angles to a uniform magnetic field of 0.4 T. Taking $\\pi = 3.14$, the emf between the axle and the rim is",
+    "options": [
+      "6.28 V",
+      "0.628 V",
+      "1.256 V",
+      "0.314 V"
+    ],
+    "answer": 1,
+    "explanation": "Each spoke gives $\\varepsilon = \\frac{1}{2}B\\omega l^2 = \\frac{1}{2} \\times 0.4 \\times (2\\pi \\times 2) \\times 0.5^2 = 0.628$ V. The spokes are in parallel, so the number of spokes does not change the emf."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electromagnetic Induction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A coil of 100 turns, each of area $0.05\\ \\mathrm{m^2}$, lies in a uniform magnetic field of 0.2 T with the normal to its plane at 60° to the field. The total magnetic flux linked with the coil is",
+    "options": [
+      "0.87 Wb",
+      "0.005 Wb",
+      "0.5 Wb",
+      "1.0 Wb"
+    ],
+    "answer": 2,
+    "explanation": "$N\\Phi = NBA\\cos\\theta = 100 \\times 0.2 \\times 0.05 \\times 0.5 = 0.5$ Wb."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electromagnetic Induction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A straight conductor moves through a uniform magnetic field. The emf induced between its ends is greatest when its velocity is",
+    "options": [
+      "along the field",
+      "along the length of the conductor",
+      "at 45° to the field, in the plane containing the conductor",
+      "at right angles both to the field and to the length of the conductor"
+    ],
+    "answer": 3,
+    "explanation": "The motional emf is $\\varepsilon = (\\vec{v} \\times \\vec{B}) \\cdot \\vec{l}$, which is greatest, $Blv$, when $\\vec{v}$, $\\vec{B}$ and $\\vec{l}$ are mutually perpendicular."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electromagnetic Induction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A coil of 200 turns, each of area $0.05\\ \\mathrm{m^2}$, has a total resistance of 4 Ω and lies with its plane at right angles to a uniform magnetic field. The field decreases steadily at $0.02\\ \\mathrm{T\\,s^{-1}}$. The current induced in the coil is",
+    "options": [
+      "0.0025 A",
+      "0.5 A",
+      "0.05 A",
+      "0.2 A"
+    ],
+    "answer": 2,
+    "explanation": "$\\varepsilon = NA\\frac{dB}{dt} = 200 \\times 0.05 \\times 0.02 = 0.2$ V, so $I = \\frac{0.2}{4} = 0.05$ A."
+  },
+  {
+    "subject": "physics",
+    "topic": "Alternating Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A 40 Ω resistor and a 0.1 H inductor of negligible resistance are joined in series across a 100 V (rms) supply of angular frequency 300 rad/s. The rms current and its phase relative to the supply voltage are",
+    "options": [
+      "2 A, lagging by about 37°",
+      "2 A, leading by about 37°",
+      "1.43 A, lagging by 45°",
+      "2.5 A, lagging by about 53°"
+    ],
+    "answer": 0,
+    "explanation": "$X_L = \\omega L = 30$ Ω, $Z = \\sqrt{40^2 + 30^2} = 50$ Ω, so $I = \\frac{100}{50} = 2$ A, lagging by $\\tan^{-1}\\frac{30}{40} \\approx 37°$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Alternating Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A sinusoidal alternating current of peak value 10 A flows through a 5 Ω resistor. The average power dissipated in the resistor is",
+    "options": [
+      "50 W",
+      "500 W",
+      "250 W",
+      "354 W"
+    ],
+    "answer": 2,
+    "explanation": "$P = I_{\\mathrm{rms}}^2R = \\frac{I_0^2}{2}R = \\frac{100}{2} \\times 5 = 250$ W."
+  },
+  {
+    "subject": "physics",
+    "topic": "Alternating Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A series LCR circuit, with an ideal inductor, is driven at its resonant frequency. A voltmeter connected across the inductor and the capacitor together, leaving out the resistor, reads",
+    "options": [
+      "the full supply voltage",
+      "twice the voltage across the resistor",
+      "the supply voltage divided by $\\sqrt{2}$",
+      "zero"
+    ],
+    "answer": 3,
+    "explanation": "At resonance the voltages across L and C are equal in size and 180° out of phase, so across the pair they cancel exactly."
+  },
+  {
+    "subject": "physics",
+    "topic": "Alternating Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "An a.c. supply has an rms voltage of 220 V. The difference between its highest positive and its lowest negative instantaneous voltages (the peak-to-peak voltage) is about",
+    "options": [
+      "440 V",
+      "622 V",
+      "156 V",
+      "311 V"
+    ],
+    "answer": 1,
+    "explanation": "$V_0 = \\sqrt{2} \\times 220 \\approx 311$ V, so the peak-to-peak voltage is $2V_0 \\approx 622$ V."
+  },
+  {
+    "subject": "physics",
+    "topic": "Alternating Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In a transformer, the power lost because of the resistance of its windings (the copper loss) is reduced by",
+    "options": [
+      "using a core of soft iron with a narrow hysteresis loop",
+      "using thick wire of low resistance for the windings",
+      "winding the secondary on top of the primary",
+      "laminating the iron core"
+    ],
+    "answer": 1,
+    "explanation": "Copper loss is $I^2R$ in the windings, so it is cut by lowering their resistance with thick wire; laminating and soft iron reduce the core (eddy-current and hysteresis) losses instead."
+  },
+  {
+    "subject": "physics",
+    "topic": "Alternating Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "An 80 Ω resistor, an inductor of reactance 100 Ω and a capacitor of reactance 40 Ω are joined in series across a 200 V (rms) supply. The average power taken by the circuit is",
+    "options": [
+      "500 W",
+      "320 W",
+      "160 W",
+      "400 W"
+    ],
+    "answer": 1,
+    "explanation": "$Z = \\sqrt{80^2 + (100 - 40)^2} = 100$ Ω, so $I = 2$ A, and only the resistor uses power: $P = I^2R = 4 \\times 80 = 320$ W."
+  },
+  {
+    "subject": "physics",
+    "topic": "Alternating Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An a.c. source of fixed rms voltage and variable frequency is connected to a single circuit element. As the frequency is raised, the rms current falls steadily. The element is",
+    "options": [
+      "a pure capacitor",
+      "a capacitor and a resistor in series",
+      "a pure inductor",
+      "a pure resistor"
+    ],
+    "answer": 2,
+    "explanation": "Only the reactance of an inductor, $X_L = \\omega L$, rises with frequency; a capacitor's reactance falls and a resistor's resistance does not depend on frequency."
+  },
+  {
+    "subject": "physics",
+    "topic": "Alternating Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An ideal transformer has 1 turn on its primary for every 20 turns on its secondary. Its primary takes 5 A from a 230 V a.c. supply. The output voltage and current are",
+    "options": [
+      "11.5 V and 0.25 A",
+      "11.5 V and 100 A",
+      "4600 V and 0.25 A",
+      "4600 V and 100 A"
+    ],
+    "answer": 2,
+    "explanation": "$V_s = 230 \\times 20 = 4600$ V, and with no loss $V_pI_p = V_sI_s$, so $I_s = \\frac{5}{20} = 0.25$ A."
+  },
+  {
+    "subject": "physics",
+    "topic": "Alternating Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A 50 Hz alternating current is zero at a certain instant. The shortest time after which it reaches its peak value is",
+    "options": [
+      "2.5 ms",
+      "5 ms",
+      "20 ms",
+      "10 ms"
+    ],
+    "answer": 1,
+    "explanation": "One period is $\\frac{1}{50} = 20$ ms, and the current goes from zero to its peak in a quarter period, 5 ms."
+  },
+  {
+    "subject": "physics",
+    "topic": "Alternating Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a series LCR circuit connected to an a.c. source, the phase difference between the voltage across the inductor and the voltage across the capacitor is",
+    "options": [
+      "zero",
+      "180°",
+      "90°",
+      "45°"
+    ],
+    "answer": 1,
+    "explanation": "The same current flows through both; the inductor voltage leads it by 90° and the capacitor voltage lags it by 90°, so they are 180° apart."
+  },
+  {
+    "subject": "physics",
+    "topic": "Alternating Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In an ideal LC circuit the greatest charge on the capacitor is $q_0$. At the instant when the energy is shared equally between the electric field of the capacitor and the magnetic field of the inductor, the charge on the capacitor is",
+    "options": [
+      "$\\frac{q_0}{\\sqrt{2}}$",
+      "$\\frac{q_0}{4}$",
+      "$\\frac{\\sqrt{3}q_0}{2}$",
+      "$\\frac{q_0}{2}$"
+    ],
+    "answer": 0,
+    "explanation": "The capacitor then holds half the total energy: $\\frac{q^2}{2C} = \\frac{1}{2} \\cdot \\frac{q_0^2}{2C}$, so $q = \\frac{q_0}{\\sqrt{2}}$."
+  }
+]

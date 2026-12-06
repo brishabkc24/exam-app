@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "aptitude",
+    "topic": "Time and Work",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A road crew can resurface a street in 16 days, working at a steady rate. What percentage of the work does it complete each day?",
+    "options": [
+      "6.25%",
+      "16%",
+      "6.5%",
+      "5%"
+    ],
+    "answer": 0,
+    "explanation": "Each day the crew does $\\frac{1}{16}$ of the work, and $\\frac{100}{16} = 6.25$%."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Time and Work",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Sita can finish a report in 4 hours. Gita would take twice as long to finish the same report alone. If they work on it together, how long will it take?",
+    "options": [
+      "2 hours 30 minutes",
+      "3 hours",
+      "2 hours 40 minutes",
+      "2 hours 20 minutes"
+    ],
+    "answer": 2,
+    "explanation": "Together they do $\\frac{1}{4} + \\frac{1}{8} = \\frac{3}{8}$ of the report an hour, so they need $\\frac{8}{3}$ hours = 2 hours 40 minutes."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Time and Work",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A is 60% more efficient than B. B alone takes 32 days to finish a job. How many days does A alone take?",
+    "options": [
+      "12.8 days",
+      "20 days",
+      "19.2 days",
+      "24 days"
+    ],
+    "answer": 1,
+    "explanation": "A's rate is 1.6 times B's, so A needs $32 \\div 1.6 = 20$ days."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Time and Work",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A contractor puts 40 workers on a road that must be finished in 60 days. After 30 days only one-third of the road is built. How many more workers must he add so that the road is finished on time, all working at the same rate?",
+    "options": [
+      "40",
+      "80",
+      "20",
+      "60"
+    ],
+    "answer": 0,
+    "explanation": "One-third took $40 \\times 30 = 1200$ worker-days, so the other two-thirds need 2400 worker-days in the 30 days left, i.e. 80 workers. He must add $80 - 40 = 40$ more."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Time and Work",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A and B together can finish a job in 8 days, and C alone can finish it in 24 days. How long will A, B and C take working together?",
+    "options": [
+      "16 days",
+      "12 days",
+      "6 days",
+      "5 days"
+    ],
+    "answer": 2,
+    "explanation": "Together they do $\\frac{1}{8} + \\frac{1}{24} = \\frac{4}{24} = \\frac{1}{6}$ of the job a day, so 6 days."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Time and Work",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "4 men and 6 women finish a job in 8 days, while 3 men and 7 women finish the same job in 10 days. Every man works at one rate and every woman at another. One man's daily work equals the daily work of how many women?",
+    "options": [
+      "2",
+      "11",
+      "5",
+      "9"
+    ],
+    "answer": 1,
+    "explanation": "Total work: $8(4m + 6w) = 10(3m + 7w)$, so $32m + 48w = 30m + 70w$, giving $2m = 22w$ and $m = 11w$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Time and Work",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A job needs 55 worker-days of work. A supervisor starts it with 1 worker on the first day and adds one more worker every day (2 on the second day, 3 on the third, and so on). On which day is the job finished?",
+    "options": [
+      "Day 10",
+      "Day 11",
+      "Day 9",
+      "Day 8"
+    ],
+    "answer": 0,
+    "explanation": "After n days the work done is $1 + 2 + \\dots + n = \\frac{n(n+1)}{2}$ worker-days; this reaches 55 when n = 10."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Time and Work",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Working 6 hours a day, A can finish a job in 12 days. Working 8 hours a day, B can finish the same job in 15 days. If A and B work together for 4 hours a day, in how many days will they finish it?",
+    "options": [
+      "$6\\frac{2}{3}$ days",
+      "9 days",
+      "11.25 days",
+      "13.5 days"
+    ],
+    "answer": 2,
+    "explanation": "A needs 72 hours and B 120 hours, so together they do $\\frac{1}{72} + \\frac{1}{120} = \\frac{1}{45}$ of the job an hour. At 4 hours a day that is $\\frac{4}{45}$ a day, so $\\frac{45}{4} = 11.25$ days."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Time and Work",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Working together, A and B finish a job in a certain number of days. A alone would take 9 days more than that, and B alone would take 16 days more than that. How many days do they take together?",
+    "options": [
+      "12.5 days",
+      "25 days",
+      "10 days",
+      "12 days"
+    ],
+    "answer": 3,
+    "explanation": "If together they take t days, then $t^2 = 9 \\times 16$, so t = 12. Check: $\\frac{1}{21} + \\frac{1}{28} = \\frac{7}{84} = \\frac{1}{12}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Time and Work",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "P, Q and R can each finish a job alone in 6, 8 and 12 days respectively. What is the ratio of their efficiencies P : Q : R?",
+    "options": [
+      "3 : 4 : 6",
+      "6 : 4 : 3",
+      "2 : 3 : 4",
+      "4 : 3 : 2"
+    ],
+    "answer": 3,
+    "explanation": "Efficiency is the reciprocal of time: $\\frac{1}{6} : \\frac{1}{8} : \\frac{1}{12}$; multiplying by 24 gives 4 : 3 : 2."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Time and Work",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "15 workers can finish a job in 24 days. How many days will 20 workers take for a second job that is twice as big, working at the same rate?",
+    "options": [
+      "18 days",
+      "36 days",
+      "64 days",
+      "40 days"
+    ],
+    "answer": 1,
+    "explanation": "The first job is $15 \\times 24 = 360$ worker-days, so the second is 720 worker-days; $720 \\div 20 = 36$ days."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Time and Work",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A person needs 32 working days to finish a job. Every week he works for six days and rests on the seventh. If he starts on the first day of a week, on which calendar day (counting the starting day as day 1) does he finish?",
+    "options": [
+      "Day 36",
+      "Day 37",
+      "Day 38",
+      "Day 39"
+    ],
+    "answer": 1,
+    "explanation": "Five full weeks give 30 working days in 35 calendar days. Two more working days are needed, so he finishes on day 37."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Time and Work",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A, B and C can finish a job alone in 6, 12 and 4 days respectively. They work one at a time, one full day each in turn: A on day 1, B on day 2, C on day 3, A again on day 4, and so on. In how many days is the job finished?",
+    "options": [
+      "2 days",
+      "5 days",
+      "6 days",
+      "8 days"
+    ],
+    "answer": 2,
+    "explanation": "Each three-day round does $\\frac{1}{6} + \\frac{1}{12} + \\frac{1}{4} = \\frac{1}{2}$ of the job, so two rounds, 6 days, finish it exactly."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Time and Work",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The work A does in one day equals the work B does in two days, and also the work C does in three days. Working together, the three finish a job in 4 days. How long would A alone take?",
+    "options": [
+      "$7\\frac{1}{3}$ days",
+      "6 days",
+      "8 days",
+      "12 days"
+    ],
+    "answer": 0,
+    "explanation": "Daily rates are in the ratio 6 : 3 : 2, so the job is $11 \\times 4 = 44$ units. A alone needs $\\frac{44}{6} = 7\\frac{1}{3}$ days."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Time and Work",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "B works three times as fast as A, and together they finish a job in 6 days. If instead A works alone for the first 2 days and B joins him from the third day, how many days does the job take in all?",
+    "options": [
+      "8 days",
+      "7 days",
+      "6.5 days",
+      "7.5 days"
+    ],
+    "answer": 3,
+    "explanation": "Together they do $\\frac{1}{6}$ a day, so A does $\\frac{1}{24}$ a day. In 2 days A does $\\frac{1}{12}$; the remaining $\\frac{11}{12}$ takes $\\frac{11}{12} \\div \\frac{1}{6} = 5.5$ days, so 7.5 days in all."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Time and Work",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "12 workers can finish a job in 10 days. Assuming all work at the same rate, which of these statements is NOT correct?",
+    "options": [
+      "6 workers would take 20 days",
+      "24 workers would take 4 days",
+      "The job is 120 worker-days of work",
+      "15 workers would take 8 days"
+    ],
+    "answer": 1,
+    "explanation": "The job is $12 \\times 10 = 120$ worker-days, so 24 workers need $120 \\div 24 = 5$ days, not 4."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Time and Work",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A mason lays 400 bricks a day and his helper lays 250 bricks a day. A wall needs 7,800 bricks. Working together, how many days will they take?",
+    "options": [
+      "19.5 days",
+      "13 days",
+      "12 days",
+      "10 days"
+    ],
+    "answer": 2,
+    "explanation": "Together they lay 650 bricks a day, and $7800 \\div 650 = 12$ days."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Time and Work",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A takes 25% more time than B to do a job alone. Together they finish it in 20 days. How long would B alone take?",
+    "options": [
+      "45 days",
+      "36 days",
+      "40 days",
+      "25 days"
+    ],
+    "answer": 1,
+    "explanation": "If B takes b days, A takes 1.25b, so $\\frac{1}{b} + \\frac{1}{1.25b} = \\frac{1.8}{b} = \\frac{1}{20}$, giving b = 36 days."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Time and Work",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A can finish a job in 15 days and B in 10 days. They start together, but A leaves after some days, and B finishes the remaining work alone in 5 days. After how many days did A leave?",
+    "options": [
+      "2 days",
+      "3 days",
+      "4 days",
+      "5 days"
+    ],
+    "answer": 1,
+    "explanation": "B's last 5 days do half the job. The other half was done together at $\\frac{1}{15} + \\frac{1}{10} = \\frac{1}{6}$ a day, which takes 3 days."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Time and Work",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A crew of 9 painters can paint a building in 15 days. After 5 days, 3 of the painters are moved to another site. How many more days will the remaining painters need to finish?",
+    "options": [
+      "10 days",
+      "15 days",
+      "12 days",
+      "20 days"
+    ],
+    "answer": 1,
+    "explanation": "The job is $9 \\times 15 = 135$ painter-days; 45 are done in 5 days. The remaining 90 painter-days with 6 painters take 15 days."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Time and Work",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Hari can finish a job in 30 days. If he raises his efficiency by 20%, how many days will he take?",
+    "options": [
+      "24 days",
+      "25 days",
+      "36 days",
+      "26 days"
+    ],
+    "answer": 1,
+    "explanation": "His new rate is 1.2 times the old one, so he takes $30 \\div 1.2 = 25$ days."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Time and Work",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Working alone, B takes 12 days more than A to finish a job. Together they finish it in 8 days. How long does A alone take?",
+    "options": [
+      "24 days",
+      "16 days",
+      "12 days",
+      "10 days"
+    ],
+    "answer": 2,
+    "explanation": "With A taking a days: $\\frac{1}{a} + \\frac{1}{a+12} = \\frac{1}{8}$ gives $a^2 - 4a - 96 = 0$, so a = 12 (B takes 24)."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Time and Work",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Six identical machines produce 300 parts in 5 hours. How long will four such machines take to produce 400 parts?",
+    "options": [
+      "7 hours 30 minutes",
+      "5 hours",
+      "10 hours",
+      "6 hours 40 minutes"
+    ],
+    "answer": 2,
+    "explanation": "One part needs $\\frac{6 \\times 5}{300} = 0.1$ machine-hours, so 400 parts need 40 machine-hours; with 4 machines that is 10 hours."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Time and Work",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A and B together can finish a job in 6 days, and A alone in 10 days. If B works at only half his usual rate, how long will A and B take together?",
+    "options": [
+      "12 days",
+      "8 days",
+      "7.5 days",
+      "9 days"
+    ],
+    "answer": 2,
+    "explanation": "B's usual rate is $\\frac{1}{6} - \\frac{1}{10} = \\frac{1}{15}$, so half of it is $\\frac{1}{30}$. Together: $\\frac{1}{10} + \\frac{1}{30} = \\frac{2}{15}$ a day, i.e. 7.5 days."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Time and Work",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Sushil can paint a fence in 3 hours and Mina can paint the same fence in 2 hours. Working together, how many minutes will they take?",
+    "options": [
+      "150 minutes",
+      "60 minutes",
+      "72 minutes",
+      "75 minutes"
+    ],
+    "answer": 2,
+    "explanation": "Together they paint $\\frac{1}{3} + \\frac{1}{2} = \\frac{5}{6}$ of the fence an hour, so $\\frac{6}{5}$ hours = 72 minutes."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Time and Work",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "3 people working 8 hours a day finish a job in 10 days. How many hours a day must 4 people work to finish the same job in 6 days?",
+    "options": [
+      "8 hours",
+      "9 hours",
+      "10 hours",
+      "12 hours"
+    ],
+    "answer": 2,
+    "explanation": "The job is $3 \\times 8 \\times 10 = 240$ person-hours; 4 people over 6 days give 24 person-days, so $240 \\div 24 = 10$ hours a day."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Time and Work",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A, B and C can finish a job alone in 10, 15 and 30 days. All three start together. A leaves after 2 days, and B leaves 3 days before the job is finished, while C works until the end. How many days does the job take in all?",
+    "options": [
+      "10 days",
+      "8 days",
+      "9 days",
+      "12 days"
+    ],
+    "answer": 0,
+    "explanation": "With T days in all: $\\frac{2}{10} + \\frac{T-3}{15} + \\frac{T}{30} = 1$. Multiplying by 30: $6 + 2T - 6 + T = 30$, so T = 10."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Time and Work",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A can finish a job in 12 days. In a day B does 50% more work than A. B works alone for the first 4 days and then leaves. How many days will A need to finish the rest?",
+    "options": [
+      "6 days",
+      "9 days",
+      "8 days",
+      "4 days"
+    ],
+    "answer": 0,
+    "explanation": "B alone takes $12 \\div 1.5 = 8$ days, so in 4 days B does half the job. A finishes the other half in $\\frac{12}{2} = 6$ days."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Time and Work",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A and B can finish a job together in 72 days, B and C in 120 days, and A and C in 90 days. How long would A alone take?",
+    "options": [
+      "60 days",
+      "120 days",
+      "180 days",
+      "360 days"
+    ],
+    "answer": 1,
+    "explanation": "Adding the three pairs: $2(a+b+c) = \\frac{1}{72} + \\frac{1}{120} + \\frac{1}{90} = \\frac{1}{30}$, so $a + b + c = \\frac{1}{60}$. Then $a = \\frac{1}{60} - \\frac{1}{120} = \\frac{1}{120}$: 120 days."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Time and Work",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A can finish a job in 16 days and B in 20 days. By what percentage is A more efficient than B?",
+    "options": [
+      "25%",
+      "20%",
+      "4%",
+      "80%"
+    ],
+    "answer": 0,
+    "explanation": "Rates are $\\frac{1}{16}$ and $\\frac{1}{20}$; their ratio is $\\frac{20}{16} = 1.25$, so A is 25% more efficient."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Time and Work",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Ram works twice as fast as Shyam, and Shyam works three times as fast as Hari. Hari alone can finish a job in 36 days. How long will all three take working together?",
+    "options": [
+      "3.6 days",
+      "4 days",
+      "6 days",
+      "3 days"
+    ],
+    "answer": 0,
+    "explanation": "Rates are Hari 1, Shyam 3, Ram 6 units, i.e. 10 units against Hari's 1. So they take $36 \\div 10 = 3.6$ days."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Time and Work",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A and B together finish a job in 4 days, while A alone would take 6 days. What fraction of the job does B do when they work together?",
+    "options": [
+      "0.5",
+      "$\\frac{1}{3}$",
+      "$\\frac{2}{3}$",
+      "0.25"
+    ],
+    "answer": 1,
+    "explanation": "B's rate is $\\frac{1}{4} - \\frac{1}{6} = \\frac{1}{12}$, so in 4 days B does $\\frac{4}{12} = \\frac{1}{3}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Time and Work",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Assertion (A): If 5 workers finish a job in 12 days, then 10 such workers finish it in 6 days. Reason (R): For a fixed job done at equal rates, the number of workers and the number of days are inversely proportional. Choose the correct option.",
+    "options": [
+      "Both A and R are true, and R explains A",
+      "Both A and R are true, but R does not explain A",
+      "A is true, but R is false",
+      "A is false, but R is true"
+    ],
+    "answer": 0,
+    "explanation": "Both hold: $5 \\times 12 = 10 \\times 6 = 60$ worker-days, and this follows exactly because workers and days are inversely proportional."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Time and Work",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A can finish a job in 18 days and B in 24 days. When they work together, each works at only three-quarters of his usual rate because they share one set of tools. How long will they take together?",
+    "options": [
+      "$10\\frac{2}{7}$ days",
+      "14 days",
+      "21 days",
+      "$13\\frac{5}{7}$ days"
+    ],
+    "answer": 3,
+    "explanation": "Usual combined rate: $\\frac{1}{18} + \\frac{1}{24} = \\frac{7}{72}$. Three-quarters of it is $\\frac{7}{96}$, so they take $\\frac{96}{7} = 13\\frac{5}{7}$ days."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Time and Work",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Working at full speed, Gopal can finish a job in 10 days. After completing half of it, he falls ill and works at only two-thirds of his full speed. How many days does the whole job take?",
+    "options": [
+      "15 days",
+      "12.5 days",
+      "$13\\frac{1}{3}$ days",
+      "$11\\frac{2}{3}$ days"
+    ],
+    "answer": 1,
+    "explanation": "The first half takes 5 days. Then his rate is $\\frac{2}{3} \\times \\frac{1}{10} = \\frac{1}{15}$, so the second half takes 7.5 days: 12.5 days in all."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Time and Work",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "12 men can finish a job in 20 days. A woman does two-thirds of a man's daily work. How many women must work alongside 6 men to finish the same job in 15 days?",
+    "options": [
+      "10",
+      "15",
+      "12",
+      "18"
+    ],
+    "answer": 1,
+    "explanation": "The job is 240 man-days, so 16 man-equivalents are needed for 15 days. The women must supply 10 of them, and $10 \\div \\frac{2}{3} = 15$ women."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Time and Work",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A job needs 96 person-hours of work. A team of 4 people works 6 hours a day on it. In how many days will they finish?",
+    "options": [
+      "16 days",
+      "6 days",
+      "3 days",
+      "4 days"
+    ],
+    "answer": 3,
+    "explanation": "The team gives $4 \\times 6 = 24$ person-hours a day, and $96 \\div 24 = 4$ days."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Time and Work",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "B takes 4 days to do as much work as A does in 3 days. Working together, they finish a job in 12 days. How long would A alone take?",
+    "options": [
+      "28 days",
+      "16 days",
+      "21 days",
+      "18 days"
+    ],
+    "answer": 2,
+    "explanation": "A's rate : B's rate = 4 : 3, so A does $\\frac{4}{7}$ of the work in 12 days and needs $12 \\times \\frac{7}{4} = 21$ days alone."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Time and Work",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A does in 2 days as much work as B does in 3 days. Working alone, B takes 5 days longer than A to finish a job. How long does A take alone?",
+    "options": [
+      "15 days",
+      "10 days",
+      "6 days",
+      "7.5 days"
+    ],
+    "answer": 1,
+    "explanation": "Times are in the ratio 2 : 3, say 2k and 3k days. Then k = 5, so A takes 10 days (B takes 15)."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Work and Wages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A and B can finish a job alone in 10 and 15 days. They do it together and are paid Rs. 3,000, shared by the work each does. What is A's share?",
+    "options": [
+      "Rs. 1,200",
+      "Rs. 1,500",
+      "Rs. 1,800",
+      "Rs. 2,000"
+    ],
+    "answer": 2,
+    "explanation": "Working together, the work is shared in the ratio of rates $\\frac{1}{10} : \\frac{1}{15} = 3 : 2$, so A gets $\\frac{3}{5} \\times 3000 = $ Rs. 1,800."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Work and Wages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A, B and C can finish a job alone in 6, 8 and 12 days. They do it together and share Rs. 5,400 by the work each does. How much does C get?",
+    "options": [
+      "Rs. 1,200",
+      "Rs. 2,400",
+      "Rs. 1,800",
+      "Rs. 1,350"
+    ],
+    "answer": 0,
+    "explanation": "The shares follow the rates $\\frac{1}{6} : \\frac{1}{8} : \\frac{1}{12} = 4 : 3 : 2$, so C gets $\\frac{2}{9} \\times 5400 = $ Rs. 1,200."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Work and Wages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A contractor raises the daily wage of his workers from Rs. 750 to Rs. 900 but keeps the total wage bill for a job unchanged. By what percentage must the number of worker-days fall?",
+    "options": [
+      "20%",
+      "15%",
+      "25%",
+      "$16\\frac{2}{3}$%"
+    ],
+    "answer": 3,
+    "explanation": "Worker-days must fall in the ratio 900 : 750, i.e. to $\\frac{5}{6}$ of before, a fall of $\\frac{1}{6} = 16\\frac{2}{3}$%."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Work and Wages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In one day, 5 men and 8 women together earn Rs. 9,300, while 3 men and 4 women together earn Rs. 5,100. What is the daily wage of one woman?",
+    "options": [
+      "Rs. 600",
+      "Rs. 900",
+      "Rs. 750",
+      "Rs. 450"
+    ],
+    "answer": 0,
+    "explanation": "Doubling the second: 6m + 8w = 10,200. Subtracting the first gives m = 900. Then 4w = 5100 - 2700 = 2400, so w = Rs. 600."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Work and Wages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "12 workers earn Rs. 86,400 in all for 9 days of work. At the same daily wage, how much will 15 workers earn in all for 6 days?",
+    "options": [
+      "Rs. 86,400",
+      "Rs. 108,000",
+      "Rs. 72,000",
+      "Rs. 57,600"
+    ],
+    "answer": 2,
+    "explanation": "Each worker-day pays $86400 \\div 108 = $ Rs. 800, so $15 \\times 6 \\times 800 = $ Rs. 72,000."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Work and Wages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A and B together finish a job in 10 days and are paid Rs. 6,000, shared by the work each does. A alone could have done the job in 15 days. How much does B get?",
+    "options": [
+      "Rs. 2,000",
+      "Rs. 3,000",
+      "Rs. 4,000",
+      "Rs. 2,400"
+    ],
+    "answer": 0,
+    "explanation": "B's rate is $\\frac{1}{10} - \\frac{1}{15} = \\frac{1}{30}$, so in 10 days B does $\\frac{1}{3}$ of the job and gets Rs. 2,000."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Work and Wages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A, B and C work on a job for 4, 6 and 9 days respectively, and their daily wages are in the ratio 3 : 4 : 5. The total wage bill is Rs. 8,100. How much does C get?",
+    "options": [
+      "Rs. 4,500",
+      "Rs. 2,700",
+      "Rs. 3,375",
+      "Rs. 3,600"
+    ],
+    "answer": 0,
+    "explanation": "Earnings are in the ratio $4 \\times 3 : 6 \\times 4 : 9 \\times 5 = 12 : 24 : 45$, so C gets $\\frac{45}{81} \\times 8100 = $ Rs. 4,500."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Work and Wages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A can do a job in 12 days and B in 18 days. They work together for 4 days, then C joins them and the three finish the job in 2 more days. The Rs. 9,000 paid for the job is shared by work done. What is C's share?",
+    "options": [
+      "Rs. 2,750",
+      "Rs. 1,500",
+      "Rs. 3,000",
+      "Rs. 1,000"
+    ],
+    "answer": 1,
+    "explanation": "A and B work all 6 days: $6(\\frac{1}{12} + \\frac{1}{18}) = \\frac{5}{6}$ of the job. C did the remaining $\\frac{1}{6}$, worth Rs. 1,500."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Work and Wages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A worker is paid Rs. 15 for each of the first 200 units he makes in a week and Rs. 20 for each unit beyond 200. How much does he earn in a week in which he makes 290 units?",
+    "options": [
+      "Rs. 4,800",
+      "Rs. 5,800",
+      "Rs. 4,350",
+      "Rs. 4,000"
+    ],
+    "answer": 0,
+    "explanation": "$200 \\times 15 + 90 \\times 20 = 3000 + 1800 = $ Rs. 4,800."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Work and Wages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A tailor is paid Rs. 120 for every shirt accepted and fined Rs. 40 for every shirt rejected. He made 75 shirts and received Rs. 8,040 net. How many of his shirts were rejected?",
+    "options": [
+      "8",
+      "4",
+      "6",
+      "9"
+    ],
+    "answer": 2,
+    "explanation": "If x were rejected: $120(75 - x) - 40x = 8040$, so $9000 - 160x = 8040$ and x = 6."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Work and Wages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A man's daily wage is twice a boy's. 4 men and 6 boys together earn Rs. 16,800 for 3 days of work. What is a boy's daily wage?",
+    "options": [
+      "Rs. 700",
+      "Rs. 800",
+      "Rs. 560",
+      "Rs. 400"
+    ],
+    "answer": 3,
+    "explanation": "One day's pay is $16800 \\div 3 = 5600$. In boy-units, 4 men and 6 boys are $8 + 6 = 14$ boys, so a boy earns $5600 \\div 14 = $ Rs. 400."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Work and Wages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A is twice as efficient as B, and B is 1.5 times as efficient as C. The three finish a job together and share Rs. 13,200 by work done. What is B's share?",
+    "options": [
+      "Rs. 4,400",
+      "Rs. 2,400",
+      "Rs. 7,200",
+      "Rs. 3,600"
+    ],
+    "answer": 3,
+    "explanation": "Taking C's rate as 2, B's is 3 and A's is 6, so the shares are 6 : 3 : 2 and B gets $\\frac{3}{11} \\times 13200 = $ Rs. 3,600."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Work and Wages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A can finish a job in 12 days. He works alone for 5 days, then B joins him and the two finish the job in 3 more days. They are paid Rs. 4,800, shared by work done. What is B's share?",
+    "options": [
+      "Rs. 1,800",
+      "Rs. 1,600",
+      "Rs. 2,400",
+      "Rs. 1,200"
+    ],
+    "answer": 1,
+    "explanation": "A works 8 days in all and does $\\frac{8}{12} = \\frac{2}{3}$ of the job, so B did $\\frac{1}{3}$ and gets Rs. 1,600."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Work and Wages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A contract pays Rs. 96,000 for a job, less Rs. 2,000 for each day it takes beyond 20 days. The job needs 300 worker-days, and the contractor pays each worker Rs. 250 a day. How much more profit does he make by using 15 workers instead of 12?",
+    "options": [
+      "Rs. 21,000",
+      "Rs. 10,000",
+      "Rs. 11,000",
+      "Rs. 3,750"
+    ],
+    "answer": 1,
+    "explanation": "The wage bill is $300 \\times 250 = $ Rs. 75,000 either way. 15 workers finish in 20 days with no deduction; 12 workers take 25 days and lose $5 \\times 2000 = $ Rs. 10,000. So the gain is Rs. 10,000."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Work and Wages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A daily-wage worker earns Rs. 750 for each day he works. In a month with 26 working days he misses 3 days. How much does he earn that month?",
+    "options": [
+      "Rs. 17,250",
+      "Rs. 19,500",
+      "Rs. 17,000",
+      "Rs. 15,750"
+    ],
+    "answer": 0,
+    "explanation": "He works $26 - 3 = 23$ days, earning $23 \\times 750 = $ Rs. 17,250."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Work and Wages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The wages of 10 men for 6 days come to Rs. 42,000. For how many days can 14 men be employed for Rs. 78,400 at the same daily wage?",
+    "options": [
+      "11 days",
+      "7 days",
+      "10 days",
+      "8 days"
+    ],
+    "answer": 3,
+    "explanation": "One man-day costs $42000 \\div 60 = $ Rs. 700, so Rs. 78,400 buys 112 man-days, i.e. $112 \\div 14 = 8$ days."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Work and Wages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A charges Rs. 900 a day and can finish a job alone in 10 days. B charges Rs. 600 a day and can finish it alone in 20 days. Which way of getting the job done costs least?",
+    "options": [
+      "A alone, Rs. 9,000",
+      "Both together, Rs. 10,000",
+      "B alone, Rs. 12,000",
+      "Both together, Rs. 7,500"
+    ],
+    "answer": 0,
+    "explanation": "A alone costs $900 \\times 10 = $ Rs. 9,000; B alone costs Rs. 12,000; together they take $\\frac{20}{3}$ days and cost $1500 \\times \\frac{20}{3} = $ Rs. 10,000."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Work and Wages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A and B do a job together and are paid Rs. 2,400, shared by work done; A gets Rs. 1,500. A alone could do the job in 8 days. How long would B alone take?",
+    "options": [
+      "8 days",
+      "15 days",
+      "$13\\frac{1}{3}$ days",
+      "12.8 days"
+    ],
+    "answer": 2,
+    "explanation": "A did $\\frac{1500}{2400} = \\frac{5}{8}$ of the job, which takes him 5 days, so they worked 5 days. B did $\\frac{3}{8}$ in 5 days and would need $\\frac{40}{3} = 13\\frac{1}{3}$ days alone."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Work and Wages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A contract of Rs. 90,000 is for a job that 40 workers can finish in 30 days. 30 workers work on it for 20 days and then the contract is ended. If payment is in proportion to the work done, how much is due?",
+    "options": [
+      "Rs. 45,000",
+      "Rs. 60,000",
+      "Rs. 67,500",
+      "Rs. 30,000"
+    ],
+    "answer": 0,
+    "explanation": "The job is 1,200 worker-days; $30 \\times 20 = 600$ were done, half the job, so Rs. 45,000 is due."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Work and Wages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A carpenter is paid Rs. 9,600 for a job that would take him 12 days alone. He hires a helper, finishes in 8 days, and pays the helper Rs. 400 a day out of his own fee. How much does the carpenter keep?",
+    "options": [
+      "Rs. 4,800",
+      "Rs. 9,200",
+      "Rs. 5,600",
+      "Rs. 6,400"
+    ],
+    "answer": 3,
+    "explanation": "The helper costs $8 \\times 400 = $ Rs. 3,200, so the carpenter keeps $9600 - 3200 = $ Rs. 6,400."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Pipes and Cisterns",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A pipe can fill a tank in 5 hours. What fraction of the empty tank does it fill in 2 hours?",
+    "options": [
+      "0.2",
+      "0.5",
+      "0.6",
+      "0.4"
+    ],
+    "answer": 3,
+    "explanation": "It fills $\\frac{1}{5}$ of the tank each hour, so $\\frac{2}{5}$ in 2 hours."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Pipes and Cisterns",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Two pipes can fill a tank alone in 10 minutes and 40 minutes. How long will they take together to fill the empty tank?",
+    "options": [
+      "25 minutes",
+      "30 minutes",
+      "5 minutes",
+      "8 minutes"
+    ],
+    "answer": 3,
+    "explanation": "Together they fill $\\frac{1}{10} + \\frac{1}{40} = \\frac{5}{40} = \\frac{1}{8}$ a minute, so 8 minutes."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Pipes and Cisterns",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A tank has three identical inlet pipes, each of which can fill it alone in 18 hours, and an outlet that can empty the full tank in 9 hours. If all four are opened on the empty tank, how long will it take to fill?",
+    "options": [
+      "6 hours",
+      "9 hours",
+      "18 hours",
+      "27 hours"
+    ],
+    "answer": 2,
+    "explanation": "The inlets add $3 \\times \\frac{1}{18} = \\frac{1}{6}$ an hour and the outlet removes $\\frac{1}{9}$, a net $\\frac{1}{18}$ an hour: 18 hours."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Pipes and Cisterns",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A tank is two-thirds full. An outlet can empty the full tank in 9 hours and an inlet can fill the empty tank in 12 hours. If both are opened, how long will the tank take to become empty?",
+    "options": [
+      "36 hours",
+      "6 hours",
+      "24 hours",
+      "12 hours"
+    ],
+    "answer": 2,
+    "explanation": "The net emptying rate is $\\frac{1}{9} - \\frac{1}{12} = \\frac{1}{36}$ an hour, so $\\frac{2}{3}$ of a tank takes $\\frac{2}{3} \\times 36 = 24$ hours."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Pipes and Cisterns",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Pipes A and B can fill a tank in 15 and 20 minutes. Both are opened on the empty tank. After some time B is turned off, and A alone fills the rest in 8 more minutes. How long did it take to fill the tank in all?",
+    "options": [
+      "12 minutes",
+      "8 minutes",
+      "16 minutes",
+      "10 minutes"
+    ],
+    "answer": 0,
+    "explanation": "A's last 8 minutes fill $\\frac{8}{15}$. The other $\\frac{7}{15}$ was filled together at $\\frac{7}{60}$ a minute, taking 4 minutes. Total 12 minutes."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Pipes and Cisterns",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A pipe can fill a tank in 4 hours. It is opened on the empty tank, but after 2 hours the tank is found to be only $\\frac{3}{8}$ full because of a leak. The leak is then repaired at once. How long does the tank take to fill from the start?",
+    "options": [
+      "4 hours",
+      "5 hours",
+      "6 hours",
+      "4 hours 30 minutes"
+    ],
+    "answer": 3,
+    "explanation": "After 2 hours the tank is $\\frac{3}{8}$ full; the remaining $\\frac{5}{8}$ at $\\frac{1}{4}$ an hour takes 2.5 hours, so 4.5 hours in all, i.e. 4 hours 30 minutes."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Pipes and Cisterns",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Pipe A delivers 2 litres a minute more than pipe B. Together they fill a 300-litre tank in 25 minutes. At what rate does pipe B deliver water?",
+    "options": [
+      "6 litres a minute",
+      "5 litres a minute",
+      "7 litres a minute",
+      "12 litres a minute"
+    ],
+    "answer": 1,
+    "explanation": "Together they deliver $300 \\div 25 = 12$ litres a minute, so $b + (b + 2) = 12$ and b = 5."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Pipes and Cisterns",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "An inlet can fill a tank in 8 hours. An outlet works at half the rate of the inlet. If both are opened on the empty tank, how long will it take to fill?",
+    "options": [
+      "24 hours",
+      "12 hours",
+      "16 hours",
+      "4 hours"
+    ],
+    "answer": 2,
+    "explanation": "The outlet empties $\\frac{1}{16}$ an hour, so the net rate is $\\frac{1}{8} - \\frac{1}{16} = \\frac{1}{16}$: 16 hours."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Pipes and Cisterns",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Pipe A can fill a tank in 1 hour 30 minutes and pipe B in 2 hours 15 minutes. Working together, how many minutes will they take to fill the empty tank?",
+    "options": [
+      "54 minutes",
+      "45 minutes",
+      "60 minutes",
+      "112.5 minutes"
+    ],
+    "answer": 0,
+    "explanation": "In minutes: $\\frac{1}{90} + \\frac{1}{135} = \\frac{3 + 2}{270} = \\frac{1}{54}$, so 54 minutes."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Pipes and Cisterns",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "One pipe fills a tank in 9 minutes and another empties the full tank in 12 minutes. Both are opened on the empty tank. What fraction of the tank is filled after 18 minutes?",
+    "options": [
+      "0.25",
+      "0.5",
+      "$\\frac{2}{3}$",
+      "$\\frac{1}{3}$"
+    ],
+    "answer": 1,
+    "explanation": "The net rate is $\\frac{1}{9} - \\frac{1}{12} = \\frac{1}{36}$ a minute, so 18 minutes fill $\\frac{18}{36} = \\frac{1}{2}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Pipes and Cisterns",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "An inlet can fill a tank in 4 hours and an outlet can empty it in 6 hours. Starting with an empty tank, they are opened alternately for one hour each, the inlet first. After how many hours will the tank first be full?",
+    "options": [
+      "24 hours",
+      "18 hours",
+      "19 hours",
+      "21 hours"
+    ],
+    "answer": 2,
+    "explanation": "Each two-hour cycle adds $\\frac{1}{4} - \\frac{1}{6} = \\frac{1}{12}$. After 9 cycles (18 hours) the tank is $\\frac{3}{4}$ full, and the next inlet hour fills it: 19 hours."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Pipes and Cisterns",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two pipes together fill a tank in 12 minutes. Alone, the first pipe fills it 10 minutes faster than the second. How long does the second pipe alone take?",
+    "options": [
+      "20 minutes",
+      "24 minutes",
+      "22 minutes",
+      "30 minutes"
+    ],
+    "answer": 3,
+    "explanation": "With the first taking a minutes: $\\frac{1}{a} + \\frac{1}{a+10} = \\frac{1}{12}$ gives $a^2 - 14a - 120 = 0$, so a = 20 and the second takes 30 minutes."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Pipes and Cisterns",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "One pipe fills water three times as fast as another. Together they fill a tank in 36 minutes. How long would the slower pipe alone take?",
+    "options": [
+      "48 minutes",
+      "108 minutes",
+      "72 minutes",
+      "144 minutes"
+    ],
+    "answer": 3,
+    "explanation": "The two rates are in the ratio 3 : 1, so the slower pipe gives $\\frac{1}{4}$ of the combined rate and needs $4 \\times 36 = 144$ minutes."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Pipes and Cisterns",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A pipe pours 25 litres of water a minute into an empty tank shaped as a cuboid 2 m long, 1.5 m wide and 1 m deep. Taking 1 cubic metre = 1,000 litres, how long does the tank take to fill?",
+    "options": [
+      "3 hours",
+      "2 hours",
+      "1 hour 30 minutes",
+      "2 hours 24 minutes"
+    ],
+    "answer": 1,
+    "explanation": "The tank holds $2 \\times 1.5 \\times 1 = 3$ cubic metres = 3,000 litres, and $3000 \\div 25 = 120$ minutes = 2 hours."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Pipes and Cisterns",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A full 900-litre tank has an outlet that drains 30 litres a minute and an inlet that adds 15 litres a minute. If both are opened, after how many minutes is the tank one-third full?",
+    "options": [
+      "20 minutes",
+      "60 minutes",
+      "40 minutes",
+      "30 minutes"
+    ],
+    "answer": 2,
+    "explanation": "The tank must lose 600 litres at a net $30 - 15 = 15$ litres a minute, which takes 40 minutes."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Pipes and Cisterns",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Pipes A and B can fill a tank in 12 and 15 hours, and pipe C can empty it in 20 hours. All three are opened on the empty tank at 9:00 a.m., and C is closed at 11:00 a.m. At what time is the tank full?",
+    "options": [
+      "5:00 p.m.",
+      "4:20 p.m.",
+      "3:40 p.m.",
+      "4:00 p.m."
+    ],
+    "answer": 1,
+    "explanation": "In 2 hours the net fill is $2(\\frac{1}{12} + \\frac{1}{15} - \\frac{1}{20}) = \\frac{1}{5}$. The remaining $\\frac{4}{5}$ at $\\frac{3}{20}$ an hour takes $5\\frac{1}{3}$ hours = 5 h 20 min after 11:00 a.m., i.e. 4:20 p.m."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Pipes and Cisterns",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Pipes A and B together fill an empty 1,800-litre tank in 40 minutes; A alone would take 60 minutes. How many litres of the water came through B?",
+    "options": [
+      "1,200 litres",
+      "900 litres",
+      "720 litres",
+      "600 litres"
+    ],
+    "answer": 3,
+    "explanation": "B's rate is $\\frac{1}{40} - \\frac{1}{60} = \\frac{1}{120}$ of the tank a minute, so in 40 minutes B gives $\\frac{1}{3}$ of 1,800 = 600 litres."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Pipes and Cisterns",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Pipe A can fill a tank in 6 hours. When A and an outlet pipe B are both opened on a full tank, the tank empties in 18 hours. How long would B alone take to empty the full tank?",
+    "options": [
+      "9 hours",
+      "12 hours",
+      "3 hours",
+      "4 hours 30 minutes"
+    ],
+    "answer": 3,
+    "explanation": "Net emptying: $\\frac{1}{b} - \\frac{1}{6} = \\frac{1}{18}$, so $\\frac{1}{b} = \\frac{4}{18}$ and b = 4.5 hours, i.e. 4 hours 30 minutes."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Pipes and Cisterns",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Two drains can empty a full pool in 6 hours and 12 hours respectively. If both are opened together on the full pool, how long will it take to empty?",
+    "options": [
+      "9 hours",
+      "18 hours",
+      "4 hours",
+      "3 hours"
+    ],
+    "answer": 2,
+    "explanation": "Together they drain $\\frac{1}{6} + \\frac{1}{12} = \\frac{1}{4}$ of the pool an hour, so 4 hours."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Pipes and Cisterns",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Pipe A alone fills a tank in 10 hours, and pipes A and B together fill it in 6 hours. One day A was opened on the empty tank, B was opened some time later, and the tank was full exactly 8 hours after A was opened. How many hours after A was B opened?",
+    "options": [
+      "3 hours",
+      "5 hours",
+      "2 hours",
+      "4 hours"
+    ],
+    "answer": 1,
+    "explanation": "B's rate is $\\frac{1}{6} - \\frac{1}{10} = \\frac{1}{15}$. In 8 hours A fills $\\frac{4}{5}$, so B filled $\\frac{1}{5}$, which took 3 hours; B was opened 5 hours after A."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Pipes and Cisterns",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Assertion (A): An inlet that fills a tank in 6 hours and an outlet that empties the full tank in 6 hours, opened together on the empty tank, will never fill it. Reason (R): An outlet always works faster than an inlet. Choose the correct option.",
+    "options": [
+      "A is true, but R is false",
+      "Both A and R are true, and R explains A",
+      "Both A and R are true, but R does not explain A",
+      "A is false, but R is true"
+    ],
+    "answer": 0,
+    "explanation": "A is true because the two equal rates cancel, leaving a net rate of zero. R is false: an outlet can be faster or slower than an inlet."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Pipes and Cisterns",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A tank has three identical inlets, each able to fill it alone in 15 hours. All three are opened on the empty tank, and after 3 hours one of them gets blocked. How long does the tank take to fill from the start?",
+    "options": [
+      "6 hours",
+      "5 hours",
+      "7 hours",
+      "7.5 hours"
+    ],
+    "answer": 0,
+    "explanation": "The three inlets fill $\\frac{3}{15} = \\frac{1}{5}$ an hour, so $\\frac{3}{5}$ in 3 hours. The other $\\frac{2}{5}$ at $\\frac{2}{15}$ an hour takes 3 hours: 6 hours in all."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Pipes and Cisterns",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Pipe A fills a tank in 20 minutes. Pipe B delivers water at 80% of A's rate. Opened together on the empty tank, how long do they take to fill it?",
+    "options": [
+      "$11\\frac{1}{9}$ minutes",
+      "$8\\frac{8}{9}$ minutes",
+      "10 minutes",
+      "12 minutes"
+    ],
+    "answer": 0,
+    "explanation": "B fills $0.8 \\times \\frac{1}{20} = \\frac{1}{25}$ a minute, so together $\\frac{1}{20} + \\frac{1}{25} = \\frac{9}{100}$ a minute: $\\frac{100}{9} = 11\\frac{1}{9}$ minutes."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Pipes and Cisterns",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Pipe A can fill a tank in 12 hours and pipe B can fill it in 6 hours. Which of these statements is NOT correct?",
+    "options": [
+      "B fills water twice as fast as A",
+      "Together they fill the empty tank in 4 hours",
+      "Together they fill half the tank in 2 hours",
+      "A alone fills one-third of the tank in 3 hours"
+    ],
+    "answer": 3,
+    "explanation": "In 3 hours A fills $\\frac{3}{12} = \\frac{1}{4}$ of the tank, not one-third. The other statements hold: together $\\frac{1}{12} + \\frac{1}{6} = \\frac{1}{4}$ an hour."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Pipes and Cisterns",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An inlet can fill a tank in 8 hours. When the tank is half full, a leak develops that alone would empty the full tank in 12 hours. How long does the tank take to fill from empty?",
+    "options": [
+      "24 hours",
+      "28 hours",
+      "16 hours",
+      "12 hours"
+    ],
+    "answer": 2,
+    "explanation": "The first half takes 4 hours. Then the net rate is $\\frac{1}{8} - \\frac{1}{12} = \\frac{1}{24}$, so the second half takes 12 hours: 16 hours in all."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Pipes and Cisterns",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two pipes can fill a tank alone in 24 minutes and 40 minutes. Both are opened on the empty tank, but the first pipe is closed 6 minutes before the tank is full. How long does it take to fill the tank?",
+    "options": [
+      "15 minutes",
+      "21 minutes",
+      "19 minutes 30 seconds",
+      "18 minutes 45 seconds"
+    ],
+    "answer": 3,
+    "explanation": "With T minutes in all: $\\frac{T - 6}{24} + \\frac{T}{40} = 1$, so $5(T - 6) + 3T = 120$, giving T = 18.75 minutes = 18 minutes 45 seconds."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Pipes and Cisterns",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Four identical taps fill a tank in 45 minutes. How long would three such taps take?",
+    "options": [
+      "33.75 minutes",
+      "50 minutes",
+      "48 minutes",
+      "60 minutes"
+    ],
+    "answer": 3,
+    "explanation": "The tank needs $4 \\times 45 = 180$ tap-minutes, so 3 taps take $180 \\div 3 = 60$ minutes."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Pipes and Cisterns",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "An inlet fills an empty tank in 15 minutes. How long does it take to fill 60% of the tank?",
+    "options": [
+      "6 minutes",
+      "9 minutes",
+      "10 minutes",
+      "12 minutes"
+    ],
+    "answer": 1,
+    "explanation": "60% of 15 minutes is 9 minutes."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Pipes and Cisterns",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Pipes A and B can fill a tank alone in 30 and 20 minutes. To fill the empty tank, B alone is used for the first half of the total filling time and A and B together for the second half. What is the total filling time?",
+    "options": [
+      "15 minutes",
+      "12 minutes",
+      "16 minutes",
+      "18 minutes"
+    ],
+    "answer": 0,
+    "explanation": "With total time T: $\\frac{T}{2} \\cdot \\frac{1}{20} + \\frac{T}{2}(\\frac{1}{30} + \\frac{1}{20}) = \\frac{T}{2} \\cdot \\frac{8}{60} = 1$, so T = 15 minutes."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Pipes and Cisterns",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Pipe A, which can fill a tank in 12 hours, is opened on the empty tank at 6:00 a.m. Pipe B, which can fill it in 8 hours, is opened at 8:00 a.m. At what time is the tank full?",
+    "options": [
+      "11:00 a.m.",
+      "10:48 a.m.",
+      "1:00 p.m.",
+      "12:00 noon"
+    ],
+    "answer": 3,
+    "explanation": "By 8:00 a.m. A has filled $\\frac{2}{12} = \\frac{1}{6}$. The remaining $\\frac{5}{6}$ at $\\frac{1}{12} + \\frac{1}{8} = \\frac{5}{24}$ an hour takes 4 hours, so the tank is full at 12:00 noon."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Pipes and Cisterns",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Pipes A and B can fill a tank in 10 and 15 hours, and pipe C can empty it in 30 hours. If all three are opened on the empty tank, what fraction of it is filled in 3 hours?",
+    "options": [
+      "0.5",
+      "0.3",
+      "$\\frac{1}{3}$",
+      "0.4"
+    ],
+    "answer": 3,
+    "explanation": "The net rate is $\\frac{3 + 2 - 1}{30} = \\frac{4}{30}$ an hour, so 3 hours fill $\\frac{12}{30} = \\frac{2}{5}$."
+  }
+]
