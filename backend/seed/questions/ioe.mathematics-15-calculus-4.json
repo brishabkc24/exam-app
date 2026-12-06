@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The value of $\\lim_{x \\to 0} \\frac{1 - \\cos x \\cos 2x}{x^2}$ is",
+    "options": [
+      "$\\frac{5}{2}$",
+      "$\\frac{3}{2}$",
+      "$2$",
+      "$5$"
+    ],
+    "answer": 0,
+    "explanation": "Write $1 - \\cos x\\cos 2x = (1 - \\cos x) + \\cos x(1 - \\cos 2x)$. Dividing by $x^2$ gives $\\frac{1}{2} + 1 \\cdot 2 = \\frac{5}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The value of $\\lim_{x \\to \\infty} x\\left(5^{\\frac{1}{x}} - 1\\right)$ is",
+    "options": [
+      "$5$",
+      "$\\frac{1}{\\ln 5}$",
+      "$0$",
+      "$\\ln 5$"
+    ],
+    "answer": 3,
+    "explanation": "Put $u = \\frac{1}{x} \\to 0^+$: the limit becomes $\\lim_{u \\to 0} \\frac{5^u - 1}{u} = \\ln 5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The value of $\\lim_{x \\to 0} \\frac{\\sqrt{1 + x + x^2} - 1}{x}$ is",
+    "options": [
+      "$1$",
+      "$0$",
+      "$\\frac{1}{2}$",
+      "$2$"
+    ],
+    "answer": 2,
+    "explanation": "Rationalise: $\\frac{x + x^2}{x\\left(\\sqrt{1 + x + x^2} + 1\\right)} = \\frac{1 + x}{\\sqrt{1 + x + x^2} + 1} \\to \\frac{1}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The function $f(x) = x^2 + a$ for $x \\le 1$ and $f(x) = bx + 3$ for $x > 1$ is differentiable at $x = 1$. The value of $a + b$ is",
+    "options": [
+      "$4$",
+      "$2$",
+      "$5$",
+      "$6$"
+    ],
+    "answer": 3,
+    "explanation": "Equal one-sided derivatives give $b = 2$; continuity gives $1 + a = b + 3 = 5$, so $a = 4$ and $a + b = 6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The value of $\\lim_{x \\to 0} \\frac{4^x - 1}{8^x - 1}$ is",
+    "options": [
+      "$\\frac{1}{2}$",
+      "$\\frac{3}{2}$",
+      "$\\frac{2}{3}$",
+      "$1$"
+    ],
+    "answer": 2,
+    "explanation": "Divide top and bottom by $x$: the limit is $\\frac{\\ln 4}{\\ln 8} = \\frac{2\\ln 2}{3\\ln 2} = \\frac{2}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The value of $\\lim_{x \\to \\infty} \\left(\\sqrt{x^2 + x + 1} - \\sqrt{x^2 - x + 1}\\right)$ is",
+    "options": [
+      "$0$",
+      "$1$",
+      "$2$",
+      "$\\frac{1}{2}$"
+    ],
+    "answer": 1,
+    "explanation": "Rationalising gives $\\frac{2x}{\\sqrt{x^2 + x + 1} + \\sqrt{x^2 - x + 1}}$, which tends to $\\frac{2}{1 + 1} = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The value of $\\lim_{x \\to 0} \\frac{e^x - e^{-x} - 2x}{x - \\sin x}$ is",
+    "options": [
+      "$1$",
+      "$\\frac{1}{2}$",
+      "$3$",
+      "$2$"
+    ],
+    "answer": 3,
+    "explanation": "The numerator is $\\frac{x^3}{3} + \\cdots$ and the denominator $\\frac{x^3}{6} + \\cdots$ (or apply L'Hospital's rule three times), so the limit is $2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The value of $\\lim_{x \\to 1} \\left(\\frac{1}{x - 1} - \\frac{2}{x^2 - 1}\\right)$ is",
+    "options": [
+      "$-\\frac{1}{2}$",
+      "$\\frac{1}{2}$",
+      "$1$",
+      "$0$"
+    ],
+    "answer": 1,
+    "explanation": "Combine: $\\frac{x + 1 - 2}{x^2 - 1} = \\frac{1}{x + 1}$, which tends to $\\frac{1}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $f(x) = \\frac{x^2 - 2x}{|x - 2|}$, the left-hand limit of $f$ at $x = 2$ is",
+    "options": [
+      "$2$",
+      "$0$",
+      "does not exist",
+      "$-2$"
+    ],
+    "answer": 3,
+    "explanation": "For $x < 2$, $|x - 2| = 2 - x$, so $f(x) = \\frac{x(x - 2)}{2 - x} = -x \\to -2$. (The right-hand limit is $2$.)"
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The value of $\\lim_{x \\to 0} \\left(\\cos x + \\sin x\\right)^{\\frac{1}{x}}$ is",
+    "options": [
+      "$1$",
+      "$e$",
+      "$e^2$",
+      "$\\frac{1}{e}$"
+    ],
+    "answer": 1,
+    "explanation": "This is a $1^\\infty$ form, so the limit is $e^{L}$ with $L = \\lim \\frac{\\cos x + \\sin x - 1}{x} = 0 + 1 = 1$. Hence the value is $e$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The value of $\\lim_{x \\to \\infty} x^2\\left(1 - \\cos\\frac{1}{x}\\right)$ is",
+    "options": [
+      "$\\frac{1}{2}$",
+      "$1$",
+      "$0$",
+      "$2$"
+    ],
+    "answer": 0,
+    "explanation": "Put $u = \\frac{1}{x} \\to 0$: $\\frac{1 - \\cos u}{u^2} \\to \\frac{1}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The function $f(x) = \\frac{x^2 - 1}{x^2 - 3x + 2}$ is not defined at $x = 1$. To make it continuous there, $f(1)$ should be defined as",
+    "options": [
+      "$2$",
+      "$-1$",
+      "$-2$",
+      "$0$"
+    ],
+    "answer": 2,
+    "explanation": "For $x \\ne 1$, $f(x) = \\frac{(x - 1)(x + 1)}{(x - 1)(x - 2)} = \\frac{x + 1}{x - 2}$, which tends to $\\frac{2}{-1} = -2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of the following functions is differentiable at $x = 0$?",
+    "options": [
+      "$f(x) = x|x|$",
+      "$f(x) = |x|$",
+      "$f(x) = |\\sin x|$",
+      "$f(x) = x^{\\frac{1}{3}}$"
+    ],
+    "answer": 0,
+    "explanation": "For $x|x|$, $\\frac{f(h) - f(0)}{h} = |h| \\to 0$ from both sides, so $f'(0) = 0$. The one-sided derivatives of $|x|$ and $|\\sin x|$ are $\\pm 1$, and $x^{1/3}$ has a vertical tangent at $0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $|x| < 1$, if $y = \\sin^{-1}\\left(\\frac{2x}{1 + x^2}\\right)$, then $\\frac{dy}{dx}$ equals",
+    "options": [
+      "$-\\frac{2}{1 + x^2}$",
+      "$\\frac{2}{1 + x^2}$",
+      "$\\frac{1}{1 + x^2}$",
+      "$\\frac{2}{\\sqrt{1 - x^2}}$"
+    ],
+    "answer": 1,
+    "explanation": "Put $x = \\tan\\theta$ with $|\\theta| < \\frac{\\pi}{4}$: $y = \\sin^{-1}(\\sin 2\\theta) = 2\\theta = 2\\tan^{-1}x$, so $\\frac{dy}{dx} = \\frac{2}{1 + x^2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $y = x^x$ for $x > 0$, then the value of $\\frac{d^2y}{dx^2}$ at $x = 1$ is",
+    "options": [
+      "$1$",
+      "$2$",
+      "$0$",
+      "$3$"
+    ],
+    "answer": 1,
+    "explanation": "$y' = x^x(1 + \\ln x)$ and $y'' = x^x(1 + \\ln x)^2 + x^x \\cdot \\frac{1}{x}$. At $x = 1$: $1 + 1 = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $y = e^{a\\sin^{-1}x}$, where $a$ is a constant, then $(1 - x^2)\\frac{d^2y}{dx^2} - x\\frac{dy}{dx}$ equals",
+    "options": [
+      "$-a^2y$",
+      "$ay$",
+      "$a^2y$",
+      "$0$"
+    ],
+    "answer": 2,
+    "explanation": "$y' = \\frac{ay}{\\sqrt{1 - x^2}}$, so $\\sqrt{1 - x^2}\\,y' = ay$. Differentiating, $\\sqrt{1 - x^2}\\,y'' - \\frac{x y'}{\\sqrt{1 - x^2}} = ay'$; multiply by $\\sqrt{1 - x^2}$ to get $(1 - x^2)y'' - xy' = a^2y$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $\\sin y = x\\sin(a + y)$, where $a$ is a constant, then $\\frac{dy}{dx}$ equals",
+    "options": [
+      "$\\frac{\\sin a}{\\sin^2(a + y)}$",
+      "$\\frac{\\sin(a + y)}{\\sin a}$",
+      "$\\frac{\\sin^2(a + y)}{\\sin a}$",
+      "$\\frac{\\cos^2(a + y)}{\\sin a}$"
+    ],
+    "answer": 2,
+    "explanation": "$x = \\frac{\\sin y}{\\sin(a + y)}$, so $\\frac{dx}{dy} = \\frac{\\cos y\\sin(a + y) - \\sin y\\cos(a + y)}{\\sin^2(a + y)} = \\frac{\\sin a}{\\sin^2(a + y)}$. Invert it."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $x = a\\cos^3 t$ and $y = a\\sin^3 t$, then $\\frac{dy}{dx}$ equals",
+    "options": [
+      "$\\tan t$",
+      "$-\\cot t$",
+      "$-\\tan^2 t$",
+      "$-\\tan t$"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{dy}{dt} = 3a\\sin^2 t\\cos t$ and $\\frac{dx}{dt} = -3a\\cos^2 t\\sin t$; their ratio is $-\\frac{\\sin t}{\\cos t} = -\\tan t$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The derivative of $2^{x^2}$ with respect to $x$ is",
+    "options": [
+      "$x^2 \\cdot 2^{x^2 - 1}$",
+      "$2x \\cdot 2^{x^2}\\ln 2$",
+      "$2x \\cdot 2^{x^2}$",
+      "$2^{x^2}\\ln 2$"
+    ],
+    "answer": 1,
+    "explanation": "$\\frac{d}{dx}a^u = a^u\\ln a\\,\\frac{du}{dx}$, so the derivative is $2^{x^2}\\ln 2 \\cdot 2x$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $f(x) = |x - 1| + |x - 3|$, then $f'(2)$ equals",
+    "options": [
+      "$0$",
+      "$2$",
+      "$-2$",
+      "$1$"
+    ],
+    "answer": 0,
+    "explanation": "For $1 < x < 3$, $f(x) = (x - 1) + (3 - x) = 2$, a constant, so $f'(2) = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $f(x) = \\ln(1 + x)$, then the fifth derivative $f^{(5)}(0)$ equals",
+    "options": [
+      "$24$",
+      "$-24$",
+      "$120$",
+      "$\\frac{1}{5}$"
+    ],
+    "answer": 0,
+    "explanation": "$f^{(n)}(x) = \\frac{(-1)^{n - 1}(n - 1)!}{(1 + x)^n}$, so $f^{(5)}(0) = (+1) \\cdot 4! = 24$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The derivative of $\\sec^2 x$ with respect to $\\tan^2 x$ is",
+    "options": [
+      "$2\\tan x$",
+      "$\\sec^2 x$",
+      "$1$",
+      "$2\\sec^2 x\\tan x$"
+    ],
+    "answer": 2,
+    "explanation": "Since $\\sec^2 x = 1 + \\tan^2 x$, $\\sec^2 x$ is $u + 1$ where $u = \\tan^2 x$; its derivative with respect to $u$ is $1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Let $f(x) = x^3 + x + 1$ and let $g$ be the inverse function of $f$. The value of $g'(3)$ is",
+    "options": [
+      "$4$",
+      "$\\frac{1}{28}$",
+      "$\\frac{1}{3}$",
+      "$\\frac{1}{4}$"
+    ],
+    "answer": 3,
+    "explanation": "$f(1) = 3$, so $g(3) = 1$ and $g'(3) = \\frac{1}{f'(1)} = \\frac{1}{3 + 1} = \\frac{1}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $y = x^{\\frac{1}{x}}$ for $x > 0$, then $\\frac{dy}{dx}$ equals",
+    "options": [
+      "$\\frac{x^{\\frac{1}{x}}(1 + \\ln x)}{x^2}$",
+      "$\\frac{1}{x} \\cdot x^{\\frac{1}{x} - 1}$",
+      "$\\frac{x^{\\frac{1}{x}}(\\ln x - 1)}{x^2}$",
+      "$\\frac{x^{\\frac{1}{x}}(1 - \\ln x)}{x^2}$"
+    ],
+    "answer": 3,
+    "explanation": "$\\ln y = \\frac{\\ln x}{x}$, so $\\frac{1}{y}\\frac{dy}{dx} = \\frac{1 - \\ln x}{x^2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $y^2 = 4x$, then $\\frac{d^2y}{dx^2}$ equals",
+    "options": [
+      "$-\\frac{4}{y^3}$",
+      "$\\frac{4}{y^3}$",
+      "$-\\frac{2}{y^2}$",
+      "$-\\frac{8}{y^3}$"
+    ],
+    "answer": 0,
+    "explanation": "$2yy' = 4$ gives $y' = \\frac{2}{y}$; then $y'' = -\\frac{2}{y^2}y' = -\\frac{4}{y^3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For $x > 0$, the derivative of $\\tan^{-1}\\left(\\frac{\\sqrt{1 + x^2} - 1}{x}\\right)$ with respect to $x$ is",
+    "options": [
+      "$\\frac{1}{1 + x^2}$",
+      "$\\frac{1}{2(1 + x^2)}$",
+      "$\\frac{2}{1 + x^2}$",
+      "$-\\frac{1}{2(1 + x^2)}$"
+    ],
+    "answer": 1,
+    "explanation": "Put $x = \\tan\\theta$: $\\frac{\\sec\\theta - 1}{\\tan\\theta} = \\frac{1 - \\cos\\theta}{\\sin\\theta} = \\tan\\frac{\\theta}{2}$, so the function is $\\frac{1}{2}\\tan^{-1}x$ and its derivative is $\\frac{1}{2(1 + x^2)}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The point on the curve $y = x^2 - 3x + 2$ at which the tangent makes an angle of $45^\\circ$ with the positive $x$-axis is",
+    "options": [
+      "$(1, 0)$",
+      "$\\left(\\frac{3}{2}, -\\frac{1}{4}\\right)$",
+      "$(2, 0)$",
+      "$(0, 2)$"
+    ],
+    "answer": 2,
+    "explanation": "The slope must be $\\tan 45^\\circ = 1$: $2x - 3 = 1$ gives $x = 2$ and $y = 4 - 6 + 2 = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The tangent to the curve $y = \\ln x$ that passes through the origin has the equation",
+    "options": [
+      "$y = ex$",
+      "$x = ey$",
+      "$y = x - 1$",
+      "$ey = x + e$"
+    ],
+    "answer": 1,
+    "explanation": "The tangent at $(p, \\ln p)$ is $y - \\ln p = \\frac{1}{p}(x - p)$. Putting $(0, 0)$ gives $\\ln p = 1$, so $p = e$ and the tangent is $y = \\frac{x}{e}$, that is $x = ey$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The radius of a sphere increases at 0.5 cm/s. When the radius is 4 cm, its surface area increases at (in square cm per second)",
+    "options": [
+      "$32\\pi$",
+      "$8\\pi$",
+      "$16\\pi$",
+      "$64\\pi$"
+    ],
+    "answer": 2,
+    "explanation": "$S = 4\\pi r^2$, so $\\frac{dS}{dt} = 8\\pi r\\frac{dr}{dt} = 8\\pi \\cdot 4 \\cdot 0.5 = 16\\pi$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A point moves along the curve $y = x^3$. The points at which its $y$-coordinate changes three times as fast as its $x$-coordinate are",
+    "options": [
+      "$(1, 1)$ only",
+      "$(\\sqrt{3}, 3\\sqrt{3})$ and $(-\\sqrt{3}, -3\\sqrt{3})$",
+      "$(3, 27)$ and $(-3, -27)$",
+      "$(1, 1)$ and $(-1, -1)$"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{dy}{dt} = 3x^2\\frac{dx}{dt}$. Setting $3x^2 = 3$ gives $x = \\pm 1$, that is the points $(1, 1)$ and $(-1, -1)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "On the interval $[0, 2\\pi]$, the function $f(x) = \\sin x + \\cos x$ is increasing on",
+    "options": [
+      "$\\left(\\frac{\\pi}{4}, \\frac{5\\pi}{4}\\right)$",
+      "$\\left(0, \\frac{\\pi}{4}\\right) \\cup \\left(\\frac{5\\pi}{4}, 2\\pi\\right)$",
+      "$\\left(0, \\frac{\\pi}{2}\\right) \\cup \\left(\\frac{3\\pi}{2}, 2\\pi\\right)$",
+      "$\\left(\\frac{\\pi}{4}, \\frac{3\\pi}{4}\\right)$"
+    ],
+    "answer": 1,
+    "explanation": "$f'(x) = \\cos x - \\sin x = \\sqrt{2}\\cos\\left(x + \\frac{\\pi}{4}\\right)$, which is positive for $0 < x < \\frac{\\pi}{4}$ and for $\\frac{5\\pi}{4} < x < 2\\pi$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The function $f(x) = e^x - kx$ has a local minimum at $x = \\ln 3$. The value of $k$ is",
+    "options": [
+      "$\\ln 3$",
+      "$e^3$",
+      "$3$",
+      "$\\frac{1}{3}$"
+    ],
+    "answer": 2,
+    "explanation": "$f'(x) = e^x - k = 0$ at $x = \\ln 3$ gives $k = e^{\\ln 3} = 3$; $f''(x) = e^x > 0$ confirms a minimum."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A wire 20 cm long is bent into the shape of a circular sector (two radii and the arc). The greatest area the sector can have is (in square cm)",
+    "options": [
+      "$25$",
+      "$50$",
+      "$\\frac{100}{\\pi}$",
+      "$20$"
+    ],
+    "answer": 0,
+    "explanation": "With radius $r$ the arc is $20 - 2r$, so the area is $\\frac{1}{2}r(20 - 2r) = 10r - r^2$. This is greatest at $r = 5$, giving $25$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A rectangle has its base on the $x$-axis and its two upper corners on the parabola $y = 12 - x^2$. Its greatest possible area is (in square units)",
+    "options": [
+      "$32$",
+      "$16$",
+      "$24$",
+      "$48$"
+    ],
+    "answer": 0,
+    "explanation": "With corners at $(\\pm x, 12 - x^2)$ the area is $2x(12 - x^2)$. Its derivative $24 - 6x^2$ vanishes at $x = 2$, giving $4 \\cdot 8 = 32$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For a right circular cylinder, the radius plus the height is 9 cm. Its greatest possible volume is (in cubic cm)",
+    "options": [
+      "$108\\pi$",
+      "$96\\pi$",
+      "$81\\pi$",
+      "$72\\pi$"
+    ],
+    "answer": 0,
+    "explanation": "$V = \\pi r^2(9 - r)$ and $V' = \\pi(18r - 3r^2) = 0$ gives $r = 6$, $h = 3$, so $V = \\pi \\cdot 36 \\cdot 3 = 108\\pi$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Rolle's theorem holds for $f(x) = x^3 + bx^2 + cx$ on the interval $[1, 2]$ and the point given by the theorem is $x = \\frac{4}{3}$, where $f'(x) = 0$. Then",
+    "options": [
+      "$b = 5$ and $c = -8$",
+      "$b = -5$ and $c = -8$",
+      "$b = -5$ and $c = 8$",
+      "$b = 8$ and $c = -5$"
+    ],
+    "answer": 2,
+    "explanation": "$f(1) = f(2)$ gives $3b + c = -7$, and $f'\\left(\\frac{4}{3}\\right) = 0$ gives $\\frac{16}{3} + \\frac{8b}{3} + c = 0$. Solving, $b = -5$ and $c = 8$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $f(x) = e^x$ on the interval $[0, 1]$, the value of $c$ given by Lagrange's mean value theorem is",
+    "options": [
+      "$e - 1$",
+      "$\\ln(e - 1)$",
+      "$\\frac{1}{2}$",
+      "$\\ln 2$"
+    ],
+    "answer": 1,
+    "explanation": "$f'(c) = \\frac{f(1) - f(0)}{1 - 0}$ gives $e^c = e - 1$, so $c = \\ln(e - 1)$, which lies between $0$ and $1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The curve $y = x^4 - 6x^2$ is concave downward exactly on the interval",
+    "options": [
+      "$(-\\sqrt{3}, \\sqrt{3})$",
+      "$(-\\infty, -1) \\cup (1, \\infty)$",
+      "$(-1, 1)$",
+      "$(0, \\sqrt{3})$"
+    ],
+    "answer": 2,
+    "explanation": "$y'' = 12x^2 - 12 < 0$ exactly when $-1 < x < 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $x \\ne 0$, the local maximum value of $f(x) = x + \\frac{1}{x}$ is",
+    "options": [
+      "$2$",
+      "$0$",
+      "$1$",
+      "$-2$"
+    ],
+    "answer": 3,
+    "explanation": "$f'(x) = 1 - \\frac{1}{x^2} = 0$ at $x = \\pm 1$; $f''(-1) = -2 < 0$, so the local maximum is $f(-1) = -2$ (smaller than the local minimum $2$)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $0 < x < 2$, the integral $\\int \\frac{dx}{\\sqrt{2x - x^2}}$ is equal to",
+    "options": [
+      "$\\sin^{-1}(x - 1) + C$",
+      "$\\sin^{-1}(1 - x) + C$",
+      "$\\ln\\left|x - 1 + \\sqrt{2x - x^2}\\right| + C$",
+      "$\\frac{1}{2}\\sin^{-1}(x - 1) + C$"
+    ],
+    "answer": 0,
+    "explanation": "$2x - x^2 = 1 - (x - 1)^2$, and $\\int \\frac{du}{\\sqrt{1 - u^2}} = \\sin^{-1}u$ with $u = x - 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The integral $\\int \\frac{e^x(x + 2)}{(x + 3)^2}\\,dx$ is equal to",
+    "options": [
+      "$\\frac{e^x}{(x + 3)^2} + C$",
+      "$\\frac{e^x(x + 2)}{x + 3} + C$",
+      "$\\frac{e^x}{x + 3} + C$",
+      "$-\\frac{e^x}{x + 3} + C$"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{x + 2}{(x + 3)^2} = \\frac{1}{x + 3} - \\frac{1}{(x + 3)^2}$, which is $g + g'$ with $g = \\frac{1}{x + 3}$, and $\\int e^x(g + g')\\,dx = e^x g + C$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The integral $\\int x\\sec^2 x\\,dx$ is equal to",
+    "options": [
+      "$x\\tan x + \\ln|\\cos x| + C$",
+      "$x\\tan x - \\ln|\\cos x| + C$",
+      "$\\frac{x^2}{2}\\tan x + C$",
+      "$x\\sec x\\tan x + C$"
+    ],
+    "answer": 0,
+    "explanation": "By parts: $x\\tan x - \\int \\tan x\\,dx = x\\tan x - \\ln|\\sec x| + C = x\\tan x + \\ln|\\cos x| + C$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $x > 2$, the integral $\\int \\frac{x}{(x - 1)(x - 2)}\\,dx$ is equal to",
+    "options": [
+      "$2\\ln(x - 1) - \\ln(x - 2) + C$",
+      "$\\ln(x - 2) - 2\\ln(x - 1) + C$",
+      "$\\ln\\left[(x - 1)(x - 2)\\right] + C$",
+      "$2\\ln(x - 2) - \\ln(x - 1) + C$"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{x}{(x - 1)(x - 2)} = \\frac{2}{x - 2} - \\frac{1}{x - 1}$ (cover-up: at $x = 2$ the value is $2$, at $x = 1$ it is $-1$)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For $x > 0$, the integral $\\int \\frac{dx}{x(x^4 + 1)}$ is equal to",
+    "options": [
+      "$\\ln\\frac{x^4}{x^4 + 1} + C$",
+      "$\\frac{1}{4}\\ln\\frac{x^4}{x^4 + 1} + C$",
+      "$\\frac{1}{4}\\ln\\frac{x^4 + 1}{x^4} + C$",
+      "$\\frac{1}{4}\\ln\\left[x(x^4 + 1)\\right] + C$"
+    ],
+    "answer": 1,
+    "explanation": "Write it as $\\int \\frac{x^3\\,dx}{x^4(x^4 + 1)}$ and put $u = x^4$: $\\frac{1}{4}\\int\\left(\\frac{1}{u} - \\frac{1}{u + 1}\\right)du = \\frac{1}{4}\\ln\\frac{x^4}{x^4 + 1} + C$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The integral $\\int \\sin^{-1}x\\,dx$ is equal to",
+    "options": [
+      "$x\\sin^{-1}x - \\sqrt{1 - x^2} + C$",
+      "$x\\sin^{-1}x + \\sqrt{1 - x^2} + C$",
+      "$x\\sin^{-1}x + \\frac{1}{2}\\sqrt{1 - x^2} + C$",
+      "$\\frac{x^2}{2}\\sin^{-1}x + \\sqrt{1 - x^2} + C$"
+    ],
+    "answer": 1,
+    "explanation": "By parts: $x\\sin^{-1}x - \\int \\frac{x\\,dx}{\\sqrt{1 - x^2}} = x\\sin^{-1}x + \\sqrt{1 - x^2} + C$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The integral $\\int \\frac{dx}{e^x + e^{-x}}$ is equal to",
+    "options": [
+      "$\\ln(e^x + e^{-x}) + C$",
+      "$\\tan^{-1}(e^{-x}) + C$",
+      "$\\frac{1}{2}\\tan^{-1}(e^{2x}) + C$",
+      "$\\tan^{-1}(e^x) + C$"
+    ],
+    "answer": 3,
+    "explanation": "Multiply top and bottom by $e^x$: $\\int \\frac{e^x\\,dx}{1 + e^{2x}}$, and $u = e^x$ gives $\\tan^{-1}(e^x) + C$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $0 < x < \\frac{\\pi}{2}$, the integral $\\int \\frac{\\sin x + \\cos x}{\\sqrt{1 + \\sin 2x}}\\,dx$ is equal to",
+    "options": [
+      "$\\ln(\\sin x + \\cos x) + C$",
+      "$\\sin x - \\cos x + C$",
+      "$2\\sqrt{1 + \\sin 2x} + C$",
+      "$x + C$"
+    ],
+    "answer": 3,
+    "explanation": "$1 + \\sin 2x = (\\sin x + \\cos x)^2$ and $\\sin x + \\cos x > 0$ here, so the integrand is $1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The integral $\\int \\frac{\\cos 2x}{\\cos x + \\sin x}\\,dx$ is equal to",
+    "options": [
+      "$\\sin x + \\cos x + C$",
+      "$\\sin x - \\cos x + C$",
+      "$-\\sin x - \\cos x + C$",
+      "$\\cos x - \\sin x + C$"
+    ],
+    "answer": 0,
+    "explanation": "$\\cos 2x = (\\cos x - \\sin x)(\\cos x + \\sin x)$, so the integrand is $\\cos x - \\sin x$, whose integral is $\\sin x + \\cos x + C$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For $-\\frac{\\pi}{2} < x < \\frac{\\pi}{2}$, the integral $\\int \\sqrt{1 + \\cos 2x}\\,dx$ is equal to",
+    "options": [
+      "$-\\sqrt{2}\\cos x + C$",
+      "$\\sqrt{2}\\sin x + C$",
+      "$\\frac{1}{\\sqrt{2}}\\sin x + C$",
+      "$\\frac{\\sqrt{2}}{2}\\sin 2x + C$"
+    ],
+    "answer": 1,
+    "explanation": "$1 + \\cos 2x = 2\\cos^2 x$ and $\\cos x > 0$ here, so the integrand is $\\sqrt{2}\\cos x$, with integral $\\sqrt{2}\\sin x + C$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of the following is an antiderivative of $\\frac{x^2}{1 + x^2}$, that is, a function whose derivative is $\\frac{x^2}{1 + x^2}$?",
+    "options": [
+      "$x + \\tan^{-1}x$",
+      "$x - \\tan^{-1}x$",
+      "$\\frac{x^3}{3}\\tan^{-1}x$",
+      "$\\frac{1}{2}\\ln(1 + x^2)$"
+    ],
+    "answer": 1,
+    "explanation": "$\\frac{x^2}{1 + x^2} = 1 - \\frac{1}{1 + x^2}$, whose antiderivatives are $x - \\tan^{-1}x + C$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $x > 1$, the integral $\\int \\frac{dx}{x(1 + \\ln x)^2}$ is equal to",
+    "options": [
+      "$\\frac{1}{1 + \\ln x} + C$",
+      "$-\\frac{1}{1 + \\ln x} + C$",
+      "$\\ln(1 + \\ln x) + C$",
+      "$-\\frac{1}{x(1 + \\ln x)} + C$"
+    ],
+    "answer": 1,
+    "explanation": "Put $u = 1 + \\ln x$, $du = \\frac{dx}{x}$: $\\int u^{-2}\\,du = -\\frac{1}{u} + C$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For $-\\pi < x < \\pi$, the integral $\\int \\frac{dx}{3 + 2\\cos x}$ is equal to",
+    "options": [
+      "$\\frac{2}{\\sqrt{5}}\\tan^{-1}\\left(\\frac{1}{\\sqrt{5}}\\tan\\frac{x}{2}\\right) + C$",
+      "$\\frac{1}{\\sqrt{5}}\\tan^{-1}\\left(\\frac{1}{\\sqrt{5}}\\tan\\frac{x}{2}\\right) + C$",
+      "$\\frac{2}{\\sqrt{5}}\\tan^{-1}\\left(\\sqrt{5}\\tan\\frac{x}{2}\\right) + C$",
+      "$\\frac{2}{\\sqrt{5}}\\tan^{-1}\\left(\\frac{1}{\\sqrt{5}}\\tan x\\right) + C$"
+    ],
+    "answer": 0,
+    "explanation": "With $u = \\tan\\frac{x}{2}$, $\\cos x = \\frac{1 - u^2}{1 + u^2}$ and $dx = \\frac{2\\,du}{1 + u^2}$, so the integral is $\\int \\frac{2\\,du}{5 + u^2} = \\frac{2}{\\sqrt{5}}\\tan^{-1}\\frac{u}{\\sqrt{5}} + C$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The value of $\\int_0^{\\pi} \\frac{x}{1 + \\sin x}\\,dx$ is",
+    "options": [
+      "$\\frac{\\pi}{2}$",
+      "$2\\pi$",
+      "$\\pi$",
+      "$\\frac{\\pi^2}{2}$"
+    ],
+    "answer": 2,
+    "explanation": "Replacing $x$ by $\\pi - x$ gives $2I = \\pi\\int_0^{\\pi}\\frac{dx}{1 + \\sin x}$. Since $\\int_0^{\\pi}\\frac{dx}{1 + \\sin x} = \\left[\\tan x - \\sec x\\right]_0^{\\pi} = 2$, $I = \\pi$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The value of $\\int_0^{\\pi} |\\cos x|\\,dx$ is",
+    "options": [
+      "$2$",
+      "$0$",
+      "$1$",
+      "$4$"
+    ],
+    "answer": 0,
+    "explanation": "$\\cos x \\ge 0$ on $\\left[0, \\frac{\\pi}{2}\\right]$ and $\\le 0$ on $\\left[\\frac{\\pi}{2}, \\pi\\right]$, giving $1 + 1 = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The value of $\\int_{-1}^{1} \\ln\\left(\\frac{2 - x}{2 + x}\\right)dx$ is",
+    "options": [
+      "$0$",
+      "$\\ln 3$",
+      "$2\\ln 3$",
+      "$1$"
+    ],
+    "answer": 0,
+    "explanation": "The integrand $g(x)$ satisfies $g(-x) = \\ln\\frac{2 + x}{2 - x} = -g(x)$, so it is odd and its integral over $[-1, 1]$ is $0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The value of $\\int_{-\\frac{\\pi}{4}}^{\\frac{\\pi}{4}} \\left(x^3\\cos x + \\sec^2 x\\right)dx$ is",
+    "options": [
+      "$0$",
+      "$1$",
+      "$2$",
+      "$\\frac{\\pi}{2}$"
+    ],
+    "answer": 2,
+    "explanation": "$x^3\\cos x$ is odd and contributes $0$; $\\int_{-\\pi/4}^{\\pi/4}\\sec^2 x\\,dx = \\tan\\frac{\\pi}{4} - \\tan\\left(-\\frac{\\pi}{4}\\right) = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The function $F(x) = \\int_0^x (t - 1)(t - 2)\\,dt$ has a local minimum at $x =$",
+    "options": [
+      "$1$",
+      "$2$",
+      "$\\frac{3}{2}$",
+      "$0$"
+    ],
+    "answer": 1,
+    "explanation": "$F'(x) = (x - 1)(x - 2)$ is zero at $x = 1, 2$, and $F''(x) = 2x - 3$ is positive at $x = 2$, so the local minimum is at $x = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The value of $\\int_0^1 x(1 - x)^9\\,dx$ is",
+    "options": [
+      "$\\frac{1}{110}$",
+      "$\\frac{1}{90}$",
+      "$\\frac{1}{99}$",
+      "$\\frac{1}{10}$"
+    ],
+    "answer": 0,
+    "explanation": "Using $\\int_0^1 f(x)\\,dx = \\int_0^1 f(1 - x)\\,dx$: $\\int_0^1 (1 - x)x^9\\,dx = \\frac{1}{10} - \\frac{1}{11} = \\frac{1}{110}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The value of $\\int_0^{\\frac{\\pi}{2}} \\frac{\\sin x - \\cos x}{1 + \\sin x\\cos x}\\,dx$ is",
+    "options": [
+      "$0$",
+      "$\\frac{\\pi}{4}$",
+      "$1$",
+      "$\\frac{\\pi}{2}$"
+    ],
+    "answer": 0,
+    "explanation": "Replacing $x$ by $\\frac{\\pi}{2} - x$ swaps $\\sin x$ and $\\cos x$, which turns the integral $I$ into $-I$. So $I = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For real $x$, $\\lfloor x \\rfloor$ denotes the greatest integer not exceeding $x$. The value of $\\int_0^{\\frac{3}{2}} \\lfloor x^2 \\rfloor\\,dx$ is",
+    "options": [
+      "$\\sqrt{2} - 1$",
+      "$1$",
+      "$2 - \\sqrt{2}$",
+      "$3 - \\sqrt{2}$"
+    ],
+    "answer": 2,
+    "explanation": "$\\lfloor x^2 \\rfloor$ is $0$ on $[0, 1)$, $1$ on $[1, \\sqrt{2})$ and $2$ on $\\left[\\sqrt{2}, \\frac{3}{2}\\right]$, giving $(\\sqrt{2} - 1) + 2\\left(\\frac{3}{2} - \\sqrt{2}\\right) = 2 - \\sqrt{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The value of $\\int_0^{100\\pi} |\\sin x|\\,dx$ is",
+    "options": [
+      "$100$",
+      "$0$",
+      "$200$",
+      "$400$"
+    ],
+    "answer": 2,
+    "explanation": "$|\\sin x|$ has period $\\pi$ and $\\int_0^{\\pi}|\\sin x|\\,dx = 2$, so the integral is $100 \\times 2 = 200$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The value of $\\int_0^{\\frac{\\pi}{2}} \\ln(\\sin x)\\,dx$ is",
+    "options": [
+      "$\\frac{\\pi}{2}\\ln 2$",
+      "$-\\pi\\ln 2$",
+      "$-\\frac{\\pi}{2}\\ln 2$",
+      "$0$"
+    ],
+    "answer": 2,
+    "explanation": "With $I$ the integral, $I = \\int_0^{\\pi/2}\\ln\\cos x\\,dx$, so $2I = \\int_0^{\\pi/2}\\ln\\frac{\\sin 2x}{2}\\,dx = I - \\frac{\\pi}{2}\\ln 2$. Hence $I = -\\frac{\\pi}{2}\\ln 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The value of $\\int_0^{\\frac{\\pi}{2}} \\frac{\\cos x}{1 + \\sin^2 x}\\,dx$ is",
+    "options": [
+      "$\\frac{\\pi}{2}$",
+      "$\\ln 2$",
+      "$1$",
+      "$\\frac{\\pi}{4}$"
+    ],
+    "answer": 3,
+    "explanation": "Put $u = \\sin x$: $\\int_0^1 \\frac{du}{1 + u^2} = \\tan^{-1}1 = \\frac{\\pi}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The value of $\\int_0^1 \\ln(1 + x)\\,dx$ is",
+    "options": [
+      "$\\ln 2$",
+      "$2\\ln 2 - 1$",
+      "$2\\ln 2$",
+      "$1 - \\ln 2$"
+    ],
+    "answer": 1,
+    "explanation": "$\\int \\ln(1 + x)\\,dx = (1 + x)\\ln(1 + x) - x$, so the value is $2\\ln 2 - 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Let $I_n = \\int_0^{\\frac{\\pi}{2}} \\sin^n x\\,dx$ for whole numbers $n$. Then $I_6$ equals",
+    "options": [
+      "$\\frac{3\\pi}{16}$",
+      "$\\frac{5\\pi}{16}$",
+      "$\\frac{5\\pi}{32}$",
+      "$\\frac{8}{15}$"
+    ],
+    "answer": 2,
+    "explanation": "By the reduction (Wallis) formula, $\\frac{5}{6} \\cdot \\frac{3}{4} \\cdot \\frac{1}{2} \\cdot \\frac{\\pi}{2} = \\frac{5\\pi}{32}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The area of the region enclosed by the line $y = x$ and the parabola $y = x^2$ is (in square units)",
+    "options": [
+      "$\\frac{1}{3}$",
+      "$\\frac{1}{6}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{5}{6}$"
+    ],
+    "answer": 1,
+    "explanation": "They meet at $x = 0$ and $x = 1$; the area is $\\int_0^1 (x - x^2)\\,dx = \\frac{1}{2} - \\frac{1}{3} = \\frac{1}{6}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The area enclosed between the curve $y = |x|$ and the parabola $y = x^2$ is (in square units)",
+    "options": [
+      "$\\frac{1}{6}$",
+      "$\\frac{2}{3}$",
+      "$1$",
+      "$\\frac{1}{3}$"
+    ],
+    "answer": 3,
+    "explanation": "They meet at $x = 0, \\pm 1$, and by symmetry the area is $2\\int_0^1 (x - x^2)\\,dx = 2 \\cdot \\frac{1}{6} = \\frac{1}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The area of the region enclosed by $y = \\sin x$ and $y = \\cos x$ between two consecutive points of intersection, $x = \\frac{\\pi}{4}$ and $x = \\frac{5\\pi}{4}$, is (in square units)",
+    "options": [
+      "$2\\sqrt{2}$",
+      "$\\sqrt{2}$",
+      "$2$",
+      "$4\\sqrt{2}$"
+    ],
+    "answer": 0,
+    "explanation": "There $\\sin x \\ge \\cos x$, so the area is $\\left[-\\cos x - \\sin x\\right]_{\\pi/4}^{5\\pi/4} = \\sqrt{2} + \\sqrt{2} = 2\\sqrt{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For $a > 0$, the area enclosed between the parabolas $y^2 = 4ax$ and $x^2 = 4ay$ is 12 square units. The value of $a$ is",
+    "options": [
+      "$3$",
+      "$\\frac{9}{4}$",
+      "$1$",
+      "$\\frac{3}{2}$"
+    ],
+    "answer": 3,
+    "explanation": "They meet at $(4a, 4a)$, and the area is $\\int_0^{4a}\\left(2\\sqrt{ax} - \\frac{x^2}{4a}\\right)dx = \\frac{16a^2}{3}$. Setting this equal to $12$ gives $a^2 = \\frac{9}{4}$, so $a = \\frac{3}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The area of the region bounded by the curve $y = e^x$, the $y$-axis and the line $y = e$ is (in square units)",
+    "options": [
+      "$1$",
+      "$e - 1$",
+      "$e$",
+      "$e - 2$"
+    ],
+    "answer": 0,
+    "explanation": "The curve meets $y = e$ at $x = 1$, so the area is $\\int_0^1 (e - e^x)\\,dx = e - (e - 1) = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The area bounded by the curve $y = x^3$, the $x$-axis and the lines $x = -1$ and $x = 2$ is (in square units)",
+    "options": [
+      "$\\frac{17}{4}$",
+      "$\\frac{15}{4}$",
+      "$4$",
+      "$\\frac{9}{2}$"
+    ],
+    "answer": 0,
+    "explanation": "The part below the axis has area $\\frac{1}{4}$ and the part above has area $\\int_0^2 x^3\\,dx = 4$; the total is $\\frac{17}{4}$ (not the signed value $\\frac{15}{4}$)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The area of the region enclosed by the curve $y = |x - 1|$ and the line $y = 1$ is (in square units)",
+    "options": [
+      "$1$",
+      "$2$",
+      "$\\frac{1}{2}$",
+      "$4$"
+    ],
+    "answer": 0,
+    "explanation": "They meet at $x = 0$ and $x = 2$; the region is a triangle with base $2$ and height $1$, so its area is $1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The area bounded by the curve $y = \\tan x$, the $x$-axis and the line $x = \\frac{\\pi}{3}$ is (in square units)",
+    "options": [
+      "$\\sqrt{3}$",
+      "$\\frac{1}{2}\\ln 3$",
+      "$\\ln 2$",
+      "$\\ln\\sqrt{2}$"
+    ],
+    "answer": 2,
+    "explanation": "$\\int_0^{\\pi/3}\\tan x\\,dx = \\left[\\ln\\sec x\\right]_0^{\\pi/3} = \\ln 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The area of the region bounded by the parabola $y^2 = 8x$ and its latus rectum is (in square units)",
+    "options": [
+      "$\\frac{16}{3}$",
+      "$\\frac{32}{3}$",
+      "$\\frac{8}{3}$",
+      "$\\frac{64}{3}$"
+    ],
+    "answer": 1,
+    "explanation": "Here $4a = 8$, so the latus rectum is $x = 2$. The area is $2\\int_0^2 \\sqrt{8x}\\,dx = 2 \\cdot \\frac{16}{3} = \\frac{32}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The area under the curve $y = \\frac{1}{1 + x^2}$ and above the $x$-axis, between $x = -1$ and $x = 1$, is (in square units)",
+    "options": [
+      "$\\frac{\\pi}{4}$",
+      "$\\frac{\\pi}{2}$",
+      "$\\pi$",
+      "$1$"
+    ],
+    "answer": 1,
+    "explanation": "$\\left[\\tan^{-1}x\\right]_{-1}^{1} = \\frac{\\pi}{4} + \\frac{\\pi}{4} = \\frac{\\pi}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The area of the region enclosed by the parabola $x = y^2$ and the line $x = y + 2$ is (in square units)",
+    "options": [
+      "$\\frac{7}{2}$",
+      "$\\frac{9}{4}$",
+      "$\\frac{9}{2}$",
+      "$3$"
+    ],
+    "answer": 2,
+    "explanation": "They meet where $y^2 = y + 2$, at $y = -1$ and $y = 2$. Integrating in $y$: $\\int_{-1}^{2}(y + 2 - y^2)\\,dy = \\frac{3}{2} + 6 - 3 = \\frac{9}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The area of the region enclosed between the curves $y = x^2$ and $y = x^3$ is (in square units)",
+    "options": [
+      "$\\frac{1}{6}$",
+      "$\\frac{7}{12}$",
+      "$\\frac{1}{4}$",
+      "$\\frac{1}{12}$"
+    ],
+    "answer": 3,
+    "explanation": "They meet at $x = 0$ and $x = 1$, where $x^2 \\ge x^3$; the area is $\\frac{1}{3} - \\frac{1}{4} = \\frac{1}{12}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The order and degree of the differential equation $\\frac{d^4y}{dx^4} + \\left(\\frac{d^2y}{dx^2}\\right)^5 + \\sin y = 0$ are respectively",
+    "options": [
+      "4 and 5",
+      "4 and 1",
+      "2 and 5",
+      "4 and not defined"
+    ],
+    "answer": 1,
+    "explanation": "The highest derivative is the fourth, appearing to power 1. The $\\sin y$ term holds no derivative, so it does not stop the degree from being defined: order 4, degree 1."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The order of the differential equation of the family of curves $y = ae^{bx + c}$, where $a$, $b$ and $c$ are arbitrary constants, is",
+    "options": [
+      "$3$",
+      "$1$",
+      "$4$",
+      "$2$"
+    ],
+    "answer": 3,
+    "explanation": "$y = (ae^c)e^{bx} = Ke^{bx}$ has only two essential constants, $K$ and $b$, so the equation ($yy'' = (y')^2$) is of order 2."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The differential equation of the family of all non-vertical straight lines through the origin is",
+    "options": [
+      "$x\\frac{dy}{dx} + y = 0$",
+      "$y\\frac{dy}{dx} - x = 0$",
+      "$x\\frac{dy}{dx} - y = 0$",
+      "$\\frac{dy}{dx} - xy = 0$"
+    ],
+    "answer": 2,
+    "explanation": "$y = mx$ gives $\\frac{dy}{dx} = m = \\frac{y}{x}$, so $x\\frac{dy}{dx} - y = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The differential equation of the family of curves $y = e^x(A\\cos x + B\\sin x)$, where $A$ and $B$ are arbitrary constants, is",
+    "options": [
+      "$\\frac{d^2y}{dx^2} + 2\\frac{dy}{dx} + 2y = 0$",
+      "$\\frac{d^2y}{dx^2} - 2\\frac{dy}{dx} + 2y = 0$",
+      "$\\frac{d^2y}{dx^2} - 2\\frac{dy}{dx} + y = 0$",
+      "$\\frac{d^2y}{dx^2} + y = 0$"
+    ],
+    "answer": 1,
+    "explanation": "$y' = y + e^x(B\\cos x - A\\sin x)$ and $y'' = y' + (y' - y) - y = 2y' - 2y$, so $y'' - 2y' + 2y = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The solution of $\\frac{dy}{dx} = y\\cos x$ with $y(0) = 1$ is",
+    "options": [
+      "$y = e^{\\cos x - 1}$",
+      "$y = 1 + \\sin x$",
+      "$y = e^{\\sin x}$",
+      "$y = e^{-\\sin x}$"
+    ],
+    "answer": 2,
+    "explanation": "Separate: $\\frac{dy}{y} = \\cos x\\,dx$, so $\\ln y = \\sin x + c$; $y(0) = 1$ gives $c = 0$, so $y = e^{\\sin x}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $|x| < 1$ and $|y| < 1$, the general solution of $\\frac{dy}{dx} + \\sqrt{\\frac{1 - y^2}{1 - x^2}} = 0$ is",
+    "options": [
+      "$\\sin^{-1}x + \\sin^{-1}y = C$",
+      "$\\sin^{-1}y - \\sin^{-1}x = C$",
+      "$\\sqrt{1 - x^2} + \\sqrt{1 - y^2} = C$",
+      "$\\sin^{-1}(xy) = C$"
+    ],
+    "answer": 0,
+    "explanation": "Separate: $\\frac{dy}{\\sqrt{1 - y^2}} + \\frac{dx}{\\sqrt{1 - x^2}} = 0$, and integrating gives $\\sin^{-1}y + \\sin^{-1}x = C$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For $x > 0$, the general solution of $x\\frac{dy}{dx} = y + \\sqrt{x^2 + y^2}$ is",
+    "options": [
+      "$y + \\sqrt{x^2 + y^2} = Cx$",
+      "$y + \\sqrt{x^2 + y^2} = Cx^2$",
+      "$\\sqrt{x^2 + y^2} - y = Cx^2$",
+      "$y + \\sqrt{x^2 + y^2} = Cx^3$"
+    ],
+    "answer": 1,
+    "explanation": "Put $y = vx$: $x\\frac{dv}{dx} = \\sqrt{1 + v^2}$, so $\\ln\\left(v + \\sqrt{1 + v^2}\\right) = \\ln x + c$. Then $v + \\sqrt{1 + v^2} = Cx$, that is $y + \\sqrt{x^2 + y^2} = Cx^2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For $x > 0$ and $y > 0$, the general solution of $x\\frac{dy}{dx} = y(\\ln y - \\ln x + 1)$ is",
+    "options": [
+      "$\\ln\\frac{y}{x} = x + C$",
+      "$y = Cx$",
+      "$\\ln\\frac{y}{x} = Cy$",
+      "$\\ln\\frac{y}{x} = Cx$"
+    ],
+    "answer": 3,
+    "explanation": "With $y = vx$ the equation becomes $x\\frac{dv}{dx} = v\\ln v$, so $\\int\\frac{dv}{v\\ln v} = \\int\\frac{dx}{x}$ gives $\\ln(\\ln v) = \\ln x + c$, that is $\\ln\\frac{y}{x} = Cx$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $x > 0$, the general solution of $\\frac{dy}{dx} - \\frac{y}{x} = x^2$ is",
+    "options": [
+      "$y = \\frac{x^3}{2} + C$",
+      "$y = x^3 + Cx$",
+      "$y = \\frac{x^3}{3} + Cx$",
+      "$y = \\frac{x^3}{2} + Cx$"
+    ],
+    "answer": 3,
+    "explanation": "The integrating factor is $e^{-\\int dx/x} = \\frac{1}{x}$, so $\\frac{d}{dx}\\left(\\frac{y}{x}\\right) = x$ and $\\frac{y}{x} = \\frac{x^2}{2} + C$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The general solution of $\\frac{dy}{dx} + 2xy = 2x$ is",
+    "options": [
+      "$y = 1 + Ce^{-x^2}$",
+      "$y = 1 + Ce^{x^2}$",
+      "$y = x^2 + Ce^{-x^2}$",
+      "$y = Ce^{-x^2}$"
+    ],
+    "answer": 0,
+    "explanation": "The integrating factor is $e^{x^2}$: $\\frac{d}{dx}\\left(ye^{x^2}\\right) = 2xe^{x^2}$, so $ye^{x^2} = e^{x^2} + C$ and $y = 1 + Ce^{-x^2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The general solution of the exact differential equation $(2xy + 3)\\,dx + (x^2 + 4y)\\,dy = 0$ is",
+    "options": [
+      "$x^2y + 3x + 4y^2 = C$",
+      "$2x^2y + 3x + 2y^2 = C$",
+      "$x^2y + 3x - 2y^2 = C$",
+      "$x^2y + 3x + 2y^2 = C$"
+    ],
+    "answer": 3,
+    "explanation": "Integrate $M$ with respect to $x$: $x^2y + 3x$. The term of $N$ free of $x$ is $4y$, which integrates to $2y^2$. So $x^2y + 3x + 2y^2 = C$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The differential equation $(3x^2 + kxy)\\,dx + (x^2 + 2y)\\,dy = 0$ is exact when $k$ equals",
+    "options": [
+      "$1$",
+      "$3$",
+      "$0$",
+      "$2$"
+    ],
+    "answer": 3,
+    "explanation": "Exactness needs $\\frac{\\partial M}{\\partial y} = \\frac{\\partial N}{\\partial x}$: $kx = 2x$, so $k = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A radioactive substance decays at a rate proportional to the amount present, and its half-life is 5 years. The fraction of the original amount left after 15 years is",
+    "options": [
+      "$\\frac{1}{3}$",
+      "$\\frac{1}{6}$",
+      "$\\frac{1}{4}$",
+      "$\\frac{1}{8}$"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{dN}{dt} = -kN$ gives $N = N_0e^{-kt}$, which halves every 5 years. 15 years is three half-lives, leaving $\\left(\\frac{1}{2}\\right)^3 = \\frac{1}{8}$."
+  }
+]

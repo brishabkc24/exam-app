@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A constant-volume gas thermometer shows a pressure of $1.20 \\times 10^4$ Pa at the triple point of water (273.16 K) and $1.80 \\times 10^4$ Pa when it is in contact with a certain body. The temperature of the body is",
+    "options": [
+      "182.1 K",
+      "409.7 K",
+      "546.3 K",
+      "136.6 K"
+    ],
+    "answer": 1,
+    "explanation": "$T = 273.16 \\times \\frac{1.80}{1.20} = 409.7$ K."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "On a uniform temperature scale X, melting ice reads 20° X and steam at standard pressure reads 220° X. The reading on scale X is numerically equal to the Celsius reading at",
+    "options": [
+      "20 °C",
+      "$-40$ °C",
+      "$-20$ °C",
+      "40 °C"
+    ],
+    "answer": 2,
+    "explanation": "$X = 20 + 2C$ because 100 Celsius degrees span 200 X degrees. Setting $X = C$ gives $C = -20$ °C."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A steel rod of cross-sectional area $2\\ \\mathrm{cm^2}$ is fixed between two rigid walls at 20 °C, without any stress. Young's modulus of steel is $2 \\times 10^{11}\\ \\mathrm{N\\,m^{-2}}$ and its linear expansivity is $1.2 \\times 10^{-5}$ per °C. When the rod is heated to 70 °C, the force it exerts on each wall is",
+    "options": [
+      "$1.2 \\times 10^4$ N",
+      "$2.4 \\times 10^4$ N",
+      "$4.8 \\times 10^4$ N",
+      "$1.2 \\times 10^8$ N"
+    ],
+    "answer": 1,
+    "explanation": "The thermal stress is $Y\\alpha\\Delta T = 2 \\times 10^{11} \\times 1.2 \\times 10^{-5} \\times 50 = 1.2 \\times 10^8$ Pa, so $F = 1.2 \\times 10^8 \\times 2 \\times 10^{-4} = 2.4 \\times 10^4$ N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A glass vessel has a volume of $1000\\ \\mathrm{cm^3}$. The linear expansivity of the glass is $9 \\times 10^{-6}$ per °C and the cubical expansivity of mercury is $1.8 \\times 10^{-4}$ per °C. The volume of mercury that must be put in the vessel so that the volume of the empty space above it stays the same at all temperatures is",
+    "options": [
+      "$50\\ \\mathrm{cm^3}$",
+      "$150\\ \\mathrm{cm^3}$",
+      "$850\\ \\mathrm{cm^3}$",
+      "$15\\ \\mathrm{cm^3}$"
+    ],
+    "answer": 1,
+    "explanation": "The mercury must expand as much as the vessel: $V_m \\gamma_m = V_g \\cdot 3\\alpha_g$, so $V_m = \\frac{1000 \\times 2.7 \\times 10^{-5}}{1.8 \\times 10^{-4}} = 150\\ \\mathrm{cm^3}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Pure water is heated steadily from 0 °C to 10 °C. Its volume",
+    "options": [
+      "first decreases until about 4 °C and then increases",
+      "increases steadily all the time",
+      "decreases steadily all the time",
+      "first increases until about 4 °C and then decreases"
+    ],
+    "answer": 0,
+    "explanation": "Water shows anomalous expansion: it contracts on heating from 0 °C to about 4 °C, where its density is greatest, and expands above that."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A pendulum clock with a metal rod loses 12 s a day at 40 °C and gains 4 s a day at 20 °C. Taking the change in its rate to be proportional to the change in temperature, the clock keeps correct time at",
+    "options": [
+      "30 °C",
+      "35 °C",
+      "28 °C",
+      "25 °C"
+    ],
+    "answer": 3,
+    "explanation": "The daily error is $k(t - t_0)$, so $\\frac{12}{-4} = \\frac{40 - t_0}{20 - t_0}$, giving $t_0 = 25$ °C."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A solid metal ball floats on mercury. The cubical expansivity of mercury is greater than that of the metal. When the ball and the mercury are heated together, the fraction of the ball's volume that lies below the mercury surface",
+    "options": [
+      "decreases",
+      "stays the same",
+      "first decreases and then increases",
+      "increases"
+    ],
+    "answer": 3,
+    "explanation": "The fraction immersed is $\\frac{\\rho_{ball}}{\\rho_{Hg}}$. Both densities fall on heating, but the density of mercury falls faster, so the ratio rises."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "When a thin metal sheet is heated through 30 °C, its area increases by 0.12%. The linear expansivity of the metal is",
+    "options": [
+      "$4 \\times 10^{-5}$ per °C",
+      "$1 \\times 10^{-5}$ per °C",
+      "$2 \\times 10^{-5}$ per °C",
+      "$1.3 \\times 10^{-5}$ per °C"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{\\Delta A}{A} = 2\\alpha\\Delta T$, so $\\alpha = \\frac{0.0012}{2 \\times 30} = 2 \\times 10^{-5}$ per °C."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Normal human body temperature is 98.6 °F. Taking 0 °C as 273.15 K, this temperature on the kelvin scale is",
+    "options": [
+      "371.75 K",
+      "309.15 K",
+      "305.15 K",
+      "310.15 K"
+    ],
+    "answer": 3,
+    "explanation": "$C = \\frac{5}{9}(98.6 - 32) = 37$ °C, and $37 + 273.15 = 310.15$ K."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A rod is made by joining a 40 cm length of steel (linear expansivity $1.2 \\times 10^{-5}$ per °C) end to end with a 60 cm length of brass (linear expansivity $2.0 \\times 10^{-5}$ per °C). The effective linear expansivity of the whole rod is",
+    "options": [
+      "$1.68 \\times 10^{-5}$ per °C",
+      "$1.60 \\times 10^{-5}$ per °C",
+      "$1.52 \\times 10^{-5}$ per °C",
+      "$3.20 \\times 10^{-5}$ per °C"
+    ],
+    "answer": 0,
+    "explanation": "Total extension $= (40 \\times 1.2 + 60 \\times 2.0) \\times 10^{-5}\\Delta T$, so $\\alpha = \\frac{168 \\times 10^{-5}}{100} = 1.68 \\times 10^{-5}$ per °C."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of the following statements about thermal expansion is NOT correct?",
+    "options": [
+      "The gap in a split metal ring becomes narrower when the ring is heated",
+      "An iron tyre is heated before it is fitted onto a wheel, and it grips the wheel tightly when it cools",
+      "Invar, which has a very small expansivity, is used for the pendulum rods of accurate clocks",
+      "A thick glass tumbler may crack when boiling water is poured into it, because its inner and outer surfaces expand unequally"
+    ],
+    "answer": 0,
+    "explanation": "Every length in the ring, the gap included, grows in the same proportion on heating, so the gap widens."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "2 kg of liquid A (specific heat capacity $2000\\ \\mathrm{J\\,kg^{-1}\\,K^{-1}}$) at 60 °C is mixed with 1 kg of liquid B (specific heat capacity $4000\\ \\mathrm{J\\,kg^{-1}\\,K^{-1}}$) at 20 °C. The liquids do not react and no heat is lost. The final temperature is",
+    "options": [
+      "46.7 °C",
+      "52 °C",
+      "30 °C",
+      "40 °C"
+    ],
+    "answer": 3,
+    "explanation": "$T = \\frac{2 \\times 2000 \\times 60 + 1 \\times 4000 \\times 20}{2 \\times 2000 + 1 \\times 4000} = \\frac{320000}{8000} = 40$ °C."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The same heater warms 1 kg of water through 10 °C in 4 minutes and 1 kg of a certain oil through 10 °C in 2 minutes. Neglecting losses and the heat taken by the vessel, and taking the specific heat capacity of water as $4200\\ \\mathrm{J\\,kg^{-1}\\,K^{-1}}$, that of the oil is",
+    "options": [
+      "$8400\\ \\mathrm{J\\,kg^{-1}\\,K^{-1}}$",
+      "$4200\\ \\mathrm{J\\,kg^{-1}\\,K^{-1}}$",
+      "$2100\\ \\mathrm{J\\,kg^{-1}\\,K^{-1}}$",
+      "$1050\\ \\mathrm{J\\,kg^{-1}\\,K^{-1}}$"
+    ],
+    "answer": 2,
+    "explanation": "For equal masses and equal rises, heat (and so heating time) is proportional to $c$: $c_{oil} = 4200 \\times \\frac{2}{4} = 2100\\ \\mathrm{J\\,kg^{-1}\\,K^{-1}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "100 g of ice at −20 °C is dropped into 100 g of water at 30 °C in an insulated vessel of negligible heat capacity. Taking the specific heat capacity of ice as 0.5 cal per g per °C, that of water as 1 cal per g per °C and the latent heat of fusion of ice as 80 cal per g, the mass of liquid water present at equilibrium is",
+    "options": [
+      "100 g",
+      "125 g",
+      "137.5 g",
+      "175 g"
+    ],
+    "answer": 1,
+    "explanation": "Water cooling to 0 °C gives 3000 cal; warming the ice to 0 °C takes 1000 cal; the remaining 2000 cal melts 25 g of ice. So 125 g of water and 75 g of ice remain at 0 °C."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "30 g of steam at 100 °C and 30 g of ice at 0 °C are mixed in an insulated vessel of negligible heat capacity. Taking the latent heat of vaporisation as 540 cal per g, the latent heat of fusion as 80 cal per g and the specific heat capacity of water as 1 cal per g per °C, the final state is",
+    "options": [
+      "100 °C, with 40 g of water and 20 g of steam",
+      "100 °C, with all 60 g as water",
+      "0 °C, with 40 g of water and 20 g of ice",
+      "50 °C, with all 60 g as water"
+    ],
+    "answer": 0,
+    "explanation": "Melting the ice and warming it to 100 °C needs $30 \\times 180 = 5400$ cal, which only 10 g of steam supplies by condensing. So 20 g of steam is left, with 40 g of water, at 100 °C."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A hailstone at 0 °C falls freely. If all the gravitational potential energy it lost stayed in it as heat, the height through which it would have to fall to melt completely is (take $g = 10\\ \\mathrm{m\\,s^{-2}}$ as constant and the specific latent heat of fusion of ice as $3.36 \\times 10^5\\ \\mathrm{J\\,kg^{-1}}$)",
+    "options": [
+      "3.36 km",
+      "336 m",
+      "33.6 km",
+      "67.2 km"
+    ],
+    "answer": 2,
+    "explanation": "$mgh = mL$, so $h = \\frac{L}{g} = \\frac{3.36 \\times 10^5}{10} = 3.36 \\times 10^4$ m $= 33.6$ km, whatever the mass."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In finding the specific heat capacity of a solid by the method of mixtures, the hot solid is moved into the calorimeter as quickly as possible so as to",
+    "options": [
+      "reduce the heat it loses to the surroundings on the way",
+      "let it cool to room temperature first",
+      "keep its specific heat capacity from changing",
+      "stop the water in the calorimeter from evaporating"
+    ],
+    "answer": 0,
+    "explanation": "Any heat lost by the solid in transfer is not counted in the heat balance, so a quick transfer keeps this error small."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A solid is heated at a constant rate with no heat losses. As a solid, its temperature rises by 20 °C in 4 minutes; it then melts at constant temperature in 16 minutes; and the liquid then rises by 20 °C in 8 minutes. The ratio of the specific heat capacity of the liquid to that of the solid is",
+    "options": [
+      "1 : 2",
+      "4 : 1",
+      "2 : 1",
+      "1 : 4"
+    ],
+    "answer": 2,
+    "explanation": "For the same mass and the same rise, the heat (and so the time) is proportional to $c$: $\\frac{c_l}{c_s} = \\frac{8}{4} = 2$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A thin wire carrying heavy weights at both ends is hung over a block of ice. The wire slowly passes through the block, yet the block remains in one piece. This happens because",
+    "options": [
+      "the wire conducts heat from the air into the ice",
+      "the ice under the wire changes directly into vapour",
+      "the ice under the wire melts at the higher pressure, and the water refreezes above the wire",
+      "friction between the wire and the ice heats the ice"
+    ],
+    "answer": 2,
+    "explanation": "This is regelation: pressure lowers the melting point of ice, and once the pressure is removed above the wire the water freezes again."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about evaporation and boiling is NOT correct?",
+    "options": [
+      "Boiling takes place throughout the liquid, but evaporation only at its surface",
+      "Evaporation is faster when the exposed surface of the liquid is larger",
+      "The boiling point of a liquid rises when the pressure above it is increased",
+      "Evaporation takes place only at one fixed temperature, the boiling point"
+    ],
+    "answer": 3,
+    "explanation": "Evaporation goes on at all temperatures from the surface of a liquid; only boiling happens at a definite temperature for a given pressure."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An electric kettle rated 2 kW passes 80% of its electrical energy to the water. Taking the specific heat capacity of water as $4200\\ \\mathrm{J\\,kg^{-1}\\,K^{-1}}$, the time it takes to heat 1.5 kg of water from 20 °C to 100 °C is",
+    "options": [
+      "252 s",
+      "394 s",
+      "315 s",
+      "420 s"
+    ],
+    "answer": 2,
+    "explanation": "Heat needed $= 1.5 \\times 4200 \\times 80 = 5.04 \\times 10^5$ J; useful power $= 0.8 \\times 2000 = 1600$ W; time $= \\frac{5.04 \\times 10^5}{1600} = 315$ s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A copper calorimeter has a mass of 200 g. The specific heat capacities of copper and water are $420$ and $4200\\ \\mathrm{J\\,kg^{-1}\\,K^{-1}}$. The water equivalent of the calorimeter is",
+    "options": [
+      "200 g",
+      "20 g",
+      "2 g",
+      "84 g"
+    ],
+    "answer": 1,
+    "explanation": "Water equivalent $= \\frac{m c_{Cu}}{c_w} = \\frac{200 \\times 420}{4200} = 20$ g."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Three rods of the same length and cross-section, with thermal conductivities $K$, $2K$ and $3K$, are joined end to end so that heat flows through them one after another. The thermal conductivity of a single rod of the same total length and cross-section that would conduct heat at the same rate is",
+    "options": [
+      "$2K$",
+      "$\\frac{6K}{11}$",
+      "$\\frac{18K}{11}$",
+      "$\\frac{11K}{6}$"
+    ],
+    "answer": 2,
+    "explanation": "In series $\\frac{3L}{K_{eq}} = \\frac{L}{K} + \\frac{L}{2K} + \\frac{L}{3K} = \\frac{11L}{6K}$, so $K_{eq} = \\frac{18K}{11}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A planet behaves as a black body and is warmed only by the radiation of its star. At a distance $d$ from the star its steady temperature is $T$. If it were at a distance $4d$, its steady temperature would be",
+    "options": [
+      "$\\frac{T}{4}$",
+      "$\\frac{T}{16}$",
+      "$\\frac{T}{2}$",
+      "$\\frac{T}{\\sqrt{2}}$"
+    ],
+    "answer": 2,
+    "explanation": "The power absorbed varies as $\\frac{1}{d^2}$ and the power emitted as $T^4$, so $T \\propto d^{-1/2}$; four times the distance halves $T$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two solid spheres of the same material, with radii in the ratio 1 : 2, are at the same temperature in the same surroundings. The ratio of their initial rates of fall of temperature (smaller to larger) is",
+    "options": [
+      "1 : 2",
+      "4 : 1",
+      "1 : 4",
+      "2 : 1"
+    ],
+    "answer": 3,
+    "explanation": "The rate of fall of temperature is proportional to $\\frac{\\text{area}}{\\text{mass}} \\propto \\frac{r^2}{r^3} = \\frac{1}{r}$, so the smaller sphere cools twice as fast."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A body of emissivity $\\frac{1}{16}$ is at 1000 K. A perfectly black body would radiate the same power per unit area at a temperature of",
+    "options": [
+      "62.5 K",
+      "250 K",
+      "500 K",
+      "125 K"
+    ],
+    "answer": 2,
+    "explanation": "$eT^4 = T_b^4$, so $T_b = 1000 \\times \\left(\\frac{1}{16}\\right)^{1/4} = 500$ K."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Kirchhoff's law of radiation says that, at a given temperature and wavelength, the ratio of the emissive power of a body to its absorptive power is",
+    "options": [
+      "greater for a good absorber than for a poor one",
+      "the same for all bodies, and equal to the emissive power of a perfectly black body",
+      "equal to 1 for every body",
+      "proportional to the fourth power of its temperature, whatever the wavelength"
+    ],
+    "answer": 1,
+    "explanation": "Kirchhoff's law: $\\frac{e_\\lambda}{a_\\lambda}$ is a universal function of wavelength and temperature, equal to $E_\\lambda$ of a black body, so good absorbers are good emitters."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "An air conditioner cools a room best when it is fitted high up on a wall because",
+    "options": [
+      "cold air rises and would collect near the ceiling otherwise",
+      "the cooled air is denser and sinks, setting up convection currents through the room",
+      "heat is conducted downwards better through still air",
+      "radiation from the ceiling is blocked by it"
+    ],
+    "answer": 1,
+    "explanation": "Cool air is denser than warm air, so air cooled near the ceiling sinks while warm air rises to replace it; this convection circulates the whole room."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A metal rod whose cross-section narrows steadily from one end to the other is lagged along its sides, and its ends are held at two fixed different temperatures. In the steady state, which statement is NOT correct?",
+    "options": [
+      "The temperature gradient is the same at every cross-section",
+      "The rate of flow of heat is the same through every cross-section",
+      "The temperature gradient is greatest where the rod is narrowest",
+      "The temperature at each point stays constant in time"
+    ],
+    "answer": 0,
+    "explanation": "With no heat lost from the sides, the same heat current $H = KA\\frac{d\\theta}{dx}$ passes every section, so the gradient varies as $\\frac{1}{A}$ and is not uniform."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A metal rod 1 m long with a cross-sectional area of $1\\ \\mathrm{cm^2}$ has a thermal conductivity of $200\\ \\mathrm{W\\,m^{-1}\\,K^{-1}}$. Its thermal resistance is",
+    "options": [
+      "$50\\ \\mathrm{K\\,W^{-1}}$",
+      "$0.02\\ \\mathrm{K\\,W^{-1}}$",
+      "$500\\ \\mathrm{K\\,W^{-1}}$",
+      "$5\\ \\mathrm{K\\,W^{-1}}$"
+    ],
+    "answer": 0,
+    "explanation": "$R = \\frac{L}{KA} = \\frac{1}{200 \\times 10^{-4}} = 50\\ \\mathrm{K\\,W^{-1}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "An ice box has walls 2 cm thick with a total area of $0.6\\ \\mathrm{m^2}$, made of foam of thermal conductivity $0.028\\ \\mathrm{W\\,m^{-1}\\,K^{-1}}$. It holds ice at 0 °C while the outside is at 30 °C. Taking the specific latent heat of fusion of ice as $3.36 \\times 10^5\\ \\mathrm{J\\,kg^{-1}}$, the mass of ice that melts in one hour is",
+    "options": [
+      "27 g",
+      "4.5 g",
+      "540 g",
+      "270 g"
+    ],
+    "answer": 3,
+    "explanation": "$H = \\frac{KA\\Delta\\theta}{x} = \\frac{0.028 \\times 0.6 \\times 30}{0.02} = 25.2$ W; in 3600 s this is 90720 J, which melts $\\frac{90720}{3.36 \\times 10^5} = 0.27$ kg."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A solid sphere and a hollow sphere of the same material and the same outer radius are heated to the same temperature and left in the same surroundings. Then",
+    "options": [
+      "the solid sphere loses heat faster and cools faster",
+      "they lose heat at the same rate and cool equally fast",
+      "they lose heat at the same rate at first, but the hollow sphere cools faster",
+      "the hollow sphere loses heat faster but cools more slowly"
+    ],
+    "answer": 2,
+    "explanation": "Heat loss depends on the surface area and temperature, which are the same; the hollow sphere has less mass (heat capacity), so its temperature falls faster."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The absolute temperature of a black body is raised by 10%. The power it radiates increases by about",
+    "options": [
+      "40%",
+      "46%",
+      "10%",
+      "21%"
+    ],
+    "answer": 1,
+    "explanation": "$P \\propto T^4$, and $1.1^4 = 1.464$, so the power rises by about 46%."
+  },
+  {
+    "subject": "physics",
+    "topic": "Gas Laws",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A vessel holds 8 g of helium ($M = 4$ g/mol) and 16 g of oxygen ($M = 32$ g/mol), both behaving as ideal gases, at a total pressure of 5 atm. The partial pressure of the oxygen is",
+    "options": [
+      "2.5 atm",
+      "1.67 atm",
+      "4 atm",
+      "1 atm"
+    ],
+    "answer": 3,
+    "explanation": "There are 2 mol of helium and 0.5 mol of oxygen, so $p_{O_2} = \\frac{0.5}{2.5} \\times 5 = 1$ atm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Gas Laws",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A gas cylinder holds gas at 6 atm and 27 °C. After some gas has been used, the cylinder cools to 7 °C and the pressure inside is 2.8 atm. The fraction of the original mass of gas that has been used is",
+    "options": [
+      "$\\frac{8}{15}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{7}{15}$",
+      "$\\frac{1}{3}$"
+    ],
+    "answer": 1,
+    "explanation": "At fixed volume $n \\propto \\frac{P}{T}$: $\\frac{n_2}{n_1} = \\frac{2.8/280}{6/300} = \\frac{1}{2}$, so half the gas has been used."
+  },
+  {
+    "subject": "physics",
+    "topic": "Gas Laws",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For the same mass of an ideal gas kept at two constant volumes $V_1$ and $V_2$, the graphs of pressure against absolute temperature are straight lines through the origin, and the line for $V_1$ is the steeper. Then",
+    "options": [
+      "$V_1 > V_2$",
+      "$V_1 < V_2$",
+      "$V_1 = V_2$",
+      "the volumes cannot be compared without knowing the mass"
+    ],
+    "answer": 1,
+    "explanation": "$P = \\frac{nR}{V}T$, so the slope is $\\frac{nR}{V}$; the steeper line belongs to the smaller volume."
+  },
+  {
+    "subject": "physics",
+    "topic": "Gas Laws",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "At constant pressure, the volume of a fixed mass of an ideal gas increases, for each 1 °C rise in temperature, by a fraction of its volume at 0 °C equal to about",
+    "options": [
+      "$\\frac{1}{100}$",
+      "$\\frac{1}{273}$",
+      "$\\frac{1}{373}$",
+      "$\\frac{1}{546}$"
+    ],
+    "answer": 1,
+    "explanation": "By Charles' law $V_t = V_0\\left(1 + \\frac{t}{273}\\right)$, so the volume grows by $\\frac{1}{273}$ of $V_0$ per °C."
+  },
+  {
+    "subject": "physics",
+    "topic": "Gas Laws",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A rigid vessel of air at 1 atm and 27 °C is sealed and heated to 327 °C. A valve is then opened briefly, so that the pressure inside falls back to 1 atm at 327 °C, and closed again. The vessel is then cooled to 27 °C. The final pressure of the air inside is",
+    "options": [
+      "1 atm",
+      "0.5 atm",
+      "2 atm",
+      "0.25 atm"
+    ],
+    "answer": 1,
+    "explanation": "After venting, the air is at 1 atm and 600 K. Cooling at constant volume to 300 K gives $P = 1 \\times \\frac{300}{600} = 0.5$ atm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinetic Theory of Gases",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "To raise the rms speed of the molecules of an ideal gas by 20%, its absolute temperature must be raised by",
+    "options": [
+      "44%",
+      "20%",
+      "40%",
+      "9.5%"
+    ],
+    "answer": 0,
+    "explanation": "$v_{rms} \\propto \\sqrt{T}$, so $T$ must become $1.2^2 = 1.44$ times as large, an increase of 44%."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinetic Theory of Gases",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For an ideal monatomic gas ($\\gamma = \\frac{5}{3}$), the ratio of the rms speed of its molecules to the speed of sound in it, at the same temperature, is",
+    "options": [
+      "$\\frac{\\sqrt{5}}{3}$",
+      "$\\frac{3}{\\sqrt{5}}$",
+      "$\\sqrt{\\frac{5}{3}}$",
+      "1"
+    ],
+    "answer": 1,
+    "explanation": "$v_{rms} = \\sqrt{\\frac{3RT}{M}}$ and $v_s = \\sqrt{\\frac{\\gamma RT}{M}}$, so the ratio is $\\sqrt{\\frac{3}{\\gamma}} = \\sqrt{\\frac{9}{5}} = \\frac{3}{\\sqrt{5}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinetic Theory of Gases",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a gas, the number of molecules per unit volume is kept the same while the mass of each molecule is halved and their rms speed is doubled. The pressure of the gas",
+    "options": [
+      "doubles",
+      "halves",
+      "becomes four times as large",
+      "stays the same"
+    ],
+    "answer": 0,
+    "explanation": "$P = \\frac{1}{3}nm v_{rms}^2$; with $m \\to \\frac{m}{2}$ and $v_{rms} \\to 2v_{rms}$, $P$ becomes $\\frac{1}{2} \\times 4 = 2$ times as large."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinetic Theory of Gases",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For the molecules of an ideal gas at a given temperature, the ratio of the rms speed to the most probable speed is",
+    "options": [
+      "$\\sqrt{\\frac{2}{3}}$",
+      "$\\sqrt{3}$",
+      "$\\sqrt{\\frac{3}{2}}$",
+      "$\\frac{3}{2}$"
+    ],
+    "answer": 2,
+    "explanation": "$v_{rms} = \\sqrt{\\frac{3kT}{m}}$ and $v_p = \\sqrt{\\frac{2kT}{m}}$, so their ratio is $\\sqrt{\\frac{3}{2}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinetic Theory of Gases",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A 2 L vessel holds helium, an ideal monatomic gas, at a pressure of $3 \\times 10^5$ Pa. The internal energy of the helium is",
+    "options": [
+      "900 J",
+      "600 J",
+      "1500 J",
+      "$9 \\times 10^5$ J"
+    ],
+    "answer": 0,
+    "explanation": "For a monatomic gas $U = \\frac{3}{2}nRT = \\frac{3}{2}PV = 1.5 \\times 3 \\times 10^5 \\times 2 \\times 10^{-3} = 900$ J."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinetic Theory of Gases",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "At the same temperature, the ratio of the total kinetic energy of 1 mol of an ideal diatomic gas (rigid molecules) to that of 1 mol of an ideal monatomic gas is",
+    "options": [
+      "3 : 5",
+      "5 : 3",
+      "1 : 1",
+      "7 : 5"
+    ],
+    "answer": 1,
+    "explanation": "By equipartition the energies are $\\frac{5}{2}RT$ and $\\frac{3}{2}RT$, in the ratio 5 : 3."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Air ($\\gamma = 1.4$) is at a pressure of $1.0 \\times 10^5$ Pa. Its bulk modulus for adiabatic changes is",
+    "options": [
+      "$1.4 \\times 10^5$ Pa",
+      "$1.0 \\times 10^5$ Pa",
+      "$0.71 \\times 10^5$ Pa",
+      "$2.4 \\times 10^5$ Pa"
+    ],
+    "answer": 0,
+    "explanation": "For adiabatic changes $B = \\gamma P = 1.4 \\times 10^5$ Pa; the isothermal bulk modulus would be just $P$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An ideal gas is taken through a process in which its pressure is directly proportional to its volume. When its volume doubles, its absolute temperature becomes",
+    "options": [
+      "twice as large",
+      "four times as large",
+      "unchanged",
+      "$\\sqrt{2}$ times as large"
+    ],
+    "answer": 1,
+    "explanation": "$T \\propto PV$, and with $P \\propto V$ this gives $T \\propto V^2$, so doubling $V$ makes $T$ four times as large."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A gas is taken once round a closed cycle that is traced anticlockwise on its pressure–volume diagram (pressure up, volume across). Over the cycle,",
+    "options": [
+      "the gas does net work and absorbs an equal net amount of heat",
+      "no net work is done, as the gas returns to its starting state",
+      "net work is done on the gas, and the gas gives out an equal net amount of heat",
+      "the internal energy of the gas increases by the area of the loop"
+    ],
+    "answer": 2,
+    "explanation": "An anticlockwise loop means the work done on the gas during compression exceeds the work it does on expansion; with $\\Delta U = 0$ the net heat is given out."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A gas expands adiabatically and does 300 J of work. Its internal energy",
+    "options": [
+      "rises by 300 J",
+      "does not change",
+      "falls by 150 J",
+      "falls by 300 J"
+    ],
+    "answer": 3,
+    "explanation": "In an adiabatic process $Q = 0$, so $\\Delta U = -W = -300$ J."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "1 mol of an ideal monatomic gas at 300 K is first heated at constant volume until its pressure doubles, and then heated at constant pressure until its volume doubles. Taking $R = 8.3\\ \\mathrm{J\\,mol^{-1}\\,K^{-1}}$, the total heat supplied is",
+    "options": [
+      "18675 J",
+      "11205 J",
+      "16185 J",
+      "13695 J"
+    ],
+    "answer": 2,
+    "explanation": "The temperature goes 300 K → 600 K → 1200 K. $Q = \\frac{3}{2}R(300) + \\frac{5}{2}R(600) = 3735 + 12450 = 16185$ J."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A Carnot engine works between a source at $T_1$ and a sink at $T_2$. Its efficiency increases more if",
+    "options": [
+      "the sink temperature is lowered by a small amount $\\Delta T$",
+      "the source temperature is raised by the same amount $\\Delta T$",
+      "either temperature is changed by the same amount, as both give the same gain",
+      "the working substance is changed to one with a larger heat capacity"
+    ],
+    "answer": 0,
+    "explanation": "$\\eta = 1 - \\frac{T_2}{T_1}$. Lowering $T_2$ raises $\\eta$ by $\\frac{\\Delta T}{T_1}$, but raising $T_1$ raises it only by $\\frac{T_2\\Delta T}{T_1(T_1 + \\Delta T)}$, which is smaller."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A refrigerator with a coefficient of performance of 4 runs on 200 W of electrical power. Taking the specific latent heat of fusion of ice as $3.36 \\times 10^5\\ \\mathrm{J\\,kg^{-1}}$, the time it takes to freeze 1 kg of water already at 0 °C is",
+    "options": [
+      "28 minutes",
+      "5.6 minutes",
+      "7 minutes",
+      "14 minutes"
+    ],
+    "answer": 2,
+    "explanation": "Heat is removed at $4 \\times 200 = 800$ W, so the time is $\\frac{3.36 \\times 10^5}{800} = 420$ s $= 7$ minutes."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A reversible heat engine has an efficiency of 20%. When it is run backwards as a refrigerator between the same two reservoirs, its coefficient of performance is",
+    "options": [
+      "5",
+      "4",
+      "0.25",
+      "1.25"
+    ],
+    "answer": 1,
+    "explanation": "Per cycle the engine takes in 5 J, does 1 J of work and rejects 4 J. Reversed, it removes 4 J from the cold side for each 1 J of work, so $\\beta = \\frac{1 - \\eta}{\\eta} = 4$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of the following would violate the second law of thermodynamics?",
+    "options": [
+      "A refrigerator that moves heat from a cold body to a hot body using electrical work",
+      "A gas that turns all the heat it absorbs into work during a single isothermal expansion",
+      "An engine that, working in a cycle, takes heat from a single reservoir and turns all of it into work",
+      "A heat engine that rejects part of the heat it takes in to a colder sink"
+    ],
+    "answer": 2,
+    "explanation": "The Kelvin–Planck statement forbids any cyclic device whose only effect is to turn heat from one reservoir completely into work; a single isothermal expansion is not a cycle."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "1200 J of heat flows by conduction from a large reservoir at 600 K to another large reservoir at 300 K. The total change in the entropy of the two reservoirs is",
+    "options": [
+      "$+2\\ \\mathrm{J\\,K^{-1}}$",
+      "$-2\\ \\mathrm{J\\,K^{-1}}$",
+      "$+6\\ \\mathrm{J\\,K^{-1}}$",
+      "zero"
+    ],
+    "answer": 0,
+    "explanation": "$\\Delta S = -\\frac{1200}{600} + \\frac{1200}{300} = -2 + 4 = +2\\ \\mathrm{J\\,K^{-1}}$, positive as for any irreversible process."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An ideal gas expands from volume V to volume 2V, starting each time from the same state, by three different processes: isobaric, isothermal and adiabatic. The work done by the gas is greatest in the",
+    "options": [
+      "isobaric process",
+      "isothermal process",
+      "adiabatic process",
+      "same amount in all three"
+    ],
+    "answer": 0,
+    "explanation": "On the pressure–volume diagram the isobaric line stays highest, the isothermal curve falls below it and the adiabatic curve falls fastest, so the area under the isobaric line is largest."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The zeroth law of thermodynamics provides the basis for the concept of",
+    "options": [
+      "internal energy",
+      "temperature",
+      "entropy",
+      "heat capacity"
+    ],
+    "answer": 1,
+    "explanation": "If two bodies are each in thermal equilibrium with a third, they are in equilibrium with each other; this shared property is temperature."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A sinusoidal wave of wavelength $\\lambda$ travels along a string. The maximum speed of a particle of the string equals the speed of the wave when the amplitude of the wave is",
+    "options": [
+      "$\\frac{\\lambda}{2}$",
+      "$2\\pi\\lambda$",
+      "$\\frac{\\lambda}{2\\pi}$",
+      "$\\frac{\\lambda}{4}$"
+    ],
+    "answer": 2,
+    "explanation": "Maximum particle speed $= A\\omega$ and wave speed $= \\frac{\\omega}{k}$; these are equal when $A = \\frac{1}{k} = \\frac{\\lambda}{2\\pi}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two pulses of the same shape and size, one an upward bump and the other an equal downward bump, travel towards each other along a stretched string. At the instant they overlap exactly,",
+    "options": [
+      "the pulses have destroyed each other and their energy is lost as heat",
+      "the string is straight and at rest, so the energy is all potential",
+      "the string shows a bump twice as high as either pulse",
+      "the string is momentarily straight, and the energy of the pulses is all kinetic"
+    ],
+    "answer": 3,
+    "explanation": "The displacements cancel, so the string is straight, but its particles are still moving; the energy is then wholly kinetic and the pulses re-emerge unchanged."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Steel has a Young's modulus of $2 \\times 10^{11}\\ \\mathrm{N\\,m^{-2}}$ and a density of $8000\\ \\mathrm{kg\\,m^{-3}}$. The speed of longitudinal waves along a thin steel rod is",
+    "options": [
+      "$2.5 \\times 10^7\\ \\mathrm{m\\,s^{-1}}$",
+      "$5.0 \\times 10^3\\ \\mathrm{m\\,s^{-1}}$",
+      "$1.6 \\times 10^3\\ \\mathrm{m\\,s^{-1}}$",
+      "$5.0 \\times 10^2\\ \\mathrm{m\\,s^{-1}}$"
+    ],
+    "answer": 1,
+    "explanation": "$v = \\sqrt{\\frac{Y}{\\rho}} = \\sqrt{\\frac{2 \\times 10^{11}}{8000}} = \\sqrt{2.5 \\times 10^7} = 5000\\ \\mathrm{m\\,s^{-1}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Sound",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A source of sound of frequency 720 Hz moves straight away from a stationary listener at $20\\ \\mathrm{m\\,s^{-1}}$. If the speed of sound in still air is $340\\ \\mathrm{m\\,s^{-1}}$, the frequency heard is",
+    "options": [
+      "680 Hz",
+      "765 Hz",
+      "720 Hz",
+      "678 Hz"
+    ],
+    "answer": 0,
+    "explanation": "For a receding source $f' = f\\frac{v}{v + v_s} = 720 \\times \\frac{340}{360} = 680$ Hz."
+  },
+  {
+    "subject": "physics",
+    "topic": "Sound",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A source of sound and a listener are both at rest, and a steady wind blows from the source towards the listener. Compared with the frequency of the source, the frequency heard is",
+    "options": [
+      "higher",
+      "lower",
+      "higher or lower according to the wind speed",
+      "the same"
+    ],
+    "answer": 3,
+    "explanation": "With no relative motion between source and listener, waves reach the listener at the same rate as they are sent out; the wind changes the wave speed and wavelength together but not the frequency."
+  },
+  {
+    "subject": "physics",
+    "topic": "Sound",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two identical sonometer wires each vibrate at 400 Hz in their fundamental mode. The tension in one of them is increased by 1%. When both are sounded together, the number of beats heard per second is about",
+    "options": [
+      "4",
+      "1",
+      "2",
+      "8"
+    ],
+    "answer": 2,
+    "explanation": "$f \\propto \\sqrt{T}$, so a 1% rise in tension raises $f$ by about 0.5%, i.e. by $0.005 \\times 400 = 2$ Hz, giving 2 beats per second."
+  },
+  {
+    "subject": "physics",
+    "topic": "Sound",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "One machine alone gives a sound intensity level of 60 dB at a certain point. A second identical machine is switched on beside it. The intensity level at that point becomes about",
+    "options": [
+      "120 dB",
+      "63 dB",
+      "60 dB",
+      "66 dB"
+    ],
+    "answer": 1,
+    "explanation": "The intensity doubles, and $10\\log_{10} 2 \\approx 3$ dB, so the level becomes about 63 dB."
+  },
+  {
+    "subject": "physics",
+    "topic": "Sound",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A ship's sonar sends an ultrasonic pulse straight down, and the echo from the sea bed comes back 0.8 s later. If the speed of sound in sea water is $1500\\ \\mathrm{m\\,s^{-1}}$, the depth of the sea is",
+    "options": [
+      "1200 m",
+      "300 m",
+      "600 m",
+      "1875 m"
+    ],
+    "answer": 2,
+    "explanation": "The pulse travels down and back, so depth $= \\frac{1500 \\times 0.8}{2} = 600$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Stationary Waves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An organ pipe closed at one end has a fundamental frequency of 100 Hz. The number of its natural frequencies below 1000 Hz is",
+    "options": [
+      "9",
+      "10",
+      "4",
+      "5"
+    ],
+    "answer": 3,
+    "explanation": "A closed pipe gives only odd harmonics: 100, 300, 500, 700 and 900 Hz lie below 1000 Hz, which makes 5."
+  },
+  {
+    "subject": "physics",
+    "topic": "Stationary Waves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A string fixed at both ends vibrates in its fifth harmonic. Counting the fixed ends, the stationary wave on it has",
+    "options": [
+      "6 nodes and 5 antinodes",
+      "5 nodes and 5 antinodes",
+      "5 nodes and 6 antinodes",
+      "4 nodes and 5 antinodes"
+    ],
+    "answer": 0,
+    "explanation": "The fifth harmonic has 5 loops; each loop has one antinode, and the 5 loops are separated and bounded by 6 nodes."
+  },
+  {
+    "subject": "physics",
+    "topic": "Stationary Waves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "An organ pipe open at both ends is 52 cm long and has an internal radius of 2.5 cm. Taking the end correction at each end as $0.6r$ and the speed of sound as $330\\ \\mathrm{m\\,s^{-1}}$, its fundamental frequency is",
+    "options": [
+      "317 Hz",
+      "308 Hz",
+      "284 Hz",
+      "300 Hz"
+    ],
+    "answer": 3,
+    "explanation": "Effective length $= 52 + 2 \\times 0.6 \\times 2.5 = 55$ cm, so $f = \\frac{v}{2L} = \\frac{330}{1.10} = 300$ Hz."
+  },
+  {
+    "subject": "physics",
+    "topic": "Stationary Waves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A sonometer wire is stretched by a solid load hanging from it, and its fundamental frequency is 300 Hz. When the load is completely immersed in water, the fundamental frequency falls to 240 Hz. The relative density of the material of the load is about",
+    "options": [
+      "1.25",
+      "1.56",
+      "5.00",
+      "2.78"
+    ],
+    "answer": 3,
+    "explanation": "$f \\propto \\sqrt{T}$, so $\\frac{T'}{T} = 0.64$. Since $T' = T\\left(1 - \\frac{1}{d}\\right)$, $1 - \\frac{1}{d} = 0.64$ and $d = \\frac{1}{0.36} \\approx 2.78$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Reflection and Mirrors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A spherical mirror shows no chromatic aberration, unlike a lens, because",
+    "options": [
+      "it reflects light of only one colour",
+      "it is always thinner than a lens of the same focal length",
+      "it is always used with a very small aperture",
+      "its focal length depends only on its radius of curvature, not on the wavelength of the light"
+    ],
+    "answer": 3,
+    "explanation": "For a mirror $f = \\frac{R}{2}$, which is the same for all colours; a lens's focal length depends on its refractive index, which varies with wavelength."
+  },
+  {
+    "subject": "physics",
+    "topic": "Reflection and Mirrors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The convex rear-view mirror of a car has a focal length of 30 cm. Another car is 2.7 m behind it. The image of that car is formed",
+    "options": [
+      "33.75 cm behind the mirror, erect and one-eighth of its size",
+      "27 cm in front of the mirror, inverted and one-tenth of its size",
+      "27 cm behind the mirror, erect and one-tenth of its size",
+      "30 cm behind the mirror, at the focus, as a point"
+    ],
+    "answer": 2,
+    "explanation": "With $u = -270$ cm and $f = +30$ cm, $\\frac{1}{v} = \\frac{1}{30} + \\frac{1}{270} = \\frac{10}{270}$, so $v = +27$ cm (behind) and $m = -\\frac{v}{u} = +0.1$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Refraction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A ray of light falls at an angle of incidence of 60° on a parallel-sided glass slab 6 cm thick, of refractive index $\\sqrt{3}$. The sideways displacement of the emergent ray from the line of the incident ray is",
+    "options": [
+      "3 cm",
+      "$2\\sqrt{3}$ cm",
+      "$\\sqrt{3}$ cm",
+      "6 cm"
+    ],
+    "answer": 1,
+    "explanation": "$\\sin r = \\frac{\\sin 60^\\circ}{\\sqrt{3}} = \\frac{1}{2}$, so $r = 30^\\circ$. Shift $= \\frac{t\\sin(i - r)}{\\cos r} = \\frac{6 \\times 0.5}{\\sqrt{3}/2} = 2\\sqrt{3}$ cm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Refraction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A thin prism of refracting angle 6° is made of glass whose refractive indices for violet and red light are 1.66 and 1.62. The angle between the violet and red rays that leave it (its angular dispersion) is",
+    "options": [
+      "3.84°",
+      "0.04°",
+      "0.12°",
+      "0.24°"
+    ],
+    "answer": 3,
+    "explanation": "Angular dispersion $= (\\mu_v - \\mu_r)A = 0.04 \\times 6^\\circ = 0.24^\\circ$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Refraction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A mirage, in which a distant tree seems to be reflected in a pool of water on a hot desert road, is caused by",
+    "options": [
+      "refraction and then total internal reflection of light in the hot, less dense air near the ground",
+      "reflection of the tree from a thin layer of water vapour",
+      "diffraction of light around the hot ground",
+      "dispersion of sunlight by dust in the air"
+    ],
+    "answer": 0,
+    "explanation": "Air near hot ground is less dense and has a lower refractive index, so light bending through the layers is finally totally reflected upward into the eye."
+  },
+  {
+    "subject": "physics",
+    "topic": "Refraction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For a surface between glass and air, the critical angle is smallest for light of which colour?",
+    "options": [
+      "Violet",
+      "Red",
+      "Yellow",
+      "It is the same for all colours"
+    ],
+    "answer": 0,
+    "explanation": "$\\sin C = \\frac{1}{\\mu}$, and glass has its largest refractive index for violet light, so violet has the smallest critical angle."
+  },
+  {
+    "subject": "physics",
+    "topic": "Lenses",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A convex lens forms a real, inverted image twice the size of an object, and the object and its image are 90 cm apart. The focal length of the lens is",
+    "options": [
+      "20 cm",
+      "30 cm",
+      "60 cm",
+      "45 cm"
+    ],
+    "answer": 0,
+    "explanation": "With $v = 2u$ and $u + v = 90$ cm, $u = 30$ cm and $v = 60$ cm, so $\\frac{1}{f} = \\frac{1}{30} + \\frac{1}{60} = \\frac{1}{20}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Lenses",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A thin equiconvex lens of focal length 20 cm is cut into two identical halves by a plane that contains its principal axis. The focal length of each half is",
+    "options": [
+      "40 cm",
+      "20 cm",
+      "10 cm",
+      "80 cm"
+    ],
+    "answer": 1,
+    "explanation": "Each half keeps both curved faces with the same radii, so its focal length is unchanged; only its aperture, and so the brightness of the image, is less."
+  },
+  {
+    "subject": "physics",
+    "topic": "Lenses",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A thin convex glass lens of refractive index 1.5 has a focal length of 10 cm in air. When it is placed in a liquid of refractive index 1.75, it behaves as a",
+    "options": [
+      "diverging lens of focal length 35 cm",
+      "converging lens of focal length 35 cm",
+      "diverging lens of focal length 17.5 cm",
+      "converging lens of focal length 70 cm"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{1}{f_l} = \\frac{\\frac{1.5}{1.75} - 1}{1.5 - 1} \\times \\frac{1}{10} = -\\frac{1}{35}$, so $f_l = -35$ cm: a diverging lens."
+  },
+  {
+    "subject": "physics",
+    "topic": "Optical Instruments",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A terrestrial telescope has an objective of focal length 60 cm, an eyepiece of focal length 5 cm, and an erecting lens of focal length 5 cm between them. In normal adjustment, the distance between the objective and the eyepiece is",
+    "options": [
+      "85 cm",
+      "65 cm",
+      "75 cm",
+      "70 cm"
+    ],
+    "answer": 0,
+    "explanation": "The erecting lens works at unit magnification with object and image each $2f$ from it, adding $4f = 20$ cm: length $= 60 + 5 + 20 = 85$ cm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Optical Instruments",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The image formed on the retina of a normal human eye looking at an object is",
+    "options": [
+      "virtual, erect and diminished",
+      "real, inverted and diminished",
+      "real, erect and magnified",
+      "virtual, inverted and of the same size"
+    ],
+    "answer": 1,
+    "explanation": "The eye lens acts as a converging lens with the object far beyond its focus, so it forms a real, inverted, smaller image on the retina; the brain interprets it as upright."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Optics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In Young's double-slit experiment with light of wavelength 600 nm, the angular width of a fringe is 0.20°. The screen is then moved twice as far from the slits and the light is changed, after which the angular fringe width is 0.22°. The new wavelength is",
+    "options": [
+      "330 nm",
+      "660 nm",
+      "1320 nm",
+      "545 nm"
+    ],
+    "answer": 1,
+    "explanation": "Angular fringe width $= \\frac{\\lambda}{d}$ does not depend on the screen distance, so $\\lambda = 600 \\times \\frac{0.22}{0.20} = 660$ nm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Optics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The bright colours seen in a thin soap film or a thin layer of oil on water in white light are due to",
+    "options": [
+      "dispersion of light by the film, as in a prism",
+      "diffraction of light at the edge of the film",
+      "polarisation of light on reflection",
+      "interference between light reflected from the top and the bottom surfaces of the film"
+    ],
+    "answer": 3,
+    "explanation": "The two reflected waves have a path difference that depends on the thickness; different colours are reinforced at different thicknesses."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Optics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A glass lens of refractive index 1.5 is coated with a thin transparent film of refractive index 1.375 so as to cut down the reflection of light of wavelength 550 nm falling normally on it. The least thickness of the film is",
+    "options": [
+      "200 nm",
+      "137.5 nm",
+      "400 nm",
+      "100 nm"
+    ],
+    "answer": 3,
+    "explanation": "Both reflections occur at a denser medium, so their phase changes cancel; destructive interference needs $2nt = \\frac{\\lambda}{2}$, giving $t = \\frac{550}{4 \\times 1.375} = 100$ nm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Optics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In Fraunhofer diffraction, as distinct from Fresnel diffraction, the light falling on the obstacle and the light reaching a point of the pattern are",
+    "options": [
+      "spherical or cylindrical wavefronts from a source at a finite distance",
+      "always focused by a concave mirror",
+      "plane wavefronts, the source and the screen being in effect at infinite distance",
+      "made up of waves that have been totally internally reflected"
+    ],
+    "answer": 2,
+    "explanation": "Fraunhofer diffraction deals with plane wavefronts (source and screen at infinity, or at the focus of lenses); Fresnel diffraction has the source or screen at a finite distance."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Optics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The pupil of a person's eye has a diameter of 2.5 mm. For light of wavelength 500 nm, and considering only diffraction at the pupil, the least distance between two points 10 m away that the eye can just see as separate is about",
+    "options": [
+      "2.4 mm",
+      "0.24 mm",
+      "24 mm",
+      "2.0 mm"
+    ],
+    "answer": 0,
+    "explanation": "By Rayleigh's criterion $\\theta = \\frac{1.22\\lambda}{D} = \\frac{1.22 \\times 5 \\times 10^{-7}}{2.5 \\times 10^{-3}} = 2.44 \\times 10^{-4}$ rad; at 10 m this is 2.44 mm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Optics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Plane-polarised light falls on an analyser, which is slowly turned through one complete revolution about the direction of the beam. The transmitted intensity falls to zero",
+    "options": [
+      "once",
+      "four times",
+      "twice",
+      "never"
+    ],
+    "answer": 2,
+    "explanation": "By Malus' law $I = I_0\\cos^2\\theta$, which is zero at $\\theta = 90^\\circ$ and $270^\\circ$, so twice in one turn."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Optics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Polaroid sunglasses cut down the glare from a wet road mainly because the light reflected from the road",
+    "options": [
+      "has a shorter wavelength than direct sunlight",
+      "is mostly infrared, which the lenses absorb",
+      "is coherent, so it interferes inside the lenses",
+      "is partly plane-polarised, with its vibrations mostly horizontal, which the lenses block"
+    ],
+    "answer": 3,
+    "explanation": "Light reflected from a horizontal surface near the polarising angle vibrates mainly horizontally; polaroids with vertical transmission axes stop most of it."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Optics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For two light waves to form a sustained (steady) interference pattern at all, which of the following is NOT necessary?",
+    "options": [
+      "The two waves must have exactly equal amplitudes",
+      "The two sources must keep a constant phase difference",
+      "The two waves must have the same frequency",
+      "The two waves must overlap in the same region of space"
+    ],
+    "answer": 0,
+    "explanation": "Unequal amplitudes still give steady fringes; the minima are then not completely dark, so the contrast is poorer."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Optics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Sound bends noticeably round the corner of a building, but light passing the same corner seems to go straight. This is because",
+    "options": [
+      "sound is a longitudinal wave and light is transverse",
+      "light travels much faster than sound",
+      "sound needs a medium, while light does not",
+      "the wavelength of sound is comparable with the size of the obstacle, while that of light is far smaller"
+    ],
+    "answer": 3,
+    "explanation": "Diffraction is marked only when the wavelength is comparable with the size of the opening or obstacle; light's wavelength is under a micrometre."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Optics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In the Fraunhofer diffraction pattern of a single slit, viewed at small angles, the width of the central bright band compared with that of each of the other bright bands is",
+    "options": [
+      "the same width",
+      "half as wide",
+      "four times as wide",
+      "twice as wide"
+    ],
+    "answer": 3,
+    "explanation": "The central maximum lies between the first minima at $\\pm\\frac{\\lambda}{a}$, a width of $\\frac{2\\lambda}{a}$; each other band lies between successive minima, a width of $\\frac{\\lambda}{a}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Optics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a double-slit experiment each slit has a width $a$ and the centres of the slits are $5a$ apart. The number of bright interference fringes inside the central maximum of the single-slit diffraction pattern is",
+    "options": [
+      "11",
+      "10",
+      "5",
+      "9"
+    ],
+    "answer": 3,
+    "explanation": "The diffraction minimum at $a\\sin\\theta = \\lambda$ falls where $d\\sin\\theta = 5\\lambda$, so the 5th order fringes are missing; orders 0, $\\pm1$ to $\\pm4$ remain, making 9."
+  }
+]

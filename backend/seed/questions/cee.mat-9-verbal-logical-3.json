@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "mat",
+    "topic": "Analogy",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Odometer is to distance as anemometer is to",
+    "options": [
+      "Wind speed",
+      "Humidity",
+      "Rainfall",
+      "Air pressure"
+    ],
+    "answer": 0,
+    "explanation": "An odometer measures the distance a vehicle covers, and an anemometer measures the speed of the wind."
+  },
+  {
+    "subject": "mat",
+    "topic": "Analogy",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Mitochondria are to cellular respiration as ribosomes are to",
+    "options": [
+      "Photosynthesis",
+      "Cell division",
+      "Fat storage",
+      "Protein synthesis"
+    ],
+    "answer": 3,
+    "explanation": "Cellular respiration takes place in the mitochondria, and proteins are built on the ribosomes."
+  },
+  {
+    "subject": "mat",
+    "topic": "Analogy",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The number 6 is related to 222 in a certain way. In the same way, 4 is related to",
+    "options": [
+      "60",
+      "64",
+      "70",
+      "68"
+    ],
+    "answer": 3,
+    "explanation": "The rule is $n^3 + n$: $6^3 + 6 = 216 + 6 = 222$, so $4^3 + 4 = 64 + 4 = 68$."
+  },
+  {
+    "subject": "mat",
+    "topic": "Analogy",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Myopia is to concave lens as hypermetropia is to",
+    "options": [
+      "Convex lens",
+      "Concave lens",
+      "Cylindrical lens",
+      "Plane mirror"
+    ],
+    "answer": 0,
+    "explanation": "Short sight (myopia) is corrected with a concave (diverging) lens, and long sight (hypermetropia) with a convex (converging) lens."
+  },
+  {
+    "subject": "mat",
+    "topic": "Analogy",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Cobbler is to leather as carpenter is to",
+    "options": [
+      "Saw",
+      "Furniture",
+      "Nails",
+      "Wood"
+    ],
+    "answer": 3,
+    "explanation": "A cobbler works mainly with leather, and a carpenter works mainly with wood. The pair links a worker with the material he shapes, not with his tool or product."
+  },
+  {
+    "subject": "mat",
+    "topic": "Odd One Out",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Three of these are parts of the human eye. Which one is the odd one out: retina, cornea, iris, cochlea?",
+    "options": [
+      "Retina",
+      "Cornea",
+      "Cochlea",
+      "Iris"
+    ],
+    "answer": 2,
+    "explanation": "The retina, cornea and iris belong to the eye, while the cochlea is part of the inner ear."
+  },
+  {
+    "subject": "mat",
+    "topic": "Odd One Out",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In three of the number pairs (3, 28), (4, 65), (5, 126) and (6, 215), the second number is made from the first by one rule. Which pair breaks the rule?",
+    "options": [
+      "(3, 28)",
+      "(4, 65)",
+      "(6, 215)",
+      "(5, 126)"
+    ],
+    "answer": 2,
+    "explanation": "The rule is $n^3 + 1$: 28, 65 and 126 fit, but $6^3 + 1 = 217$, not 215."
+  },
+  {
+    "subject": "mat",
+    "topic": "Odd One Out",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which organ is the odd one out: trachea, bronchi, alveoli, oesophagus?",
+    "options": [
+      "Oesophagus",
+      "Trachea",
+      "Bronchi",
+      "Alveoli"
+    ],
+    "answer": 0,
+    "explanation": "The trachea, bronchi and alveoli are parts of the respiratory system; the oesophagus is part of the digestive system."
+  },
+  {
+    "subject": "mat",
+    "topic": "Odd One Out",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In three of the letter groups CFL, EJS, BDH and DHP, the alphabet position of each letter is double that of the letter before it. Which group does not fit?",
+    "options": [
+      "CFL",
+      "BDH",
+      "DHP",
+      "EJS"
+    ],
+    "answer": 3,
+    "explanation": "C(3), F(6), L(12); B(2), D(4), H(8); D(4), H(8), P(16) all double. In EJS, E(5) and J(10) fit, but double 10 is 20 (T), not S (19)."
+  },
+  {
+    "subject": "mat",
+    "topic": "Coding-Decoding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a certain code, FISH is written as SHRU. Using the same rule, how is LAMP written?",
+    "options": [
+      "KNZO",
+      "OZNK",
+      "QNBM",
+      "KNAO"
+    ],
+    "answer": 0,
+    "explanation": "Each letter is replaced by its opposite letter in the alphabet (A↔Z, B↔Y, ...) and the result is written backwards: FISH → URHS → SHRU. So LAMP → OZNK → KNZO."
+  },
+  {
+    "subject": "mat",
+    "topic": "Coding-Decoding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a code, WORD is written as VMOZ. Following the same pattern, SHIP is written as",
+    "options": [
+      "TJLT",
+      "RGHO",
+      "RFGL",
+      "RFFL"
+    ],
+    "answer": 3,
+    "explanation": "The first letter moves 1 place back, the second 2, the third 3 and the fourth 4: W→V, O→M, R→O, D→Z. So S→R, H→F, I→F, P→L, giving RFFL."
+  },
+  {
+    "subject": "mat",
+    "topic": "Coding-Decoding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a number code, a word's value is the sum of the alphabet positions of its letters multiplied by the number of letters, so BAG = (2 + 1 + 7) × 3 = 30. What is the value of MILK?",
+    "options": [
+      "45",
+      "225",
+      "180",
+      "176"
+    ],
+    "answer": 2,
+    "explanation": "M + I + L + K = 13 + 9 + 12 + 11 = 45, and MILK has 4 letters, so its value is 45 × 4 = 180."
+  },
+  {
+    "subject": "mat",
+    "topic": "Coding-Decoding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If sky is called sea, sea is called water, water is called air, air is called cloud and cloud is called rain, then what do we breathe?",
+    "options": [
+      "Air",
+      "Water",
+      "Cloud",
+      "Rain"
+    ],
+    "answer": 2,
+    "explanation": "We breathe air, and in this code air is called cloud."
+  },
+  {
+    "subject": "mat",
+    "topic": "Coding-Decoding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a code language, 'dal mo ki' means 'drink clean water', 'ki nu sa' means 'water keeps life' and 'mo sa ta' means 'clean life wins'. Which code word means 'keeps'?",
+    "options": [
+      "sa",
+      "ki",
+      "ta",
+      "nu"
+    ],
+    "answer": 3,
+    "explanation": "'ki' is common to the first two (water), 'mo' to the first and third (clean), and 'sa' to the last two (life). The word left in 'ki nu sa' is 'nu', so nu = keeps."
+  },
+  {
+    "subject": "mat",
+    "topic": "Coding-Decoding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If BED is coded as 4-7-6, how is FIG coded?",
+    "options": [
+      "8-11-9",
+      "6-9-7",
+      "7-10-8",
+      "8-11-8"
+    ],
+    "answer": 0,
+    "explanation": "Each letter becomes its alphabet position plus 2: B(2)→4, E(5)→7, D(4)→6. So F(6)→8, I(9)→11, G(7)→9."
+  },
+  {
+    "subject": "mat",
+    "topic": "Coding-Decoding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a code, CANDLE is written as NACELD. How would FLOWER be written in this code?",
+    "options": [
+      "REWOLF",
+      "OLFWER",
+      "LFOEWR",
+      "OLFREW"
+    ],
+    "answer": 3,
+    "explanation": "The word is cut into two halves and each half is reversed: CAN|DLE → NAC|ELD. So FLO|WER → OLF|REW, giving OLFREW."
+  },
+  {
+    "subject": "mat",
+    "topic": "Coding-Decoding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Each letter stands for one digit in a code where ROSE is 6821 and CHAIR is 73456. What is the code for SEARCH?",
+    "options": [
+      "216473",
+      "214763",
+      "241673",
+      "214673"
+    ],
+    "answer": 3,
+    "explanation": "From the two words: R = 6, O = 8, S = 2, E = 1, C = 7, H = 3, A = 4, I = 5. So SEARCH = 2 1 4 6 7 3."
+  },
+  {
+    "subject": "mat",
+    "topic": "Coding-Decoding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "SUGAR is written as SBHVT in a certain code. In that code, SALT is written as",
+    "options": [
+      "TBMU",
+      "VNCU",
+      "UMBT",
+      "SKZR"
+    ],
+    "answer": 2,
+    "explanation": "The word is written backwards and each letter is moved one place forward: SUGAR → RAGUS → SBHVT. So SALT → TLAS → UMBT."
+  },
+  {
+    "subject": "mat",
+    "topic": "Coding-Decoding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a certain code, PLAY is written as MBZQ. What is the code for GAME?",
+    "options": [
+      "BNFH",
+      "HBNF",
+      "BNFG",
+      "ZLDF"
+    ],
+    "answer": 0,
+    "explanation": "The first letter is moved to the end and then every letter goes one place forward: PLAY → LAYP → MBZQ. So GAME → AMEG → BNFH."
+  },
+  {
+    "subject": "mat",
+    "topic": "Blood Relations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Binita's mother is the only daughter of Kedar's father. How is Kedar related to Binita?",
+    "options": [
+      "Maternal uncle",
+      "Paternal uncle",
+      "Father",
+      "Maternal grandfather"
+    ],
+    "answer": 0,
+    "explanation": "The only daughter of Kedar's father is Kedar's sister. She is Binita's mother, so Kedar is the brother of Binita's mother: her maternal uncle."
+  },
+  {
+    "subject": "mat",
+    "topic": "Blood Relations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "How is Prakash related to his wife's father-in-law?",
+    "options": [
+      "Son-in-law",
+      "Nephew",
+      "Son",
+      "Brother"
+    ],
+    "answer": 2,
+    "explanation": "The father-in-law of Prakash's wife is her husband's father, that is, Prakash's own father. So Prakash is his son."
+  },
+  {
+    "subject": "mat",
+    "topic": "Blood Relations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If 'A % B' means A is the brother of B, 'A $ B' means A is the son of B and 'A * B' means A is the wife of B, then in 'P % Q $ R * S', how is P related to S?",
+    "options": [
+      "Brother",
+      "Nephew",
+      "Son",
+      "Grandson"
+    ],
+    "answer": 2,
+    "explanation": "R is the wife of S, and Q is the son of R, so Q is the son of S. P is Q's brother, so P is also the son of S."
+  },
+  {
+    "subject": "mat",
+    "topic": "Blood Relations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Introducing Tara, Bikram says, \"Her husband's only sister is my mother.\" How is Tara related to Bikram?",
+    "options": [
+      "His paternal aunt",
+      "Wife of his maternal uncle",
+      "His sister-in-law",
+      "His maternal grandmother"
+    ],
+    "answer": 1,
+    "explanation": "Tara's husband is the brother of Bikram's mother, so he is Bikram's maternal uncle, and Tara is that uncle's wife."
+  },
+  {
+    "subject": "mat",
+    "topic": "Blood Relations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Dinesh has only one child, a daughter named Puja. Puja is married to Raju. How is Dinesh's wife related to Raju?",
+    "options": [
+      "Mother-in-law",
+      "Mother",
+      "Sister-in-law",
+      "Aunt"
+    ],
+    "answer": 0,
+    "explanation": "Dinesh's wife is Puja's mother, and Raju is Puja's husband, so she is Raju's mother-in-law."
+  },
+  {
+    "subject": "mat",
+    "topic": "Blood Relations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Sarita's paternal grandfather has exactly two children: Sarita's father and a daughter named Usha. How is Usha related to Sarita?",
+    "options": [
+      "Maternal aunt",
+      "Sister",
+      "Paternal aunt",
+      "Grandmother"
+    ],
+    "answer": 2,
+    "explanation": "Usha is the sister of Sarita's father, so she is Sarita's paternal aunt."
+  },
+  {
+    "subject": "mat",
+    "topic": "Blood Relations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Rabin's mother's brother has a son named Kishor, and Kishor has a daughter named Mina. How is Rabin's mother related to Mina's father?",
+    "options": [
+      "Maternal aunt",
+      "Paternal aunt",
+      "Sister",
+      "Grandmother"
+    ],
+    "answer": 1,
+    "explanation": "Mina's father is Kishor. Kishor's father is the brother of Rabin's mother, so she is the sister of Kishor's father: his paternal aunt."
+  },
+  {
+    "subject": "mat",
+    "topic": "Blood Relations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Pointing to an old man, Neha says, \"His son is my son's paternal uncle.\" How is the old man related to Neha? (Assume brothers share both parents.)",
+    "options": [
+      "Father",
+      "Father-in-law",
+      "Uncle",
+      "Grandfather"
+    ],
+    "answer": 1,
+    "explanation": "A paternal uncle of Neha's son is a brother of Neha's husband. The old man is that brother's father, so he is also the father of Neha's husband: her father-in-law."
+  },
+  {
+    "subject": "mat",
+    "topic": "Blood Relations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a code, 'A + B' means A is the mother of B, 'A − B' means A is the brother of B, 'A ÷ B' means A is the father of B and 'A × B' means A is the sister of B. Which expression shows that M is the maternal uncle of N?",
+    "options": [
+      "M − P ÷ N",
+      "M × P + N",
+      "M − P + N",
+      "M ÷ P − N"
+    ],
+    "answer": 2,
+    "explanation": "M − P + N says M is the brother of P and P is the mother of N, so M is N's mother's brother. M − P ÷ N gives a paternal uncle, M × P + N a maternal aunt, and M ÷ P − N makes M the father of N."
+  },
+  {
+    "subject": "mat",
+    "topic": "Direction Sense",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "From the temple, Kamal walks 13 km north, then 6 km east, then 5 km south and then 6 km west. Where is he now with respect to the temple?",
+    "options": [
+      "8 km south",
+      "18 km north",
+      "12 km north-east",
+      "8 km north"
+    ],
+    "answer": 3,
+    "explanation": "The 6 km east and 6 km west cancel. Northward he is 13 − 5 = 8 km, so he is 8 km north of the temple."
+  },
+  {
+    "subject": "mat",
+    "topic": "Direction Sense",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "At about 5 o'clock on a sunny afternoon, Kiran's shadow falls straight behind him. Which direction is he facing?",
+    "options": [
+      "East",
+      "West",
+      "North",
+      "South"
+    ],
+    "answer": 1,
+    "explanation": "In the late afternoon the sun is in the west and shadows point east. If his shadow is behind him, he faces the sun, which is west."
+  },
+  {
+    "subject": "mat",
+    "topic": "Direction Sense",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A cyclist rides 3 km east, 6 km north, 9 km east and then 10 km north. How far and in which direction is she now from where she started?",
+    "options": [
+      "28 km north-east",
+      "20 km north-east",
+      "20 km north-west",
+      "16 km north-east"
+    ],
+    "answer": 1,
+    "explanation": "In all she has gone 3 + 9 = 12 km east and 6 + 10 = 16 km north, so the straight distance is $\\sqrt{12^2 + 16^2} = 20$ km, towards the north-east."
+  },
+  {
+    "subject": "mat",
+    "topic": "Direction Sense",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Point M is 4 km east of point N. Point O is 3 km south of M, and point P is 4 km west of O. Where is P with respect to N?",
+    "options": [
+      "3 km north",
+      "3 km south",
+      "5 km south-west",
+      "4 km south"
+    ],
+    "answer": 1,
+    "explanation": "Going 4 km east and then 4 km west brings P back in line with N, but 3 km to the south. So P is 3 km south of N."
+  },
+  {
+    "subject": "mat",
+    "topic": "Direction Sense",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a strange town, north is called east, east is called south, south is called west and west is called north. A visitor there is told to walk 'west'. In which real direction does he walk?",
+    "options": [
+      "North",
+      "East",
+      "West",
+      "South"
+    ],
+    "answer": 3,
+    "explanation": "The direction that the town calls 'west' is the one whose real name is south (south is called west), so he walks south."
+  },
+  {
+    "subject": "mat",
+    "topic": "Direction Sense",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Rita's school is 6 km north of her house. The library is 12 km east of the school, and the bank is 1 km south of the library. How far is the bank from Rita's house, and in which direction?",
+    "options": [
+      "13 km north-west",
+      "13 km north-east",
+      "17 km north-east",
+      "19 km east"
+    ],
+    "answer": 1,
+    "explanation": "The bank is 12 km east and 6 − 1 = 5 km north of the house. The distance is $\\sqrt{12^2 + 5^2} = 13$ km, towards the north-east."
+  },
+  {
+    "subject": "mat",
+    "topic": "Direction Sense",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A soldier stands facing north. He obeys the commands 'right turn', 'about turn', 'left turn', 'about turn' and 'right turn', in that order. Which way is he facing at the end?",
+    "options": [
+      "West",
+      "East",
+      "North",
+      "South"
+    ],
+    "answer": 1,
+    "explanation": "North → right turn → east → about turn → west → left turn → south → about turn → north → right turn → east."
+  },
+  {
+    "subject": "mat",
+    "topic": "Direction Sense",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Bhim walks 4 km towards the east. He turns right and walks 3 km, turns right again and walks 4 km, and then turns left and walks 2 km. How far and in which direction is he now from his starting point?",
+    "options": [
+      "5 km south",
+      "5 km north",
+      "3 km south",
+      "9 km south-west"
+    ],
+    "answer": 0,
+    "explanation": "East 4, then south 3, then west 4 (back in line with the start), then left from west is south, 2 more km. He is 3 + 2 = 5 km south of the start."
+  },
+  {
+    "subject": "mat",
+    "topic": "Direction Sense",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A car goes 30 km south, turns left and goes 40 km, and then turns left again and goes 60 km. In which direction is its starting point from where the car is now?",
+    "options": [
+      "South-west",
+      "North-east",
+      "South-east",
+      "North-west"
+    ],
+    "answer": 0,
+    "explanation": "South 30, then left from south is east 40, then left from east is north 60. The car ends 40 km east and 30 km north of the start, so the start lies to its south-west."
+  },
+  {
+    "subject": "mat",
+    "topic": "Venn Diagram Relations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement best describes how the classes whales, mammals and fish are related?",
+    "options": [
+      "Two classes are separate from each other, and both lie inside the third",
+      "Each class lies wholly inside the next, like rings within rings",
+      "One class lies wholly inside a second, and the third is separate from both",
+      "One class lies inside a second, and the third overlaps both of them"
+    ],
+    "answer": 2,
+    "explanation": "Every whale is a mammal, so whales lie inside mammals, and no fish is a mammal or a whale, so fish stand apart."
+  },
+  {
+    "subject": "mat",
+    "topic": "Venn Diagram Relations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement best describes how the classes doctors, women and mothers are related?",
+    "options": [
+      "All three classes overlap, with some members common to all three",
+      "One class lies wholly inside a second, and the third is separate from both",
+      "Each class lies wholly inside the next, like rings within rings",
+      "One class lies inside a second, and the third overlaps both of them"
+    ],
+    "answer": 3,
+    "explanation": "All mothers are women, so mothers lie inside women. Some doctors are women and some are mothers, but not all, so doctors overlap both."
+  },
+  {
+    "subject": "mat",
+    "topic": "Venn Diagram Relations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement best describes how the classes vertebrates, mammals and bats are related?",
+    "options": [
+      "One class lies wholly inside a second, and the third is separate from both",
+      "Two classes are separate from each other, and both lie inside the third",
+      "All three classes overlap, with some members common to all three",
+      "Each class lies wholly inside the next, like rings within rings"
+    ],
+    "answer": 3,
+    "explanation": "Every bat is a mammal and every mammal is a vertebrate, so bats lie inside mammals, which lie inside vertebrates."
+  },
+  {
+    "subject": "mat",
+    "topic": "Venn Diagram Relations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement best describes how the classes teachers, singers and cricketers are related?",
+    "options": [
+      "Each pair of classes overlaps, but no member belongs to all three",
+      "All three classes overlap, with some members common to all three",
+      "The three classes are completely separate from one another",
+      "One class lies inside a second, and the third overlaps both of them"
+    ],
+    "answer": 1,
+    "explanation": "A person can be any two of these, or all three at once, so the three classes overlap with a common part."
+  },
+  {
+    "subject": "mat",
+    "topic": "Venn Diagram Relations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which statement best describes how the classes rectangles, rhombuses and squares are related?",
+    "options": [
+      "All three classes overlap, with some members common to all three",
+      "Each class lies wholly inside the next, like rings within rings",
+      "Two classes are separate from each other, and both lie inside the third",
+      "Two classes overlap, and the third lies inside their common part"
+    ],
+    "answer": 3,
+    "explanation": "Some rectangles are rhombuses and some are not, so those two overlap. A square is both a rectangle and a rhombus, and a shape that is both is a square, so squares fill exactly their common part."
+  },
+  {
+    "subject": "mat",
+    "topic": "Venn Diagram Relations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement best describes how the classes rivers, mountains and deserts are related?",
+    "options": [
+      "All three classes overlap, with some members common to all three",
+      "The three classes are completely separate from one another",
+      "Two classes are separate from each other, and both lie inside the third",
+      "Each pair of classes overlaps, but no member belongs to all three"
+    ],
+    "answer": 1,
+    "explanation": "No river is a mountain or a desert, and no mountain is a desert, so the three classes share no members."
+  },
+  {
+    "subject": "mat",
+    "topic": "Venn Diagram Relations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Think of the whole numbers that are even, the prime numbers and the multiples of 3. Which statement best describes how these three classes are related?",
+    "options": [
+      "All three classes overlap, with some members common to all three",
+      "Each pair of classes overlaps, but no member belongs to all three",
+      "The three classes are completely separate from one another",
+      "Two classes overlap, and the third lies inside their common part"
+    ],
+    "answer": 1,
+    "explanation": "2 is even and prime, 3 is prime and a multiple of 3, and 6 is even and a multiple of 3. A number in all three would be an even prime divisible by 3, and none exists, since 2 is the only even prime."
+  },
+  {
+    "subject": "mat",
+    "topic": "Venn Diagram Relations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In which of these groups is one class wholly inside a second, while the third class has nothing in common with either?",
+    "options": [
+      "Kathmandu, Nepal, Asia",
+      "Teachers, parents, singers",
+      "Roses, flowers, bricks",
+      "Sparrows, crows, birds"
+    ],
+    "answer": 2,
+    "explanation": "All roses are flowers, and bricks are neither. Kathmandu, Nepal, Asia are nested; teachers, parents, singers all overlap; sparrows and crows are separate classes inside birds."
+  },
+  {
+    "subject": "mat",
+    "topic": "Venn Diagram Relations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement best describes how the classes tigers, lions and animals are related?",
+    "options": [
+      "Each class lies wholly inside the next, like rings within rings",
+      "One class lies wholly inside a second, and the third is separate from both",
+      "Two classes are separate from each other, and both lie inside the third",
+      "Each pair of classes overlaps, but no member belongs to all three"
+    ],
+    "answer": 2,
+    "explanation": "No tiger is a lion, so those two classes are separate, but every tiger and every lion is an animal."
+  },
+  {
+    "subject": "mat",
+    "topic": "Logical Sequence of Words",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Arrange these words in a meaningful order: 1. Fruit, 2. Seed, 3. Flower, 4. Sapling, 5. Plant",
+    "options": [
+      "2, 4, 5, 3, 1",
+      "2, 5, 4, 3, 1",
+      "2, 4, 5, 1, 3",
+      "4, 2, 5, 3, 1"
+    ],
+    "answer": 0,
+    "explanation": "A seed grows into a sapling, the sapling into a plant, the plant bears flowers, and a flower turns into fruit."
+  },
+  {
+    "subject": "mat",
+    "topic": "Logical Sequence of Words",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In which order would these words appear in a dictionary? 1. Preserve, 2. Prestige, 3. Prescribe, 4. Pressure, 5. Present",
+    "options": [
+      "3, 5, 1, 4, 2",
+      "5, 3, 1, 4, 2",
+      "3, 5, 1, 2, 4",
+      "3, 1, 5, 4, 2"
+    ],
+    "answer": 0,
+    "explanation": "All begin with PRES. The fifth letters give c (Prescribe), e (Present, Preserve) and s (Pressure, Prestige). Then PRESEN comes before PRESER, and PRESS before PREST."
+  },
+  {
+    "subject": "mat",
+    "topic": "Logical Sequence of Words",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Put these stages of a college course in their natural order: 1. Result, 2. Admission, 3. Degree, 4. Examination, 5. Lectures",
+    "options": [
+      "2, 5, 4, 1, 3",
+      "2, 4, 5, 1, 3",
+      "2, 5, 4, 3, 1",
+      "5, 2, 4, 1, 3"
+    ],
+    "answer": 0,
+    "explanation": "A student is admitted, attends lectures, sits the examination, gets the result and is then awarded the degree."
+  },
+  {
+    "subject": "mat",
+    "topic": "Logical Sequence of Words",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Arrange these from the smallest to the largest: 1. Galaxy, 2. Moon, 3. Universe, 4. Planet, 5. Star",
+    "options": [
+      "2, 4, 5, 1, 3",
+      "4, 2, 5, 1, 3",
+      "2, 4, 1, 5, 3",
+      "2, 5, 4, 1, 3"
+    ],
+    "answer": 0,
+    "explanation": "A moon circles a planet, a planet circles a star, a galaxy holds many stars, and the universe holds all galaxies."
+  },
+  {
+    "subject": "mat",
+    "topic": "Logical Sequence of Words",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Arrange these levels of body organisation from the simplest to the most complex: 1. Organ, 2. Cell, 3. Organism, 4. Tissue, 5. Organ system",
+    "options": [
+      "2, 1, 4, 5, 3",
+      "4, 2, 1, 5, 3",
+      "2, 4, 1, 5, 3",
+      "2, 4, 5, 1, 3"
+    ],
+    "answer": 2,
+    "explanation": "Cells form tissues, tissues form organs, organs work together as organ systems, and the systems make up the organism."
+  },
+  {
+    "subject": "mat",
+    "topic": "Logical Sequence of Words",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If the words Candle, Canopy, Cancel, Cannon and Canteen are arranged as in a dictionary, which word comes fourth?",
+    "options": [
+      "Cannon",
+      "Canopy",
+      "Canteen",
+      "Candle"
+    ],
+    "answer": 1,
+    "explanation": "After CAN the next letters are c (Cancel), d (Candle), n (Cannon), o (Canopy) and t (Canteen), so the order is Cancel, Candle, Cannon, Canopy, Canteen."
+  },
+  {
+    "subject": "mat",
+    "topic": "Logical Sequence of Words",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Arrange these words in a meaningful order: 1. Pulp, 2. Tree, 3. Paper, 4. Wood, 5. Book",
+    "options": [
+      "2, 1, 4, 3, 5",
+      "2, 4, 1, 3, 5",
+      "4, 2, 1, 3, 5",
+      "2, 4, 3, 1, 5"
+    ],
+    "answer": 1,
+    "explanation": "A tree is cut for wood, the wood is pulped, the pulp is made into paper, and paper is bound into a book."
+  },
+  {
+    "subject": "mat",
+    "topic": "Logical Sequence of Words",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Arrange these units of computer memory from the smallest to the largest: 1. Kilobyte, 2. Byte, 3. Gigabyte, 4. Bit, 5. Megabyte",
+    "options": [
+      "2, 4, 1, 5, 3",
+      "4, 2, 5, 1, 3",
+      "4, 1, 2, 5, 3",
+      "4, 2, 1, 5, 3"
+    ],
+    "answer": 3,
+    "explanation": "8 bits make a byte, and each step after that is about a thousand times larger: kilobyte, megabyte, gigabyte."
+  },
+  {
+    "subject": "mat",
+    "topic": "Ranking and Arrangement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In a queue, Anil is 7th from the front. Bishal stands 4 places behind Anil and is 10th from the back. How many people are in the queue?",
+    "options": [
+      "21",
+      "19",
+      "24",
+      "20"
+    ],
+    "answer": 3,
+    "explanation": "Bishal is 7 + 4 = 11th from the front and 10th from the back, so the queue has 11 + 10 − 1 = 20 people."
+  },
+  {
+    "subject": "mat",
+    "topic": "Ranking and Arrangement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Gita, Hom, Indra, Jamuna, Kusum and Lok sit at equal gaps around a round table, facing the centre. Gita sits opposite Kusum. Hom sits immediately to the right of Gita, and Jamuna sits immediately to the left of Kusum. Lok does not sit next to Gita. Who sits immediately to the left of Indra?",
+    "options": [
+      "Lok",
+      "Gita",
+      "Kusum",
+      "Hom"
+    ],
+    "answer": 0,
+    "explanation": "Going round to Gita's left: Gita, Indra, Lok, Kusum, Jamuna, Hom. Hom (right of Gita) and Jamuna (left of Kusum) are fixed; Lok must take the seat not next to Gita, which leaves Indra on Gita's left and Lok on Indra's left."
+  },
+  {
+    "subject": "mat",
+    "topic": "Ranking and Arrangement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Seven friends sit in a row facing south. Sujan sits exactly in the middle, and Tika sits second to the left of Sujan. Rachana sits at one end, next to Tika. Bhawana sits immediately to the right of Prabin, and Ujjwal does not sit next to Sujan. Yasoda is the seventh friend. Who sits second to the right of Yasoda?",
+    "options": [
+      "Tika",
+      "Sujan",
+      "Prabin",
+      "Bhawana"
+    ],
+    "answer": 2,
+    "explanation": "Facing south, a person's left is east. From west to east the row is Ujjwal, Bhawana, Prabin, Sujan, Yasoda, Tika, Rachana. Two places to Yasoda's right (westward) is Prabin."
+  },
+  {
+    "subject": "mat",
+    "topic": "Ranking and Arrangement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Among six friends, Bikal is taller than Ganga but shorter than Asmita. Ganga is taller than Hira, and Hira is taller than Dikshya. Dikshya is taller than Chhiring. Who is the third tallest?",
+    "options": [
+      "Bikal",
+      "Ganga",
+      "Hira",
+      "Dikshya"
+    ],
+    "answer": 1,
+    "explanation": "The order from the tallest is Asmita, Bikal, Ganga, Hira, Dikshya, Chhiring, so Ganga is third."
+  },
+  {
+    "subject": "mat",
+    "topic": "Ranking and Arrangement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Five boxes, red, blue, green, yellow and white, are stacked one on top of another. The green box is just above the blue box. The red box is above the yellow box, with at least one box between them. The white box is neither at the bottom nor at the top, and the yellow box is not at the bottom. Which box is in the middle of the stack?",
+    "options": [
+      "White",
+      "Yellow",
+      "Green",
+      "Red"
+    ],
+    "answer": 1,
+    "explanation": "Red cannot be at the bottom (it is above yellow), and green is above blue, so blue is at the bottom with green on it. Of the top three places, red must be two above yellow, so yellow is 3rd, white 4th and red on top."
+  },
+  {
+    "subject": "mat",
+    "topic": "Ranking and Arrangement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a class of 50 students, Sita is 15th from the bottom in the merit list. Rina is placed 6 ranks below Sita. What is Rina's rank from the bottom?",
+    "options": [
+      "21st",
+      "9th",
+      "10th",
+      "42nd"
+    ],
+    "answer": 1,
+    "explanation": "Six ranks below Sita means nearer the bottom: 15 − 6 = 9th from the bottom. (From the top, Sita is 36th and Rina 42nd, and 50 − 42 + 1 = 9.)"
+  },
+  {
+    "subject": "mat",
+    "topic": "Ranking and Arrangement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Eight people, Anup, Bipana, Chetana, Dilip, Eliza, Gaurav, Hemlata and Ishan, sit at equal distances around a round table, facing the centre. Anup sits opposite Eliza. Bipana sits second to the left of Anup, and Gaurav sits immediately to the right of Bipana. Dilip sits immediately to the right of Eliza, and Ishan sits second to the left of Eliza. Hemlata does not sit next to Anup. Who sits opposite Chetana?",
+    "options": [
+      "Gaurav",
+      "Hemlata",
+      "Bipana",
+      "Dilip"
+    ],
+    "answer": 3,
+    "explanation": "Going round to the left from Anup: Anup, Gaurav, Bipana, Dilip, Eliza, Hemlata, Ishan, Chetana. Hemlata cannot take the seat beside Anup, so Chetana does, and the seat opposite her is Dilip's."
+  },
+  {
+    "subject": "mat",
+    "topic": "Ranking and Arrangement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "There are 4 people ahead of Kiran in a ticket line. Maya is the third person behind Kiran, and 6 people stand behind Maya. How many people are in the line?",
+    "options": [
+      "13",
+      "15",
+      "14",
+      "17"
+    ],
+    "answer": 2,
+    "explanation": "Kiran is 5th, Maya is 5 + 3 = 8th, and 6 more stand behind her, so the line has 8 + 6 = 14 people."
+  },
+  {
+    "subject": "mat",
+    "topic": "Ranking and Arrangement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Six buses, to Pokhara, Dharan, Butwal, Janakpur, Nepalgunj and Dhangadhi, leave a bus park one after another. The Janakpur bus leaves last, just after the Dhangadhi bus. The Butwal bus leaves two places after the Dharan bus, and the Nepalgunj bus leaves just before the Butwal bus. The Pokhara bus leaves before the Dharan bus. Which bus leaves third?",
+    "options": [
+      "Nepalgunj",
+      "Dharan",
+      "Butwal",
+      "Pokhara"
+    ],
+    "answer": 0,
+    "explanation": "Dhangadhi and Janakpur take places 5 and 6. Dharan, Nepalgunj, Butwal must be three places in a row with Pokhara before them, so the order is Pokhara, Dharan, Nepalgunj, Butwal, Dhangadhi, Janakpur."
+  },
+  {
+    "subject": "mat",
+    "topic": "Syllogism",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Statements: All glaciers are ice masses. No ice mass is warm. Conclusions: I. No warm thing is a glacier. II. Some ice masses are glaciers. Which is correct?",
+    "options": [
+      "Only I follows",
+      "Only II follows",
+      "Both I and II follow",
+      "Neither I nor II follows"
+    ],
+    "answer": 2,
+    "explanation": "Glaciers sit inside ice masses, which share nothing with warm things, so no warm thing is a glacier. Since glaciers exist and all are ice masses, some ice masses are glaciers."
+  },
+  {
+    "subject": "mat",
+    "topic": "Syllogism",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Statements: No athlete is a smoker. All boxers are smokers. Conclusions: I. No boxer is an athlete. II. Some smokers are not athletes. Which is correct?",
+    "options": [
+      "Both I and II follow",
+      "Only I follows",
+      "Only II follows",
+      "Neither I nor II follows"
+    ],
+    "answer": 0,
+    "explanation": "Boxers lie inside smokers, and smokers share nothing with athletes, so no boxer is an athlete. The boxers are smokers who are not athletes, so II also follows."
+  },
+  {
+    "subject": "mat",
+    "topic": "Syllogism",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Statements: All violinists are musicians. All violinists are teachers. Which conclusion definitely follows?",
+    "options": [
+      "Some musicians are teachers",
+      "All musicians are teachers",
+      "Some musicians are not teachers",
+      "All teachers are musicians"
+    ],
+    "answer": 0,
+    "explanation": "Every violinist is both a musician and a teacher, so those violinists are musicians who are teachers. Nothing tells us about musicians or teachers outside the violinists."
+  },
+  {
+    "subject": "mat",
+    "topic": "Syllogism",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Statements: Some lamps are not bulbs. Some bulbs are not wires. Conclusions: I. Some lamps are not wires. II. Some wires are bulbs. Which is correct?",
+    "options": [
+      "Only I follows",
+      "Neither I nor II follows",
+      "Only II follows",
+      "Both I and II follow"
+    ],
+    "answer": 1,
+    "explanation": "Two 'some ... not' statements give no link between lamps and wires, and nothing says any wire is a bulb. So neither conclusion is certain."
+  },
+  {
+    "subject": "mat",
+    "topic": "Syllogism",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Statement: Only students who hold a library card may borrow books from the college library. Conclusions: I. Ramesh, a student without a library card, cannot borrow books from it. II. Every student who holds a library card borrows books from it. Which is correct?",
+    "options": [
+      "Only II follows",
+      "Both I and II follow",
+      "Neither I nor II follows",
+      "Only I follows"
+    ],
+    "answer": 3,
+    "explanation": "Holding a card is required to borrow, so a student without one cannot borrow: I follows. The rule does not say card holders actually borrow, so II does not follow."
+  },
+  {
+    "subject": "mat",
+    "topic": "Syllogism",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Statements: All coins are metals. Some metals are magnets. No magnet is wooden. Conclusions: I. Some metals are not wooden. II. Some coins are magnets. Which is correct?",
+    "options": [
+      "Only II follows",
+      "Both I and II follow",
+      "Only I follows",
+      "Neither I nor II follows"
+    ],
+    "answer": 2,
+    "explanation": "The metals that are magnets cannot be wooden, so some metals are not wooden. The magnets among the metals need not include any coin, so II does not follow."
+  },
+  {
+    "subject": "mat",
+    "topic": "Syllogism",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Statements: No apple is a banana. No banana is a cherry. Conclusions: I. No apple is a cherry. II. Some apples are cherries. Which is correct?",
+    "options": [
+      "Neither I nor II follows",
+      "Either I or II follows",
+      "Only I follows",
+      "Only II follows"
+    ],
+    "answer": 1,
+    "explanation": "Two negative statements give no link between apples and cherries. But I and II contradict each other, so exactly one of them must be true: either I or II follows."
+  },
+  {
+    "subject": "mat",
+    "topic": "Syllogism",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Statements: All kettles are vessels. No vessel is a spoon. Which of these could be true without going against the statements?",
+    "options": [
+      "Some kettles are spoons",
+      "All vessels are kettles",
+      "Some spoons are kettles",
+      "All spoons are vessels"
+    ],
+    "answer": 1,
+    "explanation": "Kettles lie inside vessels and spoons are outside vessels, so no kettle can be a spoon and no spoon a vessel. Nothing stops the vessels from being exactly the kettles, so 'All vessels are kettles' is possible."
+  },
+  {
+    "subject": "mat",
+    "topic": "Syllogism",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Statements: All pilots are swimmers. Some doctors are pilots. Which of these conclusions does NOT follow?",
+    "options": [
+      "Some doctors are swimmers",
+      "All doctors are swimmers",
+      "Some swimmers are doctors",
+      "Some pilots are doctors"
+    ],
+    "answer": 1,
+    "explanation": "The doctors who are pilots are swimmers, so some doctors are swimmers and some swimmers are doctors, and 'some pilots are doctors' just turns the second statement round. Doctors who are not pilots may not swim."
+  },
+  {
+    "subject": "mat",
+    "topic": "Letter Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The English alphabet is written in reverse order, from Z to A. Which letter is 8th to the right of the 15th letter from the left?",
+    "options": [
+      "D",
+      "T",
+      "E",
+      "C"
+    ],
+    "answer": 0,
+    "explanation": "In the reversed alphabet the 15th letter from the left is L, and 8 places to its right is the 23rd letter from the left, which is D (Z, Y, X, ... count 23)."
+  },
+  {
+    "subject": "mat",
+    "topic": "Letter Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In the word CHAMPION, how many pairs of letters have as many letters between them in the word as they have between them in the alphabet, counting in either direction?",
+    "options": [
+      "2",
+      "4",
+      "1",
+      "3"
+    ],
+    "answer": 3,
+    "explanation": "The pairs are C–A (one letter between in both), H–N (five letters between in both) and O–N (neighbours in both), so there are 3."
+  },
+  {
+    "subject": "mat",
+    "topic": "Letter Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What comes next in the series A, Z, B, Y, D, W, G, T, ?",
+    "options": [
+      "P",
+      "J",
+      "K",
+      "L"
+    ],
+    "answer": 2,
+    "explanation": "Two series alternate. A, B, D, G move forward by 1, 2, 3, so the next is G + 4 = K. (Z, Y, W, T move back by 1, 2, 3 and would continue with P after that.)"
+  },
+  {
+    "subject": "mat",
+    "topic": "Letter Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Find the next group in the series: AZY, BXW, CVU, ?",
+    "options": [
+      "DUT",
+      "DTR",
+      "ETS",
+      "DTS"
+    ],
+    "answer": 3,
+    "explanation": "The first letters go A, B, C, D. The other two letters run backwards in pairs, ZY, XW, VU, so the next pair is TS. The group is DTS."
+  },
+  {
+    "subject": "mat",
+    "topic": "Letter Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which pair comes next? CX, FU, IR, LO, ?",
+    "options": [
+      "OL",
+      "OM",
+      "NL",
+      "PL"
+    ],
+    "answer": 0,
+    "explanation": "The first letters move 3 places forward (C, F, I, L, O) and the second letters 3 places back (X, U, R, O, L). So the next pair is OL."
+  },
+  {
+    "subject": "mat",
+    "topic": "Letter Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which letter of the English alphabet lies exactly midway between the 9th letter from the left and the 4th letter from the right?",
+    "options": [
+      "O",
+      "Q",
+      "P",
+      "N"
+    ],
+    "answer": 2,
+    "explanation": "The 9th letter from the left is I (9) and the 4th from the right is W (23). Midway is position (9 + 23) ÷ 2 = 16, which is P."
+  },
+  {
+    "subject": "mat",
+    "topic": "Letter Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If the letters of the word STREAM are arranged in alphabetical order, which letter will be third from the right end?",
+    "options": [
+      "M",
+      "R",
+      "S",
+      "E"
+    ],
+    "answer": 1,
+    "explanation": "In alphabetical order the letters are A, E, M, R, S, T. Counting from the right: T, S, R, so the third is R."
+  },
+  {
+    "subject": "mat",
+    "topic": "Letter Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "How many vowels lie between the 4th and the 22nd letters of the English alphabet, not counting these two letters?",
+    "options": [
+      "4",
+      "3",
+      "5",
+      "2"
+    ],
+    "answer": 0,
+    "explanation": "The 4th letter is D and the 22nd is V. Between them come E, I, O and U, so there are 4 vowels."
+  },
+  {
+    "subject": "mat",
+    "topic": "Calendar",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "On which day of the week did 2 October 1869 fall?",
+    "options": [
+      "Saturday",
+      "Friday",
+      "Sunday",
+      "Thursday"
+    ],
+    "answer": 0,
+    "explanation": "Up to the end of 1868: 1600 years give 0 odd days, the next 200 years give 3, and 68 years with 17 leap years give 68 + 17 = 85, which is 1, so 4 in all. From 1 January to 2 October 1869 there are 275 days, which is 2 odd days. 4 + 2 = 6 odd days, which means Saturday."
+  },
+  {
+    "subject": "mat",
+    "topic": "Calendar",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "1 January 2024 was a Monday. How many Mondays were there in the year 2024?",
+    "options": [
+      "52",
+      "53",
+      "54",
+      "51"
+    ],
+    "answer": 1,
+    "explanation": "2024 is a leap year with 366 days = 52 weeks + 2 days. The two extra days are the first two days of the year, Monday and Tuesday, so there were 53 Mondays."
+  },
+  {
+    "subject": "mat",
+    "topic": "Calendar",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The 3rd of a month is a Sunday. What day of the week is the 27th of the same month?",
+    "options": [
+      "Tuesday",
+      "Thursday",
+      "Monday",
+      "Wednesday"
+    ],
+    "answer": 3,
+    "explanation": "The 27th is 24 days after the 3rd, and 24 = 3 weeks + 3 days. Three days after Sunday is Wednesday."
+  },
+  {
+    "subject": "mat",
+    "topic": "Calendar",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A shopkeeper wants to reuse his 2023 wall calendar. In which later year will every date fall on exactly the same day of the week as in 2023, so that the old calendar fits again?",
+    "options": [
+      "2029",
+      "2034",
+      "2028",
+      "2033"
+    ],
+    "answer": 1,
+    "explanation": "2023 is not a leap year and began on a Sunday. Adding 1 odd day per ordinary year and 2 per leap year: 2023–2028 give 1 + 2 + 1 + 1 + 1 + 2 = 8, and 2029–2033 give 1 + 1 + 1 + 2 + 1 = 6, a total of 14 = 0 mod 7, and 2034 is an ordinary year. So 2034."
+  },
+  {
+    "subject": "mat",
+    "topic": "Calendar",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If 1 March of a year is a Wednesday, what day of the week is 1 June of the same year?",
+    "options": [
+      "Wednesday",
+      "Friday",
+      "Thursday",
+      "Tuesday"
+    ],
+    "answer": 2,
+    "explanation": "From 1 March to 1 June there are 31 + 30 + 31 = 92 days, and 92 = 13 weeks + 1 day. One day after Wednesday is Thursday."
+  },
+  {
+    "subject": "mat",
+    "topic": "Clock",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is the smaller angle between the hour hand and the minute hand of a clock at 4:50?",
+    "options": [
+      "$145^\\circ$",
+      "$160^\\circ$",
+      "$175^\\circ$",
+      "$155^\\circ$"
+    ],
+    "answer": 3,
+    "explanation": "The hour hand is at $4 \\times 30 + 50 \\times 0.5 = 145^\\circ$ and the minute hand at $50 \\times 6 = 300^\\circ$. The gap is $155^\\circ$."
+  },
+  {
+    "subject": "mat",
+    "topic": "Clock",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "At 11:20, how many degrees apart are the two hands of a clock, measuring the smaller angle?",
+    "options": [
+      "$130^\\circ$",
+      "$150^\\circ$",
+      "$220^\\circ$",
+      "$140^\\circ$"
+    ],
+    "answer": 3,
+    "explanation": "Hour hand: $11 \\times 30 + 20 \\times 0.5 = 340^\\circ$; minute hand: $20 \\times 6 = 120^\\circ$. The difference is $220^\\circ$, so the smaller angle is $360^\\circ - 220^\\circ = 140^\\circ$."
+  },
+  {
+    "subject": "mat",
+    "topic": "Clock",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "At what time between 7 o'clock and 8 o'clock do the two hands of a clock point in exactly opposite directions?",
+    "options": [
+      "$38\\frac{2}{11}$ minutes past 7",
+      "$5\\frac{5}{6}$ minutes past 7",
+      "$5\\frac{5}{11}$ minutes past 7",
+      "$54\\frac{6}{11}$ minutes past 7"
+    ],
+    "answer": 2,
+    "explanation": "At 7:00 the minute hand is $210^\\circ$ behind the hour hand and gains $5.5^\\circ$ a minute. To be $180^\\circ$ apart it must gain $30^\\circ$: $30 \\div 5.5 = 5\\frac{5}{11}$ minutes."
+  },
+  {
+    "subject": "mat",
+    "topic": "Clock",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A clock strikes once at 1 o'clock, twice at 2 o'clock and so on up to 12 times at 12 o'clock, and it also strikes once at every half hour. How many times does it strike in a full day of 24 hours?",
+    "options": [
+      "180",
+      "156",
+      "168",
+      "204"
+    ],
+    "answer": 0,
+    "explanation": "Hourly strikes in 12 hours: 1 + 2 + ... + 12 = 78, so 156 in 24 hours. There are 24 half-hour strikes, giving 156 + 24 = 180."
+  },
+  {
+    "subject": "mat",
+    "topic": "Clock",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Through how many degrees does the minute hand of a clock turn from 1:10 to 1:55?",
+    "options": [
+      "$225^\\circ$",
+      "$300^\\circ$",
+      "$270^\\circ$",
+      "$22\\frac{1}{2}^\\circ$"
+    ],
+    "answer": 2,
+    "explanation": "The minute hand turns $6^\\circ$ each minute, and 45 minutes pass, so it turns $45 \\times 6 = 270^\\circ$."
+  }
+]

@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "mat",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Six terms of a series are given, the last one missing: 6, 24, 60, 120, 210, ?. Which number completes it?",
+    "options": [
+      "330",
+      "324",
+      "336",
+      "343"
+    ],
+    "answer": 2,
+    "explanation": "Each term is $n^3 - n$ for n = 2, 3, 4, 5, 6 (for example $5^3 - 5 = 120$). The next term is $7^3 - 7 = 336$."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two operations take turns to build the series 4, 12, 7, 21, 16, 48. What is its seventh term?",
+    "options": [
+      "43",
+      "96",
+      "53",
+      "41"
+    ],
+    "answer": 0,
+    "explanation": "The steps alternate: multiply by 3, then subtract 5 (4 × 3 = 12, 12 − 5 = 7, 7 × 3 = 21, ...). After 48 comes a subtraction: 48 − 5 = 43."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The series 1, 50, 3, 45, 7, 40, 15, ? is made of two series written alternately. What replaces the question mark?",
+    "options": [
+      "31",
+      "35",
+      "30",
+      "36"
+    ],
+    "answer": 1,
+    "explanation": "The odd places run 1, 3, 7, 15 (double and add 1) and the even places run 50, 45, 40 (subtract 5). The missing term is in an even place, so it is 40 − 5 = 35."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Find the next number in the series 2, 3, 10, 15, 26, 35, ?",
+    "options": [
+      "48",
+      "51",
+      "50",
+      "47"
+    ],
+    "answer": 2,
+    "explanation": "The terms are $n^2 + 1$ for odd n and $n^2 - 1$ for even n: 1+1, 4−1, 9+1, 16−1, 25+1, 36−1. Next is $7^2 + 1 = 50$."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "One term is missing from the series 2, 4, 10, 28, __, 244. Every term comes from the one before it by the same two steps. What is the missing term?",
+    "options": [
+      "76",
+      "82",
+      "80",
+      "84"
+    ],
+    "answer": 1,
+    "explanation": "Each term is three times the one before minus 2: 2 × 3 − 2 = 4, 4 × 3 − 2 = 10, 10 × 3 − 2 = 28, so the missing term is 28 × 3 − 2 = 82 (and 82 × 3 − 2 = 244)."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In the series 2, 5, 13, 35, 89, 233 each term is formed from the two terms before it by one rule, but one term has been written wrongly. Which one?",
+    "options": [
+      "13",
+      "89",
+      "35",
+      "233"
+    ],
+    "answer": 2,
+    "explanation": "The rule is: next term = 3 × (previous term) − (the term before that): 3 × 5 − 2 = 13, 3 × 13 − 5 = 34, 3 × 34 − 13 = 89, 3 × 89 − 34 = 233. So 35 should be 34."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "What comes next in the series 1, 2, 4, 7, 28, 33, 198, ?",
+    "options": [
+      "205",
+      "1386",
+      "204",
+      "211"
+    ],
+    "answer": 0,
+    "explanation": "The steps are +1, ×2, +3, ×4, +5, ×6, so the next step is +7: 198 + 7 = 205."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Each term of the series 23, 28, 38, 49, 62, ? is made from the one before it using its digits. What is the next term?",
+    "options": [
+      "70",
+      "77",
+      "74",
+      "68"
+    ],
+    "answer": 0,
+    "explanation": "Each term is the previous term plus the sum of its digits: 23 + 5 = 28, 28 + 10 = 38, 38 + 11 = 49, 49 + 13 = 62, and 62 + 8 = 70."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which number continues the series 3, 8, 24, 48, 120, ?",
+    "options": [
+      "143",
+      "168",
+      "195",
+      "224"
+    ],
+    "answer": 1,
+    "explanation": "The terms are one less than the squares of the primes 2, 3, 5, 7, 11. The next prime is 13, so the term is $13^2 - 1 = 168$."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Each term of 1, 2, 5, 12, 29, 70 from the third on depends on the two terms before it. Which number follows 70?",
+    "options": [
+      "140",
+      "157",
+      "171",
+      "169"
+    ],
+    "answer": 3,
+    "explanation": "Each term is twice the previous term plus the term before that: 2 × 2 + 1 = 5, 2 × 5 + 2 = 12, ..., 2 × 70 + 29 = 169."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Look at the gaps between neighbouring terms of 7, 10, 16, 28, 52 and extend the series by one term. The new term is",
+    "options": [
+      "100",
+      "76",
+      "104",
+      "96"
+    ],
+    "answer": 0,
+    "explanation": "The gaps 3, 6, 12, 24 double each time, so the next gap is 48 and the term is 52 + 48 = 100."
+  },
+  {
+    "subject": "mat",
+    "topic": "Analogy",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The pairs 2 : 9 and 3 : 28 follow the same rule. By that rule, 5 is to",
+    "options": [
+      "125",
+      "126",
+      "124",
+      "136"
+    ],
+    "answer": 1,
+    "explanation": "Each number is cubed and 1 is added: $2^3 + 1 = 9$, $3^3 + 1 = 28$, so 5 gives $5^3 + 1 = 126$."
+  },
+  {
+    "subject": "mat",
+    "topic": "Analogy",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The pairs 6 : 35 and 8 : 63 follow one rule. Using the same rule, 11 is to",
+    "options": [
+      "121",
+      "99",
+      "132",
+      "120"
+    ],
+    "answer": 3,
+    "explanation": "Each number is squared and 1 is taken away: 36 − 1 = 35, 64 − 1 = 63, so 11 gives 121 − 1 = 120."
+  },
+  {
+    "subject": "mat",
+    "topic": "Analogy",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If 4 : 24 and 5 : 120 are related in the same way, then 6 is related to",
+    "options": [
+      "216",
+      "240",
+      "600",
+      "720"
+    ],
+    "answer": 3,
+    "explanation": "The second number is the factorial of the first: 4! = 24, 5! = 120, so 6! = 720."
+  },
+  {
+    "subject": "mat",
+    "topic": "Analogy",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "16 is to 20 as 25 is to 30. In the same way, 49 is to",
+    "options": [
+      "54",
+      "56",
+      "63",
+      "64"
+    ],
+    "answer": 1,
+    "explanation": "The square root of the number is added to it: 16 + 4 = 20, 25 + 5 = 30, so 49 + 7 = 56."
+  },
+  {
+    "subject": "mat",
+    "topic": "Analogy",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which pair has the same relation as 6 : 222?",
+    "options": [
+      "4 : 64",
+      "5 : 130",
+      "3 : 36",
+      "7 : 351"
+    ],
+    "answer": 1,
+    "explanation": "In 6 : 222 the second number is $6^3 + 6$. Only 5 : 130 fits, since $5^3 + 5 = 130$ (while $7^3 + 7 = 350$, not 351)."
+  },
+  {
+    "subject": "mat",
+    "topic": "Odd One Out",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Three of the numbers 15, 35, 91 and 143 share a property that the fourth does not. Which is the odd one?",
+    "options": [
+      "91",
+      "15",
+      "35",
+      "143"
+    ],
+    "answer": 0,
+    "explanation": "15 = 3 × 5, 35 = 5 × 7 and 143 = 11 × 13 are products of two consecutive primes. 91 = 7 × 13, and 7 and 13 are not consecutive primes."
+  },
+  {
+    "subject": "mat",
+    "topic": "Odd One Out",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In three of these number pairs the second number comes from the first by the same rule. Which pair is different?",
+    "options": [
+      "(9, 81)",
+      "(4, 20)",
+      "(6, 42)",
+      "(7, 56)"
+    ],
+    "answer": 0,
+    "explanation": "In the others the second number is n(n + 1): 4 × 5 = 20, 6 × 7 = 42, 7 × 8 = 56. By that rule 9 would give 90, not 81."
+  },
+  {
+    "subject": "mat",
+    "topic": "Odd One Out",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Three of the numbers 433, 541, 721 and 813 have the same digit sum. The number whose digit sum differs is",
+    "options": [
+      "433",
+      "541",
+      "721",
+      "813"
+    ],
+    "answer": 3,
+    "explanation": "The digits of 433, 541 and 721 add up to 10 each; the digits of 813 add up to 12."
+  },
+  {
+    "subject": "mat",
+    "topic": "Odd One Out",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Three of the numbers 64, 729, 4096 and 1024 are both perfect squares and perfect cubes. Which one is not?",
+    "options": [
+      "64",
+      "729",
+      "4096",
+      "1024"
+    ],
+    "answer": 3,
+    "explanation": "$64 = 8^2 = 4^3$, $729 = 27^2 = 9^3$ and $4096 = 64^2 = 16^3$, but $1024 = 32^2$ is not a cube ($10^3 = 1000$, $11^3 = 1331$)."
+  },
+  {
+    "subject": "mat",
+    "topic": "Odd One Out",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Find the odd pair out: (8, 3), (27, 4), (64, 5), (125, 7).",
+    "options": [
+      "(8, 3)",
+      "(27, 4)",
+      "(64, 5)",
+      "(125, 7)"
+    ],
+    "answer": 3,
+    "explanation": "In each pair the second number is one more than the cube root of the first: 2 + 1, 3 + 1, 4 + 1. For 125 it should be 5 + 1 = 6, not 7."
+  },
+  {
+    "subject": "mat",
+    "topic": "Odd One Out",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which group of numbers does not follow the pattern of the other three?",
+    "options": [
+      "(2, 4, 8)",
+      "(4, 12, 36)",
+      "(3, 9, 27)",
+      "(5, 25, 125)"
+    ],
+    "answer": 1,
+    "explanation": "The others are a number, its square and its cube (for example 3, 9, 27). For 4 that would be 4, 16, 64."
+  },
+  {
+    "subject": "mat",
+    "topic": "Simple and Compound Interest",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "What is the simple interest on Rs. 5,000 at 8% per year for 3 years?",
+    "options": [
+      "Rs. 400",
+      "Rs. 6,200",
+      "Rs. 1,200",
+      "Rs. 1,500"
+    ],
+    "answer": 2,
+    "explanation": "Simple interest = P × R × T ÷ 100 = 5000 × 8 × 3 ÷ 100 = Rs. 1,200."
+  },
+  {
+    "subject": "mat",
+    "topic": "Simple and Compound Interest",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is the compound interest on Rs. 10,000 for 2 years at 10% per year, compounded yearly?",
+    "options": [
+      "Rs. 2,100",
+      "Rs. 2,000",
+      "Rs. 12,100",
+      "Rs. 2,200"
+    ],
+    "answer": 0,
+    "explanation": "Amount = 10000 × 1.1 × 1.1 = Rs. 12,100, so the compound interest is 12100 − 10000 = Rs. 2,100."
+  },
+  {
+    "subject": "mat",
+    "topic": "Simple and Compound Interest",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "On Rs. 8,000 at 5% per year for 2 years, by how much does the compound interest (compounded yearly) exceed the simple interest?",
+    "options": [
+      "Rs. 40",
+      "Rs. 10",
+      "Rs. 20",
+      "Rs. 80"
+    ],
+    "answer": 2,
+    "explanation": "Simple interest = Rs. 800. Amount at compound interest = 8000 × 1.05 × 1.05 = Rs. 8,820, so compound interest = Rs. 820. The difference is Rs. 20."
+  },
+  {
+    "subject": "mat",
+    "topic": "Simple and Compound Interest",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A sum of money doubles itself in 8 years at simple interest. What is the rate of interest per year?",
+    "options": [
+      "8%",
+      "10%",
+      "16%",
+      "12.5%"
+    ],
+    "answer": 3,
+    "explanation": "Doubling means the interest equals the principal: P × R × 8 ÷ 100 = P, so R = 100 ÷ 8 = 12.5%."
+  },
+  {
+    "subject": "mat",
+    "topic": "Simple and Compound Interest",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A sum grows to Rs. 7,260 in 2 years at 10% per year compound interest, compounded yearly. What was the sum?",
+    "options": [
+      "Rs. 6,050",
+      "Rs. 6,000",
+      "Rs. 6,600",
+      "Rs. 5,808"
+    ],
+    "answer": 1,
+    "explanation": "Principal = 7260 ÷ (1.1 × 1.1) = 7260 ÷ 1.21 = Rs. 6,000."
+  },
+  {
+    "subject": "mat",
+    "topic": "Ages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The product of the present ages of two brothers is 320, and the elder is 4 years older than the younger. How old is the elder brother?",
+    "options": [
+      "16 years",
+      "24 years",
+      "20 years",
+      "18 years"
+    ],
+    "answer": 2,
+    "explanation": "If the elder is x, then x(x − 4) = 320, which gives x = 20 (20 × 16 = 320)."
+  },
+  {
+    "subject": "mat",
+    "topic": "Averages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A batsman has an average of 32 runs over 10 innings. How many runs must he score in the 11th innings to raise his average by 4?",
+    "options": [
+      "76",
+      "36",
+      "44",
+      "72"
+    ],
+    "answer": 0,
+    "explanation": "He needs a total of 36 × 11 = 396 runs and has 32 × 10 = 320, so he must score 396 − 320 = 76."
+  },
+  {
+    "subject": "mat",
+    "topic": "Profit and Loss",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The loss on an article sold for Rs. 640 equals the profit when it is sold for Rs. 800. What is the profit per cent if it is sold for Rs. 900?",
+    "options": [
+      "25%",
+      "20%",
+      "12.5%",
+      "22.5%"
+    ],
+    "answer": 0,
+    "explanation": "Cost − 640 = 800 − cost, so the cost is Rs. 720. Selling at Rs. 900 gives a profit of 180, which is 180 ÷ 720 = 25%."
+  },
+  {
+    "subject": "mat",
+    "topic": "Time and Work",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "12 men or 18 women can finish a job in 14 days. In how many days will 8 men and 16 women together finish it?",
+    "options": [
+      "8 days",
+      "7 days",
+      "9 days",
+      "12 days"
+    ],
+    "answer": 2,
+    "explanation": "12 men do the work of 18 women, so 8 men = 12 women, and the team equals 28 women. The job is 18 × 14 = 252 woman-days, so it takes 252 ÷ 28 = 9 days."
+  },
+  {
+    "subject": "mat",
+    "topic": "Speed and Distance",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A train passes a man standing on a platform in 12 seconds and passes the whole 240 m platform in 24 seconds. What is its speed?",
+    "options": [
+      "36 km/h",
+      "20 km/h",
+      "54 km/h",
+      "72 km/h"
+    ],
+    "answer": 3,
+    "explanation": "The extra 12 seconds are spent covering the 240 m platform, so the speed is 20 m/s = 20 × 18 ÷ 5 = 72 km/h."
+  },
+  {
+    "subject": "mat",
+    "topic": "Ratio and Proportion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Rs. 2,100 is divided among A, B and C so that A gets half as much as B, and B gets half as much as C. What is C's share?",
+    "options": [
+      "Rs. 1,050",
+      "Rs. 700",
+      "Rs. 840",
+      "Rs. 1,200"
+    ],
+    "answer": 3,
+    "explanation": "A : B : C = 1 : 2 : 4, so C gets 4/7 of 2100 = Rs. 1,200."
+  },
+  {
+    "subject": "mat",
+    "topic": "Percentage",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "One student scores 30% of the full marks and fails by 15 marks. Another scores 40% and gets 35 marks more than the pass mark. What is the pass mark?",
+    "options": [
+      "150",
+      "200",
+      "165",
+      "175"
+    ],
+    "answer": 2,
+    "explanation": "0.3M + 15 = 0.4M − 35 gives 0.1M = 50, so the full marks M = 500 and the pass mark = 150 + 15 = 165."
+  },
+  {
+    "subject": "mat",
+    "topic": "Mathematical Operations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If P means '+', Q means '−', R means '×' and S means '÷', what is the value of 36 S 4 P 8 R 3 Q 5?",
+    "options": [
+      "46",
+      "28",
+      "22",
+      "32"
+    ],
+    "answer": 1,
+    "explanation": "The expression is 36 ÷ 4 + 8 × 3 − 5 = 9 + 24 − 5 = 28."
+  },
+  {
+    "subject": "mat",
+    "topic": "Mathematical Operations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If a ★ b = $a^2 - ab + b^2$, find the value of (2 ★ 1) ★ 2.",
+    "options": [
+      "5",
+      "13",
+      "7",
+      "9"
+    ],
+    "answer": 2,
+    "explanation": "2 ★ 1 = 4 − 2 + 1 = 3, and then 3 ★ 2 = 9 − 6 + 4 = 7."
+  },
+  {
+    "subject": "mat",
+    "topic": "Mathematical Operations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If a # b means (a + b) ÷ (a − b), what is the value of (6 # 4) # 1?",
+    "options": [
+      "5",
+      "0.75",
+      "1.5",
+      "2.5"
+    ],
+    "answer": 2,
+    "explanation": "6 # 4 = 10 ÷ 2 = 5, and then 5 # 1 = 6 ÷ 4 = 1.5."
+  },
+  {
+    "subject": "mat",
+    "topic": "Mathematical Operations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which two signs must be interchanged to make the statement 6 + 4 × 8 − 12 ÷ 2 = 26 correct?",
+    "options": [
+      "− and ÷",
+      "+ and −",
+      "+ and ×",
+      "× and ÷"
+    ],
+    "answer": 2,
+    "explanation": "Swapping + and × gives 6 × 4 + 8 − 12 ÷ 2 = 24 + 8 − 6 = 26. The other swaps do not give 26."
+  },
+  {
+    "subject": "mat",
+    "topic": "Mathematical Operations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If 3 * 4 = 25 and 5 * 12 = 169, then 6 * 8 equals",
+    "options": [
+      "196",
+      "48",
+      "14",
+      "100"
+    ],
+    "answer": 3,
+    "explanation": "Here a * b = $a^2 + b^2$: 9 + 16 = 25 and 25 + 144 = 169. So 6 * 8 = 36 + 64 = 100."
+  },
+  {
+    "subject": "mat",
+    "topic": "Mathematical Operations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Given 6 ◆ 2 = 32, 5 ◆ 3 = 16 and 7 ◆ 1 = 48, find 9 ◆ 4.",
+    "options": [
+      "52",
+      "97",
+      "45",
+      "65"
+    ],
+    "answer": 3,
+    "explanation": "The rule is a ◆ b = (a + b)(a − b) = $a^2 - b^2$: 36 − 4 = 32, 25 − 9 = 16, 49 − 1 = 48. So 9 ◆ 4 = 81 − 16 = 65."
+  },
+  {
+    "subject": "mat",
+    "topic": "Mathematical Operations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "'a & b' means a is greater than b, 'a % b' means a is less than b, and 'a @ b' means a is equal to b. If x & y, y @ z and z & w, which of these must be true?",
+    "options": [
+      "w & x",
+      "x & w",
+      "x @ w",
+      "w & y"
+    ],
+    "answer": 1,
+    "explanation": "The statements say x > y, y = z and z > w, so x > y = z > w and therefore x > w, written x & w."
+  },
+  {
+    "subject": "mat",
+    "topic": "Mathematical Operations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which set of signs, placed in the blanks in the order given, makes the statement 18 _ 6 _ 4 _ 2 = 10 true?",
+    "options": [
+      "÷, ×, −",
+      "×, ÷, +",
+      "−, ×, ÷",
+      "+, ÷, ×"
+    ],
+    "answer": 0,
+    "explanation": "18 ÷ 6 × 4 − 2 = 3 × 4 − 2 = 10. The other sets give 29, 6 and 21."
+  },
+  {
+    "subject": "mat",
+    "topic": "Mathematical Operations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If a ∆ b = 2a + 3b, for what value of x is x ∆ 4 equal to (4 ∆ x) + 6?",
+    "options": [
+      "2",
+      "6",
+      "−2",
+      "−6"
+    ],
+    "answer": 2,
+    "explanation": "x ∆ 4 = 2x + 12 and 4 ∆ x = 8 + 3x. So 2x + 12 = 3x + 14, which gives x = −2."
+  },
+  {
+    "subject": "mat",
+    "topic": "Mathematical Operations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In a certain code 4 → 18, 6 → 38 and 7 → 51. Following the same rule, 9 → ?",
+    "options": [
+      "81",
+      "79",
+      "85",
+      "83"
+    ],
+    "answer": 3,
+    "explanation": "Each number is squared and 2 is added: 16 + 2 = 18, 36 + 2 = 38, 49 + 2 = 51. So 9 gives 81 + 2 = 83."
+  },
+  {
+    "subject": "mat",
+    "topic": "Mathematical Operations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If a ⊙ b stands for the remainder left when a is divided by b, what is the value of [(47 ⊙ 5) ⊙ 2] + (29 ⊙ 6)?",
+    "options": [
+      "7",
+      "5",
+      "2",
+      "6"
+    ],
+    "answer": 1,
+    "explanation": "47 ⊙ 5 = 2, then 2 ⊙ 2 = 0, and 29 ⊙ 6 = 5. The total is 0 + 5 = 5."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Grid Puzzles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The numbers in each row follow the same rule. Row 1: 2, 3, 13. Row 2: 4, 1, 17. Row 3: 3, 3, 18. Row 4: 5, 2, ?. What replaces the question mark?",
+    "options": [
+      "29",
+      "27",
+      "21",
+      "49"
+    ],
+    "answer": 0,
+    "explanation": "The third number is the sum of the squares of the first two: 4 + 9 = 13, 16 + 1 = 17, 9 + 9 = 18, so 25 + 4 = 29."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Grid Puzzles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Each row of numbers below is built by one rule: (6, 4, 20), (9, 3, 24), (2, 8, 20), (8, 7, ?). Find the missing number.",
+    "options": [
+      "56",
+      "30",
+      "28",
+      "49"
+    ],
+    "answer": 1,
+    "explanation": "The third number is twice the sum of the first two: 2 × 10 = 20, 2 × 12 = 24, 2 × 10 = 20, so 2 × 15 = 30."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Grid Puzzles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a table the rows read 4, 5, 11; 6, 3, 9; 8, 2, 6; and 7, 4, ?. All rows follow the same rule. What is the missing number?",
+    "options": [
+      "28",
+      "11",
+      "15",
+      "17"
+    ],
+    "answer": 3,
+    "explanation": "The third number is the product of the first two minus their sum: 20 − 9 = 11, 18 − 9 = 9, 16 − 10 = 6, so 28 − 11 = 17."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Grid Puzzles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In each row the middle number is formed from the two outer numbers. Row 1: 4, 10, 5. Row 2: 6, 21, 7. Row 3: 8, ?, 9. What is the middle number of row 3?",
+    "options": [
+      "36",
+      "17",
+      "72",
+      "34"
+    ],
+    "answer": 0,
+    "explanation": "The middle number is half the product of the outer two: 4 × 5 ÷ 2 = 10, 6 × 7 ÷ 2 = 21, so 8 × 9 ÷ 2 = 36."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Grid Puzzles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A grid has four columns. Column 1 reads 1, 4, 25 from top to bottom; column 2 reads 5, 2, 49; column 3 reads 3, 3, 36; column 4 reads 2, 6, ?. Which number completes column 4?",
+    "options": [
+      "40",
+      "48",
+      "12",
+      "64"
+    ],
+    "answer": 3,
+    "explanation": "In each column the bottom number is the square of the sum of the two above it: $(1+4)^2 = 25$, $(5+2)^2 = 49$, $(3+3)^2 = 36$, so $(2+6)^2 = 64$."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Grid Puzzles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In a 3 × 3 square of numbers, every row, column and diagonal has the same total. The top row is 2, 7, 6, the middle row is 9, 5, 1, and the bottom row is 4, ?, 8. What is the missing number?",
+    "options": [
+      "3",
+      "1",
+      "5",
+      "6"
+    ],
+    "answer": 0,
+    "explanation": "Each line totals 2 + 7 + 6 = 15, so the bottom row needs 15 − 4 − 8 = 3. The middle column 7 + 5 + 3 = 15 confirms it."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Grid Puzzles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Row 1: 16, 4, 2. Row 2: 81, 9, 3. Row 3: 625, 25, ?. Each row follows the same rule. What is the missing number?",
+    "options": [
+      "5",
+      "25",
+      "15",
+      "125"
+    ],
+    "answer": 0,
+    "explanation": "Each number is the square root of the one before it: √16 = 4, √4 = 2; √81 = 9, √9 = 3; so √25 = 5."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Grid Puzzles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Find the missing number. The rows are (9, 4, 25), (12, 5, 49), (10, 2, 64) and (15, 9, ?), and all follow one rule.",
+    "options": [
+      "24",
+      "144",
+      "36",
+      "6"
+    ],
+    "answer": 2,
+    "explanation": "The third number is the square of the difference of the first two: $5^2 = 25$, $7^2 = 49$, $8^2 = 64$, so $6^2 = 36$."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Grid Puzzles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A table has the rows 2, 3, 8; 3, 2, 9; 2, 5, 32; and 4, 3, ?. The same rule holds in every row. What is the last number?",
+    "options": [
+      "81",
+      "12",
+      "48",
+      "64"
+    ],
+    "answer": 3,
+    "explanation": "The third number is the first raised to the power of the second: $2^3 = 8$, $3^2 = 9$, $2^5 = 32$, so $4^3 = 64$."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Grid Puzzles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In the grid below, the three numbers in every column add up to the same total. Top row: 9, 4, 7. Middle row: 3, 8, ?. Bottom row: 6, 6, 5. What is the missing number?",
+    "options": [
+      "6",
+      "4",
+      "8",
+      "2"
+    ],
+    "answer": 0,
+    "explanation": "The first column adds up to 9 + 3 + 6 = 18 (as does the second, 4 + 8 + 6). So the third column needs 18 − 7 − 5 = 6."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Grid Puzzles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In each group, four outer numbers give a centre number by the same rule. Outer 4, 6, 8, 2 give centre 10. Outer 5, 7, 3, 9 give centre 12. What centre do the outer numbers 11, 3, 6, 8 give?",
+    "options": [
+      "28",
+      "18",
+      "14",
+      "16"
+    ],
+    "answer": 2,
+    "explanation": "The centre is half the sum of the outer numbers: 20 ÷ 2 = 10, 24 ÷ 2 = 12, so 28 ÷ 2 = 14."
+  },
+  {
+    "subject": "mat",
+    "topic": "Dice and Cubes",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A cube painted on all its faces is cut into equal small cubes, and exactly 8 of the small cubes have no paint on them. How many small cubes have paint on exactly two faces?",
+    "options": [
+      "12",
+      "36",
+      "24",
+      "48"
+    ],
+    "answer": 2,
+    "explanation": "The unpainted cubes form a 2 × 2 × 2 block, so the cube was cut 4 × 4 × 4. Each of the 12 edges has 4 − 2 = 2 such cubes, giving 24."
+  },
+  {
+    "subject": "mat",
+    "topic": "Dice and Cubes",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A cube is painted red on its top and bottom faces and blue on its front and back faces; its left and right faces are left bare. It is then cut into 64 equal small cubes. How many small cubes have no paint at all?",
+    "options": [
+      "8",
+      "16",
+      "24",
+      "32"
+    ],
+    "answer": 1,
+    "explanation": "A cube with no paint must avoid the top and bottom layers and the front and back layers: 2 × 2 choices in those directions and all 4 across, so 2 × 2 × 4 = 16."
+  },
+  {
+    "subject": "mat",
+    "topic": "Dice and Cubes",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A wooden slab 6 cm long, 4 cm wide and 1 cm thick is painted on all its faces and cut into cubes of side 1 cm. How many of these cubes have paint on exactly three faces?",
+    "options": [
+      "4",
+      "12",
+      "8",
+      "20"
+    ],
+    "answer": 1,
+    "explanation": "Every cube has its top and bottom painted. Corner cubes get two more sides (4 in all), and the non-corner cubes along the rim get one more, making 3: 2 × (6 − 2) + 2 × (4 − 2) = 12."
+  },
+  {
+    "subject": "mat",
+    "topic": "Dice and Cubes",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A cube of side 3 cm is painted on its four side faces but not on its top or bottom, and then cut into 27 cubes of side 1 cm. How many small cubes have exactly one painted face?",
+    "options": [
+      "6",
+      "8",
+      "16",
+      "12"
+    ],
+    "answer": 3,
+    "explanation": "On each painted side face, the middle column of 3 cubes touches only that face (top and bottom are bare). 4 faces × 3 = 12."
+  },
+  {
+    "subject": "mat",
+    "topic": "Dice and Cubes",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A cube has the numbers 1 to 6 on its faces. In one position it shows 1 on top, 2 in front and 3 on the right. Turned to another position, it shows 1 on top, 3 in front and 5 on the right. Which number is opposite 2?",
+    "options": [
+      "4",
+      "6",
+      "3",
+      "5"
+    ],
+    "answer": 3,
+    "explanation": "With 1 still on top, the cube was only turned about its upright axis: 3 moved from the right to the front, so the old back face moved to the right. The back face, opposite 2, is therefore 5."
+  },
+  {
+    "subject": "mat",
+    "topic": "Dice and Cubes",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A standard die, with opposite faces adding up to 7, lies with 1 on top, 2 facing south and 3 facing east. It is tipped over once towards the east and then once towards the north. Which number is now on top?",
+    "options": [
+      "5",
+      "4",
+      "2",
+      "3"
+    ],
+    "answer": 2,
+    "explanation": "Tipping east brings the west face (7 − 3 = 4) to the top; the south face stays 2. Tipping north then brings the south face, 2, to the top."
+  },
+  {
+    "subject": "mat",
+    "topic": "Dice and Cubes",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "How many cubes of side 3 cm can be cut from a block measuring 12 cm by 9 cm by 6 cm?",
+    "options": [
+      "24",
+      "36",
+      "18",
+      "12"
+    ],
+    "answer": 0,
+    "explanation": "Along the three edges fit 12 ÷ 3 = 4, 9 ÷ 3 = 3 and 6 ÷ 3 = 2 cubes, so 4 × 3 × 2 = 24."
+  },
+  {
+    "subject": "mat",
+    "topic": "Dice and Cubes",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A cube of side 4 cm is painted on all its faces and cut into 64 cubes of side 1 cm. What is the total area of all the unpainted faces of the small cubes?",
+    "options": [
+      "384 sq cm",
+      "96 sq cm",
+      "192 sq cm",
+      "288 sq cm"
+    ],
+    "answer": 3,
+    "explanation": "The small cubes have 64 × 6 = 384 sq cm of surface in all. Only the original surface, 6 × 16 = 96 sq cm, is painted, so 384 − 96 = 288 sq cm is bare."
+  },
+  {
+    "subject": "mat",
+    "topic": "Dice and Cubes",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A cube painted on all faces is cut into equal small cubes. Exactly 36 of the small cubes have paint on two faces. How many small cubes are there in all?",
+    "options": [
+      "125",
+      "64",
+      "216",
+      "343"
+    ],
+    "answer": 0,
+    "explanation": "Two-face cubes lie along the 12 edges, 12 × (n − 2) = 36, so n = 5 and there are $5^3 = 125$ small cubes."
+  },
+  {
+    "subject": "mat",
+    "topic": "Dice and Cubes",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A cube painted on all faces is cut into 64 equal small cubes. All the small cubes with paint on exactly one face are taken away. How many small cubes are left?",
+    "options": [
+      "40",
+      "24",
+      "32",
+      "56"
+    ],
+    "answer": 0,
+    "explanation": "Each face has 2 × 2 = 4 one-face cubes, so 6 × 4 = 24 are removed, leaving 64 − 24 = 40."
+  },
+  {
+    "subject": "mat",
+    "topic": "Dice and Cubes",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A cube painted on all faces is cut into 27 equal small cubes. How many of the small cubes have paint on an odd number of faces?",
+    "options": [
+      "12",
+      "14",
+      "20",
+      "8"
+    ],
+    "answer": 1,
+    "explanation": "Odd means one face or three faces: 6 face-centre cubes have one painted face and 8 corner cubes have three. 6 + 8 = 14."
+  },
+  {
+    "subject": "mat",
+    "topic": "Counting and Patterns",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A chessboard has 8 rows and 8 columns of small squares. How many squares on it are at least 2 small squares wide (that is, larger than a single small square)?",
+    "options": [
+      "204",
+      "140",
+      "196",
+      "168"
+    ],
+    "answer": 1,
+    "explanation": "Squares of all sizes number 64 + 49 + 36 + 25 + 16 + 9 + 4 + 1 = 204. Leaving out the 64 single squares gives 140."
+  },
+  {
+    "subject": "mat",
+    "topic": "Counting and Patterns",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A square board is divided into 5 rows and 5 columns of equal small squares. How many rectangles on it are not squares?",
+    "options": [
+      "225",
+      "155",
+      "170",
+      "180"
+    ],
+    "answer": 2,
+    "explanation": "Choosing 2 of the 6 horizontal and 2 of the 6 vertical lines gives 15 × 15 = 225 rectangles. Of these, 25 + 16 + 9 + 4 + 1 = 55 are squares, leaving 170."
+  },
+  {
+    "subject": "mat",
+    "topic": "Counting and Patterns",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A town has a grid of streets. To go from home to school, Sunil must travel 4 blocks east and 3 blocks north, moving only east or north. How many different shortest routes can he take?",
+    "options": [
+      "12",
+      "70",
+      "21",
+      "35"
+    ],
+    "answer": 3,
+    "explanation": "Any route is a line-up of 4 E moves and 3 N moves, so the number is C(7, 3) = 35."
+  },
+  {
+    "subject": "mat",
+    "topic": "Counting and Patterns",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "On a street grid a cyclist goes 4 blocks east and 4 blocks north, moving only east or north. She must pass the corner that is 2 blocks east and 2 blocks north of the start. How many shortest routes are there?",
+    "options": [
+      "70",
+      "36",
+      "18",
+      "34"
+    ],
+    "answer": 1,
+    "explanation": "There are C(4, 2) = 6 routes to that corner and 6 routes from it to the end, so 6 × 6 = 36."
+  },
+  {
+    "subject": "mat",
+    "topic": "Counting and Patterns",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "There are 10 points in a plane, and no three of them lie on one line except for 4 points that all lie on the same line. How many triangles can be formed with corners at these points?",
+    "options": [
+      "120",
+      "112",
+      "116",
+      "84"
+    ],
+    "answer": 2,
+    "explanation": "C(10, 3) = 120 sets of three points, but the C(4, 3) = 4 sets taken from the 4 points on one line make no triangle. 120 − 4 = 116."
+  },
+  {
+    "subject": "mat",
+    "topic": "Counting and Patterns",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which polygon has exactly as many diagonals as it has sides?",
+    "options": [
+      "Pentagon",
+      "Hexagon",
+      "Square",
+      "Heptagon"
+    ],
+    "answer": 0,
+    "explanation": "A polygon with n sides has n(n − 3) ÷ 2 diagonals. This equals n when n − 3 = 2, so n = 5, a pentagon."
+  },
+  {
+    "subject": "mat",
+    "topic": "Counting and Patterns",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a league, each of 6 teams plays every other team once. A win earns 2 points and a draw earns 1 point to each side. What is the total number of points given out in the league?",
+    "options": [
+      "15",
+      "36",
+      "30",
+      "60"
+    ],
+    "answer": 2,
+    "explanation": "There are C(6, 2) = 15 matches, and every match hands out exactly 2 points in all, so 15 × 2 = 30."
+  },
+  {
+    "subject": "mat",
+    "topic": "Counting and Patterns",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "How many three-digit numbers have all three digits odd and all different?",
+    "options": [
+      "125",
+      "60",
+      "120",
+      "100"
+    ],
+    "answer": 1,
+    "explanation": "Choose from the 5 odd digits without repeating: 5 × 4 × 3 = 60."
+  },
+  {
+    "subject": "mat",
+    "topic": "Counting and Patterns",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Five married couples meet at a party. Everyone shakes hands once with every other person except his or her own spouse. How many handshakes take place?",
+    "options": [
+      "40",
+      "45",
+      "35",
+      "50"
+    ],
+    "answer": 0,
+    "explanation": "10 people would make C(10, 2) = 45 handshakes; the 5 couples do not shake hands, so 45 − 5 = 40."
+  },
+  {
+    "subject": "mat",
+    "topic": "Counting and Patterns",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The pages of a book are numbered 1, 2, 3, ... and 492 digits are used in all. How many pages does the book have?",
+    "options": [
+      "164",
+      "200",
+      "198",
+      "246"
+    ],
+    "answer": 1,
+    "explanation": "Pages 1–9 use 9 digits and pages 10–99 use 180, total 189. The remaining 303 digits give 101 three-digit pages, so there are 99 + 101 = 200 pages."
+  },
+  {
+    "subject": "mat",
+    "topic": "Counting and Patterns",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In how many different orders can the four letters of the word BOOK be arranged?",
+    "options": [
+      "24",
+      "12",
+      "6",
+      "16"
+    ],
+    "answer": 1,
+    "explanation": "Four letters give 4! = 24 orders, but the two O's are alike, so divide by 2: 24 ÷ 2 = 12."
+  },
+  {
+    "subject": "mat",
+    "topic": "Data Sufficiency",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Question: What is X's present age? Statement I: X is 4 years older than Y. Statement II: Y's age is one-third of X's age. Which is correct?",
+    "options": [
+      "Statement I alone is enough, but II alone is not",
+      "Statement II alone is enough, but I alone is not",
+      "Both statements together are needed, but neither alone is enough",
+      "Each statement alone is enough"
+    ],
+    "answer": 2,
+    "explanation": "Neither statement alone fixes X. Together, x = y + 4 and x = 3y give 3y = y + 4, so y = 2 and x = 6."
+  },
+  {
+    "subject": "mat",
+    "topic": "Data Sufficiency",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Question: n is a positive whole number. Is n divisible by 6? Statement I: n is divisible by 3. Statement II: n is an even number. Which is correct?",
+    "options": [
+      "Statement I alone is enough, but II alone is not",
+      "Each statement alone is enough",
+      "Even both statements together are not enough",
+      "Both statements together are needed, but neither alone is enough"
+    ],
+    "answer": 3,
+    "explanation": "A multiple of 3 (such as 9) or an even number (such as 4) need not be a multiple of 6. Being both even and a multiple of 3 makes n a multiple of 6."
+  },
+  {
+    "subject": "mat",
+    "topic": "Data Sufficiency",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Question: What is the value of x? Statement I: 3x + 2 = 17. Statement II: $x^2 = 25$. Which is correct?",
+    "options": [
+      "Statement II alone is enough, but I alone is not",
+      "Each statement alone is enough",
+      "Statement I alone is enough, but II alone is not",
+      "Both statements together are needed, but neither alone is enough"
+    ],
+    "answer": 2,
+    "explanation": "Statement I gives x = 5 by itself. Statement II allows x = 5 or x = −5, so it is not enough alone."
+  },
+  {
+    "subject": "mat",
+    "topic": "Data Sufficiency",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Question: How many students are in the class? (No two students share a rank.) Statement I: Ram is 12th from the top and 20th from the bottom in rank. Statement II: Ram is 12th from the top, and 19 students rank below him. Which is correct?",
+    "options": [
+      "Statement I alone is enough, but II alone is not",
+      "Each statement alone is enough",
+      "Both statements together are needed, but neither alone is enough",
+      "Even both statements together are not enough"
+    ],
+    "answer": 1,
+    "explanation": "Statement I gives 12 + 20 − 1 = 31 students. Statement II gives 12 + 19 = 31 students. Each alone is enough."
+  },
+  {
+    "subject": "mat",
+    "topic": "Data Sufficiency",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Question: What is the sum of the present ages of A and B? Statement I: A's age is twice B's age. Statement II: A is 6 years older than C. Which is correct?",
+    "options": [
+      "Even both statements together are not enough",
+      "Both statements together are needed, but neither alone is enough",
+      "Each statement alone is enough",
+      "Statement I alone is enough, but II alone is not"
+    ],
+    "answer": 0,
+    "explanation": "Statement I gives only the ratio of A's and B's ages, and Statement II brings in C, whose age is unknown. Even together, A could be 12 or 20 and so on, so the sum is not fixed."
+  },
+  {
+    "subject": "mat",
+    "topic": "Data Sufficiency",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Question: What is the price of one pen? Statement I: 2 pens and 3 pencils together cost Rs. 60. Statement II: 5 pens cost Rs. 75. Which is correct?",
+    "options": [
+      "Statement I alone is enough, but II alone is not",
+      "Both statements together are needed, but neither alone is enough",
+      "Even both statements together are not enough",
+      "Statement II alone is enough, but I alone is not"
+    ],
+    "answer": 3,
+    "explanation": "Statement II gives 75 ÷ 5 = Rs. 15 for one pen. Statement I has two unknown prices, so it cannot fix the pen price alone."
+  },
+  {
+    "subject": "mat",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A shop sold the following numbers of fans in five years: Year 1: 240, Year 2: 300, Year 3: 270, Year 4: 360, Year 5: 330. In which year was the percentage increase over the previous year the greatest?",
+    "options": [
+      "Year 4",
+      "Year 2",
+      "Year 3",
+      "Year 5"
+    ],
+    "answer": 0,
+    "explanation": "Year 2 rose 60 on 240 = 25%; Year 4 rose 90 on 270 = 33.3%; Years 3 and 5 fell. So Year 4 had the greatest increase."
+  },
+  {
+    "subject": "mat",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Four villages grew rice and wheat (in tonnes) as follows. P: rice 120, wheat 80. Q: rice 150, wheat 90. R: rice 100, wheat 140. S: rice 130, wheat 110. Which village grew the most wheat for each tonne of rice?",
+    "options": [
+      "P",
+      "Q",
+      "R",
+      "S"
+    ],
+    "answer": 2,
+    "explanation": "Wheat ÷ rice is 0.67 for P, 0.6 for Q, 1.4 for R and about 0.85 for S, so R has the highest ratio."
+  },
+  {
+    "subject": "mat",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A family earns Rs. 40,000 a month and uses it as follows: rent 30%, food 25%, education 15%, transport 10% and savings 20%. How much more does it spend on food than on transport each month?",
+    "options": [
+      "Rs. 6,000",
+      "Rs. 10,000",
+      "Rs. 4,000",
+      "Rs. 5,000"
+    ],
+    "answer": 0,
+    "explanation": "Food minus transport is 25% − 10% = 15% of Rs. 40,000, which is Rs. 6,000."
+  },
+  {
+    "subject": "mat",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Marks in Maths, Science and English: Asha 78, 85, 70; Bikash 92, 68, 74; Chandra 80, 79, 72; Dawa 70, 88, 77. Who has the highest total?",
+    "options": [
+      "Bikash",
+      "Asha",
+      "Chandra",
+      "Dawa"
+    ],
+    "answer": 3,
+    "explanation": "The totals are Asha 233, Bikash 234, Chandra 231 and Dawa 235, so Dawa is highest."
+  },
+  {
+    "subject": "mat",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "An empty bus makes four stops. Stop 1: 30 people get on, none get off. Stop 2: 12 get on, 8 get off. Stop 3: 9 get on, 15 get off. Stop 4: 5 get on, 11 get off. How many people are on the bus as it leaves stop 4?",
+    "options": [
+      "26",
+      "22",
+      "18",
+      "34"
+    ],
+    "answer": 1,
+    "explanation": "Total boarding is 30 + 12 + 9 + 5 = 56 and total leaving is 8 + 15 + 11 = 34, so 56 − 34 = 22 remain."
+  },
+  {
+    "subject": "mat",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student's savings were: January Rs. 1,200, February Rs. 1,500, March Rs. 900, April Rs. 1,800 and May Rs. 1,600. In how many of these months were the savings above the five-month average?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "1"
+    ],
+    "answer": 1,
+    "explanation": "The average is 7000 ÷ 5 = Rs. 1,400. February, April and May are above it, so the answer is 3."
+  }
+]

@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The points $A(1, 2, 3)$, $B(3, 5, 7)$ and $C(5, \\mu, 11)$ are collinear when $\\mu$ equals",
+    "options": [
+      "7",
+      "8",
+      "10",
+      "9"
+    ],
+    "answer": 1,
+    "explanation": "$\\vec{AB} = (2, 3, 4)$ and $\\vec{AC} = (4, \\mu - 2, 8) = 2\\vec{AB}$, so $\\mu - 2 = 6$ and $\\mu = 8$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The four points $A(1, 1, 1)$, $B(2, 1, 3)$, $C(3, 2, 2)$ and $D(\\lambda, 3, 4)$ lie in one plane when $\\lambda$ equals",
+    "options": [
+      "$\\frac{13}{2}$",
+      "$5$",
+      "$\\frac{9}{2}$",
+      "$\\frac{11}{2}$"
+    ],
+    "answer": 3,
+    "explanation": "Coplanarity needs $[\\vec{AB}\\ \\vec{AC}\\ \\vec{AD}] = 0$ with $\\vec{AB} = (1, 0, 2)$, $\\vec{AC} = (2, 1, 1)$, $\\vec{AD} = (\\lambda - 1, 2, 3)$; the determinant is $11 - 2\\lambda$, so $\\lambda = \\frac{11}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Three non-zero vectors $\\vec{a}$, $\\vec{b}$ and $\\vec{c}$, no two of them parallel, satisfy $[\\vec{a}\\ \\vec{b}\\ \\vec{c}] = 0$. Geometrically this means that the three vectors",
+    "options": [
+      "form a right-handed system",
+      "lie in one plane",
+      "have equal magnitudes",
+      "are mutually perpendicular"
+    ],
+    "answer": 1,
+    "explanation": "$[\\vec{a}\\ \\vec{b}\\ \\vec{c}]$ is the signed volume of the parallelepiped on the three vectors; zero volume means the vectors are coplanar."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For two non-zero vectors, $|\\vec{a} \\times \\vec{b}| = \\sqrt{3}\\,(\\vec{a} \\cdot \\vec{b})$. The angle between $\\vec{a}$ and $\\vec{b}$ is",
+    "options": [
+      "$60^\\circ$",
+      "$30^\\circ$",
+      "$120^\\circ$",
+      "$45^\\circ$"
+    ],
+    "answer": 0,
+    "explanation": "$|\\vec{a}||\\vec{b}|\\sin\\theta = \\sqrt{3}|\\vec{a}||\\vec{b}|\\cos\\theta$ gives $\\tan\\theta = \\sqrt{3}$, so $\\theta = 60^\\circ$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The $yz$-plane divides the line segment joining $A(2, 3, -1)$ and $B(-3, 1, 4)$ in the ratio",
+    "options": [
+      "$2 : 3$ externally",
+      "$2 : 3$ internally",
+      "$3 : 2$ internally",
+      "$1 : 1$ internally"
+    ],
+    "answer": 1,
+    "explanation": "On the $yz$-plane $x = 0$; if the ratio is $k : 1$ then $\\frac{-3k + 2}{k + 1} = 0$, so $k = \\frac{2}{3}$, a ratio of $2 : 3$ internally."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "$ABCD$ is a parallelogram, and the position vectors of $A$, $B$ and $C$ are $2\\hat{i} + \\hat{j} - \\hat{k}$, $3\\hat{i} + 4\\hat{j} + 2\\hat{k}$ and $\\hat{i} + 5\\hat{j} + 4\\hat{k}$. The position vector of $D$ is",
+    "options": [
+      "$4\\hat{i} + 8\\hat{j} + 5\\hat{k}$",
+      "$\\hat{i} - 2\\hat{j} - \\hat{k}$",
+      "$2\\hat{i} + 8\\hat{j} + 7\\hat{k}$",
+      "$2\\hat{j} + \\hat{k}$"
+    ],
+    "answer": 3,
+    "explanation": "The diagonals bisect each other, so $\\vec{D} = \\vec{A} + \\vec{C} - \\vec{B} = (2 + 1 - 3)\\hat{i} + (1 + 5 - 4)\\hat{j} + (-1 + 4 - 2)\\hat{k} = 2\\hat{j} + \\hat{k}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A force $\\vec{F} = \\hat{i} + 2\\hat{j} + 3\\hat{k}$ acts at the point $P(3, 1, 4)$. Its moment about the point $Q(2, 0, 1)$ is",
+    "options": [
+      "$-3\\hat{i} + 2\\hat{j} + \\hat{k}$",
+      "$3\\hat{i} - \\hat{k}$",
+      "$-5\\hat{i} - 5\\hat{j} + 5\\hat{k}$",
+      "$-3\\hat{i} + \\hat{k}$"
+    ],
+    "answer": 3,
+    "explanation": "Moment $= \\vec{QP} \\times \\vec{F}$ with $\\vec{QP} = \\hat{i} + \\hat{j} + 3\\hat{k}$, which gives $(3 - 6)\\hat{i} - (3 - 3)\\hat{j} + (2 - 1)\\hat{k} = -3\\hat{i} + \\hat{k}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A force of magnitude 6 units acts in the direction of $2\\hat{i} - \\hat{j} + 2\\hat{k}$ and moves a particle from the point $(1, 0, 1)$ to the point $(3, 4, 2)$. The work done is",
+    "options": [
+      "6 units",
+      "2 units",
+      "4 units",
+      "12 units"
+    ],
+    "answer": 2,
+    "explanation": "$\\vec{F} = \\frac{6}{3}(2\\hat{i} - \\hat{j} + 2\\hat{k}) = 4\\hat{i} - 2\\hat{j} + 4\\hat{k}$ and $\\vec{d} = 2\\hat{i} + 4\\hat{j} + \\hat{k}$, so $W = 8 - 8 + 4 = 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For non-zero vectors $\\vec{a}$ and $\\vec{b}$ with $\\vec{a} \\cdot \\vec{b} \\ne 0$, the scalar projection of $\\vec{a}$ on $\\vec{b}$ equals the scalar projection of $\\vec{b}$ on $\\vec{a}$. Then",
+    "options": [
+      "$\\vec{a} \\parallel \\vec{b}$",
+      "$\\vec{a} \\perp \\vec{b}$",
+      "$\\vec{a} = \\vec{b}$",
+      "$|\\vec{a}| = |\\vec{b}|$"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{\\vec{a} \\cdot \\vec{b}}{|\\vec{b}|} = \\frac{\\vec{a} \\cdot \\vec{b}}{|\\vec{a}|}$ with $\\vec{a} \\cdot \\vec{b} \\ne 0$ forces $|\\vec{a}| = |\\vec{b}|$; the directions need not be the same."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two sides of a triangle are the vectors $\\vec{a}$ and $\\vec{b}$ with $|\\vec{a}| = 3$, $|\\vec{b}| = 4$ and $\\vec{a} \\cdot \\vec{b} = 6$. The area of the triangle is",
+    "options": [
+      "$3\\sqrt{3}$",
+      "$\\frac{3\\sqrt{3}}{2}$",
+      "$6$",
+      "$6\\sqrt{3}$"
+    ],
+    "answer": 0,
+    "explanation": "$|\\vec{a} \\times \\vec{b}|^2 = |\\vec{a}|^2|\\vec{b}|^2 - (\\vec{a} \\cdot \\vec{b})^2 = 144 - 36 = 108$, so the area is $\\frac{1}{2}\\sqrt{108} = 3\\sqrt{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For any two vectors $\\vec{a}$ and $\\vec{b}$, the expression $|\\vec{a} \\times \\vec{b}|^2 + (\\vec{a} \\cdot \\vec{b})^2$ always equals",
+    "options": [
+      "$|\\vec{a}|^2 |\\vec{b}|^2$",
+      "$2|\\vec{a}||\\vec{b}|$",
+      "$(|\\vec{a}| + |\\vec{b}|)^2$",
+      "$|\\vec{a}|^2 + |\\vec{b}|^2$"
+    ],
+    "answer": 0,
+    "explanation": "It is $|\\vec{a}|^2|\\vec{b}|^2(\\sin^2\\theta + \\cos^2\\theta) = |\\vec{a}|^2|\\vec{b}|^2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $|\\vec{a}| = |\\vec{b}|$, then the vectors $\\vec{a} + \\vec{b}$ and $\\vec{a} - \\vec{b}$ are",
+    "options": [
+      "inclined at $45^\\circ$",
+      "equal in magnitude",
+      "parallel to each other",
+      "perpendicular to each other"
+    ],
+    "answer": 3,
+    "explanation": "$(\\vec{a} + \\vec{b}) \\cdot (\\vec{a} - \\vec{b}) = |\\vec{a}|^2 - |\\vec{b}|^2 = 0$; they are the diagonals of a rhombus, which cross at right angles."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For a non-zero vector $\\vec{a}$, it is given that $\\vec{a} \\times \\vec{b} = \\vec{a} \\times \\vec{c}$. Which conclusion is correct?",
+    "options": [
+      "$\\vec{b} = \\vec{c}$ always",
+      "$\\vec{b} - \\vec{c}$ is perpendicular to $\\vec{a}$",
+      "$\\vec{b} + \\vec{c} = \\vec{0}$",
+      "$\\vec{b} - \\vec{c}$ is parallel to $\\vec{a}$"
+    ],
+    "answer": 3,
+    "explanation": "$\\vec{a} \\times (\\vec{b} - \\vec{c}) = \\vec{0}$, so $\\vec{b} - \\vec{c}$ is zero or parallel to $\\vec{a}$; it need not be zero, so $\\vec{b} = \\vec{c}$ does not follow."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $[\\vec{a}\\ \\vec{b}\\ \\vec{c}] = 5$, the volume of the parallelepiped whose coterminous edges are $\\vec{a} + \\vec{b}$, $\\vec{b} + \\vec{c}$ and $\\vec{c} + \\vec{a}$ is",
+    "options": [
+      "15",
+      "10",
+      "0",
+      "5"
+    ],
+    "answer": 1,
+    "explanation": "Expanding, $[\\vec{a} + \\vec{b}\\ \\ \\vec{b} + \\vec{c}\\ \\ \\vec{c} + \\vec{a}] = [\\vec{a}\\ \\vec{b}\\ \\vec{c}] + [\\vec{b}\\ \\vec{c}\\ \\vec{a}] = 2[\\vec{a}\\ \\vec{b}\\ \\vec{c}] = 10$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $[\\vec{a}\\ \\vec{b}\\ \\vec{c}] = 4$, then $[\\vec{a} \\times \\vec{b}\\ \\ \\vec{b} \\times \\vec{c}\\ \\ \\vec{c} \\times \\vec{a}]$ equals",
+    "options": [
+      "8",
+      "16",
+      "64",
+      "4"
+    ],
+    "answer": 1,
+    "explanation": "A standard result gives $[\\vec{a} \\times \\vec{b}\\ \\ \\vec{b} \\times \\vec{c}\\ \\ \\vec{c} \\times \\vec{a}] = [\\vec{a}\\ \\vec{b}\\ \\vec{c}]^2 = 16$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A vector makes angles of $60^\\circ$ and $45^\\circ$ with the positive $x$- and $y$-axes. The acute angle it makes with the positive $z$-axis is",
+    "options": [
+      "$75^\\circ$",
+      "$60^\\circ$",
+      "$30^\\circ$",
+      "$45^\\circ$"
+    ],
+    "answer": 1,
+    "explanation": "$\\cos^2\\gamma = 1 - \\frac{1}{4} - \\frac{1}{2} = \\frac{1}{4}$, so $\\cos\\gamma = \\frac{1}{2}$ for the acute angle, giving $60^\\circ$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $\\vec{a} = \\hat{i} + 2\\hat{j} + 2\\hat{k}$ and $\\vec{b} = \\hat{i} + \\hat{k}$, the vector $\\vec{a} + \\lambda\\vec{b}$ is perpendicular to $\\vec{a} - \\vec{b}$ when $\\lambda$ equals",
+    "options": [
+      "$6$",
+      "$-3$",
+      "$-6$",
+      "$1$"
+    ],
+    "answer": 2,
+    "explanation": "$(\\vec{a} + \\lambda\\vec{b}) \\cdot (\\vec{a} - \\vec{b}) = |\\vec{a}|^2 - \\vec{a} \\cdot \\vec{b} + \\lambda(\\vec{a} \\cdot \\vec{b} - |\\vec{b}|^2) = 9 - 3 + \\lambda(3 - 2) = 0$, so $\\lambda = -6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Three mutually perpendicular vectors $\\vec{a}$, $\\vec{b}$ and $\\vec{c}$ have magnitudes 2, 3 and 4. The volume of the tetrahedron that has these vectors as three coterminous edges is",
+    "options": [
+      "8",
+      "24",
+      "12",
+      "4"
+    ],
+    "answer": 3,
+    "explanation": "The parallelepiped on the three edges is a cuboid of volume $2 \\times 3 \\times 4 = 24$, and the tetrahedron is one-sixth of it, $4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The perpendicular distance of the point $P(3, 2, 1)$ from the line through $A(1, 0, 2)$ parallel to $2\\hat{i} + \\hat{j} - 2\\hat{k}$ is",
+    "options": [
+      "$\\frac{8}{3}$",
+      "$3$",
+      "$\\sqrt{17}$",
+      "$\\frac{\\sqrt{17}}{3}$"
+    ],
+    "answer": 3,
+    "explanation": "$\\vec{AP} = 2\\hat{i} + 2\\hat{j} - \\hat{k}$ and $\\vec{AP} \\times \\vec{d} = -3\\hat{i} + 2\\hat{j} - 2\\hat{k}$, of length $\\sqrt{17}$; dividing by $|\\vec{d}| = 3$ gives $\\frac{\\sqrt{17}}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A parallelogram has adjacent sides $\\vec{a}$ and $\\vec{b}$. Its diagonals are equal in length exactly when",
+    "options": [
+      "$|\\vec{a}| = |\\vec{b}|$",
+      "$\\vec{a} \\cdot \\vec{b} = 0$",
+      "$\\vec{a} \\times \\vec{b} = \\vec{0}$",
+      "$\\vec{a} \\cdot \\vec{b} = |\\vec{a}||\\vec{b}|$"
+    ],
+    "answer": 1,
+    "explanation": "$|\\vec{a} + \\vec{b}|^2 - |\\vec{a} - \\vec{b}|^2 = 4\\,\\vec{a} \\cdot \\vec{b}$, so the diagonals are equal only when $\\vec{a} \\cdot \\vec{b} = 0$, that is, the figure is a rectangle."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A vector of magnitude 6 in the direction opposite to $2\\hat{i} - \\hat{j} + 2\\hat{k}$ is",
+    "options": [
+      "$-12\\hat{i} + 6\\hat{j} - 12\\hat{k}$",
+      "$-4\\hat{i} + 2\\hat{j} - 4\\hat{k}$",
+      "$-2\\hat{i} + \\hat{j} - 2\\hat{k}$",
+      "$4\\hat{i} - 2\\hat{j} + 4\\hat{k}$"
+    ],
+    "answer": 1,
+    "explanation": "The unit vector along the given vector is $\\frac{1}{3}(2\\hat{i} - \\hat{j} + 2\\hat{k})$; multiply by $-6$ to get $-4\\hat{i} + 2\\hat{j} - 4\\hat{k}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The triangle with vertices $A(2, -1, 1)$, $B(1, -3, -5)$ and $C(3, -4, -4)$ is",
+    "options": [
+      "equilateral",
+      "isosceles and right-angled",
+      "right-angled but not isosceles",
+      "obtuse-angled"
+    ],
+    "answer": 2,
+    "explanation": "$AB^2 = 41$, $BC^2 = 6$ and $CA^2 = 35$; since $6 + 35 = 41$ the angle at $C$ is $90^\\circ$, and no two sides are equal."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The vertices of a tetrahedron have position vectors $\\hat{i} + 2\\hat{j}$, $3\\hat{i} + \\hat{k}$, $\\hat{j} + 4\\hat{k}$ and $4\\hat{i} + \\hat{j} - \\hat{k}$. The position vector of its centroid is",
+    "options": [
+      "$2\\hat{i} + \\hat{j} + \\hat{k}$",
+      "$\\frac{8}{3}\\hat{i} + \\frac{4}{3}\\hat{j} + \\frac{4}{3}\\hat{k}$",
+      "$2\\hat{i} + \\hat{j} + \\frac{5}{4}\\hat{k}$",
+      "$8\\hat{i} + 4\\hat{j} + 4\\hat{k}$"
+    ],
+    "answer": 0,
+    "explanation": "The centroid is the average of the four position vectors: $\\frac{1}{4}(8\\hat{i} + 4\\hat{j} + 4\\hat{k}) = 2\\hat{i} + \\hat{j} + \\hat{k}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The point $P(3, 1, 1)$ lies on the segment joining $A(2, -1, 3)$ and $B(5, 5, -3)$. The ratio $AP : PB$ is",
+    "options": [
+      "$2 : 1$",
+      "$1 : 2$",
+      "$3 : 2$",
+      "$1 : 3$"
+    ],
+    "answer": 1,
+    "explanation": "$\\vec{AP} = (1, 2, -2)$ and $\\vec{PB} = (2, 4, -4) = 2\\vec{AP}$, so $AP : PB = 1 : 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For $\\vec{a} = 2\\hat{i} + 3\\hat{j} - \\hat{k}$, the vector $\\hat{i} \\times (\\hat{i} \\times \\vec{a})$ equals",
+    "options": [
+      "$\\hat{k} - 3\\hat{i}$",
+      "$3\\hat{j} - \\hat{k}$",
+      "$-3\\hat{j} + \\hat{k}$",
+      "$2\\hat{i} - 3\\hat{j} + \\hat{k}$"
+    ],
+    "answer": 2,
+    "explanation": "$\\hat{i} \\times (\\hat{i} \\times \\vec{a}) = (\\hat{i} \\cdot \\vec{a})\\hat{i} - (\\hat{i} \\cdot \\hat{i})\\vec{a} = 2\\hat{i} - \\vec{a} = -3\\hat{j} + \\hat{k}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A parallelogram has adjacent sides $2\\hat{i} + \\hat{j}$ and $\\hat{i} - \\hat{j} + 2\\hat{k}$. The cosine of the acute angle between its diagonals is",
+    "options": [
+      "$0$",
+      "$\\frac{1}{13}$",
+      "$\\frac{1}{3\\sqrt{13}}$",
+      "$\\frac{1}{9}$"
+    ],
+    "answer": 2,
+    "explanation": "The diagonals are $\\vec{a} + \\vec{b} = 3\\hat{i} + 2\\hat{k}$ and $\\vec{a} - \\vec{b} = \\hat{i} + 2\\hat{j} - 2\\hat{k}$; their dot product is $-1$ and their lengths are $\\sqrt{13}$ and $3$, so the cosine is $\\frac{1}{3\\sqrt{13}}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The mean of a set of observations $x$ is 20. Each observation is changed to $y = \\frac{x - 5}{3}$. The mean of the $y$ values is",
+    "options": [
+      "5",
+      "15",
+      "20",
+      "$\\frac{20}{3}$"
+    ],
+    "answer": 0,
+    "explanation": "The mean follows the same change: $\\bar{y} = \\frac{20 - 5}{3} = 5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The observations $x$ have standard deviation 3. The new variable $y = 4 - 2x$ has standard deviation",
+    "options": [
+      "-2",
+      "2",
+      "6",
+      "-6"
+    ],
+    "answer": 2,
+    "explanation": "Adding 4 has no effect and multiplying by $-2$ multiplies the standard deviation by $|-2| = 2$, so $\\sigma_y = 6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Every observation in a set of data is increased by 10. Which of these measures does not change?",
+    "options": [
+      "the mode",
+      "the mean",
+      "the variance",
+      "the median"
+    ],
+    "answer": 2,
+    "explanation": "A shift of origin moves the mean, median and mode by 10, but leaves every deviation from the mean, and so the variance, unchanged."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A set of observations has mean 40 and standard deviation 8. If 10 is added to every observation, the coefficient of variation becomes",
+    "options": [
+      "36%",
+      "16%",
+      "20%",
+      "25%"
+    ],
+    "answer": 1,
+    "explanation": "The new mean is 50 and the standard deviation stays 8, so $CV = \\frac{8}{50} \\times 100\\% = 16\\%$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The coefficient of correlation between $x$ and $y$ is $0.6$. If $u = 2x + 3$ and $v = 1 - 3y$, the coefficient of correlation between $u$ and $v$ is",
+    "options": [
+      "$-3.6$",
+      "$-1.2$",
+      "$0.6$",
+      "$-0.6$"
+    ],
+    "answer": 3,
+    "explanation": "Correlation ignores changes of origin and scale except for sign; the scale factors 2 and $-3$ have opposite signs, so $r_{uv} = -0.6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The two lines of regression for a set of paired data are $x + 2y = 9$ and $2x + y = 12$. The means $\\bar{x}$ and $\\bar{y}$ are",
+    "options": [
+      "$\\bar{x} = 4$, $\\bar{y} = \\frac{5}{2}$",
+      "$\\bar{x} = 2$, $\\bar{y} = 5$",
+      "$\\bar{x} = 3$, $\\bar{y} = 3$",
+      "$\\bar{x} = 5$, $\\bar{y} = 2$"
+    ],
+    "answer": 3,
+    "explanation": "Both regression lines pass through $(\\bar{x}, \\bar{y})$; solving the two equations gives $x = 5$, $y = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The line of regression of $y$ on $x$ is $2x - 3y + 6 = 0$ and that of $x$ on $y$ is $8x - 3y - 12 = 0$. The coefficient of correlation is",
+    "options": [
+      "$\\frac{1}{2}$",
+      "$\\frac{1}{4}$",
+      "$-\\frac{1}{2}$",
+      "$\\frac{2}{3}$"
+    ],
+    "answer": 0,
+    "explanation": "From the lines, $b_{yx} = \\frac{2}{3}$ and $b_{xy} = \\frac{3}{8}$; $r^2 = \\frac{2}{3} \\cdot \\frac{3}{8} = \\frac{1}{4}$, and $r$ takes their positive sign, so $r = \\frac{1}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For two variables, $r = 0.5$, $\\sigma_x = 2$ and $\\sigma_y = 6$. The regression coefficient of $y$ on $x$ is",
+    "options": [
+      "6",
+      "0.5",
+      "$\\frac{1}{6}$",
+      "1.5"
+    ],
+    "answer": 3,
+    "explanation": "$b_{yx} = r\\frac{\\sigma_y}{\\sigma_x} = 0.5 \\times \\frac{6}{2} = 1.5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The coefficient of correlation between $x$ and $y$ is $0.4$, the variance of $x$ is 16 and the variance of $y$ is 25. The covariance of $x$ and $y$ is",
+    "options": [
+      "160",
+      "20",
+      "8",
+      "0.4"
+    ],
+    "answer": 2,
+    "explanation": "$\\mathrm{cov}(x, y) = r\\sigma_x\\sigma_y = 0.4 \\times 4 \\times 5 = 8$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The median of the frequency distribution below is: $x$: 1, 2, 3, 4, 5 with frequencies 3, 5, 8, 6, 2 respectively.",
+    "options": [
+      "3.5",
+      "2",
+      "4",
+      "3"
+    ],
+    "answer": 3,
+    "explanation": "There are 24 values, so the median is the mean of the 12th and 13th; the cumulative frequencies are 3, 8, 16, ..., so both are 3."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For the classes 0-10, 10-20, 20-30, 30-40 and 40-50 with frequencies 5, 8, 12, 7 and 3, the mode is",
+    "options": [
+      "$\\frac{230}{9}$",
+      "25",
+      "$\\frac{200}{9}$",
+      "$\\frac{220}{9}$"
+    ],
+    "answer": 3,
+    "explanation": "The modal class is 20-30, so mode $= 20 + \\frac{12 - 8}{2(12) - 8 - 7} \\times 10 = 20 + \\frac{40}{9} = \\frac{220}{9}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Marks in a test are grouped as 0-10, 10-20, 20-30, 30-40 and 40-50 with 3, 5, 9, 2 and 1 students. Using class mid-points, the mean mark is",
+    "options": [
+      "22.5",
+      "21.5",
+      "20",
+      "25"
+    ],
+    "answer": 1,
+    "explanation": "$\\bar{x} = \\frac{3(5) + 5(15) + 9(25) + 2(35) + 1(45)}{20} = \\frac{430}{20} = 21.5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In a moderately skewed distribution the mean is 30 and the median is 28. By the empirical relation between mean, median and mode, the mode is about",
+    "options": [
+      "32",
+      "26",
+      "29",
+      "24"
+    ],
+    "answer": 3,
+    "explanation": "Mode $= 3\\,\\text{Median} - 2\\,\\text{Mean} = 84 - 60 = 24$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The eleven observations 4, 7, 9, 12, 15, 18, 20, 23, 25, 28 and 31 are in order. Taking $Q_1$ and $Q_3$ as the 3rd and 9th observations, the semi-interquartile range is",
+    "options": [
+      "13.5",
+      "9",
+      "8",
+      "16"
+    ],
+    "answer": 2,
+    "explanation": "$Q_1 = 9$ and $Q_3 = 25$, so the quartile deviation is $\\frac{25 - 9}{2} = 8$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Nine observations have mean 10 and variance 4. A tenth observation equal to 10 is added. The variance of the ten observations is",
+    "options": [
+      "4",
+      "3.6",
+      "3.2",
+      "4.4"
+    ],
+    "answer": 1,
+    "explanation": "The mean stays 10 and the sum of squared deviations stays $9 \\times 4 = 36$, now shared by 10 values: variance $= \\frac{36}{10} = 3.6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Ten observations were found to have mean 15 and standard deviation 2. Later it was found that the value 12 had been wrongly recorded as 17. The correct variance is",
+    "options": [
+      "$\\frac{9}{2}$",
+      "4",
+      "$\\frac{17}{4}$",
+      "$\\frac{13}{4}$"
+    ],
+    "answer": 2,
+    "explanation": "Correct $\\sum x = 150 - 5 = 145$ and $\\sum x^2 = 10(4 + 225) - 289 + 144 = 2145$; variance $= 214.5 - 14.5^2 = 214.5 - 210.25 = \\frac{17}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The variance (divisor $n$) of the first ten even natural numbers 2, 4, 6, ..., 20 is",
+    "options": [
+      "$\\sqrt{33}$",
+      "33",
+      "11",
+      "$\\frac{33}{4}$"
+    ],
+    "answer": 1,
+    "explanation": "The variance of 1, 2, ..., 10 is $\\frac{10^2 - 1}{12} = \\frac{33}{4}$; doubling every value multiplies the variance by 4, giving 33."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The mean deviation about the median of the observations 3, 5, 8, 9 and 15 is",
+    "options": [
+      "8",
+      "$\\frac{12}{5}$",
+      "$\\frac{17}{5}$",
+      "$\\frac{16}{5}$"
+    ],
+    "answer": 3,
+    "explanation": "The median is 8, and the absolute deviations are 5, 3, 0, 1, 7, totalling 16; dividing by 5 gives $\\frac{16}{5}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The values 1, 2, 3, 4 occur with frequencies 2, $k$, 3, 1 respectively, and the mean of the distribution is 2.25. The value of $k$ is",
+    "options": [
+      "6",
+      "5",
+      "4",
+      "8"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{2 + 2k + 9 + 4}{6 + k} = \\frac{9}{4}$ gives $60 + 8k = 54 + 9k$, so $k = 6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The standard deviation (divisor $n$) of the two observations 7 and 15 is",
+    "options": [
+      "4",
+      "16",
+      "11",
+      "8"
+    ],
+    "answer": 0,
+    "explanation": "For two values the standard deviation is half their difference: $\\frac{15 - 7}{2} = 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Batsman A scores with mean 50 and standard deviation 10; batsman B scores with mean 80 and standard deviation 12. Which statement is correct?",
+    "options": [
+      "A is more consistent, with CV 20%",
+      "B is more consistent, with CV 12%",
+      "B is more consistent, with CV 15%",
+      "both are equally consistent"
+    ],
+    "answer": 2,
+    "explanation": "$CV_A = \\frac{10}{50} = 20\\%$ and $CV_B = \\frac{12}{80} = 15\\%$; the smaller coefficient of variation means more consistency, so B."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If the coefficient of correlation between two variables is 0, then",
+    "options": [
+      "the two regression lines coincide",
+      "one variable is constant",
+      "the variables are certainly independent",
+      "there is no linear relationship between them"
+    ],
+    "answer": 3,
+    "explanation": "$r = 0$ only rules out a linear relationship; the variables may still be related in a non-linear way, and the regression lines are then perpendicular."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The sum of the deviations of 10 observations taken from 12 is 30. The mean of the observations is",
+    "options": [
+      "3",
+      "42",
+      "15",
+      "9"
+    ],
+    "answer": 2,
+    "explanation": "$\\sum(x - 12) = 30$ gives $\\sum x = 120 + 30 = 150$, so the mean is $15$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For a set of observations $x_1, x_2, \\ldots, x_n$, the sum $\\sum (x_i - a)^2$ is least when $a$ equals",
+    "options": [
+      "the mode",
+      "the range",
+      "the median",
+      "the arithmetic mean"
+    ],
+    "answer": 3,
+    "explanation": "Setting the derivative $-2\\sum(x_i - a)$ to zero gives $a = \\bar{x}$; the median instead makes $\\sum |x_i - a|$ least."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For 5 pairs of values, $\\sum x = 15$, $\\sum y = 25$, $\\sum xy = 88$ and $\\sum x^2 = 55$. The regression coefficient of $y$ on $x$ is",
+    "options": [
+      "$\\frac{88}{55}$",
+      "0.13",
+      "1.3",
+      "1.6"
+    ],
+    "answer": 2,
+    "explanation": "$b_{yx} = \\frac{n\\sum xy - \\sum x\\sum y}{n\\sum x^2 - (\\sum x)^2} = \\frac{440 - 375}{275 - 225} = \\frac{65}{50} = 1.3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For 8 observations, $\\sum (x - 5) = 16$ and $\\sum (x - 5)^2 = 80$. The variance of the observations is",
+    "options": [
+      "6",
+      "8",
+      "14",
+      "10"
+    ],
+    "answer": 0,
+    "explanation": "Variance is unchanged by the shift: $\\frac{80}{8} - \\left(\\frac{16}{8}\\right)^2 = 10 - 4 = 6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A box has 10 bulbs, of which 3 are defective. Two bulbs are taken out together at random. The probability that at least one of them is defective is",
+    "options": [
+      "$\\frac{1}{15}$",
+      "$\\frac{51}{100}$",
+      "$\\frac{8}{15}$",
+      "$\\frac{7}{15}$"
+    ],
+    "answer": 2,
+    "explanation": "$P(\\text{none defective}) = \\frac{\\binom{7}{2}}{\\binom{10}{2}} = \\frac{21}{45}$, so the required probability is $1 - \\frac{21}{45} = \\frac{8}{15}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A box holds 4 blue and 8 black pens. A pen is drawn at random, put back, and a second pen is drawn. The probability that both pens are of the same colour is",
+    "options": [
+      "$\\frac{4}{9}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{5}{9}$",
+      "$\\frac{17}{33}$"
+    ],
+    "answer": 2,
+    "explanation": "With replacement the draws are independent: $\\left(\\frac{1}{3}\\right)^2 + \\left(\\frac{2}{3}\\right)^2 = \\frac{1}{9} + \\frac{4}{9} = \\frac{5}{9}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A bag has 5 red and 7 black balls. Two balls are drawn one after the other without replacement, and the first is not looked at. The probability that the second ball is red is",
+    "options": [
+      "$\\frac{35}{132}$",
+      "$\\frac{5}{11}$",
+      "$\\frac{4}{11}$",
+      "$\\frac{5}{12}$"
+    ],
+    "answer": 3,
+    "explanation": "$P = \\frac{5}{12} \\cdot \\frac{4}{11} + \\frac{7}{12} \\cdot \\frac{5}{11} = \\frac{20 + 35}{132} = \\frac{5}{12}$, the same as for the first draw."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A bag has 5 red and 7 black balls. Two balls are drawn one after the other without replacement. Given that the second ball drawn is red, the probability that the first was also red is",
+    "options": [
+      "$\\frac{4}{11}$",
+      "$\\frac{5}{12}$",
+      "$\\frac{5}{11}$",
+      "$\\frac{1}{3}$"
+    ],
+    "answer": 0,
+    "explanation": "$P(\\text{both red}) = \\frac{5}{12} \\cdot \\frac{4}{11} = \\frac{20}{132}$ and $P(\\text{second red}) = \\frac{5}{12} = \\frac{55}{132}$, so the answer is $\\frac{20}{55} = \\frac{4}{11}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A shooter hits a target with probability $0.3$ on each shot, independently. In 4 shots, the probability of at least two hits is",
+    "options": [
+      "0.6517",
+      "0.2646",
+      "0.3483",
+      "0.7599"
+    ],
+    "answer": 2,
+    "explanation": "$1 - P(0) - P(1) = 1 - 0.7^4 - 4(0.3)(0.7)^3 = 1 - 0.2401 - 0.4116 = 0.3483$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a game a fair die is thrown once. A player wins 12 points if it shows a six and loses 3 points otherwise. The expected gain of the player per throw is",
+    "options": [
+      "$-\\frac{3}{2}$ points",
+      "$-\\frac{1}{2}$ point",
+      "$\\frac{1}{2}$ point",
+      "$\\frac{9}{2}$ points"
+    ],
+    "answer": 1,
+    "explanation": "$E = 12 \\cdot \\frac{1}{6} - 3 \\cdot \\frac{5}{6} = 2 - \\frac{5}{2} = -\\frac{1}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$X$ is the number shown when a fair die is thrown. The variance of $X$ is",
+    "options": [
+      "$\\frac{91}{6}$",
+      "$\\frac{35}{6}$",
+      "$\\frac{49}{4}$",
+      "$\\frac{35}{12}$"
+    ],
+    "answer": 3,
+    "explanation": "$E(X) = \\frac{7}{2}$ and $E(X^2) = \\frac{91}{6}$, so $\\mathrm{Var}(X) = \\frac{91}{6} - \\frac{49}{4} = \\frac{35}{12}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For a binomial distribution with $n$ trials and probability of success $p$, where $0 < p < 1$, the variance is always",
+    "options": [
+      "less than the mean",
+      "equal to the mean",
+      "equal to the square of the mean",
+      "greater than the mean"
+    ],
+    "answer": 0,
+    "explanation": "Mean $= np$ and variance $= npq$ with $0 < q < 1$, so the variance is smaller than the mean."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In 7 independent trials, each with probability of success $\\frac{1}{3}$, the most likely number of successes is",
+    "options": [
+      "2",
+      "3",
+      "2 and 3, equally likely",
+      "1"
+    ],
+    "answer": 0,
+    "explanation": "The mode lies at the integer part of $(n + 1)p = \\frac{8}{3}$, which is 2; indeed $P(2) = \\frac{672}{2187}$ exceeds $P(3) = \\frac{560}{2187}$ and $P(1) = \\frac{448}{2187}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For events $A$ and $B$, $P(A) = 0.4$, $P(B) = 0.5$ and $P(A \\cup B) = 0.7$. The events $A$ and $B$ are",
+    "options": [
+      "independent but not mutually exclusive",
+      "both independent and mutually exclusive",
+      "neither independent nor mutually exclusive",
+      "mutually exclusive but not independent"
+    ],
+    "answer": 0,
+    "explanation": "$P(A \\cap B) = 0.4 + 0.5 - 0.7 = 0.2 = P(A)P(B)$, so they are independent; since $P(A \\cap B) \\ne 0$ they are not mutually exclusive."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$A$ and $B$ are mutually exclusive events with $P(A) > 0$ and $P(B) > 0$. Then $A$ and $B$",
+    "options": [
+      "are always independent",
+      "are independent only when $P(A) = P(B)$",
+      "cannot be independent",
+      "must be complementary events"
+    ],
+    "answer": 2,
+    "explanation": "Mutually exclusive gives $P(A \\cap B) = 0$, while independence would need $P(A \\cap B) = P(A)P(B) > 0$; both cannot hold."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For events $A \\subset B$, $P(A) = 0.2$ and $P(B) = 0.5$. The value of $P(A \\mid B)$ is",
+    "options": [
+      "1",
+      "0.4",
+      "0.2",
+      "0.1"
+    ],
+    "answer": 1,
+    "explanation": "Since $A \\subset B$, $A \\cap B = A$, so $P(A \\mid B) = \\frac{P(A)}{P(B)} = \\frac{0.2}{0.5} = 0.4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A disease affects 1% of a population. A test detects it in 90% of people who have it, but also wrongly gives a positive result for 5% of people who do not. A person picked at random tests positive. The probability that the person has the disease is",
+    "options": [
+      "$\\frac{2}{13}$",
+      "$\\frac{1}{100}$",
+      "$\\frac{9}{59}$",
+      "$\\frac{9}{10}$"
+    ],
+    "answer": 0,
+    "explanation": "By Bayes' theorem, $P = \\frac{0.01 \\times 0.9}{0.01 \\times 0.9 + 0.99 \\times 0.05} = \\frac{0.009}{0.0585} = \\frac{2}{13}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Box I has 2 white and 3 red balls, box II has 4 white and 1 red, and box III has 3 white and 3 red. A box is chosen at random and a ball drawn from it is red. The probability that box I was chosen is",
+    "options": [
+      "$\\frac{1}{3}$",
+      "$\\frac{3}{13}$",
+      "$\\frac{3}{5}$",
+      "$\\frac{6}{13}$"
+    ],
+    "answer": 3,
+    "explanation": "$P(\\text{I} \\mid \\text{red}) = \\frac{\\frac{3}{5}}{\\frac{3}{5} + \\frac{1}{5} + \\frac{1}{2}} = \\frac{0.6}{1.3} = \\frac{6}{13}$, the factor $\\frac{1}{3}$ cancelling throughout."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Bag A has 3 red and 2 black balls and bag B has 2 red and 3 black balls. One ball is moved at random from A into B, and then a ball is drawn at random from B. The probability that this ball is red is",
+    "options": [
+      "$\\frac{13}{30}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{2}{5}$",
+      "$\\frac{3}{10}$"
+    ],
+    "answer": 0,
+    "explanation": "$P = \\frac{3}{5} \\cdot \\frac{3}{6} + \\frac{2}{5} \\cdot \\frac{2}{6} = \\frac{9}{30} + \\frac{4}{30} = \\frac{13}{30}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A number is chosen at random from 1 to 60. The probability that it is divisible by neither 2 nor 3 is",
+    "options": [
+      "$\\frac{2}{3}$",
+      "$\\frac{1}{3}$",
+      "$\\frac{1}{6}$",
+      "$\\frac{1}{2}$"
+    ],
+    "answer": 1,
+    "explanation": "Multiples of 2 or 3: $30 + 20 - 10 = 40$, so $60 - 40 = 20$ numbers remain, giving $\\frac{20}{60} = \\frac{1}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The letters of the word PROBABILITY are arranged at random in a row. The probability that the two B's are next to each other is",
+    "options": [
+      "$\\frac{4}{11}$",
+      "$\\frac{1}{11}$",
+      "$\\frac{2}{11}$",
+      "$\\frac{1}{55}$"
+    ],
+    "answer": 2,
+    "explanation": "Total arrangements $= \\frac{11!}{2!\\,2!}$; treating BB as one letter gives $\\frac{10!}{2!}$. The ratio is $\\frac{10! \\cdot 4}{2 \\cdot 11!} = \\frac{2}{11}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two cards are drawn together at random from a pack of 52 playing cards. The probability that one is red and the other is black is",
+    "options": [
+      "$\\frac{25}{51}$",
+      "$\\frac{26}{51}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{13}{51}$"
+    ],
+    "answer": 1,
+    "explanation": "$P = \\frac{26 \\times 26}{\\binom{52}{2}} = \\frac{676}{1326} = \\frac{26}{51}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Three people are chosen at random. Taking each day of the week as equally likely for a birth, the probability that they were born on three different days of the week is",
+    "options": [
+      "$\\frac{30}{49}$",
+      "$\\frac{5}{7}$",
+      "$\\frac{6}{49}$",
+      "$\\frac{19}{49}$"
+    ],
+    "answer": 0,
+    "explanation": "$P = \\frac{7 \\times 6 \\times 5}{7^3} = \\frac{210}{343} = \\frac{30}{49}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two fair dice are thrown, and at least one of them shows a 6. The probability that the sum of the two numbers is at least 10 is",
+    "options": [
+      "$\\frac{1}{6}$",
+      "$\\frac{6}{11}$",
+      "$\\frac{5}{36}$",
+      "$\\frac{5}{11}$"
+    ],
+    "answer": 3,
+    "explanation": "Eleven outcomes contain a 6; of these, $(6,4), (4,6), (6,5), (5,6), (6,6)$ have sum at least 10, so the probability is $\\frac{5}{11}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The probability of an event is $\\frac{2}{7}$. The odds in favour of the event are",
+    "options": [
+      "$5 : 2$",
+      "$7 : 2$",
+      "$2 : 7$",
+      "$2 : 5$"
+    ],
+    "answer": 3,
+    "explanation": "Odds in favour $= P(E) : P(\\bar{E}) = \\frac{2}{7} : \\frac{5}{7} = 2 : 5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Three independent events have probabilities $\\frac{1}{2}$, $\\frac{1}{3}$ and $\\frac{1}{4}$. The probability that exactly two of them happen is",
+    "options": [
+      "$\\frac{1}{4}$",
+      "$\\frac{7}{24}$",
+      "$\\frac{11}{24}$",
+      "$\\frac{1}{24}$"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{1}{2} \\cdot \\frac{1}{3} \\cdot \\frac{3}{4} + \\frac{1}{2} \\cdot \\frac{2}{3} \\cdot \\frac{1}{4} + \\frac{1}{2} \\cdot \\frac{1}{3} \\cdot \\frac{1}{4} = \\frac{3 + 2 + 1}{24} = \\frac{1}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two fair dice are thrown. The probability that the sum of the numbers shown is a prime number is",
+    "options": [
+      "$\\frac{1}{2}$",
+      "$\\frac{5}{12}$",
+      "$\\frac{4}{9}$",
+      "$\\frac{7}{18}$"
+    ],
+    "answer": 1,
+    "explanation": "Sums 2, 3, 5, 7, 11 occur in $1 + 2 + 4 + 6 + 2 = 15$ of the 36 outcomes, so $P = \\frac{15}{36} = \\frac{5}{12}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A fair coin is tossed 6 times. The probability of getting more heads than tails is",
+    "options": [
+      "$\\frac{15}{64}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{11}{32}$",
+      "$\\frac{21}{32}$"
+    ],
+    "answer": 2,
+    "explanation": "More heads means 4, 5 or 6 heads: $\\frac{\\binom{6}{4} + \\binom{6}{5} + \\binom{6}{6}}{64} = \\frac{15 + 6 + 1}{64} = \\frac{11}{32}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A biased coin shows a head with probability $\\frac{2}{3}$. It is tossed 3 times. The expected number of heads is",
+    "options": [
+      "2",
+      "$\\frac{2}{3}$",
+      "$\\frac{3}{2}$",
+      "3"
+    ],
+    "answer": 0,
+    "explanation": "The number of heads is binomial with $n = 3$ and $p = \\frac{2}{3}$, so its mean is $np = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A committee of 4 is chosen at random from 10 people. The probability that two particular people are both on the committee is",
+    "options": [
+      "$\\frac{2}{3}$",
+      "$\\frac{2}{15}$",
+      "$\\frac{1}{45}$",
+      "$\\frac{4}{15}$"
+    ],
+    "answer": 1,
+    "explanation": "The other 2 members come from the remaining 8: $\\frac{\\binom{8}{2}}{\\binom{10}{4}} = \\frac{28}{210} = \\frac{2}{15}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The value of $\\log_9 27 - \\log_{27} 9$ is",
+    "options": [
+      "0",
+      "$\\frac{1}{6}$",
+      "$\\frac{5}{6}$",
+      "$\\frac{13}{6}$"
+    ],
+    "answer": 2,
+    "explanation": "$\\log_9 27 = \\frac{3}{2}$ and $\\log_{27} 9 = \\frac{2}{3}$, so the difference is $\\frac{9 - 4}{6} = \\frac{5}{6}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $\\log_x 8 = -\\frac{3}{2}$, then $x$ equals",
+    "options": [
+      "$\\frac{1}{4}$",
+      "4",
+      "$\\frac{1}{16}$",
+      "$\\frac{1}{2}$"
+    ],
+    "answer": 0,
+    "explanation": "$x^{-3/2} = 8 = 2^3$ gives $x^{3/2} = 2^{-3}$, so $x = 2^{-2} = \\frac{1}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $2^x = 3^y = 6^z$, where $x$, $y$, $z$ are non-zero, then $z$ equals",
+    "options": [
+      "$x + y$",
+      "$\\frac{xy}{x + y}$",
+      "$xy$",
+      "$\\frac{x + y}{xy}$"
+    ],
+    "answer": 1,
+    "explanation": "Let the common value be $k$; then $\\frac{1}{x} = \\log_k 2$, $\\frac{1}{y} = \\log_k 3$, $\\frac{1}{z} = \\log_k 6 = \\frac{1}{x} + \\frac{1}{y}$, so $z = \\frac{xy}{x + y}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The set of real $x$ satisfying $\\log_{1/2}(x - 1) > 1$ is",
+    "options": [
+      "$x > \\frac{3}{2}$",
+      "$\\frac{1}{2} < x < 1$",
+      "$1 < x < \\frac{3}{2}$",
+      "$x < \\frac{3}{2}$"
+    ],
+    "answer": 2,
+    "explanation": "The base is less than 1, so the inequality reverses: $0 < x - 1 < \\frac{1}{2}$, giving $1 < x < \\frac{3}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "On rationalising the denominator, $\\frac{\\sqrt{5} + \\sqrt{3}}{\\sqrt{5} - \\sqrt{3}}$ equals",
+    "options": [
+      "$4 + \\sqrt{15}$",
+      "$8 + 2\\sqrt{15}$",
+      "$4 - \\sqrt{15}$",
+      "$4 + 2\\sqrt{15}$"
+    ],
+    "answer": 0,
+    "explanation": "Multiply above and below by $\\sqrt{5} + \\sqrt{3}$: $\\frac{(\\sqrt{5} + \\sqrt{3})^2}{5 - 3} = \\frac{8 + 2\\sqrt{15}}{2} = 4 + \\sqrt{15}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The positive square root of $7 + 4\\sqrt{3}$ is",
+    "options": [
+      "$2 + \\sqrt{3}$",
+      "$4 + \\sqrt{3}$",
+      "$\\sqrt{7} + 2$",
+      "$1 + 2\\sqrt{3}$"
+    ],
+    "answer": 0,
+    "explanation": "$(2 + \\sqrt{3})^2 = 4 + 4\\sqrt{3} + 3 = 7 + 4\\sqrt{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $x = 2 + \\sqrt{3}$, then $x^2 + \\frac{1}{x^2}$ equals",
+    "options": [
+      "12",
+      "14",
+      "16",
+      "18"
+    ],
+    "answer": 1,
+    "explanation": "$\\frac{1}{x} = 2 - \\sqrt{3}$, so $x + \\frac{1}{x} = 4$ and $x^2 + \\frac{1}{x^2} = 4^2 - 2 = 14$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For positive real $x$, the least value of $x + \\frac{9}{x}$ is",
+    "options": [
+      "9",
+      "6",
+      "10",
+      "3"
+    ],
+    "answer": 1,
+    "explanation": "By the AM-GM inequality $x + \\frac{9}{x} \\ge 2\\sqrt{9} = 6$, with equality at $x = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The set of real $x$ satisfying $|x - 3| < 2x$ is",
+    "options": [
+      "$x > 1$",
+      "$1 < x < 3$",
+      "$x > 3$",
+      "$x > -3$"
+    ],
+    "answer": 0,
+    "explanation": "For $x \\ge 3$: $x - 3 < 2x$ always holds. For $x < 3$: $3 - x < 2x$ gives $x > 1$. Together, $x > 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The real solutions of the equation $|x - 2| = 2x + 1$ are",
+    "options": [
+      "$x = \\frac{1}{3}$ and $x = -3$",
+      "$x = \\frac{1}{3}$ only",
+      "there is no real solution",
+      "$x = -3$ only"
+    ],
+    "answer": 1,
+    "explanation": "For $x \\ge 2$, $x - 2 = 2x + 1$ gives $x = -3$, which is rejected; for $x < 2$, $2 - x = 2x + 1$ gives $x = \\frac{1}{3}$, which works."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The product of all the real roots of $|x|^2 - 3|x| - 4 = 0$ is",
+    "options": [
+      "$-4$",
+      "$16$",
+      "$-16$",
+      "$4$"
+    ],
+    "answer": 2,
+    "explanation": "$(|x| - 4)(|x| + 1) = 0$ and $|x| \\ne -1$, so $|x| = 4$, giving roots $4$ and $-4$ with product $-16$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The solution set of $|x + 1| + |x - 3| = 6$ in the real numbers is",
+    "options": [
+      "$\\{-2, 4\\}$",
+      "$\\{-2, 2\\}$",
+      "$\\{-4, 2\\}$",
+      "every $x$ with $-1 \\le x \\le 3$"
+    ],
+    "answer": 0,
+    "explanation": "For $x \\ge 3$: $2x - 2 = 6$ gives $x = 4$; for $x \\le -1$: $2 - 2x = 6$ gives $x = -2$; between them the sum is always 4, not 6."
+  }
+]
