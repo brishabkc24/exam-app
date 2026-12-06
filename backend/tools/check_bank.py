@@ -23,6 +23,8 @@ BACKEND = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(BACKEND))
 
 from app.catalog import QuestionError, clean_question  # noqa: E402
+from app.figures import FIGURE as DRAWING  # noqa: E402
+from app.figures import without_figures  # noqa: E402
 
 SEED = BACKEND / "seed"
 DIGITS = re.compile(r"[0-9०-९]+")  # ASCII and Devanagari digits
@@ -36,6 +38,13 @@ def exams_of(file: Path) -> list[str]:
 
 def plain(text: str) -> str:
     return " ".join(text.split()).lower()
+
+
+def shape(text: str) -> str:
+    """The wording with its numbers taken out. A drawing is kept whole: two questions that
+    ask the same thing about different drawings are different questions."""
+    pieces = DRAWING.split(text)  # wording, then the two captured parts of each drawing, in turn
+    return "".join(DIGITS.sub("#", piece) if at % 3 == 0 else f"|{piece}" for at, piece in enumerate(pieces))
 
 
 def load_catalog() -> dict[str, set[str]]:
@@ -63,7 +72,7 @@ def show(exam: str, subject: str) -> int:
                 continue
             count += 1
             answer = item["options"][item["answer"]] if item.get("kind", "mcq") == "mcq" else "(card)"
-            print(f'{count}. [{item.get("topic", "")}] {item["text"]} => {answer}')
+            print(f'{count}. [{item.get("topic", "")}] {without_figures(item["text"])} => {answer}')
     print(f"{count} question(s) in {exam} / {subject}")
     return 0
 
@@ -75,6 +84,7 @@ def review(files: list[str]) -> int:
     files = files[1:] if brief else files
     for name in files:
         for number, item in enumerate(read(Path(name)), start=1):
+            item = {**item, "text": without_figures(item["text"])}
             if item.get("kind", "mcq") == "mcq":
                 right = item["options"][item["answer"]]
                 rest = " / ".join(option for place, option in enumerate(item["options"]) if place != item["answer"])
@@ -142,7 +152,7 @@ def main(arguments: list[str]) -> int:
                     problems.append(f"{where}: repeats {seen[key]}")
                 else:
                     seen[key] = where
-                shapes[(exam, item["subject"], DIGITS.sub("#", key[2]))].append(where)
+                shapes[(exam, item["subject"], shape(key[2]))].append(where)
             if in_detail:
                 detail[f'subject {item["subject"]}'] += 1
                 detail[f'topic {item["topic"]}'] += 1

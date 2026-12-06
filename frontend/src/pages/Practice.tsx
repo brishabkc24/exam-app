@@ -9,7 +9,7 @@ import { Link, useParams, useSearchParams } from "react-router-dom";
 
 import { CountUp, Ring, confetti, confettiFrom } from "../components/Motion";
 import { Explanation, QuestionBlock, SaveButton } from "../components/QuestionBlock";
-import { Rich } from "../components/Rich";
+import { Rich, withoutFigures } from "../components/Rich";
 import { FocusBar } from "../components/Shell";
 import { Empty, ErrorNote, Skeleton } from "../components/States";
 import { api, get } from "../lib/api";
@@ -181,7 +181,7 @@ function PracticeSet({ exam, questions, title, back, backName, onAgain }: SetPro
                 <li key={q.id}>
                   <div className="row" lang={q.lang === "ne" ? "ne" : undefined}>
                     <span className="row__text clip">
-                      {place + 1}. <Rich text={q.text} />
+                      {place + 1}. <Rich text={withoutFigures(q.text)} />
                     </span>
                     <span className="row__side" lang="en">
                       <span className={`row__verdict${pick === undefined ? "" : pick === q.answer ? " is-right" : " is-wrong"}`}>

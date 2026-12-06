@@ -20,6 +20,7 @@ from pathlib import Path
 from sqlalchemy import select
 from sqlalchemy.orm import Session
 
+from .figures import OPENING, FigureError, figures_in
 from .models import Question, Subject, Test, Track
 
 SEED_DIR = Path(__file__).resolve().parent.parent / "seed"
@@ -77,6 +78,11 @@ def clean_question(item: object, subjects: Collection[str]) -> dict:
     explanation = _text(item, "explanation", MAX_EXPLANATION, required=kind == "qa")
     if explanation.count("$") % 2:
         raise QuestionError("The explanation has an unclosed $ formula.")
+    try:
+        figures_in(text)
+        figures_in(explanation)
+    except FigureError as error:
+        raise QuestionError(str(error)) from error
 
     options: list[str] = []
     answer: int | None = None
@@ -91,6 +97,8 @@ def clean_question(item: object, subjects: Collection[str]) -> dict:
                 raise QuestionError(f"An option is longer than {MAX_OPTION} characters.")
             if option.count("$") % 2:
                 raise QuestionError("An option has an unclosed $ formula.")
+            if OPENING.search(option):
+                raise QuestionError("A figure belongs in the question, not in an option.")
             options.append(option.strip())
         if len(set(options)) != 4:
             raise QuestionError("Two options are the same.")

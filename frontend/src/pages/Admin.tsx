@@ -8,6 +8,7 @@ import { useEffect, useState } from "react";
 import type { FormEvent } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 
+import { withoutFigures } from "../components/Rich";
 import { Empty, ErrorNote, Load } from "../components/States";
 import { admin, adminLogIn, adminLogOut, adminSignedIn, adminStatus, messageOf } from "../lib/api";
 import { LETTERS, plural } from "../lib/format";
@@ -335,7 +336,7 @@ function Questions({ tracks }: { tracks: TrackInfo[] }) {
                     {data.questions.map((question) => (
                       <tr key={question.id}>
                         <td className="table__main" lang={question.lang === "ne" ? "ne" : undefined}>
-                          <span className="clip">{question.text}</span>
+                          <span className="clip">{withoutFigures(question.text)}</span>
                         </td>
                         <td>
                           {track.subjects.find((item) => item.slug === question.subject)?.name ?? question.subject}
