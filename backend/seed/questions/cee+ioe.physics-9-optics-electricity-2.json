@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "physics",
+    "topic": "Reflection and Mirrors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A man 1.8 m tall stands in front of a vertical plane mirror. The least height of the mirror in which he can see his full image is",
+    "options": [
+      "0.9 m",
+      "1.8 m",
+      "0.45 m",
+      "3.6 m"
+    ],
+    "answer": 0,
+    "explanation": "Rays from the head and the feet reach the eye after reflection from points halfway up, so the mirror need only be half the man's height: $1.8/2 = 0.9$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Reflection and Mirrors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A plane mirror is turned through 15° about an axis in its plane while the incident ray stays fixed. The reflected ray turns through",
+    "options": [
+      "15°",
+      "7.5°",
+      "45°",
+      "30°"
+    ],
+    "answer": 3,
+    "explanation": "Turning the mirror by $\\theta$ changes the angle of incidence by $\\theta$ and so turns the reflected ray by $2\\theta = 30°$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Reflection and Mirrors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A boy walks straight towards a large vertical plane mirror at 2 m/s. The speed of his image relative to the boy is",
+    "options": [
+      "2 m/s",
+      "zero",
+      "1 m/s",
+      "4 m/s"
+    ],
+    "answer": 3,
+    "explanation": "The image approaches the mirror at 2 m/s from the other side, so boy and image close in on each other at $2 + 2 = 4$ m/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Reflection and Mirrors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An object is placed 10 cm in front of a concave mirror of focal length 15 cm. The magnification produced by the mirror is",
+    "options": [
+      "+3, the image being virtual and erect",
+      "−3, the image being real and inverted",
+      "+1.5, the image being virtual and erect",
+      "−2, the image being real and inverted"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{1}{v} = \\frac{1}{15} - \\frac{1}{10} = -\\frac{1}{30}$, so $v = -30$ cm (behind the mirror) and $m = -\\frac{v}{u} = +3$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Reflection and Mirrors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A convex mirror of focal length 20 cm forms an image one-fourth the size of a real object. The distance of the object from the mirror is",
+    "options": [
+      "80 cm",
+      "15 cm",
+      "40 cm",
+      "60 cm"
+    ],
+    "answer": 3,
+    "explanation": "For a mirror $m = \\frac{f}{f - u}$; with $f = +20$ cm and $u = -x$, $\\frac{20}{20 + x} = \\frac{1}{4}$ gives $x = 60$ cm. (The image is then 15 cm behind the mirror.)"
+  },
+  {
+    "subject": "physics",
+    "topic": "Reflection and Mirrors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In which of these devices is a concave mirror used?",
+    "options": [
+      "The rear-view mirror of a motorcycle",
+      "A wide-angle security mirror at a shop corner",
+      "The reflector behind the bulb of a vehicle headlight",
+      "A simple periscope"
+    ],
+    "answer": 2,
+    "explanation": "With the bulb at its focus, a concave reflector sends out a strong parallel beam. Rear-view and security mirrors are convex, and a periscope uses plane mirrors."
+  },
+  {
+    "subject": "physics",
+    "topic": "Reflection and Mirrors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A point object moves along the principal axis of a concave mirror of focal length 10 cm with a speed of 2 cm/s. When it is 30 cm from the mirror, the speed of its image is",
+    "options": [
+      "1 cm/s",
+      "2 cm/s",
+      "0.5 cm/s",
+      "8 cm/s"
+    ],
+    "answer": 2,
+    "explanation": "The image is at $v = 15$ cm, so $m = \\frac{15}{30} = \\frac{1}{2}$. Image speed $= m^2 \\times$ object speed $= \\frac{1}{4} \\times 2 = 0.5$ cm/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Reflection and Mirrors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "An object is placed at the centre of curvature of a concave mirror. Its image is",
+    "options": [
+      "real, inverted and of the same size, at the centre of curvature",
+      "virtual, erect and of the same size, behind the mirror",
+      "real, inverted and magnified, beyond the centre of curvature",
+      "real, inverted and diminished, at the focus"
+    ],
+    "answer": 0,
+    "explanation": "With $u = R = 2f$, the mirror formula gives $v = 2f$ and $m = -1$: a real, inverted image of the same size formed at the centre of curvature itself."
+  },
+  {
+    "subject": "physics",
+    "topic": "Refraction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The critical angle for light going from a transparent medium into air is 30°. Taking the speed of light in air as $3 \\times 10^8$ m/s, the speed of light in the medium is",
+    "options": [
+      "$2.0 \\times 10^8$ m/s",
+      "$2.6 \\times 10^8$ m/s",
+      "$6.0 \\times 10^8$ m/s",
+      "$1.5 \\times 10^8$ m/s"
+    ],
+    "answer": 3,
+    "explanation": "$\\mu = \\frac{1}{\\sin C} = \\frac{1}{\\sin 30^\\circ} = 2$, so $v = \\frac{c}{\\mu} = \\frac{3 \\times 10^8}{2} = 1.5 \\times 10^8$ m/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Refraction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A fish is 1.2 m below the still surface of a pond, and a bird hovers 1.5 m above the surface directly over it. If the refractive index of water is $\\frac{4}{3}$, the distance of the bird as it appears to the fish is",
+    "options": [
+      "3.2 m",
+      "2.7 m",
+      "2.325 m",
+      "3.6 m"
+    ],
+    "answer": 0,
+    "explanation": "Seen from inside the denser water, a height in air looks $\\mu$ times greater: $1.5 \\times \\frac{4}{3} = 2.0$ m above the surface. The fish, being 1.2 m below, sees the bird at $2.0 + 1.2 = 3.2$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Refraction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Light travels along a long, bent optical fibre with very little loss because of",
+    "options": [
+      "dispersion of light inside the core",
+      "diffraction of light at the end of the fibre",
+      "polarisation of light by the outer cladding",
+      "total internal reflection at the boundary of the core"
+    ],
+    "answer": 3,
+    "explanation": "The core has a higher refractive index than the cladding, so light striking the boundary at more than the critical angle is totally reflected again and again along the fibre."
+  },
+  {
+    "subject": "physics",
+    "topic": "Refraction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A well-cut diamond sparkles much more than a piece of glass of the same shape mainly because diamond has",
+    "options": [
+      "a very low refractive index, so most of the light passes straight through it",
+      "a large critical angle, so light leaves it from every face at once",
+      "a very high refractive index and therefore a small critical angle, so light is totally reflected many times inside it",
+      "the ability to give out light of its own when it is cut"
+    ],
+    "answer": 2,
+    "explanation": "The critical angle of diamond is only about 24°, so light entering it is totally internally reflected several times before it leaves through a few faces, which makes it sparkle."
+  },
+  {
+    "subject": "physics",
+    "topic": "Refraction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A thin prism of refracting angle 5° is made of glass of refractive index 1.6. The deviation it produces in a ray passing through it is",
+    "options": [
+      "8°",
+      "5°",
+      "3°",
+      "0.6°"
+    ],
+    "answer": 2,
+    "explanation": "For a thin prism $\\delta = (\\mu - 1)A = 0.6 \\times 5^\\circ = 3^\\circ$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Refraction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A ray of light falls at an angle of incidence of 45° on one face of a prism of refracting angle 60° made of glass of refractive index $\\sqrt{2}$. The deviation of the ray is",
+    "options": [
+      "45°",
+      "15°",
+      "60°",
+      "30°"
+    ],
+    "answer": 3,
+    "explanation": "$\\sin r_1 = \\frac{\\sin 45^\\circ}{\\sqrt{2}} = \\frac{1}{2}$, so $r_1 = 30^\\circ$, $r_2 = 60^\\circ - 30^\\circ = 30^\\circ$ and $e = 45^\\circ$. Deviation $= i + e - A = 45^\\circ + 45^\\circ - 60^\\circ = 30^\\circ$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Refraction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Light of wavelength 600 nm in air enters glass of refractive index 1.5. Taking the speed of light in air as $3 \\times 10^8$ m/s, its wavelength and frequency in the glass are",
+    "options": [
+      "400 nm and $5.0 \\times 10^{14}$ Hz",
+      "900 nm and $5.0 \\times 10^{14}$ Hz",
+      "400 nm and $3.3 \\times 10^{14}$ Hz",
+      "600 nm and $7.5 \\times 10^{14}$ Hz"
+    ],
+    "answer": 0,
+    "explanation": "The frequency does not change: $f = \\frac{3 \\times 10^8}{600 \\times 10^{-9}} = 5.0 \\times 10^{14}$ Hz. The wavelength becomes $\\frac{600}{1.5} = 400$ nm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Refraction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A small lamp is placed $\\sqrt{7}$ cm below the flat surface of water of refractive index $\\frac{4}{3}$. Light from the lamp leaves the water only through a circular patch of the surface directly above it. The radius of this patch is",
+    "options": [
+      "4 cm",
+      "$\\frac{3\\sqrt{7}}{4}$ cm",
+      "$\\frac{4\\sqrt{7}}{3}$ cm",
+      "3 cm"
+    ],
+    "answer": 3,
+    "explanation": "Rays meeting the surface beyond the critical angle are totally reflected. $\\sin C = \\frac{3}{4}$ gives $\\tan C = \\frac{3}{\\sqrt{7}}$, so the radius is $h\\tan C = \\sqrt{7} \\times \\frac{3}{\\sqrt{7}} = 3$ cm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Lenses",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The power of a thin lens is +2.5 D. The lens is",
+    "options": [
+      "converging, with a focal length of 25 cm",
+      "diverging, with a focal length of 40 cm",
+      "converging, with a focal length of 4 cm",
+      "converging, with a focal length of 40 cm"
+    ],
+    "answer": 3,
+    "explanation": "$f = \\frac{1}{P} = \\frac{1}{2.5}$ m $= 0.4$ m $= 40$ cm, and a positive power means a converging (convex) lens."
+  },
+  {
+    "subject": "physics",
+    "topic": "Lenses",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An object placed 12 cm from a convex lens gives a sharp real image on a screen 36 cm from the lens on the other side. The focal length of the lens is",
+    "options": [
+      "24 cm",
+      "48 cm",
+      "9 cm",
+      "18 cm"
+    ],
+    "answer": 2,
+    "explanation": "With real distances positive, $\\frac{1}{f} = \\frac{1}{v} + \\frac{1}{u} = \\frac{1}{36} + \\frac{1}{12} = \\frac{4}{36}$, so $f = 9$ cm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Lenses",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An equiconvex lens is made of glass of refractive index 1.5, and each of its faces has a radius of curvature of 20 cm. Its focal length in air is",
+    "options": [
+      "20 cm",
+      "10 cm",
+      "40 cm",
+      "30 cm"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{1}{f} = (\\mu - 1)\\left(\\frac{1}{R_1} - \\frac{1}{R_2}\\right) = 0.5 \\times \\left(\\frac{1}{20} + \\frac{1}{20}\\right) = \\frac{1}{20}$, so $f = 20$ cm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Lenses",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A thin equiconvex lens of focal length 20 cm is cut into two identical plano-convex halves by a plane perpendicular to its principal axis. The focal length of each half is",
+    "options": [
+      "40 cm",
+      "20 cm",
+      "10 cm",
+      "80 cm"
+    ],
+    "answer": 0,
+    "explanation": "Each half keeps only one curved face, so its power $(\\mu - 1)\\frac{1}{R}$ is half that of the whole lens. Half the power means twice the focal length: 40 cm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Lenses",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A convex lens of focal length 20 cm and a concave lens of focal length 10 cm are placed coaxially 10 cm apart. The power of the combination is",
+    "options": [
+      "$-5$ D",
+      "$+15$ D",
+      "zero, so it acts like a parallel-sided glass plate",
+      "$+5$ D"
+    ],
+    "answer": 2,
+    "explanation": "$P = P_1 + P_2 - dP_1P_2 = 5 - 10 - 0.1 \\times 5 \\times (-10) = -5 + 5 = 0$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Lenses",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A concave lens forms an image one-fourth the size of a real object placed 90 cm from it. The focal length of the lens is",
+    "options": [
+      "22.5 cm",
+      "120 cm",
+      "30 cm",
+      "18 cm"
+    ],
+    "answer": 2,
+    "explanation": "For a lens $m = \\frac{f}{f + u}$; with $f = -F$ and $u = -90$, $\\frac{-F}{-F - 90} = \\frac{1}{4}$ gives $F = 30$ cm. (The image is then 22.5 cm from the lens.)"
+  },
+  {
+    "subject": "physics",
+    "topic": "Lenses",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A convex glass lens is used with light of different colours. Its focal length is",
+    "options": [
+      "longer for violet light than for red light",
+      "longer for red light than for violet light",
+      "the same for all colours",
+      "longest for green light and shorter for both red and violet"
+    ],
+    "answer": 1,
+    "explanation": "Glass has a smaller refractive index for red light, so by the lens maker's formula $(\\mu - 1)$ is smaller and the focal length is longer for red than for violet."
+  },
+  {
+    "subject": "physics",
+    "topic": "Lenses",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A spherical air bubble trapped inside a block of glass acts on light passing through it as",
+    "options": [
+      "a diverging lens",
+      "a converging lens",
+      "a parallel-sided slab with no effect",
+      "a converging lens whose focal length equals the bubble's radius"
+    ],
+    "answer": 0,
+    "explanation": "The bubble is a convex-shaped region of rarer medium (air) inside a denser one, so it bends rays away from the axis and behaves as a diverging lens."
+  },
+  {
+    "subject": "physics",
+    "topic": "Lenses",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A convex lens forms a sharp image of a distant tree on a screen placed 25 cm from the lens. The power of the lens is",
+    "options": [
+      "+0.25 D",
+      "$-4$ D",
+      "+4 D",
+      "+25 D"
+    ],
+    "answer": 2,
+    "explanation": "Rays from a very distant object meet at the focus, so $f = 25$ cm $= 0.25$ m and $P = \\frac{1}{0.25} = +4$ D."
+  },
+  {
+    "subject": "physics",
+    "topic": "Optical Instruments",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A convex lens of focal length 5 cm is used as a simple microscope, adjusted so that the final image is at infinity. Taking the least distance of distinct vision as 25 cm, its magnifying power is",
+    "options": [
+      "6",
+      "5",
+      "4",
+      "0.2"
+    ],
+    "answer": 1,
+    "explanation": "With the image at infinity, $M = \\frac{D}{f} = \\frac{25}{5} = 5$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Optical Instruments",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The objective and eyepiece of a compound microscope have focal lengths of 1 cm and 5 cm. An object is placed 1.1 cm from the objective, and the final image is formed at the least distance of distinct vision, 25 cm. The magnifying power of the microscope is",
+    "options": [
+      "50",
+      "60",
+      "66",
+      "10"
+    ],
+    "answer": 1,
+    "explanation": "The objective gives $v = \\frac{1}{1 - 1/1.1} = 11$ cm, so $m_o = \\frac{11}{1.1} = 10$. The eyepiece gives $m_e = 1 + \\frac{25}{5} = 6$, so $M = 10 \\times 6 = 60$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Optical Instruments",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An astronomical telescope in normal adjustment has a magnifying power of 30, and the distance between its objective and eyepiece is 62 cm. The focal length of the eyepiece is",
+    "options": [
+      "60 cm",
+      "6 cm",
+      "2 cm",
+      "31 cm"
+    ],
+    "answer": 2,
+    "explanation": "$f_o = 30f_e$ and $f_o + f_e = 62$ cm, so $31f_e = 62$ and $f_e = 2$ cm (with $f_o = 60$ cm)."
+  },
+  {
+    "subject": "physics",
+    "topic": "Optical Instruments",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An astronomical telescope has an objective of focal length 80 cm and an eyepiece of focal length 5 cm. When the final image is formed at the least distance of distinct vision, 25 cm, its magnifying power is",
+    "options": [
+      "16",
+      "20",
+      "12.8",
+      "19.2"
+    ],
+    "answer": 3,
+    "explanation": "$M = \\frac{f_o}{f_e}\\left(1 + \\frac{f_e}{D}\\right) = 16 \\times \\left(1 + \\frac{5}{25}\\right) = 19.2$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Optical Instruments",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Compared with its eyepiece, the objective of an astronomical telescope has",
+    "options": [
+      "a shorter focal length and a smaller aperture",
+      "a longer focal length and a larger aperture",
+      "a shorter focal length and a larger aperture",
+      "the same focal length but a larger aperture"
+    ],
+    "answer": 1,
+    "explanation": "A long-focus objective gives a high magnifying power $\\frac{f_o}{f_e}$, and a wide aperture gathers more light and resolves finer detail."
+  },
+  {
+    "subject": "physics",
+    "topic": "Optical Instruments",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "An elderly person needs help both to read and to see distant objects, because the eye has lost much of its power of accommodation. The usual correction is",
+    "options": [
+      "a single cylindrical lens",
+      "bifocal lenses, with a convex lower part for reading and an upper part for distant vision",
+      "a single concave lens for all distances",
+      "no lens, only brighter light"
+    ],
+    "answer": 1,
+    "explanation": "This defect is presbyopia. Bifocals give a converging lower portion for near work and an upper portion suited to distant objects."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Optics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In Young's double-slit experiment the slits are 1 mm apart and the screen is 1.2 m away. If the fringe width is 0.6 mm, the wavelength of the light is",
+    "options": [
+      "600 nm",
+      "500 nm",
+      "720 nm",
+      "250 nm"
+    ],
+    "answer": 1,
+    "explanation": "$\\lambda = \\frac{\\beta d}{D} = \\frac{0.6 \\times 10^{-3} \\times 1 \\times 10^{-3}}{1.2} = 5 \\times 10^{-7}$ m $= 500$ nm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Optics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In Young's double-slit experiment, the distance between the slits and the screen is doubled and the separation between the slits is halved. The fringe width",
+    "options": [
+      "stays the same",
+      "doubles",
+      "becomes one-fourth as large",
+      "becomes four times as large"
+    ],
+    "answer": 3,
+    "explanation": "Fringe width $\\beta = \\frac{\\lambda D}{d}$; doubling $D$ and halving $d$ multiply it by $2 \\times 2 = 4$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Optics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In Young's double-slit experiment with light of wavelength 600 nm, a thin glass sheet of refractive index 1.5 is placed over one slit. The central bright fringe shifts to the place formerly occupied by the fifth bright fringe. The thickness of the sheet is",
+    "options": [
+      "3 μm",
+      "6 μm",
+      "2 μm",
+      "1.2 μm"
+    ],
+    "answer": 1,
+    "explanation": "The sheet adds an extra optical path $(\\mu - 1)t$, which must equal $5\\lambda$: $t = \\frac{5 \\times 600 \\times 10^{-9}}{0.5} = 6 \\times 10^{-6}$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Optics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Light of wavelength 500 nm falls normally on a single slit 0.2 mm wide, and the diffraction pattern is received on a screen 2 m away. The width of the central bright band is",
+    "options": [
+      "5 mm",
+      "10 mm",
+      "20 mm",
+      "2.5 mm"
+    ],
+    "answer": 1,
+    "explanation": "The first minima lie at $y = \\frac{\\lambda D}{a}$ on either side, so the central band is $\\frac{2\\lambda D}{a} = \\frac{2 \\times 500 \\times 10^{-9} \\times 2}{0.2 \\times 10^{-3}} = 0.01$ m wide."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Optics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Unpolarised light of intensity $I_0$ passes through a polariser and then through an analyser whose transmission axis is at 60° to that of the polariser. The intensity of the light that emerges is",
+    "options": [
+      "$\\frac{I_0}{8}$",
+      "$\\frac{I_0}{4}$",
+      "$\\frac{3I_0}{8}$",
+      "$\\frac{I_0}{2}$"
+    ],
+    "answer": 0,
+    "explanation": "The polariser passes $\\frac{I_0}{2}$. By Malus' law the analyser passes $\\frac{I_0}{2}\\cos^2 60^\\circ = \\frac{I_0}{2} \\times \\frac{1}{4} = \\frac{I_0}{8}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Optics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Unpolarised light falls on a glass surface at the polarising (Brewster) angle. Which statement is correct?",
+    "options": [
+      "The reflected and refracted rays are at right angles, and the reflected light is completely plane-polarised",
+      "The reflected and refracted rays travel along the same line",
+      "All the light is reflected and none is refracted",
+      "The refracted light is completely plane-polarised and the reflected light is unpolarised"
+    ],
+    "answer": 0,
+    "explanation": "At the Brewster angle $\\tan\\theta_p = \\mu$, the reflected and refracted rays are perpendicular, and the reflected light vibrates only parallel to the surface; the refracted light is only partly polarised."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Optics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a two-slit interference pattern formed with light of wavelength 500 nm, the waves reaching a certain point on the screen have a path difference of 1.5 μm. That point lies on",
+    "options": [
+      "the third dark fringe from the centre",
+      "the fourth bright fringe from the centre",
+      "the third bright fringe from the centre",
+      "the second dark fringe from the centre"
+    ],
+    "answer": 2,
+    "explanation": "The path difference is $\\frac{1.5 \\times 10^{-6}}{500 \\times 10^{-9}} = 3$ whole wavelengths, so the waves arrive in phase: this is the third bright fringe."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Optics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In Young's double-slit experiment, 12 bright fringes are seen in a certain width of the screen when light of wavelength 600 nm is used. If the light is changed to one of wavelength 400 nm, the number of fringes seen in the same width is",
+    "options": [
+      "8",
+      "12",
+      "27",
+      "18"
+    ],
+    "answer": 3,
+    "explanation": "Fringe width is proportional to $\\lambda$, so the number in a fixed width is inversely proportional to it: $12 \\times \\frac{600}{400} = 18$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Optics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of the following waves cannot be polarised?",
+    "options": [
+      "Radio waves",
+      "X-rays",
+      "Visible light",
+      "Sound waves in air"
+    ],
+    "answer": 3,
+    "explanation": "Only transverse waves can be polarised. Sound in air is longitudinal, while the other three are transverse electromagnetic waves."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Optics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "When light of wavelength 500 nm falls normally on a diffraction grating, the first-order spectrum is seen at 30° to the normal. The number of lines per centimetre on the grating is",
+    "options": [
+      "5000",
+      "10000",
+      "20000",
+      "1000"
+    ],
+    "answer": 1,
+    "explanation": "$d\\sin\\theta = \\lambda$ gives $d = \\frac{500 \\times 10^{-9}}{0.5} = 10^{-6}$ m $= 10^{-4}$ cm, so there are $10^4$ lines per cm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Two point charges exert a force $F$ on each other. If the distance between them is halved, the charges remaining the same, the force becomes",
+    "options": [
+      "$2F$",
+      "$\\frac{F}{4}$",
+      "$\\frac{F}{2}$",
+      "$4F$"
+    ],
+    "answer": 3,
+    "explanation": "Coulomb's force varies as $\\frac{1}{r^2}$, so halving $r$ makes it $2^2 = 4$ times as large."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Taking $\\frac{1}{4\\pi\\varepsilon_0} = 9 \\times 10^9\\ \\mathrm{N\\,m^2\\,C^{-2}}$, the electric field at a distance of 30 cm from a point charge of 4 μC in air is",
+    "options": [
+      "$1.2 \\times 10^5$ N/C",
+      "$4 \\times 10^5$ N/C",
+      "$1.2 \\times 10^6$ N/C",
+      "$4 \\times 10^3$ N/C"
+    ],
+    "answer": 1,
+    "explanation": "$E = \\frac{kq}{r^2} = \\frac{9 \\times 10^9 \\times 4 \\times 10^{-6}}{(0.3)^2} = 4 \\times 10^5$ N/C."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An electric dipole consists of charges of $+2$ nC and $-2$ nC separated by 3 cm. It is placed in a uniform electric field of $2 \\times 10^5$ N/C with its axis at 30° to the field. The torque on the dipole is",
+    "options": [
+      "$1.2 \\times 10^{-5}$ N m",
+      "$6 \\times 10^{-6}$ N m",
+      "$1.04 \\times 10^{-5}$ N m",
+      "$3 \\times 10^{-6}$ N m"
+    ],
+    "answer": 1,
+    "explanation": "$p = qd = 2 \\times 10^{-9} \\times 0.03 = 6 \\times 10^{-11}$ C m, and $\\tau = pE\\sin\\theta = 6 \\times 10^{-11} \\times 2 \\times 10^5 \\times 0.5 = 6 \\times 10^{-6}$ N m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two equal point charges $Q$ are fixed a distance $2a$ apart, and a third point charge $q$ is placed midway between them. The whole system of three charges is in equilibrium when $q$ equals",
+    "options": [
+      "$-\\frac{Q}{2}$",
+      "$+\\frac{Q}{4}$",
+      "$-\\frac{Q}{4}$",
+      "$-Q$"
+    ],
+    "answer": 2,
+    "explanation": "The middle charge is in equilibrium for any $q$. For an end charge, $\\frac{kQ^2}{(2a)^2} + \\frac{kQq}{a^2} = 0$, which gives $q = -\\frac{Q}{4}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Taking $\\frac{1}{4\\pi\\varepsilon_0} = 9 \\times 10^9\\ \\mathrm{N\\,m^2\\,C^{-2}}$, the work needed to bring a charge of 3 μC slowly from infinity to a point 10 cm from a fixed point charge of 2 nC in air is",
+    "options": [
+      "$5.4 \\times 10^{-3}$ J",
+      "$5.4 \\times 10^{-5}$ J",
+      "$5.4 \\times 10^{-4}$ J",
+      "$1.8 \\times 10^{-4}$ J"
+    ],
+    "answer": 2,
+    "explanation": "The potential there is $V = \\frac{kq}{r} = \\frac{9 \\times 10^9 \\times 2 \\times 10^{-9}}{0.1} = 180$ V, so $W = qV = 3 \\times 10^{-6} \\times 180 = 5.4 \\times 10^{-4}$ J."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The equipotential surfaces of an isolated point charge are",
+    "options": [
+      "concentric spheres centred on the charge",
+      "planes perpendicular to a line through the charge",
+      "straight lines going out from the charge",
+      "coaxial cylinders with the charge on their axis"
+    ],
+    "answer": 0,
+    "explanation": "The potential $\\frac{kq}{r}$ depends only on the distance $r$, so every point at the same distance, a sphere round the charge, has the same potential."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A closed surface encloses point charges of $+5$ μC and $-2$ μC, and a charge of $+4$ μC lies outside it. Taking $\\varepsilon_0 = 8.85 \\times 10^{-12}\\ \\mathrm{C^2\\,N^{-1}\\,m^{-2}}$, the total electric flux through the surface is about",
+    "options": [
+      "$3.4 \\times 10^5\\ \\mathrm{N\\,m^2\\,C^{-1}}$",
+      "$7.9 \\times 10^5\\ \\mathrm{N\\,m^2\\,C^{-1}}$",
+      "$5.6 \\times 10^5\\ \\mathrm{N\\,m^2\\,C^{-1}}$",
+      "$1.2 \\times 10^6\\ \\mathrm{N\\,m^2\\,C^{-1}}$"
+    ],
+    "answer": 0,
+    "explanation": "By Gauss's law only the enclosed charge counts: $\\phi = \\frac{(5 - 2) \\times 10^{-6}}{8.85 \\times 10^{-12}} \\approx 3.4 \\times 10^5\\ \\mathrm{N\\,m^2\\,C^{-1}}$. The outside charge adds nothing."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A long straight wire carries a uniform charge of 2 μC per metre. Taking $\\frac{1}{4\\pi\\varepsilon_0} = 9 \\times 10^9\\ \\mathrm{N\\,m^2\\,C^{-2}}$, the electric field at a distance of 18 cm from the wire is",
+    "options": [
+      "$2 \\times 10^5$ N/C",
+      "$1 \\times 10^5$ N/C",
+      "$5.6 \\times 10^5$ N/C",
+      "$4 \\times 10^5$ N/C"
+    ],
+    "answer": 0,
+    "explanation": "For a long line charge $E = \\frac{\\lambda}{2\\pi\\varepsilon_0 r} = \\frac{2k\\lambda}{r} = \\frac{2 \\times 9 \\times 10^9 \\times 2 \\times 10^{-6}}{0.18} = 2 \\times 10^5$ N/C."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The surface of a charged conductor in electrostatic equilibrium carries a charge density $\\sigma$ at a certain place. The electric field just outside the surface there is",
+    "options": [
+      "$\\frac{\\sigma}{\\varepsilon_0}$, directed normal to the surface",
+      "$\\frac{\\sigma}{2\\varepsilon_0}$, directed normal to the surface",
+      "$\\frac{\\sigma}{\\varepsilon_0}$, directed along the surface",
+      "zero, as it is inside the conductor"
+    ],
+    "answer": 0,
+    "explanation": "A small Gaussian pillbox across the surface has flux only through its outer face, since the field inside the conductor is zero: $EA = \\frac{\\sigma A}{\\varepsilon_0}$. Any tangential field would move the charges, so the field is normal."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A uniform electric field of 500 V/m points along the positive $x$-direction. The potential difference between the origin and the point $(3\\ \\mathrm{m}, 4\\ \\mathrm{m})$ is",
+    "options": [
+      "2500 V, the origin being at the higher potential",
+      "1500 V, the point (3 m, 4 m) being at the higher potential",
+      "1500 V, the origin being at the higher potential",
+      "2000 V, the origin being at the higher potential"
+    ],
+    "answer": 2,
+    "explanation": "Only the displacement along the field matters: $\\Delta V = E\\,\\Delta x = 500 \\times 3 = 1500$ V, and potential falls in the direction of the field, so the origin is higher."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A solid sphere of insulating material carries charge spread uniformly through its volume. Inside the sphere, the magnitude of the electric field at a distance $r$ from the centre is proportional to",
+    "options": [
+      "$\\frac{1}{r^2}$",
+      "$r$",
+      "$\\frac{1}{r}$",
+      "$r^2$"
+    ],
+    "answer": 1,
+    "explanation": "A Gaussian sphere of radius $r$ encloses charge proportional to $r^3$, so $E \\cdot 4\\pi r^2 \\propto r^3$ and $E \\propto r$, rising from zero at the centre."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrostatics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A small charged ball of mass 2 g stays at rest in a uniform vertical electric field of $4 \\times 10^4$ N/C. Taking $g = 10\\ \\mathrm{m/s^2}$, the magnitude of the charge on the ball is",
+    "options": [
+      "5 μC",
+      "0.5 μC",
+      "0.05 μC",
+      "2 μC"
+    ],
+    "answer": 1,
+    "explanation": "The electric force balances the weight: $qE = mg$, so $q = \\frac{2 \\times 10^{-3} \\times 10}{4 \\times 10^4} = 5 \\times 10^{-7}$ C $= 0.5$ μC."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Three identical capacitors connected in series have an equivalent capacitance of 2 μF. When the same three are connected in parallel, the equivalent capacitance is",
+    "options": [
+      "6 μF",
+      "12 μF",
+      "$\\frac{2}{3}$ μF",
+      "18 μF"
+    ],
+    "answer": 3,
+    "explanation": "In series $\\frac{C}{3} = 2$ μF, so each is 6 μF. In parallel they give $3 \\times 6 = 18$ μF."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Taking $\\frac{1}{4\\pi\\varepsilon_0} = 9 \\times 10^9\\ \\mathrm{N\\,m^2\\,C^{-2}}$, the capacitance of an isolated conducting sphere of radius 9 cm in air is",
+    "options": [
+      "1 pF",
+      "100 pF",
+      "81 pF",
+      "10 pF"
+    ],
+    "answer": 3,
+    "explanation": "$C = 4\\pi\\varepsilon_0 R = \\frac{R}{9 \\times 10^9} = \\frac{0.09}{9 \\times 10^9} = 10^{-11}$ F $= 10$ pF."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The separation between the plates of a parallel-plate air capacitor of capacitance $C$ is halved, and the space between them is then completely filled with a dielectric of dielectric constant 2. The new capacitance is",
+    "options": [
+      "$4C$",
+      "$C$",
+      "$2C$",
+      "$8C$"
+    ],
+    "answer": 0,
+    "explanation": "$C = \\frac{K\\varepsilon_0 A}{d}$: halving $d$ doubles it and $K = 2$ doubles it again, giving $4C$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Taking $\\varepsilon_0 = 8.85 \\times 10^{-12}\\ \\mathrm{F\\,m^{-1}}$, the energy stored per unit volume in a region of air where the electric field is $1 \\times 10^6$ V/m is about",
+    "options": [
+      "$8.9\\ \\mathrm{J\\,m^{-3}}$",
+      "$2.2\\ \\mathrm{J\\,m^{-3}}$",
+      "$4.4\\ \\mathrm{J\\,m^{-3}}$",
+      "$4.4 \\times 10^{-6}\\ \\mathrm{J\\,m^{-3}}$"
+    ],
+    "answer": 2,
+    "explanation": "$u = \\frac{1}{2}\\varepsilon_0E^2 = \\frac{1}{2} \\times 8.85 \\times 10^{-12} \\times 10^{12} \\approx 4.4\\ \\mathrm{J\\,m^{-3}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A 2 μF capacitor is charged to 100 V and then disconnected from the supply. It is now joined across an uncharged 3 μF capacitor. The charge that finally sits on the 3 μF capacitor is",
+    "options": [
+      "80 μC",
+      "120 μC",
+      "200 μC",
+      "300 μC"
+    ],
+    "answer": 1,
+    "explanation": "Charge is shared: common potential $V = \\frac{2 \\times 100}{2 + 3} = 40$ V, so the 3 μF capacitor holds $3 \\times 40 = 120$ μC."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A parallel-plate air capacitor has a capacitance of 10 μF. A slab of dielectric constant 4, with the same area as the plates and half as thick as the gap between them, is slid into the gap. The capacitance becomes",
+    "options": [
+      "40 μF",
+      "16 μF",
+      "25 μF",
+      "12.5 μF"
+    ],
+    "answer": 1,
+    "explanation": "$C = \\frac{\\varepsilon_0A}{d - t + \\frac{t}{K}}$ with $t = \\frac{d}{2}$: the denominator is $d\\left(\\frac{1}{2} + \\frac{1}{8}\\right) = \\frac{5d}{8}$, so $C = \\frac{8}{5} \\times 10 = 16$ μF."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The farad, the SI unit of capacitance, is the same as",
+    "options": [
+      "volt per coulomb",
+      "coulomb per volt",
+      "joule per coulomb",
+      "coulomb per second"
+    ],
+    "answer": 1,
+    "explanation": "Capacitance is charge stored per unit potential difference, $C = \\frac{Q}{V}$, so 1 F = 1 C/V."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A parallel-plate capacitor is charged and then disconnected from the battery. The separation between its plates is now doubled. The energy stored in it",
+    "options": [
+      "is halved, because the capacitance is halved",
+      "stays the same, because the charge stays the same",
+      "becomes four times as large",
+      "doubles, the extra energy coming from the work done in pulling the plates apart"
+    ],
+    "answer": 3,
+    "explanation": "With $Q$ fixed, $U = \\frac{Q^2}{2C}$; doubling $d$ halves $C$, so $U$ doubles. The plates attract, so the extra energy is the work done in separating them."
+  },
+  {
+    "subject": "physics",
+    "topic": "Capacitors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A 5 μF capacitor is charged through a resistor of 2 MΩ. The time constant of the circuit is",
+    "options": [
+      "2.5 s",
+      "0.4 s",
+      "10 s",
+      "10 ms"
+    ],
+    "answer": 2,
+    "explanation": "$\\tau = RC = 2 \\times 10^6 \\times 5 \\times 10^{-6} = 10$ s, the time in which the charge reaches about 63% of its final value."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A wire 10 m long with a cross-sectional area of 0.5 $\\mathrm{mm^2}$ is made of a material of resistivity $5 \\times 10^{-7}\\ \\Omega$ m. Its resistance is",
+    "options": [
+      "10 $\\Omega$",
+      "1 $\\Omega$",
+      "100 $\\Omega$",
+      "0.1 $\\Omega$"
+    ],
+    "answer": 0,
+    "explanation": "$R = \\frac{\\rho l}{A} = \\frac{5 \\times 10^{-7} \\times 10}{0.5 \\times 10^{-6}} = 10\\ \\Omega$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A uniform wire is pulled out until its length is 10% greater, its volume and resistivity staying the same. Its resistance increases by",
+    "options": [
+      "10%",
+      "20%",
+      "21%",
+      "11%"
+    ],
+    "answer": 2,
+    "explanation": "With fixed volume $A \\propto \\frac{1}{l}$, so $R = \\frac{\\rho l}{A} \\propto l^2$. Then $R$ grows by the factor $1.1^2 = 1.21$, an increase of 21%."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A metal wire has a resistance of 50 $\\Omega$ at 0 °C, and the temperature coefficient of resistance of the metal is $0.004$ per °C. Its resistance at 100 °C is",
+    "options": [
+      "70 $\\Omega$",
+      "90 $\\Omega$",
+      "54 $\\Omega$",
+      "50.4 $\\Omega$"
+    ],
+    "answer": 0,
+    "explanation": "$R_t = R_0(1 + \\alpha t) = 50(1 + 0.004 \\times 100) = 50 \\times 1.4 = 70\\ \\Omega$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Three resistors of 4 $\\Omega$ each are joined to form a triangle. The equivalent resistance between any two corners of the triangle is",
+    "options": [
+      "$\\frac{8}{3}\\ \\Omega$",
+      "12 $\\Omega$",
+      "$\\frac{4}{3}\\ \\Omega$",
+      "6 $\\Omega$"
+    ],
+    "answer": 0,
+    "explanation": "Between two corners, one 4 $\\Omega$ side is in parallel with the other two in series (8 $\\Omega$): $\\frac{4 \\times 8}{4 + 8} = \\frac{8}{3}\\ \\Omega$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A cell of emf 6 V and a cell of emf 4 V, each of internal resistance 1 $\\Omega$, are connected in parallel (positive to positive), and a 2 $\\Omega$ resistor is joined across them. The current through the 4 V cell is",
+    "options": [
+      "1 A",
+      "zero",
+      "2 A",
+      "0.5 A"
+    ],
+    "answer": 1,
+    "explanation": "Let $V$ be the common terminal voltage: $\\frac{6 - V}{1} + \\frac{4 - V}{1} = \\frac{V}{2}$ gives $V = 4$ V. The current in the 4 V cell is $\\frac{4 - 4}{1} = 0$; the 6 V cell drives 2 A through the resistor."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A Wheatstone bridge is balanced. If the battery and the galvanometer are interchanged,",
+    "options": [
+      "the galvanometer shows a deflection in the opposite direction",
+      "the bridge can be balanced again only by changing one arm",
+      "the galvanometer is damaged by the full battery current",
+      "the bridge stays balanced"
+    ],
+    "answer": 3,
+    "explanation": "The balance condition $\\frac{P}{Q} = \\frac{R}{S}$ is the same with the battery and galvanometer interchanged, so no current flows through the galvanometer in either arrangement."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A potentiometer wire 10 m long has a steady potential difference of 4 V across it. A cell gives a balance point 3.75 m from the zero end of the wire. The emf of the cell is",
+    "options": [
+      "1.07 V",
+      "2.5 V",
+      "1.5 V",
+      "0.15 V"
+    ],
+    "answer": 2,
+    "explanation": "Potential gradient $= \\frac{4}{10} = 0.4$ V/m, so $E = 0.4 \\times 3.75 = 1.5$ V."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A potentiometer wire 4 m long has a resistance of 8 $\\Omega$. It is connected in series with a resistor $R$ and a 2 V cell of negligible internal resistance. For the potential gradient along the wire to be 0.1 V/m, $R$ must be",
+    "options": [
+      "40 $\\Omega$",
+      "32 $\\Omega$",
+      "12 $\\Omega$",
+      "20 $\\Omega$"
+    ],
+    "answer": 1,
+    "explanation": "The wire must drop $0.1 \\times 4 = 0.4$ V, so the current is $\\frac{0.4}{8} = 0.05$ A. The total resistance is $\\frac{2}{0.05} = 40\\ \\Omega$, so $R = 40 - 8 = 32\\ \\Omega$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Four identical cells, each of emf 1.5 V and internal resistance 0.5 $\\Omega$, are joined in series and connected across a 4 $\\Omega$ resistor. The current in the resistor is",
+    "options": [
+      "1.5 A",
+      "1 A",
+      "1.33 A",
+      "0.375 A"
+    ],
+    "answer": 1,
+    "explanation": "Total emf $= 4 \\times 1.5 = 6$ V and total resistance $= 4 \\times 0.5 + 4 = 6\\ \\Omega$, so $I = \\frac{6}{6} = 1$ A."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of the following does NOT obey Ohm's law?",
+    "options": [
+      "A copper wire kept at constant temperature",
+      "A semiconductor diode",
+      "A nichrome wire kept at constant temperature",
+      "A manganin wire kept at constant temperature"
+    ],
+    "answer": 1,
+    "explanation": "A diode's current rises very unevenly with voltage and depends on its direction, so its V-I graph is not a straight line through the origin. Metal wires at constant temperature are ohmic."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The potential difference across a metal wire is doubled, its temperature being kept constant. The drift velocity of the free electrons in it",
+    "options": [
+      "doubles",
+      "stays the same",
+      "is halved",
+      "becomes four times as large"
+    ],
+    "answer": 0,
+    "explanation": "The field in the wire $E = \\frac{V}{l}$ doubles, and $v_d = \\frac{eE\\tau}{m}$ with $\\tau$ unchanged at constant temperature, so the drift velocity doubles."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A carbon resistor has the colour bands brown, black and red (followed by a tolerance band). Its resistance is",
+    "options": [
+      "102 $\\Omega$",
+      "100 $\\Omega$",
+      "10 k$\\Omega$",
+      "1 k$\\Omega$"
+    ],
+    "answer": 3,
+    "explanation": "Brown = 1, black = 0 and red = 2 as the multiplier digit, so $R = 10 \\times 10^2 = 1000\\ \\Omega$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Twelve resistors of 6 $\\Omega$ each form the edges of a cube. The equivalent resistance between two corners at opposite ends of a body diagonal of the cube is",
+    "options": [
+      "6 $\\Omega$",
+      "3 $\\Omega$",
+      "5 $\\Omega$",
+      "7.5 $\\Omega$"
+    ],
+    "answer": 2,
+    "explanation": "By symmetry the current splits 3 ways, then 6 ways, then 3 ways, so $R = \\frac{R}{3} + \\frac{R}{6} + \\frac{R}{3} = \\frac{5R}{6} = 5\\ \\Omega$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Current Electricity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two 10 k$\\Omega$ resistors are connected in series across a 12 V supply of negligible internal resistance. A voltmeter of resistance 10 k$\\Omega$ is connected across one of them. The voltmeter reads",
+    "options": [
+      "6 V",
+      "8 V",
+      "3 V",
+      "4 V"
+    ],
+    "answer": 3,
+    "explanation": "The voltmeter and resistor in parallel make 5 k$\\Omega$, in series with 10 k$\\Omega$. The reading is $12 \\times \\frac{5}{5 + 10} = 4$ V, less than 6 V because the meter draws current."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heating Effect and Electrical Power",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A current of 2 A flows through a resistor of 10 $\\Omega$ for 1 minute. The heat produced is",
+    "options": [
+      "2400 J",
+      "1200 J",
+      "40 J",
+      "4800 J"
+    ],
+    "answer": 0,
+    "explanation": "By Joule's law $H = I^2Rt = 2^2 \\times 10 \\times 60 = 2400$ J."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heating Effect and Electrical Power",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The wire used in an electric fuse should have",
+    "options": [
+      "a high melting point and a low resistivity",
+      "a very high melting point, so that it never breaks",
+      "a low melting point, so that it melts quickly when the current exceeds the safe limit",
+      "a high melting point and a very low resistance"
+    ],
+    "answer": 2,
+    "explanation": "A fuse protects the circuit by melting and breaking it when too much current flows, so its wire is made of an alloy with a low melting point."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heating Effect and Electrical Power",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "An electric heater rated 1500 W is used for 2 hours every day. The electrical energy it uses in 30 days is",
+    "options": [
+      "9 kWh",
+      "90 kWh",
+      "45 kWh",
+      "900 kWh"
+    ],
+    "answer": 1,
+    "explanation": "Energy $= 1.5$ kW $\\times 2$ h $\\times 30 = 90$ kWh (90 units)."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heating Effect and Electrical Power",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The heating coil of an electric heater is cut to half its length, and the remaining half is used on the same supply voltage. The power of the heater",
+    "options": [
+      "doubles",
+      "is halved",
+      "stays the same",
+      "becomes four times as large"
+    ],
+    "answer": 0,
+    "explanation": "Half the length has half the resistance, and $P = \\frac{V^2}{R}$ at fixed $V$, so the power doubles."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heating Effect and Electrical Power",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "An electric kettle rated 2 kW heats 1 kg of water from 20 °C to 100 °C. If 80% of the electrical energy goes into the water and the specific heat capacity of water is 4200 $\\mathrm{J\\,kg^{-1}\\,K^{-1}}$, the time taken is",
+    "options": [
+      "210 s",
+      "168 s",
+      "134.4 s",
+      "420 s"
+    ],
+    "answer": 0,
+    "explanation": "Heat needed $= 1 \\times 4200 \\times 80 = 336000$ J. Useful power $= 0.8 \\times 2000 = 1600$ W, so $t = \\frac{336000}{1600} = 210$ s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heating Effect and Electrical Power",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Resistors of 2 $\\Omega$ and 4 $\\Omega$ are connected in parallel across a battery. The ratio of the heat produced per second in the 2 $\\Omega$ resistor to that in the 4 $\\Omega$ resistor is",
+    "options": [
+      "1 : 2",
+      "2 : 1",
+      "1 : 1",
+      "4 : 1"
+    ],
+    "answer": 1,
+    "explanation": "In parallel both have the same $V$, and $P = \\frac{V^2}{R}$, so the ratio is $\\frac{4}{2} = 2 : 1$; the smaller resistor heats more."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heating Effect and Electrical Power",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The resistance of the filament of a bulb rated 100 W, 220 V, when it glows normally, is",
+    "options": [
+      "2.2 $\\Omega$",
+      "48.4 $\\Omega$",
+      "0.45 $\\Omega$",
+      "484 $\\Omega$"
+    ],
+    "answer": 3,
+    "explanation": "$R = \\frac{V^2}{P} = \\frac{220^2}{100} = \\frac{48400}{100} = 484\\ \\Omega$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heating Effect and Electrical Power",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A 220 V household circuit is protected by a 5 A fuse, and a 600 W heater is already working on it. The greatest number of 100 W bulbs that can also be switched on in parallel without blowing the fuse is",
+    "options": [
+      "11",
+      "5",
+      "6",
+      "4"
+    ],
+    "answer": 1,
+    "explanation": "The fuse allows $5 \\times 220 = 1100$ W in all. With 600 W used by the heater, $\\frac{1100 - 600}{100} = 5$ bulbs can be added."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermoelectricity and Chemical Effect",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "When the two junctions of a circuit made of two different metals are kept at different temperatures, an emf is set up in the circuit. This is called the",
+    "options": [
+      "Peltier effect",
+      "Thomson effect",
+      "Seebeck effect",
+      "Joule heating effect"
+    ],
+    "answer": 2,
+    "explanation": "The production of a thermo-emf by a temperature difference between the junctions of two different metals is the Seebeck effect, the basis of the thermocouple."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermoelectricity and Chemical Effect",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about the Peltier effect is correct?",
+    "options": [
+      "Heat is always given out at the junction whatever the direction of the current, like Joule heating",
+      "An emf appears in a single uniform metal wire when one end is heated",
+      "The resistance of a metal junction rises in proportion to the square of the current",
+      "Heat is given out or absorbed at a junction of two different metals when a current passes, and the effect reverses when the current is reversed"
+    ],
+    "answer": 3,
+    "explanation": "Peltier heat is proportional to the current, not its square, and is reversible: reversing the current turns heating at a junction into cooling. Joule heat is always given out."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermoelectricity and Chemical Effect",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a thermocouple the cold junction is kept at 20 °C, and the neutral temperature is 270 °C. The temperature of inversion is",
+    "options": [
+      "540 °C",
+      "250 °C",
+      "290 °C",
+      "520 °C"
+    ],
+    "answer": 3,
+    "explanation": "The neutral temperature lies midway between the cold-junction temperature and the inversion temperature: $\\theta_i = 2\\theta_n - \\theta_c = 2 \\times 270 - 20 = 520$ °C."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermoelectricity and Chemical Effect",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The electrochemical equivalent of copper is $3.3 \\times 10^{-7}\\ \\mathrm{kg\\,C^{-1}}$. The mass of copper deposited when a current of 5 A is passed through copper sulphate solution for 1000 s is",
+    "options": [
+      "0.165 g",
+      "16.5 g",
+      "1.65 g",
+      "0.33 g"
+    ],
+    "answer": 2,
+    "explanation": "By Faraday's first law $m = ZIt = 3.3 \\times 10^{-7} \\times 5 \\times 1000 = 1.65 \\times 10^{-3}$ kg $= 1.65$ g."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermoelectricity and Chemical Effect",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Taking the Faraday constant as 96500 C per mole of electrons and the molar mass of silver as 108 g/mol, the charge needed to deposit 0.54 g of silver from a solution of silver nitrate is",
+    "options": [
+      "482.5 C",
+      "965 C",
+      "241.25 C",
+      "5211 C"
+    ],
+    "answer": 0,
+    "explanation": "Silver is monovalent, so $\\frac{0.54}{108} = 0.005$ mol of silver needs $0.005 \\times 96500 = 482.5$ C."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermoelectricity and Chemical Effect",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The thermo-emf of a thermocouple with its cold junction at 0 °C varies with the temperature $\\theta$ of the hot junction as $E = \\alpha\\theta + \\frac{1}{2}\\beta\\theta^2$, where $\\alpha = 40\\ \\mu\\mathrm{V}/^\\circ\\mathrm{C}$ and $\\beta = -0.08\\ \\mu\\mathrm{V}/^\\circ\\mathrm{C}^2$. When the hot junction is at 100 °C, the emf is",
+    "options": [
+      "4.4 mV",
+      "3.2 mV",
+      "3.6 mV",
+      "4.0 mV"
+    ],
+    "answer": 2,
+    "explanation": "$E = 40 \\times 100 + \\frac{1}{2}(-0.08)(100)^2 = 4000 - 400 = 3600\\ \\mu$V $= 3.6$ mV."
+  }
+]

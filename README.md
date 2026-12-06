@@ -35,23 +35,29 @@ Android project's `strings.xml`. The Android app id is `app.exam.prep`.
 
 ## The question bank
 
-4,156 questions ship in `backend/seed/questions/`:
+8,539 questions ship in `backend/seed/questions/`:
 
 | Exam | Questions |
 | --- | --- |
-| CEE Medical | 2,004 (zoology 400, botany 400, chemistry 502, physics 502, mental agility 200) |
-| IOE Entrance | 1,511 (mathematics 400, physics 507, chemistry 504, English 100) |
-| Loksewa | 504, all in Nepali (Nepal GK 200, constitution 102, world GK 100, IQ 102) |
-| Job Interviews | 137 (20 HR cards, 45 CS cards, 72 aptitude questions) |
+| CEE Medical | 3,803 (zoology 760, botany 760, chemistry 862, physics 862, mental agility 559) |
+| IOE Entrance | 2,861 (mathematics 760, physics 867, chemistry 864, English 370) |
+| Loksewa | 1,489, all in Nepali (Nepal GK 467, constitution 280, world GK 370, IQ 372) |
+| Job Interviews | 386 (40 HR cards, 95 CS cards, 251 aptitude questions) |
+
+The mental agility questions include 179 "count the shapes" problems with line
+drawings (see Drawings in `backend/seed/FORMAT.md`).
 
 Physics and chemistry are shared: files named `cee+ioe.*.json` load into both
 exams, because the two entrance exams share the NEB syllabus. Every file passes
 `backend/tools/check_bank.py` and `frontend/scripts/check-formulas.mjs`, and
 every calculated answer was checked by program when it was written. The format
-and the two checks are described in `backend/seed/FORMAT.md`. Add questions by
+and the checks are described in `backend/seed/FORMAT.md`. Add questions by
 adding a file there, or through the admin page.
 
-Every answer in the bank has also been read by hand once.
+The first 4,156 questions were each read by hand. Every later batch was answered a
+second time, blind, by a solver who had not seen the answers; each difference and
+each doubtful fact was then settled by hand, and every drawing was recounted by
+`backend/tools/check_figures.py`.
 
 Exams, subjects and mock tests are listed in `backend/seed/catalog.json`, which
 the server reads at every start. A mock test is hidden from students until each

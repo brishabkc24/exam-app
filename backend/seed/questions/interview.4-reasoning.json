@@ -1,0 +1,1426 @@
+[
+  {
+    "subject": "aptitude",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which term comes after 39 in 7, 12, 19, 28, 39, ...?",
+    "options": [
+      "50",
+      "52",
+      "51",
+      "54"
+    ],
+    "answer": 1,
+    "explanation": "The gaps are 5, 7, 9, 11, so the next gap is 13 and 39 + 13 = 52."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What number comes next in the series 5, 11, 23, 47, 95, ...?",
+    "options": [
+      "190",
+      "189",
+      "191",
+      "193"
+    ],
+    "answer": 2,
+    "explanation": "Each term is twice the one before plus 1: 95 × 2 + 1 = 191."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which number should replace the question mark? 120, 99, 80, 63, 48, ?",
+    "options": [
+      "35",
+      "33",
+      "36",
+      "37"
+    ],
+    "answer": 0,
+    "explanation": "The terms are 11² − 1, 10² − 1, 9² − 1, 8² − 1, 7² − 1, so the next is 6² − 1 = 35."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Find the missing number in 2, 3, 5, 7, 11, ?, 17.",
+    "options": [
+      "12",
+      "14",
+      "13",
+      "15"
+    ],
+    "answer": 2,
+    "explanation": "These are the prime numbers in order; the prime after 11 is 13."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two series are mixed together in 4, 21, 8, 18, 12, 15, 16, ... What is the next term?",
+    "options": [
+      "20",
+      "13",
+      "9",
+      "12"
+    ],
+    "answer": 3,
+    "explanation": "Odd places go 4, 8, 12, 16 (add 4) and even places go 21, 18, 15 (take 3), so the next even-place term is 15 − 3 = 12."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Continue the pattern: 1, 2, 6, 24, 120, ...",
+    "options": [
+      "600",
+      "720",
+      "240",
+      "840"
+    ],
+    "answer": 1,
+    "explanation": "The terms are multiplied by 2, 3, 4, 5 in turn, so the next is 120 × 6 = 720."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In the series 3, 4, 8, 17, 33, ..., the gaps between terms follow a rule. What is the next term?",
+    "options": [
+      "58",
+      "49",
+      "57",
+      "66"
+    ],
+    "answer": 0,
+    "explanation": "The gaps are 1, 4, 9, 16, the squares of 1 to 4, so the next gap is 25 and 33 + 25 = 58."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "One number in 1, 3, 7, 15, 31, 64, 127 does not follow the pattern of the others. Which is it?",
+    "options": [
+      "64",
+      "15",
+      "31",
+      "127"
+    ],
+    "answer": 0,
+    "explanation": "Each term is one less than a power of 2 (2¹ − 1, 2² − 1, ...), so the sixth term should be 2⁶ − 1 = 63, not 64."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "What follows 720 in the series 6, 12, 36, 144, 720, ...?",
+    "options": [
+      "4320",
+      "3600",
+      "2880",
+      "5040"
+    ],
+    "answer": 0,
+    "explanation": "The multipliers are 2, 3, 4, 5, so the next is 720 × 6 = 4320."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which number continues 2, 12, 36, 80, 150, ...?",
+    "options": [
+      "240",
+      "252",
+      "225",
+      "266"
+    ],
+    "answer": 1,
+    "explanation": "The n-th term is n³ + n²: 1+1, 8+4, 27+9, 64+16, 125+25, so the sixth is 216 + 36 = 252."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Complete the sequence 10, 18, 34, 66, 130, ... with its next term.",
+    "options": [
+      "260",
+      "258",
+      "262",
+      "194"
+    ],
+    "answer": 1,
+    "explanation": "Each term is double the previous one minus 2: 130 × 2 − 2 = 258."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Look at the series 2, 5, 10, 17, 28, 41, ... Which number comes next?",
+    "options": [
+      "54",
+      "56",
+      "52",
+      "58"
+    ],
+    "answer": 3,
+    "explanation": "The gaps are 3, 5, 7, 11, 13, the primes in order, so the next gap is 17 and 41 + 17 = 58."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Logical Reasoning",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Statements: All pens are books. All books are bags. Conclusions: I. All pens are bags. II. Some bags are pens. Which conclusion follows from the statements?",
+    "options": [
+      "Only I follows",
+      "Only II follows",
+      "Both I and II follow",
+      "Neither I nor II follows"
+    ],
+    "answer": 2,
+    "explanation": "Pens lie inside books and books inside bags, so every pen is a bag; and since pens exist, some bags are pens."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Logical Reasoning",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Statements: Some doctors are singers. No singer is a dancer. Conclusions: I. Some doctors are not dancers. II. No doctor is a dancer. Which conclusion follows from the statements?",
+    "options": [
+      "Only I follows",
+      "Only II follows",
+      "Both I and II follow",
+      "Neither I nor II follows"
+    ],
+    "answer": 0,
+    "explanation": "The doctors who are singers cannot be dancers, so some doctors are not dancers. Other doctors may still be dancers, so II does not follow."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Logical Reasoning",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Statements: All roses are flowers. Some flowers are red. Conclusions: I. Some roses are red. II. Some red things are flowers. Which conclusion follows from the statements?",
+    "options": [
+      "Only I follows",
+      "Only II follows",
+      "Both I and II follow",
+      "Neither I nor II follows"
+    ],
+    "answer": 1,
+    "explanation": "\"Some flowers are red\" can be turned round to \"some red things are flowers\". The red flowers need not be roses, so I does not follow."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Logical Reasoning",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Statements: Some keys are locks. Some locks are doors. Conclusions: I. Some keys are doors. II. All doors are keys. Which conclusion follows from the statements?",
+    "options": [
+      "Only I follows",
+      "Only II follows",
+      "Both I and II follow",
+      "Neither I nor II follows"
+    ],
+    "answer": 3,
+    "explanation": "Two \"some\" statements give no definite link between keys and doors, so neither conclusion is certain."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Logical Reasoning",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Statements: All clerks are officers. Some officers are managers. No manager is a driver. Conclusions: I. Some clerks are managers. II. Some officers are not drivers. Which conclusion follows from the statements?",
+    "options": [
+      "Only I follows",
+      "Only II follows",
+      "Both I and II follow",
+      "Neither I nor II follows"
+    ],
+    "answer": 1,
+    "explanation": "The officers who are managers cannot be drivers, so some officers are not drivers. The managers among the officers need not be clerks, so I does not follow."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Logical Reasoning",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Statements: All mangoes are fruits. No fruit is a stone. Some stones are hard. Which of the following definitely follows from these statements?",
+    "options": [
+      "Some hard things are mangoes.",
+      "No mango is a stone.",
+      "All fruits are hard.",
+      "Some stones are mangoes."
+    ],
+    "answer": 1,
+    "explanation": "Mangoes lie inside fruits and no fruit is a stone, so no mango can be a stone. The other three may or may not be true."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Logical Reasoning",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Five friends A, B, C, D and E sit in a row facing north. C sits exactly in the middle and A sits at the right end. B sits next to C but not next to A. E does not sit at either end. Who sits at the left end?",
+    "options": [
+      "B",
+      "E",
+      "D",
+      "C"
+    ],
+    "answer": 2,
+    "explanation": "C is in seat 3 and A in seat 5; B must be in seat 2, because seat 4 is next to A. E cannot take seat 1, so E is in seat 4 and D is at the left end."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Logical Reasoning",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Six people P, Q, R, S, T and U sit around a round table facing the centre. Q sits second to the right of P, and R sits directly opposite P. S sits immediately to the right of R, and U sits immediately to the left of P. Who sits between P and Q?",
+    "options": [
+      "U",
+      "S",
+      "T",
+      "R"
+    ],
+    "answer": 2,
+    "explanation": "Going right from P the seats run P, ?, Q, R, S, U; U is on P's left and S follows R, so the only person left, T, sits between P and Q."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Logical Reasoning",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Six colleagues J, K, L, M, N and O sit in a row facing north. K is at the right end and M is third from the left. L sits immediately to the left of M, J sits next to K, and O is not at either end. Who sits between M and J?",
+    "options": [
+      "O",
+      "N",
+      "L",
+      "K"
+    ],
+    "answer": 0,
+    "explanation": "K is in seat 6, M in seat 3, L in seat 2 and J in seat 5. Seats 1 and 4 remain; O cannot be at an end, so O takes seat 4, between M and J."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Logical Reasoning",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Anil, Bina and Chetan come from three different cities, Pokhara, Butwal and Dharan, and do three different jobs: teacher, nurse and banker. The banker is from Dharan. Anil is not a teacher and is not from Pokhara. Bina is the nurse. Chetan is not from Butwal. Which city does the nurse come from?",
+    "options": [
+      "Butwal",
+      "Pokhara",
+      "Dharan",
+      "It cannot be found"
+    ],
+    "answer": 0,
+    "explanation": "Bina is the nurse and Anil is not the teacher, so Anil is the banker and comes from Dharan. Chetan is not from Butwal, so he is from Pokhara and Bina is from Butwal."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Logical Reasoning",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Asmita, Bikram, Chandra, Dinesh and Elina live on the five floors of a building, one on each floor, numbered 1 at the bottom to 5 at the top. Bikram lives above Dinesh but below Elina. Asmita lives on floor 2. Chandra lives on the floor just above Elina. Who lives on the top floor?",
+    "options": [
+      "Elina",
+      "Chandra",
+      "Bikram",
+      "Asmita"
+    ],
+    "answer": 1,
+    "explanation": "Dinesh, Bikram, Elina and Chandra must sit in that order from bottom to top on floors 1, 3, 4 and 5, so Chandra is on floor 5."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Logical Reasoning",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Statement: Every candidate who scored above 60 in the written test was called for the interview. Rina took the written test but was not called. Conclusions: I. Rina scored 60 or less in the written test. II. Rina scored less than 50 in the written test. Which conclusion follows?",
+    "options": [
+      "Only I follows",
+      "Only II follows",
+      "Both I and II follow",
+      "Neither I nor II follows"
+    ],
+    "answer": 0,
+    "explanation": "Had Rina scored above 60 she would have been called, so her score was 60 or less. Nothing says it was below 50."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Logical Reasoning",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Statement: The office opens only on weekdays (Monday to Friday), and the office is open today. Conclusions: I. Today is not Saturday. II. Today is not Sunday. Which conclusion follows?",
+    "options": [
+      "Only I follows",
+      "Only II follows",
+      "Both I and II follow",
+      "Neither I nor II follows"
+    ],
+    "answer": 2,
+    "explanation": "Since the office is open today, today must be one of Monday to Friday, so it is neither Saturday nor Sunday."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Logical Reasoning",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Statement: Some of the shops on New Road stay closed on Saturday. Conclusions: I. All shops on New Road open on Sunday. II. No shop on New Road opens on Saturday. Which conclusion follows?",
+    "options": [
+      "Only I follows",
+      "Only II follows",
+      "Both I and II follow",
+      "Neither I nor II follows"
+    ],
+    "answer": 3,
+    "explanation": "The statement says nothing about Sunday, and \"some\" shops closing on Saturday does not mean all of them close."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Logical Reasoning",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Statement: Some trainees who joined in March have finished the safety course, and every trainee who finishes the safety course gets a badge. Conclusions: I. Some trainees who joined in March get a badge. II. Every trainee who joined in March gets a badge. Which conclusion follows?",
+    "options": [
+      "Only I follows",
+      "Only II follows",
+      "Both I and II follow",
+      "Neither I nor II follows"
+    ],
+    "answer": 0,
+    "explanation": "The March trainees who finished the course get badges, so I follows. The others may not have finished, so II does not."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Logical Reasoning",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Statement: If it rains, the match is cancelled. The match was not cancelled. Conclusions: I. The match was cancelled for some other reason. II. It did not rain. Which conclusion follows?",
+    "options": [
+      "Only I follows",
+      "Only II follows",
+      "Both I and II follow",
+      "Neither I nor II follows"
+    ],
+    "answer": 1,
+    "explanation": "Rain would have cancelled the match, and it was not cancelled, so it did not rain. I contradicts the statement."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Coding-Decoding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In a certain code, MANGO is written as KYLEM. How is APPLE written in that code?",
+    "options": [
+      "CRRNG",
+      "YNNJC",
+      "YNNKC",
+      "ZOOKD"
+    ],
+    "answer": 1,
+    "explanation": "Each letter moves two places back: A→Y, P→N, P→N, L→J, E→C, giving YNNJC."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Coding-Decoding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If GARDEN is coded as OFESBH, what is the code for FLOWER?",
+    "options": [
+      "GMPXFS",
+      "SFXPMG",
+      "REWOLF",
+      "SFXPNG"
+    ],
+    "answer": 1,
+    "explanation": "The word is written backwards and each letter is moved one place on: REWOLF becomes SFXPMG."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Coding-Decoding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If FACE is coded as 15, adding the alphabet positions of its letters, what is the code for HIDE?",
+    "options": [
+      "26",
+      "24",
+      "25",
+      "27"
+    ],
+    "answer": 0,
+    "explanation": "H = 8, I = 9, D = 4, E = 5, and 8 + 9 + 4 + 5 = 26."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Coding-Decoding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a code language GOLD is written TLOW. How is SILVER written in that language?",
+    "options": [
+      "HRLEVI",
+      "IROEVH",
+      "HROEVI",
+      "HROFVI"
+    ],
+    "answer": 2,
+    "explanation": "Each letter is replaced by its mirror letter from the other end of the alphabet (A↔Z, B↔Y, ...): S→H, I→R, L→O, V→E, E→V, R→I."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Coding-Decoding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a certain code, ACE is written as 1925. Following the same rule, how is BAD written?",
+    "options": [
+      "4161",
+      "2141",
+      "4119",
+      "4116"
+    ],
+    "answer": 3,
+    "explanation": "Each letter is replaced by the square of its position: B = 2² = 4, A = 1² = 1, D = 4² = 16, giving 4116."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Coding-Decoding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In a certain language, 'sky' is called 'sea', 'sea' is called 'cloud', 'cloud' is called 'rain' and 'rain' is called 'land'. In that language, where do fish live?",
+    "options": [
+      "cloud",
+      "sea",
+      "rain",
+      "land"
+    ],
+    "answer": 0,
+    "explanation": "Fish live in the sea, and in this language the sea is called 'cloud'."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Coding-Decoding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a code language, 'tom ka pi' means 'eat good food', 'pi lo mat' means 'food is hot' and 'ka lo sun' means 'good is better'. Which code stands for 'eat'?",
+    "options": [
+      "tom",
+      "ka",
+      "pi",
+      "lo"
+    ],
+    "answer": 0,
+    "explanation": "'food' is in the first two sentences, so it is 'pi'; 'good' is in the first and third, so it is 'ka'. The code left for 'eat' is 'tom'."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Coding-Decoding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "FIRE is coded as GHSD. Using the same pattern, what is the code for WATER?",
+    "options": [
+      "XBUFS",
+      "VZSDQ",
+      "XZUFS",
+      "XZUDS"
+    ],
+    "answer": 3,
+    "explanation": "Letters in odd places move one step forward and letters in even places one step back: W→X, A→Z, T→U, E→D, R→S."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Coding-Decoding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If BOOK is written as CQRO, how is LAMP written?",
+    "options": [
+      "MCPT",
+      "MBNQ",
+      "MCOT",
+      "NCPT"
+    ],
+    "answer": 0,
+    "explanation": "Each letter moves forward by its place in the word: L+1 = M, A+2 = C, M+3 = P, P+4 = T."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Coding-Decoding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In a code, every letter is replaced by the letter two places after it in the alphabet. If a coded word reads VTCKP, what was the original word?",
+    "options": [
+      "XVEMR",
+      "TRAIM",
+      "TRAIN",
+      "URBJO"
+    ],
+    "answer": 2,
+    "explanation": "Moving each letter two places back gives V→T, T→R, C→A, K→I, P→N, which spells TRAIN."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Blood Relations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A is the brother of B. B is the daughter of C, and D is the husband of C. How is A related to D?",
+    "options": [
+      "Brother",
+      "Nephew",
+      "Son",
+      "Father"
+    ],
+    "answer": 2,
+    "explanation": "B is the daughter of C and D, and A is B's brother, so A is D's son."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Blood Relations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Pointing to a girl in a photograph, Rajan says, \"She is the daughter of my paternal grandfather's only son.\" How is the girl related to Rajan?",
+    "options": [
+      "Cousin",
+      "Niece",
+      "Aunt",
+      "Sister"
+    ],
+    "answer": 3,
+    "explanation": "The only son of Rajan's grandfather is Rajan's own father, and his daughter is Rajan's sister."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Blood Relations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Kamala, a woman, says, \"Mohan's mother is the only daughter of my father.\" How is Kamala related to Mohan?",
+    "options": [
+      "Mother",
+      "Aunt",
+      "Sister",
+      "Grandmother"
+    ],
+    "answer": 0,
+    "explanation": "The only daughter of Kamala's father is Kamala herself, so Kamala is Mohan's mother."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Blood Relations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a code, P + Q means P is the father of Q, P − Q means P is the wife of Q, and P × Q means P is the brother of Q. If A − B + C × D, how is A related to D?",
+    "options": [
+      "Mother",
+      "Sister-in-law",
+      "Aunt",
+      "Daughter"
+    ],
+    "answer": 0,
+    "explanation": "A is B's wife, B is C's father, and C is D's brother, so B is D's father and A is D's mother."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Blood Relations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Gita is married to Hari, and Hari's sister is Sita. Ravi is Sita's son. How is Gita related to Ravi?",
+    "options": [
+      "Mother",
+      "Sister",
+      "Cousin",
+      "Aunt"
+    ],
+    "answer": 3,
+    "explanation": "Hari is Ravi's maternal uncle, and Gita is Hari's wife, so she is Ravi's aunt."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Blood Relations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A couple has three sons. Each son is married and has exactly two children. How many people are there in the family in all?",
+    "options": [
+      "12",
+      "11",
+      "17",
+      "14"
+    ],
+    "answer": 3,
+    "explanation": "The couple (2), three sons (3), their three wives (3) and six grandchildren (6) make 14."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Blood Relations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "How is the only sister of Prakash's wife's brother related to Prakash?",
+    "options": [
+      "Sister-in-law",
+      "Sister",
+      "Wife",
+      "Mother-in-law"
+    ],
+    "answer": 2,
+    "explanation": "The brother of Prakash's wife has only one sister, and that is Prakash's wife herself."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Blood Relations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "K is the mother of L. L is the sister of M. M is the father of N. Which of these statements cannot be definitely concluded?",
+    "options": [
+      "N is L's niece.",
+      "K is N's grandmother.",
+      "L is N's aunt.",
+      "M is K's son."
+    ],
+    "answer": 0,
+    "explanation": "N's gender is never given, so N may be L's nephew or niece. The other three follow: K is N's grandmother, L is N's aunt and M is K's son."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Direction Sense",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Starting from his house, Arjun walks 5 km east, turns left and walks 3 km, then turns left again and walks 9 km. How far is he from his house, and in which direction?",
+    "options": [
+      "5 km, North-East",
+      "5 km, North-West",
+      "4 km, West",
+      "17 km, North-West"
+    ],
+    "answer": 1,
+    "explanation": "He ends 4 km west and 3 km north of the house; the straight distance is √(4² + 3²) = 5 km, towards the north-west."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Direction Sense",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A delivery rider goes 7 km north, turns right and goes 12 km, then turns right again and goes 2 km. What is the shortest distance between the rider and the starting point?",
+    "options": [
+      "21 km",
+      "13 km",
+      "17 km",
+      "12 km"
+    ],
+    "answer": 1,
+    "explanation": "The rider ends 12 km east and 5 km north of the start, and √(12² + 5²) = 13 km."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Direction Sense",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A girl is facing west. She turns 90° clockwise, then 180° clockwise, and then 45° anticlockwise. Which direction is she facing now?",
+    "options": [
+      "North-West",
+      "South-East",
+      "South-West",
+      "North-East"
+    ],
+    "answer": 1,
+    "explanation": "West + 90° clockwise is north, + 180° is south, and 45° anticlockwise from south is south-east."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Direction Sense",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "At 7 o'clock on a sunny morning, Ramesh stands facing a pole. The pole's shadow falls exactly to his right. Which direction is he facing?",
+    "options": [
+      "South",
+      "North",
+      "East",
+      "West"
+    ],
+    "answer": 0,
+    "explanation": "In the morning the sun is in the east, so shadows fall to the west. If west is on his right, he is facing south."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Direction Sense",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Village A is 4 km east of village B. Village C is 3 km north of A, and village D is 4 km west of C. Where is D with respect to B?",
+    "options": [
+      "3 km North-West",
+      "4 km North",
+      "5 km North-East",
+      "3 km North"
+    ],
+    "answer": 3,
+    "explanation": "Going 4 km east and then 4 km back west cancels out, leaving D 3 km due north of B."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Direction Sense",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Bina cycles 10 km south from home, turns right and goes 4 km, turns right again and goes 10 km, and finally turns left and goes 6 km. Where is she now with respect to her home?",
+    "options": [
+      "10 km West",
+      "10 km East",
+      "2 km West",
+      "6 km South-West"
+    ],
+    "answer": 0,
+    "explanation": "Facing south, a right turn faces west and the next right turn faces north, which brings her back level with home 4 km west; a left turn then faces west for 6 more km, 10 km west in all."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Direction Sense",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Hema walks 2 km north, then 3 km east, then 2 km south, and finally 1 km west. How far is she from where she started?",
+    "options": [
+      "8 km",
+      "4 km",
+      "3 km",
+      "2 km"
+    ],
+    "answer": 3,
+    "explanation": "The north and south walks cancel, and 3 km east less 1 km west leaves her 2 km east of the start."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Direction Sense",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a game, north-east is called south and south-east is called west. Following the same rule, what is north-west called?",
+    "options": [
+      "South-West",
+      "North",
+      "North-East",
+      "East"
+    ],
+    "answer": 3,
+    "explanation": "Each direction is turned 135° clockwise (north-east to south, south-east to west), so north-west becomes east."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A shop sold these numbers of school bags in one week: Mon: 120, Tue: 150, Wed: 90, Thu: 180, Fri: 160. What was the average daily sale?",
+    "options": [
+      "135",
+      "145",
+      "150",
+      "140"
+    ],
+    "answer": 3,
+    "explanation": "Total = 700 bags over 5 days, so the average is 700 ÷ 5 = 140."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A factory's output in tonnes was 450 in 2019, 540 in 2020, 486 in 2021 and 600 in 2022. By what percentage did output rise from 2019 to 2020?",
+    "options": [
+      "$16\\frac{2}{3}$%",
+      "20%",
+      "18%",
+      "22%"
+    ],
+    "answer": 1,
+    "explanation": "The rise is 540 − 450 = 90 tonnes, and 90 ÷ 450 × 100 = 20%."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A company's exports (Rs. crore) were 2020: 200, 2021: 250, 2022: 320, 2023: 400. In which year was the percentage growth over the previous year the highest?",
+    "options": [
+      "2021",
+      "2023",
+      "2022",
+      "All three years grew by the same percentage"
+    ],
+    "answer": 2,
+    "explanation": "Growth was 50/200 = 25% in 2021, 70/250 = 28% in 2022 and 80/320 = 25% in 2023, so 2022 is highest even though 2023 rose by the most crore."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A student's marks were Nepali 72, English 64, Maths 96, Science 88 and Social 80. What is the ratio of the highest mark to the lowest?",
+    "options": [
+      "3 : 2",
+      "4 : 3",
+      "6 : 5",
+      "2 : 1"
+    ],
+    "answer": 0,
+    "explanation": "Highest is 96 (Maths) and lowest is 64 (English); 96 : 64 = 3 : 2."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A household spends its monthly income of Rs. 60,000 as follows: Rent 25%, Food 30%, Transport 10%, Education 15%, Savings 20%. How much more is spent on food than on transport?",
+    "options": [
+      "Rs. 12,000",
+      "Rs. 6,000",
+      "Rs. 18,000",
+      "Rs. 20,000"
+    ],
+    "answer": 0,
+    "explanation": "Food takes 30% − 10% = 20% more than transport, and 20% of Rs. 60,000 is Rs. 12,000."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A family's monthly spending is Food Rs. 9,000, Rent Rs. 6,000, Education Rs. 4,500 and Others Rs. 4,500. If this is drawn as a pie chart, what angle does the rent slice make at the centre?",
+    "options": [
+      "60 degrees",
+      "75 degrees",
+      "135 degrees",
+      "90 degrees"
+    ],
+    "answer": 3,
+    "explanation": "Total = Rs. 24,000; rent is 6,000/24,000 = 1/4 of it, and 1/4 × 360° = 90°."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Applicants and selected candidates for a bank's trainee posts were: 2020: 800 applied, 120 selected; 2021: 950 applied, 133 selected; 2022: 1,200 applied, 168 selected; 2023: 1,000 applied, 160 selected. In which year was the selection rate highest?",
+    "options": [
+      "2020",
+      "2021",
+      "2022",
+      "2023"
+    ],
+    "answer": 3,
+    "explanation": "The rates are 15%, 14%, 14% and 16%, so 2023 is highest, though 2022 selected the most people."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Rainfall at a station (in mm) was Jan 20, Feb 35, Mar 45, Apr 80, May 150, Jun 310. In how many of these months was the rainfall above the six-month average?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 1,
+    "explanation": "Total = 640 mm, so the average is about 106.7 mm; only May and June are above it."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A firm's staff by department: Sales: 45, Accounts: 15, IT: 30, HR: 10, Production: 50. What percentage of the staff work in IT?",
+    "options": [
+      "30%",
+      "25%",
+      "20%",
+      "15%"
+    ],
+    "answer": 2,
+    "explanation": "Total staff = 150, and 30 ÷ 150 × 100 = 20%."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The price of lentils per kg was Rs. 80 in 2021, Rs. 92 in 2022 and Rs. 115 in 2023. By what percentage did the price rise from 2021 to 2023?",
+    "options": [
+      "35%",
+      "25%",
+      "38%",
+      "43.75%"
+    ],
+    "answer": 3,
+    "explanation": "The rise is 115 − 80 = 35 rupees, and 35 ÷ 80 × 100 = 43.75%."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Revenue and cost (Rs. lakh) of four products were A: 40 and 32, B: 55 and 47, C: 30 and 21, D: 70 and 58. Which product gave the highest profit as a percentage of its cost?",
+    "options": [
+      "Product D",
+      "Product A",
+      "Product C",
+      "Product B"
+    ],
+    "answer": 2,
+    "explanation": "Profit on cost is A 8/32 = 25%, B 8/47 ≈ 17%, C 9/21 ≈ 42.9%, D 12/58 ≈ 20.7%, so C is highest even though D earns the most rupees."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Quarterly output (units) of two plants was: Plant X: 400, 450, 500, 650; Plant Y: 350, 500, 450, 800. By what percentage was Plant Y's output for the year greater than Plant X's?",
+    "options": [
+      "4.76%",
+      "10%",
+      "2.5%",
+      "5%"
+    ],
+    "answer": 3,
+    "explanation": "X made 2,000 units and Y made 2,100; the difference of 100 is 100 ÷ 2,000 × 100 = 5% of X's output."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Visitors to a park (in thousands) were 2019: 40, 2020: 12, 2021: 18, 2022: 45, 2023: 54. The number of visitors in 2023 was what percentage of the number in 2020?",
+    "options": [
+      "350%",
+      "450%",
+      "400%",
+      "4.5%"
+    ],
+    "answer": 1,
+    "explanation": "54 ÷ 12 × 100 = 450%. (The increase is 350%, which is a different question.)"
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a survey of 500 commuters, the preferred transport was Bus 40%, Microbus 25%, Motorbike 20%, Others 15%. Of the bus users, 60% are students. How many bus users are not students?",
+    "options": [
+      "120",
+      "60",
+      "100",
+      "80"
+    ],
+    "answer": 3,
+    "explanation": "Bus users = 40% of 500 = 200, and 40% of them, 80, are not students."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Sufficiency",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "What is the value of the integer x? Statement I: $3x + 2 = 17$ Statement II: $x^2 = 25$ Which of the following is true?",
+    "options": [
+      "Statement I alone is sufficient, but statement II alone is not",
+      "Statement II alone is sufficient, but statement I alone is not",
+      "Both statements together are needed; neither alone is sufficient",
+      "Each statement alone is sufficient"
+    ],
+    "answer": 0,
+    "explanation": "Statement I gives x = 5. Statement II allows x = 5 or x = −5, so it alone does not settle x."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Sufficiency",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Is the integer n even? Statement I: $n^2$ is even. Statement II: $3n$ is even. Which of the following is true?",
+    "options": [
+      "Statement I alone is sufficient, but statement II alone is not",
+      "Statement II alone is sufficient, but statement I alone is not",
+      "Both statements together are needed; neither alone is sufficient",
+      "Each statement alone is sufficient"
+    ],
+    "answer": 3,
+    "explanation": "If n² is even then n is even, and if 3n is even then n is even, since 3 is odd. Each statement settles it."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Sufficiency",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "How old is Ram? Statement I: Ram is 4 years older than Shyam. Statement II: Shyam's age is half of Ram's age. Which of the following is true?",
+    "options": [
+      "Statement I alone is sufficient, but statement II alone is not",
+      "Statement II alone is sufficient, but statement I alone is not",
+      "Both statements together are needed; neither alone is sufficient",
+      "Each statement alone is sufficient"
+    ],
+    "answer": 2,
+    "explanation": "Together: R = S + 4 and R = 2S give S = 4 and R = 8. Either statement alone leaves many possible ages."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Sufficiency",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "On which day of the week was Sita born? Statement I: Her brother was born on a Tuesday, exactly two days before her. Statement II: Sita was born in May. Which of the following is true?",
+    "options": [
+      "Statement I alone is sufficient, but statement II alone is not",
+      "Statement II alone is sufficient, but statement I alone is not",
+      "Both statements together are needed; neither alone is sufficient",
+      "Each statement alone is sufficient"
+    ],
+    "answer": 0,
+    "explanation": "Two days after a Tuesday is a Thursday, so I alone answers it. The month tells nothing about the weekday."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Sufficiency",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "What is the area of rectangle PQRS? Statement I: Its perimeter is 28 cm. Statement II: Its diagonal is 10 cm. Which of the following is true?",
+    "options": [
+      "Statement I alone is sufficient, but statement II alone is not",
+      "Statement II alone is sufficient, but statement I alone is not",
+      "Both statements together are needed; neither alone is sufficient",
+      "Each statement alone is sufficient"
+    ],
+    "answer": 2,
+    "explanation": "With l + w = 14 and l² + w² = 100, 2lw = 196 − 100, so the area is 48 cm². Alone, I allows 3 × 11 or 4 × 10, and II allows 6 × 8 or a square of area 50."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Sufficiency",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "How many students are there in a class? Statement I: There are 9 students below Mira in the class ranking. Statement II: Ravi is 12th from the top and 20th from the bottom. Which of the following is true?",
+    "options": [
+      "Statement I alone is sufficient, but statement II alone is not",
+      "Statement II alone is sufficient, but statement I alone is not",
+      "Both statements together are needed; neither alone is sufficient",
+      "Each statement alone is sufficient"
+    ],
+    "answer": 1,
+    "explanation": "From II the class has 12 + 20 − 1 = 31 students. I gives no fixed total because Mira's own rank is unknown."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Sufficiency",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Who is the tallest of P, Q, R and S? Statement I: P is taller than Q, and R is taller than S. Statement II: R is taller than P, and P is taller than both Q and S. Which of the following is true?",
+    "options": [
+      "Statement I alone is sufficient, but statement II alone is not",
+      "Statement II alone is sufficient, but statement I alone is not",
+      "Both statements together are needed; neither alone is sufficient",
+      "Each statement alone is sufficient"
+    ],
+    "answer": 1,
+    "explanation": "II puts R above P and P above Q and S, so R is the tallest. I leaves either P or R at the top."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Sufficiency",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "What is the two-digit number? Statement I: Its digits add up to 9. Statement II: The number formed by reversing its digits is 27 less than the number. Which of the following is true?",
+    "options": [
+      "Statement I alone is sufficient, but statement II alone is not",
+      "Statement II alone is sufficient, but statement I alone is not",
+      "Both statements together are needed; neither alone is sufficient",
+      "Each statement alone is sufficient"
+    ],
+    "answer": 2,
+    "explanation": "II means tens digit − units digit = 3; with I, the digits are 6 and 3, giving 63. Each alone fits several numbers."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Verbal Reasoning",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Pen is to write as knife is to:",
+    "options": [
+      "Sharp",
+      "Kitchen",
+      "Steel",
+      "Cut"
+    ],
+    "answer": 3,
+    "explanation": "A pen is used to write and a knife is used to cut: the pair links a tool with its use."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Verbal Reasoning",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Doctor : Hospital :: Teacher : ?",
+    "options": [
+      "Student",
+      "School",
+      "Book",
+      "Lesson"
+    ],
+    "answer": 1,
+    "explanation": "A doctor works in a hospital, and a teacher works in a school."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Verbal Reasoning",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which one is different from the others: Mercury, Venus, Moon, Mars?",
+    "options": [
+      "Mercury",
+      "Venus",
+      "Mars",
+      "Moon"
+    ],
+    "answer": 3,
+    "explanation": "Mercury, Venus and Mars are planets; the Moon is a natural satellite of the Earth."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Verbal Reasoning",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "ACE : BDF :: GIK : ?",
+    "options": [
+      "HIJ",
+      "IKM",
+      "HJL",
+      "HJK"
+    ],
+    "answer": 2,
+    "explanation": "Each letter moves one place forward: G→H, I→J, K→L."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Verbal Reasoning",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Bird is to flock as fish is to:",
+    "options": [
+      "Herd",
+      "Pack",
+      "School",
+      "Swarm"
+    ],
+    "answer": 2,
+    "explanation": "A group of birds is a flock and a group of fish is a school; herd, pack and swarm are used for cattle, wolves and insects."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Verbal Reasoning",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Each pair below joins a unit with the quantity it measures. Which pair is wrong?",
+    "options": [
+      "Kilogram – Mass",
+      "Metre – Length",
+      "Litre – Pressure",
+      "Second – Time"
+    ],
+    "answer": 2,
+    "explanation": "The litre is a unit of volume, not pressure; pressure is measured in pascals."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Verbal Reasoning",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which word does not belong with the others: Flute, Trumpet, Clarinet, Violin?",
+    "options": [
+      "Flute",
+      "Violin",
+      "Trumpet",
+      "Clarinet"
+    ],
+    "answer": 1,
+    "explanation": "Flute, trumpet and clarinet are wind instruments, played by blowing; the violin is a string instrument."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Calendar and Clock",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What angle do the hands of a clock make at 7:20?",
+    "options": [
+      "110 degrees",
+      "100 degrees",
+      "90 degrees",
+      "120 degrees"
+    ],
+    "answer": 1,
+    "explanation": "The angle is |30 × 7 − 5.5 × 20| = |210 − 110| = 100°."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Calendar and Clock",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "How many times in a full day of 24 hours do the hour hand and the minute hand lie exactly on top of each other?",
+    "options": [
+      "24",
+      "11",
+      "22",
+      "23"
+    ],
+    "answer": 2,
+    "explanation": "The hands meet every 720/11 minutes, which is 11 times in 12 hours, so 22 times in 24 hours."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Calendar and Clock",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a certain year 15 August falls on a Sunday. The next year is a leap year. On which day of the week does 15 August fall in that next year?",
+    "options": [
+      "Monday",
+      "Wednesday",
+      "Tuesday",
+      "Sunday"
+    ],
+    "answer": 2,
+    "explanation": "The 29 February of the leap year lies in between, so 366 days pass, which is 52 weeks and 2 days; Sunday + 2 days = Tuesday."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Calendar and Clock",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a mirror, a clock appears to show 4:25. What is the actual time?",
+    "options": [
+      "8:35",
+      "7:35",
+      "7:25",
+      "6:35"
+    ],
+    "answer": 1,
+    "explanation": "For a mirror image, subtract the shown time from 12:00: 12:00 − 4:25 = 7:35."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Calendar and Clock",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "On which day of the week did 26 January 2000 fall?",
+    "options": [
+      "Tuesday",
+      "Thursday",
+      "Wednesday",
+      "Saturday"
+    ],
+    "answer": 2,
+    "explanation": "The 1999 complete years leave 5 odd days, so 31 December 1999 was a Friday and 1 January 2000 a Saturday. 25 days later is 4 odd days on, a Wednesday."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Calendar and Clock",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "At what time between 4 and 5 o'clock are the hands of a clock together?",
+    "options": [
+      "$20\\frac{9}{11}$ minutes past 4",
+      "$21\\frac{3}{11}$ minutes past 4",
+      "$22\\frac{2}{11}$ minutes past 4",
+      "$21\\frac{9}{11}$ minutes past 4"
+    ],
+    "answer": 3,
+    "explanation": "At 4:00 the minute hand is 20 divisions behind and gains 11/12 of a division a minute, so it needs 20 × 12/11 = 240/11 = $21\\frac{9}{11}$ minutes."
+  }
+]

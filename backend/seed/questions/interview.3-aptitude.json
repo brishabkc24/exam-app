@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "aptitude",
+    "topic": "Percentages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "What percentage of 2.5 kg is 400 g?",
+    "options": [
+      "10%",
+      "6.25%",
+      "1.6%",
+      "16%"
+    ],
+    "answer": 3,
+    "explanation": "2.5 kg = 2,500 g, and 400/2,500 × 100 = 16%."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Percentages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If 20% of A is equal to 30% of B, what is the ratio A : B?",
+    "options": [
+      "3 : 2",
+      "2 : 3",
+      "1 : 3",
+      "6 : 1"
+    ],
+    "answer": 0,
+    "explanation": "0.2A = 0.3B gives A/B = 0.3/0.2 = 3/2, so A : B = 3 : 2."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Percentages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The length of a rectangular plot is increased by 25% and its breadth is decreased by 20%. What happens to its area?",
+    "options": [
+      "It increases by 5%",
+      "It decreases by 5%",
+      "It stays the same",
+      "It increases by 2%"
+    ],
+    "answer": 2,
+    "explanation": "New area = 1.25 × 0.80 = 1.00 times the old area, so the area does not change."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Percentages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Ramesh spends 75% of his income and saves the rest. His income rises by 20% and his spending rises by 10%. By what percentage do his savings rise?",
+    "options": [
+      "10%",
+      "50%",
+      "30%",
+      "40%"
+    ],
+    "answer": 1,
+    "explanation": "Take income 100: spending 75, savings 25. New income 120, new spending 82.5, so savings become 37.5, a rise of 12.5/25 = 50%."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Percentages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A candidate needs 40% of the maximum marks to pass. She scores 178 marks and fails by 22 marks. What are the maximum marks?",
+    "options": [
+      "500",
+      "445",
+      "390",
+      "550"
+    ],
+    "answer": 0,
+    "explanation": "The pass mark is 178 + 22 = 200, which is 40% of the maximum, so the maximum is 200/0.4 = 500."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Percentages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A 20% fall in the price of sugar lets a housewife buy 5 kg more sugar for Rs. 1,200. What was the original price per kg?",
+    "options": [
+      "Rs. 48",
+      "Rs. 72",
+      "Rs. 50",
+      "Rs. 60"
+    ],
+    "answer": 3,
+    "explanation": "The 20% saving on Rs. 1,200 is Rs. 240, which now buys 5 kg, so the reduced price is Rs. 48 per kg. The original price was 48/0.8 = Rs. 60 per kg."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Percentages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A company has 800 employees, of whom 45% are women. If 30% of the women and 40% of the men are engineers, how many engineers does the company have?",
+    "options": [
+      "272",
+      "296",
+      "280",
+      "284"
+    ],
+    "answer": 3,
+    "explanation": "Women = 360 and men = 440. Engineers = 30% of 360 + 40% of 440 = 108 + 176 = 284."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Percentages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A water tank is 35% full. After 210 litres are poured in, it is 70% full. What is the capacity of the tank?",
+    "options": [
+      "735 litres",
+      "300 litres",
+      "420 litres",
+      "600 litres"
+    ],
+    "answer": 3,
+    "explanation": "The 210 litres fill 70% − 35% = 35% of the tank, so the capacity is 210/0.35 = 600 litres."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Percentages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which fraction is equal to 12.5%?",
+    "options": [
+      "1/12",
+      "1/80",
+      "1/8",
+      "1/4"
+    ],
+    "answer": 2,
+    "explanation": "12.5% = 12.5/100 = 125/1000 = 1/8."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Profit and Loss",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A radio bought for Rs. 450 is sold for Rs. 396. What is the loss percentage?",
+    "options": [
+      "54%",
+      "12.5%",
+      "10%",
+      "12%"
+    ],
+    "answer": 3,
+    "explanation": "Loss = 450 − 396 = Rs. 54, and 54/450 × 100 = 12%."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Profit and Loss",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "By selling 33 metres of cloth, a shopkeeper gains the selling price of 11 metres. What is his gain percentage?",
+    "options": [
+      "33 1/3%",
+      "25%",
+      "50%",
+      "66 2/3%"
+    ],
+    "answer": 2,
+    "explanation": "SP of 33 m − CP of 33 m = SP of 11 m, so CP of 33 m = SP of 22 m. Gain = 11 m on a cost of 22 m, which is 50%."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Profit and Loss",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An almirah costs a dealer Rs. 1,800. At what price must he mark it so that after a discount of 10% he still makes a profit of 17%?",
+    "options": [
+      "Rs. 2,400",
+      "Rs. 2,106",
+      "Rs. 2,286",
+      "Rs. 2,340"
+    ],
+    "answer": 3,
+    "explanation": "Required selling price = 1.17 × 1,800 = Rs. 2,106. This is 90% of the marked price, so MP = 2,106/0.9 = Rs. 2,340."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Profit and Loss",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A watch is sold at a loss of 10%. Had it been sold for Rs. 270 more, there would have been a gain of 8%. What is the cost price of the watch?",
+    "options": [
+      "Rs. 1,350",
+      "Rs. 1,500",
+      "Rs. 1,250",
+      "Rs. 2,700"
+    ],
+    "answer": 1,
+    "explanation": "The difference between a 10% loss and an 8% gain is 18% of the cost, so 18% = Rs. 270 and the cost is 270/0.18 = Rs. 1,500."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Profit and Loss",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A fruit seller buys oranges at 6 for Rs. 50 and sells them at 5 for Rs. 50. What is his gain percentage?",
+    "options": [
+      "16 2/3%",
+      "10%",
+      "20%",
+      "25%"
+    ],
+    "answer": 2,
+    "explanation": "Cost of one orange = 50/6 = Rs. 8.33 and selling price = 50/5 = Rs. 10. Gain = (10 − 25/3)/(25/3) = 1/5 = 20%."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Profit and Loss",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A shop runs a 'buy 3, get 1 free' offer. What single discount percentage is this equal to?",
+    "options": [
+      "25%",
+      "20%",
+      "33 1/3%",
+      "30%"
+    ],
+    "answer": 0,
+    "explanation": "The customer pays for 3 items and takes 4, so the discount is 1 item in 4, which is 25%."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Profit and Loss",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A man sells an article at a gain of 5%. If he had bought it at 5% less and sold it for Rs. 15 less, he would have gained 10%. What is the cost price?",
+    "options": [
+      "Rs. 1,500",
+      "Rs. 3,150",
+      "Rs. 3,000",
+      "Rs. 2,500"
+    ],
+    "answer": 2,
+    "explanation": "Let the cost be x. Then 1.10 × 0.95x = 1.05x − 15, so 1.045x = 1.05x − 15, 0.005x = 15 and x = Rs. 3,000."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Profit and Loss",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A trader's profit is 25% of his selling price. What is his profit as a percentage of the cost price?",
+    "options": [
+      "33 1/3%",
+      "30%",
+      "25%",
+      "20%"
+    ],
+    "answer": 0,
+    "explanation": "Take SP = 100: profit 25, so CP = 75. Profit on cost = 25/75 × 100 = 33 1/3%."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Profit and Loss",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A retailer gets a 20% trade discount on the list price of a book and sells it to a customer at the full list price. What is his gain percentage?",
+    "options": [
+      "25%",
+      "20%",
+      "15%",
+      "40%"
+    ],
+    "answer": 0,
+    "explanation": "Take list price 100. He pays 80 and sells at 100, gaining 20 on 80, which is 25%."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ratio and Proportion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "What is the mean proportional between 4 and 25?",
+    "options": [
+      "5",
+      "10",
+      "14.5",
+      "100"
+    ],
+    "answer": 1,
+    "explanation": "The mean proportional x satisfies 4 : x = x : 25, so x² = 100 and x = 10."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ratio and Proportion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "What is the third proportional to 9 and 12?",
+    "options": [
+      "15",
+      "108",
+      "18",
+      "16"
+    ],
+    "answer": 3,
+    "explanation": "The third proportional x satisfies 9 : 12 = 12 : x, so x = 144/9 = 16."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ratio and Proportion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Rs. 8,100 is divided among A, B and C so that A gets half of what B gets and B gets one-third of what C gets. What is C's share?",
+    "options": [
+      "Rs. 4,860",
+      "Rs. 5,400",
+      "Rs. 4,050",
+      "Rs. 2,700"
+    ],
+    "answer": 1,
+    "explanation": "If C gets 6 parts, B gets 2 and A gets 1, so A : B : C = 1 : 2 : 6. C's share = 6/9 × 8,100 = Rs. 5,400."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ratio and Proportion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The incomes of A and B are in the ratio 4 : 3 and their expenses are in the ratio 3 : 2. If each of them saves Rs. 6,000, what is A's income?",
+    "options": [
+      "Rs. 18,000",
+      "Rs. 16,000",
+      "Rs. 24,000",
+      "Rs. 32,000"
+    ],
+    "answer": 2,
+    "explanation": "Let incomes be 4x, 3x and expenses 3y, 2y. Then 4x − 3y = 6,000 and 3x − 2y = 6,000, which give x = y = 6,000, so A's income = 4 × 6,000 = Rs. 24,000."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ratio and Proportion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A bag contains 1-rupee, 50-paisa and 25-paisa coins in the ratio 5 : 6 : 8 by number. The total value is Rs. 210. How many 25-paisa coins are there?",
+    "options": [
+      "168",
+      "105",
+      "84",
+      "42"
+    ],
+    "answer": 0,
+    "explanation": "Value per set of 5 : 6 : 8 coins = 5 + 3 + 2 = Rs. 10, so there are 210/10 = 21 sets and 8 × 21 = 168 coins of 25 paisa."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ratio and Proportion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If 3A = 4B = 6C, what is A : B : C?",
+    "options": [
+      "3 : 4 : 6",
+      "2 : 3 : 4",
+      "4 : 3 : 2",
+      "6 : 4 : 3"
+    ],
+    "answer": 2,
+    "explanation": "Let 3A = 4B = 6C = 12. Then A = 4, B = 3 and C = 2, so A : B : C = 4 : 3 : 2."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ratio and Proportion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "What is the compounded ratio of 2 : 3 and 9 : 10?",
+    "options": [
+      "3 : 5",
+      "5 : 3",
+      "20 : 27",
+      "11 : 13"
+    ],
+    "answer": 0,
+    "explanation": "Compounded ratio = (2 × 9) : (3 × 10) = 18 : 30 = 3 : 5."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ratio and Proportion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A starts a business with Rs. 40,000. Four months later B joins with Rs. 50,000. Out of a profit of Rs. 33,000 at the end of the year, what is B's share?",
+    "options": [
+      "Rs. 16,500",
+      "Rs. 15,000",
+      "Rs. 13,200",
+      "Rs. 18,000"
+    ],
+    "answer": 1,
+    "explanation": "Capital-months: A = 40,000 × 12 = 480,000 and B = 50,000 × 8 = 400,000, a ratio of 6 : 5. B's share = 5/11 × 33,000 = Rs. 15,000."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Time and Work",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Anil completes one-fourth of a job in 5 days. Working at the same rate, how many days will he take for the whole job?",
+    "options": [
+      "25 days",
+      "20 days",
+      "9 days",
+      "15 days"
+    ],
+    "answer": 1,
+    "explanation": "One-fourth takes 5 days, so the whole job takes 4 × 5 = 20 days."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Time and Work",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Three typists can type a report alone in 10, 12 and 15 hours respectively. How long will they take if all three work on it together?",
+    "options": [
+      "5 hours",
+      "12 1/3 hours",
+      "4 hours",
+      "6 hours"
+    ],
+    "answer": 2,
+    "explanation": "Together they do 1/10 + 1/12 + 1/15 = (6 + 5 + 4)/60 = 1/4 of the report per hour, so they need 4 hours."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Time and Work",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A and B can do a piece of work in 10 days, B and C in 15 days, and C and A in 12 days. In how many days can A, B and C finish it working together?",
+    "options": [
+      "12 1/3 days",
+      "8 days",
+      "4 days",
+      "6 days"
+    ],
+    "answer": 1,
+    "explanation": "Adding the three pair rates: 2(A + B + C) = 1/10 + 1/15 + 1/12 = 1/4, so A + B + C = 1/8 per day and the work takes 8 days."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Time and Work",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Pipes P and Q can fill a cistern in 20 minutes and 30 minutes respectively, while pipe R can empty the full cistern in 15 minutes. If all three are opened together on the empty cistern, how long will it take to fill?",
+    "options": [
+      "30 minutes",
+      "60 minutes",
+      "45 minutes",
+      "12 minutes"
+    ],
+    "answer": 1,
+    "explanation": "Net rate = 1/20 + 1/30 − 1/15 = (3 + 2 − 4)/60 = 1/60 per minute, so the cistern fills in 60 minutes."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Time and Work",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Suman is 50% more efficient than Rita. If Rita alone takes 30 days to finish a job, how long will they take working together?",
+    "options": [
+      "12 days",
+      "18 days",
+      "15 days",
+      "10 days"
+    ],
+    "answer": 0,
+    "explanation": "Suman takes 30/1.5 = 20 days. Together they do 1/20 + 1/30 = 1/12 per day, so they need 12 days."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Time and Work",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A can do a job in 6 days and B in 8 days. With the help of C they finish it in 3 days and are paid Rs. 4,200 in all. If the pay is shared by the work done, what is C's share?",
+    "options": [
+      "Rs. 1,400",
+      "Rs. 700",
+      "Rs. 1,050",
+      "Rs. 525"
+    ],
+    "answer": 3,
+    "explanation": "In 3 days A does 3/6 = 1/2 and B does 3/8 of the job, so C does 1 − 1/2 − 3/8 = 1/8. C's share = 4,200/8 = Rs. 525."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Time and Work",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Mohan can finish a task in 4 days and Kiran in 12 days. They work on alternate days, Mohan on the first day. On which day is the task completed?",
+    "options": [
+      "Day 3",
+      "Day 5",
+      "Day 8",
+      "Day 6"
+    ],
+    "answer": 3,
+    "explanation": "Every two days they finish 1/4 + 1/12 = 1/3 of the task, so after 6 days (three such pairs) the task is complete."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Time and Work",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Either 6 men or 10 women can complete a job in 15 days. How many days will 3 men and 5 women take to complete it together?",
+    "options": [
+      "10 days",
+      "12 days",
+      "15 days",
+      "30 days"
+    ],
+    "answer": 2,
+    "explanation": "6 men do the work of 10 women, so 3 men equal 5 women. Then 3 men + 5 women = 10 women, who take 15 days."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Time and Work",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A can finish a project in 9 days. A works on it for 3 days alone, and then B completes the rest in 8 days. How long would B take to do the whole project alone?",
+    "options": [
+      "11 days",
+      "12 days",
+      "24 days",
+      "16 days"
+    ],
+    "answer": 1,
+    "explanation": "In 3 days A does 3/9 = 1/3, leaving 2/3 for B. B does 2/3 in 8 days, so the whole project takes him 8 × 3/2 = 12 days."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Speed, Distance and Time",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A cyclist covers 750 metres in 2.5 minutes. What is the speed in km/h?",
+    "options": [
+      "30 km/h",
+      "5 km/h",
+      "15 km/h",
+      "18 km/h"
+    ],
+    "answer": 3,
+    "explanation": "Speed = 750/2.5 = 300 m per minute = 300 × 60 = 18,000 m per hour = 18 km/h."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Speed, Distance and Time",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A train 200 m long running at 63 km/h overtakes a man walking at 3 km/h in the same direction. How long does the train take to pass him?",
+    "options": [
+      "12 seconds",
+      "11 3/7 seconds",
+      "10 5/7 seconds",
+      "10 seconds"
+    ],
+    "answer": 0,
+    "explanation": "Relative speed = 63 − 3 = 60 km/h = 50/3 m/s. Time = 200 ÷ 50/3 = 12 seconds."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Speed, Distance and Time",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Two towns are 300 km apart. Two buses leave the towns at the same time, heading towards each other at 45 km/h and 55 km/h. After how many hours do they meet?",
+    "options": [
+      "3.75 hours",
+      "30 hours",
+      "3 hours",
+      "6 hours"
+    ],
+    "answer": 2,
+    "explanation": "They close the gap at 45 + 55 = 100 km/h, so they meet after 300/100 = 3 hours."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Speed, Distance and Time",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A thief is spotted by a policeman 200 m away. The thief runs at 10 km/h and the policeman chases him at 12 km/h. How far will the thief have run before he is caught?",
+    "options": [
+      "1,200 m",
+      "800 m",
+      "2,000 m",
+      "1,000 m"
+    ],
+    "answer": 3,
+    "explanation": "The policeman gains 2 km/h, so he closes 0.2 km in 0.1 hour. In that time the thief runs 10 × 0.1 = 1 km = 1,000 m."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Speed, Distance and Time",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A boat goes 24 km upstream in 4 hours and 30 km downstream in 3 hours. What is the speed of the current?",
+    "options": [
+      "3 km/h",
+      "8 km/h",
+      "2 km/h",
+      "4 km/h"
+    ],
+    "answer": 2,
+    "explanation": "Upstream speed = 6 km/h and downstream speed = 10 km/h. Speed of the current = (10 − 6)/2 = 2 km/h."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Speed, Distance and Time",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Walking at 5 km/h, a student reaches the station 7 minutes after his train has left. Walking at 6 km/h, he reaches 5 minutes before it leaves. How far is the station?",
+    "options": [
+      "12 km",
+      "5 km",
+      "4.5 km",
+      "6 km"
+    ],
+    "answer": 3,
+    "explanation": "The two walking times differ by 7 + 5 = 12 minutes = 1/5 hour, so d/5 − d/6 = 1/5, which gives d/30 = 1/5 and d = 6 km."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Speed, Distance and Time",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A bus runs at 45 km/h. How far does it travel in 2 hours 40 minutes?",
+    "options": [
+      "135 km",
+      "120 km",
+      "105 km",
+      "108 km"
+    ],
+    "answer": 1,
+    "explanation": "2 hours 40 minutes = 8/3 hours, and 45 × 8/3 = 120 km."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Speed, Distance and Time",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A train passes an electric pole in 12 seconds and a 300 m long platform in 30 seconds. What is the length of the train?",
+    "options": [
+      "120 m",
+      "200 m",
+      "180 m",
+      "250 m"
+    ],
+    "answer": 1,
+    "explanation": "The extra 18 seconds are spent covering the 300 m platform, so the speed is 300/18 = 50/3 m/s. Length = 50/3 × 12 = 200 m."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Speed, Distance and Time",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a 1 km race, A beats B by 40 metres or by 8 seconds. How long does A take to run the race?",
+    "options": [
+      "208 seconds",
+      "192 seconds",
+      "200 seconds",
+      "184 seconds"
+    ],
+    "answer": 1,
+    "explanation": "B covers the last 40 m in 8 seconds, so B runs at 5 m/s and takes 1,000/5 = 200 seconds. A finishes 8 seconds earlier, in 192 seconds."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Simple Interest",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In how many years will Rs. 2,400 earn a simple interest of Rs. 720 at 7.5% per annum?",
+    "options": [
+      "5 years",
+      "4 years",
+      "3 years",
+      "6 years"
+    ],
+    "answer": 1,
+    "explanation": "Time = SI/(P × R) = 720/(2,400 × 0.075) = 720/180 = 4 years."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Simple Interest",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "At simple interest, a sum amounts to Rs. 9,800 in 2 years and to Rs. 11,000 in 5 years. What is the sum?",
+    "options": [
+      "Rs. 8,800",
+      "Rs. 8,600",
+      "Rs. 9,400",
+      "Rs. 9,000"
+    ],
+    "answer": 3,
+    "explanation": "Interest for 3 years = 11,000 − 9,800 = Rs. 1,200, i.e. Rs. 400 a year. Sum = 9,800 − 2 × 400 = Rs. 9,000."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Simple Interest",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The simple interest on a sum is 4/9 of the sum, and the number of years equals the rate per cent per annum. What is the rate?",
+    "options": [
+      "4.5%",
+      "2 2/9%",
+      "6 2/3%",
+      "6%"
+    ],
+    "answer": 2,
+    "explanation": "SI/P = R × T/100 = R²/100 = 4/9, so R² = 400/9 and R = 20/3 = 6 2/3%."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Simple Interest",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "What is the simple interest on Rs. 16,000 for 9 months at 12% per annum?",
+    "options": [
+      "Rs. 1,080",
+      "Rs. 17,280",
+      "Rs. 1,440",
+      "Rs. 1,920"
+    ],
+    "answer": 2,
+    "explanation": "9 months = 3/4 year, so SI = 16,000 × 0.12 × 3/4 = Rs. 1,440."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Simple Interest",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The simple interest on a sum for 3 years at 8% per annum is Rs. 540 more than the simple interest on it for 3 years at 6% per annum. What is the sum?",
+    "options": [
+      "Rs. 27,000",
+      "Rs. 4,500",
+      "Rs. 18,000",
+      "Rs. 9,000"
+    ],
+    "answer": 3,
+    "explanation": "The difference is (8 − 6) × 3 = 6% of the sum, so 6% = Rs. 540 and the sum is 540/0.06 = Rs. 9,000."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Compound Interest",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "What is the compound interest on Rs. 5,000 for 2 years at 4% per annum, compounded annually?",
+    "options": [
+      "Rs. 5,408",
+      "Rs. 408",
+      "Rs. 416",
+      "Rs. 400"
+    ],
+    "answer": 1,
+    "explanation": "Amount = 5,000 × 1.04² = 5,000 × 1.0816 = Rs. 5,408, so CI = Rs. 408."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Compound Interest",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A sum of money at compound interest doubles itself in 5 years. In how many years will it become 8 times itself at the same rate?",
+    "options": [
+      "20 years",
+      "15 years",
+      "40 years",
+      "25 years"
+    ],
+    "answer": 1,
+    "explanation": "8 = 2³, so it takes three doubling periods: 3 × 5 = 15 years."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Compound Interest",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The difference between the compound interest (compounded annually) and the simple interest on a sum for 3 years at 10% per annum is Rs. 93. What is the sum?",
+    "options": [
+      "Rs. 9,300",
+      "Rs. 4,650",
+      "Rs. 3,000",
+      "Rs. 3,100"
+    ],
+    "answer": 2,
+    "explanation": "For 3 years at 10%, CI − SI = P(1.331 − 1) − P(0.30) = 0.031P. So 0.031P = 93 and P = Rs. 3,000."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Compound Interest",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A sum amounts to Rs. 8,820 in 2 years and to Rs. 9,261 in 3 years at compound interest. What is the rate of interest per annum?",
+    "options": [
+      "5%",
+      "4%",
+      "4.41%",
+      "6%"
+    ],
+    "answer": 0,
+    "explanation": "The third year's interest is 9,261 − 8,820 = Rs. 441, earned on Rs. 8,820, so the rate = 441/8,820 × 100 = 5%."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Compound Interest",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A machine bought for Rs. 125,000 loses 20% each year of the value it had at the start of that year. What is its value after 3 years?",
+    "options": [
+      "Rs. 80,000",
+      "Rs. 75,000",
+      "Rs. 50,000",
+      "Rs. 64,000"
+    ],
+    "answer": 3,
+    "explanation": "Value = 125,000 × 0.8³ = 125,000 × 0.512 = Rs. 64,000."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Compound Interest",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "At 10% per annum compound interest (compounded annually), the interest for the second year on a sum is Rs. 1,320. What is the sum?",
+    "options": [
+      "Rs. 12,000",
+      "Rs. 11,000",
+      "Rs. 13,200",
+      "Rs. 6,600"
+    ],
+    "answer": 0,
+    "explanation": "The second year's interest is 10% of the amount after one year, P × 1.1 × 0.1 = 0.11P. So 0.11P = 1,320 and P = Rs. 12,000."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Averages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "What is the average of all the odd numbers from 1 to 49?",
+    "options": [
+      "24.5",
+      "26",
+      "24",
+      "25"
+    ],
+    "answer": 3,
+    "explanation": "The 25 odd numbers from 1 to 49 form an evenly spaced list, so the average is (1 + 49)/2 = 25."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Averages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The average weight of 8 people increases by 2.5 kg when one of them, who weighs 65 kg, is replaced by a new person. What is the weight of the new person?",
+    "options": [
+      "85 kg",
+      "67.5 kg",
+      "80 kg",
+      "75 kg"
+    ],
+    "answer": 0,
+    "explanation": "The total weight rises by 8 × 2.5 = 20 kg, so the new person weighs 65 + 20 = 85 kg."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Averages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Section A has 40 students with an average mark of 62, and Section B has 60 students with an average mark of 72. What is the average mark of all 100 students?",
+    "options": [
+      "70",
+      "67",
+      "66",
+      "68"
+    ],
+    "answer": 3,
+    "explanation": "Total marks = 40 × 62 + 60 × 72 = 2,480 + 4,320 = 6,800, and 6,800/100 = 68."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Averages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The average of five consecutive even numbers is 36. What is the largest of them?",
+    "options": [
+      "40",
+      "44",
+      "38",
+      "42"
+    ],
+    "answer": 0,
+    "explanation": "For consecutive even numbers the average is the middle one, so the numbers are 32, 34, 36, 38, 40 and the largest is 40."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Averages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Three years ago the average age of a family of 5 was 17 years. A baby has since been born, and the average age of the family today is still 17 years. How old is the baby?",
+    "options": [
+      "1 year",
+      "3 years",
+      "4 years",
+      "2 years"
+    ],
+    "answer": 3,
+    "explanation": "The five members' total age now = 5 × 17 + 5 × 3 = 100 years. The six members total 6 × 17 = 102, so the baby is 2 years old."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Averages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The average of 20 numbers was found to be 45, but one number, 64, had been read as 46. What is the correct average?",
+    "options": [
+      "46",
+      "45.1",
+      "45.9",
+      "44.1"
+    ],
+    "answer": 2,
+    "explanation": "The correct total = 20 × 45 + (64 − 46) = 900 + 18 = 918, so the correct average = 918/20 = 45.9."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Averages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "An officer's average monthly spending is Rs. 8,200 for the first 5 months of a year and Rs. 9,100 for the remaining 7 months. If he saves Rs. 12,000 during the year, what is his average monthly income?",
+    "options": [
+      "Rs. 9,725",
+      "Rs. 8,725",
+      "Rs. 9,650",
+      "Rs. 10,650"
+    ],
+    "answer": 0,
+    "explanation": "Spending = 5 × 8,200 + 7 × 9,100 = 41,000 + 63,700 = Rs. 104,700. Income = 104,700 + 12,000 = Rs. 116,700, which is 116,700/12 = Rs. 9,725 a month."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Mixtures and Alligation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In what ratio must rice costing Rs. 60 per kg be mixed with rice costing Rs. 75 per kg so that the mixture is worth Rs. 65 per kg?",
+    "options": [
+      "3 : 1",
+      "2 : 1",
+      "4 : 3",
+      "1 : 2"
+    ],
+    "answer": 1,
+    "explanation": "By alligation, cheaper : dearer = (75 − 65) : (65 − 60) = 10 : 5 = 2 : 1."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Mixtures and Alligation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A 40-litre mixture of milk and water contains 10% water. How much water must be added so that water becomes 20% of the new mixture?",
+    "options": [
+      "10 litres",
+      "4 litres",
+      "5 litres",
+      "8 litres"
+    ],
+    "answer": 2,
+    "explanation": "Milk = 36 litres, and it must be 80% of the new mixture, so the new mixture is 36/0.8 = 45 litres. Water to add = 45 − 40 = 5 litres."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Mixtures and Alligation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A can holds 80 litres of pure milk. 8 litres are taken out and replaced with water, and this is done three times in all. How much milk is left in the can?",
+    "options": [
+      "58.32 litres",
+      "59.04 litres",
+      "56 litres",
+      "64.8 litres"
+    ],
+    "answer": 0,
+    "explanation": "Each round keeps 72/80 = 0.9 of the milk, so milk left = 80 × 0.9³ = 80 × 0.729 = 58.32 litres."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Mixtures and Alligation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Tea costing Rs. 320 per kg is mixed with tea costing Rs. 400 per kg in the ratio 3 : 2. At what price per kg must the mixture be sold to gain 25%?",
+    "options": [
+      "Rs. 425",
+      "Rs. 440",
+      "Rs. 352",
+      "Rs. 450"
+    ],
+    "answer": 1,
+    "explanation": "Cost of the mixture = (3 × 320 + 2 × 400)/5 = Rs. 352 per kg. For a 25% gain, sell at 1.25 × 352 = Rs. 440 per kg."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Mixtures and Alligation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two alloys contain copper and zinc in the ratios 3 : 2 and 4 : 1. Equal weights of the two alloys are melted together. What is the ratio of copper to zinc in the new alloy?",
+    "options": [
+      "12 : 5",
+      "7 : 3",
+      "7 : 2",
+      "3 : 1"
+    ],
+    "answer": 1,
+    "explanation": "Take 5 kg of each: copper = 3 + 4 = 7 kg and zinc = 2 + 1 = 3 kg, so the ratio is 7 : 3."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Mixtures and Alligation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A milkman mixes water with milk and sells the mixture at the cost price of pure milk, gaining 25%. What is the ratio of water to milk in the mixture?",
+    "options": [
+      "1 : 3",
+      "1 : 4",
+      "4 : 1",
+      "1 : 5"
+    ],
+    "answer": 1,
+    "explanation": "For a 25% gain, every 1 litre of milk he pays for must be sold as 1.25 litres, so 0.25 litre of water goes with 1 litre of milk: 1 : 4."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Mixtures and Alligation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "How many kg of salt costing Rs. 42 per kg must be mixed with 25 kg of salt costing Rs. 24 per kg so that selling the mixture at Rs. 40 per kg gives a profit of 25%?",
+    "options": [
+      "20 kg",
+      "25 kg",
+      "16 kg",
+      "31.25 kg"
+    ],
+    "answer": 0,
+    "explanation": "The mixture must cost 40/1.25 = Rs. 32 per kg. By alligation, cheap : dear = (42 − 32) : (32 − 24) = 5 : 4, so with 25 kg of the cheap salt we need 20 kg of the dear one."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Number System",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "What is the LCM of 12, 18 and 30?",
+    "options": [
+      "180",
+      "360",
+      "6,480",
+      "90"
+    ],
+    "answer": 0,
+    "explanation": "12 = 2² × 3, 18 = 2 × 3², 30 = 2 × 3 × 5. LCM = 2² × 3² × 5 = 180."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Number System",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "What is the HCF of 84 and 126?",
+    "options": [
+      "252",
+      "14",
+      "42",
+      "21"
+    ],
+    "answer": 2,
+    "explanation": "84 = 2² × 3 × 7 and 126 = 2 × 3² × 7, so HCF = 2 × 3 × 7 = 42."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Number System",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is the smallest three-digit number that leaves a remainder of 7 when divided by 12, 15 and 20?",
+    "options": [
+      "247",
+      "107",
+      "127",
+      "187"
+    ],
+    "answer": 2,
+    "explanation": "LCM of 12, 15 and 20 is 60, so the number has the form 60k + 7. The smallest such number of three digits is 120 + 7 = 127."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Number System",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which digit must replace * so that the number 73*45 is divisible by 11?",
+    "options": [
+      "6",
+      "8",
+      "5",
+      "4"
+    ],
+    "answer": 0,
+    "explanation": "Alternating digit sum = 7 − 3 + * − 4 + 5 = 5 + *, which must be a multiple of 11, so * = 6 (73,645 = 11 × 6,695)."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Number System",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is the remainder when $2^{31}$ is divided by 5?",
+    "options": [
+      "1",
+      "4",
+      "3",
+      "2"
+    ],
+    "answer": 2,
+    "explanation": "Powers of 2 leave remainders 2, 4, 3, 1 on division by 5, repeating every 4. As 31 = 4 × 7 + 3, the remainder is the third in the cycle, 3."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Number System",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A number leaves a remainder of 29 when divided by 56. What remainder does it leave when divided by 8?",
+    "options": [
+      "5",
+      "3",
+      "7",
+      "1"
+    ],
+    "answer": 0,
+    "explanation": "The number is 56k + 29. Since 56 is a multiple of 8, the remainder is that of 29 ÷ 8, which is 5."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Number System",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The HCF of two numbers is 16 and their LCM is 480. If one number is 96, what is the other?",
+    "options": [
+      "160",
+      "30",
+      "120",
+      "80"
+    ],
+    "answer": 3,
+    "explanation": "Product of the numbers = HCF × LCM, so the other number = 16 × 480/96 = 80."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Number System",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "What is the largest number that divides 398, 436 and 542 leaving remainders 7, 11 and 15 respectively?",
+    "options": [
+      "13",
+      "19",
+      "17",
+      "23"
+    ],
+    "answer": 2,
+    "explanation": "Subtract the remainders: 391, 425 and 527 must all be multiples of the number. 391 = 17 × 23, 425 = 17 × 25 and 527 = 17 × 31, so the HCF is 17."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A card is drawn at random from a well-shuffled pack of 52 cards. What is the probability that it is a king or a heart?",
+    "options": [
+      "$\\frac{17}{52}$",
+      "$\\frac{1}{4}$",
+      "$\\frac{4}{13}$",
+      "$\\frac{1}{52}$"
+    ],
+    "answer": 2,
+    "explanation": "There are 13 hearts and 4 kings, with the king of hearts counted in both, so 13 + 4 − 1 = 16 cards favour. Probability = 16/52 = 4/13."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A leap year is chosen at random. What is the probability that it has 53 Sundays?",
+    "options": [
+      "$\\frac{3}{7}$",
+      "$\\frac{2}{7}$",
+      "$\\frac{1}{7}$",
+      "$\\frac{53}{366}$"
+    ],
+    "answer": 1,
+    "explanation": "A leap year has 52 full weeks and 2 extra days. Of the 7 equally likely pairs of extra days, 2 include a Sunday, so the probability is 2/7."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Three fair coins are tossed together. What is the probability of getting exactly two heads?",
+    "options": [
+      "$\\frac{1}{2}$",
+      "$\\frac{3}{8}$",
+      "$\\frac{1}{4}$",
+      "$\\frac{7}{8}$"
+    ],
+    "answer": 1,
+    "explanation": "Of the 8 equally likely outcomes, HHT, HTH and THH have exactly two heads, so the probability is 3/8."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two dice are thrown together. What is the probability that the product of the two numbers shown is even?",
+    "options": [
+      "$\\frac{1}{4}$",
+      "$\\frac{2}{3}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{3}{4}$"
+    ],
+    "answer": 3,
+    "explanation": "The product is odd only when both numbers are odd: 3 × 3 = 9 of the 36 outcomes. So P(even) = 1 − 9/36 = 3/4."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A number is picked at random from 1 to 30. What is the probability that it is divisible by 3 or by 5?",
+    "options": [
+      "$\\frac{1}{2}$",
+      "$\\frac{2}{5}$",
+      "$\\frac{8}{15}$",
+      "$\\frac{7}{15}$"
+    ],
+    "answer": 3,
+    "explanation": "There are 10 multiples of 3 and 6 multiples of 5, with 2 (15 and 30) in both, so 10 + 6 − 2 = 14 numbers favour. Probability = 14/30 = 7/15."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The probabilities that Amit and Bina can solve a puzzle are 1/3 and 1/4, independently of each other. If both try it, what is the probability that the puzzle gets solved?",
+    "options": [
+      "$\\frac{1}{2}$",
+      "$\\frac{5}{12}$",
+      "$\\frac{1}{12}$",
+      "$\\frac{7}{12}$"
+    ],
+    "answer": 0,
+    "explanation": "The puzzle stays unsolved only if both fail: (2/3) × (3/4) = 1/2. So the probability that it is solved is 1 − 1/2 = 1/2."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A group of 3 is chosen at random from 4 men and 3 women. What is the probability that the group has at least one woman?",
+    "options": [
+      "$\\frac{31}{35}$",
+      "$\\frac{4}{35}$",
+      "$\\frac{3}{7}$",
+      "$\\frac{18}{35}$"
+    ],
+    "answer": 0,
+    "explanation": "Groups with no woman = C(4,3) = 4 out of C(7,3) = 35. So P(at least one woman) = 1 − 4/35 = 31/35."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "How many three-digit numbers can be formed from the digits 1, 2, 3, 4, 5 and 6 if no digit is repeated?",
+    "options": [
+      "60",
+      "120",
+      "216",
+      "20"
+    ],
+    "answer": 1,
+    "explanation": "The hundreds place has 6 choices, the tens 5 and the units 4, giving 6 × 5 × 4 = 120 numbers."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In how many ways can the letters of the word DAUGHTER be arranged so that the vowels always come together?",
+    "options": [
+      "2,160",
+      "40,320",
+      "4,320",
+      "720"
+    ],
+    "answer": 2,
+    "explanation": "Treat the 3 vowels A, U, E as one block: 6 units arrange in 6! = 720 ways, and the vowels inside the block in 3! = 6 ways. Total = 720 × 6 = 4,320."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "At a meeting of 12 people, every person shakes hands once with every other person. How many handshakes take place?",
+    "options": [
+      "78",
+      "66",
+      "144",
+      "132"
+    ],
+    "answer": 1,
+    "explanation": "Each handshake is a choice of 2 people from 12: C(12, 2) = 12 × 11/2 = 66."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "How many diagonals does a decagon (a 10-sided polygon) have?",
+    "options": [
+      "35",
+      "70",
+      "45",
+      "40"
+    ],
+    "answer": 0,
+    "explanation": "Lines joining any 2 of the 10 vertices = C(10, 2) = 45; of these, 10 are sides, so there are 45 − 10 = 35 diagonals."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In how many different ways can 6 people be seated around a round table?",
+    "options": [
+      "120",
+      "360",
+      "60",
+      "720"
+    ],
+    "answer": 0,
+    "explanation": "In a circular arrangement one person's seat is fixed and the rest are arranged: (6 − 1)! = 5! = 120 ways."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A team of 4 is to be picked from 6 boys and 4 girls. In how many ways can this be done if the team must include at least one girl?",
+    "options": [
+      "209",
+      "210",
+      "180",
+      "195"
+    ],
+    "answer": 3,
+    "explanation": "All teams = C(10, 4) = 210 and all-boy teams = C(6, 4) = 15, so teams with at least one girl = 210 − 15 = 195."
+  }
+]

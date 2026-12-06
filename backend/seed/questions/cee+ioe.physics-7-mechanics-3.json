@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "physics",
+    "topic": "Units and Measurement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Planck's constant has the same dimensions as",
+    "options": [
+      "linear momentum",
+      "energy",
+      "angular momentum",
+      "power"
+    ],
+    "answer": 2,
+    "explanation": "$h = \\frac{E}{\\nu}$ has dimensions $[ML^2T^{-1}]$, the same as angular momentum $mvr$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Units and Measurement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The dimensional formula of the universal gravitational constant $G$ is",
+    "options": [
+      "$[M^{-1}L^3T^{-2}]$",
+      "$[ML^3T^{-2}]$",
+      "$[M^{-1}L^2T^{-2}]$",
+      "$[M^{-2}L^3T^{-2}]$"
+    ],
+    "answer": 0,
+    "explanation": "From $F = \\frac{Gm_1m_2}{r^2}$, $G = \\frac{Fr^2}{m^2}$, giving $[MLT^{-2}][L^2][M^{-2}] = [M^{-1}L^3T^{-2}]$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Units and Measurement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The mass of a body is measured with an error of 2% and its speed with an error of 3%. The maximum percentage error in its kinetic energy is",
+    "options": [
+      "8%",
+      "5%",
+      "11%",
+      "6%"
+    ],
+    "answer": 0,
+    "explanation": "$K = \\frac{1}{2}mv^2$, so the maximum error is $2\\% + 2 \\times 3\\% = 8\\%$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Units and Measurement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In SI units $G = 6.67 \\times 10^{-11}\\ \\mathrm{N\\,m^2\\,kg^{-2}}$. Its value in CGS units ($\\mathrm{dyn\\,cm^2\\,g^{-2}}$) is",
+    "options": [
+      "$6.67 \\times 10^{-14}$",
+      "$6.67 \\times 10^{-5}$",
+      "$6.67 \\times 10^{-8}$",
+      "$6.67 \\times 10^{-11}$"
+    ],
+    "answer": 2,
+    "explanation": "$1\\ \\mathrm{N} = 10^5$ dyn, $1\\ \\mathrm{m^2} = 10^4\\ \\mathrm{cm^2}$ and $1\\ \\mathrm{kg^{-2}} = 10^{-6}\\ \\mathrm{g^{-2}}$, so the factor is $10^{3}$ and $G = 6.67 \\times 10^{-8}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Units and Measurement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In the van der Waals equation $\\left(P + \\frac{a}{V^2}\\right)(V - b) = RT$, where $P$ is pressure and $V$ is volume, the quantity $\\frac{a}{b}$ has the dimensions of",
+    "options": [
+      "pressure",
+      "energy",
+      "force",
+      "momentum"
+    ],
+    "answer": 1,
+    "explanation": "$\\frac{a}{V^2}$ is a pressure, so $a = PV^2$, and $b$ is a volume; hence $\\frac{a}{b} = PV$, which has the dimensions of energy $[ML^2T^{-2}]$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Units and Measurement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In a vernier calliper, 10 divisions of the vernier scale coincide with 9 divisions of the main scale, each main-scale division being 1 mm. The least count of the calliper is",
+    "options": [
+      "0.9 mm",
+      "0.1 mm",
+      "0.01 mm",
+      "1.1 mm"
+    ],
+    "answer": 1,
+    "explanation": "Least count $= 1\\ \\mathrm{MSD} - 1\\ \\mathrm{VSD} = 1 - \\frac{9}{10} = 0.1$ mm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Units and Measurement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of the following is NOT a base (fundamental) unit of the SI system?",
+    "options": [
+      "candela",
+      "kelvin",
+      "newton",
+      "mole"
+    ],
+    "answer": 2,
+    "explanation": "The newton is a derived unit ($1\\ \\mathrm{N} = 1\\ \\mathrm{kg\\,m\\,s^{-2}}$); candela, kelvin and mole are among the seven SI base units."
+  },
+  {
+    "subject": "physics",
+    "topic": "Units and Measurement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The period $T$ of small oscillations of a liquid drop depends only on its density $\\rho$, its radius $r$ and the surface tension $S$ of the liquid. By dimensional analysis, $T$ is proportional to",
+    "options": [
+      "$\\sqrt{\\frac{S}{\\rho r^3}}$",
+      "$\\sqrt{\\frac{\\rho r^3}{S}}$",
+      "$\\sqrt{\\frac{\\rho r^2}{S}}$",
+      "$\\frac{\\rho r^3}{S}$"
+    ],
+    "answer": 1,
+    "explanation": "$S$ has dimensions $[MT^{-2}]$ and $\\rho r^3$ has $[M]$, so $\\frac{\\rho r^3}{S}$ has $[T^2]$ and its square root has the dimension of time."
+  },
+  {
+    "subject": "physics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A force of 20 N acts in the $xy$-plane at 30° to the $x$-axis. Its component along the $y$-axis is",
+    "options": [
+      "10 N",
+      "$10\\sqrt{3}$ N",
+      "20 N",
+      "5 N"
+    ],
+    "answer": 0,
+    "explanation": "$F_y = F\\sin 30^\\circ = 20 \\times 0.5 = 10$ N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The scalar projection (component) of $\\vec{A} = 3\\hat{i} + 4\\hat{j}$ along the direction of $\\vec{B} = 4\\hat{i} + 3\\hat{j}$ is",
+    "options": [
+      "4.8",
+      "5",
+      "24",
+      "0.96"
+    ],
+    "answer": 0,
+    "explanation": "Projection $= \\frac{\\vec{A} \\cdot \\vec{B}}{|\\vec{B}|} = \\frac{12 + 12}{5} = 4.8$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A force $\\vec{F} = (4\\hat{i} + \\hat{j})$ N acts at a point whose position vector is $\\vec{r} = (2\\hat{i} + 3\\hat{j})$ m. The torque $\\vec{r} \\times \\vec{F}$ about the origin is",
+    "options": [
+      "$10\\hat{k}$ N m",
+      "$14\\hat{k}$ N m",
+      "$-10\\hat{k}$ N m",
+      "$-14\\hat{k}$ N m"
+    ],
+    "answer": 2,
+    "explanation": "$\\vec{r} \\times \\vec{F} = (r_xF_y - r_yF_x)\\hat{k} = (2 \\times 1 - 3 \\times 4)\\hat{k} = -10\\hat{k}$ N m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two forces, each of magnitude 10 N, act at a point with an angle of 120° between them. The magnitude of their resultant is",
+    "options": [
+      "10 N",
+      "20 N",
+      "$10\\sqrt{3}$ N",
+      "5 N"
+    ],
+    "answer": 0,
+    "explanation": "$R = \\sqrt{F^2 + F^2 + 2F^2\\cos 120^\\circ} = \\sqrt{100 + 100 - 100} = 10$ N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The resultant of two forces acting at a point has a greatest possible value of 17 N and a least possible value of 7 N. When the two forces act at right angles, their resultant is",
+    "options": [
+      "12 N",
+      "13 N",
+      "$\\sqrt{338}$ N",
+      "10 N"
+    ],
+    "answer": 1,
+    "explanation": "$P + Q = 17$ and $P - Q = 7$ give $P = 12$ N and $Q = 5$ N, so at right angles $R = \\sqrt{144 + 25} = 13$ N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For two non-zero vectors $\\vec{A}$ and $\\vec{B}$, $\\vec{A} \\times \\vec{B} = \\vec{0}$. The vectors must be",
+    "options": [
+      "perpendicular",
+      "parallel or antiparallel",
+      "equal in magnitude",
+      "inclined at 45°"
+    ],
+    "answer": 1,
+    "explanation": "$|\\vec{A} \\times \\vec{B}| = AB\\sin\\theta$ is zero for non-zero vectors only when $\\sin\\theta = 0$, that is $\\theta = 0^\\circ$ or $180^\\circ$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A car travels for the first half of its total journey time at $40\\ \\mathrm{km/h}$ and for the second half of the time at $60\\ \\mathrm{km/h}$. Its average speed for the journey is",
+    "options": [
+      "$48\\ \\mathrm{km/h}$",
+      "$50\\ \\mathrm{km/h}$",
+      "$52\\ \\mathrm{km/h}$",
+      "$100\\ \\mathrm{km/h}$"
+    ],
+    "answer": 1,
+    "explanation": "For equal times, average speed $= \\frac{v_1 t + v_2 t}{2t} = \\frac{40 + 60}{2} = 50\\ \\mathrm{km/h}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A stone is dropped from rest from a height of 80 m. Taking $g = 10\\ \\mathrm{m/s^2}$ and neglecting air resistance, the time it takes to fall through the last 35 m is",
+    "options": [
+      "3 s",
+      "4 s",
+      "1 s",
+      "2 s"
+    ],
+    "answer": 2,
+    "explanation": "The whole fall takes $\\sqrt{\\frac{2 \\times 80}{10}} = 4$ s and the first 45 m takes $\\sqrt{\\frac{2 \\times 45}{10}} = 3$ s, so the last 35 m takes 1 s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A ball is thrown vertically upward with a speed of $30\\ \\mathrm{m/s}$. Taking $g = 10\\ \\mathrm{m/s^2}$ and neglecting air resistance, the distance it travels in the first 4 s is",
+    "options": [
+      "40 m",
+      "45 m",
+      "80 m",
+      "50 m"
+    ],
+    "answer": 3,
+    "explanation": "It rises $\\frac{30^2}{20} = 45$ m in 3 s, then falls for 1 s through $\\frac{1}{2} \\times 10 \\times 1^2 = 5$ m, so the distance is $45 + 5 = 50$ m (the displacement is only 40 m)."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The velocity of a particle moving along a straight line varies with time as $v = 4t^2 - 2t$, where $v$ is in m/s and $t$ in s. Its displacement during the first 3 s is",
+    "options": [
+      "30 m",
+      "36 m",
+      "27 m",
+      "21 m"
+    ],
+    "answer": 2,
+    "explanation": "$x = \\int_0^3 (4t^2 - 2t)\\,dt = \\frac{4}{3}(27) - 9 = 36 - 9 = 27$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Rain falls vertically at $6\\ \\mathrm{m/s}$. A man walks along a level road at $8\\ \\mathrm{m/s}$. The speed of the rain as seen by the man is",
+    "options": [
+      "$10\\ \\mathrm{m/s}$",
+      "$14\\ \\mathrm{m/s}$",
+      "$2\\ \\mathrm{m/s}$",
+      "$7\\ \\mathrm{m/s}$"
+    ],
+    "answer": 0,
+    "explanation": "Relative to the man the rain has a vertical component of 6 m/s and a horizontal component of 8 m/s, so its speed is $\\sqrt{36 + 64} = 10\\ \\mathrm{m/s}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "With uniform acceleration, the speed of a car rises from $10\\ \\mathrm{m/s}$ to $30\\ \\mathrm{m/s}$ while it covers 100 m. Its acceleration is",
+    "options": [
+      "$2\\ \\mathrm{m/s^2}$",
+      "$8\\ \\mathrm{m/s^2}$",
+      "$0.2\\ \\mathrm{m/s^2}$",
+      "$4\\ \\mathrm{m/s^2}$"
+    ],
+    "answer": 3,
+    "explanation": "$v^2 = u^2 + 2as$ gives $a = \\frac{900 - 100}{2 \\times 100} = 4\\ \\mathrm{m/s^2}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A ball is dropped from the top of a tower 100 m high. At the same instant a second ball is thrown vertically upward from the foot of the tower with a speed of $25\\ \\mathrm{m/s}$. Neglecting air resistance, the balls meet after",
+    "options": [
+      "2 s",
+      "5 s",
+      "2.5 s",
+      "4 s"
+    ],
+    "answer": 3,
+    "explanation": "Gravity accelerates both balls equally, so their separation closes at the relative speed of $25\\ \\mathrm{m/s}$; the time is $\\frac{100}{25} = 4$ s (they meet 20 m above the ground)."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A body falls freely from rest. Which of the following graphs of its motion is a parabola?",
+    "options": [
+      "Velocity against time",
+      "Displacement against time",
+      "Acceleration against time",
+      "Kinetic energy against distance fallen"
+    ],
+    "answer": 1,
+    "explanation": "$s = \\frac{1}{2}gt^2$ is quadratic in $t$, so the $s$-$t$ graph is a parabola; $v = gt$ and $K = mgs$ are straight lines and $a = g$ is constant."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinematics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A car moving at $36\\ \\mathrm{km/h}$ can be stopped within 20 m by applying its brakes. With the same retardation, the least stopping distance when it moves at $72\\ \\mathrm{km/h}$ is",
+    "options": [
+      "80 m",
+      "40 m",
+      "60 m",
+      "160 m"
+    ],
+    "answer": 0,
+    "explanation": "Stopping distance $s = \\frac{u^2}{2a}$ is proportional to $u^2$; doubling the speed makes it $4 \\times 20 = 80$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Projectile Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A ball is projected from level ground with a speed of $40\\ \\mathrm{m/s}$ at 30° above the horizontal. Taking $g = 10\\ \\mathrm{m/s^2}$ and neglecting air resistance, its time of flight is",
+    "options": [
+      "2 s",
+      "$4\\sqrt{3}$ s",
+      "4 s",
+      "8 s"
+    ],
+    "answer": 2,
+    "explanation": "$T = \\frac{2u\\sin\\theta}{g} = \\frac{2 \\times 40 \\times 0.5}{10} = 4$ s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Projectile Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A boy can throw a ball with a greatest speed of $20\\ \\mathrm{m/s}$. Taking $g = 10\\ \\mathrm{m/s^2}$ and neglecting air resistance, the farthest he can throw it on level ground is",
+    "options": [
+      "20 m",
+      "40 m",
+      "80 m",
+      "$20\\sqrt{2}$ m"
+    ],
+    "answer": 1,
+    "explanation": "The range is greatest at 45°: $R_{max} = \\frac{u^2}{g} = \\frac{400}{10} = 40$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Projectile Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A projectile fired from level ground has a horizontal range equal to its maximum height. Its angle of projection with the horizontal is",
+    "options": [
+      "$\\tan^{-1} 4$",
+      "$\\tan^{-1} \\frac{1}{4}$",
+      "45°",
+      "$\\tan^{-1} 2$"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{u^2 \\sin 2\\theta}{g} = \\frac{u^2 \\sin^2\\theta}{2g}$ gives $2\\sin\\theta\\cos\\theta = \\frac{\\sin^2\\theta}{2}$, so $\\tan\\theta = 4$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Projectile Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The path of a projectile on level ground is $y = x - 0.05x^2$, where $x$ and $y$ are in metres, $y$ is measured vertically upward and the projectile starts at the origin. Its horizontal range is",
+    "options": [
+      "10 m",
+      "5 m",
+      "40 m",
+      "20 m"
+    ],
+    "answer": 3,
+    "explanation": "The projectile is back at ground level when $y = 0$, that is $x(1 - 0.05x) = 0$, giving $x = \\frac{1}{0.05} = 20$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Projectile Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An aircraft flying horizontally at $40\\ \\mathrm{m/s}$ at a height of 45 m releases a food packet. Taking $g = 10\\ \\mathrm{m/s^2}$ and neglecting air resistance, the speed of the packet when it reaches the ground is",
+    "options": [
+      "$70\\ \\mathrm{m/s}$",
+      "$50\\ \\mathrm{m/s}$",
+      "$30\\ \\mathrm{m/s}$",
+      "$40\\ \\mathrm{m/s}$"
+    ],
+    "answer": 1,
+    "explanation": "The vertical velocity at impact is $\\sqrt{2 \\times 10 \\times 45} = 30\\ \\mathrm{m/s}$ and the horizontal velocity stays 40 m/s, so the speed is $\\sqrt{40^2 + 30^2} = 50\\ \\mathrm{m/s}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Projectile Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two balls are projected from the same point with the same speed, one at 30° and the other at 60° above the horizontal. The ratio of the maximum height reached by the first to that reached by the second is",
+    "options": [
+      "1 : 3",
+      "1 : 1",
+      "$1 : \\sqrt{3}$",
+      "1 : 2"
+    ],
+    "answer": 0,
+    "explanation": "$H = \\frac{u^2\\sin^2\\theta}{2g}$, so $\\frac{H_1}{H_2} = \\frac{\\sin^2 30^\\circ}{\\sin^2 60^\\circ} = \\frac{1/4}{3/4} = \\frac{1}{3}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Projectile Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For a projectile moving under gravity alone, which of the following stays constant throughout its flight?",
+    "options": [
+      "Its speed",
+      "The vertical component of its velocity",
+      "The horizontal component of its velocity",
+      "Its momentum"
+    ],
+    "answer": 2,
+    "explanation": "Gravity acts only vertically, so there is no horizontal acceleration and the horizontal velocity component never changes; the speed, vertical velocity and momentum all change."
+  },
+  {
+    "subject": "physics",
+    "topic": "Laws of Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A football of mass 0.5 kg lying at rest is kicked. If the average force of the kick is 100 N and the foot stays in contact with the ball for 0.02 s, the ball leaves the foot with a speed of",
+    "options": [
+      "$2\\ \\mathrm{m/s}$",
+      "$1\\ \\mathrm{m/s}$",
+      "$10\\ \\mathrm{m/s}$",
+      "$4\\ \\mathrm{m/s}$"
+    ],
+    "answer": 3,
+    "explanation": "Impulse $= F\\Delta t = 100 \\times 0.02 = 2$ N s, which equals the change in momentum, so $v = \\frac{2}{0.5} = 4\\ \\mathrm{m/s}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Laws of Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A lift of total mass 800 kg is moving upward but slowing down at $2\\ \\mathrm{m/s^2}$. Taking $g = 10\\ \\mathrm{m/s^2}$, the tension in its supporting cable is",
+    "options": [
+      "9600 N",
+      "6400 N",
+      "8000 N",
+      "1600 N"
+    ],
+    "answer": 1,
+    "explanation": "The acceleration is $2\\ \\mathrm{m/s^2}$ downward, so $mg - T = ma$ and $T = 800(10 - 2) = 6400$ N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Laws of Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Blocks of masses 3 kg, 2 kg and 1 kg lie in a row on a smooth horizontal floor, joined in that order by light strings. A horizontal force of 12 N pulls the 3 kg block away from the others. The tension in the string joining the 3 kg and 2 kg blocks is",
+    "options": [
+      "2 N",
+      "4 N",
+      "6 N",
+      "10 N"
+    ],
+    "answer": 2,
+    "explanation": "The common acceleration is $\\frac{12}{6} = 2\\ \\mathrm{m/s^2}$; this string pulls the 2 kg and 1 kg blocks, so $T = 3 \\times 2 = 6$ N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Laws of Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The propulsion of a rocket in outer space, where there is no air to push against, is explained by",
+    "options": [
+      "the conservation of energy",
+      "Bernoulli's principle",
+      "the conservation of mass",
+      "the conservation of linear momentum"
+    ],
+    "answer": 3,
+    "explanation": "The rocket pushes exhaust gases backward and, with no external force, the total momentum of rocket and gases stays constant, so the rocket gains forward momentum."
+  },
+  {
+    "subject": "physics",
+    "topic": "Laws of Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A picture of mass 3 kg hangs at rest from a nail by a light string whose two halves each make an angle of 60° with the vertical. Taking $g = 10\\ \\mathrm{m/s^2}$, the tension in the string is",
+    "options": [
+      "15 N",
+      "30 N",
+      "$10\\sqrt{3}$ N",
+      "60 N"
+    ],
+    "answer": 1,
+    "explanation": "Resolving vertically, $2T\\cos 60^\\circ = mg$, so $T = \\frac{30}{2 \\times 0.5} = 30$ N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Laws of Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A block is released from rest on a smooth plane inclined at 30° to the horizontal. Taking $g = 10\\ \\mathrm{m/s^2}$, the time it takes to slide 10 m down the plane is",
+    "options": [
+      "$\\sqrt{2}$ s",
+      "2 s",
+      "4 s",
+      "1 s"
+    ],
+    "answer": 1,
+    "explanation": "$a = g\\sin 30^\\circ = 5\\ \\mathrm{m/s^2}$, and $s = \\frac{1}{2}at^2$ gives $t = \\sqrt{\\frac{2 \\times 10}{5}} = 2$ s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Laws of Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The linear momentum of a particle varies with time as $p = 2t^2 + 3t$, where $p$ is in kg m/s and $t$ in s. The net force on the particle at $t = 2$ s is",
+    "options": [
+      "14 N",
+      "8 N",
+      "7 N",
+      "11 N"
+    ],
+    "answer": 3,
+    "explanation": "$F = \\frac{dp}{dt} = 4t + 3$, which is $4 \\times 2 + 3 = 11$ N at $t = 2$ s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Laws of Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A horizontal jet of water of cross-sectional area $1\\ \\mathrm{cm^2}$ strikes a vertical wall normally at $10\\ \\mathrm{m/s}$ and comes to rest without splashing back. Taking the density of water as $1000\\ \\mathrm{kg/m^3}$, the force exerted on the wall is",
+    "options": [
+      "1 N",
+      "10 N",
+      "100 N",
+      "20 N"
+    ],
+    "answer": 1,
+    "explanation": "Mass striking per second $= \\rho Av = 1000 \\times 10^{-4} \\times 10 = 1\\ \\mathrm{kg/s}$, each losing momentum $10\\ \\mathrm{kg\\,m/s}$, so $F = \\rho Av^2 = 10$ N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Laws of Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two blocks of masses 3 kg and 2 kg hang at the two ends of a light inextensible string that passes over a smooth fixed pulley. Taking $g = 10\\ \\mathrm{m/s^2}$, while the blocks move the tension in the string is",
+    "options": [
+      "24 N",
+      "20 N",
+      "30 N",
+      "25 N"
+    ],
+    "answer": 0,
+    "explanation": "$T = \\frac{2m_1m_2g}{m_1 + m_2} = \\frac{2 \\times 3 \\times 2 \\times 10}{5} = 24$ N, which lies between the two weights as it must."
+  },
+  {
+    "subject": "physics",
+    "topic": "Friction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A car speeds up along a level road. The frictional force exerted by the road on its driving wheels is directed",
+    "options": [
+      "backward, opposite to the motion",
+      "vertically upward",
+      "forward, in the direction of motion",
+      "towards the centre of the wheels"
+    ],
+    "answer": 2,
+    "explanation": "The driving wheels push the road backward, so static friction from the road on the tyres acts forward and supplies the car's forward acceleration."
+  },
+  {
+    "subject": "physics",
+    "topic": "Friction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A block is pushed along a rough horizontal floor with a speed of $10\\ \\mathrm{m/s}$ and then let go. If the coefficient of kinetic friction is 0.25 and $g = 10\\ \\mathrm{m/s^2}$, the distance it slides before stopping is",
+    "options": [
+      "20 m",
+      "40 m",
+      "10 m",
+      "4 m"
+    ],
+    "answer": 0,
+    "explanation": "The retardation is $\\mu g = 2.5\\ \\mathrm{m/s^2}$, so $s = \\frac{v^2}{2\\mu g} = \\frac{100}{5} = 20$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Friction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A block of mass 2 kg is pulled up a rough plane inclined at an angle $\\theta$ to the horizontal ($\\sin\\theta = 0.6$, $\\cos\\theta = 0.8$) at constant speed by a force parallel to the plane. If the coefficient of kinetic friction is 0.5 and $g = 10\\ \\mathrm{m/s^2}$, the force needed is",
+    "options": [
+      "4 N",
+      "12 N",
+      "8 N",
+      "20 N"
+    ],
+    "answer": 3,
+    "explanation": "$F = mg\\sin\\theta + \\mu mg\\cos\\theta = 20(0.6) + 0.5 \\times 20(0.8) = 12 + 8 = 20$ N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Friction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A 2 kg block rests on top of a 4 kg block lying on a smooth horizontal floor. The coefficient of static friction between the two blocks is 0.3. Taking $g = 10\\ \\mathrm{m/s^2}$, the greatest horizontal force that can be applied to the lower block so that the two move together is",
+    "options": [
+      "18 N",
+      "6 N",
+      "12 N",
+      "9 N"
+    ],
+    "answer": 0,
+    "explanation": "Friction can give the upper block at most $\\mu g = 3\\ \\mathrm{m/s^2}$, so the largest common acceleration is $3\\ \\mathrm{m/s^2}$ and $F = (4 + 2) \\times 3 = 18$ N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Friction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A block of mass 5 kg rests on a rough horizontal floor with coefficient of static friction 0.75. It is pulled by a rope inclined at 37° above the horizontal ($\\sin 37^\\circ = 0.6$, $\\cos 37^\\circ = 0.8$). Taking $g = 10\\ \\mathrm{m/s^2}$, the tension in the rope when the block is just about to move is",
+    "options": [
+      "37.5 N",
+      "50 N",
+      "30 N",
+      "24 N"
+    ],
+    "answer": 2,
+    "explanation": "Normal reaction $N = mg - T\\sin 37^\\circ$, and $T\\cos 37^\\circ = \\mu N$ gives $T(0.8 + 0.75 \\times 0.6) = 0.75 \\times 50$, so $T = \\frac{37.5}{1.25} = 30$ N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Friction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A block slides down a rough plane inclined at 37° to the horizontal with constant velocity. Taking $\\tan 37^\\circ = 0.75$, the coefficient of kinetic friction between the block and the plane is",
+    "options": [
+      "0.75",
+      "0.6",
+      "0.8",
+      "1.33"
+    ],
+    "answer": 0,
+    "explanation": "At constant velocity the forces along the plane balance: $mg\\sin\\theta = \\mu mg\\cos\\theta$, so $\\mu = \\tan 37^\\circ = 0.75$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Work, Energy and Power",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A force $F = 3x^2$ newtons, where $x$ is in metres, acts on a body along the $x$-axis. The work done by the force as the body moves from $x = 0$ to $x = 2$ m is",
+    "options": [
+      "12 J",
+      "24 J",
+      "6 J",
+      "8 J"
+    ],
+    "answer": 3,
+    "explanation": "$W = \\int_0^2 3x^2\\,dx = \\left[x^3\\right]_0^2 = 8$ J."
+  },
+  {
+    "subject": "physics",
+    "topic": "Work, Energy and Power",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two bodies of masses 1 kg and 4 kg have equal kinetic energies. The ratio of their linear momenta is",
+    "options": [
+      "1 : 4",
+      "2 : 1",
+      "1 : 16",
+      "1 : 2"
+    ],
+    "answer": 3,
+    "explanation": "$p = \\sqrt{2mK}$, so with equal $K$, $\\frac{p_1}{p_2} = \\sqrt{\\frac{1}{4}} = \\frac{1}{2}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Work, Energy and Power",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A car moves at a steady $20\\ \\mathrm{m/s}$ along a level road against a total resistive force of 2000 N. The power delivered by its engine is",
+    "options": [
+      "40 kW",
+      "100 kW",
+      "4 kW",
+      "10 kW"
+    ],
+    "answer": 0,
+    "explanation": "At constant speed the driving force equals the resistance, so $P = Fv = 2000 \\times 20 = 40000$ W $= 40$ kW."
+  },
+  {
+    "subject": "physics",
+    "topic": "Work, Energy and Power",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A block of mass 1 kg starts from rest at a height of 5 m and slides down a rough curved track, reaching the bottom with a speed of $8\\ \\mathrm{m/s}$. Taking $g = 10\\ \\mathrm{m/s^2}$, the work done by friction on the block is",
+    "options": [
+      "$-18$ J",
+      "$-32$ J",
+      "$-50$ J",
+      "18 J"
+    ],
+    "answer": 0,
+    "explanation": "By the work-energy theorem $W_g + W_f = \\Delta K$: $50 + W_f = \\frac{1}{2}(1)(8^2) = 32$, so $W_f = -18$ J."
+  },
+  {
+    "subject": "physics",
+    "topic": "Work, Energy and Power",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A spring of force constant $500\\ \\mathrm{N/m}$ is already stretched by 2 cm. The work needed to stretch it further, to a total extension of 4 cm, is",
+    "options": [
+      "0.1 J",
+      "0.4 J",
+      "0.2 J",
+      "0.3 J"
+    ],
+    "answer": 3,
+    "explanation": "$W = \\frac{1}{2}k(x_2^2 - x_1^2) = \\frac{1}{2}(500)(0.0016 - 0.0004) = 0.3$ J."
+  },
+  {
+    "subject": "physics",
+    "topic": "Work, Energy and Power",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A stone tied to a string is whirled in a horizontal circle at constant speed. The work done by the tension in the string during one revolution is",
+    "options": [
+      "positive, because the tension pulls the stone inward",
+      "zero, because the tension is always perpendicular to the velocity",
+      "negative, because the tension opposes the outward motion",
+      "equal to $2\\pi r T$, where $T$ is the tension"
+    ],
+    "answer": 1,
+    "explanation": "The tension acts along the radius while the displacement is always along the tangent, so $W = Fs\\cos 90^\\circ = 0$ at every instant."
+  },
+  {
+    "subject": "physics",
+    "topic": "Work, Energy and Power",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The potential energy of a particle moving along the $x$-axis is $U = 3x^2 - 12x$, where $U$ is in joules and $x$ in metres. The particle is in equilibrium at",
+    "options": [
+      "$x = 4$ m",
+      "$x = 0$",
+      "$x = 6$ m",
+      "$x = 2$ m"
+    ],
+    "answer": 3,
+    "explanation": "$F = -\\frac{dU}{dx} = -(6x - 12)$, which is zero at $x = 2$ m (a stable equilibrium, since $\\frac{d^2U}{dx^2} = 6 > 0$)."
+  },
+  {
+    "subject": "physics",
+    "topic": "Work, Energy and Power",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A uniform chain of length 3 m and mass 3 kg lies on a smooth table with one-third of its length hanging over the edge. Taking $g = 10\\ \\mathrm{m/s^2}$, the work needed to pull the hanging part back onto the table is",
+    "options": [
+      "10 J",
+      "15 J",
+      "5 J",
+      "2.5 J"
+    ],
+    "answer": 2,
+    "explanation": "The hanging part has mass 1 kg and its centre of mass is $0.5$ m below the table, so $W = 1 \\times 10 \\times 0.5 = 5$ J."
+  },
+  {
+    "subject": "physics",
+    "topic": "Work, Energy and Power",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An electric motor takes 2 kW of electrical power and lifts a load of 100 kg vertically at a steady $1.5\\ \\mathrm{m/s}$. Taking $g = 10\\ \\mathrm{m/s^2}$, the efficiency of the motor is",
+    "options": [
+      "67%",
+      "75%",
+      "80%",
+      "50%"
+    ],
+    "answer": 1,
+    "explanation": "Useful power $= mgv = 100 \\times 10 \\times 1.5 = 1500$ W, so efficiency $= \\frac{1500}{2000} = 75\\%$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Collisions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A trolley of mass 4 kg moving at $5\\ \\mathrm{m/s}$ runs into a stationary trolley of mass 6 kg and the two couple together. The kinetic energy lost in the collision is",
+    "options": [
+      "20 J",
+      "50 J",
+      "30 J",
+      "10 J"
+    ],
+    "answer": 2,
+    "explanation": "Common velocity $= \\frac{4 \\times 5}{10} = 2\\ \\mathrm{m/s}$; KE falls from $\\frac{1}{2}(4)(25) = 50$ J to $\\frac{1}{2}(10)(4) = 20$ J, a loss of 30 J."
+  },
+  {
+    "subject": "physics",
+    "topic": "Collisions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A sphere of mass 2 kg moving at $6\\ \\mathrm{m/s}$ hits a stationary sphere of mass 1 kg head-on, and the collision is perfectly elastic. Afterwards the 2 kg sphere keeps moving in its original direction with a speed of",
+    "options": [
+      "$4\\ \\mathrm{m/s}$",
+      "$2\\ \\mathrm{m/s}$",
+      "$3\\ \\mathrm{m/s}$",
+      "$8\\ \\mathrm{m/s}$"
+    ],
+    "answer": 1,
+    "explanation": "$v_1 = \\frac{m_1 - m_2}{m_1 + m_2}u = \\frac{1}{3} \\times 6 = 2\\ \\mathrm{m/s}$ (the 1 kg sphere moves off at $8\\ \\mathrm{m/s}$)."
+  },
+  {
+    "subject": "physics",
+    "topic": "Collisions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A ball is dropped from a height of 16 m onto a hard floor. If the coefficient of restitution is 0.5, the height to which it rises after its second bounce is",
+    "options": [
+      "4 m",
+      "2 m",
+      "1 m",
+      "0.5 m"
+    ],
+    "answer": 2,
+    "explanation": "Each bounce multiplies the rebound height by $e^2 = 0.25$, so after two bounces $h = 16 \\times 0.25^2 = 1$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Collisions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "When two bodies collide and no external force acts on them, which quantity is conserved in every such collision, elastic or inelastic?",
+    "options": [
+      "Total linear momentum",
+      "Total kinetic energy",
+      "The speed of each body",
+      "The kinetic energy of each body"
+    ],
+    "answer": 0,
+    "explanation": "With no external force, total linear momentum is always conserved; kinetic energy is conserved only in perfectly elastic collisions."
+  },
+  {
+    "subject": "physics",
+    "topic": "Collisions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Two balls approach each other along a straight line with speeds of $4\\ \\mathrm{m/s}$ and $2\\ \\mathrm{m/s}$. After colliding head-on they move apart with a relative speed of $3\\ \\mathrm{m/s}$. The coefficient of restitution is",
+    "options": [
+      "0.75",
+      "0.5",
+      "1.5",
+      "0.33"
+    ],
+    "answer": 1,
+    "explanation": "$e = \\frac{\\text{speed of separation}}{\\text{speed of approach}} = \\frac{3}{4 + 2} = 0.5$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Collisions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A 2 kg ball moving east at $5\\ \\mathrm{m/s}$ collides head-on and perfectly elastically with another 2 kg ball moving west at $3\\ \\mathrm{m/s}$. Just after the collision the first ball moves",
+    "options": [
+      "east at $1\\ \\mathrm{m/s}$",
+      "west at $5\\ \\mathrm{m/s}$",
+      "west at $3\\ \\mathrm{m/s}$",
+      "nowhere, it comes to rest"
+    ],
+    "answer": 2,
+    "explanation": "In a perfectly elastic head-on collision between equal masses the bodies exchange velocities, so the first ball takes the second ball's velocity, $3\\ \\mathrm{m/s}$ west."
+  },
+  {
+    "subject": "physics",
+    "topic": "Circular Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A wheel turns at 300 revolutions per minute. Its angular speed is",
+    "options": [
+      "$5\\pi$ rad/s",
+      "$600\\pi$ rad/s",
+      "$10\\pi$ rad/s",
+      "$20\\pi$ rad/s"
+    ],
+    "answer": 2,
+    "explanation": "$\\omega = 2\\pi f = 2\\pi \\times \\frac{300}{60} = 10\\pi$ rad/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Circular Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A car takes a level (unbanked) circular turn of radius 80 m. If the coefficient of friction between the tyres and the road is 0.5 and $g = 10\\ \\mathrm{m/s^2}$, the greatest speed at which it can take the turn without skidding is",
+    "options": [
+      "$40\\ \\mathrm{m/s}$",
+      "$10\\ \\mathrm{m/s}$",
+      "$20\\sqrt{2}\\ \\mathrm{m/s}$",
+      "$20\\ \\mathrm{m/s}$"
+    ],
+    "answer": 3,
+    "explanation": "Friction supplies the centripetal force: $\\frac{mv^2}{r} \\le \\mu mg$, so $v_{max} = \\sqrt{\\mu g r} = \\sqrt{0.5 \\times 10 \\times 80} = 20\\ \\mathrm{m/s}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Circular Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A small ball on a light string 2 m long is whirled in a vertical circle. Taking $g = 10\\ \\mathrm{m/s^2}$, the least speed it must have at the lowest point to just complete the circle is",
+    "options": [
+      "$10\\ \\mathrm{m/s}$",
+      "$2\\sqrt{5}\\ \\mathrm{m/s}$",
+      "$2\\sqrt{10}\\ \\mathrm{m/s}$",
+      "$4\\sqrt{5}\\ \\mathrm{m/s}$"
+    ],
+    "answer": 0,
+    "explanation": "The least speed at the top is $\\sqrt{gr}$; energy conservation then gives $v_{bottom} = \\sqrt{5gr} = \\sqrt{5 \\times 10 \\times 2} = 10\\ \\mathrm{m/s}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Circular Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about centrifugal force is correct?",
+    "options": [
+      "It is the reaction to the centripetal force and acts on the same body",
+      "It is a pseudo force that appears only when motion is described from a rotating frame of reference",
+      "It is a real force that throws a stone outward when its string breaks",
+      "It acts towards the centre of the circle in an inertial frame"
+    ],
+    "answer": 1,
+    "explanation": "Centrifugal force is an inertial (pseudo) force, $m\\omega^2 r$ outward, introduced only in the rotating frame; in an inertial frame only the centripetal force acts."
+  },
+  {
+    "subject": "physics",
+    "topic": "Circular Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A ball of mass 0.5 kg tied to a string 1 m long moves in a horizontal circle on a smooth table, making 2 revolutions per second. The tension in the string is",
+    "options": [
+      "$4\\pi^2$ N",
+      "$2\\pi^2$ N",
+      "$16\\pi^2$ N",
+      "$8\\pi^2$ N"
+    ],
+    "answer": 3,
+    "explanation": "$\\omega = 2\\pi \\times 2 = 4\\pi$ rad/s, so $T = m\\omega^2 r = 0.5 \\times 16\\pi^2 \\times 1 = 8\\pi^2$ N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Circular Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A particle moves along a circle of radius 4 m. At an instant its speed is $4\\ \\mathrm{m/s}$ and its speed is increasing at $3\\ \\mathrm{m/s^2}$. The magnitude of its total acceleration at that instant is",
+    "options": [
+      "$7\\ \\mathrm{m/s^2}$",
+      "$5\\ \\mathrm{m/s^2}$",
+      "$4\\ \\mathrm{m/s^2}$",
+      "$1\\ \\mathrm{m/s^2}$"
+    ],
+    "answer": 1,
+    "explanation": "Centripetal part $= \\frac{v^2}{r} = \\frac{16}{4} = 4\\ \\mathrm{m/s^2}$ and tangential part $= 3\\ \\mathrm{m/s^2}$, at right angles, so $a = \\sqrt{16 + 9} = 5\\ \\mathrm{m/s^2}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Rotational Dynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A uniform disc of mass 2 kg and radius 0.1 m turns about an axis perpendicular to its plane and passing through a point on its rim. Its moment of inertia about this axis is",
+    "options": [
+      "0.01 $\\mathrm{kg\\,m^2}$",
+      "0.03 $\\mathrm{kg\\,m^2}$",
+      "0.02 $\\mathrm{kg\\,m^2}$",
+      "0.04 $\\mathrm{kg\\,m^2}$"
+    ],
+    "answer": 1,
+    "explanation": "By the parallel axis theorem $I = \\frac{1}{2}MR^2 + MR^2 = \\frac{3}{2}(2)(0.01) = 0.03\\ \\mathrm{kg\\,m^2}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Rotational Dynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The radius of gyration of a uniform solid sphere of radius $R$ about one of its diameters is",
+    "options": [
+      "$\\sqrt{\\frac{2}{5}}\\,R$",
+      "$\\frac{2}{5}R$",
+      "$\\sqrt{\\frac{2}{3}}\\,R$",
+      "$\\frac{R}{\\sqrt{2}}$"
+    ],
+    "answer": 0,
+    "explanation": "$Mk^2 = \\frac{2}{5}MR^2$, so $k = \\sqrt{\\frac{2}{5}}\\,R$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Rotational Dynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A flywheel of moment of inertia $4\\ \\mathrm{kg\\,m^2}$ has a rotational kinetic energy of 200 J. Its angular momentum is",
+    "options": [
+      "20 $\\mathrm{kg\\,m^2/s}$",
+      "10 $\\mathrm{kg\\,m^2/s}$",
+      "40 $\\mathrm{kg\\,m^2/s}$",
+      "80 $\\mathrm{kg\\,m^2/s}$"
+    ],
+    "answer": 2,
+    "explanation": "$K = \\frac{L^2}{2I}$, so $L = \\sqrt{2IK} = \\sqrt{2 \\times 4 \\times 200} = 40\\ \\mathrm{kg\\,m^2/s}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Rotational Dynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A force of 10 N is applied tangentially to the rim of a wheel of radius 0.5 m that can turn freely about its axle. If the moment of inertia of the wheel is $0.25\\ \\mathrm{kg\\,m^2}$, its angular acceleration is",
+    "options": [
+      "40 $\\mathrm{rad/s^2}$",
+      "5 $\\mathrm{rad/s^2}$",
+      "20 $\\mathrm{rad/s^2}$",
+      "10 $\\mathrm{rad/s^2}$"
+    ],
+    "answer": 2,
+    "explanation": "$\\tau = Fr = 10 \\times 0.5 = 5$ N m, and $\\alpha = \\frac{\\tau}{I} = \\frac{5}{0.25} = 20\\ \\mathrm{rad/s^2}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Rotational Dynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A uniform disc of mass 2 kg rolls without slipping along a level floor, its centre moving at $2\\ \\mathrm{m/s}$. Its total kinetic energy is",
+    "options": [
+      "4 J",
+      "8 J",
+      "6 J",
+      "2 J"
+    ],
+    "answer": 2,
+    "explanation": "$K = \\frac{1}{2}mv^2 + \\frac{1}{2}\\left(\\frac{1}{2}mR^2\\right)\\frac{v^2}{R^2} = \\frac{3}{4}mv^2 = \\frac{3}{4}(2)(4) = 6$ J."
+  },
+  {
+    "subject": "physics",
+    "topic": "Rotational Dynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A solid sphere rolling without slipping on a level floor at $10\\ \\mathrm{m/s}$ reaches the foot of an incline and rolls up it without slipping. Taking $g = 10\\ \\mathrm{m/s^2}$, the greatest height it reaches is",
+    "options": [
+      "7 m",
+      "5 m",
+      "10 m",
+      "2 m"
+    ],
+    "answer": 0,
+    "explanation": "Its total KE is $\\frac{1}{2}mv^2\\left(1 + \\frac{2}{5}\\right) = \\frac{7}{10}mv^2$, which equals $mgh$, so $h = \\frac{7 \\times 100}{10 \\times 10} = 7$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Rotational Dynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Suppose the Earth, treated as a uniform sphere, suddenly contracted to half its present radius with no change in mass. The length of a day would become",
+    "options": [
+      "12 hours",
+      "48 hours",
+      "3 hours",
+      "6 hours"
+    ],
+    "answer": 3,
+    "explanation": "With no external torque $I\\omega$ is constant; $I \\propto R^2$ falls to $\\frac{1}{4}$, so $\\omega$ becomes 4 times and the day becomes $\\frac{24}{4} = 6$ hours."
+  },
+  {
+    "subject": "physics",
+    "topic": "Rotational Dynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of the following pairs is NOT a correct pairing of a linear quantity with its rotational analogue?",
+    "options": [
+      "Force and torque",
+      "Mass and moment of inertia",
+      "Linear momentum and angular momentum",
+      "Mass and angular velocity"
+    ],
+    "answer": 3,
+    "explanation": "The rotational analogue of mass is moment of inertia; angular velocity is the analogue of linear velocity."
+  },
+  {
+    "subject": "physics",
+    "topic": "Gravitation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Taking the radius of the Earth as 6400 km and $g = 10\\ \\mathrm{m/s^2}$, the orbital speed of a satellite circling just above the Earth's surface is",
+    "options": [
+      "11.2 km/s",
+      "8 km/s",
+      "6.4 km/s",
+      "4 km/s"
+    ],
+    "answer": 1,
+    "explanation": "$v_o = \\sqrt{gR} = \\sqrt{10 \\times 6.4 \\times 10^6} = 8000\\ \\mathrm{m/s} = 8$ km/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Gravitation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A body weighs 72 N on the surface of the Earth. Its weight at a height above the surface equal to half the radius of the Earth is",
+    "options": [
+      "48 N",
+      "36 N",
+      "18 N",
+      "32 N"
+    ],
+    "answer": 3,
+    "explanation": "$g' = \\frac{g}{(1 + h/R)^2} = \\frac{g}{(1.5)^2} = \\frac{4g}{9}$, so the weight is $\\frac{4}{9} \\times 72 = 32$ N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Gravitation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Taking the gravitational potential energy to be zero at infinity, the potential energy of a body of mass $m$ resting on the Earth's surface is ($R$ is the radius of the Earth and $g$ the acceleration due to gravity at the surface)",
+    "options": [
+      "$mgR$",
+      "$-\\frac{1}{2}mgR$",
+      "zero",
+      "$-mgR$"
+    ],
+    "answer": 3,
+    "explanation": "$U = -\\frac{GMm}{R}$ and $GM = gR^2$, so $U = -mgR$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Gravitation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A planet has the same mean density as the Earth but twice the Earth's radius. If $g$ is the acceleration due to gravity on the Earth's surface, its value on the planet's surface is",
+    "options": [
+      "$4g$",
+      "$g$",
+      "$\\frac{g}{2}$",
+      "$2g$"
+    ],
+    "answer": 3,
+    "explanation": "$g = \\frac{GM}{R^2} = \\frac{4}{3}\\pi G\\rho R$, which is proportional to $R$ for a fixed density, so it becomes $2g$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Gravitation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two satellites move in circular orbits round the Earth, the radius of the outer orbit being four times that of the inner one. The ratio of the orbital speed of the inner satellite to that of the outer one is",
+    "options": [
+      "4 : 1",
+      "1 : 2",
+      "8 : 1",
+      "2 : 1"
+    ],
+    "answer": 3,
+    "explanation": "$v_o = \\sqrt{\\frac{GM}{r}} \\propto \\frac{1}{\\sqrt{r}}$, so $\\frac{v_1}{v_2} = \\sqrt{\\frac{4r}{r}} = 2$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Gravitation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A satellite circles the Earth just above its surface with an orbital speed of 8 km/s. Taking $\\sqrt{2} = 1.414$, the least additional speed it must be given in its direction of motion to escape from the Earth is about",
+    "options": [
+      "11.3 km/s",
+      "8 km/s",
+      "3.3 km/s",
+      "4 km/s"
+    ],
+    "answer": 2,
+    "explanation": "Escape speed is $\\sqrt{2}$ times the orbital speed near the surface, $1.414 \\times 8 \\approx 11.3$ km/s, so the extra speed is $11.3 - 8 \\approx 3.3$ km/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Gravitation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "An astronaut inside a satellite orbiting the Earth feels weightless because",
+    "options": [
+      "there is no gravity at the height of the orbit",
+      "the gravitational pull of the Moon cancels that of the Earth",
+      "the astronaut and the satellite are both falling freely with the same acceleration",
+      "the satellite is outside the Earth's atmosphere"
+    ],
+    "answer": 2,
+    "explanation": "Gravity still acts there, but the astronaut and the satellite fall towards the Earth together with the same acceleration, so the floor exerts no normal reaction."
+  },
+  {
+    "subject": "physics",
+    "topic": "Gravitation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The gravitational field at a point inside a thin uniform spherical shell of mass $M$ and radius $R$ is",
+    "options": [
+      "$\\frac{GM}{R^2}$",
+      "$\\frac{GM}{2R^2}$",
+      "greatest at the centre of the shell",
+      "zero"
+    ],
+    "answer": 3,
+    "explanation": "The pulls of the different parts of a uniform shell cancel exactly at every point inside it, so the field there is zero (the potential is constant, $-\\frac{GM}{R}$)."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A particle executes simple harmonic motion with an amplitude of 4 cm and an angular frequency of 10 rad/s. Its speed as it passes through the mean position is",
+    "options": [
+      "$4\\ \\mathrm{m/s}$",
+      "$0.4\\ \\mathrm{m/s}$",
+      "$0.04\\ \\mathrm{m/s}$",
+      "$40\\ \\mathrm{m/s}$"
+    ],
+    "answer": 1,
+    "explanation": "$v_{max} = A\\omega = 0.04 \\times 10 = 0.4\\ \\mathrm{m/s}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A mass hung from a light spring oscillates with period $T$. The same mass is now hung from two such springs joined end to end (in series). Its new period of oscillation is",
+    "options": [
+      "$\\sqrt{2}\\,T$",
+      "$\\frac{T}{\\sqrt{2}}$",
+      "$2T$",
+      "$\\frac{T}{2}$"
+    ],
+    "answer": 0,
+    "explanation": "In series the force constant becomes $\\frac{k}{2}$, and $T = 2\\pi\\sqrt{\\frac{m}{k}}$ becomes $\\sqrt{2}$ times larger."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A body of mass 0.2 kg executes simple harmonic motion with an amplitude of 0.1 m and an angular frequency of 10 rad/s. Its total mechanical energy of oscillation is",
+    "options": [
+      "0.2 J",
+      "0.1 J",
+      "1 J",
+      "0.01 J"
+    ],
+    "answer": 1,
+    "explanation": "$E = \\frac{1}{2}m\\omega^2A^2 = \\frac{1}{2}(0.2)(100)(0.01) = 0.1$ J."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A seconds pendulum has a period of 2 s. Taking $g = \\pi^2\\ \\mathrm{m/s^2}$, its length is",
+    "options": [
+      "1 m",
+      "2 m",
+      "0.5 m",
+      "4 m"
+    ],
+    "answer": 0,
+    "explanation": "$T = 2\\pi\\sqrt{\\frac{L}{g}}$ gives $L = \\frac{gT^2}{4\\pi^2} = \\frac{\\pi^2 \\times 4}{4\\pi^2} = 1$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A simple pendulum is set up inside a satellite orbiting the Earth. If its bob is displaced and released, it will",
+    "options": [
+      "oscillate with the same period as on the Earth",
+      "oscillate with a smaller period than on the Earth",
+      "oscillate with a slightly larger, finite period",
+      "not oscillate at all, as if its period were infinite"
+    ],
+    "answer": 3,
+    "explanation": "In the freely falling satellite the effective $g$ is zero, so there is no restoring force and $T = 2\\pi\\sqrt{\\frac{L}{g_{eff}}}$ is infinite."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A particle executes simple harmonic motion of amplitude 10 cm and angular frequency 2 rad/s. Its speed at a displacement of 6 cm from the mean position is",
+    "options": [
+      "$12\\ \\mathrm{cm/s}$",
+      "$20\\ \\mathrm{cm/s}$",
+      "$16\\ \\mathrm{cm/s}$",
+      "$8\\ \\mathrm{cm/s}$"
+    ],
+    "answer": 2,
+    "explanation": "$v = \\omega\\sqrt{A^2 - x^2} = 2\\sqrt{100 - 36} = 2 \\times 8 = 16\\ \\mathrm{cm/s}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A block oscillates on a light spring with period $T$. The spring is cut into two equal halves and the same block is attached to one half only. The new period is",
+    "options": [
+      "$\\frac{T}{\\sqrt{2}}$",
+      "$\\sqrt{2}\\,T$",
+      "$\\frac{T}{2}$",
+      "$2T$"
+    ],
+    "answer": 0,
+    "explanation": "The force constant of a spring is inversely proportional to its length, so each half has constant $2k$, and $T \\propto \\frac{1}{\\sqrt{k}}$ becomes $\\frac{T}{\\sqrt{2}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Simple Harmonic Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A particle in simple harmonic motion has an acceleration of magnitude $18\\ \\mathrm{m/s^2}$ when its displacement from the mean position is 2 cm. Its period is",
+    "options": [
+      "$\\frac{\\pi}{15}$ s",
+      "$\\frac{\\pi}{30}$ s",
+      "$\\frac{\\pi}{3}$ s",
+      "$\\frac{2\\pi}{3}$ s"
+    ],
+    "answer": 0,
+    "explanation": "$a = \\omega^2x$ gives $\\omega^2 = \\frac{18}{0.02} = 900$, so $\\omega = 30$ rad/s and $T = \\frac{2\\pi}{30} = \\frac{\\pi}{15}$ s."
+  }
+]

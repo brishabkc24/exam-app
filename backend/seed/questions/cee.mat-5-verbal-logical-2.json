@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "mat",
+    "topic": "Letter Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Find the next letter in the series: Z, W, S, N, H, ?",
+    "options": [
+      "B",
+      "C",
+      "D",
+      "A"
+    ],
+    "answer": 3,
+    "explanation": "The letters go back by 3, 4, 5 and 6 places, so the next step is 7 places back: H (8) − 7 = 1, which is A."
+  },
+  {
+    "subject": "mat",
+    "topic": "Letter Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which pair of letters comes next? AB, DE, HI, MN, ?",
+    "options": [
+      "RS",
+      "TU",
+      "SU",
+      "ST"
+    ],
+    "answer": 3,
+    "explanation": "Each pair is two neighbouring letters, and the first letters A, D, H, M move on by 3, 4 and 5 places. The next jump is 6 places, from M (13) to S (19), giving ST."
+  },
+  {
+    "subject": "mat",
+    "topic": "Letter Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which letter comes next in the series A, Z, C, X, E, V, ?",
+    "options": [
+      "F",
+      "T",
+      "G",
+      "H"
+    ],
+    "answer": 2,
+    "explanation": "Two series are mixed: A, C, E, ... moves forward by 2 and Z, X, V moves back by 2. The next term belongs to the first series, so it is G."
+  },
+  {
+    "subject": "mat",
+    "topic": "Letter Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Find the next group: ZYX, VUT, RQP, ?",
+    "options": [
+      "ONM",
+      "MLK",
+      "LKJ",
+      "NML"
+    ],
+    "answer": 3,
+    "explanation": "Each group is three letters in reverse order, and each group starts 4 letters before the previous one (Z, V, R, ...). After R comes N, so the group is NML."
+  },
+  {
+    "subject": "mat",
+    "topic": "Letter Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What comes next in the series A, D, I, P, ?",
+    "options": [
+      "X",
+      "W",
+      "Y",
+      "Z"
+    ],
+    "answer": 2,
+    "explanation": "The positions of the letters are 1, 4, 9, 16, the squares of 1 to 4. The next square is 25, which is Y."
+  },
+  {
+    "subject": "mat",
+    "topic": "Letter Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Find the next letter: B, C, E, G, K, ?",
+    "options": [
+      "N",
+      "M",
+      "L",
+      "O"
+    ],
+    "answer": 1,
+    "explanation": "The letters stand at positions 2, 3, 5, 7 and 11, which are the prime numbers in order. The next prime is 13, so the letter is M."
+  },
+  {
+    "subject": "mat",
+    "topic": "Letter Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which letter should come next? A, B, D, H, ?",
+    "options": [
+      "P",
+      "O",
+      "Q",
+      "M"
+    ],
+    "answer": 0,
+    "explanation": "The positions are 1, 2, 4, 8: each is twice the one before. The next is 16, which is P."
+  },
+  {
+    "subject": "mat",
+    "topic": "Letter Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Find the next term of the series: BFJ, CHM, DJP, ?",
+    "options": [
+      "ELS",
+      "EKR",
+      "ELT",
+      "FLS"
+    ],
+    "answer": 0,
+    "explanation": "In each place the letters move on at their own rate: the first letter by 1 (B, C, D, E), the second by 2 (F, H, J, L) and the third by 3 (J, M, P, S). The next term is ELS."
+  },
+  {
+    "subject": "mat",
+    "topic": "Letter Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "One letter in the series C, F, I, M, O, R does not fit the pattern. Which is it?",
+    "options": [
+      "M",
+      "I",
+      "O",
+      "R"
+    ],
+    "answer": 0,
+    "explanation": "The letters should go forward by 3 each time: C, F, I, L, O, R. The fourth term should be L, so M is the wrong one."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Each term of 5, 11, 23, 47, 95 is made from the one before it by the same rule. What is the sixth term?",
+    "options": [
+      "191",
+      "190",
+      "189",
+      "193"
+    ],
+    "answer": 0,
+    "explanation": "Each term is twice the previous term plus 1: 95 × 2 + 1 = 191."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which number comes next in the series 2, 5, 11, 20, 32, ?",
+    "options": [
+      "44",
+      "45",
+      "50",
+      "47"
+    ],
+    "answer": 3,
+    "explanation": "The differences are 3, 6, 9, 12, going up by 3 each time. The next difference is 15, so 32 + 15 = 47."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In the series 3, 6, 18, 72, 360, ... the term after 360 is",
+    "options": [
+      "2160",
+      "1800",
+      "1440",
+      "2520"
+    ],
+    "answer": 0,
+    "explanation": "The terms are multiplied by 2, 3, 4 and 5 in turn. The next multiplier is 6: 360 × 6 = 2160."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Complete the series: 0, 3, 8, 15, 24, ?",
+    "options": [
+      "33",
+      "36",
+      "37",
+      "35"
+    ],
+    "answer": 3,
+    "explanation": "Each term is one less than a square: $1^2-1, 2^2-1, \\dots$ The next term is $6^2 - 1 = 35$."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The sequence 1, 1, 2, 3, 5, 8, 13 is extended by one more term using its own rule. That term is",
+    "options": [
+      "18",
+      "21",
+      "20",
+      "26"
+    ],
+    "answer": 1,
+    "explanation": "Each term is the sum of the two terms before it, so the next term is 8 + 13 = 21."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student copying the series 4, 9, 19, 39, 79, 157, 319 made a mistake in one term. Which term did he copy wrongly?",
+    "options": [
+      "79",
+      "319",
+      "39",
+      "157"
+    ],
+    "answer": 3,
+    "explanation": "Each term should be twice the previous term plus 1: 79 × 2 + 1 = 159, and 159 × 2 + 1 = 319. So 157 should be 159."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which number comes next? 10, 12, 15, 20, 27, 38, ?",
+    "options": [
+      "51",
+      "49",
+      "53",
+      "52"
+    ],
+    "answer": 0,
+    "explanation": "The differences 2, 3, 5, 7, 11 are the prime numbers in order. The next prime is 13, so 38 + 13 = 51."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Look at the gaps between neighbouring terms of 6, 7, 11, 20, 36. Which number should follow 36?",
+    "options": [
+      "52",
+      "61",
+      "56",
+      "72"
+    ],
+    "answer": 1,
+    "explanation": "The differences are 1, 4, 9, 16, the squares of 1 to 4. The next difference is 25, so 36 + 25 = 61."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "After 138, which number continues the pattern 7, 15, 32, 67, 138?",
+    "options": [
+      "281",
+      "277",
+      "276",
+      "280"
+    ],
+    "answer": 0,
+    "explanation": "Each term is doubled and then 1, 2, 3, 4, ... is added in turn: 7 × 2 + 1 = 15, 15 × 2 + 2 = 32, and so on. Next: 138 × 2 + 5 = 281."
+  },
+  {
+    "subject": "mat",
+    "topic": "Analogy",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Hepatology is the study of the liver. In the same way, haematology is the study of",
+    "options": [
+      "Bones",
+      "Heart",
+      "Lungs",
+      "Blood"
+    ],
+    "answer": 3,
+    "explanation": "Hepatology deals with the liver, and haematology deals with blood and its disorders."
+  },
+  {
+    "subject": "mat",
+    "topic": "Analogy",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Kilo is to 1000 as milli is to",
+    "options": [
+      "$\\frac{1}{100}$",
+      "$\\frac{1}{10}$",
+      "$\\frac{1}{1000}$",
+      "$\\frac{1}{1000000}$"
+    ],
+    "answer": 2,
+    "explanation": "The prefix kilo means 1000 times, and milli means one thousandth, $\\frac{1}{1000}$."
+  },
+  {
+    "subject": "mat",
+    "topic": "Analogy",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The pairs 2 : 5, 3 : 10 and 5 : 26 all follow one rule. Using the same rule, 7 is to",
+    "options": [
+      "48",
+      "50",
+      "37",
+      "56"
+    ],
+    "answer": 1,
+    "explanation": "In each pair the second number is the square of the first plus 1: $2^2+1=5$, $3^2+1=10$, $5^2+1=26$. So 7 goes to $7^2+1 = 50$."
+  },
+  {
+    "subject": "mat",
+    "topic": "Analogy",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "ACE is to FHJ as LNP is to",
+    "options": [
+      "QSU",
+      "QRS",
+      "RTV",
+      "PRT"
+    ],
+    "answer": 0,
+    "explanation": "Each letter of ACE moves 5 places forward to give FHJ. Moving each letter of LNP forward by 5 gives QSU."
+  },
+  {
+    "subject": "mat",
+    "topic": "Analogy",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "CAT is to DBU as DOG is to",
+    "options": [
+      "EPF",
+      "CNF",
+      "EPH",
+      "EQH"
+    ],
+    "answer": 2,
+    "explanation": "Each letter of CAT moves one place forward to give DBU. Doing the same to DOG gives EPH."
+  },
+  {
+    "subject": "mat",
+    "topic": "Analogy",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Ammeter is to electric current as voltmeter is to",
+    "options": [
+      "Resistance",
+      "Electric power",
+      "Potential difference",
+      "Electric charge"
+    ],
+    "answer": 2,
+    "explanation": "An ammeter measures electric current, and a voltmeter measures potential difference (voltage)."
+  },
+  {
+    "subject": "mat",
+    "topic": "Analogy",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Haemoglobin is to iron as chlorophyll is to",
+    "options": [
+      "Copper",
+      "Magnesium",
+      "Zinc",
+      "Calcium"
+    ],
+    "answer": 1,
+    "explanation": "The central metal atom of haemoglobin's haem group is iron, and the central metal atom of chlorophyll is magnesium."
+  },
+  {
+    "subject": "mat",
+    "topic": "Analogy",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Fish is to gills as earthworm is to",
+    "options": [
+      "Lungs",
+      "Tracheae",
+      "Book lungs",
+      "Moist skin"
+    ],
+    "answer": 3,
+    "explanation": "Fish breathe through gills, while an earthworm takes in oxygen through its moist skin."
+  },
+  {
+    "subject": "mat",
+    "topic": "Analogy",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Pentagon is to 5 as heptagon is to",
+    "options": [
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "answer": 1,
+    "explanation": "A pentagon has 5 sides and a heptagon has 7 sides."
+  },
+  {
+    "subject": "mat",
+    "topic": "Odd One Out",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which number is the odd one out: 27, 64, 144, 343?",
+    "options": [
+      "27",
+      "64",
+      "343",
+      "144"
+    ],
+    "answer": 3,
+    "explanation": "27, 64 and 343 are perfect cubes ($3^3$, $4^3$, $7^3$), but 144 is $12^2$ and not a cube."
+  },
+  {
+    "subject": "mat",
+    "topic": "Odd One Out",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Find the odd number out: 29, 53, 87, 71.",
+    "options": [
+      "29",
+      "53",
+      "87",
+      "71"
+    ],
+    "answer": 2,
+    "explanation": "29, 53 and 71 are prime numbers, but 87 = 3 × 29, so it is not prime."
+  },
+  {
+    "subject": "mat",
+    "topic": "Odd One Out",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In three of these number pairs the second number is related to the first in the same way. Which pair is different?",
+    "options": [
+      "(3, 9)",
+      "(5, 25)",
+      "(8, 64)",
+      "(7, 42)"
+    ],
+    "answer": 3,
+    "explanation": "In (3, 9), (5, 25) and (8, 64) the second number is the square of the first. In (7, 42) it is not, since $7^2 = 49$."
+  },
+  {
+    "subject": "mat",
+    "topic": "Odd One Out",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which word does not belong with the others: artery, vein, capillary, neuron?",
+    "options": [
+      "Artery",
+      "Neuron",
+      "Vein",
+      "Capillary"
+    ],
+    "answer": 1,
+    "explanation": "Arteries, veins and capillaries are blood vessels, while a neuron is a nerve cell."
+  },
+  {
+    "subject": "mat",
+    "topic": "Odd One Out",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Pick the odd one out: helium, neon, argon, nitrogen.",
+    "options": [
+      "Helium",
+      "Neon",
+      "Nitrogen",
+      "Argon"
+    ],
+    "answer": 2,
+    "explanation": "Helium, neon and argon are noble gases of group 18, while nitrogen is in group 15."
+  },
+  {
+    "subject": "mat",
+    "topic": "Odd One Out",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Three of these are SI base units. Which one is not?",
+    "options": [
+      "Ampere",
+      "Newton",
+      "Kelvin",
+      "Mole"
+    ],
+    "answer": 1,
+    "explanation": "The ampere, kelvin and mole are among the seven SI base units, while the newton is a derived unit ($\\mathrm{kg\\,m\\,s^{-2}}$)."
+  },
+  {
+    "subject": "mat",
+    "topic": "Odd One Out",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Of 246, 354, 462 and 571, which one does not share the pattern of the other three?",
+    "options": [
+      "246",
+      "354",
+      "462",
+      "571"
+    ],
+    "answer": 3,
+    "explanation": "The digits of 246, 354 and 462 each add up to 12, but the digits of 571 add up to 13. 571 is also the only odd number."
+  },
+  {
+    "subject": "mat",
+    "topic": "Odd One Out",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which vitamin is the odd one out: vitamin A, vitamin D, vitamin K, vitamin C?",
+    "options": [
+      "Vitamin A",
+      "Vitamin C",
+      "Vitamin D",
+      "Vitamin K"
+    ],
+    "answer": 1,
+    "explanation": "Vitamins A, D and K dissolve in fat, while vitamin C is soluble in water."
+  },
+  {
+    "subject": "mat",
+    "topic": "Coding-Decoding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a certain code, SAND is written as TCQH. How is ROCK written in that code?",
+    "options": [
+      "SPDL",
+      "SQFO",
+      "VREL",
+      "SQEO"
+    ],
+    "answer": 1,
+    "explanation": "The 1st letter moves 1 place forward, the 2nd 2 places, the 3rd 3 places and the 4th 4 places (S→T, A→C, N→Q, D→H). So ROCK becomes SQFO."
+  },
+  {
+    "subject": "mat",
+    "topic": "Coding-Decoding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a certain code, LAMP is written as QNBM. How is DESK written in that code?",
+    "options": [
+      "EFTL",
+      "KSED",
+      "LTFE",
+      "LTEF"
+    ],
+    "answer": 2,
+    "explanation": "The word is written backwards (LAMP → PMAL) and each letter is moved one place forward (PMAL → QNBM). DESK → KSED → LTFE."
+  },
+  {
+    "subject": "mat",
+    "topic": "Coding-Decoding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If Z = 1, Y = 2, X = 3 and so on up to A = 26, what is the value of the word CAT, found by adding the values of its letters?",
+    "options": [
+      "24",
+      "57",
+      "58",
+      "56"
+    ],
+    "answer": 1,
+    "explanation": "With this reversed numbering a letter's value is 27 minus its usual position: C = 24, A = 26, T = 7. The total is 24 + 26 + 7 = 57."
+  },
+  {
+    "subject": "mat",
+    "topic": "Coding-Decoding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a code, every letter of a word is replaced by the letter three places after it in the alphabet. A word written in this code reads EUDLQ. What is the word?",
+    "options": [
+      "HXGOT",
+      "BRAWN",
+      "BRAIN",
+      "DRAIN"
+    ],
+    "answer": 2,
+    "explanation": "To decode, move each letter three places back: E→B, U→R, D→A, L→I, Q→N, which gives BRAIN."
+  },
+  {
+    "subject": "mat",
+    "topic": "Coding-Decoding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a code language, 'pi lo ku' means 'rain brings flowers', 'zen ku ra' means 'flowers need sunlight' and 'tam pi zen' means 'sunlight brings joy'. Which code word stands for 'rain'?",
+    "options": [
+      "lo",
+      "pi",
+      "ku",
+      "tam"
+    ],
+    "answer": 0,
+    "explanation": "'ku' is common to the first two sentences, so it means 'flowers'; 'pi' is common to the first and third, so it means 'brings'. The word left in 'pi lo ku' is 'lo', which means 'rain'."
+  },
+  {
+    "subject": "mat",
+    "topic": "Coding-Decoding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a code, each vowel of a word is replaced by the next vowel in the order A, E, I, O, U (with U becoming A), and each consonant by the letter just before it in the alphabet. How is MOUSE written in this code?",
+    "options": [
+      "NUATI",
+      "LUARE",
+      "LUARI",
+      "LOURI"
+    ],
+    "answer": 2,
+    "explanation": "M → L, O → U, U → A, S → R and E → I, so MOUSE is written LUARI."
+  },
+  {
+    "subject": "mat",
+    "topic": "Coding-Decoding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In a code, the letters of each word are rearranged in alphabetical order, so FRAME is written AEFMR. How is CLOTH written?",
+    "options": [
+      "CHLOT",
+      "CHLTO",
+      "CHOLT",
+      "HCLOT"
+    ],
+    "answer": 0,
+    "explanation": "Putting the letters C, L, O, T, H in alphabetical order gives CHLOT."
+  },
+  {
+    "subject": "mat",
+    "topic": "Coding-Decoding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If '+' means '×', '×' means '−', '−' means '÷' and '÷' means '+', what is the value of 18 − 3 + 4 ÷ 6 × 5?",
+    "options": [
+      "22",
+      "27",
+      "31",
+      "25"
+    ],
+    "answer": 3,
+    "explanation": "Replacing the signs gives 18 ÷ 3 × 4 + 6 − 5 = 24 + 6 − 5 = 25."
+  },
+  {
+    "subject": "mat",
+    "topic": "Coding-Decoding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a certain code, CAB is written as 624. How is DIG written in that code?",
+    "options": [
+      "81814",
+      "497",
+      "81816",
+      "91915"
+    ],
+    "answer": 0,
+    "explanation": "Each letter is written as twice its position in the alphabet: C = 3 → 6, A = 1 → 2, B = 2 → 4. So D → 8, I → 18, G → 14, giving 81814."
+  },
+  {
+    "subject": "mat",
+    "topic": "Coding-Decoding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a code, STONE is written as EUPOS. How is PLANT written in that code?",
+    "options": [
+      "TMBOP",
+      "QMBOU",
+      "TLANP",
+      "UMBOQ"
+    ],
+    "answer": 0,
+    "explanation": "The first and last letters change places, and each letter in between moves one place forward (T→U, O→P, N→O). PLANT gives T, M, B, O, P = TMBOP."
+  },
+  {
+    "subject": "mat",
+    "topic": "Blood Relations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Kabita's father is Mohan. Mohan's only sister is Laxmi, and Bikram is Laxmi's son. How is Bikram related to Kabita?",
+    "options": [
+      "Brother",
+      "Nephew",
+      "Uncle",
+      "Cousin"
+    ],
+    "answer": 3,
+    "explanation": "Laxmi is Kabita's father's sister, that is, her aunt. The son of one's aunt is one's cousin."
+  },
+  {
+    "subject": "mat",
+    "topic": "Blood Relations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Introducing a man, Gauri says, \"His wife is the only daughter of my mother.\" How is the man related to Gauri?",
+    "options": [
+      "Brother-in-law",
+      "Husband",
+      "Brother",
+      "Father"
+    ],
+    "answer": 1,
+    "explanation": "The only daughter of Gauri's mother is Gauri herself. So the man's wife is Gauri, and he is her husband."
+  },
+  {
+    "subject": "mat",
+    "topic": "Blood Relations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If 'P # Q' means P is the brother of Q, 'P & Q' means P is the daughter of Q and 'P @ Q' means P is the wife of Q, then in 'M # N & R @ S', how is S related to M?",
+    "options": [
+      "Grandfather",
+      "Uncle",
+      "Father-in-law",
+      "Father"
+    ],
+    "answer": 3,
+    "explanation": "R is the wife of S and N is R's daughter, so S is N's father. M is N's brother, so S is M's father too."
+  },
+  {
+    "subject": "mat",
+    "topic": "Blood Relations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Deepak says, \"Rekha is the only sister of my mother's brother.\" How is Rekha related to Deepak?",
+    "options": [
+      "Aunt",
+      "Mother",
+      "Grandmother",
+      "Sister"
+    ],
+    "answer": 1,
+    "explanation": "Deepak's mother is herself a sister of her brother. Since Rekha is his only sister, Rekha must be Deepak's mother."
+  },
+  {
+    "subject": "mat",
+    "topic": "Blood Relations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Sabin is the son of Hari. Hari's wife is Mina, and Mina's father is Ram. How is Ram related to Sabin?",
+    "options": [
+      "Paternal grandfather",
+      "Maternal uncle",
+      "Maternal grandfather",
+      "Father-in-law"
+    ],
+    "answer": 2,
+    "explanation": "Mina is Sabin's mother, and Ram is Mina's father. The mother's father is the maternal grandfather."
+  },
+  {
+    "subject": "mat",
+    "topic": "Blood Relations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Uma is married to Sanjay, the only son of Kamal and his wife Sarita. Uma and Sanjay have a daughter named Riya. How is Riya related to Sarita?",
+    "options": [
+      "Daughter-in-law",
+      "Granddaughter",
+      "Niece",
+      "Daughter"
+    ],
+    "answer": 1,
+    "explanation": "Sanjay is Sarita's son, and Riya is Sanjay's daughter, so Riya is Sarita's granddaughter."
+  },
+  {
+    "subject": "mat",
+    "topic": "Blood Relations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Mohan has two children, Anita and Rohit. Rohit's wife is Sima, and Kiran is their son. How is Anita related to Kiran?",
+    "options": [
+      "Mother",
+      "Sister",
+      "Cousin",
+      "Aunt"
+    ],
+    "answer": 3,
+    "explanation": "Anita is the sister of Kiran's father Rohit, so she is Kiran's aunt."
+  },
+  {
+    "subject": "mat",
+    "topic": "Blood Relations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Ritu's father is the brother of Gopal's wife. How is Gopal related to Ritu?",
+    "options": [
+      "Uncle",
+      "Father-in-law",
+      "Grandfather",
+      "Brother-in-law"
+    ],
+    "answer": 0,
+    "explanation": "Gopal's wife is the sister of Ritu's father, so she is Ritu's aunt. Her husband Gopal is therefore Ritu's uncle."
+  },
+  {
+    "subject": "mat",
+    "topic": "Blood Relations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Sagar is the brother of Tina. Tina is the daughter of Usha, and Vikram is Usha's father. How is Sagar related to Vikram?",
+    "options": [
+      "Son",
+      "Nephew",
+      "Grandson",
+      "Son-in-law"
+    ],
+    "answer": 2,
+    "explanation": "Sagar, like his sister Tina, is Usha's child. Usha is Vikram's daughter, so Sagar is Vikram's grandson."
+  },
+  {
+    "subject": "mat",
+    "topic": "Direction Sense",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Bijay walks 10 m towards the north from his house. He turns right and walks 6 m, turns right again and walks 18 m, and then turns left and walks 9 m. How far is he now from his house in a straight line?",
+    "options": [
+      "23 m",
+      "43 m",
+      "17 m",
+      "13 m"
+    ],
+    "answer": 2,
+    "explanation": "Taking the house as (0, 0), he ends at (15, -8): 15 m east and 8 m south. The distance is $\\sqrt{15^2 + 8^2} = 17$ m."
+  },
+  {
+    "subject": "mat",
+    "topic": "Direction Sense",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A weather vane is pointing west. The wind changes and the vane swings through 225° clockwise. In which direction does it point now?",
+    "options": [
+      "North-east",
+      "South-west",
+      "South-east",
+      "North-west"
+    ],
+    "answer": 2,
+    "explanation": "West is at 270° measured clockwise from north. Adding 225° gives 495°, that is 135°, which is south-east."
+  },
+  {
+    "subject": "mat",
+    "topic": "Direction Sense",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "From her shop, a rider goes 12 km east, then 4 km north, then 7 km west and finally 1 km north. In which direction is she now from the shop?",
+    "options": [
+      "North-west",
+      "South-east",
+      "North",
+      "North-east"
+    ],
+    "answer": 3,
+    "explanation": "Her final position is 12 − 7 = 5 km east and 4 + 1 = 5 km north of the shop. Equal distances east and north mean north-east."
+  },
+  {
+    "subject": "mat",
+    "topic": "Direction Sense",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Point Q is 4 m north of point P, R is 4 m east of Q, and S is 4 m south of R. Where is S with respect to P?",
+    "options": [
+      "4 m east",
+      "4 m north-east",
+      "8 m east",
+      "4 m west"
+    ],
+    "answer": 0,
+    "explanation": "Going 4 m north, 4 m east and 4 m south ends 4 m east of the start, so S is 4 m east of P."
+  },
+  {
+    "subject": "mat",
+    "topic": "Direction Sense",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A clock lies flat on a table, face up, with its 12 mark pointing north-east. At 6 o'clock, in which direction does the hour hand point?",
+    "options": [
+      "South-west",
+      "South",
+      "North-east",
+      "South-east"
+    ],
+    "answer": 0,
+    "explanation": "At 6 o'clock the hour hand points to the 6 mark, which is 180° from the 12 mark. Opposite to north-east is south-west."
+  },
+  {
+    "subject": "mat",
+    "topic": "Direction Sense",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two friends start from the same gate. Asha walks 4 km north and then 6 km east. Bina walks 2 km south and then 2 km west. How far apart are they now?",
+    "options": [
+      "14 km",
+      "10 km",
+      "8 km",
+      "12 km"
+    ],
+    "answer": 1,
+    "explanation": "Asha is at (6, 4) and Bina at (−2, −2). They are 8 km apart east-west and 6 km apart north-south, so the distance is $\\sqrt{8^2 + 6^2} = 10$ km."
+  },
+  {
+    "subject": "mat",
+    "topic": "Direction Sense",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A bus leaves stop P going north. After 6 km it turns right, after another 4 km it turns right again, and after another 6 km it turns left and goes 3 km more before stopping. Where is the bus now with respect to P?",
+    "options": [
+      "7 km west",
+      "3 km east",
+      "7 km north-east",
+      "7 km east"
+    ],
+    "answer": 3,
+    "explanation": "North 6 km, east 4 km and south 6 km bring it 4 km east of P. Turning left while facing south means facing east, so 3 km more puts it 7 km east of P."
+  },
+  {
+    "subject": "mat",
+    "topic": "Direction Sense",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Pooja stands facing the rising sun. She turns 135° clockwise and then 270° anticlockwise. Which direction is she facing now?",
+    "options": [
+      "South-west",
+      "North-east",
+      "South-east",
+      "North-west"
+    ],
+    "answer": 3,
+    "explanation": "The rising sun is in the east (90°). 90° + 135° − 270° = −45°, that is 315°, which is north-west."
+  },
+  {
+    "subject": "mat",
+    "topic": "Ranking and Arrangement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In a class, Raju's rank is 17th from the top, and exactly 23 students rank below him. How many students are in the class?",
+    "options": [
+      "39",
+      "41",
+      "40",
+      "38"
+    ],
+    "answer": 2,
+    "explanation": "16 students are above Raju, Raju himself, and 23 below him: 16 + 1 + 23 = 40."
+  },
+  {
+    "subject": "mat",
+    "topic": "Ranking and Arrangement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A tree in a straight row of trees is 7th from either end of the row. How many trees are in the row?",
+    "options": [
+      "13",
+      "14",
+      "12",
+      "15"
+    ],
+    "answer": 0,
+    "explanation": "Counting the tree from both ends counts it twice: 7 + 7 − 1 = 13."
+  },
+  {
+    "subject": "mat",
+    "topic": "Ranking and Arrangement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a row of 40 students, Arjun is 10th from the left end. Bimala stands 5 places to the right of Arjun. What is Bimala's position from the right end?",
+    "options": [
+      "26th",
+      "25th",
+      "30th",
+      "27th"
+    ],
+    "answer": 0,
+    "explanation": "Bimala is 10 + 5 = 15th from the left, so from the right she is 40 − 15 + 1 = 26th."
+  },
+  {
+    "subject": "mat",
+    "topic": "Ranking and Arrangement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a row of children, Hari is 8th from the left end and Gita is 12th from the right end. Gita stands immediately to the left of Hari. How many children are in the row?",
+    "options": [
+      "19",
+      "20",
+      "18",
+      "17"
+    ],
+    "answer": 2,
+    "explanation": "Gita is just left of Hari, so she is 7th from the left. She is also 12th from the right, so the row has 7 + 12 − 1 = 18 children."
+  },
+  {
+    "subject": "mat",
+    "topic": "Ranking and Arrangement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Among five friends P, Q, R, S and T, Q is taller than only T. R is taller than P but shorter than S. Who is the second tallest?",
+    "options": [
+      "S",
+      "P",
+      "Q",
+      "R"
+    ],
+    "answer": 3,
+    "explanation": "Q is taller than only T, so T is shortest and Q is next. Then P, R, S follow in order of height, giving T < Q < P < R < S. The second tallest is R."
+  },
+  {
+    "subject": "mat",
+    "topic": "Ranking and Arrangement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a test, Ganesh scored more than Hema but less than Ishwor. Jyoti scored more than Ishwor, and Kamal scored less than Hema. How many of the five scored more than Hema?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "1"
+    ],
+    "answer": 1,
+    "explanation": "The order from highest is Jyoti, Ishwor, Ganesh, Hema, Kamal. Three people, Jyoti, Ishwor and Ganesh, scored more than Hema."
+  },
+  {
+    "subject": "mat",
+    "topic": "Ranking and Arrangement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Six friends, Asha, Bikash, Chiran, Deepa, Ekta and Firoj, sit in a row facing north. Deepa sits at the right end, and Asha sits third to the left of Deepa. Firoj sits immediately to the left of Asha. Bikash sits next to Deepa, and Chiran does not sit at either end. Who sits between Asha and Bikash?",
+    "options": [
+      "Firoj",
+      "Chiran",
+      "Ekta",
+      "Deepa"
+    ],
+    "answer": 1,
+    "explanation": "From the left the order is Ekta, Firoj, Asha, Chiran, Bikash, Deepa. Asha is 3rd and Bikash 5th, so Chiran sits between them."
+  },
+  {
+    "subject": "mat",
+    "topic": "Ranking and Arrangement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Six people, Aarati, Binita, Chetan, Dinesh, Elisha and Gyan, sit around a round table facing the centre. Aarati sits opposite Dinesh. Binita sits immediately to the left of Aarati. Chetan sits immediately to the right of Dinesh, and Gyan sits immediately to the left of Dinesh. Who sits immediately to the right of Aarati?",
+    "options": [
+      "Binita",
+      "Elisha",
+      "Gyan",
+      "Chetan"
+    ],
+    "answer": 1,
+    "explanation": "Going round from Aarati towards her left the seats are Binita, Chetan, Dinesh, Gyan, and the one seat left, next to Aarati on her right, is Elisha."
+  },
+  {
+    "subject": "mat",
+    "topic": "Ranking and Arrangement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Pabitra, Rojan, Sunita, Tashi and Umesh live on the five floors of a building, one on each floor, numbered 1 at the bottom to 5 at the top. Rojan lives on an even-numbered floor, and Sunita lives on the floor just above Rojan. Umesh lives above Sunita. Tashi does not live on the top floor, and Pabitra lives below Tashi. Who lives on floor 4?",
+    "options": [
+      "Umesh",
+      "Tashi",
+      "Pabitra",
+      "Sunita"
+    ],
+    "answer": 1,
+    "explanation": "If Rojan were on floor 4, Sunita would be on 5 and Umesh could not be above her. So Rojan is on 2 and Sunita on 3. Umesh must be on 5 (otherwise Pabitra would be on 5, above Tashi), which leaves Pabitra on 1 and Tashi on 4."
+  },
+  {
+    "subject": "mat",
+    "topic": "Syllogism",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Statements: All metals are conductors. Some conductors are liquids. Which conclusion definitely follows?",
+    "options": [
+      "Some metals are liquids",
+      "All conductors are metals",
+      "Some conductors are metals",
+      "Some liquids are not metals"
+    ],
+    "answer": 2,
+    "explanation": "Since every metal is a conductor (and metals exist), some conductors are metals. The liquid conductors may or may not include any metal, so nothing definite follows about metals and liquids."
+  },
+  {
+    "subject": "mat",
+    "topic": "Syllogism",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Statements: No bird is a mammal. All bats are mammals. Which conclusion definitely follows?",
+    "options": [
+      "Some birds are bats",
+      "Some mammals are birds",
+      "No bat is a bird",
+      "All mammals are bats"
+    ],
+    "answer": 2,
+    "explanation": "Every bat lies inside the mammals, and no bird lies there. So no bat can be a bird."
+  },
+  {
+    "subject": "mat",
+    "topic": "Syllogism",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Statements: All chairs are tables. All tables are desks. Some desks are boxes. Which conclusion definitely follows?",
+    "options": [
+      "Some desks are chairs",
+      "Some boxes are chairs",
+      "Some tables are boxes",
+      "All desks are chairs"
+    ],
+    "answer": 0,
+    "explanation": "All chairs are tables and all tables are desks, so all chairs are desks, and hence some desks are chairs. The boxes that are desks need not be tables or chairs."
+  },
+  {
+    "subject": "mat",
+    "topic": "Syllogism",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Statements: Some actors are dancers. No dancer is a poet. Which of these conclusions does NOT follow?",
+    "options": [
+      "Some actors are not poets",
+      "Some dancers are actors",
+      "Some actors are poets",
+      "No poet is a dancer"
+    ],
+    "answer": 2,
+    "explanation": "The actors who are dancers cannot be poets, so 'some actors are not poets' follows, and the other two are direct restatements. Whether any actor is a poet cannot be decided."
+  },
+  {
+    "subject": "mat",
+    "topic": "Syllogism",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Statements: Some students are not athletes. All athletes are disciplined people. Which conclusion definitely follows?",
+    "options": [
+      "Some students are not disciplined people",
+      "Some athletes are students",
+      "Some disciplined people are athletes",
+      "All disciplined people are athletes"
+    ],
+    "answer": 2,
+    "explanation": "All athletes are disciplined people, so some disciplined people are athletes. The students who are not athletes may or may not be disciplined, so nothing follows about them."
+  },
+  {
+    "subject": "mat",
+    "topic": "Syllogism",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Statements: All mangoes are fruits. No fruit is a vegetable. Some vegetables are green things. Which conclusion definitely follows?",
+    "options": [
+      "Some mangoes are green things",
+      "Some green things are not fruits",
+      "No fruit is a green thing",
+      "All vegetables are green things"
+    ],
+    "answer": 1,
+    "explanation": "The green things that are vegetables cannot be fruits, because no fruit is a vegetable. So some green things are not fruits. Nothing settles whether any mango or fruit is green."
+  },
+  {
+    "subject": "mat",
+    "topic": "Syllogism",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Statements: No cat is a dog. No dog is a cow. Which conclusion definitely follows?",
+    "options": [
+      "No dog is a cat",
+      "No cat is a cow",
+      "Some cats are cows",
+      "Some cows are not cats"
+    ],
+    "answer": 0,
+    "explanation": "'No cat is a dog' can be turned round to 'no dog is a cat'. Two negative statements together say nothing about cats and cows."
+  },
+  {
+    "subject": "mat",
+    "topic": "Calendar",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "On what day of the week did 26 January 2001 fall?",
+    "options": [
+      "Friday",
+      "Thursday",
+      "Saturday",
+      "Monday"
+    ],
+    "answer": 0,
+    "explanation": "The first 2000 years (a multiple of 400) leave 0 odd days, so 1 January 2001 was a Monday. 26 January is 25 days later, and 25 = 3 × 7 + 4, so it is 4 days after Monday: Friday."
+  },
+  {
+    "subject": "mat",
+    "topic": "Calendar",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If 5 March of a year is a Tuesday, what day of the week is 5 April of the same year?",
+    "options": [
+      "Friday",
+      "Thursday",
+      "Saturday",
+      "Tuesday"
+    ],
+    "answer": 0,
+    "explanation": "March has 31 days, which is 4 weeks and 3 days. So 5 April is 3 days after Tuesday: Friday."
+  },
+  {
+    "subject": "mat",
+    "topic": "Calendar",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "How many odd days are there in a leap year (days left over after complete weeks)?",
+    "options": [
+      "1",
+      "0",
+      "3",
+      "2"
+    ],
+    "answer": 3,
+    "explanation": "A leap year has 366 days = 52 weeks + 2 days, so it has 2 odd days."
+  },
+  {
+    "subject": "mat",
+    "topic": "Calendar",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The calendar of 2021 can be used again, day for day, in which year?",
+    "options": [
+      "2026",
+      "2027",
+      "2028",
+      "2032"
+    ],
+    "answer": 1,
+    "explanation": "Count odd days: 2021, 2022, 2023, 2025 and 2026 give 1 each and 2024 gives 2, a total of 7, a full week. So 2027 starts on the same day as 2021 and, like 2021, is not a leap year."
+  },
+  {
+    "subject": "mat",
+    "topic": "Calendar",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A month of 30 days begins on a Saturday. How many Sundays does it have?",
+    "options": [
+      "4",
+      "6",
+      "5",
+      "3"
+    ],
+    "answer": 2,
+    "explanation": "30 days are 4 weeks and 2 days. The two extra days are the first two weekdays of the month, Saturday and Sunday, so Sunday occurs 5 times."
+  },
+  {
+    "subject": "mat",
+    "topic": "Calendar",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If the day before yesterday was Thursday, what day will the day after tomorrow be?",
+    "options": [
+      "Sunday",
+      "Monday",
+      "Tuesday",
+      "Saturday"
+    ],
+    "answer": 1,
+    "explanation": "The day before yesterday is 2 days ago and the day after tomorrow is 2 days ahead, 4 days apart. Four days after Thursday is Monday."
+  },
+  {
+    "subject": "mat",
+    "topic": "Clock",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "When a clock shows a quarter past two, how many degrees apart are its two hands?",
+    "options": [
+      "$30^\\circ$",
+      "$15^\\circ$",
+      "$27\\frac{1}{2}^\\circ$",
+      "$22\\frac{1}{2}^\\circ$"
+    ],
+    "answer": 3,
+    "explanation": "Angle $= |30H - 5.5M| = |60 - 82.5| = 22.5^\\circ$."
+  },
+  {
+    "subject": "mat",
+    "topic": "Clock",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Find the smaller angle between the hands of a clock when it shows 10:10.",
+    "options": [
+      "$120^\\circ$",
+      "$110^\\circ$",
+      "$115^\\circ$",
+      "$105^\\circ$"
+    ],
+    "answer": 2,
+    "explanation": "Angle $= |30 \\times 10 - 5.5 \\times 10| = |300 - 55| = 245^\\circ$; the smaller angle is $360^\\circ - 245^\\circ = 115^\\circ$."
+  },
+  {
+    "subject": "mat",
+    "topic": "Clock",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "At what time between 2 o'clock and 3 o'clock do the hands of a clock point in exactly opposite directions?",
+    "options": [
+      "$32\\frac{8}{11}$ minutes past 2",
+      "$41\\frac{9}{11}$ minutes past 2",
+      "$45\\frac{5}{11}$ minutes past 2",
+      "$43\\frac{7}{11}$ minutes past 2"
+    ],
+    "answer": 3,
+    "explanation": "The minute hand gains $5.5^\\circ$ a minute and starts $60^\\circ$ behind. It must gain $60^\\circ + 180^\\circ = 240^\\circ$: $240 \\div 5.5 = \\frac{480}{11} = 43\\frac{7}{11}$ minutes."
+  },
+  {
+    "subject": "mat",
+    "topic": "Clock",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "How many times in a full day of 24 hours do the hands of a clock lie in one straight line, either together or pointing opposite ways?",
+    "options": [
+      "22",
+      "44",
+      "48",
+      "24"
+    ],
+    "answer": 1,
+    "explanation": "The hands are together 22 times and opposite 22 times in 24 hours (11 times each in every 12 hours), so they are in a straight line 44 times."
+  },
+  {
+    "subject": "mat",
+    "topic": "Clock",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Through how many degrees does the hour hand of a clock turn from 10 a.m. to 2:30 p.m.?",
+    "options": [
+      "$135^\\circ$",
+      "$150^\\circ$",
+      "$120^\\circ$",
+      "$145^\\circ$"
+    ],
+    "answer": 0,
+    "explanation": "From 10 a.m. to 2:30 p.m. is $4\\frac{1}{2}$ hours, and the hour hand turns $30^\\circ$ an hour: $4.5 \\times 30 = 135^\\circ$."
+  },
+  {
+    "subject": "mat",
+    "topic": "Clock",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The minute hand of a clock is 7 cm long. How far does its tip travel in 15 minutes? (Take $\\pi = \\frac{22}{7}$.)",
+    "options": [
+      "11 cm",
+      "22 cm",
+      "44 cm",
+      "5.5 cm"
+    ],
+    "answer": 0,
+    "explanation": "In 15 minutes the tip covers a quarter of a circle of radius 7 cm: $\\frac{1}{4} \\times 2 \\times \\frac{22}{7} \\times 7 = 11$ cm."
+  }
+]

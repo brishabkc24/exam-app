@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The magnitude of the vector $3\\hat{i} - 4\\hat{j} + 12\\hat{k}$ is",
+    "options": [
+      "11",
+      "$\\sqrt{13}$",
+      "19",
+      "13"
+    ],
+    "answer": 3,
+    "explanation": "$\\sqrt{3^2 + 4^2 + 12^2} = \\sqrt{169} = 13$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The vector projection of $\\vec{a} = 2\\hat{i} + 3\\hat{j} - \\hat{k}$ on $\\vec{b} = \\hat{i} - \\hat{j} + 2\\hat{k}$ is",
+    "options": [
+      "$-\\frac{3}{\\sqrt{6}}(\\hat{i} - \\hat{j} + 2\\hat{k})$",
+      "$-\\frac{3}{14}(2\\hat{i} + 3\\hat{j} - \\hat{k})$",
+      "$\\frac{1}{2}(\\hat{i} - \\hat{j} + 2\\hat{k})$",
+      "$-\\frac{1}{2}(\\hat{i} - \\hat{j} + 2\\hat{k})$"
+    ],
+    "answer": 3,
+    "explanation": "$\\vec{a} \\cdot \\vec{b} = 2 - 3 - 2 = -3$ and $|\\vec{b}|^2 = 6$, so the projection is $\\frac{-3}{6}\\vec{b} = -\\frac{1}{2}(\\hat{i} - \\hat{j} + 2\\hat{k})$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A constant force $\\vec{F} = 4\\hat{i} + \\hat{j} + 3\\hat{k}$ moves a particle from the point $A(1, 2, 0)$ to the point $B(3, -1, 4)$. The work done by the force is (in units of work)",
+    "options": [
+      "29",
+      "6",
+      "23",
+      "17"
+    ],
+    "answer": 3,
+    "explanation": "The displacement is $\\vec{AB} = 2\\hat{i} - 3\\hat{j} + 4\\hat{k}$, so the work is $\\vec{F} \\cdot \\vec{AB} = 8 - 3 + 12 = 17$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The angle that the vector $\\hat{i} + \\hat{j} + \\sqrt{2}\\hat{k}$ makes with the positive $z$-axis is",
+    "options": [
+      "$45^\\circ$",
+      "$60^\\circ$",
+      "$30^\\circ$",
+      "$90^\\circ$"
+    ],
+    "answer": 0,
+    "explanation": "The magnitude is $\\sqrt{1 + 1 + 2} = 2$, so the cosine of the angle with the $z$-axis is $\\frac{\\sqrt{2}}{2}$, giving $45^\\circ$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The scalar triple product $[\\vec{a}\\ \\vec{b}\\ \\vec{c}]$ of $\\vec{a} = \\hat{i} + 2\\hat{j} - \\hat{k}$, $\\vec{b} = 2\\hat{i} + \\hat{j} + 3\\hat{k}$ and $\\vec{c} = 3\\hat{i} - \\hat{j} + 2\\hat{k}$ is",
+    "options": [
+      "20",
+      "10",
+      "30",
+      "-20"
+    ],
+    "answer": 0,
+    "explanation": "Expanding the determinant of the components: $1(2 + 3) - 2(4 - 9) - 1(-2 - 3) = 5 + 10 + 5 = 20$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The value of $\\hat{i} \\cdot (\\hat{j} \\times \\hat{k}) + \\hat{j} \\cdot (\\hat{i} \\times \\hat{k}) + \\hat{k} \\cdot (\\hat{i} \\times \\hat{j})$ is",
+    "options": [
+      "1",
+      "-1",
+      "3",
+      "0"
+    ],
+    "answer": 0,
+    "explanation": "$\\hat{j} \\times \\hat{k} = \\hat{i}$, $\\hat{i} \\times \\hat{k} = -\\hat{j}$ and $\\hat{i} \\times \\hat{j} = \\hat{k}$, so the sum is $1 - 1 + 1 = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The volume of the tetrahedron whose vertices are $O(0, 0, 0)$, $A(1, 2, 1)$, $B(2, 1, 3)$ and $C(-1, 1, 2)$ is (in cubic units)",
+    "options": [
+      "12",
+      "6",
+      "2",
+      "4"
+    ],
+    "answer": 2,
+    "explanation": "$[\\vec{OA}\\ \\vec{OB}\\ \\vec{OC}] = 1(2 - 3) - 2(4 + 3) + 1(2 + 1) = -12$, and the volume is $\\frac{1}{6} \\times 12 = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The area of the triangle whose vertices are $A(1, 1, 1)$, $B(2, 3, 2)$ and $C(3, 1, 4)$ is (in square units)",
+    "options": [
+      "$\\frac{\\sqrt{53}}{2}$",
+      "$\\frac{53}{2}$",
+      "$\\frac{\\sqrt{53}}{4}$",
+      "$\\sqrt{53}$"
+    ],
+    "answer": 0,
+    "explanation": "$\\vec{AB} = \\hat{i} + 2\\hat{j} + \\hat{k}$ and $\\vec{AC} = 2\\hat{i} + 3\\hat{k}$ give $\\vec{AB} \\times \\vec{AC} = 6\\hat{i} - \\hat{j} - 4\\hat{k}$ of magnitude $\\sqrt{53}$; the area is half of it."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two unit vectors $\\vec{a}$ and $\\vec{b}$ are such that $\\vec{a} + \\vec{b}$ is also a unit vector. The angle between $\\vec{a}$ and $\\vec{b}$ is",
+    "options": [
+      "$150^\\circ$",
+      "$60^\\circ$",
+      "$90^\\circ$",
+      "$120^\\circ$"
+    ],
+    "answer": 3,
+    "explanation": "$|\\vec{a} + \\vec{b}|^2 = 1 + 1 + 2\\cos\\theta = 1$ gives $\\cos\\theta = -\\frac{1}{2}$, so $\\theta = 120^\\circ$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $\\vec{a}$ and $\\vec{b}$ are non-zero vectors with $|\\vec{a} + \\vec{b}| = |\\vec{a} - \\vec{b}|$, then the angle between them is",
+    "options": [
+      "$0^\\circ$",
+      "$180^\\circ$",
+      "$45^\\circ$",
+      "$90^\\circ$"
+    ],
+    "answer": 3,
+    "explanation": "Squaring both sides gives $2\\vec{a} \\cdot \\vec{b} = -2\\vec{a} \\cdot \\vec{b}$, so $\\vec{a} \\cdot \\vec{b} = 0$ and the vectors are perpendicular."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For any two vectors $\\vec{a}$ and $\\vec{b}$, the value of $\\vec{a} \\cdot (\\vec{a} \\times \\vec{b})$ is",
+    "options": [
+      "$|\\vec{a}||\\vec{b}|$",
+      "0",
+      "$|\\vec{a}|^2|\\vec{b}|$",
+      "$|\\vec{a}|^2$"
+    ],
+    "answer": 1,
+    "explanation": "$\\vec{a} \\times \\vec{b}$ is perpendicular to $\\vec{a}$, so its dot product with $\\vec{a}$ is 0 (a scalar triple product with two equal vectors)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $\\vec{a} = \\hat{i} + \\hat{j} + \\hat{k}$, $\\vec{b} = 2\\hat{i} - \\hat{j} + \\hat{k}$ and $\\vec{c} = \\hat{i} + 2\\hat{j} - \\hat{k}$, then $\\vec{a} \\times (\\vec{b} \\times \\vec{c})$ equals",
+    "options": [
+      "$5\\hat{i} - \\hat{j} + 3\\hat{k}$",
+      "$-\\hat{i} + 3\\hat{j} + 5\\hat{k}$",
+      "$2\\hat{i} - 6\\hat{j} + 4\\hat{k}$",
+      "$-2\\hat{i} + 6\\hat{j} - 4\\hat{k}$"
+    ],
+    "answer": 2,
+    "explanation": "$\\vec{a} \\times (\\vec{b} \\times \\vec{c}) = (\\vec{a} \\cdot \\vec{c})\\vec{b} - (\\vec{a} \\cdot \\vec{b})\\vec{c} = 2\\vec{b} - 2\\vec{c} = 2\\hat{i} - 6\\hat{j} + 4\\hat{k}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The positive value of $\\lambda$ for which $\\lambda(2\\hat{i} - \\hat{j} + 2\\hat{k})$ is a unit vector is",
+    "options": [
+      "3",
+      "$\\frac{1}{9}$",
+      "$\\frac{\\sqrt{3}}{3}$",
+      "$\\frac{1}{3}$"
+    ],
+    "answer": 3,
+    "explanation": "$|2\\hat{i} - \\hat{j} + 2\\hat{k}| = 3$, so $3\\lambda = 1$ and $\\lambda = \\frac{1}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The angle between the vectors $\\hat{i} + \\hat{j} + \\hat{k}$ and $\\hat{i} + \\hat{j} - \\hat{k}$, which lie along two diagonals of a cube, is",
+    "options": [
+      "$\\cos^{-1}\\frac{1}{3}$",
+      "$\\cos^{-1}\\frac{1}{\\sqrt{3}}$",
+      "$\\cos^{-1}\\frac{2}{3}$",
+      "$90^\\circ$"
+    ],
+    "answer": 0,
+    "explanation": "The dot product is $1 + 1 - 1 = 1$ and each magnitude is $\\sqrt{3}$, so $\\cos\\theta = \\frac{1}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $|\\vec{a}| = 2$, $|\\vec{b}| = 3$ and the angle between $\\vec{a}$ and $\\vec{b}$ is $60^\\circ$, then $|2\\vec{a} - \\vec{b}|$ equals",
+    "options": [
+      "$\\sqrt{13}$",
+      "$\\sqrt{37}$",
+      "5",
+      "$\\sqrt{19}$"
+    ],
+    "answer": 0,
+    "explanation": "$|2\\vec{a} - \\vec{b}|^2 = 4|\\vec{a}|^2 + |\\vec{b}|^2 - 4\\vec{a} \\cdot \\vec{b} = 16 + 9 - 4(3) = 13$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $\\vec{a} = \\hat{i} - \\hat{j} + 2\\hat{k}$ and $\\vec{b} = 2\\hat{i} + \\hat{j} - \\hat{k}$, the unit vector in the direction of $\\vec{a} + \\vec{b}$ is",
+    "options": [
+      "$\\frac{1}{\\sqrt{14}}(-\\hat{i} - 2\\hat{j} + 3\\hat{k})$",
+      "$\\frac{1}{10}(3\\hat{i} + \\hat{k})$",
+      "$\\frac{1}{4}(3\\hat{i} + \\hat{k})$",
+      "$\\frac{1}{\\sqrt{10}}(3\\hat{i} + \\hat{k})$"
+    ],
+    "answer": 3,
+    "explanation": "$\\vec{a} + \\vec{b} = 3\\hat{i} + \\hat{k}$, whose magnitude is $\\sqrt{10}$; dividing by it gives the unit vector."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The vector $\\vec{b} = 2\\hat{i} + 3\\hat{j} + \\hat{k}$ is written as the sum of a vector parallel to $\\vec{a} = \\hat{i} + \\hat{j}$ and a vector perpendicular to $\\vec{a}$. The perpendicular part is",
+    "options": [
+      "$\\frac{5}{2}\\hat{i} + \\frac{5}{2}\\hat{j}$",
+      "$\\frac{1}{2}\\hat{i} - \\frac{1}{2}\\hat{j} + \\hat{k}$",
+      "$-3\\hat{i} - 2\\hat{j} + \\hat{k}$",
+      "$-\\frac{1}{2}\\hat{i} + \\frac{1}{2}\\hat{j} + \\hat{k}$"
+    ],
+    "answer": 3,
+    "explanation": "The parallel part is $\\frac{\\vec{a} \\cdot \\vec{b}}{|\\vec{a}|^2}\\vec{a} = \\frac{5}{2}(\\hat{i} + \\hat{j})$, so the perpendicular part is $\\vec{b} - \\frac{5}{2}(\\hat{i} + \\hat{j}) = -\\frac{1}{2}\\hat{i} + \\frac{1}{2}\\hat{j} + \\hat{k}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The position vectors of the vertices of a triangle are $2\\hat{i} - \\hat{j} + 4\\hat{k}$, $\\hat{i} + 3\\hat{j} - \\hat{k}$ and $3\\hat{i} + \\hat{j}$. The position vector of its centroid is",
+    "options": [
+      "$\\frac{3}{2}\\hat{i} + \\hat{j} + \\frac{3}{2}\\hat{k}$",
+      "$3\\hat{i} + \\frac{3}{2}\\hat{j} + \\frac{3}{2}\\hat{k}$",
+      "$6\\hat{i} + 3\\hat{j} + 3\\hat{k}$",
+      "$2\\hat{i} + \\hat{j} + \\hat{k}$"
+    ],
+    "answer": 3,
+    "explanation": "The centroid is $\\frac{1}{3}(6\\hat{i} + 3\\hat{j} + 3\\hat{k}) = 2\\hat{i} + \\hat{j} + \\hat{k}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Three fair coins are tossed together. The probability of getting at least two heads is",
+    "options": [
+      "$\\frac{3}{4}$",
+      "$\\frac{3}{8}$",
+      "$\\frac{7}{8}$",
+      "$\\frac{1}{2}$"
+    ],
+    "answer": 3,
+    "explanation": "Of the 8 equally likely outcomes, 3 have exactly two heads and 1 has three heads, so the probability is $\\frac{4}{8} = \\frac{1}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A number is picked at random from the integers 1 to 30. The probability that it is a multiple of 3 or of 5 is",
+    "options": [
+      "$\\frac{8}{15}$",
+      "$\\frac{7}{15}$",
+      "$\\frac{2}{5}$",
+      "$\\frac{1}{15}$"
+    ],
+    "answer": 1,
+    "explanation": "There are 10 multiples of 3 and 6 multiples of 5, of which 2 (15 and 30) are counted twice; $\\frac{10 + 6 - 2}{30} = \\frac{7}{15}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The odds against an event are $3 : 5$. The probability that the event happens is",
+    "options": [
+      "$\\frac{3}{8}$",
+      "$\\frac{3}{5}$",
+      "$\\frac{5}{8}$",
+      "$\\frac{1}{4}$"
+    ],
+    "answer": 2,
+    "explanation": "Odds against $3 : 5$ means 3 unfavourable cases to 5 favourable ones, so the probability is $\\frac{5}{3 + 5} = \\frac{5}{8}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two cards are drawn one after the other, without replacement, from a well-shuffled pack of 52 playing cards. The probability that both are aces is",
+    "options": [
+      "$\\frac{1}{221}$",
+      "$\\frac{1}{169}$",
+      "$\\frac{2}{221}$",
+      "$\\frac{1}{663}$"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{4}{52} \\times \\frac{3}{51} = \\frac{12}{2652} = \\frac{1}{221}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For two events $A$ and $B$, $P(A) = \\frac{2}{5}$, $P(B) = \\frac{1}{2}$ and $P(A \\cap B) = \\frac{1}{5}$. The probability that neither $A$ nor $B$ happens is",
+    "options": [
+      "$\\frac{4}{5}$",
+      "$\\frac{7}{10}$",
+      "$\\frac{1}{10}$",
+      "$\\frac{3}{10}$"
+    ],
+    "answer": 3,
+    "explanation": "$P(A \\cup B) = \\frac{2}{5} + \\frac{1}{2} - \\frac{1}{5} = \\frac{7}{10}$, so $P(A' \\cap B') = 1 - \\frac{7}{10} = \\frac{3}{10}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "$A$ and $B$ are independent events with $P(A) = \\frac{1}{2}$ and $P(B) = \\frac{1}{3}$. The probability that $A$ happens but $B$ does not is",
+    "options": [
+      "$\\frac{2}{3}$",
+      "$\\frac{1}{6}$",
+      "$\\frac{1}{3}$",
+      "$\\frac{1}{2}$"
+    ],
+    "answer": 2,
+    "explanation": "Since $A$ and $B'$ are also independent, $P(A \\cap B') = \\frac{1}{2} \\times \\frac{2}{3} = \\frac{1}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Machines $X$ and $Y$ make 60% and 40% of the bolts in a factory, and 2% of the bolts from $X$ and 5% of those from $Y$ are faulty. A bolt picked at random is found faulty. The probability that it was made by $Y$ is",
+    "options": [
+      "$\\frac{5}{8}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{3}{8}$",
+      "$\\frac{2}{5}$"
+    ],
+    "answer": 0,
+    "explanation": "By Bayes' theorem, $\\frac{0.4 \\times 0.05}{0.6 \\times 0.02 + 0.4 \\times 0.05} = \\frac{0.020}{0.032} = \\frac{5}{8}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Urn I holds 4 white and 2 black balls, and urn II holds 3 white and 5 black balls. An urn is chosen at random and a ball drawn from it turns out white. The probability that it came from urn I is",
+    "options": [
+      "$\\frac{9}{25}$",
+      "$\\frac{25}{48}$",
+      "$\\frac{2}{3}$",
+      "$\\frac{16}{25}$"
+    ],
+    "answer": 3,
+    "explanation": "$P(\\text{white}) = \\frac{1}{2} \\cdot \\frac{2}{3} + \\frac{1}{2} \\cdot \\frac{3}{8} = \\frac{25}{48}$, so by Bayes' theorem the required probability is $\\frac{1/3}{25/48} = \\frac{16}{25}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The variance of a binomial distribution with $n = 10$ and $p = \\frac{2}{5}$ is",
+    "options": [
+      "4",
+      "$\\frac{8}{5}$",
+      "$\\frac{12}{5}$",
+      "6"
+    ],
+    "answer": 2,
+    "explanation": "Variance $= npq = 10 \\times \\frac{2}{5} \\times \\frac{3}{5} = \\frac{12}{5}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A binomial distribution has mean 6 and variance 4. The number of trials $n$ is",
+    "options": [
+      "9",
+      "18",
+      "24",
+      "12"
+    ],
+    "answer": 1,
+    "explanation": "$q = \\frac{npq}{np} = \\frac{4}{6} = \\frac{2}{3}$, so $p = \\frac{1}{3}$ and $n = \\frac{6}{1/3} = 18$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A fair die is thrown 4 times. The probability of getting at least one six is",
+    "options": [
+      "$\\frac{2}{3}$",
+      "$\\frac{671}{1296}$",
+      "$\\frac{125}{324}$",
+      "$\\frac{625}{1296}$"
+    ],
+    "answer": 1,
+    "explanation": "The probability of no six in 4 throws is $\\left(\\frac{5}{6}\\right)^4 = \\frac{625}{1296}$, so the answer is $1 - \\frac{625}{1296} = \\frac{671}{1296}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In 5 independent trials the probability of success in each trial is $\\frac{1}{3}$. The probability of exactly 2 successes is",
+    "options": [
+      "$\\frac{8}{243}$",
+      "$\\frac{2}{5}$",
+      "$\\frac{80}{243}$",
+      "$\\frac{40}{243}$"
+    ],
+    "answer": 2,
+    "explanation": "$C(5, 2)\\left(\\frac{1}{3}\\right)^2\\left(\\frac{2}{3}\\right)^3 = 10 \\times \\frac{1}{9} \\times \\frac{8}{27} = \\frac{80}{243}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A family has two children, and it is known that at least one of them is a boy. Taking boys and girls as equally likely, the probability that both children are boys is",
+    "options": [
+      "$\\frac{1}{3}$",
+      "$\\frac{2}{3}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{1}{4}$"
+    ],
+    "answer": 0,
+    "explanation": "The equally likely cases are BB, BG, GB and GG; given at least one boy, only BB, BG and GB remain, so the probability is $\\frac{1}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A fair die is thrown and the number shown is known to be odd. The probability that it is a prime number is",
+    "options": [
+      "$\\frac{3}{5}$",
+      "$\\frac{2}{3}$",
+      "$\\frac{1}{3}$",
+      "$\\frac{1}{2}$"
+    ],
+    "answer": 1,
+    "explanation": "The odd faces are 1, 3 and 5, of which 3 and 5 are prime, so the probability is $\\frac{2}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The probability that a leap year chosen at random contains 53 Sundays is",
+    "options": [
+      "$\\frac{1}{2}$",
+      "$\\frac{3}{7}$",
+      "$\\frac{1}{7}$",
+      "$\\frac{2}{7}$"
+    ],
+    "answer": 3,
+    "explanation": "A leap year has 52 full weeks and 2 extra days; of the 7 equally likely pairs of extra days, 2 contain a Sunday, so the probability is $\\frac{2}{7}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The letters of the word PLANET are arranged at random in a row. The probability that the two vowels come next to each other is",
+    "options": [
+      "$\\frac{1}{6}$",
+      "$\\frac{1}{3}$",
+      "$\\frac{2}{3}$",
+      "$\\frac{1}{15}$"
+    ],
+    "answer": 1,
+    "explanation": "Treating A and E as one block gives $5! \\times 2 = 240$ arrangements out of $6! = 720$, so the probability is $\\frac{240}{720} = \\frac{1}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Three students try a problem independently, and their chances of solving it are $\\frac{1}{2}$, $\\frac{1}{3}$ and $\\frac{1}{4}$. The probability that the problem gets solved is",
+    "options": [
+      "$\\frac{3}{4}$",
+      "$\\frac{1}{24}$",
+      "$\\frac{1}{4}$",
+      "$\\frac{11}{24}$"
+    ],
+    "answer": 0,
+    "explanation": "The problem stays unsolved only if all three fail: $\\frac{1}{2} \\cdot \\frac{2}{3} \\cdot \\frac{3}{4} = \\frac{1}{4}$, so the answer is $1 - \\frac{1}{4} = \\frac{3}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For a binomial variable $X$ with 6 trials and probability of success $p$, where $0 < p < 1$, it is given that $P(X = 2) = 9P(X = 4)$. The value of $p$ is",
+    "options": [
+      "$\\frac{1}{3}$",
+      "$\\frac{1}{4}$",
+      "$\\frac{1}{10}$",
+      "$\\frac{3}{4}$"
+    ],
+    "answer": 1,
+    "explanation": "$C(6, 2)p^2q^4 = 9C(6, 4)p^4q^2$ gives $q^2 = 9p^2$, so $q = 3p$ and $p + 3p = 1$, that is $p = \\frac{1}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The arithmetic mean of the first ten natural numbers is",
+    "options": [
+      "$\\frac{11}{2}$",
+      "5",
+      "55",
+      "6"
+    ],
+    "answer": 0,
+    "explanation": "Their sum is $\\frac{10 \\times 11}{2} = 55$, and $\\frac{55}{10} = 5.5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The median of the observations 7, 3, 9, 4, 12 and 6 is",
+    "options": [
+      "7",
+      "$\\frac{41}{6}$",
+      "$\\frac{13}{2}$",
+      "6"
+    ],
+    "answer": 2,
+    "explanation": "In order the values are 3, 4, 6, 7, 9, 12; the median is the mean of the two middle values, $\\frac{6 + 7}{2} = 6.5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The mode of the data 2, 3, 5, 3, 7, 5, 3, 8 is",
+    "options": [
+      "3",
+      "5",
+      "4",
+      "$\\frac{9}{2}$"
+    ],
+    "answer": 0,
+    "explanation": "The value 3 occurs three times, more often than any other value."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The variance of the observations 2, 4, 6, 8 and 10, taken with divisor $n$, is",
+    "options": [
+      "8",
+      "6",
+      "10",
+      "$2 \\sqrt{2}$"
+    ],
+    "answer": 0,
+    "explanation": "The mean is 6 and the squared deviations are 16, 4, 0, 4, 16, totalling 40; the variance is $\\frac{40}{5} = 8$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The standard deviation of the seven numbers 1, 2, 3, 4, 5, 6, 7 (divisor $n$) is",
+    "options": [
+      "$\\sqrt{2}$",
+      "4",
+      "$\\frac{\\sqrt{42}}{3}$",
+      "2"
+    ],
+    "answer": 3,
+    "explanation": "The mean is 4 and the squared deviations add up to $9 + 4 + 1 + 0 + 1 + 4 + 9 = 28$; the variance is $\\frac{28}{7} = 4$, so the standard deviation is 2."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The mean of 20 observations was found to be 15. Later it was noticed that one observation, 40, had been copied as 20. The correct mean is",
+    "options": [
+      "$\\frac{31}{2}$",
+      "16",
+      "17",
+      "14"
+    ],
+    "answer": 1,
+    "explanation": "The wrong total is $20 \\times 15 = 300$; the correct total is $300 - 20 + 40 = 320$, giving a mean of $\\frac{320}{20} = 16$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The standard deviation of a set of observations is 4. If every observation is multiplied by 3 and then 5 is added, the new standard deviation is",
+    "options": [
+      "4",
+      "144",
+      "12",
+      "17"
+    ],
+    "answer": 2,
+    "explanation": "Adding a constant does not change the spread, while multiplying by 3 multiplies the standard deviation by 3: $3 \\times 4 = 12$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A distribution has mean 40 and standard deviation 10. Its coefficient of variation is",
+    "options": [
+      "40%",
+      "4%",
+      "25%",
+      "400%"
+    ],
+    "answer": 2,
+    "explanation": "Coefficient of variation $= \\frac{\\sigma}{\\bar{x}} \\times 100\\% = \\frac{10}{40} \\times 100\\% = 25\\%$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A class has two sections. Section A has 30 students with a mean mark of 50, and section B has 20 students with a mean mark of 60. The mean mark of the whole class is",
+    "options": [
+      "54",
+      "56",
+      "52",
+      "55"
+    ],
+    "answer": 0,
+    "explanation": "The combined mean is $\\frac{30 \\times 50 + 20 \\times 60}{50} = \\frac{2700}{50} = 54$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For the paired data $x$: 1, 2, 3, 4, 5 and $y$: 2, 4, 5, 4, 5, Karl Pearson's coefficient of correlation is",
+    "options": [
+      "$\\frac{\\sqrt{6}}{5}$",
+      "$\\frac{\\sqrt{15}}{5}$",
+      "1",
+      "$\\frac{3}{5}$"
+    ],
+    "answer": 1,
+    "explanation": "With means 3 and 4, $\\sum dx\\,dy = 6$, $\\sum dx^2 = 10$ and $\\sum dy^2 = 6$, so $r = \\frac{6}{\\sqrt{60}} = \\frac{\\sqrt{15}}{5} \\approx 0.77$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Every pair of values of two variables satisfies $y = 5 - 2x$. The coefficient of correlation between $x$ and $y$ is",
+    "options": [
+      "-2",
+      "1",
+      "-1",
+      "$- \\frac{1}{2}$"
+    ],
+    "answer": 2,
+    "explanation": "The points lie exactly on a straight line with negative slope, so the correlation is perfect and negative: $r = -1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For 10 observations, $\\sum x = 50$ and $\\sum x^2 = 300$. Their standard deviation is",
+    "options": [
+      "$2 \\sqrt{5}$",
+      "$\\sqrt{5}$",
+      "5",
+      "$\\sqrt{30}$"
+    ],
+    "answer": 1,
+    "explanation": "Variance $= \\frac{\\sum x^2}{n} - \\bar{x}^2 = 30 - 25 = 5$, so the standard deviation is $\\sqrt{5}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The total number of functions from a set with 3 elements to a set with 2 elements is",
+    "options": [
+      "8",
+      "64",
+      "6",
+      "9"
+    ],
+    "answer": 0,
+    "explanation": "Each of the 3 elements can be sent to either of the 2 elements, giving $2^3 = 8$ functions."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The number of reflexive relations on a set with 4 elements is",
+    "options": [
+      "$2^{12}$",
+      "$2^{16}$",
+      "$2^{10}$",
+      "$2^{4}$"
+    ],
+    "answer": 0,
+    "explanation": "The 4 pairs $(a, a)$ must be present, and each of the other $16 - 4 = 12$ ordered pairs may be in or out, so there are $2^{12}$ relations."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "How many symmetric relations can be defined on a set with 3 elements?",
+    "options": [
+      "$2^9$",
+      "$2^6$",
+      "$2^{12}$",
+      "$2^3$"
+    ],
+    "answer": 1,
+    "explanation": "The 3 diagonal pairs are free, and the 6 off-diagonal pairs fall into 3 couples $\\{(a, b), (b, a)\\}$ that go in or out together: $2^{3 + 3} = 2^6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "On the set of integers, the relation $R$ defined by $a\\,R\\,b$ if and only if $a - b$ is divisible by 5 is",
+    "options": [
+      "reflexive and symmetric but not transitive",
+      "symmetric and transitive but not reflexive",
+      "an equivalence relation",
+      "reflexive and transitive but not symmetric"
+    ],
+    "answer": 2,
+    "explanation": "$a - a = 0$ is divisible by 5; if 5 divides $a - b$ it divides $b - a$; and $(a - b) + (b - c) = a - c$. So $R$ is reflexive, symmetric and transitive."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "On the set of real numbers, the relation \"$a\\,R\\,b$ if and only if $a \\le b$\" is",
+    "options": [
+      "reflexive and symmetric but not transitive",
+      "an equivalence relation",
+      "reflexive and transitive but not symmetric",
+      "symmetric and transitive but not reflexive"
+    ],
+    "answer": 2,
+    "explanation": "$a \\le a$ and ($a \\le b$, $b \\le c$) give $a \\le c$, but $1 \\le 2$ while $2 \\not\\le 1$, so $R$ is not symmetric."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The function $f: \\mathbb{R} \\to \\mathbb{R}$ given by $f(x) = x^3 + 1$ is",
+    "options": [
+      "neither one-one nor onto",
+      "onto but not one-one",
+      "one-one and onto",
+      "one-one but not onto"
+    ],
+    "answer": 2,
+    "explanation": "For every real $y$ the equation $x^3 + 1 = y$ has exactly one real solution $x = \\sqrt[3]{y - 1}$, so $f$ is both one-one and onto."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The number of one-one functions $f$ from the set $\\{1, 2, 3, 4\\}$ onto itself with $f(1) \\ne 1$ is",
+    "options": [
+      "24",
+      "18",
+      "6",
+      "9"
+    ],
+    "answer": 1,
+    "explanation": "There are $4! = 24$ bijections in all, and $3! = 6$ of them fix 1, so $24 - 6 = 18$ have $f(1) \\ne 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "On the set $\\{1, 2, 3, 4\\}$, the relation $R = \\{(1, 2), (2, 3), (3, 4)\\}$ is given. The least number of ordered pairs that must be added to $R$ to make it transitive is",
+    "options": [
+      "1",
+      "3",
+      "2",
+      "6"
+    ],
+    "answer": 1,
+    "explanation": "Transitivity forces $(1, 3)$ and $(2, 4)$, and then $(1, 4)$; with these three pairs added the relation is transitive."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The set of real numbers $x$ that satisfy $|2x - 3| < 5$ is",
+    "options": [
+      "$(1, 4)$",
+      "$(-4, 1)$",
+      "$(-\\infty, -1) \\cup (4, \\infty)$",
+      "$(-1, 4)$"
+    ],
+    "answer": 3,
+    "explanation": "$-5 < 2x - 3 < 5$ gives $-2 < 2x < 8$, that is $-1 < x < 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The solution set of $|x - 1| \\ge 3$ in the real numbers is",
+    "options": [
+      "$[4, \\infty)$",
+      "$(-\\infty, -4] \\cup [2, \\infty)$",
+      "$[-2, 4]$",
+      "$(-\\infty, -2] \\cup [4, \\infty)$"
+    ],
+    "answer": 3,
+    "explanation": "Either $x - 1 \\ge 3$, giving $x \\ge 4$, or $x - 1 \\le -3$, giving $x \\le -2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A compound statement is built from 4 simple statements $p$, $q$, $r$ and $s$. The number of rows in its truth table is",
+    "options": [
+      "16",
+      "4",
+      "8",
+      "64"
+    ],
+    "answer": 0,
+    "explanation": "Each simple statement can be true or false, so there are $2^4 = 16$ combinations of truth values."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The negation of the statement $p \\rightarrow q$ is logically equivalent to",
+    "options": [
+      "$q \\rightarrow p$",
+      "$p \\wedge \\neg q$",
+      "$\\neg p \\rightarrow \\neg q$",
+      "$\\neg p \\wedge q$"
+    ],
+    "answer": 1,
+    "explanation": "$p \\rightarrow q$ is false only when $p$ is true and $q$ is false, so its negation is $p \\wedge \\neg q$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of the following statements is a tautology?",
+    "options": [
+      "$(p \\rightarrow q) \\rightarrow q$",
+      "$p \\rightarrow (p \\wedge q)$",
+      "$(p \\vee q) \\rightarrow p$",
+      "$(p \\wedge q) \\rightarrow p$"
+    ],
+    "answer": 3,
+    "explanation": "Whenever $p \\wedge q$ is true, $p$ is true, so $(p \\wedge q) \\rightarrow p$ is never false; each of the others fails when $p$ is false and $q$ true, or $p$ true and $q$ false, or both false."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The number of real solutions of the equation $|x - 1| + |x - 4| = 3$ is",
+    "options": [
+      "0",
+      "infinitely many",
+      "1",
+      "2"
+    ],
+    "answer": 1,
+    "explanation": "For every $x$ with $1 \\le x \\le 4$ the sum is $(x - 1) + (4 - x) = 3$, and outside this interval it is larger than 3, so every point of $[1, 4]$ is a solution."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Subject to $x + y \\le 4$, $x \\ge 0$ and $y \\ge 0$, the maximum value of $Z = 3x + 2y$ is",
+    "options": [
+      "10",
+      "12",
+      "8",
+      "20"
+    ],
+    "answer": 1,
+    "explanation": "The corner points are $(0, 0)$, $(4, 0)$ and $(0, 4)$, where $Z$ is 0, 12 and 8; the maximum is 12 at $(4, 0)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A linear programming problem asks for the maximum of $Z = 5x + 4y$ under the constraints $x + 2y \\le 8$, $3x + y \\le 9$, $x \\ge 0$, $y \\ge 0$. The maximum value is",
+    "options": [
+      "15",
+      "20",
+      "22",
+      "16"
+    ],
+    "answer": 2,
+    "explanation": "The lines $x + 2y = 8$ and $3x + y = 9$ meet at $(2, 3)$. At the corners $(0, 0)$, $(3, 0)$, $(2, 3)$, $(0, 4)$, $Z$ is 0, 15, 22, 16, so the maximum is 22."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Under the constraints $x + y \\ge 6$, $x \\ge 2$ and $y \\ge 1$, the minimum value of $Z = 2x + 3y$ is",
+    "options": [
+      "13",
+      "18",
+      "16",
+      "12"
+    ],
+    "answer": 0,
+    "explanation": "The feasible region is unbounded with corner points $(2, 4)$ and $(5, 1)$, where $Z$ is 16 and 13. Since $Z$ only grows as $x$ or $y$ grows, the minimum is 13 at $(5, 1)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The corner points of the feasible region given by $x + y \\le 5$, $x \\le 3$, $x \\ge 0$ and $y \\ge 0$ are",
+    "options": [
+      "$(0, 0)$, $(3, 0)$, $(3, 5)$ and $(0, 5)$",
+      "$(0, 0)$, $(5, 0)$, $(3, 2)$ and $(0, 5)$",
+      "$(0, 0)$, $(3, 0)$, $(3, 2)$ and $(0, 5)$",
+      "$(0, 0)$, $(3, 0)$, $(2, 3)$ and $(0, 5)$"
+    ],
+    "answer": 2,
+    "explanation": "The line $x = 3$ cuts $x + y = 5$ at $(3, 2)$; with the origin, $(3, 0)$ on the $x$-axis and $(0, 5)$ on the $y$-axis these are the corners."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The corner points of a bounded feasible region are $(0, 0)$, $(5, 0)$, $(4, 3)$ and $(0, 6)$. The maximum value of $Z = 4x + 3y$ over the region is",
+    "options": [
+      "25",
+      "27",
+      "18",
+      "20"
+    ],
+    "answer": 0,
+    "explanation": "$Z$ at the corners is 0, 20, $16 + 9 = 25$ and 18, so the maximum is 25 at $(4, 3)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Linear Programming",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A workshop makes chairs and tables. A chair needs 2 hours on the machine and 1 hour of finishing; a table needs 1 hour on the machine and 3 hours of finishing. At most 40 machine hours and 45 finishing hours are available, and the profit is Rs. 30 per chair and Rs. 50 per table. The greatest possible profit is (in Rs.)",
+    "options": [
+      "750",
+      "600",
+      "950",
+      "1000"
+    ],
+    "answer": 2,
+    "explanation": "With $x$ chairs and $y$ tables, $2x + y \\le 40$ and $x + 3y \\le 45$; the corners $(20, 0)$, $(15, 10)$ and $(0, 15)$ give profits 600, 950 and 750, so the maximum is Rs. 950."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The shortest distance from the point $(3, 0)$ to the parabola $y^2 = 4x$ is",
+    "options": [
+      "$2 \\sqrt{3}$",
+      "$2 \\sqrt{2}$",
+      "3",
+      "2"
+    ],
+    "answer": 1,
+    "explanation": "For a point $(x, y)$ on the curve, $d^2 = (x - 3)^2 + 4x = x^2 - 2x + 9$, least at $x = 1$ where $d^2 = 8$; so $d = 2\\sqrt{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The area of the region enclosed by the curve $y = 4x - x^2$ and the line $y = x$ is (in square units)",
+    "options": [
+      "$\\frac{27}{2}$",
+      "9",
+      "$\\frac{32}{3}$",
+      "$\\frac{9}{2}$"
+    ],
+    "answer": 3,
+    "explanation": "The curves meet where $4x - x^2 = x$, at $x = 0$ and $x = 3$; the area is $\\int_0^3 (3x - x^2)\\,dx = \\frac{27}{2} - 9 = \\frac{9}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The value of $\\int_0^{\\frac{\\pi}{2}} \\frac{\\sin x}{\\sin x + \\cos x}\\,dx$ is",
+    "options": [
+      "$\\frac{\\pi}{2}$",
+      "$\\frac{\\pi}{8}$",
+      "$\\frac{\\pi}{4}$",
+      "1"
+    ],
+    "answer": 2,
+    "explanation": "Replacing $x$ by $\\frac{\\pi}{2} - x$ turns the integrand into $\\frac{\\cos x}{\\sin x + \\cos x}$; adding the two forms gives $2I = \\int_0^{\\pi/2} 1\\,dx = \\frac{\\pi}{2}$, so $I = \\frac{\\pi}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For real $x$, $[x]$ denotes the greatest integer not exceeding $x$. The value of $\\int_0^2 [x]\\,dx$ is",
+    "options": [
+      "2",
+      "1",
+      "0",
+      "$\\frac{3}{2}$"
+    ],
+    "answer": 1,
+    "explanation": "$[x] = 0$ on $[0, 1)$ and $[x] = 1$ on $[1, 2)$, so the integral is $0 + 1 \\times 1 = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The value of $\\lim_{x \\to 0} (\\cos x)^{\\frac{1}{x^2}}$ is",
+    "options": [
+      "$1$",
+      "$\\frac{1}{\\sqrt{e}}$",
+      "$\\sqrt{e}$",
+      "$e^{-2}$"
+    ],
+    "answer": 1,
+    "explanation": "The limit has the form $1^\\infty$, so it equals $e^{L}$ with $L = \\lim_{x \\to 0} \\frac{\\cos x - 1}{x^2} = -\\frac{1}{2}$; the value is $e^{-1/2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A rectangle is drawn inside the circle $x^2 + y^2 = 25$ with all four corners on the circle and its sides parallel to the axes. The greatest possible area of the rectangle is (in square units)",
+    "options": [
+      "100",
+      "50",
+      "25",
+      "$50 \\sqrt{2}$"
+    ],
+    "answer": 1,
+    "explanation": "With a corner at $(x, y)$ the area is $A = 4x\\sqrt{25 - x^2}$; $A' = 0$ gives $x^2 = \\frac{25}{2}$, so the rectangle is a square of side $5\\sqrt{2}$ and area 50."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Straight Lines",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The acute angle between the lines $y = (2 - \\sqrt{3})x + 5$ and $y = (2 + \\sqrt{3})x - 7$ is",
+    "options": [
+      "$60^\\circ$",
+      "$30^\\circ$",
+      "$75^\\circ$",
+      "$45^\\circ$"
+    ],
+    "answer": 0,
+    "explanation": "$\\tan\\theta = \\left|\\frac{m_1 - m_2}{1 + m_1 m_2}\\right| = \\left|\\frac{-2\\sqrt{3}}{1 + 1}\\right| = \\sqrt{3}$, so $\\theta = 60^\\circ$ (the slopes are $\\tan 15^\\circ$ and $\\tan 75^\\circ$)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Circle",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A circle has its centre at the vertex of the parabola $y = x^2 - 4x + 5$ and passes through the origin. Its equation is",
+    "options": [
+      "$x^2 + y^2 + 4x + 2y = 0$",
+      "$x^2 + y^2 - 2x - 4y = 0$",
+      "$x^2 + y^2 - 4x - 2y - 5 = 0$",
+      "$x^2 + y^2 - 4x - 2y = 0$"
+    ],
+    "answer": 3,
+    "explanation": "$y = (x - 2)^2 + 1$ has vertex $(2, 1)$; the radius squared is $2^2 + 1^2 = 5$, so $(x - 2)^2 + (y - 1)^2 = 5$, that is $x^2 + y^2 - 4x - 2y = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "An ellipse has the same foci as the hyperbola $\\frac{x^2}{16} - \\frac{y^2}{9} = 1$, and its major axis is 14 units long. Its equation is",
+    "options": [
+      "$\\frac{x^2}{196} + \\frac{y^2}{171} = 1$",
+      "$\\frac{x^2}{49} + \\frac{y^2}{40} = 1$",
+      "$\\frac{x^2}{49} + \\frac{y^2}{24} = 1$",
+      "$\\frac{x^2}{49} + \\frac{y^2}{74} = 1$"
+    ],
+    "answer": 2,
+    "explanation": "The hyperbola's foci are $(\\pm 5, 0)$ since $c^2 = 16 + 9 = 25$. For the ellipse $a = 7$ and $b^2 = a^2 - c^2 = 49 - 25 = 24$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $\\tan\\alpha$ and $\\tan\\beta$ are the roots of $x^2 - 6x + 7 = 0$, then $\\tan(\\alpha + \\beta)$ equals",
+    "options": [
+      "1",
+      "$\\frac{6}{7}$",
+      "$- \\frac{6}{5}$",
+      "-1"
+    ],
+    "answer": 3,
+    "explanation": "$\\tan\\alpha + \\tan\\beta = 6$ and $\\tan\\alpha\\tan\\beta = 7$, so $\\tan(\\alpha + \\beta) = \\frac{6}{1 - 7} = -1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A complex number $z$ satisfies $z + \\frac{1}{z} = \\sqrt{3}$. The value of $z^6 + \\frac{1}{z^6}$ is",
+    "options": [
+      "0",
+      "-1",
+      "-2",
+      "2"
+    ],
+    "answer": 2,
+    "explanation": "Here $|z| = 1$ and $z = \\cos\\theta + i\\sin\\theta$ with $2\\cos\\theta = \\sqrt{3}$, so $\\theta = \\pm\\frac{\\pi}{6}$; then $z^6 + z^{-6} = 2\\cos 6\\theta = 2\\cos\\pi = -2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Let $A = \\begin{pmatrix} \\cos\\theta & -\\sin\\theta \\\\ \\sin\\theta & \\cos\\theta \\end{pmatrix}$. The smallest positive value of $\\theta$ for which $A^3 = I$, the unit matrix, is",
+    "options": [
+      "$\\pi$",
+      "$\\frac{\\pi}{3}$",
+      "$\\frac{2\\pi}{3}$",
+      "$\\frac{\\pi}{6}$"
+    ],
+    "answer": 2,
+    "explanation": "Multiplying such matrices adds the angles, so $A^3$ is the same matrix with angle $3\\theta$; it equals $I$ when $3\\theta = 2\\pi$, that is $\\theta = \\frac{2\\pi}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $\\log 2$, $\\log(2^x - 1)$ and $\\log(2^x + 3)$ are in arithmetic progression, then $x$ equals",
+    "options": [
+      "$2$",
+      "$\\log_2 5$",
+      "$\\log_5 2$",
+      "$\\log_2 3$"
+    ],
+    "answer": 1,
+    "explanation": "$(2^x - 1)^2 = 2(2^x + 3)$; with $t = 2^x$ this is $t^2 - 4t - 5 = 0$, so $t = 5$ (as $t > 0$) and $x = \\log_2 5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The sum of all the coefficients in the expansion of $(3x - 1)^n$ is 64. The middle term of the expansion is",
+    "options": [
+      "$-540x^3$",
+      "$540x^3$",
+      "$-135x^3$",
+      "$-20x^3$"
+    ],
+    "answer": 0,
+    "explanation": "Putting $x = 1$ gives $2^n = 64$, so $n = 6$; the middle term is $T_4 = C(6, 3)(3x)^3(-1)^3 = -20 \\times 27x^3 = -540x^3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $|x| < 1$, the derivative of $\\tan^{-1}\\left(\\frac{2x}{1 - x^2}\\right)$ with respect to $x$ is",
+    "options": [
+      "$\\frac{2}{1 + x^2}$",
+      "$\\frac{2}{1 - x^2}$",
+      "$\\frac{1}{1 + x^2}$",
+      "$-\\frac{2}{1 + x^2}$"
+    ],
+    "answer": 0,
+    "explanation": "With $x = \\tan\\theta$, the expression is $\\tan^{-1}(\\tan 2\\theta) = 2\\theta = 2\\tan^{-1}x$, whose derivative is $\\frac{2}{1 + x^2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Applications of Derivatives",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The least value of $f(x) = x - 2\\sin x$ on the interval $[0, \\pi]$ is",
+    "options": [
+      "$\\frac{\\pi}{6} - 1$",
+      "$\\frac{\\pi}{3} - \\sqrt{3}$",
+      "$\\frac{2\\pi}{3} - \\sqrt{3}$",
+      "$0$"
+    ],
+    "answer": 1,
+    "explanation": "$f'(x) = 1 - 2\\cos x = 0$ at $x = \\frac{\\pi}{3}$, where $f = \\frac{\\pi}{3} - \\sqrt{3} \\approx -0.68$; this is below $f(0) = 0$ and $f(\\pi) = \\pi$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The value of $\\int_0^{\\frac{\\pi}{4}} \\tan^2 x\\,dx$ is",
+    "options": [
+      "$\\frac{1}{3}$",
+      "$1 + \\frac{\\pi}{4}$",
+      "$\\frac{\\pi}{4}$",
+      "$1 - \\frac{\\pi}{4}$"
+    ],
+    "answer": 3,
+    "explanation": "$\\tan^2 x = \\sec^2 x - 1$, so the integral is $[\\tan x - x]_0^{\\pi/4} = 1 - \\frac{\\pi}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Properties of Triangles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The angles of a triangle are in arithmetic progression, and the sides opposite the smallest and the largest angles are 4 and 6. The third side is",
+    "options": [
+      "$2 \\sqrt{19}$",
+      "$2 \\sqrt{7}$",
+      "$2 \\sqrt{13}$",
+      "5"
+    ],
+    "answer": 1,
+    "explanation": "Angles in AP force the middle angle to be $60^\\circ$, so the third side satisfies $b^2 = 4^2 + 6^2 - 2 \\cdot 4 \\cdot 6\\cos 60^\\circ = 28$, giving $b = 2\\sqrt{7}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A curve passes through the point $(1, 2)$, and the slope of its tangent at any point $(x, y)$ on it is $\\frac{2x}{y}$. The equation of the curve is",
+    "options": [
+      "$y^2 = 2x^2 - 2$",
+      "$y^2 = x^2 + 3$",
+      "$y^2 = 2x^2 + 2$",
+      "$y = x^2 + 1$"
+    ],
+    "answer": 2,
+    "explanation": "$y\\,dy = 2x\\,dx$ integrates to $\\frac{y^2}{2} = x^2 + C$; the point $(1, 2)$ gives $C = 1$, so $y^2 = 2x^2 + 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The sine of the angle between the line with direction ratios $2, 1, 2$ and the plane $x + 2y + 2z = 5$ is",
+    "options": [
+      "$\\frac{\\sqrt{17}}{9}$",
+      "$\\frac{2}{3}$",
+      "$\\frac{4}{9}$",
+      "$\\frac{8}{9}$"
+    ],
+    "answer": 3,
+    "explanation": "The angle $\\theta$ between a line and a plane satisfies $\\sin\\theta = \\frac{|2 + 2 + 4|}{3 \\times 3} = \\frac{8}{9}$, using the plane's normal $1, 2, 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Limits and Continuity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The value of $\\lim_{x \\to 0} \\frac{1}{x^3}\\int_0^x \\sin(t^2)\\,dt$ is",
+    "options": [
+      "0",
+      "1",
+      "$\\frac{1}{6}$",
+      "$\\frac{1}{3}$"
+    ],
+    "answer": 3,
+    "explanation": "By L'Hospital's rule the limit equals $\\lim_{x \\to 0} \\frac{\\sin(x^2)}{3x^2} = \\frac{1}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A point $(x, y)$ is chosen at random inside the unit square $0 \\le x \\le 1$, $0 \\le y \\le 1$. The probability that $y \\le x^2$ is",
+    "options": [
+      "$\\frac{1}{2}$",
+      "$\\frac{2}{3}$",
+      "$\\frac{1}{3}$",
+      "$\\frac{1}{4}$"
+    ],
+    "answer": 2,
+    "explanation": "The probability is the area under $y = x^2$ inside the square divided by the square's area: $\\int_0^1 x^2\\,dx = \\frac{1}{3}$."
+  }
+]

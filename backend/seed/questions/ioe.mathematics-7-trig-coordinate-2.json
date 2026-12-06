@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The value of $\\sin 105^\\circ$ is",
+    "options": [
+      "$\\frac{\\sqrt{6} - \\sqrt{2}}{4}$",
+      "$\\frac{\\sqrt{3} + 1}{4}$",
+      "$\\frac{\\sqrt{3} + 1}{2}$",
+      "$\\frac{\\sqrt{6} + \\sqrt{2}}{4}$"
+    ],
+    "answer": 3,
+    "explanation": "$\\sin 105^\\circ = \\sin(60^\\circ + 45^\\circ) = \\frac{\\sqrt{3}}{2}\\cdot\\frac{1}{\\sqrt{2}} + \\frac{1}{2}\\cdot\\frac{1}{\\sqrt{2}} = \\frac{\\sqrt{6} + \\sqrt{2}}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The value of $\\cos^2 48^\\circ - \\sin^2 12^\\circ$ is",
+    "options": [
+      "$\\frac{\\sqrt{5} + 1}{8}$",
+      "$\\frac{\\sqrt{5} - 1}{8}$",
+      "$\\frac{\\sqrt{5} + 1}{4}$",
+      "$\\frac{1}{4}$"
+    ],
+    "answer": 0,
+    "explanation": "$\\cos^2 A - \\sin^2 B = \\cos(A + B)\\cos(A - B)$, so the value is $\\cos 60^\\circ \\cos 36^\\circ = \\frac{1}{2}\\cdot\\frac{\\sqrt{5} + 1}{4} = \\frac{\\sqrt{5} + 1}{8}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The value of $\\sin 10^\\circ \\sin 50^\\circ \\sin 70^\\circ$ is",
+    "options": [
+      "$\\frac{1}{4}$",
+      "$\\frac{\\sqrt{3}}{8}$",
+      "$\\frac{1}{8}$",
+      "$\\frac{1}{16}$"
+    ],
+    "answer": 2,
+    "explanation": "$\\sin\\theta \\sin(60^\\circ - \\theta)\\sin(60^\\circ + \\theta) = \\frac{1}{4}\\sin 3\\theta$; with $\\theta = 10^\\circ$ this is $\\frac{1}{4}\\sin 30^\\circ = \\frac{1}{8}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The value of $\\cos\\frac{\\pi}{7}\\cos\\frac{2\\pi}{7}\\cos\\frac{4\\pi}{7}$ is",
+    "options": [
+      "$\\frac{1}{8}$",
+      "$-\\frac{1}{8}$",
+      "$-\\frac{1}{4}$",
+      "$\\frac{1}{4}$"
+    ],
+    "answer": 1,
+    "explanation": "Multiplying and dividing by $2\\sin\\frac{\\pi}{7}$ three times gives $\\frac{\\sin\\frac{8\\pi}{7}}{8\\sin\\frac{\\pi}{7}}$, and $\\sin\\frac{8\\pi}{7} = -\\sin\\frac{\\pi}{7}$, so the product is $-\\frac{1}{8}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $\\tan\\theta = \\frac{3}{4}$ and $\\theta$ lies in the third quadrant, then $\\sin\\theta + \\cos\\theta$ equals",
+    "options": [
+      "$-\\frac{7}{5}$",
+      "$\\frac{7}{5}$",
+      "$-\\frac{1}{5}$",
+      "$\\frac{1}{5}$"
+    ],
+    "answer": 0,
+    "explanation": "In the third quadrant both sine and cosine are negative: $\\sin\\theta = -\\frac{3}{5}$, $\\cos\\theta = -\\frac{4}{5}$, so the sum is $-\\frac{7}{5}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The expression $\\frac{\\sin 2A}{1 + \\cos 2A}$ is equal to",
+    "options": [
+      "$\\cot A$",
+      "$\\sin A$",
+      "$2\\tan A$",
+      "$\\tan A$"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{\\sin 2A}{1 + \\cos 2A} = \\frac{2\\sin A\\cos A}{2\\cos^2 A} = \\tan A$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The least value of $\\sin^6 x + \\cos^6 x$ for real $x$ is",
+    "options": [
+      "$0$",
+      "$\\frac{1}{2}$",
+      "$\\frac{1}{8}$",
+      "$\\frac{1}{4}$"
+    ],
+    "answer": 3,
+    "explanation": "$\\sin^6 x + \\cos^6 x = 1 - 3\\sin^2 x\\cos^2 x = 1 - \\frac{3}{4}\\sin^2 2x$, which is least when $\\sin^2 2x = 1$, giving $\\frac{1}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The value of $\\cos 20^\\circ + \\cos 100^\\circ + \\cos 140^\\circ$ is",
+    "options": [
+      "$1$",
+      "$\\frac{1}{2}$",
+      "$-\\frac{1}{2}$",
+      "$0$"
+    ],
+    "answer": 3,
+    "explanation": "$\\cos 100^\\circ + \\cos 140^\\circ = 2\\cos 120^\\circ\\cos 20^\\circ = -\\cos 20^\\circ$, so the whole sum is $0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $A + B + C = \\pi$ and none of $A$, $B$, $C$ is a right angle, then $\\tan A + \\tan B + \\tan C$ equals",
+    "options": [
+      "$1$",
+      "$0$",
+      "$\\tan A \\tan B \\tan C$",
+      "$\\tan A \\tan B + \\tan B \\tan C + \\tan C \\tan A$"
+    ],
+    "answer": 2,
+    "explanation": "$\\tan(A + B) = -\\tan C$ gives $\\frac{\\tan A + \\tan B}{1 - \\tan A\\tan B} = -\\tan C$, which rearranges to $\\tan A + \\tan B + \\tan C = \\tan A\\tan B\\tan C$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $\\cos\\theta \\ne 0$, the expression $\\frac{\\cos 3\\theta}{\\cos\\theta}$ is equal to",
+    "options": [
+      "$2\\cos 2\\theta + 1$",
+      "$\\cos 2\\theta - 1$",
+      "$4\\cos 2\\theta - 3$",
+      "$2\\cos 2\\theta - 1$"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{\\cos 3\\theta}{\\cos\\theta} = 4\\cos^2\\theta - 3 = 2(1 + \\cos 2\\theta) - 3 = 2\\cos 2\\theta - 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The exact value of $\\sin 18^\\circ$ is",
+    "options": [
+      "$\\frac{\\sqrt{5} + 1}{4}$",
+      "$\\frac{\\sqrt{5} - 1}{2}$",
+      "$\\frac{\\sqrt{5} - 1}{4}$",
+      "$\\frac{\\sqrt{10 - 2\\sqrt{5}}}{4}$"
+    ],
+    "answer": 2,
+    "explanation": "With $\\theta = 18^\\circ$, $\\sin 2\\theta = \\cos 3\\theta$ leads to $4\\sin^2\\theta + 2\\sin\\theta - 1 = 0$, whose positive root is $\\sin 18^\\circ = \\frac{\\sqrt{5} - 1}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Ratios and Identities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For every real $x$, the expression $3(\\sin x - \\cos x)^4 + 6(\\sin x + \\cos x)^2 + 4(\\sin^6 x + \\cos^6 x)$ has the constant value",
+    "options": [
+      "$10$",
+      "$12$",
+      "$7$",
+      "$13$"
+    ],
+    "answer": 3,
+    "explanation": "With $t = \\sin 2x$: $3(1 - t)^2 + 6(1 + t) + 4\\left(1 - \\frac{3}{4}t^2\\right) = 3 - 6t + 3t^2 + 6 + 6t + 4 - 3t^2 = 13$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The general solution of $\\sqrt{3}\\cos x + \\sin x = \\sqrt{2}$ is ($n$ is any integer)",
+    "options": [
+      "$2n\\pi - \\frac{\\pi}{6} \\pm \\frac{\\pi}{4}$",
+      "$2n\\pi + \\frac{\\pi}{6} \\pm \\frac{\\pi}{4}$",
+      "$n\\pi + \\frac{\\pi}{6} \\pm \\frac{\\pi}{4}$",
+      "$2n\\pi \\pm \\frac{\\pi}{4}$"
+    ],
+    "answer": 1,
+    "explanation": "Dividing by 2: $\\cos\\left(x - \\frac{\\pi}{6}\\right) = \\frac{1}{\\sqrt{2}}$, so $x - \\frac{\\pi}{6} = 2n\\pi \\pm \\frac{\\pi}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The general solution of $\\tan x + \\cot x = 2$ is ($n$ is any integer)",
+    "options": [
+      "$2n\\pi + \\frac{\\pi}{4}$",
+      "$n\\pi - \\frac{\\pi}{4}$",
+      "$n\\pi + \\frac{\\pi}{4}$",
+      "$\\frac{n\\pi}{2} + \\frac{\\pi}{4}$"
+    ],
+    "answer": 2,
+    "explanation": "Putting $t = \\tan x$: $t + \\frac{1}{t} = 2$ gives $(t - 1)^2 = 0$, so $\\tan x = 1$ and $x = n\\pi + \\frac{\\pi}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The general solution of $2\\cos^2 x + 3\\sin x = 0$ is ($n$ is any integer)",
+    "options": [
+      "$n\\pi - (-1)^n \\frac{\\pi}{6}$",
+      "$n\\pi + (-1)^n \\frac{\\pi}{6}$",
+      "$2n\\pi - \\frac{\\pi}{6}$",
+      "$n\\pi + (-1)^n \\frac{\\pi}{3}$"
+    ],
+    "answer": 0,
+    "explanation": "$2(1 - \\sin^2 x) + 3\\sin x = 0$ gives $2\\sin^2 x - 3\\sin x - 2 = 0$, so $\\sin x = -\\frac{1}{2}$ (the root 2 is impossible) and $x = n\\pi + (-1)^n\\left(-\\frac{\\pi}{6}\\right)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The number of solutions of $\\tan x = \\sin x$ in the interval $[0, 2\\pi]$ is",
+    "options": [
+      "$2$",
+      "$5$",
+      "$3$",
+      "$1$"
+    ],
+    "answer": 2,
+    "explanation": "$\\tan x - \\sin x = \\sin x\\left(\\frac{1}{\\cos x} - 1\\right) = 0$ gives $\\sin x = 0$ or $\\cos x = 1$; in $[0, 2\\pi]$ these are $x = 0, \\pi, 2\\pi$, so there are 3 solutions."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The sum of all the solutions of $\\cos 2x + 3\\cos x + 2 = 0$ in the interval $[0, 2\\pi]$ is",
+    "options": [
+      "$3\\pi$",
+      "$2\\pi$",
+      "$4\\pi$",
+      "$\\frac{5\\pi}{3}$"
+    ],
+    "answer": 0,
+    "explanation": "$2\\cos^2 x + 3\\cos x + 1 = 0$ gives $\\cos x = -\\frac{1}{2}$ or $-1$, so $x = \\frac{2\\pi}{3}, \\pi, \\frac{4\\pi}{3}$, whose sum is $3\\pi$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The general solution of $\\sin x \\cos x = \\frac{1}{4}$ is ($n$ is any integer)",
+    "options": [
+      "$\\frac{n\\pi}{2} + (-1)^n \\frac{\\pi}{12}$",
+      "$n\\pi + (-1)^n \\frac{\\pi}{12}$",
+      "$\\frac{n\\pi}{2} + (-1)^n \\frac{\\pi}{6}$",
+      "$n\\pi \\pm \\frac{\\pi}{12}$"
+    ],
+    "answer": 0,
+    "explanation": "The equation is $\\sin 2x = \\frac{1}{2}$, so $2x = n\\pi + (-1)^n\\frac{\\pi}{6}$ and $x = \\frac{n\\pi}{2} + (-1)^n\\frac{\\pi}{12}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The smallest positive value of $x$ that satisfies $\\sec x - \\tan x = \\sqrt{3}$ is",
+    "options": [
+      "$\\frac{\\pi}{6}$",
+      "$\\frac{11\\pi}{6}$",
+      "$\\frac{5\\pi}{6}$",
+      "$\\frac{7\\pi}{6}$"
+    ],
+    "answer": 1,
+    "explanation": "The equation is $1 - \\sin x = \\sqrt{3}\\cos x$, i.e. $\\cos\\left(x - \\frac{\\pi}{6}\\right) = \\frac{1}{2}$, giving $x = \\frac{\\pi}{2}$ or $\\frac{11\\pi}{6}$ in $(0, 2\\pi]$; $\\sec x$ is undefined at $\\frac{\\pi}{2}$, so the answer is $\\frac{11\\pi}{6}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "How many values of $x$ in the interval $[0, \\pi]$ satisfy $\\cos x + \\cos 3x = 0$?",
+    "options": [
+      "$2$",
+      "$4$",
+      "$5$",
+      "$3$"
+    ],
+    "answer": 3,
+    "explanation": "$\\cos x + \\cos 3x = 2\\cos 2x\\cos x = 0$, so $x = \\frac{\\pi}{2}$ or $2x = \\frac{\\pi}{2}, \\frac{3\\pi}{2}$; the solutions are $\\frac{\\pi}{4}, \\frac{\\pi}{2}, \\frac{3\\pi}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Trigonometric Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The most general value of $\\theta$ that satisfies both $\\sin\\theta = -\\frac{1}{2}$ and $\\tan\\theta = \\frac{1}{\\sqrt{3}}$ is ($n$ is any integer)",
+    "options": [
+      "$n\\pi + \\frac{7\\pi}{6}$",
+      "$2n\\pi + \\frac{7\\pi}{6}$",
+      "$2n\\pi - \\frac{\\pi}{6}$",
+      "$2n\\pi + \\frac{5\\pi}{6}$"
+    ],
+    "answer": 1,
+    "explanation": "Sine negative and tangent positive puts $\\theta$ in the third quadrant, where the angle is $\\pi + \\frac{\\pi}{6} = \\frac{7\\pi}{6}$; adding whole turns gives $2n\\pi + \\frac{7\\pi}{6}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Inverse Trigonometric Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The principal value of $\\tan^{-1}\\left(\\tan\\frac{3\\pi}{4}\\right)$ is",
+    "options": [
+      "$\\frac{3\\pi}{4}$",
+      "$\\frac{\\pi}{4}$",
+      "$-\\frac{\\pi}{4}$",
+      "$-\\frac{3\\pi}{4}$"
+    ],
+    "answer": 2,
+    "explanation": "$\\tan\\frac{3\\pi}{4} = -1$, and the principal value of $\\tan^{-1}(-1)$, lying in $\\left(-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right)$, is $-\\frac{\\pi}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Inverse Trigonometric Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The value of $\\cos\\left(\\sin^{-1}\\frac{3}{5} + \\cos^{-1}\\frac{5}{13}\\right)$ is",
+    "options": [
+      "$-\\frac{16}{65}$",
+      "$\\frac{56}{65}$",
+      "$\\frac{16}{65}$",
+      "$-\\frac{33}{65}$"
+    ],
+    "answer": 0,
+    "explanation": "Let $\\sin\\alpha = \\frac{3}{5}$ ($\\cos\\alpha = \\frac{4}{5}$) and $\\cos\\beta = \\frac{5}{13}$ ($\\sin\\beta = \\frac{12}{13}$). Then $\\cos(\\alpha + \\beta) = \\frac{4}{5}\\cdot\\frac{5}{13} - \\frac{3}{5}\\cdot\\frac{12}{13} = -\\frac{16}{65}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Inverse Trigonometric Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $\\sin^{-1}x + \\sin^{-1}y = \\frac{2\\pi}{3}$, then $\\cos^{-1}x + \\cos^{-1}y$ equals",
+    "options": [
+      "$\\frac{2\\pi}{3}$",
+      "$\\frac{\\pi}{6}$",
+      "$\\frac{\\pi}{3}$",
+      "$\\pi$"
+    ],
+    "answer": 2,
+    "explanation": "Since $\\cos^{-1}t = \\frac{\\pi}{2} - \\sin^{-1}t$, the sum is $\\pi - \\frac{2\\pi}{3} = \\frac{\\pi}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Inverse Trigonometric Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The principal value of $\\cot^{-1}(-\\sqrt{3})$, taken in the interval $(0, \\pi)$, is",
+    "options": [
+      "$\\frac{5\\pi}{6}$",
+      "$-\\frac{\\pi}{6}$",
+      "$\\frac{\\pi}{6}$",
+      "$\\frac{2\\pi}{3}$"
+    ],
+    "answer": 0,
+    "explanation": "The angle in $(0, \\pi)$ with cotangent $-\\sqrt{3}$ is $\\pi - \\frac{\\pi}{6} = \\frac{5\\pi}{6}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Inverse Trigonometric Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The value of $\\tan^{-1}\\frac{1}{2} + \\tan^{-1}\\frac{1}{5} + \\tan^{-1}\\frac{1}{8}$ is",
+    "options": [
+      "$\\frac{\\pi}{3}$",
+      "$\\frac{\\pi}{4}$",
+      "$\\frac{\\pi}{2}$",
+      "$\\frac{\\pi}{6}$"
+    ],
+    "answer": 1,
+    "explanation": "$\\tan^{-1}\\frac{1}{2} + \\tan^{-1}\\frac{1}{5} = \\tan^{-1}\\frac{7/10}{9/10} = \\tan^{-1}\\frac{7}{9}$, and $\\tan^{-1}\\frac{7}{9} + \\tan^{-1}\\frac{1}{8} = \\tan^{-1}\\frac{65/72}{65/72} = \\tan^{-1}1 = \\frac{\\pi}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Inverse Trigonometric Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $\\cos^{-1}x - \\sin^{-1}x = \\frac{\\pi}{6}$, then $x$ equals",
+    "options": [
+      "$\\frac{\\sqrt{3}}{2}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{1}{\\sqrt{2}}$",
+      "$-\\frac{1}{2}$"
+    ],
+    "answer": 1,
+    "explanation": "Writing $\\cos^{-1}x = \\frac{\\pi}{2} - \\sin^{-1}x$: $\\frac{\\pi}{2} - 2\\sin^{-1}x = \\frac{\\pi}{6}$, so $\\sin^{-1}x = \\frac{\\pi}{6}$ and $x = \\frac{1}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Inverse Trigonometric Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The value of $\\sin\\left(\\frac{1}{2}\\cos^{-1}\\frac{1}{9}\\right)$ is",
+    "options": [
+      "$\\frac{\\sqrt{5}}{3}$",
+      "$\\frac{1}{3}$",
+      "$\\frac{2}{3}$",
+      "$\\frac{4}{9}$"
+    ],
+    "answer": 2,
+    "explanation": "Let $\\cos 2\\alpha = \\frac{1}{9}$ with $0 \\le \\alpha \\le \\frac{\\pi}{2}$. Then $\\sin^2\\alpha = \\frac{1 - \\cos 2\\alpha}{2} = \\frac{4}{9}$, so $\\sin\\alpha = \\frac{2}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Inverse Trigonometric Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For every negative real number $x$, the value of $\\tan^{-1}x + \\tan^{-1}\\frac{1}{x}$ (principal values) is",
+    "options": [
+      "$\\frac{\\pi}{2}$",
+      "$-\\frac{\\pi}{2}$",
+      "$0$",
+      "$\\pi$"
+    ],
+    "answer": 1,
+    "explanation": "For $x < 0$, $\\tan^{-1}\\frac{1}{x} = -\\frac{\\pi}{2} - \\tan^{-1}x$ (both angles lie in $\\left(-\\frac{\\pi}{2}, 0\\right)$), so the sum is $-\\frac{\\pi}{2}$; the value $\\frac{\\pi}{2}$ holds only for $x > 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Properties of Triangles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The angles $A$, $B$, $C$ of a triangle are in the ratio $1 : 2 : 3$. The sides $a : b : c$ are in the ratio",
+    "options": [
+      "$1 : 2 : 3$",
+      "$1 : \\sqrt{3} : 2$",
+      "$\\sqrt{3} : 1 : 2$",
+      "$1 : \\sqrt{2} : \\sqrt{3}$"
+    ],
+    "answer": 1,
+    "explanation": "The angles are $30^\\circ, 60^\\circ, 90^\\circ$, and by the sine rule $a : b : c = \\sin 30^\\circ : \\sin 60^\\circ : \\sin 90^\\circ = 1 : \\sqrt{3} : 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Properties of Triangles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a triangle $ABC$, $\\sin^2 A + \\sin^2 B = \\sin^2 C$. The triangle is",
+    "options": [
+      "right-angled at $C$",
+      "right-angled at $A$",
+      "equilateral",
+      "isosceles with $a = b$"
+    ],
+    "answer": 0,
+    "explanation": "By the sine rule the condition becomes $a^2 + b^2 = c^2$, so $\\cos C = \\frac{a^2 + b^2 - c^2}{2ab} = 0$ and $C = 90^\\circ$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Properties of Triangles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A triangle has sides 5, 12 and 13. The radius of its escribed circle that touches the side of length 13 is",
+    "options": [
+      "$2$",
+      "$10$",
+      "$\\frac{13}{2}$",
+      "$15$"
+    ],
+    "answer": 3,
+    "explanation": "$s = 15$ and $\\Delta = \\sqrt{15 \\cdot 10 \\cdot 3 \\cdot 2} = 30$, so the ex-radius opposite that side is $\\frac{\\Delta}{s - 13} = \\frac{30}{2} = 15$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Properties of Triangles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a triangle $ABC$, $b = \\sqrt{3}$, $c = 1$ and $A = 30^\\circ$. The angle $B$ is",
+    "options": [
+      "$60^\\circ$",
+      "$90^\\circ$",
+      "$30^\\circ$",
+      "$120^\\circ$"
+    ],
+    "answer": 3,
+    "explanation": "$a^2 = 3 + 1 - 2\\sqrt{3}\\cos 30^\\circ = 1$, so $a = 1 = c$ and $C = A = 30^\\circ$; hence $B = 180^\\circ - 60^\\circ = 120^\\circ$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Properties of Triangles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a triangle $ABC$, $a = 5$, $b = 6$ and $c = 7$. The value of $\\tan\\frac{A}{2}$ is",
+    "options": [
+      "$\\sqrt{6}$",
+      "$\\frac{2\\sqrt{6}}{7}$",
+      "$\\frac{1}{\\sqrt{6}}$",
+      "$\\frac{1}{\\sqrt{3}}$"
+    ],
+    "answer": 2,
+    "explanation": "$s = 9$, so $\\tan\\frac{A}{2} = \\sqrt{\\frac{(s - b)(s - c)}{s(s - a)}} = \\sqrt{\\frac{3 \\cdot 2}{9 \\cdot 4}} = \\frac{1}{\\sqrt{6}}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Properties of Triangles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The circumradius of the triangle whose sides are 7, 24 and 25 is",
+    "options": [
+      "$12$",
+      "$\\frac{25}{2}$",
+      "$7$",
+      "$\\frac{25}{4}$"
+    ],
+    "answer": 1,
+    "explanation": "$7^2 + 24^2 = 25^2$, so the triangle is right-angled and the hypotenuse 25 is a diameter of the circumcircle; $R = \\frac{25}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Properties of Triangles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "How many different triangles $ABC$ have $A = 30^\\circ$, $a = 5$ and $b = 8$?",
+    "options": [
+      "$1$",
+      "$0$",
+      "$3$",
+      "$2$"
+    ],
+    "answer": 3,
+    "explanation": "$\\sin B = \\frac{b\\sin A}{a} = \\frac{4}{5} < 1$ and $b > a$, so $B$ may be acute or obtuse ($B \\approx 53^\\circ$ or $127^\\circ$); both leave room for $C$, giving 2 triangles."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Properties of Triangles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For the triangle with sides $a = 3$, $b = 4$ and $c = 5$, the value of $\\cos A + \\cos B + \\cos C$ is",
+    "options": [
+      "$\\frac{7}{5}$",
+      "$\\frac{3}{2}$",
+      "$1$",
+      "$\\frac{6}{5}$"
+    ],
+    "answer": 0,
+    "explanation": "The triangle is right-angled at $C$, so $\\cos A = \\frac{4}{5}$, $\\cos B = \\frac{3}{5}$ and $\\cos C = 0$; the sum is $\\frac{7}{5}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Properties of Triangles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a triangle $ABC$, $a = 2$, $A = 45^\\circ$ and $B = 60^\\circ$. The area of the triangle is (in square units)",
+    "options": [
+      "$3 + \\sqrt{3}$",
+      "$\\frac{3 - \\sqrt{3}}{2}$",
+      "$\\frac{3 + \\sqrt{3}}{2}$",
+      "$\\sqrt{3} + 1$"
+    ],
+    "answer": 2,
+    "explanation": "$C = 75^\\circ$ and $b = \\frac{2\\sin 60^\\circ}{\\sin 45^\\circ} = \\sqrt{6}$, so the area is $\\frac{1}{2}ab\\sin C = \\sqrt{6}\\cdot\\frac{\\sqrt{6} + \\sqrt{2}}{4} = \\frac{3 + \\sqrt{3}}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Heights and Distances",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The shadow of a vertical pole on level ground is $\\sqrt{3}$ times the height of the pole. The angle of elevation of the sun is",
+    "options": [
+      "$60^\\circ$",
+      "$45^\\circ$",
+      "$15^\\circ$",
+      "$30^\\circ$"
+    ],
+    "answer": 3,
+    "explanation": "$\\tan\\theta = \\frac{h}{\\sqrt{3}h} = \\frac{1}{\\sqrt{3}}$, so $\\theta = 30^\\circ$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Heights and Distances",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "From the top of a building 12 m high, the angle of elevation of the top of a tower is $60^\\circ$ and the angle of depression of its foot is $30^\\circ$. The height of the tower is (in metres)",
+    "options": [
+      "$36$",
+      "$24$",
+      "$48$",
+      "$12 + 4\\sqrt{3}$"
+    ],
+    "answer": 2,
+    "explanation": "The horizontal distance is $\\frac{12}{\\tan 30^\\circ} = 12\\sqrt{3}$ m; the part of the tower above the roof level is $12\\sqrt{3}\\tan 60^\\circ = 36$ m, so the height is $36 + 12 = 48$ m."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Heights and Distances",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "From a point 20 m above the surface of a still lake, the angle of elevation of a cloud is $30^\\circ$ and the angle of depression of its reflection in the lake is $60^\\circ$. The height of the cloud above the lake is (in metres)",
+    "options": [
+      "$60$",
+      "$20\\sqrt{3}$",
+      "$30$",
+      "$40$"
+    ],
+    "answer": 3,
+    "explanation": "If the cloud is $H$ m high and $d$ m away horizontally, $H - 20 = \\frac{d}{\\sqrt{3}}$ and $H + 20 = \\sqrt{3}d$; dividing, $\\frac{H + 20}{H - 20} = 3$, so $H = 40$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Heights and Distances",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A car moves at a steady speed along a straight road towards the foot of a tower. Its angle of depression from the top of the tower changes from $30^\\circ$ to $60^\\circ$ in 10 minutes. The further time it takes to reach the foot of the tower is",
+    "options": [
+      "10 minutes",
+      "5 minutes",
+      "15 minutes",
+      "$10\\sqrt{3}$ minutes"
+    ],
+    "answer": 1,
+    "explanation": "With tower height $h$, the distances are $\\sqrt{3}h$ and $\\frac{h}{\\sqrt{3}}$; the car covers $\\frac{2h}{\\sqrt{3}}$ in 10 minutes, so the remaining $\\frac{h}{\\sqrt{3}}$ takes 5 minutes."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Heights and Distances",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The angles of elevation of the top of a tower from two points on level ground, 4 m and 9 m from its foot on the same straight line, are complementary. The height of the tower is (in metres)",
+    "options": [
+      "$\\frac{13}{2}$",
+      "$6$",
+      "$5$",
+      "$36$"
+    ],
+    "answer": 1,
+    "explanation": "If the angles are $\\theta$ and $90^\\circ - \\theta$, then $\\tan\\theta = \\frac{h}{4}$ and $\\cot\\theta = \\frac{h}{9}$; multiplying, $\\frac{h^2}{36} = 1$, so $h = 6$ m."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Heights and Distances",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A balloon rises vertically. From a point on level ground 100 m from the spot directly below it, its angle of elevation changes from $45^\\circ$ to $60^\\circ$. The distance the balloon rose is (in metres)",
+    "options": [
+      "$100(\\sqrt{3} + 1)$",
+      "$100(\\sqrt{3} - 1)$",
+      "$\\frac{200}{\\sqrt{3}}$",
+      "$50(\\sqrt{3} - 1)$"
+    ],
+    "answer": 1,
+    "explanation": "The heights are $100\\tan 45^\\circ = 100$ m and $100\\tan 60^\\circ = 100\\sqrt{3}$ m, so the rise is $100(\\sqrt{3} - 1)$ m."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Straight Lines",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The inclination (angle with the positive $x$-axis) of the line $\\sqrt{3}x - y + 4 = 0$ is",
+    "options": [
+      "$30^\\circ$",
+      "$60^\\circ$",
+      "$120^\\circ$",
+      "$150^\\circ$"
+    ],
+    "answer": 1,
+    "explanation": "The slope is $\\sqrt{3} = \\tan 60^\\circ$, so the inclination is $60^\\circ$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Straight Lines",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The centroid of the triangle with vertices $(2, -1)$, $(5, 4)$ and $(-1, 3)$ is",
+    "options": [
+      "$(3, 3)$",
+      "$(2, 1)$",
+      "$(1, 2)$",
+      "$(2, 2)$"
+    ],
+    "answer": 3,
+    "explanation": "Centroid $= \\left(\\frac{2 + 5 - 1}{3}, \\frac{-1 + 4 + 3}{3}\\right) = (2, 2)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Straight Lines",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The foot of the perpendicular drawn from the point $(1, 2)$ to the line $x + y + 1 = 0$ is",
+    "options": [
+      "$(-3, -2)$",
+      "$(0, -1)$",
+      "$(-1, 0)$",
+      "$(-2, 1)$"
+    ],
+    "answer": 2,
+    "explanation": "The foot is $(1, 2) - \\frac{1 + 2 + 1}{1^2 + 1^2}(1, 1) = (1, 2) - 2(1, 1) = (-1, 0)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Straight Lines",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The equation of the straight line through $(2, -1)$ that makes an angle of $135^\\circ$ with the positive $x$-axis is",
+    "options": [
+      "$x - y - 3 = 0$",
+      "$x + y + 1 = 0$",
+      "$x + y - 1 = 0$",
+      "$x - y + 3 = 0$"
+    ],
+    "answer": 2,
+    "explanation": "The slope is $\\tan 135^\\circ = -1$, so $y + 1 = -(x - 2)$, that is $x + y - 1 = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Straight Lines",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The perpendicular from the origin to a line has length 4 and makes an angle of $120^\\circ$ with the positive $x$-axis. The equation of the line is",
+    "options": [
+      "$\\sqrt{3}x - y + 8 = 0$",
+      "$x - \\sqrt{3}y - 8 = 0$",
+      "$x + \\sqrt{3}y - 8 = 0$",
+      "$x - \\sqrt{3}y + 8 = 0$"
+    ],
+    "answer": 3,
+    "explanation": "The normal form is $x\\cos 120^\\circ + y\\sin 120^\\circ = 4$, i.e. $-\\frac{x}{2} + \\frac{\\sqrt{3}}{2}y = 4$, or $x - \\sqrt{3}y + 8 = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Straight Lines",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The lines $3x + y - 2 = 0$, $kx + 2y - 3 = 0$ and $2x - y - 3 = 0$ pass through one point. The value of $k$ is",
+    "options": [
+      "$3$",
+      "$5$",
+      "$-5$",
+      "$1$"
+    ],
+    "answer": 1,
+    "explanation": "The first and third lines meet at $(1, -1)$. Putting this in the second: $k - 2 - 3 = 0$, so $k = 5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Straight Lines",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The orthocentre of the triangle with vertices $(0, 0)$, $(6, 0)$ and $(4, 4)$ is",
+    "options": [
+      "$\\left(\\frac{10}{3}, \\frac{4}{3}\\right)$",
+      "$(4, 2)$",
+      "$(3, 1)$",
+      "$(4, 0)$"
+    ],
+    "answer": 1,
+    "explanation": "The altitude from $(4, 4)$ is $x = 4$. The side through $(6, 0)$ and $(4, 4)$ has slope $-2$, so the altitude from the origin is $y = \\frac{x}{2}$. They meet at $(4, 2)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Straight Lines",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The incentre of the triangle with vertices $(0, 0)$, $(3, 0)$ and $(0, 4)$ is",
+    "options": [
+      "$\\left(1, \\frac{4}{3}\\right)$",
+      "$\\left(\\frac{3}{2}, 2\\right)$",
+      "$(1, 1)$",
+      "$(1, 2)$"
+    ],
+    "answer": 2,
+    "explanation": "The sides opposite $(0, 0)$, $(3, 0)$, $(0, 4)$ are 5, 4, 3, so the incentre is $\\left(\\frac{5\\cdot 0 + 4\\cdot 3 + 3\\cdot 0}{12}, \\frac{5\\cdot 0 + 4\\cdot 0 + 3\\cdot 4}{12}\\right) = (1, 1)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Straight Lines",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The joint equation of the pair of lines through the origin perpendicular to the lines $x^2 - 5xy + 6y^2 = 0$ is",
+    "options": [
+      "$6x^2 + 5xy + y^2 = 0$",
+      "$6x^2 - 5xy + y^2 = 0$",
+      "$x^2 + 5xy + 6y^2 = 0$",
+      "$6x^2 + 5xy - y^2 = 0$"
+    ],
+    "answer": 0,
+    "explanation": "The given lines are $x = 2y$ and $x = 3y$ (slopes $\\frac{1}{2}$, $\\frac{1}{3}$). The perpendicular lines have slopes $-2$ and $-3$: $(y + 2x)(y + 3x) = 0$, i.e. $6x^2 + 5xy + y^2 = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Straight Lines",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The point of intersection of the pair of straight lines $x^2 - y^2 + 2y - 1 = 0$ is",
+    "options": [
+      "$(1, 0)$",
+      "$(0, -1)$",
+      "$(1, 1)$",
+      "$(0, 1)$"
+    ],
+    "answer": 3,
+    "explanation": "$x^2 - (y - 1)^2 = 0$ gives the lines $x = y - 1$ and $x = 1 - y$, which meet where $x = 0$, $y = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Straight Lines",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The sum of the slopes of the lines represented by $x^2 + kxy - 3y^2 = 0$ is twice their product. The value of $k$ is",
+    "options": [
+      "$-2$",
+      "$2$",
+      "$-6$",
+      "$6$"
+    ],
+    "answer": 0,
+    "explanation": "With $y = mx$: $3m^2 - km - 1 = 0$, so the sum of slopes is $\\frac{k}{3}$ and the product is $-\\frac{1}{3}$. Then $\\frac{k}{3} = -\\frac{2}{3}$ gives $k = -2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Straight Lines",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The area of the triangle formed by the line $3x - 4y + 24 = 0$ and the coordinate axes is (in square units)",
+    "options": [
+      "$48$",
+      "$12$",
+      "$14$",
+      "$24$"
+    ],
+    "answer": 3,
+    "explanation": "The intercepts are $-8$ on the $x$-axis and $6$ on the $y$-axis, so the area is $\\frac{1}{2}\\cdot 8\\cdot 6 = 24$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Circle",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The curve given by $x = 3 + 5\\cos\\theta$, $y = -2 + 5\\sin\\theta$ is the circle",
+    "options": [
+      "$x^2 + y^2 - 6x + 4y - 12 = 0$",
+      "$x^2 + y^2 + 6x - 4y - 12 = 0$",
+      "$x^2 + y^2 - 6x + 4y - 25 = 0$",
+      "$x^2 + y^2 - 6x + 4y + 8 = 0$"
+    ],
+    "answer": 0,
+    "explanation": "$(x - 3)^2 + (y + 2)^2 = 25(\\cos^2\\theta + \\sin^2\\theta) = 25$, which expands to $x^2 + y^2 - 6x + 4y - 12 = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Circle",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The circle concentric with $x^2 + y^2 - 4x + 6y - 3 = 0$ and passing through the point $(-1, 1)$ is",
+    "options": [
+      "$x^2 + y^2 - 4x + 6y + 12 = 0$",
+      "$x^2 + y^2 + 4x - 6y - 12 = 0$",
+      "$x^2 + y^2 - 4x + 6y - 9 = 0$",
+      "$x^2 + y^2 - 4x + 6y - 12 = 0$"
+    ],
+    "answer": 3,
+    "explanation": "The centre is $(2, -3)$ and $r^2 = (-1 - 2)^2 + (1 + 3)^2 = 25$, so $(x - 2)^2 + (y + 3)^2 = 25$, i.e. $x^2 + y^2 - 4x + 6y - 12 = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Circle",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Tangents are drawn from the point $(2, 3)$ to the circle $x^2 + y^2 = 4$. The equation of the chord joining their points of contact is",
+    "options": [
+      "$2x + 3y = 4$",
+      "$3x + 2y = 4$",
+      "$2x + 3y = 13$",
+      "$2x - 3y = 4$"
+    ],
+    "answer": 0,
+    "explanation": "The chord of contact from $(x_1, y_1)$ to $x^2 + y^2 = a^2$ is $xx_1 + yy_1 = a^2$, here $2x + 3y = 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Circle",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The tangents to the circle $x^2 + y^2 = 9$ that have slope 2 are",
+    "options": [
+      "$y = 2x \\pm 3$",
+      "$y = 2x \\pm \\sqrt{5}$",
+      "$y = 2x \\pm 9$",
+      "$y = 2x \\pm 3\\sqrt{5}$"
+    ],
+    "answer": 3,
+    "explanation": "$y = mx + c$ touches $x^2 + y^2 = a^2$ when $c^2 = a^2(1 + m^2) = 9 \\cdot 5 = 45$, so $c = \\pm 3\\sqrt{5}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Circle",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The circles $x^2 + y^2 - 4x + 2y + k = 0$ and $x^2 + y^2 + 6x - 8y + 3 = 0$ cut each other orthogonally. The value of $k$ is",
+    "options": [
+      "$-17$",
+      "$23$",
+      "$-23$",
+      "$-20$"
+    ],
+    "answer": 2,
+    "explanation": "Orthogonality needs $2g_1g_2 + 2f_1f_2 = c_1 + c_2$: $2(-2)(3) + 2(1)(-4) = k + 3$, so $-20 = k + 3$ and $k = -23$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Circle",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The length of the common chord of the circles $x^2 + y^2 = 16$ and $x^2 + y^2 - 6x = 0$ is",
+    "options": [
+      "$\\frac{8\\sqrt{5}}{3}$",
+      "$\\frac{4\\sqrt{5}}{3}$",
+      "$\\frac{16}{3}$",
+      "$\\frac{8}{3}$"
+    ],
+    "answer": 0,
+    "explanation": "Subtracting, the common chord is $6x = 16$, i.e. $x = \\frac{8}{3}$. Then $y^2 = 16 - \\frac{64}{9} = \\frac{80}{9}$, so the chord length is $2\\cdot\\frac{4\\sqrt{5}}{3} = \\frac{8\\sqrt{5}}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Circle",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The equation of the chord of the circle $x^2 + y^2 = 25$ whose mid-point is $(2, 1)$ is",
+    "options": [
+      "$x + 2y = 4$",
+      "$2x + y = 5$",
+      "$x - 2y = 0$",
+      "$2x + y = 25$"
+    ],
+    "answer": 1,
+    "explanation": "The chord is perpendicular to the radius through $(2, 1)$, whose slope is $\\frac{1}{2}$; so its slope is $-2$ and $y - 1 = -2(x - 2)$, i.e. $2x + y = 5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Circle",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The greatest distance of the point $(5, -1)$ from the points of the circle $x^2 + y^2 - 2x - 4y - 4 = 0$ is",
+    "options": [
+      "$2$",
+      "$5$",
+      "$8$",
+      "$11$"
+    ],
+    "answer": 2,
+    "explanation": "The centre is $(1, 2)$ and the radius 3. The point is $\\sqrt{16 + 9} = 5$ from the centre, so the greatest distance is $5 + 3 = 8$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Circle",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The number of common tangents of the circles $x^2 + y^2 = 4$ and $x^2 + y^2 - 8x + 12 = 0$ is",
+    "options": [
+      "$3$",
+      "$2$",
+      "$4$",
+      "$1$"
+    ],
+    "answer": 0,
+    "explanation": "The centres are $(0, 0)$ and $(4, 0)$ with radii 2 and 2. The distance between centres, 4, equals the sum of the radii, so the circles touch externally and have 3 common tangents."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Circle",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A circle touches the $y$-axis at the point $(0, 3)$ and passes through the point $(1, 0)$. Its equation is",
+    "options": [
+      "$x^2 + y^2 - 6x - 10y + 9 = 0$",
+      "$x^2 + y^2 - 10x - 6y + 9 = 0$",
+      "$x^2 + y^2 - 10x - 6y + 25 = 0$",
+      "$x^2 + y^2 + 10x - 6y + 9 = 0$"
+    ],
+    "answer": 1,
+    "explanation": "The centre is $(h, 3)$ with radius $|h|$. Then $(1 - h)^2 + 9 = h^2$ gives $h = 5$, so $(x - 5)^2 + (y - 3)^2 = 25$, i.e. $x^2 + y^2 - 10x - 6y + 9 = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The focus of the parabola $x^2 - 4x - 8y + 12 = 0$ is",
+    "options": [
+      "$(2, 1)$",
+      "$(2, 3)$",
+      "$(2, -1)$",
+      "$(4, 1)$"
+    ],
+    "answer": 1,
+    "explanation": "$(x - 2)^2 = 8(y - 1)$: vertex $(2, 1)$ and $4a = 8$, $a = 2$, with the axis vertical and the curve opening upward, so the focus is $(2, 1 + 2) = (2, 3)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The parabola whose focus is $(0, -2)$ and whose directrix is $y = 2$ has the equation",
+    "options": [
+      "$x^2 = 8y$",
+      "$x^2 = -8y$",
+      "$y^2 = -8x$",
+      "$x^2 = -4y$"
+    ],
+    "answer": 1,
+    "explanation": "A point $(x, y)$ on it satisfies $x^2 + (y + 2)^2 = (y - 2)^2$, which simplifies to $x^2 = -8y$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The equation of the tangent to the parabola $y^2 = 12x$ at the point $(3, 6)$ is",
+    "options": [
+      "$x - y + 3 = 0$",
+      "$x + y - 9 = 0$",
+      "$2x - y = 0$",
+      "$x - 2y + 9 = 0$"
+    ],
+    "answer": 0,
+    "explanation": "The tangent at $(x_1, y_1)$ to $y^2 = 4ax$ is $yy_1 = 2a(x + x_1)$: $6y = 6(x + 3)$, i.e. $x - y + 3 = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "One end of a focal chord of the parabola $y^2 = 8x$ is $(8, 8)$. The other end is",
+    "options": [
+      "$\\left(\\frac{1}{2}, -2\\right)$",
+      "$(2, -4)$",
+      "$(8, -8)$",
+      "$\\left(\\frac{1}{2}, 2\\right)$"
+    ],
+    "answer": 0,
+    "explanation": "Here $a = 2$ and $(8, 8) = (at^2, 2at)$ with $t = 2$. The ends of a focal chord have $t_1t_2 = -1$, so $t_2 = -\\frac{1}{2}$, giving $\\left(\\frac{1}{2}, -2\\right)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The ends of the latus rectum of the parabola $x^2 = 16y$ are",
+    "options": [
+      "$(\\pm 4, 4)$",
+      "$(4, \\pm 8)$",
+      "$(\\pm 8, 4)$",
+      "$(\\pm 8, -4)$"
+    ],
+    "answer": 2,
+    "explanation": "Here $4a = 16$, $a = 4$; the focus is $(0, 4)$ and the latus rectum is the chord $y = 4$, meeting the curve where $x^2 = 64$, at $(\\pm 8, 4)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The centre of the ellipse $4x^2 + 9y^2 - 16x + 18y - 11 = 0$ is",
+    "options": [
+      "$(-2, 1)$",
+      "$(4, -2)$",
+      "$(2, -1)$",
+      "$(2, 1)$"
+    ],
+    "answer": 2,
+    "explanation": "Completing squares: $4(x - 2)^2 + 9(y + 1)^2 = 11 + 16 + 9 = 36$, so the centre is $(2, -1)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The directrices of the ellipse $\\frac{x^2}{9} + \\frac{y^2}{25} = 1$ are",
+    "options": [
+      "$y = \\pm\\frac{25}{4}$",
+      "$x = \\pm\\frac{25}{4}$",
+      "$y = \\pm\\frac{9}{4}$",
+      "$y = \\pm 4$"
+    ],
+    "answer": 0,
+    "explanation": "The major axis is along the $y$-axis with semi-major axis 5 and $e = \\sqrt{1 - \\frac{9}{25}} = \\frac{4}{5}$; the directrices are $y = \\pm\\frac{5}{e} = \\pm\\frac{25}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For every point on the ellipse $\\frac{x^2}{49} + \\frac{y^2}{24} = 1$, the sum of its distances from the two foci is",
+    "options": [
+      "$10$",
+      "$7$",
+      "$14$",
+      "$4\\sqrt{6}$"
+    ],
+    "answer": 2,
+    "explanation": "The sum of the focal distances of any point of an ellipse equals the major axis $2a = 2 \\cdot 7 = 14$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The line $y = x + c$ touches the ellipse $\\frac{x^2}{16} + \\frac{y^2}{9} = 1$ when $c$ equals",
+    "options": [
+      "$\\pm 5$",
+      "$\\pm 7$",
+      "$\\pm\\sqrt{7}$",
+      "$\\pm 3$"
+    ],
+    "answer": 0,
+    "explanation": "$y = mx + c$ touches $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$ when $c^2 = a^2m^2 + b^2 = 16 + 9 = 25$, so $c = \\pm 5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The major axis of an ellipse is twice as long as its minor axis. Its eccentricity is",
+    "options": [
+      "$\\frac{1}{2}$",
+      "$\\frac{1}{\\sqrt{2}}$",
+      "$\\frac{\\sqrt{5}}{2}$",
+      "$\\frac{\\sqrt{3}}{2}$"
+    ],
+    "answer": 3,
+    "explanation": "With $a = 2b$: $e = \\sqrt{1 - \\frac{b^2}{a^2}} = \\sqrt{1 - \\frac{1}{4}} = \\frac{\\sqrt{3}}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The asymptotes of the hyperbola $\\frac{x^2}{16} - \\frac{y^2}{9} = 1$ are",
+    "options": [
+      "$4x \\pm 3y = 0$",
+      "$9x \\pm 16y = 0$",
+      "$3x \\pm 4y = 0$",
+      "$16x \\pm 9y = 0$"
+    ],
+    "answer": 2,
+    "explanation": "The asymptotes of $\\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1$ are $y = \\pm\\frac{b}{a}x$, here $y = \\pm\\frac{3}{4}x$, i.e. $3x \\pm 4y = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The eccentricity of the hyperbola $\\frac{y^2}{9} - \\frac{x^2}{16} = 1$ is",
+    "options": [
+      "$\\frac{5}{4}$",
+      "$\\frac{4}{3}$",
+      "$\\frac{5}{3}$",
+      "$\\frac{\\sqrt{7}}{3}$"
+    ],
+    "answer": 2,
+    "explanation": "The transverse axis is along the $y$-axis with $a^2 = 9$ and $b^2 = 16$, so $e = \\sqrt{1 + \\frac{16}{9}} = \\frac{5}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The foci of the hyperbola $9x^2 - 16y^2 - 18x - 64y - 199 = 0$ are",
+    "options": [
+      "$(6, 2)$ and $(-4, 2)$",
+      "$(6, -2)$ and $(-4, -2)$",
+      "$(1, 3)$ and $(1, -7)$",
+      "$(1 + \\sqrt{7}, -2)$ and $(1 - \\sqrt{7}, -2)$"
+    ],
+    "answer": 1,
+    "explanation": "Completing squares: $\\frac{(x - 1)^2}{16} - \\frac{(y + 2)^2}{9} = 1$, with centre $(1, -2)$ and $c = \\sqrt{16 + 9} = 5$ along the $x$-direction, so the foci are $(1 \\pm 5, -2)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Conic Sections",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The line $y = 2x + c$ is a tangent to the hyperbola $\\frac{x^2}{9} - \\frac{y^2}{4} = 1$ when $c$ equals",
+    "options": [
+      "$\\pm 2\\sqrt{10}$",
+      "$\\pm 4\\sqrt{2}$",
+      "$\\pm 4$",
+      "$\\pm 2\\sqrt{2}$"
+    ],
+    "answer": 1,
+    "explanation": "$y = mx + c$ touches $\\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1$ when $c^2 = a^2m^2 - b^2 = 9 \\cdot 4 - 4 = 32$, so $c = \\pm 4\\sqrt{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A line makes angles $\\alpha$, $\\beta$ and $\\gamma$ with the positive coordinate axes. The value of $\\sin^2\\alpha + \\sin^2\\beta + \\sin^2\\gamma$ is",
+    "options": [
+      "$1$",
+      "$3$",
+      "$0$",
+      "$2$"
+    ],
+    "answer": 3,
+    "explanation": "$\\sin^2\\alpha + \\sin^2\\beta + \\sin^2\\gamma = 3 - (\\cos^2\\alpha + \\cos^2\\beta + \\cos^2\\gamma) = 3 - 1 = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The direction ratios of a line perpendicular to both the lines with direction ratios $1, 2, 3$ and $2, -1, 1$ are",
+    "options": [
+      "$1, -1, 1$",
+      "$7, 5, -5$",
+      "$-1, 1, 1$",
+      "$1, 1, -1$"
+    ],
+    "answer": 3,
+    "explanation": "The required direction is $(1, 2, 3) \\times (2, -1, 1) = (2 + 3, 6 - 1, -1 - 4) = (5, 5, -5)$, proportional to $1, 1, -1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The line $\\frac{x - 1}{2} = \\frac{y - 2}{-1} = \\frac{z + 1}{1}$ meets the plane $x + y + z = 8$ at the point",
+    "options": [
+      "$(7, -1, 2)$",
+      "$(3, 1, 0)$",
+      "$(5, 0, 1)$",
+      "$(9, -2, 3)$"
+    ],
+    "answer": 0,
+    "explanation": "A general point of the line is $(1 + 2t, 2 - t, -1 + t)$. Substituting: $2 + 2t = 8$, so $t = 3$ and the point is $(7, -1, 2)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The angle between the line $\\frac{x - 1}{1} = \\frac{y + 2}{1} = \\frac{z}{2}$ and the plane $2x - y + z = 5$ is",
+    "options": [
+      "$30^\\circ$",
+      "$60^\\circ$",
+      "$45^\\circ$",
+      "$90^\\circ$"
+    ],
+    "answer": 0,
+    "explanation": "$\\sin\\phi = \\frac{|1\\cdot 2 + 1\\cdot(-1) + 2\\cdot 1|}{\\sqrt{6}\\sqrt{6}} = \\frac{3}{6} = \\frac{1}{2}$, so $\\phi = 30^\\circ$ (the angle with the normal is $60^\\circ$)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The equation of the plane through the point $(1, 2, 3)$ parallel to the plane $2x - 3y + z = 7$ is",
+    "options": [
+      "$2x - 3y + z - 1 = 0$",
+      "$2x - 3y + z + 1 = 0$",
+      "$2x - 3y + z - 7 = 0$",
+      "$2x - 3y + z + 7 = 0$"
+    ],
+    "answer": 1,
+    "explanation": "A parallel plane is $2x - 3y + z + d = 0$; through $(1, 2, 3)$: $2 - 6 + 3 + d = 0$, so $d = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The perpendicular distance of the point $(4, 1, 9)$ from the line $\\frac{x}{2} = \\frac{y - 2}{3} = \\frac{z - 3}{4}$ is",
+    "options": [
+      "$2\\sqrt{5}$",
+      "$\\sqrt{29}$",
+      "$2\\sqrt{6}$",
+      "$6$"
+    ],
+    "answer": 2,
+    "explanation": "For the point $(2t, 2 + 3t, 3 + 4t)$, the join to $(4, 1, 9)$ is $(2t - 4, 3t + 1, 4t - 6)$; perpendicularity gives $29t - 29 = 0$, so the foot is $(2, 5, 7)$ and the distance is $\\sqrt{4 + 16 + 4} = 2\\sqrt{6}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The sum of the intercepts that the plane $2x + 3y - 4z = 12$ cuts off on the three coordinate axes is",
+    "options": [
+      "$13$",
+      "$7$",
+      "$1$",
+      "$10$"
+    ],
+    "answer": 1,
+    "explanation": "In intercept form $\\frac{x}{6} + \\frac{y}{4} + \\frac{z}{-3} = 1$, so the sum is $6 + 4 - 3 = 7$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The equation of the plane through the line of intersection of the planes $x + y + z = 6$ and $2x + 3y + 4z + 5 = 0$ and through the point $(1, 1, 1)$ is",
+    "options": [
+      "$20x + 23y + 26z - 69 = 0$",
+      "$x + y + z - 3 = 0$",
+      "$8x + 5y + 2z - 99 = 0$",
+      "$20x + 23y + 26z + 69 = 0$"
+    ],
+    "answer": 0,
+    "explanation": "Take $(x + y + z - 6) + \\lambda(2x + 3y + 4z + 5) = 0$. At $(1, 1, 1)$: $-3 + 14\\lambda = 0$, so $\\lambda = \\frac{3}{14}$, giving $20x + 23y + 26z - 69 = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The projection of the line segment joining $P(1, 2, 3)$ and $Q(3, 4, 5)$ on a line with direction ratios $2, -1, 2$ is",
+    "options": [
+      "$2$",
+      "$6$",
+      "$2\\sqrt{3}$",
+      "$\\frac{4}{3}$"
+    ],
+    "answer": 0,
+    "explanation": "The direction cosines are $\\frac{2}{3}, -\\frac{1}{3}, \\frac{2}{3}$ and $\\vec{PQ} = (2, 2, 2)$, so the projection is $\\frac{4 - 2 + 4}{3} = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "3D Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The line $\\frac{x - 1}{2} = \\frac{y + 3}{k} = \\frac{z - 2}{-4}$ is perpendicular to the plane $x - 3y - 2z = 5$. The value of $k$ is",
+    "options": [
+      "$6$",
+      "$-\\frac{3}{2}$",
+      "$3$",
+      "$-6$"
+    ],
+    "answer": 3,
+    "explanation": "The line must be parallel to the normal $(1, -3, -2)$: $\\frac{2}{1} = \\frac{k}{-3} = \\frac{-4}{-2}$, so $k = -6$."
+  }
+]

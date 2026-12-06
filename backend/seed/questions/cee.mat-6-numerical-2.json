@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "mat",
+    "topic": "Arithmetic Reasoning",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A hall has 15 rows of seats. The front row has 10 seats and every row behind it has 2 seats more than the row in front. How many seats are in the hall?",
+    "options": [
+      "360",
+      "340",
+      "380",
+      "300"
+    ],
+    "answer": 0,
+    "explanation": "The rows hold 10, 12, ..., 38 seats. Their total is $\\frac{15}{2}(10 + 38) = 360$."
+  },
+  {
+    "subject": "mat",
+    "topic": "Arithmetic Reasoning",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "When a teacher gives 5 sweets to each child in a group, 3 sweets are left over. To give each child 6 sweets she would need 4 more sweets. How many sweets does she have?",
+    "options": [
+      "35",
+      "38",
+      "42",
+      "41"
+    ],
+    "answer": 1,
+    "explanation": "If there are c children, $5c + 3 = 6c - 4$, so c = 7 and the sweets number $5 \\times 7 + 3 = 38$."
+  },
+  {
+    "subject": "mat",
+    "topic": "Arithmetic Reasoning",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Ram has twice as many marbles as Shyam. If Ram gives 10 marbles to Shyam, they will have the same number. How many marbles do the two have together?",
+    "options": [
+      "40",
+      "30",
+      "50",
+      "60"
+    ],
+    "answer": 3,
+    "explanation": "Let Shyam have s, so Ram has 2s. Then $2s - 10 = s + 10$ gives s = 20, and together they have 20 + 40 = 60."
+  },
+  {
+    "subject": "mat",
+    "topic": "Arithmetic Reasoning",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "At the first stop half the passengers get off a bus and 10 get on. At the second stop half of those on board get off and 8 get on. There are now 28 passengers. How many were on the bus at the start?",
+    "options": [
+      "56",
+      "60",
+      "72",
+      "40"
+    ],
+    "answer": 1,
+    "explanation": "Work backwards: 28 - 8 = 20, doubled is 40; 40 - 10 = 30, doubled is 60."
+  },
+  {
+    "subject": "mat",
+    "topic": "Arithmetic Reasoning",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A clock takes 10 seconds to strike 6 o'clock, the strokes being evenly spaced. How long does it take to strike 12 o'clock?",
+    "options": [
+      "20 seconds",
+      "22 seconds",
+      "24 seconds",
+      "25 seconds"
+    ],
+    "answer": 1,
+    "explanation": "6 strokes have 5 gaps, so each gap is 2 seconds. 12 strokes have 11 gaps, which take 22 seconds."
+  },
+  {
+    "subject": "mat",
+    "topic": "Arithmetic Reasoning",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Poles are put up along one side of a straight road 100 m long, one at each end and one every 5 m in between. How many poles are needed?",
+    "options": [
+      "20",
+      "19",
+      "21",
+      "22"
+    ],
+    "answer": 2,
+    "explanation": "There are 100 ÷ 5 = 20 gaps, and the poles number one more than the gaps, 21."
+  },
+  {
+    "subject": "mat",
+    "topic": "Arithmetic Reasoning",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "3 pens and 2 pencils cost Rs. 80, while 2 pens and 3 pencils cost Rs. 70. What is the price of one pen?",
+    "options": [
+      "Rs. 10",
+      "Rs. 20",
+      "Rs. 16",
+      "Rs. 24"
+    ],
+    "answer": 1,
+    "explanation": "Adding the two gives 5(pen + pencil) = 150, so pen + pencil = 30; subtracting gives pen - pencil = 10. So a pen costs Rs. 20."
+  },
+  {
+    "subject": "mat",
+    "topic": "Arithmetic Reasoning",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The sum of three consecutive even numbers is 78. What is the largest of them?",
+    "options": [
+      "26",
+      "24",
+      "30",
+      "28"
+    ],
+    "answer": 3,
+    "explanation": "The middle number is 78 ÷ 3 = 26, so the numbers are 24, 26 and 28."
+  },
+  {
+    "subject": "mat",
+    "topic": "Arithmetic Reasoning",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Mina reads a 400-page book. She reads 20 pages a day for the first 5 days and 30 pages a day after that. In how many days does she finish the book?",
+    "options": [
+      "10 days",
+      "14 days",
+      "15 days",
+      "16 days"
+    ],
+    "answer": 2,
+    "explanation": "In 5 days she reads 100 pages. The other 300 pages take 300 ÷ 30 = 10 days, so 15 days in all."
+  },
+  {
+    "subject": "mat",
+    "topic": "Arithmetic Reasoning",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A bucket full of water weighs 17 kg, and the same bucket half full weighs 10 kg. What does the empty bucket weigh?",
+    "options": [
+      "3 kg",
+      "7 kg",
+      "2 kg",
+      "4 kg"
+    ],
+    "answer": 0,
+    "explanation": "Half the water weighs 17 - 10 = 7 kg, so the full water weighs 14 kg and the bucket weighs 17 - 14 = 3 kg."
+  },
+  {
+    "subject": "mat",
+    "topic": "Arithmetic Reasoning",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A garden 30 m long and 20 m wide has a path 2 m wide running all around it on the inside. What is the area of the path?",
+    "options": [
+      "200 sq m",
+      "184 sq m",
+      "96 sq m",
+      "216 sq m"
+    ],
+    "answer": 1,
+    "explanation": "The inner plot is 26 m by 16 m = 416 sq m, so the path covers 600 - 416 = 184 sq m."
+  },
+  {
+    "subject": "mat",
+    "topic": "Arithmetic Reasoning",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A labourer is hired for 30 days. He earns Rs. 600 for each day he works and pays a fine of Rs. 150 for each day he stays away. At the end he gets Rs. 14,250. How many days did he stay away?",
+    "options": [
+      "6",
+      "4",
+      "25",
+      "5"
+    ],
+    "answer": 3,
+    "explanation": "If he worked w days, $600w - 150(30 - w) = 14250$, so $750w = 18750$ and w = 25. He stayed away 5 days."
+  },
+  {
+    "subject": "mat",
+    "topic": "Ages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A mother is three times as old as her daughter. In 12 years she will be only twice as old as the daughter. How old is the daughter now?",
+    "options": [
+      "8 years",
+      "10 years",
+      "24 years",
+      "12 years"
+    ],
+    "answer": 3,
+    "explanation": "Let the daughter be d. Then $3d + 12 = 2(d + 12)$, which gives d = 12."
+  },
+  {
+    "subject": "mat",
+    "topic": "Ages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The present ages of A and B are in the ratio 3 : 4. Ten years ago A was half as old as B. What is the sum of their present ages?",
+    "options": [
+      "35 years",
+      "28 years",
+      "42 years",
+      "30 years"
+    ],
+    "answer": 0,
+    "explanation": "Let the ages be 3k and 4k. Then $2(3k - 10) = 4k - 10$, so k = 5: the ages are 15 and 20, adding to 35."
+  },
+  {
+    "subject": "mat",
+    "topic": "Ages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "When a couple married, their average age was 24 years. Six years later they have a child aged 3 years. What is the average age of the family of three now?",
+    "options": [
+      "23 years",
+      "21 years",
+      "30 years",
+      "27 years"
+    ],
+    "answer": 1,
+    "explanation": "At marriage their ages added to 48; six years on they add to 60. With the child the total is 63, and 63 ÷ 3 = 21."
+  },
+  {
+    "subject": "mat",
+    "topic": "Ages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Ram's father was 28 years old when Ram was born. Today the father is three times as old as Ram. How old is Ram?",
+    "options": [
+      "12 years",
+      "14 years",
+      "28 years",
+      "7 years"
+    ],
+    "answer": 1,
+    "explanation": "If Ram is r, his father is r + 28 = 3r, so 2r = 28 and r = 14."
+  },
+  {
+    "subject": "mat",
+    "topic": "Ages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Four children were born at intervals of 3 years each, and their ages now add up to 54 years. How old is the youngest?",
+    "options": [
+      "12 years",
+      "9 years",
+      "6 years",
+      "13 years"
+    ],
+    "answer": 1,
+    "explanation": "The ages are x, x + 3, x + 6 and x + 9, so $4x + 18 = 54$ and x = 9."
+  },
+  {
+    "subject": "mat",
+    "topic": "Ages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Hari is 5 years older than Sita. Four years ago Hari's age was one and a half times Sita's age. How old is Hari now?",
+    "options": [
+      "14 years",
+      "21 years",
+      "19 years",
+      "18 years"
+    ],
+    "answer": 2,
+    "explanation": "Let Sita be s. Then $s + 1 = \\frac{3}{2}(s - 4)$, so s = 14 and Hari is 19."
+  },
+  {
+    "subject": "mat",
+    "topic": "Ages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In 8 years a boy will be three times as old as he was 8 years ago. How old is he now?",
+    "options": [
+      "12 years",
+      "24 years",
+      "8 years",
+      "16 years"
+    ],
+    "answer": 3,
+    "explanation": "If he is x, then $x + 8 = 3(x - 8)$, so $2x = 32$ and x = 16."
+  },
+  {
+    "subject": "mat",
+    "topic": "Ages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A grandfather is as many years old as his grandson is months old. Together their ages come to 65 years. How old is the grandfather?",
+    "options": [
+      "60 years",
+      "55 years",
+      "65 years",
+      "52 years"
+    ],
+    "answer": 0,
+    "explanation": "If the grandson is s years, he is 12s months, so the grandfather is 12s years. Then 13s = 65, s = 5 and the grandfather is 60."
+  },
+  {
+    "subject": "mat",
+    "topic": "Percentage",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "What is 15% of 15% of 400?",
+    "options": [
+      "9",
+      "60",
+      "90",
+      "30"
+    ],
+    "answer": 0,
+    "explanation": "15% of 400 is 60, and 15% of 60 is 9."
+  },
+  {
+    "subject": "mat",
+    "topic": "Percentage",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "When a number is increased by 25%, it becomes 150. What is the number?",
+    "options": [
+      "112.5",
+      "120",
+      "125",
+      "187.5"
+    ],
+    "answer": 1,
+    "explanation": "The number times 1.25 is 150, so the number is 150 ÷ 1.25 = 120."
+  },
+  {
+    "subject": "mat",
+    "topic": "Percentage",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The population of a village grows by 10% every year. It is 12,100 now. What was it two years ago?",
+    "options": [
+      "10,000",
+      "9,680",
+      "10,100",
+      "10,890"
+    ],
+    "answer": 0,
+    "explanation": "Two years of 10% growth multiply it by $1.1^2 = 1.21$, so it was 12100 ÷ 1.21 = 10,000."
+  },
+  {
+    "subject": "mat",
+    "topic": "Percentage",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "To pass an exam a student needs 35% of the full marks. Ramesh gets 182 marks and fails by 28 marks. What are the full marks?",
+    "options": [
+      "600",
+      "520",
+      "700",
+      "580"
+    ],
+    "answer": 0,
+    "explanation": "The pass mark is 182 + 28 = 210, which is 35% of the full marks, so the full marks are 210 ÷ 0.35 = 600."
+  },
+  {
+    "subject": "mat",
+    "topic": "Percentage",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The length of a rectangle is increased by 20% and its breadth is decreased by 10%. What happens to its area?",
+    "options": [
+      "It increases by 10%",
+      "It decreases by 8%",
+      "It increases by 2%",
+      "It increases by 8%"
+    ],
+    "answer": 3,
+    "explanation": "The new area is $1.2 \\times 0.9 = 1.08$ times the old, an increase of 8%."
+  },
+  {
+    "subject": "mat",
+    "topic": "Percentage",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A discount of 20% followed by a further discount of 10% is the same as a single discount of",
+    "options": [
+      "30%",
+      "25%",
+      "28%",
+      "32%"
+    ],
+    "answer": 2,
+    "explanation": "After both, the price is $0.8 \\times 0.9 = 0.72$ of the original, so the single discount is 28%."
+  },
+  {
+    "subject": "mat",
+    "topic": "Percentage",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "40 litres of salt water contain 10% salt. How much water must be boiled away so that the salt becomes 16% of the solution?",
+    "options": [
+      "6 litres",
+      "24 litres",
+      "15 litres",
+      "16 litres"
+    ],
+    "answer": 2,
+    "explanation": "The salt is 4 litres. For it to be 16%, the solution must be 4 ÷ 0.16 = 25 litres, so 15 litres of water must go."
+  },
+  {
+    "subject": "mat",
+    "topic": "Percentage",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a town, 60% of the people are adults, and 45% of the adults are women. If there are 5,400 adult women, how many people live in the town?",
+    "options": [
+      "12,000",
+      "9,000",
+      "20,000",
+      "24,300"
+    ],
+    "answer": 2,
+    "explanation": "Adult women are $0.6 \\times 0.45 = 0.27$ of the town, so the town has 5400 ÷ 0.27 = 20,000 people."
+  },
+  {
+    "subject": "mat",
+    "topic": "Ratio and Proportion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If a : b = 2 : 3 and b : c = 4 : 5, then a : b : c is",
+    "options": [
+      "2 : 3 : 5",
+      "8 : 12 : 10",
+      "6 : 12 : 15",
+      "8 : 12 : 15"
+    ],
+    "answer": 3,
+    "explanation": "Make b the same in both: a : b = 8 : 12 and b : c = 12 : 15, so a : b : c = 8 : 12 : 15."
+  },
+  {
+    "subject": "mat",
+    "topic": "Ratio and Proportion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Two numbers are in the ratio 5 : 7 and add up to 96. What is the larger number?",
+    "options": [
+      "40",
+      "48",
+      "60",
+      "56"
+    ],
+    "answer": 3,
+    "explanation": "The parts are 5 + 7 = 12, each worth 96 ÷ 12 = 8, so the larger number is $7 \\times 8 = 56$."
+  },
+  {
+    "subject": "mat",
+    "topic": "Ratio and Proportion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "What is the fourth proportional to 4, 9 and 12?",
+    "options": [
+      "16",
+      "36",
+      "27",
+      "$\\frac{16}{3}$"
+    ],
+    "answer": 2,
+    "explanation": "If 4 : 9 = 12 : x, then $x = \\frac{9 \\times 12}{4} = 27$."
+  },
+  {
+    "subject": "mat",
+    "topic": "Ratio and Proportion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "What is the mean proportional between 9 and 16?",
+    "options": [
+      "12.5",
+      "12",
+      "144",
+      "7"
+    ],
+    "answer": 1,
+    "explanation": "The mean proportional m satisfies 9 : m = m : 16, so $m^2 = 144$ and m = 12."
+  },
+  {
+    "subject": "mat",
+    "topic": "Ratio and Proportion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A purse holds Rs. 10, Rs. 20 and Rs. 50 notes in the ratio 5 : 3 : 2, worth Rs. 1,050 in all. How many Rs. 50 notes are there?",
+    "options": [
+      "5",
+      "15",
+      "10",
+      "21"
+    ],
+    "answer": 2,
+    "explanation": "One set of 5, 3 and 2 notes is worth 50 + 60 + 100 = Rs. 210. There are 1050 ÷ 210 = 5 sets, so $2 \\times 5 = 10$ notes of Rs. 50."
+  },
+  {
+    "subject": "mat",
+    "topic": "Ratio and Proportion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The incomes of A and B are in the ratio 4 : 3 and their spending is in the ratio 3 : 2. If each saves Rs. 6,000, what is A's income?",
+    "options": [
+      "Rs. 18,000",
+      "Rs. 30,000",
+      "Rs. 12,000",
+      "Rs. 24,000"
+    ],
+    "answer": 3,
+    "explanation": "Let incomes be 4x, 3x and spending 3y, 2y. Then $4x - 3y = 6000$ and $3x - 2y = 6000$, which give x = y = 6000, so A earns Rs. 24,000."
+  },
+  {
+    "subject": "mat",
+    "topic": "Ratio and Proportion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "What number must be added to each of 5, 9, 7 and 12 so that the results, in that order, are in proportion?",
+    "options": [
+      "2",
+      "4",
+      "3",
+      "1"
+    ],
+    "answer": 2,
+    "explanation": "We need $(5 + x)(12 + x) = (9 + x)(7 + x)$, i.e. $60 + 17x = 63 + 16x$, so x = 3. Check: 8 : 12 = 10 : 15."
+  },
+  {
+    "subject": "mat",
+    "topic": "Ratio and Proportion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If 12 pens cost Rs. 180, what do 20 pens cost?",
+    "options": [
+      "Rs. 240",
+      "Rs. 360",
+      "Rs. 280",
+      "Rs. 300"
+    ],
+    "answer": 3,
+    "explanation": "One pen costs 180 ÷ 12 = Rs. 15, so 20 pens cost Rs. 300."
+  },
+  {
+    "subject": "mat",
+    "topic": "Averages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "What is the average of the first 10 natural numbers?",
+    "options": [
+      "5",
+      "5.5",
+      "6",
+      "11"
+    ],
+    "answer": 1,
+    "explanation": "Their sum is 55, and 55 ÷ 10 = 5.5."
+  },
+  {
+    "subject": "mat",
+    "topic": "Averages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The average of 11 results is 50. The average of the first six is 49 and the average of the last six is 52. What is the sixth result?",
+    "options": [
+      "50",
+      "51",
+      "56",
+      "62"
+    ],
+    "answer": 2,
+    "explanation": "The sixth result is counted in both groups: $294 + 312 - 550 = 56$."
+  },
+  {
+    "subject": "mat",
+    "topic": "Averages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The average of five consecutive odd numbers is 27. What is the largest of them?",
+    "options": [
+      "29",
+      "31",
+      "35",
+      "33"
+    ],
+    "answer": 1,
+    "explanation": "The middle number equals the average, 27, so the numbers are 23, 25, 27, 29 and 31."
+  },
+  {
+    "subject": "mat",
+    "topic": "Averages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a class, 30 boys have an average mark of 60 and 20 girls have an average mark of 70. What is the average mark of the whole class?",
+    "options": [
+      "65",
+      "66",
+      "62",
+      "64"
+    ],
+    "answer": 3,
+    "explanation": "Total marks are 1800 + 1400 = 3200 for 50 students, so the average is 64."
+  },
+  {
+    "subject": "mat",
+    "topic": "Averages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The average of 20 numbers was worked out as 45. It was later found that 62 had been copied as 26. What is the correct average?",
+    "options": [
+      "43.2",
+      "46.2",
+      "46.8",
+      "46.4"
+    ],
+    "answer": 2,
+    "explanation": "The total rises by 62 - 26 = 36, so the average rises by 36 ÷ 20 = 1.8, to 46.8."
+  },
+  {
+    "subject": "mat",
+    "topic": "Averages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The average of three numbers is 28. The first is twice the second, and the second is twice the third. What is the largest number?",
+    "options": [
+      "42",
+      "48",
+      "56",
+      "24"
+    ],
+    "answer": 1,
+    "explanation": "With the third as c, the numbers are 4c, 2c and c, adding to 7c = 84, so c = 12 and the largest is 48."
+  },
+  {
+    "subject": "mat",
+    "topic": "Averages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The average temperature from Monday to Wednesday was 30 °C, and from Tuesday to Thursday it was 32 °C. Thursday's temperature was 37 °C. What was Monday's temperature?",
+    "options": [
+      "28 °C",
+      "37 °C",
+      "31 °C",
+      "25 °C"
+    ],
+    "answer": 2,
+    "explanation": "Monday + Tue + Wed = 90 and Tue + Wed + Thu = 96, so Monday is 6 less than Thursday: 37 - 6 = 31."
+  },
+  {
+    "subject": "mat",
+    "topic": "Time and Work",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A can do a piece of work in 10 days and B can do it in 15 days. Working together, in how many days will they finish it?",
+    "options": [
+      "12.5 days",
+      "5 days",
+      "6 days",
+      "8 days"
+    ],
+    "answer": 2,
+    "explanation": "Together they do $\\frac{1}{10} + \\frac{1}{15} = \\frac{1}{6}$ of the work a day, so they need 6 days."
+  },
+  {
+    "subject": "mat",
+    "topic": "Time and Work",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A is 50% more efficient than B. B alone can finish a job in 30 days. How long will A and B take working together?",
+    "options": [
+      "15 days",
+      "20 days",
+      "12 days",
+      "18 days"
+    ],
+    "answer": 2,
+    "explanation": "A takes 30 ÷ 1.5 = 20 days. Together they do $\\frac{1}{20} + \\frac{1}{30} = \\frac{1}{12}$ a day, so 12 days."
+  },
+  {
+    "subject": "mat",
+    "topic": "Time and Work",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "8 men working 6 hours a day can finish a job in 15 days. How many days will 10 men working 8 hours a day take for the same job?",
+    "options": [
+      "12 days",
+      "10 days",
+      "9 days",
+      "12.5 days"
+    ],
+    "answer": 2,
+    "explanation": "The job needs $8 \\times 6 \\times 15 = 720$ man-hours. 10 men at 8 hours a day give 80 man-hours a day, so 720 ÷ 80 = 9 days."
+  },
+  {
+    "subject": "mat",
+    "topic": "Time and Work",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two pipes can fill a tank in 20 minutes and 30 minutes, and an outlet can empty the full tank in 15 minutes. If all three are opened together on an empty tank, how long will it take to fill?",
+    "options": [
+      "60 minutes",
+      "12 minutes",
+      "30 minutes",
+      "45 minutes"
+    ],
+    "answer": 0,
+    "explanation": "Each minute the tank gains $\\frac{1}{20} + \\frac{1}{30} - \\frac{1}{15} = \\frac{1}{60}$, so it fills in 60 minutes."
+  },
+  {
+    "subject": "mat",
+    "topic": "Time and Work",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A and B together can do a job in 8 days, and A alone can do it in 12 days. How long would B alone take?",
+    "options": [
+      "24 days",
+      "4 days",
+      "20 days",
+      "16 days"
+    ],
+    "answer": 0,
+    "explanation": "B does $\\frac{1}{8} - \\frac{1}{12} = \\frac{1}{24}$ of the job a day, so B alone takes 24 days."
+  },
+  {
+    "subject": "mat",
+    "topic": "Time and Work",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A can finish a job alone in 6 days and B in 12 days. They finish it together and are paid Rs. 4,500. What is A's fair share?",
+    "options": [
+      "Rs. 3,000",
+      "Rs. 2,250",
+      "Rs. 1,500",
+      "Rs. 2,700"
+    ],
+    "answer": 0,
+    "explanation": "Their daily work is in the ratio $\\frac{1}{6} : \\frac{1}{12} = 2 : 1$, so A gets $\\frac{2}{3} \\times 4500 = 3000$."
+  },
+  {
+    "subject": "mat",
+    "topic": "Time and Work",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A can do a job in 12 days. He works on it alone for 4 days, and then B finishes the rest in 10 days. How long would B take to do the whole job alone?",
+    "options": [
+      "14 days",
+      "12 days",
+      "15 days",
+      "20 days"
+    ],
+    "answer": 2,
+    "explanation": "In 4 days A does $\\frac{4}{12} = \\frac{1}{3}$ of the job. B does the other $\\frac{2}{3}$ in 10 days, so the whole job would take him 15 days."
+  },
+  {
+    "subject": "mat",
+    "topic": "Time and Work",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A alone can do a job in 6 days and B alone in 9 days. They work on alternate days, A on the first day, B on the second, and so on. On which day is the job finished?",
+    "options": [
+      "Day 6",
+      "Day 8",
+      "Day 9",
+      "Day 7"
+    ],
+    "answer": 3,
+    "explanation": "Each pair of days does $\\frac{1}{6} + \\frac{1}{9} = \\frac{5}{18}$. After 6 days $\\frac{15}{18}$ is done, and A finishes the last $\\frac{3}{18} = \\frac{1}{6}$ on day 7."
+  },
+  {
+    "subject": "mat",
+    "topic": "Speed and Distance",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A speed of 90 km/h is the same as",
+    "options": [
+      "324 m/s",
+      "25 m/s",
+      "15 m/s",
+      "30 m/s"
+    ],
+    "answer": 1,
+    "explanation": "Multiply by $\\frac{5}{18}$: $90 \\times \\frac{5}{18} = 25$ m/s."
+  },
+  {
+    "subject": "mat",
+    "topic": "Speed and Distance",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two trains 120 m and 180 m long run on parallel tracks in opposite directions at 50 km/h and 40 km/h. How long do they take to pass each other completely?",
+    "options": [
+      "12 seconds",
+      "30 seconds",
+      "20 seconds",
+      "4.8 seconds"
+    ],
+    "answer": 0,
+    "explanation": "Their relative speed is 90 km/h = 25 m/s, and together they must cover 300 m, which takes 300 ÷ 25 = 12 seconds."
+  },
+  {
+    "subject": "mat",
+    "topic": "Speed and Distance",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Two cars start at the same time from towns 300 km apart and drive towards each other at 40 km/h and 60 km/h. After how long do they meet?",
+    "options": [
+      "3 hours",
+      "5 hours",
+      "7.5 hours",
+      "2.5 hours"
+    ],
+    "answer": 0,
+    "explanation": "They close the gap at 40 + 60 = 100 km/h, so they meet after 300 ÷ 100 = 3 hours."
+  },
+  {
+    "subject": "mat",
+    "topic": "Speed and Distance",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A thief runs off on a motorbike at 30 km/h. One hour later a police jeep sets off after him from the same place at 40 km/h. How long after starting does the jeep catch him?",
+    "options": [
+      "4 hours",
+      "1 hour",
+      "0.75 hours",
+      "3 hours"
+    ],
+    "answer": 3,
+    "explanation": "The thief is 30 km ahead. The jeep gains 10 km each hour, so it catches him in 3 hours."
+  },
+  {
+    "subject": "mat",
+    "topic": "Speed and Distance",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Walking at three-quarters of his usual speed, a man reaches his office 20 minutes late. How long does he usually take?",
+    "options": [
+      "60 minutes",
+      "80 minutes",
+      "45 minutes",
+      "15 minutes"
+    ],
+    "answer": 0,
+    "explanation": "At $\\frac{3}{4}$ of the speed the time becomes $\\frac{4}{3}$ of the usual time t, so $\\frac{t}{3} = 20$ and t = 60 minutes."
+  },
+  {
+    "subject": "mat",
+    "topic": "Speed and Distance",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two runners start together from the same point on a circular track 600 m round and run in the same direction at 5 m/s and 3 m/s. After how many seconds do they first meet again?",
+    "options": [
+      "75 seconds",
+      "120 seconds",
+      "200 seconds",
+      "300 seconds"
+    ],
+    "answer": 3,
+    "explanation": "The faster runner must gain one full lap of 600 m at 2 m/s, which takes 300 seconds."
+  },
+  {
+    "subject": "mat",
+    "topic": "Speed and Distance",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A car runs for 2 hours at 60 km/h and then for 3 hours at 50 km/h. What is its average speed for the whole trip?",
+    "options": [
+      "55 km/h",
+      "56 km/h",
+      "54 km/h",
+      "52 km/h"
+    ],
+    "answer": 2,
+    "explanation": "It covers 120 + 150 = 270 km in 5 hours, so the average is 54 km/h."
+  },
+  {
+    "subject": "mat",
+    "topic": "Speed and Distance",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a 100 m race A beats B by 20 m, and in another 100 m race B beats C by 10 m. By how many metres would A beat C in a 100 m race, all running at the same speeds?",
+    "options": [
+      "30 m",
+      "28 m",
+      "26 m",
+      "20 m"
+    ],
+    "answer": 1,
+    "explanation": "When A runs 100 m, B runs 80 m, and C runs $\\frac{90}{100} \\times 80 = 72$ m, so A wins by 28 m."
+  },
+  {
+    "subject": "mat",
+    "topic": "Profit and Loss",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "An article bought for Rs. 800 is sold for Rs. 920. What is the profit per cent?",
+    "options": [
+      "12%",
+      "15%",
+      "13%",
+      "120%"
+    ],
+    "answer": 1,
+    "explanation": "Profit is Rs. 120, and $\\frac{120}{800} \\times 100 = 15\\%$."
+  },
+  {
+    "subject": "mat",
+    "topic": "Profit and Loss",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "By selling a watch for Rs. 450, a shopkeeper loses 10%. What did the watch cost him?",
+    "options": [
+      "Rs. 495",
+      "Rs. 500",
+      "Rs. 405",
+      "Rs. 460"
+    ],
+    "answer": 1,
+    "explanation": "The selling price is 90% of the cost, so the cost is 450 ÷ 0.9 = Rs. 500."
+  },
+  {
+    "subject": "mat",
+    "topic": "Profit and Loss",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A shirt marked at Rs. 1,200 is sold at a discount of 15%, and the seller still makes a profit of 2%. What did the shirt cost the seller?",
+    "options": [
+      "Rs. 1,020",
+      "Rs. 1,000",
+      "Rs. 1,176",
+      "Rs. 999"
+    ],
+    "answer": 1,
+    "explanation": "The selling price is 85% of 1200 = Rs. 1,020. This is 102% of the cost, so the cost is 1020 ÷ 1.02 = Rs. 1,000."
+  },
+  {
+    "subject": "mat",
+    "topic": "Profit and Loss",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A trader buys oranges at 12 for Rs. 10 and sells them at 10 for Rs. 12. What is his profit per cent?",
+    "options": [
+      "20%",
+      "40%",
+      "2%",
+      "44%"
+    ],
+    "answer": 3,
+    "explanation": "One orange costs Rs. $\\frac{10}{12}$ and sells for Rs. $\\frac{12}{10}$. The ratio is $\\frac{144}{100}$, a profit of 44%."
+  },
+  {
+    "subject": "mat",
+    "topic": "Profit and Loss",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A dealer sells two scooters for Rs. 99,000 each. On one he gains 10% and on the other he loses 10%. On the whole deal he",
+    "options": [
+      "loses 1%",
+      "neither gains nor loses",
+      "gains 2%",
+      "loses 2%"
+    ],
+    "answer": 0,
+    "explanation": "The costs are 99000 ÷ 1.1 = 90,000 and 99000 ÷ 0.9 = 1,10,000, a total of 2,00,000 against sales of 1,98,000. That is a loss of 2,000, or 1%."
+  },
+  {
+    "subject": "mat",
+    "topic": "Profit and Loss",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The cost price of 15 articles equals the selling price of 12 of them. What is the profit per cent?",
+    "options": [
+      "25%",
+      "20%",
+      "15%",
+      "30%"
+    ],
+    "answer": 0,
+    "explanation": "Say each costs Rs. 1. Then 12 sell for Rs. 15, so each sells for Rs. 1.25, a profit of 25%."
+  },
+  {
+    "subject": "mat",
+    "topic": "Profit and Loss",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A dishonest shopkeeper claims to sell at cost price but uses a weight of 900 g in place of 1 kg. What is his gain per cent?",
+    "options": [
+      "10%",
+      "9%",
+      "$9\\frac{1}{11}\\%$",
+      "$11\\frac{1}{9}\\%$"
+    ],
+    "answer": 3,
+    "explanation": "He gives 900 g but charges for 1000 g, gaining 100 g on 900 g: $\\frac{100}{900} \\times 100 = 11\\frac{1}{9}\\%$."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Puzzles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A positive number added to its own square gives 72. What is the number?",
+    "options": [
+      "9",
+      "6",
+      "12",
+      "8"
+    ],
+    "answer": 3,
+    "explanation": "$8 + 8^2 = 8 + 64 = 72$."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Puzzles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The digits of a two-digit number add up to 9. When the digits are reversed, the number goes up by 27. What is the number?",
+    "options": [
+      "36",
+      "63",
+      "45",
+      "27"
+    ],
+    "answer": 0,
+    "explanation": "Reversing raises the number by 9 times the difference of the digits, so the digits differ by 3 and add to 9: they are 3 and 6, giving 36."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Puzzles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is the smallest number greater than 10 that leaves a remainder of 3 when divided by 4, by 6 and by 8?",
+    "options": [
+      "27",
+      "51",
+      "195",
+      "21"
+    ],
+    "answer": 0,
+    "explanation": "The LCM of 4, 6 and 8 is 24, so the number is 24 + 3 = 27."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Puzzles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A number is divided by 5 and then 7 is added, giving 15. What is the number?",
+    "options": [
+      "110",
+      "40",
+      "50",
+      "22"
+    ],
+    "answer": 1,
+    "explanation": "Undo the steps: 15 - 7 = 8, and $8 \\times 5 = 40$."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Puzzles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Two numbers add up to 40 and differ by 10. What is their product?",
+    "options": [
+      "400",
+      "300",
+      "350",
+      "375"
+    ],
+    "answer": 3,
+    "explanation": "The numbers are (40 + 10) ÷ 2 = 25 and 15, and $25 \\times 15 = 375$."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Puzzles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "One-third of a number is 16 more than one-fifth of it. What is the number?",
+    "options": [
+      "80",
+      "120",
+      "240",
+      "60"
+    ],
+    "answer": 1,
+    "explanation": "$\\frac{x}{3} - \\frac{x}{5} = \\frac{2x}{15} = 16$, so x = 120."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Puzzles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A number leaves a remainder of 29 when divided by 56. What remainder does it leave when divided by 8?",
+    "options": [
+      "5",
+      "1",
+      "3",
+      "7"
+    ],
+    "answer": 0,
+    "explanation": "56 is a multiple of 8, so the remainder is the remainder of 29 on division by 8, which is 5."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Puzzles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "How many of the whole numbers from 1 to 100 can be divided exactly by 3 or by 5?",
+    "options": [
+      "53",
+      "33",
+      "41",
+      "47"
+    ],
+    "answer": 3,
+    "explanation": "33 are multiples of 3 and 20 are multiples of 5, but the 6 multiples of 15 are counted twice: 33 + 20 - 6 = 47."
+  },
+  {
+    "subject": "mat",
+    "topic": "Venn Diagram Counts",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In a class of 60 students, 35 play football, 28 play basketball and 8 play neither. How many play both games?",
+    "options": [
+      "11",
+      "3",
+      "19",
+      "17"
+    ],
+    "answer": 0,
+    "explanation": "52 students play at least one game, so both = 35 + 28 - 52 = 11."
+  },
+  {
+    "subject": "mat",
+    "topic": "Venn Diagram Counts",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Each of 80 people at a meeting speaks Hindi or English or both. 50 speak Hindi and 40 speak English. How many speak only Hindi?",
+    "options": [
+      "30",
+      "50",
+      "40",
+      "10"
+    ],
+    "answer": 2,
+    "explanation": "Those speaking both number 50 + 40 - 80 = 10, so only Hindi = 50 - 10 = 40."
+  },
+  {
+    "subject": "mat",
+    "topic": "Venn Diagram Counts",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In a group of friends, 45 like tea, 30 like coffee, 12 like both, and 7 like neither drink. How many friends are in the group?",
+    "options": [
+      "82",
+      "63",
+      "70",
+      "75"
+    ],
+    "answer": 2,
+    "explanation": "At least one drink: 45 + 30 - 12 = 63. Adding the 7 who like neither gives 70."
+  },
+  {
+    "subject": "mat",
+    "topic": "Venn Diagram Counts",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Of 100 students, 42 study Physics, 38 Chemistry and 35 Biology. 12 study Physics and Chemistry, 10 Chemistry and Biology, 9 Physics and Biology, and 4 study all three. How many study exactly one of the three subjects?",
+    "options": [
+      "77",
+      "88",
+      "65",
+      "61"
+    ],
+    "answer": 2,
+    "explanation": "Only Physics = 42 - 12 - 9 + 4 = 25, only Chemistry = 38 - 12 - 10 + 4 = 20, only Biology = 35 - 10 - 9 + 4 = 20; total 65."
+  },
+  {
+    "subject": "mat",
+    "topic": "Venn Diagram Counts",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a hostel, 60 students like rice, 50 like noodles and 40 like bread. 20 like rice and noodles, 15 like noodles and bread, 18 like rice and bread, and 8 like all three. How many like exactly two of the three foods?",
+    "options": [
+      "53",
+      "45",
+      "37",
+      "29"
+    ],
+    "answer": 3,
+    "explanation": "Subtract the 8 who like all three from each pair: 12 + 7 + 10 = 29."
+  },
+  {
+    "subject": "mat",
+    "topic": "Venn Diagram Counts",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a class of 50 students, 32 like Mathematics and 28 like Science. What is the smallest possible number of students who like both?",
+    "options": [
+      "10",
+      "28",
+      "0",
+      "18"
+    ],
+    "answer": 0,
+    "explanation": "If every student likes at least one, the overlap is as small as it can be: 32 + 28 - 50 = 10."
+  },
+  {
+    "subject": "mat",
+    "topic": "Venn Diagram Counts",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Of 90 patients in a ward, 50 have fever, 40 have a cough and 15 have neither. How many have fever but no cough?",
+    "options": [
+      "25",
+      "35",
+      "50",
+      "15"
+    ],
+    "answer": 1,
+    "explanation": "75 have at least one, so both = 50 + 40 - 75 = 15, and fever only = 50 - 15 = 35."
+  },
+  {
+    "subject": "mat",
+    "topic": "Venn Diagram Counts",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a town, 65% of the families read newspaper X, 40% read newspaper Y and 20% read both. What percentage of the families read neither?",
+    "options": [
+      "15%",
+      "5%",
+      "20%",
+      "35%"
+    ],
+    "answer": 0,
+    "explanation": "Families reading at least one paper: 65 + 40 - 20 = 85%, so 15% read neither."
+  },
+  {
+    "subject": "mat",
+    "topic": "Dice and Cubes",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A cube painted on all its faces is cut into 125 equal small cubes. How many of the small cubes have at least one painted face?",
+    "options": [
+      "27",
+      "100",
+      "98",
+      "117"
+    ],
+    "answer": 2,
+    "explanation": "The unpainted cubes form an inner $3 \\times 3 \\times 3$ block of 27, so 125 - 27 = 98 have some paint."
+  },
+  {
+    "subject": "mat",
+    "topic": "Dice and Cubes",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A cube painted on all its faces is cut into 64 equal small cubes. How many of the small cubes have paint on at most one face?",
+    "options": [
+      "24",
+      "32",
+      "8",
+      "56"
+    ],
+    "answer": 1,
+    "explanation": "8 inner cubes have no paint and 24 cubes (4 on each face) have one painted face, so 8 + 24 = 32."
+  },
+  {
+    "subject": "mat",
+    "topic": "Dice and Cubes",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is the least number of straight cuts needed to divide a cube into 27 equal smaller cubes, if the pieces are not moved between cuts?",
+    "options": [
+      "6",
+      "9",
+      "27",
+      "3"
+    ],
+    "answer": 0,
+    "explanation": "Two cuts in each of the three directions split each edge into 3 parts, so 6 cuts are needed."
+  },
+  {
+    "subject": "mat",
+    "topic": "Dice and Cubes",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A block 4 cm long, 3 cm wide and 2 cm high is painted on all its faces and cut into cubes of side 1 cm. How many of these cubes have exactly two painted faces?",
+    "options": [
+      "12",
+      "8",
+      "16",
+      "4"
+    ],
+    "answer": 0,
+    "explanation": "The 2 cm edges have no middle cubes. The four 4 cm edges have 2 middle cubes each and the four 3 cm edges have 1 each: 8 + 4 = 12."
+  },
+  {
+    "subject": "mat",
+    "topic": "Dice and Cubes",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A cube is painted red on its top and bottom faces and green on its other four faces. It is then cut into 27 equal small cubes. How many small cubes have both red and green paint?",
+    "options": [
+      "8",
+      "24",
+      "12",
+      "16"
+    ],
+    "answer": 3,
+    "explanation": "Only the top and bottom layers have red. In each of these layers of 9 cubes, all but the centre cube also touch a side face, so $2 \\times 8 = 16$."
+  },
+  {
+    "subject": "mat",
+    "topic": "Dice and Cubes",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "On a standard die the numbers on opposite faces add up to 7. The die rests on a table with 5 on top. What is the sum of the numbers on its four side faces?",
+    "options": [
+      "16",
+      "14",
+      "12",
+      "9"
+    ],
+    "answer": 1,
+    "explanation": "All six faces add up to 21. Removing 5 on top and 2 at the bottom leaves 21 - 7 = 14."
+  },
+  {
+    "subject": "mat",
+    "topic": "Dice and Cubes",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two standard dice, each with opposite faces adding up to 7, are stacked one on the other on a table. The top face of the upper die shows 6. What is the sum of the three faces that cannot be seen: the two faces where the dice touch and the face resting on the table?",
+    "options": [
+      "7",
+      "13",
+      "8",
+      "14"
+    ],
+    "answer": 2,
+    "explanation": "The bottom of the upper die is 7 - 6 = 1. The top and bottom faces of the lower die are opposite, so they add up to 7. The sum is 1 + 7 = 8."
+  },
+  {
+    "subject": "mat",
+    "topic": "Dice and Cubes",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "On a standard die the numbers on opposite faces add up to 7. Which two numbers can never be seen together, whichever way the die is turned?",
+    "options": [
+      "1 and 2",
+      "3 and 5",
+      "4 and 6",
+      "2 and 5"
+    ],
+    "answer": 3,
+    "explanation": "Two faces can be seen together only if they are not opposite. 2 and 5 add up to 7, so they are opposite faces."
+  }
+]

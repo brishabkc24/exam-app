@@ -452,7 +452,7 @@ button.option:focus-visible { outline-offset: 2px; }
 
 /* ------------------------------------------------------------ a drawing inside a question */
 
-.figure { display: block; width: min(100%, 21rem); height: auto; margin: var(--space-md) auto; padding: var(--space-sm); border: var(--rule-hair) solid var(--color-rule); border-radius: 18px; background: var(--color-card); box-shadow: var(--shadow-card); fill: none; stroke: var(--color-ink); stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+.figure { display: block; width: min(100%, 16rem); height: auto; margin: var(--space-md) auto; padding: var(--space-sm); border: var(--rule-hair) solid var(--color-rule); border-radius: 18px; background: var(--color-card); box-shadow: var(--shadow-card); fill: none; stroke: var(--color-ink); stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
 .figure > * { vector-effect: non-scaling-stroke; }
 .figure .figure__dot { fill: var(--tone-a); stroke: none; }
 .figure text { fill: var(--tone-a); stroke: none; font: 700 1rem/1 var(--font-body); text-anchor: middle; dominant-baseline: central; }

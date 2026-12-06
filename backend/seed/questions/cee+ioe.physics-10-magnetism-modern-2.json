@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "physics",
+    "topic": "Magnetic Effect of Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two long parallel wires 5 cm apart in air carry currents of 10 A each in opposite directions. Taking $\\mu_0 = 4\\pi \\times 10^{-7}\\ \\mathrm{T\\,m\\,A^{-1}}$, the force per unit length on each wire is",
+    "options": [
+      "$4 \\times 10^{-4}$ N/m, attractive",
+      "$2 \\times 10^{-4}$ N/m, repulsive",
+      "$4 \\times 10^{-4}$ N/m, repulsive",
+      "$8 \\times 10^{-4}$ N/m, repulsive"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{F}{l} = \\frac{\\mu_0 I_1 I_2}{2\\pi d} = \\frac{2 \\times 10^{-7} \\times 10 \\times 10}{0.05} = 4 \\times 10^{-4}$ N/m. Opposite currents repel."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetic Effect of Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "An alpha particle and a proton, having the same kinetic energy, move at right angles to the same uniform magnetic field. Taking the alpha particle to have four times the mass and twice the charge of the proton, the ratio of the radius of its circular path to that of the proton is",
+    "options": [
+      "1 : 1",
+      "1 : 2",
+      "2 : 1",
+      "$\\sqrt{2} : 1$"
+    ],
+    "answer": 0,
+    "explanation": "$r = \\frac{mv}{qB} = \\frac{\\sqrt{2mK}}{qB}$. For the alpha particle $\\sqrt{4m}$ is doubled and $q$ is doubled, so the radius is the same."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetic Effect of Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A cyclotron accelerating protons has a magnetic field of 1.57 T. Taking the specific charge of the proton as $1.0 \\times 10^{8}\\ \\mathrm{C\\,kg^{-1}}$ and $\\pi = 3.14$, the frequency of the alternating voltage applied to its dees must be",
+    "options": [
+      "25 MHz",
+      "50 MHz",
+      "157 MHz",
+      "12.5 MHz"
+    ],
+    "answer": 0,
+    "explanation": "$f = \\frac{qB}{2\\pi m} = \\frac{1.0 \\times 10^{8} \\times 1.57}{2 \\times 3.14} = 2.5 \\times 10^{7}$ Hz = 25 MHz."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetic Effect of Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A particle carrying a charge of $2\\ \\mu\\mathrm{C}$ moves at $5 \\times 10^{4}$ m/s in a direction making 30° with a uniform magnetic field of 0.4 T. The magnetic force on it is",
+    "options": [
+      "0.04 N",
+      "0.035 N",
+      "0.02 N",
+      "0.01 N"
+    ],
+    "answer": 2,
+    "explanation": "$F = qvB\\sin\\theta = 2 \\times 10^{-6} \\times 5 \\times 10^{4} \\times 0.4 \\times 0.5 = 0.02$ N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetic Effect of Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A square loop of side 10 cm carries a current of 5 A. Taking $\\mu_0 = 4\\pi \\times 10^{-7}\\ \\mathrm{T\\,m\\,A^{-1}}$, the magnetic field at the centre of the square is about",
+    "options": [
+      "$2.83 \\times 10^{-5}$ T",
+      "$5.66 \\times 10^{-5}$ T",
+      "$4.00 \\times 10^{-5}$ T",
+      "$1.41 \\times 10^{-5}$ T"
+    ],
+    "answer": 1,
+    "explanation": "Each side, at distance $\\frac{a}{2}$, gives $\\frac{\\mu_0 I}{4\\pi (a/2)}(\\sin 45^\\circ + \\sin 45^\\circ)$; the four sides give $B = \\frac{2\\sqrt{2}\\mu_0 I}{\\pi a} = \\frac{2\\sqrt{2} \\times 4 \\times 10^{-7} \\times 5}{0.1} \\approx 5.66 \\times 10^{-5}$ T."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetic Effect of Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A long straight solid wire of radius $R$ carries a steady current spread uniformly over its cross-section. The ratio of the magnetic field at a distance $\\frac{R}{2}$ from its axis to that at a distance $2R$ from its axis is",
+    "options": [
+      "1 : 4",
+      "1 : 1",
+      "4 : 1",
+      "1 : 2"
+    ],
+    "answer": 1,
+    "explanation": "By Ampere's law, inside $B = \\frac{\\mu_0 I r}{2\\pi R^2}$, giving $\\frac{\\mu_0 I}{4\\pi R}$ at $\\frac{R}{2}$; outside $B = \\frac{\\mu_0 I}{2\\pi r}$, giving $\\frac{\\mu_0 I}{4\\pi R}$ at $2R$. They are equal."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetic Effect of Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A toroid has 1000 turns wound on a ring of mean radius 10 cm and carries a current of 0.5 A. Taking $\\mu_0 = 4\\pi \\times 10^{-7}\\ \\mathrm{T\\,m\\,A^{-1}}$, the magnetic field inside its windings is",
+    "options": [
+      "$2.0 \\times 10^{-3}$ T",
+      "$5.0 \\times 10^{-4}$ T",
+      "$1.0 \\times 10^{-3}$ T",
+      "$6.3 \\times 10^{-3}$ T"
+    ],
+    "answer": 2,
+    "explanation": "$B = \\frac{\\mu_0 N I}{2\\pi r} = \\frac{2 \\times 10^{-7} \\times 1000 \\times 0.5}{0.1} = 1.0 \\times 10^{-3}$ T."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetic Effect of Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A voltmeter of resistance 300 $\\Omega$ reads up to 3 V. To make it read up to 15 V, the resistance that must be connected in series with it is",
+    "options": [
+      "1500 $\\Omega$",
+      "1200 $\\Omega$",
+      "900 $\\Omega$",
+      "75 $\\Omega$"
+    ],
+    "answer": 1,
+    "explanation": "The full-scale current is $\\frac{3}{300} = 0.01$ A; for 15 V the total resistance must be $\\frac{15}{0.01} = 1500\\ \\Omega$, so $1500 - 300 = 1200\\ \\Omega$ is added."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetic Effect of Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A galvanometer of resistance 99 $\\Omega$ gives a full-scale deflection for 2 mA. It is shunted by a resistance of 1 $\\Omega$. The largest current the combination can measure is",
+    "options": [
+      "200 mA",
+      "198 mA",
+      "100 mA",
+      "2.02 mA"
+    ],
+    "answer": 0,
+    "explanation": "The p.d. across the galvanometer at full scale is $2 \\times 10^{-3} \\times 99 = 0.198$ V, so the shunt carries 198 mA; total $= 198 + 2 = 200$ mA."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetic Effect of Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A proton moves vertically upward through a region where a uniform magnetic field points horizontally towards the north. The magnetic force on the proton points",
+    "options": [
+      "towards the west",
+      "towards the east",
+      "towards the south",
+      "vertically downward"
+    ],
+    "answer": 0,
+    "explanation": "$\\vec{F} = q\\vec{v} \\times \\vec{B}$; with $\\vec{v}$ upward and $\\vec{B}$ northward, $\\hat{k} \\times \\hat{j} = -\\hat{i}$, which is west."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetic Effect of Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The pole pieces of a moving-coil galvanometer are made concave and a soft-iron core is placed inside the coil so that the field is radial. The main purpose of this radial field is to make",
+    "options": [
+      "the coil swing without any restoring spring",
+      "the galvanometer able to measure alternating current",
+      "the deflection proportional to the current, so the scale is uniform",
+      "the resistance of the coil independent of temperature"
+    ],
+    "answer": 2,
+    "explanation": "In a radial field the plane of the coil is always along the field, so the torque is $NIAB$ at every position and the deflection $\\theta = \\frac{NAB}{k}I$ is proportional to $I$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetic Effect of Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A wire bent into a semicircle of radius 10 cm carries a current of 5 A. It lies in a plane perpendicular to a uniform magnetic field of 0.5 T. The net magnetic force on the wire is",
+    "options": [
+      "0.5 N",
+      "0.785 N",
+      "0.25 N",
+      "zero"
+    ],
+    "answer": 0,
+    "explanation": "The force on a curved wire in a uniform field equals that on the straight line joining its ends: $F = BI(2R) = 0.5 \\times 5 \\times 0.2 = 0.5$ N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetism",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A bar magnet of magnetic moment $2\\ \\mathrm{A\\,m^2}$ is held at 30° to a uniform magnetic field of 0.3 T. The torque acting on it is",
+    "options": [
+      "0.52 N m",
+      "0.3 N m",
+      "0.6 N m",
+      "0.15 N m"
+    ],
+    "answer": 1,
+    "explanation": "$\\tau = MB\\sin\\theta = 2 \\times 0.3 \\times 0.5 = 0.3$ N m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetism",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A bar magnet of magnetic moment $1.5\\ \\mathrm{A\\,m^2}$ rests pointing along a uniform magnetic field of 0.4 T. The work needed to turn it until it points exactly opposite to the field is",
+    "options": [
+      "0.6 J",
+      "1.2 J",
+      "zero",
+      "2.4 J"
+    ],
+    "answer": 1,
+    "explanation": "$W = MB(\\cos 0^\\circ - \\cos 180^\\circ) = 2MB = 2 \\times 1.5 \\times 0.4 = 1.2$ J."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetism",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A short bar magnet has a magnetic moment of $5\\ \\mathrm{A\\,m^2}$. Taking $\\frac{\\mu_0}{4\\pi} = 10^{-7}\\ \\mathrm{T\\,m\\,A^{-1}}$, the magnetic field it produces at a point on its axis 10 cm from its centre is",
+    "options": [
+      "$5.0 \\times 10^{-4}$ T",
+      "$1.0 \\times 10^{-3}$ T",
+      "$2.0 \\times 10^{-3}$ T",
+      "$1.0 \\times 10^{-4}$ T"
+    ],
+    "answer": 1,
+    "explanation": "On the axis of a short magnet $B = \\frac{\\mu_0}{4\\pi}\\frac{2M}{d^3} = 10^{-7} \\times \\frac{2 \\times 5}{(0.1)^3} = 1.0 \\times 10^{-3}$ T."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetism",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A paramagnetic salt obeys Curie's law. Its magnetic susceptibility is $3.0 \\times 10^{-4}$ at 300 K. At 450 K its susceptibility is",
+    "options": [
+      "$4.5 \\times 10^{-4}$",
+      "$3.0 \\times 10^{-4}$",
+      "$2.0 \\times 10^{-4}$",
+      "$1.3 \\times 10^{-4}$"
+    ],
+    "answer": 2,
+    "explanation": "Curie's law: $\\chi \\propto \\frac{1}{T}$, so $\\chi = 3.0 \\times 10^{-4} \\times \\frac{300}{450} = 2.0 \\times 10^{-4}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetism",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A material suitable for making a strong permanent magnet should have",
+    "options": [
+      "high retentivity and low coercivity",
+      "low retentivity and high coercivity",
+      "high permeability and low coercivity",
+      "high retentivity and high coercivity"
+    ],
+    "answer": 3,
+    "explanation": "A permanent magnet must keep much of its magnetism (high retentivity) and must not lose it easily to stray fields or knocks (high coercivity), as in steel or alnico."
+  },
+  {
+    "subject": "physics",
+    "topic": "Magnetism",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The magnetic field lines of a bar magnet",
+    "options": [
+      "start at the north pole and end at the south pole, with no field inside the magnet",
+      "form closed loops, running from N to S both outside and inside the magnet",
+      "form closed loops, running from N to S outside the magnet and from S to N inside it",
+      "can cross one another close to the poles"
+    ],
+    "answer": 2,
+    "explanation": "Magnetic field lines have no beginning or end (there are no isolated poles); outside the magnet they go from N to S and they return from S to N inside it. They never cross."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electromagnetic Induction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A metal rod 0.5 m long slides at a steady 4 m/s along two parallel horizontal rails that are joined at one end by a 2 $\\Omega$ resistor. A uniform vertical magnetic field of 0.5 T acts over the rails. Neglecting friction and all other resistance, the external force needed to keep the rod moving at this speed is",
+    "options": [
+      "0.125 N",
+      "0.5 N",
+      "0.25 N",
+      "1.0 N"
+    ],
+    "answer": 0,
+    "explanation": "$\\varepsilon = Blv = 1$ V, $I = \\frac{1}{2} = 0.5$ A, and $F = BIl = 0.5 \\times 0.5 \\times 0.5 = 0.125$ N (check: $Fv = 0.5$ W $= I^2R$)."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electromagnetic Induction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A coil of self-inductance 0.2 H carries a steady current of 3 A. The energy stored in its magnetic field is",
+    "options": [
+      "0.6 J",
+      "1.8 J",
+      "0.3 J",
+      "0.9 J"
+    ],
+    "answer": 3,
+    "explanation": "$U = \\frac{1}{2}LI^2 = \\frac{1}{2} \\times 0.2 \\times 9 = 0.9$ J."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electromagnetic Induction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The current in a coil of self-inductance 50 mH falls steadily from 5 A to 1 A in 0.02 s. The magnitude of the emf induced in the coil is",
+    "options": [
+      "12.5 V",
+      "2.5 V",
+      "0.1 V",
+      "10 V"
+    ],
+    "answer": 3,
+    "explanation": "$\\varepsilon = L\\frac{\\Delta I}{\\Delta t} = 0.05 \\times \\frac{4}{0.02} = 10$ V."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electromagnetic Induction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A metal rod 1 m long rotates at 10 rad/s about an axis through one end, perpendicular to the rod, in a uniform magnetic field of 0.2 T parallel to the axis. The emf induced between the ends of the rod is",
+    "options": [
+      "2 V",
+      "1 V",
+      "0.5 V",
+      "0.2 V"
+    ],
+    "answer": 1,
+    "explanation": "$\\varepsilon = \\frac{1}{2}B\\omega l^2 = \\frac{1}{2} \\times 0.2 \\times 10 \\times 1^2 = 1$ V."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electromagnetic Induction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A coil of 50 turns, each of area 100 $\\mathrm{cm^2}$, has a total resistance of 10 $\\Omega$ and lies with its plane perpendicular to a uniform magnetic field of 0.4 T. When the field is switched off, the total charge that flows round the coil is",
+    "options": [
+      "0.02 C",
+      "0.2 C",
+      "0.002 C",
+      "0.04 C"
+    ],
+    "answer": 0,
+    "explanation": "$q = \\frac{N\\Delta\\Phi}{R} = \\frac{50 \\times 0.4 \\times 0.01}{10} = 0.02$ C, whatever the time taken."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electromagnetic Induction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The magnetic flux through a single loop of wire varies with time as $\\Phi = (3t^2 + 2t) \\times 10^{-3}$ Wb, where $t$ is in seconds. The magnitude of the emf induced in the loop at $t = 2$ s is",
+    "options": [
+      "16 mV",
+      "12 mV",
+      "14 mV",
+      "8 mV"
+    ],
+    "answer": 2,
+    "explanation": "$\\varepsilon = \\frac{d\\Phi}{dt} = (6t + 2) \\times 10^{-3}$, which at $t = 2$ s is $14 \\times 10^{-3}$ V = 14 mV."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electromagnetic Induction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A coil of inductance 2 H and resistance 4 $\\Omega$ is connected to a battery. The time constant of the growth of current in the circuit is",
+    "options": [
+      "2 s",
+      "0.5 s",
+      "8 s",
+      "0.25 s"
+    ],
+    "answer": 1,
+    "explanation": "$\\tau = \\frac{L}{R} = \\frac{2}{4} = 0.5$ s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electromagnetic Induction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of the following does NOT make use of eddy currents?",
+    "options": [
+      "A step-up transformer",
+      "An induction cooktop",
+      "Electromagnetic brakes on a train",
+      "Damping of the coil in a dead-beat galvanometer"
+    ],
+    "answer": 0,
+    "explanation": "A transformer works by mutual induction, and eddy currents in its core are only a loss (reduced by laminating it); the other three depend on eddy currents."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electromagnetic Induction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The north pole of a bar magnet is pushed towards one face of a closed coil. By Lenz's law,",
+    "options": [
+      "that face of the coil becomes a south pole, so the coil attracts the magnet",
+      "no current flows until the magnet comes to rest",
+      "that face of the coil becomes a south pole, so the coil repels the magnet",
+      "that face of the coil becomes a north pole, so the coil repels the magnet"
+    ],
+    "answer": 3,
+    "explanation": "The induced current opposes the change causing it, so the near face becomes a north pole and pushes back on the approaching north pole."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electromagnetic Induction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A coil of 200 turns carries a current of 2 A, and the magnetic flux linked with each turn is $5 \\times 10^{-3}$ Wb. The self-inductance of the coil is",
+    "options": [
+      "2.0 H",
+      "0.5 H",
+      "$2.5 \\times 10^{-3}$ H",
+      "1.0 H"
+    ],
+    "answer": 1,
+    "explanation": "$L = \\frac{N\\Phi}{I} = \\frac{200 \\times 5 \\times 10^{-3}}{2} = 0.5$ H."
+  },
+  {
+    "subject": "physics",
+    "topic": "Alternating Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A resistor of 30 $\\Omega$ and a capacitor of reactance 40 $\\Omega$ are joined in series across an a.c. supply. The power factor of the circuit and the phase of the current are",
+    "options": [
+      "0.6, with the current leading the voltage",
+      "0.6, with the current lagging behind the voltage",
+      "0.8, with the current leading the voltage",
+      "0.75, with the current leading the voltage"
+    ],
+    "answer": 0,
+    "explanation": "$Z = \\sqrt{30^2 + 40^2} = 50\\ \\Omega$, so $\\cos\\phi = \\frac{R}{Z} = 0.6$; in an RC circuit the current leads."
+  },
+  {
+    "subject": "physics",
+    "topic": "Alternating Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A series LCR circuit has $L = 0.4$ H, $C = 10\\ \\mu\\mathrm{F}$ and $R = 20\\ \\Omega$. Its quality factor $Q$ at resonance is",
+    "options": [
+      "100",
+      "20",
+      "10",
+      "5"
+    ],
+    "answer": 2,
+    "explanation": "$Q = \\frac{1}{R}\\sqrt{\\frac{L}{C}} = \\frac{1}{20}\\sqrt{\\frac{0.4}{10^{-5}}} = \\frac{200}{20} = 10$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Alternating Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A coil of resistance 6 $\\Omega$ and inductive reactance 8 $\\Omega$ is connected to a 100 V (rms) a.c. supply. The average power it consumes is",
+    "options": [
+      "1000 W",
+      "800 W",
+      "360 W",
+      "600 W"
+    ],
+    "answer": 3,
+    "explanation": "$Z = \\sqrt{6^2 + 8^2} = 10\\ \\Omega$, $I = 10$ A, and $P = I^2R = 100 \\times 6 = 600$ W."
+  },
+  {
+    "subject": "physics",
+    "topic": "Alternating Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The primary coil of an ideal transformer has 440 turns and is connected to 220 V a.c. To get an output of 6 V, the number of turns on the secondary must be",
+    "options": [
+      "24",
+      "12",
+      "120",
+      "6"
+    ],
+    "answer": 1,
+    "explanation": "$\\frac{N_s}{N_p} = \\frac{V_s}{V_p}$, so $N_s = 440 \\times \\frac{6}{220} = 12$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Alternating Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In an a.c. circuit the rms current is 10 A and it lags the voltage by 60°. The wattless component of the current is about",
+    "options": [
+      "5.0 A",
+      "10 A",
+      "8.66 A",
+      "7.07 A"
+    ],
+    "answer": 2,
+    "explanation": "The wattless component is the part $90^\\circ$ out of phase with the voltage: $I\\sin\\phi = 10 \\times \\sin 60^\\circ \\approx 8.66$ A."
+  },
+  {
+    "subject": "physics",
+    "topic": "Alternating Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "An alternating current is given by $i = 4\\sin\\omega t + 3\\cos\\omega t$, with $i$ in amperes. Its rms value is",
+    "options": [
+      "5 A",
+      "$\\frac{7}{\\sqrt{2}}$ A",
+      "7 A",
+      "$\\frac{5}{\\sqrt{2}}$ A"
+    ],
+    "answer": 3,
+    "explanation": "The two terms are $90^\\circ$ apart, so the peak value is $\\sqrt{4^2 + 3^2} = 5$ A and $I_{rms} = \\frac{5}{\\sqrt{2}}$ A."
+  },
+  {
+    "subject": "physics",
+    "topic": "Alternating Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Electric power is sent over long distances at a very high voltage mainly",
+    "options": [
+      "because a.c. at high voltage travels faster along the wires",
+      "to reduce the current, and hence the $I^2R$ loss in the lines",
+      "to raise the frequency of the supply",
+      "to make the power factor of the line exactly zero"
+    ],
+    "answer": 1,
+    "explanation": "For a given power $P = VI$, a higher voltage means a smaller current, and the heat lost in the line resistance, $I^2R$, falls sharply."
+  },
+  {
+    "subject": "physics",
+    "topic": "Alternating Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A pure capacitor is connected to an a.c. source. The average power it takes from the source over a complete cycle is",
+    "options": [
+      "$V_{rms} I_{rms}$",
+      "zero",
+      "$\\frac{1}{2}V_0 I_0$",
+      "$\\frac{1}{2}CV_0^2$"
+    ],
+    "answer": 1,
+    "explanation": "The current leads the voltage by $\\frac{\\pi}{2}$, so $\\cos\\phi = 0$; energy stored in one quarter cycle is returned in the next."
+  },
+  {
+    "subject": "physics",
+    "topic": "Alternating Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "An ideal step-up transformer is fed from an a.c. supply. Compared with the input, the output has",
+    "options": [
+      "the same frequency and a larger current",
+      "a higher frequency and a smaller current",
+      "a higher frequency and the same current",
+      "the same frequency and a smaller current"
+    ],
+    "answer": 3,
+    "explanation": "The secondary emf comes from the same alternating flux, so the frequency is unchanged; with no power loss, $V_pI_p = V_sI_s$, so a higher voltage means a smaller current."
+  },
+  {
+    "subject": "physics",
+    "topic": "Alternating Current",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A series LCR circuit containing a 40 $\\Omega$ resistor draws 5 A (rms) from a 200 V (rms) source at resonance. The frequency is then changed so that the difference between the inductive and capacitive reactances becomes 30 $\\Omega$. The rms current now is",
+    "options": [
+      "5 A",
+      "4 A",
+      "2.86 A",
+      "6.67 A"
+    ],
+    "answer": 1,
+    "explanation": "$Z = \\sqrt{40^2 + 30^2} = 50\\ \\Omega$, so $I = \\frac{200}{50} = 4$ A."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrons",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "An electron is accelerated from rest through a potential difference of 500 V. Taking $e = 1.6 \\times 10^{-19}$ C, the kinetic energy it gains is",
+    "options": [
+      "$8.0 \\times 10^{-17}$ J",
+      "$8.0 \\times 10^{-20}$ J",
+      "$3.2 \\times 10^{-22}$ J",
+      "$1.6 \\times 10^{-16}$ J"
+    ],
+    "answer": 0,
+    "explanation": "$K = eV = 1.6 \\times 10^{-19} \\times 500 = 8.0 \\times 10^{-17}$ J."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrons",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In a region an electric field of $6 \\times 10^{4}$ V/m and a magnetic field of 0.02 T act at right angles to each other. Electrons moving at right angles to both fields pass straight through without deflection when their speed is",
+    "options": [
+      "$1.2 \\times 10^{3}$ m/s",
+      "$3.3 \\times 10^{-7}$ m/s",
+      "$3 \\times 10^{6}$ m/s",
+      "$1.5 \\times 10^{6}$ m/s"
+    ],
+    "answer": 2,
+    "explanation": "No deflection when $eE = evB$, so $v = \\frac{E}{B} = \\frac{6 \\times 10^{4}}{0.02} = 3 \\times 10^{6}$ m/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrons",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An electron is placed in a uniform electric field of 910 V/m. Taking $e = 1.6 \\times 10^{-19}$ C and $m = 9.1 \\times 10^{-31}$ kg, the magnitude of its acceleration is",
+    "options": [
+      "$1.6 \\times 10^{14}\\ \\mathrm{m\\,s^{-2}}$",
+      "$1.6 \\times 10^{11}\\ \\mathrm{m\\,s^{-2}}$",
+      "$1.5 \\times 10^{-16}\\ \\mathrm{m\\,s^{-2}}$",
+      "$5.7 \\times 10^{14}\\ \\mathrm{m\\,s^{-2}}$"
+    ],
+    "answer": 0,
+    "explanation": "$a = \\frac{eE}{m} = \\frac{1.6 \\times 10^{-19} \\times 910}{9.1 \\times 10^{-31}} = 1.6 \\times 10^{14}\\ \\mathrm{m\\,s^{-2}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrons",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a Millikan-type experiment an oil drop carrying 4 excess electrons is held at rest when the potential difference between the horizontal plates is 600 V. The drop then loses one of these electrons, its mass staying the same. To hold it at rest again, the potential difference must be",
+    "options": [
+      "450 V",
+      "750 V",
+      "600 V",
+      "800 V"
+    ],
+    "answer": 3,
+    "explanation": "Balance needs $\\frac{qV}{d} = mg$, so $V \\propto \\frac{1}{q}$: $V = 600 \\times \\frac{4}{3} = 800$ V."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrons",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An electron and a proton enter the same uniform magnetic field at right angles to it with the same speed. If $m_p$ and $m_e$ are their masses, the ratio of the radius of the proton's path to that of the electron's is",
+    "options": [
+      "$m_p : m_e$",
+      "$m_e : m_p$",
+      "1 : 1",
+      "$\\sqrt{m_p} : \\sqrt{m_e}$"
+    ],
+    "answer": 0,
+    "explanation": "$r = \\frac{mv}{eB}$; with equal charge magnitude and equal speed, $r \\propto m$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrons",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "J. J. Thomson found the same specific charge for cathode-ray particles whatever gas was in the tube and whatever metal the cathode was made of. This showed that",
+    "options": [
+      "cathode rays are a kind of electromagnetic wave",
+      "electric charge exists only in whole-number multiples of a smallest charge",
+      "these particles are a common constituent of the atoms of all elements",
+      "the positive charge of an atom is concentrated in a tiny nucleus"
+    ],
+    "answer": 2,
+    "explanation": "The ratio $\\frac{e}{m}$ did not depend on the material, so the particles (electrons) must be present in every kind of atom."
+  },
+  {
+    "subject": "physics",
+    "topic": "Electrons",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An electron with a kinetic energy of 100 eV moves in the same direction as a uniform electric field of 2000 V/m, so that the field slows it down. The distance it travels before coming momentarily to rest is",
+    "options": [
+      "5 cm",
+      "20 cm",
+      "2 cm",
+      "10 cm"
+    ],
+    "answer": 0,
+    "explanation": "The work done against the field, $eEx$, equals the kinetic energy $e \\times 100$ V, so $x = \\frac{100}{2000} = 0.05$ m = 5 cm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Photoelectric Effect",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Photons of energy $8.0 \\times 10^{-19}$ J fall on a metal whose work function is $3.45 \\times 10^{-19}$ J. Taking the mass of the electron as $9.1 \\times 10^{-31}$ kg, the maximum speed of the emitted photoelectrons is",
+    "options": [
+      "$1.3 \\times 10^{6}$ m/s",
+      "$7.1 \\times 10^{5}$ m/s",
+      "$5.0 \\times 10^{11}$ m/s",
+      "$1.0 \\times 10^{6}$ m/s"
+    ],
+    "answer": 3,
+    "explanation": "$K_{max} = 8.0 \\times 10^{-19} - 3.45 \\times 10^{-19} = 4.55 \\times 10^{-19}$ J, so $v = \\sqrt{\\frac{2K}{m}} = \\sqrt{10^{12}} = 1.0 \\times 10^{6}$ m/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Photoelectric Effect",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The frequency of the light falling on a photoelectric surface is increased by $4.0 \\times 10^{14}$ Hz. Taking $h = 6.6 \\times 10^{-34}$ J s and $e = 1.6 \\times 10^{-19}$ C, the stopping potential increases by",
+    "options": [
+      "0.60 V",
+      "3.30 V",
+      "0.41 V",
+      "1.65 V"
+    ],
+    "answer": 3,
+    "explanation": "$\\Delta V = \\frac{h\\,\\Delta f}{e} = \\frac{6.6 \\times 10^{-34} \\times 4.0 \\times 10^{14}}{1.6 \\times 10^{-19}} = 1.65$ V, whatever the metal."
+  },
+  {
+    "subject": "physics",
+    "topic": "Photoelectric Effect",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Taking $h = 6.6 \\times 10^{-34}$ J s and $c = 3 \\times 10^{8}$ m/s, the momentum of a photon of wavelength 660 nm is",
+    "options": [
+      "$1.0 \\times 10^{-27}\\ \\mathrm{kg\\,m\\,s^{-1}}$",
+      "$3.0 \\times 10^{-19}\\ \\mathrm{kg\\,m\\,s^{-1}}$",
+      "$4.4 \\times 10^{-40}\\ \\mathrm{kg\\,m\\,s^{-1}}$",
+      "$3.3 \\times 10^{-36}\\ \\mathrm{kg\\,m\\,s^{-1}}$"
+    ],
+    "answer": 0,
+    "explanation": "$p = \\frac{h}{\\lambda} = \\frac{6.6 \\times 10^{-34}}{6.6 \\times 10^{-7}} = 1.0 \\times 10^{-27}\\ \\mathrm{kg\\,m\\,s^{-1}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Photoelectric Effect",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An electron is accelerated from rest through a potential difference of 150 V. Taking $h = 6.6 \\times 10^{-34}$ J s, $m = 9.1 \\times 10^{-31}$ kg and $e = 1.6 \\times 10^{-19}$ C, its de Broglie wavelength is about",
+    "options": [
+      "0.1 nm",
+      "1 nm",
+      "0.01 nm",
+      "10 nm"
+    ],
+    "answer": 0,
+    "explanation": "$\\lambda = \\frac{h}{\\sqrt{2meV}} = \\frac{6.6 \\times 10^{-34}}{\\sqrt{2 \\times 9.1 \\times 10^{-31} \\times 1.6 \\times 10^{-19} \\times 150}} \\approx 1.0 \\times 10^{-10}$ m = 0.1 nm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Photoelectric Effect",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which observation of the photoelectric effect cannot be explained by the wave theory of light but is explained by the photon theory?",
+    "options": [
+      "The photoelectric current increases when the light is made brighter",
+      "Part of the light falling on the metal is reflected from its surface",
+      "The emitted particles carry negative charge",
+      "Emission starts at once, without any time lag, even when very faint light of a suitable frequency is used"
+    ],
+    "answer": 3,
+    "explanation": "On the wave theory, faint light would take time to deliver enough energy to an electron; in the photon picture one photon gives all its energy to one electron at once."
+  },
+  {
+    "subject": "physics",
+    "topic": "Photoelectric Effect",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For two different metals, graphs are drawn of the maximum kinetic energy of the photoelectrons against the frequency of the incident light. The two graphs are",
+    "options": [
+      "straight lines through the origin with different slopes",
+      "parallel straight lines with different intercepts on the frequency axis",
+      "straight lines with different slopes that meet the frequency axis at the same point",
+      "curves that level off at high frequency"
+    ],
+    "answer": 1,
+    "explanation": "$K_{max} = hf - \\phi$: the slope is $h$ for every metal, and the intercept on the frequency axis is the threshold frequency $\\frac{\\phi}{h}$, which differs."
+  },
+  {
+    "subject": "physics",
+    "topic": "Photoelectric Effect",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The threshold wavelength for photoelectric emission from a metal is 310 nm. Taking $hc = 1240$ eV nm, the work function of the metal is",
+    "options": [
+      "3.1 eV",
+      "2.5 eV",
+      "0.25 eV",
+      "4.0 eV"
+    ],
+    "answer": 3,
+    "explanation": "$\\phi = \\frac{hc}{\\lambda_0} = \\frac{1240}{310} = 4.0$ eV."
+  },
+  {
+    "subject": "physics",
+    "topic": "Photoelectric Effect",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Light of wavelength 248 nm and, separately, light of wavelength 310 nm falls on a metal of work function 3.0 eV. Taking $hc = 1240$ eV nm, the ratio of the maximum speeds of the photoelectrons in the two cases is",
+    "options": [
+      "2 : 1",
+      "5 : 4",
+      "$\\sqrt{2} : 1$",
+      "$\\sqrt{5} : 2$"
+    ],
+    "answer": 2,
+    "explanation": "Photon energies are 5.0 eV and 4.0 eV, so $K_{max}$ = 2.0 eV and 1.0 eV; since $v \\propto \\sqrt{K}$, the ratio is $\\sqrt{2} : 1$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Photoelectric Effect",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An electron and a proton have the same de Broglie wavelength. They must have the same",
+    "options": [
+      "speed",
+      "momentum",
+      "kinetic energy",
+      "total energy"
+    ],
+    "answer": 1,
+    "explanation": "$\\lambda = \\frac{h}{p}$, so equal wavelengths mean equal momenta; with different masses their speeds and energies differ."
+  },
+  {
+    "subject": "physics",
+    "topic": "Atomic Models",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The radius of the first Bohr orbit of hydrogen is 0.53 Å. The radius of the third orbit is",
+    "options": [
+      "1.59 Å",
+      "2.12 Å",
+      "4.77 Å",
+      "0.059 Å"
+    ],
+    "answer": 2,
+    "explanation": "$r_n = n^2 r_1 = 9 \\times 0.53 = 4.77$ Å."
+  },
+  {
+    "subject": "physics",
+    "topic": "Atomic Models",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The speed of the electron in the first Bohr orbit of hydrogen is $2.2 \\times 10^{6}$ m/s. Its speed in the orbit $n = 4$ is",
+    "options": [
+      "$1.4 \\times 10^{5}$ m/s",
+      "$5.5 \\times 10^{5}$ m/s",
+      "$8.8 \\times 10^{6}$ m/s",
+      "$1.1 \\times 10^{6}$ m/s"
+    ],
+    "answer": 1,
+    "explanation": "$v_n = \\frac{v_1}{n} = \\frac{2.2 \\times 10^{6}}{4} = 5.5 \\times 10^{5}$ m/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Atomic Models",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Taking the Rydberg constant as $1.1 \\times 10^{7}\\ \\mathrm{m^{-1}}$, the wavelength of the first line ($n = 3$ to $n = 2$) of the Balmer series of hydrogen is about",
+    "options": [
+      "486 nm",
+      "364 nm",
+      "655 nm",
+      "122 nm"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{1}{\\lambda} = R\\left(\\frac{1}{4} - \\frac{1}{9}\\right) = \\frac{5R}{36}$, so $\\lambda = \\frac{36}{5 \\times 1.1 \\times 10^{7}} \\approx 6.55 \\times 10^{-7}$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Atomic Models",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Taking the ground-state energy of hydrogen as $-13.6$ eV, the energy needed to remove the electron from a singly ionised helium ion ($\\mathrm{He^+}$, $Z = 2$) that is in its first excited state is",
+    "options": [
+      "13.6 eV",
+      "3.4 eV",
+      "54.4 eV",
+      "27.2 eV"
+    ],
+    "answer": 0,
+    "explanation": "$E_n = -\\frac{13.6Z^2}{n^2}$ eV; for $Z = 2$, $n = 2$: $E = -\\frac{13.6 \\times 4}{4} = -13.6$ eV, so 13.6 eV is needed."
+  },
+  {
+    "subject": "physics",
+    "topic": "Atomic Models",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "De Broglie explained Bohr's condition for permitted orbits by treating the electron as a wave. On this view, an orbit is permitted only if",
+    "options": [
+      "its radius is a whole number of electron wavelengths",
+      "its circumference holds a whole number of electron wavelengths",
+      "its circumference equals half an electron wavelength",
+      "the electron's wavelength equals the radius of the orbit"
+    ],
+    "answer": 1,
+    "explanation": "A standing wave round the orbit needs $2\\pi r = n\\lambda = \\frac{nh}{mv}$, which gives $mvr = \\frac{nh}{2\\pi}$, Bohr's condition."
+  },
+  {
+    "subject": "physics",
+    "topic": "Atomic Models",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Taking the Rydberg constant as $1.1 \\times 10^{7}\\ \\mathrm{m^{-1}}$, the shortest wavelength (series limit) of the Balmer series of hydrogen is about",
+    "options": [
+      "91 nm",
+      "656 nm",
+      "364 nm",
+      "818 nm"
+    ],
+    "answer": 2,
+    "explanation": "For $n \\to \\infty$ to $n = 2$: $\\frac{1}{\\lambda} = \\frac{R}{4}$, so $\\lambda = \\frac{4}{1.1 \\times 10^{7}} \\approx 3.64 \\times 10^{-7}$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Atomic Models",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In the Bohr model of hydrogen, the ratio of the frequency of revolution of the electron in the orbit $n = 1$ to that in the orbit $n = 2$ is",
+    "options": [
+      "4 : 1",
+      "2 : 1",
+      "8 : 1",
+      "1 : 8"
+    ],
+    "answer": 2,
+    "explanation": "$f = \\frac{v}{2\\pi r}$ with $v \\propto \\frac{1}{n}$ and $r \\propto n^2$, so $f \\propto \\frac{1}{n^3}$, giving $2^3 : 1 = 8 : 1$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Atomic Models",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For hydrogen, the ratio of the wavelength of the first line of the Lyman series ($n = 2$ to 1) to that of its second line ($n = 3$ to 1) is",
+    "options": [
+      "27 : 32",
+      "4 : 3",
+      "9 : 4",
+      "32 : 27"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{1}{\\lambda} \\propto 1 - \\frac{1}{n^2}$: $\\frac{\\lambda_1}{\\lambda_2} = \\frac{8/9}{3/4} = \\frac{32}{27}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Atomic Models",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The lines of the hydrogen spectrum that lie in the visible region belong to the",
+    "options": [
+      "Balmer series",
+      "Lyman series",
+      "Paschen series",
+      "Brackett series"
+    ],
+    "answer": 0,
+    "explanation": "The Balmer lines (transitions ending on $n = 2$) include the red, blue-green and violet lines; Lyman is ultraviolet and Paschen and Brackett are infrared."
+  },
+  {
+    "subject": "physics",
+    "topic": "X-Rays",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An X-ray tube is operated at 33 kV. Taking $h = 6.6 \\times 10^{-34}$ J s and $e = 1.6 \\times 10^{-19}$ C, the highest frequency of the X-rays emitted is",
+    "options": [
+      "$8.0 \\times 10^{15}$ Hz",
+      "$8.0 \\times 10^{18}$ Hz",
+      "$4.0 \\times 10^{18}$ Hz",
+      "$1.6 \\times 10^{19}$ Hz"
+    ],
+    "answer": 1,
+    "explanation": "$hf_{max} = eV$, so $f_{max} = \\frac{1.6 \\times 10^{-19} \\times 33000}{6.6 \\times 10^{-34}} = 8.0 \\times 10^{18}$ Hz."
+  },
+  {
+    "subject": "physics",
+    "topic": "X-Rays",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "X-rays of wavelength 0.15 nm fall on a crystal whose reflecting planes are 0.20 nm apart. The highest order of Bragg reflection that can be observed is",
+    "options": [
+      "3",
+      "1",
+      "4",
+      "2"
+    ],
+    "answer": 3,
+    "explanation": "$2d\\sin\\theta = n\\lambda$ with $\\sin\\theta \\le 1$ gives $n \\le \\frac{2d}{\\lambda} = \\frac{0.40}{0.15} \\approx 2.7$, so $n = 2$."
+  },
+  {
+    "subject": "physics",
+    "topic": "X-Rays",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "According to Moseley's law, the frequency of the $K_\\alpha$ X-ray line of an element of atomic number $Z$ is proportional to",
+    "options": [
+      "$Z$",
+      "$(Z - 1)^2$",
+      "$\\sqrt{Z - 1}$",
+      "$\\frac{1}{Z^2}$"
+    ],
+    "answer": 1,
+    "explanation": "Moseley found $\\sqrt{f} = a(Z - b)$, with $b \\approx 1$ for the $K_\\alpha$ line, so $f \\propto (Z - 1)^2$."
+  },
+  {
+    "subject": "physics",
+    "topic": "X-Rays",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Using Moseley's law with a screening constant of 1, the ratio of the frequency of the $K_\\alpha$ line of sodium ($Z = 11$) to that of scandium ($Z = 21$) is",
+    "options": [
+      "1 : 2",
+      "1 : 4",
+      "11 : 21",
+      "121 : 441"
+    ],
+    "answer": 1,
+    "explanation": "$f \\propto (Z - 1)^2$: $\\left(\\frac{10}{20}\\right)^2 = \\frac{1}{4}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "X-Rays",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Compared with soft X-rays, hard X-rays have",
+    "options": [
+      "shorter wavelength and greater penetrating power",
+      "longer wavelength and greater penetrating power",
+      "shorter wavelength and smaller penetrating power",
+      "the same wavelength but a greater speed in vacuum"
+    ],
+    "answer": 0,
+    "explanation": "Hard X-rays come from tubes run at higher voltage; their photons have more energy (shorter wavelength) and pass through matter more easily. All X-rays travel at the speed of light in vacuum."
+  },
+  {
+    "subject": "physics",
+    "topic": "Nuclear Physics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If a mass of 1 mg were wholly converted into energy, taking $c = 3 \\times 10^{8}$ m/s, the energy released would be",
+    "options": [
+      "$9 \\times 10^{13}$ J",
+      "$3 \\times 10^{5}$ J",
+      "$9 \\times 10^{10}$ J",
+      "$9 \\times 10^{7}$ J"
+    ],
+    "answer": 2,
+    "explanation": "$E = mc^2 = 10^{-6} \\times (3 \\times 10^{8})^2 = 9 \\times 10^{10}$ J."
+  },
+  {
+    "subject": "physics",
+    "topic": "Nuclear Physics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In the fusion reaction ${}^{2}_{1}\\mathrm{H} + {}^{2}_{1}\\mathrm{H} \\rightarrow {}^{3}_{2}\\mathrm{He} + {}^{1}_{0}\\mathrm{n}$, the masses are ${}^{2}_{1}\\mathrm{H}$ = 2.0141 u, ${}^{3}_{2}\\mathrm{He}$ = 3.0160 u and ${}^{1}_{0}\\mathrm{n}$ = 1.0087 u. Taking 1 u = 931 MeV, the energy released is about",
+    "options": [
+      "4.07 MeV",
+      "6.52 MeV",
+      "3.26 MeV",
+      "1.63 MeV"
+    ],
+    "answer": 2,
+    "explanation": "Mass defect $= 2 \\times 2.0141 - (3.0160 + 1.0087) = 0.0035$ u, and $0.0035 \\times 931 \\approx 3.26$ MeV."
+  },
+  {
+    "subject": "physics",
+    "topic": "Nuclear Physics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which pair of nuclei are isotones (same number of neutrons)?",
+    "options": [
+      "${}^{14}_{6}\\mathrm{C}$ and ${}^{14}_{7}\\mathrm{N}$",
+      "${}^{12}_{6}\\mathrm{C}$ and ${}^{14}_{6}\\mathrm{C}$",
+      "${}^{13}_{6}\\mathrm{C}$ and ${}^{14}_{7}\\mathrm{N}$",
+      "${}^{3}_{1}\\mathrm{H}$ and ${}^{3}_{2}\\mathrm{He}$"
+    ],
+    "answer": 2,
+    "explanation": "Carbon-13 has 13 - 6 = 7 neutrons and nitrogen-14 has 14 - 7 = 7. The other pairs are isobars, isotopes and isobars."
+  },
+  {
+    "subject": "physics",
+    "topic": "Nuclear Physics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of the following is NOT a property of the nuclear force?",
+    "options": [
+      "It obeys an inverse-square law at all distances",
+      "It acts only over a very short range, about the size of a nucleus",
+      "It is nearly the same between two neutrons, two protons or a neutron and a proton",
+      "At nuclear distances it is much stronger than the electrostatic force"
+    ],
+    "answer": 0,
+    "explanation": "The nuclear force is short-ranged, charge-independent and very strong; it falls off far faster than an inverse-square force and is negligible beyond a few femtometres."
+  },
+  {
+    "subject": "physics",
+    "topic": "Nuclear Physics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two deuterium nuclei, each with a binding energy of 1.1 MeV per nucleon, fuse to form a helium-4 nucleus with a binding energy of 7.0 MeV per nucleon. The energy released is",
+    "options": [
+      "5.9 MeV",
+      "28.0 MeV",
+      "32.4 MeV",
+      "23.6 MeV"
+    ],
+    "answer": 3,
+    "explanation": "Energy released = BE of products - BE of reactants $= 4 \\times 7.0 - 2 \\times (2 \\times 1.1) = 28.0 - 4.4 = 23.6$ MeV."
+  },
+  {
+    "subject": "physics",
+    "topic": "Nuclear Physics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Each fission of a uranium-235 nucleus releases 200 MeV. Taking the Avogadro number as $6 \\times 10^{23}\\ \\mathrm{mol^{-1}}$ and 1 MeV $= 1.6 \\times 10^{-13}$ J, the energy released by the complete fission of 235 g of uranium-235 is",
+    "options": [
+      "$1.92 \\times 10^{10}$ J",
+      "$1.2 \\times 10^{26}$ J",
+      "$8.2 \\times 10^{10}$ J",
+      "$1.92 \\times 10^{13}$ J"
+    ],
+    "answer": 3,
+    "explanation": "235 g is 1 mol, i.e. $6 \\times 10^{23}$ nuclei; energy $= 6 \\times 10^{23} \\times 200 \\times 1.6 \\times 10^{-13} = 1.92 \\times 10^{13}$ J."
+  },
+  {
+    "subject": "physics",
+    "topic": "Nuclear Physics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The energy radiated by the Sun comes mainly from",
+    "options": [
+      "nuclear fission of uranium",
+      "nuclear fusion of hydrogen into helium",
+      "radioactive decay of radium",
+      "chemical burning of hydrogen in oxygen"
+    ],
+    "answer": 1,
+    "explanation": "In the Sun's hot core, hydrogen nuclei fuse step by step into helium; the small loss of mass appears as energy."
+  },
+  {
+    "subject": "physics",
+    "topic": "Nuclear Physics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A chain reaction cannot be kept going in a lump of uranium-235 that is smaller than the critical size because",
+    "options": [
+      "uranium-235 nuclei in a small lump are stable and do not undergo fission",
+      "the neutrons released in a small lump are always too slow",
+      "a small lump has a higher binding energy per nucleon than a large one",
+      "too many of the neutrons released escape through its surface before they can cause further fissions"
+    ],
+    "answer": 3,
+    "explanation": "Neutron production goes with volume but loss goes with surface area; below the critical size, on average less than one neutron per fission causes another fission."
+  },
+  {
+    "subject": "physics",
+    "topic": "Radioactivity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A radioactive nuclide has a half-life of 693 s. Taking $\\ln 2 = 0.693$, its mean life is",
+    "options": [
+      "480 s",
+      "1386 s",
+      "347 s",
+      "1000 s"
+    ],
+    "answer": 3,
+    "explanation": "$\\tau = \\frac{1}{\\lambda} = \\frac{T_{1/2}}{\\ln 2} = \\frac{693}{0.693} = 1000$ s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Radioactivity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The activity of a radioactive sample falls from 800 Bq to 50 Bq in 20 hours. The half-life of the nuclide is",
+    "options": [
+      "4 hours",
+      "1.25 hours",
+      "10 hours",
+      "5 hours"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{800}{50} = 16 = 2^4$, so 4 half-lives pass in 20 h; $T_{1/2} = \\frac{20}{4} = 5$ h."
+  },
+  {
+    "subject": "physics",
+    "topic": "Radioactivity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A radioactive nuclide has a half-life of 3 days. The time after which $\\frac{15}{16}$ of a sample of it will have decayed is",
+    "options": [
+      "9 days",
+      "16 days",
+      "45 days",
+      "12 days"
+    ],
+    "answer": 3,
+    "explanation": "The undecayed fraction is $\\frac{1}{16} = \\left(\\frac{1}{2}\\right)^4$, i.e. 4 half-lives $= 4 \\times 3 = 12$ days."
+  },
+  {
+    "subject": "physics",
+    "topic": "Radioactivity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two radioactive samples X and Y have half-lives of 1 hour and 2 hours, and at first they have equal activities. After 2 hours, the ratio of the activity of X to that of Y is",
+    "options": [
+      "2 : 1",
+      "1 : 4",
+      "1 : 2",
+      "1 : 1"
+    ],
+    "answer": 2,
+    "explanation": "Each activity falls as $A_0\\left(\\frac{1}{2}\\right)^{t/T}$: X falls to $\\frac{1}{4}$ (two half-lives) and Y to $\\frac{1}{2}$ (one), giving $1 : 2$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Radioactivity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A nucleus of ${}^{22}_{11}\\mathrm{Na}$ decays by emitting a positron ($\\beta^+$). The nucleus formed is",
+    "options": [
+      "${}^{22}_{12}\\mathrm{Mg}$",
+      "${}^{21}_{11}\\mathrm{Na}$",
+      "${}^{22}_{10}\\mathrm{Ne}$",
+      "${}^{18}_{9}\\mathrm{F}$"
+    ],
+    "answer": 2,
+    "explanation": "In $\\beta^+$ decay a proton becomes a neutron: the atomic number falls by 1 and the mass number is unchanged, giving $Z = 10$ (neon), $A = 22$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Radioactivity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A sample contains 64 g of a radioactive nuclide whose half-life is 4 days. The mass of the nuclide that has decayed after 12 days is",
+    "options": [
+      "8 g",
+      "48 g",
+      "60 g",
+      "56 g"
+    ],
+    "answer": 3,
+    "explanation": "12 days is 3 half-lives, so $64 \\times \\frac{1}{8} = 8$ g remains and $64 - 8 = 56$ g has decayed."
+  },
+  {
+    "subject": "physics",
+    "topic": "Radioactivity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about the half-life of a radioactive nuclide is correct?",
+    "options": [
+      "It is halved when the mass of the sample is halved",
+      "It is not changed by heating the sample or by combining the nuclide chemically",
+      "It becomes longer as the sample gets older",
+      "It is half of the time taken for the whole sample to decay"
+    ],
+    "answer": 1,
+    "explanation": "Radioactive decay is a nuclear process, so the half-life is a fixed property of the nuclide, independent of the amount, the age of the sample, temperature or chemical state."
+  },
+  {
+    "subject": "physics",
+    "topic": "Semiconductors and Electronics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The common-emitter current gain $\\beta$ of a transistor is 49. Its common-base current gain $\\alpha$ is",
+    "options": [
+      "0.98",
+      "0.49",
+      "1.02",
+      "0.02"
+    ],
+    "answer": 0,
+    "explanation": "$\\alpha = \\frac{\\beta}{1 + \\beta} = \\frac{49}{50} = 0.98$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Semiconductors and Electronics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a common-emitter amplifier, the transistor has $\\beta = 50$, the load resistance is 4 k$\\Omega$ and the input resistance is 1 k$\\Omega$. The magnitude of the voltage gain is",
+    "options": [
+      "12.5",
+      "200",
+      "50",
+      "4"
+    ],
+    "answer": 1,
+    "explanation": "$A_v = \\beta\\frac{R_L}{R_{in}} = 50 \\times \\frac{4}{1} = 200$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Semiconductors and Electronics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A silicon diode, which needs 0.7 V across it to conduct, is forward biased in series with a 100 $\\Omega$ resistor across a 5.7 V battery. The current in the circuit is",
+    "options": [
+      "50 mA",
+      "57 mA",
+      "64 mA",
+      "7 mA"
+    ],
+    "answer": 0,
+    "explanation": "$I = \\frac{5.7 - 0.7}{100} = 0.05$ A = 50 mA."
+  },
+  {
+    "subject": "physics",
+    "topic": "Semiconductors and Electronics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A two-input logic gate gives an output of 1 only when its two inputs are different. The gate is",
+    "options": [
+      "an XNOR gate",
+      "an OR gate",
+      "a NAND gate",
+      "an XOR gate"
+    ],
+    "answer": 3,
+    "explanation": "The exclusive-OR gate gives 1 for inputs 01 and 10, and 0 for 00 and 11."
+  },
+  {
+    "subject": "physics",
+    "topic": "Semiconductors and Electronics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Inputs A and B are fed to both an AND gate and an OR gate, and the outputs of these two gates are fed to a NAND gate. The whole circuit acts as a single",
+    "options": [
+      "NOR gate",
+      "XOR gate",
+      "NAND gate",
+      "AND gate"
+    ],
+    "answer": 2,
+    "explanation": "Output $= \\overline{AB \\cdot (A + B)} = \\overline{AB}$, since $AB \\cdot (A + B) = AB$; this is a NAND gate."
+  },
+  {
+    "subject": "physics",
+    "topic": "Semiconductors and Electronics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A photodiode used to detect light is normally operated",
+    "options": [
+      "in reverse bias, because the small reverse current changes greatly with the intensity of the light",
+      "in forward bias, because the large forward current is easy to measure",
+      "in forward bias, so that the light makes electrons and holes recombine",
+      "in reverse bias beyond breakdown, like a Zener diode"
+    ],
+    "answer": 0,
+    "explanation": "Light creates electron-hole pairs near the junction; in reverse bias these minority carriers make up most of the small current, so the fractional change with light is large."
+  },
+  {
+    "subject": "physics",
+    "topic": "Semiconductors and Electronics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A light-emitting diode gives out light of wavelength 620 nm. Taking $hc = 1240$ eV nm, the energy gap of its semiconductor is about",
+    "options": [
+      "2.0 eV",
+      "1.5 eV",
+      "3.1 eV",
+      "0.5 eV"
+    ],
+    "answer": 0,
+    "explanation": "$E_g = \\frac{hc}{\\lambda} = \\frac{1240}{620} = 2.0$ eV."
+  }
+]

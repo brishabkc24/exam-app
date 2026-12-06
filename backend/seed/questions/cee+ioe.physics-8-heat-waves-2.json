@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "When a wire is stretched, its length increases by 0.5% and its diameter decreases by 0.1%. Poisson's ratio for the material of the wire is",
+    "options": [
+      "5",
+      "0.5",
+      "0.2",
+      "0.1"
+    ],
+    "answer": 2,
+    "explanation": "Poisson's ratio = lateral strain / longitudinal strain = $\\frac{0.1}{0.5} = 0.2$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A metal cube of side 10 cm has its lower face fixed. A tangential force of 2000 N is applied to its upper face. If the modulus of rigidity of the metal is $4 \\times 10^{8}\\ \\mathrm{N\\,m^{-2}}$, the upper face moves sideways relative to the lower face by",
+    "options": [
+      "0.5 mm",
+      "0.005 mm",
+      "5 mm",
+      "0.05 mm"
+    ],
+    "answer": 3,
+    "explanation": "Shear strain $= \\frac{F}{A\\eta} = \\frac{2000}{0.01 \\times 4 \\times 10^{8}} = 5 \\times 10^{-4}$, so the displacement $= 5 \\times 10^{-4} \\times 0.1\\ \\mathrm{m} = 5 \\times 10^{-5}$ m $= 0.05$ mm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Hooke's law states that, within the elastic limit of a material,",
+    "options": [
+      "stress is inversely proportional to strain",
+      "stress is directly proportional to strain",
+      "strain is proportional to the square of the stress",
+      "stress does not depend on strain"
+    ],
+    "answer": 1,
+    "explanation": "Within the elastic limit the ratio stress/strain is a constant, the modulus of elasticity of the material."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A steel rod of cross-sectional area $2\\ \\mathrm{cm^2}$ is clamped rigidly between two walls at 20 °C so that it cannot expand. Young's modulus of steel is $2 \\times 10^{11}\\ \\mathrm{N\\,m^{-2}}$ and its linear expansivity is $1.2 \\times 10^{-5}$ per °C. When the rod is heated to 70 °C, the force it exerts on each wall is",
+    "options": [
+      "$1.2 \\times 10^{4}$ N",
+      "$2.4 \\times 10^{4}$ N",
+      "$4.8 \\times 10^{4}$ N",
+      "$1.2 \\times 10^{8}$ N"
+    ],
+    "answer": 1,
+    "explanation": "Thermal stress $= Y\\alpha\\Delta T = 2 \\times 10^{11} \\times 1.2 \\times 10^{-5} \\times 50 = 1.2 \\times 10^{8}$ Pa; force $= 1.2 \\times 10^{8} \\times 2 \\times 10^{-4} = 2.4 \\times 10^{4}$ N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The Young's modulus of a perfectly rigid body would be",
+    "options": [
+      "infinite",
+      "zero",
+      "equal to 1",
+      "equal to its bulk modulus"
+    ],
+    "answer": 0,
+    "explanation": "A perfectly rigid body shows no strain under any stress, so $Y = \\frac{\\text{stress}}{\\text{strain}}$ becomes infinite."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two wires of the same material and the same length have diameters in the ratio 1 : 2. Each is stretched by the same force within the elastic limit. The ratio of the elastic energies stored in them is",
+    "options": [
+      "1 : 4",
+      "2 : 1",
+      "4 : 1",
+      "16 : 1"
+    ],
+    "answer": 2,
+    "explanation": "$U = \\frac{F^2 L}{2AY}$, so $U \\propto \\frac{1}{A} \\propto \\frac{1}{d^2}$; with diameters 1 : 2 the energies are $4 : 1$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In a hydraulic press the small piston has an area of $10\\ \\mathrm{cm^2}$ and the large piston an area of $500\\ \\mathrm{cm^2}$. A force of 200 N on the small piston can support a load on the large piston of",
+    "options": [
+      "4 N",
+      "1000 N",
+      "10000 N",
+      "2000 N"
+    ],
+    "answer": 2,
+    "explanation": "By Pascal's law the pressure is the same: $F_2 = 200 \\times \\frac{500}{10} = 10000$ N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A wooden block of density $600\\ \\mathrm{kg\\,m^{-3}}$ floats in a liquid of density $800\\ \\mathrm{kg\\,m^{-3}}$. The fraction of its volume that stays above the liquid surface is",
+    "options": [
+      "75%",
+      "60%",
+      "25%",
+      "40%"
+    ],
+    "answer": 2,
+    "explanation": "Fraction immersed $= \\frac{600}{800} = 75\\%$, so 25% of the volume is above the surface."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A steel ball of radius 1 mm and density $8000\\ \\mathrm{kg\\,m^{-3}}$ falls through oil of density $800\\ \\mathrm{kg\\,m^{-3}}$ and viscosity 0.8 Pa s. Taking $g = 10\\ \\mathrm{m\\,s^{-2}}$, its terminal velocity is",
+    "options": [
+      "$2.22\\ \\mathrm{cm\\,s^{-1}}$",
+      "$1\\ \\mathrm{cm\\,s^{-1}}$",
+      "$8\\ \\mathrm{cm\\,s^{-1}}$",
+      "$2\\ \\mathrm{cm\\,s^{-1}}$"
+    ],
+    "answer": 3,
+    "explanation": "$v = \\frac{2r^2(\\rho - \\sigma)g}{9\\eta} = \\frac{2 \\times 10^{-6} \\times 7200 \\times 10}{9 \\times 0.8} = 0.02\\ \\mathrm{m\\,s^{-1}} = 2\\ \\mathrm{cm\\,s^{-1}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "During a storm, a strong wind blowing over a flat roof can lift the roof off the house. This happens because",
+    "options": [
+      "the wind pushes the roof upwards from above",
+      "the air above the roof becomes denser than the air below it",
+      "the fast-moving air above the roof has a lower pressure than the still air below it",
+      "the viscosity of the moving air pulls the roof upwards"
+    ],
+    "answer": 2,
+    "explanation": "By Bernoulli's principle a higher speed of flow means a lower pressure, so the pressure difference across the roof gives an upward force."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The surface tension of a soap solution is $0.03\\ \\mathrm{N\\,m^{-1}}$. The work done in blowing a soap bubble of radius 1 cm from it is",
+    "options": [
+      "$1.2\\pi \\times 10^{-5}$ J",
+      "$4.8\\pi \\times 10^{-5}$ J",
+      "$0.6\\pi \\times 10^{-5}$ J",
+      "$2.4\\pi \\times 10^{-5}$ J"
+    ],
+    "answer": 3,
+    "explanation": "A bubble has two surfaces, so $W = T \\times 2 \\times 4\\pi r^2 = 0.03 \\times 8\\pi \\times 10^{-4} = 2.4\\pi \\times 10^{-5}$ J."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A clean glass capillary tube whose length above the water surface is less than the height to which water would normally rise is dipped vertically in water. The water",
+    "options": [
+      "overflows from the top like a small fountain",
+      "rises to the top of the tube and stops there, its meniscus becoming flatter",
+      "does not rise in the tube at all",
+      "rises only to half the length of the tube"
+    ],
+    "answer": 1,
+    "explanation": "The meniscus adjusts its radius of curvature so that $hR$ stays constant; with a shorter $h$ the radius grows and the water does not overflow."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Water stands 10 m deep in a large open tank resting on level ground. A small hole is made in its side 2 m below the water surface. Taking $g = 10\\ \\mathrm{m\\,s^{-2}}$, the jet strikes the ground at a horizontal distance from the tank of",
+    "options": [
+      "4 m",
+      "8 m",
+      "16 m",
+      "10 m"
+    ],
+    "answer": 1,
+    "explanation": "Efflux speed $v = \\sqrt{2gh} = \\sqrt{40}\\ \\mathrm{m\\,s^{-1}}$ and the hole is 8 m high, so $t = \\sqrt{1.6}$ s; range $= vt = \\sqrt{64} = 8$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Water flows steadily (streamline flow) through a horizontal tube under a fixed pressure difference. If the tube is replaced by one of the same length but twice the radius, the volume of water flowing per second becomes",
+    "options": [
+      "4 times as large",
+      "16 times as large",
+      "2 times as large",
+      "8 times as large"
+    ],
+    "answer": 1,
+    "explanation": "By Poiseuille's formula $Q = \\frac{\\pi P r^4}{8\\eta l}$, so doubling $r$ multiplies $Q$ by $2^4 = 16$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The excess pressure inside a soap bubble of radius $r$ is $p$. The excess pressure inside a drop of radius $r$ of the same soap solution is",
+    "options": [
+      "$p$",
+      "$2p$",
+      "$\\frac{p}{2}$",
+      "$\\frac{p}{4}$"
+    ],
+    "answer": 2,
+    "explanation": "A bubble has two surfaces, $p = \\frac{4T}{r}$; a drop has one, so its excess pressure is $\\frac{2T}{r} = \\frac{p}{2}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Taking 0 °C as 273 K, the temperature at which a Kelvin thermometer and a Fahrenheit thermometer show the same numerical reading is",
+    "options": [
+      "−40",
+      "459.4",
+      "255.4",
+      "574.25"
+    ],
+    "answer": 3,
+    "explanation": "Set $F = \\frac{9}{5}(K - 273) + 32 = K$; then $0.8K = 491.4 - 32 = 459.4$, so $K = 574.25$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A thin metal plate has an area of $100\\ \\mathrm{cm^2}$ at 0 °C. The linear expansivity of the metal is $2 \\times 10^{-5}$ per °C. When the plate is heated to 100 °C, its area increases by",
+    "options": [
+      "$0.4\\ \\mathrm{cm^2}$",
+      "$0.2\\ \\mathrm{cm^2}$",
+      "$0.6\\ \\mathrm{cm^2}$",
+      "$0.04\\ \\mathrm{cm^2}$"
+    ],
+    "answer": 0,
+    "explanation": "Superficial expansivity $\\beta = 2\\alpha$, so $\\Delta A = 2\\alpha A\\Delta T = 2 \\times 2 \\times 10^{-5} \\times 100 \\times 100 = 0.4\\ \\mathrm{cm^2}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A liquid has a density of $1050\\ \\mathrm{kg\\,m^{-3}}$ at 0 °C and a cubical expansivity of $5 \\times 10^{-4}$ per °C. Its density at 100 °C is",
+    "options": [
+      "$1102.5\\ \\mathrm{kg\\,m^{-3}}$",
+      "$1050\\ \\mathrm{kg\\,m^{-3}}$",
+      "$950\\ \\mathrm{kg\\,m^{-3}}$",
+      "$1000\\ \\mathrm{kg\\,m^{-3}}$"
+    ],
+    "answer": 3,
+    "explanation": "Mass is constant while the volume grows by the factor $1 + \\gamma\\Delta T = 1.05$, so $\\rho = \\frac{1050}{1.05} = 1000\\ \\mathrm{kg\\,m^{-3}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A steel measuring tape is correctly graduated at 20 °C. At 40 °C it is used to measure a length and reads exactly 50.000 m. If the linear expansivity of steel is $1.2 \\times 10^{-5}$ per °C, the true length is",
+    "options": [
+      "49.988 m",
+      "50.012 m",
+      "50.024 m",
+      "50.000 m"
+    ],
+    "answer": 1,
+    "explanation": "The tape has expanded, so each marked metre is really $1 + \\alpha\\Delta T$ metres: true length $= 50 \\times (1 + 1.2 \\times 10^{-5} \\times 20) = 50.012$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Overhead telephone and power wires put up in summer are left slightly slack because in winter they",
+    "options": [
+      "expand and could otherwise touch the ground",
+      "become better conductors and overheat",
+      "absorb more moisture and become heavier",
+      "contract and could otherwise snap under the tension"
+    ],
+    "answer": 3,
+    "explanation": "A fall in temperature shortens the wires; slack allows for this contraction without excessive tension."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "An iron rod and a brass rod are to differ in length by 10 cm at every temperature. The linear expansivities of iron and brass are $1.2 \\times 10^{-5}$ and $1.8 \\times 10^{-5}$ per °C. The length of the iron rod must be",
+    "options": [
+      "20 cm",
+      "30 cm",
+      "15 cm",
+      "45 cm"
+    ],
+    "answer": 1,
+    "explanation": "Equal expansions need $L_i\\alpha_i = L_b\\alpha_b$, so $L_i = 1.5L_b$; with $L_i - L_b = 10$ cm, $L_b = 20$ cm and $L_i = 30$ cm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "An electric kettle rated 1 kW holds 0.5 kg of water at 20 °C. Taking the specific heat capacity of water as $4200\\ \\mathrm{J\\,kg^{-1}\\,K^{-1}}$ and neglecting losses, the time it takes to bring the water to 100 °C is",
+    "options": [
+      "168 s",
+      "210 s",
+      "84 s",
+      "336 s"
+    ],
+    "answer": 0,
+    "explanation": "$Q = mc\\Delta T = 0.5 \\times 4200 \\times 80 = 168000$ J, and $t = \\frac{168000}{1000} = 168$ s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "10 g of steam at 100 °C is passed into a large block of ice at 0 °C. Taking the latent heat of vaporisation as 540 cal per g, the latent heat of fusion as 80 cal per g and the specific heat capacity of water as 1 cal per g per °C, the mass of ice melted is",
+    "options": [
+      "80 g",
+      "67.5 g",
+      "12.5 g",
+      "8 g"
+    ],
+    "answer": 0,
+    "explanation": "The steam gives $10 \\times 540 = 5400$ cal on condensing and $10 \\times 100 = 1000$ cal cooling to 0 °C; $\\frac{6400}{80} = 80$ g of ice melts."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Water falls from the top of a waterfall 84 m high. If all its potential energy turns into heat in the water, the rise in its temperature at the bottom is (take $g = 10\\ \\mathrm{m\\,s^{-2}}$ and the specific heat capacity of water as $4200\\ \\mathrm{J\\,kg^{-1}\\,K^{-1}}$)",
+    "options": [
+      "0.02 °C",
+      "0.2 °C",
+      "2 °C",
+      "0.4 °C"
+    ],
+    "answer": 1,
+    "explanation": "$mgh = mc\\Delta T$, so $\\Delta T = \\frac{gh}{c} = \\frac{10 \\times 84}{4200} = 0.2$ °C."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A lead bullet moving at $200\\ \\mathrm{m\\,s^{-1}}$ is stopped by a target. Half of its kinetic energy is converted into heat that stays in the bullet. If the specific heat capacity of lead is $125\\ \\mathrm{J\\,kg^{-1}\\,K^{-1}}$, the rise in the temperature of the bullet is",
+    "options": [
+      "160 °C",
+      "40 °C",
+      "80 °C",
+      "320 °C"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{1}{2} \\times \\frac{1}{2}mv^2 = mc\\Delta T$, so $\\Delta T = \\frac{v^2}{4c} = \\frac{40000}{500} = 80$ °C."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The principle of calorimetry, that heat lost by the hot body equals heat gained by the cold body, is a consequence of the",
+    "options": [
+      "law of conservation of mass",
+      "second law of thermodynamics",
+      "law of conservation of momentum",
+      "law of conservation of energy"
+    ],
+    "answer": 3,
+    "explanation": "In an insulated mixture no energy is lost, so the heat given out by one body must be taken in by the other."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Ice at −20 °C is heated at a steady rate until all of it becomes steam. On the temperature–time graph, the flat portion at 100 °C is much longer than the flat portion at 0 °C because",
+    "options": [
+      "the latent heat of vaporisation of water is much greater than its latent heat of fusion",
+      "water has a greater specific heat capacity than ice",
+      "heat is lost faster at higher temperatures",
+      "steam has a smaller specific heat capacity than water"
+    ],
+    "answer": 0,
+    "explanation": "During each flat portion all the heat goes into change of state; about 540 cal per g is needed to vaporise water but only 80 cal per g to melt ice."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "50 g of ice at 0 °C is dropped into 100 g of water at 20 °C in an insulated vessel of negligible heat capacity. Taking the latent heat of fusion of ice as 80 cal per g and the specific heat capacity of water as 1 cal per g per °C, the mass of ice left unmelted when equilibrium is reached is",
+    "options": [
+      "0 g",
+      "25 g",
+      "12.5 g",
+      "37.5 g"
+    ],
+    "answer": 1,
+    "explanation": "Cooling the water to 0 °C gives only $100 \\times 1 \\times 20 = 2000$ cal, which melts $\\frac{2000}{80} = 25$ g; the remaining 25 g of ice stays at 0 °C."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Equal masses of two substances A and B receive equal amounts of heat. The rise in temperature of A is twice that of B. The ratio of their specific heat capacities $c_A : c_B$ is",
+    "options": [
+      "1 : 2",
+      "2 : 1",
+      "1 : 4",
+      "4 : 1"
+    ],
+    "answer": 0,
+    "explanation": "$Q = mc\\Delta T$ with $Q$ and $m$ equal gives $c \\propto \\frac{1}{\\Delta T}$, so $c_A : c_B = 1 : 2$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two slabs of equal thickness and equal area, with thermal conductivities $40$ and $60\\ \\mathrm{W\\,m^{-1}\\,K^{-1}}$, are placed face to face so that heat flows through one and then the other. The equivalent thermal conductivity of the combination is",
+    "options": [
+      "$50\\ \\mathrm{W\\,m^{-1}\\,K^{-1}}$",
+      "$24\\ \\mathrm{W\\,m^{-1}\\,K^{-1}}$",
+      "$48\\ \\mathrm{W\\,m^{-1}\\,K^{-1}}$",
+      "$100\\ \\mathrm{W\\,m^{-1}\\,K^{-1}}$"
+    ],
+    "answer": 2,
+    "explanation": "For layers in series of equal thickness, $K = \\frac{2K_1K_2}{K_1 + K_2} = \\frac{2 \\times 40 \\times 60}{100} = 48\\ \\mathrm{W\\,m^{-1}\\,K^{-1}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two rods of the same length and the same cross-sectional area, with thermal conductivities 100 and $300\\ \\mathrm{W\\,m^{-1}\\,K^{-1}}$, are placed side by side with their ends joined to the same hot and cold bodies. They behave like a single rod of the same length and double the area with a thermal conductivity of",
+    "options": [
+      "$150\\ \\mathrm{W\\,m^{-1}\\,K^{-1}}$",
+      "$400\\ \\mathrm{W\\,m^{-1}\\,K^{-1}}$",
+      "$100\\ \\mathrm{W\\,m^{-1}\\,K^{-1}}$",
+      "$200\\ \\mathrm{W\\,m^{-1}\\,K^{-1}}$"
+    ],
+    "answer": 3,
+    "explanation": "In parallel the heat currents add: $K(2A) = K_1A + K_2A$, so $K = \\frac{100 + 300}{2} = 200\\ \\mathrm{W\\,m^{-1}\\,K^{-1}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Heat can be transferred through a vacuum by",
+    "options": [
+      "radiation only",
+      "conduction only",
+      "convection only",
+      "conduction and convection"
+    ],
+    "answer": 0,
+    "explanation": "Conduction and convection need a material medium; electromagnetic radiation travels through empty space."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A black body of surface area $0.01\\ \\mathrm{m^2}$ is at 1000 K. Taking Stefan's constant as $5.67 \\times 10^{-8}\\ \\mathrm{W\\,m^{-2}\\,K^{-4}}$, the power it radiates is",
+    "options": [
+      "56.7 W",
+      "567 W",
+      "5.67 W",
+      "5670 W"
+    ],
+    "answer": 1,
+    "explanation": "$P = \\sigma AT^4 = 5.67 \\times 10^{-8} \\times 0.01 \\times 10^{12} = 567$ W."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "As a black body is heated, the wavelength at which it radiates most strongly shifts from 600 nm to 400 nm. The total power it radiates increases by a factor of",
+    "options": [
+      "$\\frac{3}{2}$",
+      "$\\frac{9}{4}$",
+      "$\\frac{81}{16}$",
+      "$\\frac{27}{8}$"
+    ],
+    "answer": 2,
+    "explanation": "By Wien's law $T \\propto \\frac{1}{\\lambda_m}$, so $T$ rises by $\\frac{3}{2}$; by Stefan's law $P \\propto T^4$, giving $\\left(\\frac{3}{2}\\right)^4 = \\frac{81}{16}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A body in a room at 30 °C cools at $4\\ \\mathrm{°C\\,min^{-1}}$ when its temperature is 70 °C. If Newton's law of cooling holds, its rate of cooling when its temperature is 50 °C is",
+    "options": [
+      "$4\\ \\mathrm{°C\\,min^{-1}}$",
+      "$2\\ \\mathrm{°C\\,min^{-1}}$",
+      "$1\\ \\mathrm{°C\\,min^{-1}}$",
+      "$2.86\\ \\mathrm{°C\\,min^{-1}}$"
+    ],
+    "answer": 1,
+    "explanation": "The rate of cooling is proportional to the excess temperature: excess falls from 40 °C to 20 °C, so the rate halves to $2\\ \\mathrm{°C\\,min^{-1}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A glass greenhouse stays warmer inside than the air outside mainly because glass",
+    "options": [
+      "is a good conductor of heat from outside",
+      "lets in the Sun's short-wavelength radiation but blocks the long-wavelength infrared given out by the warm interior",
+      "blocks all radiation coming from the Sun",
+      "reflects the cold outside air away from the plants"
+    ],
+    "answer": 1,
+    "explanation": "Glass is transparent to visible and near-infrared light but largely opaque to the long-wavelength infrared emitted at room temperature, so heat is trapped."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A copper rod 0.4 m long with a cross-sectional area of $2 \\times 10^{-4}\\ \\mathrm{m^2}$ is lagged along its sides. One end is kept in boiling water at 100 °C and the other in melting ice at 0 °C. The thermal conductivity of copper is $400\\ \\mathrm{W\\,m^{-1}\\,K^{-1}}$ and the latent heat of fusion of ice is $3.36 \\times 10^5\\ \\mathrm{J\\,kg^{-1}}$. In the steady state, the mass of ice melted in 28 minutes is",
+    "options": [
+      "10 g",
+      "100 g",
+      "50 g",
+      "1.67 g"
+    ],
+    "answer": 1,
+    "explanation": "$H = \\frac{KA\\Delta T}{L} = \\frac{400 \\times 2 \\times 10^{-4} \\times 100}{0.4} = 20$ W; in 1680 s the heat is 33600 J, which melts $\\frac{33600}{3.36 \\times 10^5} = 0.1$ kg."
+  },
+  {
+    "subject": "physics",
+    "topic": "Gas Laws",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An ideal gas occupies 3 L at 27 °C and a pressure of 2 atm. If its pressure is raised to 4 atm and its temperature to 127 °C, its volume becomes",
+    "options": [
+      "2 L",
+      "1.5 L",
+      "4.5 L",
+      "8 L"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{P_1V_1}{T_1} = \\frac{P_2V_2}{T_2}$ gives $V_2 = 3 \\times \\frac{2}{4} \\times \\frac{400}{300} = 2$ L."
+  },
+  {
+    "subject": "physics",
+    "topic": "Gas Laws",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The air in a car tyre is at an absolute pressure of 2.4 atm at 27 °C. Assuming its volume stays constant, its pressure after the tyre warms up to 77 °C is",
+    "options": [
+      "6.84 atm",
+      "2.8 atm",
+      "2.06 atm",
+      "3.2 atm"
+    ],
+    "answer": 1,
+    "explanation": "At constant volume $P \\propto T$ in kelvin: $P = 2.4 \\times \\frac{350}{300} = 2.8$ atm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Gas Laws",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A vessel of volume 1 L holds an ideal gas at a pressure of $1.38 \\times 10^{5}$ Pa and a temperature of 200 K. Taking the Boltzmann constant as $1.38 \\times 10^{-23}\\ \\mathrm{J\\,K^{-1}}$, the number of gas molecules in the vessel is",
+    "options": [
+      "$5 \\times 10^{22}$",
+      "$5 \\times 10^{25}$",
+      "$2 \\times 10^{22}$",
+      "$5 \\times 10^{19}$"
+    ],
+    "answer": 0,
+    "explanation": "$N = \\frac{PV}{kT} = \\frac{1.38 \\times 10^{5} \\times 10^{-3}}{1.38 \\times 10^{-23} \\times 200} = 5 \\times 10^{22}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Gas Laws",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A flask open to the atmosphere contains air at 27 °C. It is heated to 127 °C with its mouth still open, the pressure staying constant. The fraction of the original mass of air that escapes is",
+    "options": [
+      "$\\frac{1}{3}$",
+      "$\\frac{1}{4}$",
+      "$\\frac{3}{4}$",
+      "$\\frac{4}{5}$"
+    ],
+    "answer": 1,
+    "explanation": "At fixed $P$ and $V$, $n \\propto \\frac{1}{T}$; the air left is $\\frac{300}{400} = \\frac{3}{4}$ of the original, so $\\frac{1}{4}$ escapes."
+  },
+  {
+    "subject": "physics",
+    "topic": "Gas Laws",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "According to Avogadro's law, equal volumes of all ideal gases at the same temperature and pressure contain equal",
+    "options": [
+      "masses",
+      "densities",
+      "numbers of molecules",
+      "average molecular speeds"
+    ],
+    "answer": 2,
+    "explanation": "From $PV = NkT$, the same $P$, $V$ and $T$ give the same number of molecules whatever the gas."
+  },
+  {
+    "subject": "physics",
+    "topic": "Gas Laws",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two identical glass bulbs joined by a narrow tube contain an ideal gas at 27 °C and a pressure of 75 cm of mercury. One bulb is then heated to 327 °C while the other is kept at 27 °C. Neglecting the volume of the tube and the expansion of the glass, the new pressure is",
+    "options": [
+      "150 cm of mercury",
+      "100 cm of mercury",
+      "75 cm of mercury",
+      "112.5 cm of mercury"
+    ],
+    "answer": 1,
+    "explanation": "Total moles are fixed: $\\frac{2P_0}{300} = P\\left(\\frac{1}{300} + \\frac{1}{600}\\right)$, so $P = \\frac{4}{3}P_0 = 100$ cm of mercury."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinetic Theory of Gases",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Hydrogen ($M = 2$ g/mol) and oxygen ($M = 32$ g/mol) are at the same temperature. The ratio of the rms speed of hydrogen molecules to that of oxygen molecules is",
+    "options": [
+      "1 : 4",
+      "16 : 1",
+      "4 : 1",
+      "1 : 16"
+    ],
+    "answer": 2,
+    "explanation": "$v_{rms} = \\sqrt{\\frac{3RT}{M}}$, so the ratio is $\\sqrt{\\frac{32}{2}} = 4$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinetic Theory of Gases",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Taking $1\\ \\mathrm{eV} = 1.6 \\times 10^{-19}$ J and the Boltzmann constant as $1.38 \\times 10^{-23}\\ \\mathrm{J\\,K^{-1}}$, the temperature at which the mean translational kinetic energy of a gas molecule equals 1 eV is about",
+    "options": [
+      "$7.7 \\times 10^{3}$ K",
+      "$1.16 \\times 10^{4}$ K",
+      "$3.9 \\times 10^{3}$ K",
+      "$2.3 \\times 10^{4}$ K"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{3}{2}kT = 1.6 \\times 10^{-19}$ J gives $T = \\frac{2 \\times 1.6 \\times 10^{-19}}{3 \\times 1.38 \\times 10^{-23}} \\approx 7.7 \\times 10^{3}$ K."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinetic Theory of Gases",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For a given gas kept at constant temperature, the mean free path of its molecules is inversely proportional to",
+    "options": [
+      "the pressure of the gas",
+      "the square root of the pressure",
+      "the volume of the container",
+      "the mass of a molecule"
+    ],
+    "answer": 0,
+    "explanation": "$\\lambda = \\frac{kT}{\\sqrt{2}\\pi d^2 P}$; at constant $T$, $\\lambda \\propto \\frac{1}{P}$, which also means it grows with the volume."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinetic Theory of Gases",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "One mole of an ideal monatomic gas is mixed with one mole of an ideal diatomic gas (rigid molecules). The ratio $\\gamma = \\frac{C_p}{C_v}$ for the mixture is",
+    "options": [
+      "1.53",
+      "1.40",
+      "1.67",
+      "1.50"
+    ],
+    "answer": 3,
+    "explanation": "$C_v = \\frac{\\frac{3}{2}R + \\frac{5}{2}R}{2} = 2R$ and $C_p = 3R$ per mole of mixture, so $\\gamma = \\frac{3}{2} = 1.50$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinetic Theory of Gases",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The rms speed of hydrogen molecules ($M = 2$ g/mol) equals that of oxygen molecules ($M = 32$ g/mol) at 47 °C when the hydrogen is at",
+    "options": [
+      "20 °C",
+      "−253 °C",
+      "2.9 °C",
+      "5120 K"
+    ],
+    "answer": 1,
+    "explanation": "Equal $v_{rms}$ needs $\\frac{T}{M}$ equal: $T_H = 320 \\times \\frac{2}{32} = 20$ K, which is $-253$ °C."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinetic Theory of Gases",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "According to the kinetic theory, at absolute zero the mean translational kinetic energy of the molecules of an ideal gas would be",
+    "options": [
+      "zero",
+      "a maximum",
+      "$\\frac{3}{2}k$ per molecule",
+      "the same as at 0 °C"
+    ],
+    "answer": 0,
+    "explanation": "The mean translational kinetic energy is $\\frac{3}{2}kT$, which vanishes when $T = 0$ K."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinetic Theory of Gases",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A non-linear polyatomic gas molecule has 3 translational and 3 rotational degrees of freedom, vibration being neglected. For an ideal gas of such molecules, $\\gamma = \\frac{C_p}{C_v}$ is",
+    "options": [
+      "$\\frac{7}{5}$",
+      "$\\frac{5}{3}$",
+      "$\\frac{9}{7}$",
+      "$\\frac{4}{3}$"
+    ],
+    "answer": 3,
+    "explanation": "With $f = 6$, $\\gamma = 1 + \\frac{2}{f} = 1 + \\frac{2}{6} = \\frac{4}{3}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An ideal gas is taken once round a cycle that forms a rectangle on its pressure–volume diagram, with pressure between $1 \\times 10^5$ Pa and $3 \\times 10^5$ Pa and volume between 1 L and 3 L, the work done by the gas being positive. The net heat absorbed by the gas in one cycle is",
+    "options": [
+      "0 J",
+      "800 J",
+      "400 J",
+      "200 J"
+    ],
+    "answer": 2,
+    "explanation": "In a cycle $\\Delta U = 0$, so $Q = W$ = area enclosed $= (2 \\times 10^5) \\times (2 \\times 10^{-3}) = 400$ J."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "3 mol of an ideal monatomic gas is heated at constant volume so that its temperature rises by 40 K. Taking $R = 8.3\\ \\mathrm{J\\,mol^{-1}\\,K^{-1}}$, the heat supplied is",
+    "options": [
+      "1494 J",
+      "2490 J",
+      "996 J",
+      "498 J"
+    ],
+    "answer": 0,
+    "explanation": "$Q = nC_v\\Delta T = 3 \\times \\frac{3}{2} \\times 8.3 \\times 40 = 1494$ J; no work is done at constant volume."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "When a gas is heated in a closed rigid container (an isochoric process), the heat supplied",
+    "options": [
+      "is entirely converted into work",
+      "is shared equally between work and internal energy",
+      "leaves its internal energy unchanged",
+      "goes entirely into increasing its internal energy"
+    ],
+    "answer": 3,
+    "explanation": "With no change of volume $W = 0$, so the first law gives $\\Delta U = Q$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "1 g of water at 100 °C turns into steam at 100 °C at a constant pressure of $1.0 \\times 10^5$ Pa, its volume increasing by $1.7 \\times 10^{-3}\\ \\mathrm{m^3}$. Taking the latent heat of vaporisation as 2260 J per g, the increase in its internal energy is",
+    "options": [
+      "2260 J",
+      "2430 J",
+      "170 J",
+      "2090 J"
+    ],
+    "answer": 3,
+    "explanation": "Work done $= P\\Delta V = 10^5 \\times 1.7 \\times 10^{-3} = 170$ J, so $\\Delta U = Q - W = 2260 - 170 = 2090$ J."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "An ideal monatomic gas ($\\gamma = \\frac{5}{3}$) expands adiabatically until its absolute temperature falls to one quarter of its initial value. Its volume increases by a factor of",
+    "options": [
+      "4",
+      "16",
+      "8",
+      "2"
+    ],
+    "answer": 2,
+    "explanation": "$TV^{\\gamma - 1}$ is constant with $\\gamma - 1 = \\frac{2}{3}$, so $\\frac{V_2}{V_1} = 4^{3/2} = 8$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "2 mol of an ideal gas is heated at constant pressure from 300 K to 350 K. Taking $R = 8.3\\ \\mathrm{J\\,mol^{-1}\\,K^{-1}}$, the work done by the gas is",
+    "options": [
+      "830 J",
+      "2075 J",
+      "2905 J",
+      "415 J"
+    ],
+    "answer": 0,
+    "explanation": "At constant pressure $W = P\\Delta V = nR\\Delta T = 2 \\times 8.3 \\times 50 = 830$ J."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of the following is a state function of a thermodynamic system?",
+    "options": [
+      "Heat absorbed",
+      "Work done by the system",
+      "Area under its pressure–volume curve",
+      "Internal energy"
+    ],
+    "answer": 3,
+    "explanation": "Internal energy depends only on the state; heat and work depend on the path taken between states."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "At a given point on the pressure–volume diagram of an ideal diatomic gas ($\\gamma = 1.4$), the ratio of the slope of the adiabatic curve to that of the isothermal curve through that point is",
+    "options": [
+      "0.71",
+      "1.4",
+      "1",
+      "1.67"
+    ],
+    "answer": 1,
+    "explanation": "Isothermal slope is $-\\frac{P}{V}$ and adiabatic slope is $-\\gamma\\frac{P}{V}$, so their ratio is $\\gamma = 1.4$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An ideal (Carnot) heat pump takes heat from the outside air at 270 K and delivers it into a room at 300 K. Its coefficient of performance as a heater (heat delivered per unit work) is",
+    "options": [
+      "9",
+      "0.1",
+      "10",
+      "1.11"
+    ],
+    "answer": 2,
+    "explanation": "For a heat pump $\\text{COP} = \\frac{T_h}{T_h - T_c} = \\frac{300}{30} = 10$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "No heat engine can have an efficiency of 100% because",
+    "options": [
+      "friction can never be removed completely",
+      "the working substance always leaks",
+      "some heat must always be rejected to a sink at a lower temperature",
+      "energy is destroyed in every cycle"
+    ],
+    "answer": 2,
+    "explanation": "By the Kelvin–Planck statement of the second law, no cyclic engine can turn all the heat it absorbs into work; some must go to a colder sink, even in an ideal engine."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A heat engine of efficiency 40% rejects 300 J of heat to its sink in each cycle. The work it does per cycle is",
+    "options": [
+      "120 J",
+      "180 J",
+      "500 J",
+      "200 J"
+    ],
+    "answer": 3,
+    "explanation": "Rejected heat is 60% of the input, so input $= \\frac{300}{0.6} = 500$ J and work $= 500 - 300 = 200$ J."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two Carnot engines work in series: the first takes heat from a source at 900 K and rejects it to a reservoir at temperature $T$, from which the second takes heat and rejects to a sink at 400 K. If the two engines have equal efficiencies, $T$ is",
+    "options": [
+      "600 K",
+      "650 K",
+      "500 K",
+      "720 K"
+    ],
+    "answer": 0,
+    "explanation": "$1 - \\frac{T}{900} = 1 - \\frac{400}{T}$ gives $T^2 = 900 \\times 400$, so $T = 600$ K."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A system is taken once round a complete reversible cycle. The change in its entropy is",
+    "options": [
+      "always positive",
+      "zero",
+      "always negative",
+      "equal to the heat absorbed divided by the lowest temperature"
+    ],
+    "answer": 1,
+    "explanation": "Entropy is a state function, and in a complete cycle the system returns to its initial state."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "An ideal heat engine takes heat from steam at 127 °C and rejects heat to cooling water at 27 °C. Its efficiency is",
+    "options": [
+      "78.7%",
+      "25%",
+      "75%",
+      "33.3%"
+    ],
+    "answer": 1,
+    "explanation": "Temperatures must be in kelvin: $\\eta = 1 - \\frac{300}{400} = 0.25 = 25\\%$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A wave of frequency 250 Hz passes a fixed point in a medium. The change in the phase of the vibration at that point in 1 ms is",
+    "options": [
+      "$\\frac{\\pi}{2}$ rad",
+      "$\\frac{\\pi}{4}$ rad",
+      "$\\pi$ rad",
+      "$2\\pi$ rad"
+    ],
+    "answer": 0,
+    "explanation": "$\\Delta\\phi = 2\\pi f\\Delta t = 2\\pi \\times 250 \\times 10^{-3} = \\frac{\\pi}{2}$ rad."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A transverse wave of amplitude 0.05 m and frequency 20 Hz travels along the positive $x$-direction at $40\\ \\mathrm{m\\,s^{-1}}$. With $x$ and $y$ in metres and $t$ in seconds, the wave can be written as",
+    "options": [
+      "$y = 0.05\\sin(40\\pi t + \\pi x)$",
+      "$y = 0.05\\sin(40\\pi t - \\pi x)$",
+      "$y = 0.05\\sin(20t - 40x)$",
+      "$y = 0.05\\sin(40\\pi t - 2\\pi x)$"
+    ],
+    "answer": 1,
+    "explanation": "$\\omega = 2\\pi f = 40\\pi$, $\\lambda = \\frac{40}{20} = 2$ m so $k = \\frac{2\\pi}{\\lambda} = \\pi$; the minus sign gives travel along $+x$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two waves travel through the same medium. Their amplitudes are in the ratio 2 : 1 and their frequencies in the ratio 1 : 3. The ratio of their intensities is",
+    "options": [
+      "2 : 3",
+      "4 : 3",
+      "9 : 4",
+      "4 : 9"
+    ],
+    "answer": 3,
+    "explanation": "Intensity $\\propto A^2f^2$, so the ratio is $(2^2 \\times 1^2) : (1^2 \\times 3^2) = 4 : 9$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In a longitudinal wave, the particles of the medium vibrate",
+    "options": [
+      "back and forth along the direction in which the wave travels",
+      "at right angles to the direction in which the wave travels",
+      "in circles in the plane of travel",
+      "only at the source and not elsewhere"
+    ],
+    "answer": 0,
+    "explanation": "Longitudinal waves, such as sound in air, consist of compressions and rarefactions along the direction of travel."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A steel wire of density $8000\\ \\mathrm{kg\\,m^{-3}}$ is under a tensile stress of $7.2 \\times 10^{8}\\ \\mathrm{N\\,m^{-2}}$. The speed of transverse waves along it is",
+    "options": [
+      "$3000\\ \\mathrm{m\\,s^{-1}}$",
+      "$90000\\ \\mathrm{m\\,s^{-1}}$",
+      "$300\\ \\mathrm{m\\,s^{-1}}$",
+      "$30\\ \\mathrm{m\\,s^{-1}}$"
+    ],
+    "answer": 2,
+    "explanation": "$v = \\sqrt{\\frac{T}{\\mu}} = \\sqrt{\\frac{T/A}{\\rho}} = \\sqrt{\\frac{7.2 \\times 10^{8}}{8000}} = 300\\ \\mathrm{m\\,s^{-1}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A transverse wave travels along a string at $40\\ \\mathrm{m\\,s^{-1}}$. At a certain instant the slope of the string at a point is 0.05. The speed of the string particle at that point at that instant is",
+    "options": [
+      "$2\\ \\mathrm{m\\,s^{-1}}$",
+      "$800\\ \\mathrm{m\\,s^{-1}}$",
+      "$0.05\\ \\mathrm{m\\,s^{-1}}$",
+      "$40\\ \\mathrm{m\\,s^{-1}}$"
+    ],
+    "answer": 0,
+    "explanation": "For a travelling wave $\\frac{\\partial y}{\\partial t} = -v\\frac{\\partial y}{\\partial x}$, so the particle speed is $40 \\times 0.05 = 2\\ \\mathrm{m\\,s^{-1}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A small source sends out spherical waves uniformly in all directions in a non-absorbing medium. At a distance $r$ from the source, the amplitude of the wave is proportional to",
+    "options": [
+      "$\\frac{1}{r}$",
+      "$\\frac{1}{r^2}$",
+      "$\\frac{1}{\\sqrt{r}}$",
+      "$r$"
+    ],
+    "answer": 0,
+    "explanation": "Intensity spreads over $4\\pi r^2$, so $I \\propto \\frac{1}{r^2}$; since $I \\propto A^2$, $A \\propto \\frac{1}{r}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "When a wave passes from one medium into another, the quantity that stays unchanged is its",
+    "options": [
+      "frequency",
+      "wavelength",
+      "speed",
+      "amplitude"
+    ],
+    "answer": 0,
+    "explanation": "The frequency is fixed by the source, since each crest arriving at the boundary sends one crest onward; speed and wavelength change with the medium, and the amplitude changes as part of the wave is reflected."
+  },
+  {
+    "subject": "physics",
+    "topic": "Sound",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For air, $\\gamma = 1.4$. At a pressure of $1.05 \\times 10^5$ Pa the density of the air is $1.2\\ \\mathrm{kg\\,m^{-3}}$. The speed of sound in this air is",
+    "options": [
+      "$296\\ \\mathrm{m\\,s^{-1}}$",
+      "$414\\ \\mathrm{m\\,s^{-1}}$",
+      "$490\\ \\mathrm{m\\,s^{-1}}$",
+      "$350\\ \\mathrm{m\\,s^{-1}}$"
+    ],
+    "answer": 3,
+    "explanation": "Laplace's formula $v = \\sqrt{\\frac{\\gamma P}{\\rho}} = \\sqrt{\\frac{1.4 \\times 1.05 \\times 10^5}{1.2}} = \\sqrt{122500} = 350\\ \\mathrm{m\\,s^{-1}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Sound",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A train approaches a stationary listener at $30\\ \\mathrm{m\\,s^{-1}}$ while sounding a whistle of frequency 500 Hz. If the speed of sound in air is $330\\ \\mathrm{m\\,s^{-1}}$, the frequency heard by the listener is",
+    "options": [
+      "458 Hz",
+      "545 Hz",
+      "500 Hz",
+      "550 Hz"
+    ],
+    "answer": 3,
+    "explanation": "For a source approaching, $f' = f\\frac{v}{v - v_s} = 500 \\times \\frac{330}{300} = 550$ Hz."
+  },
+  {
+    "subject": "physics",
+    "topic": "Sound",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In air where the speed of sound is $336\\ \\mathrm{m\\,s^{-1}}$, two sound waves of wavelengths 80 cm and 84 cm are produced together. The number of beats heard per second is",
+    "options": [
+      "4",
+      "10",
+      "40",
+      "20"
+    ],
+    "answer": 3,
+    "explanation": "$f_1 = \\frac{336}{0.80} = 420$ Hz and $f_2 = \\frac{336}{0.84} = 400$ Hz, so there are $420 - 400 = 20$ beats per second."
+  },
+  {
+    "subject": "physics",
+    "topic": "Sound",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The first overtone of an organ pipe closed at one end, 30 cm long, is in unison with the fundamental of an organ pipe open at both ends. Neglecting end corrections, the length of the open pipe is",
+    "options": [
+      "40 cm",
+      "45 cm",
+      "20 cm",
+      "60 cm"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{3v}{4 \\times 30} = \\frac{v}{2L}$ gives $L = \\frac{4 \\times 30}{6} = 20$ cm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Sound",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A sonometer wire of vibrating length 50 cm and mass per unit length $1\\ \\mathrm{g\\,m^{-1}}$ is stretched by a load of 4 kg. Taking $g = 10\\ \\mathrm{m\\,s^{-2}}$, the frequency of its fundamental mode is",
+    "options": [
+      "100 Hz",
+      "200 Hz",
+      "400 Hz",
+      "800 Hz"
+    ],
+    "answer": 1,
+    "explanation": "$v = \\sqrt{\\frac{T}{\\mu}} = \\sqrt{\\frac{40}{10^{-3}}} = 200\\ \\mathrm{m\\,s^{-1}}$ and $f = \\frac{v}{2l} = \\frac{200}{1} = 200$ Hz."
+  },
+  {
+    "subject": "physics",
+    "topic": "Sound",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Under ordinary conditions, sound travels fastest through",
+    "options": [
+      "water",
+      "air",
+      "steel",
+      "a vacuum"
+    ],
+    "answer": 2,
+    "explanation": "Sound speed depends on elasticity and density; solids such as steel are far stiffer, giving about 5000 m/s against about 1500 m/s in water and 340 m/s in air, and sound cannot travel in a vacuum."
+  },
+  {
+    "subject": "physics",
+    "topic": "Sound",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two cars approach each other on a straight road, each moving at $30\\ \\mathrm{m\\,s^{-1}}$. One sounds a horn of frequency 600 Hz. If the speed of sound in still air is $330\\ \\mathrm{m\\,s^{-1}}$, the frequency heard by the driver of the other car is",
+    "options": [
+      "500 Hz",
+      "654.5 Hz",
+      "720 Hz",
+      "660 Hz"
+    ],
+    "answer": 2,
+    "explanation": "$f' = f\\frac{v + v_o}{v - v_s} = 600 \\times \\frac{360}{300} = 720$ Hz."
+  },
+  {
+    "subject": "physics",
+    "topic": "Sound",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Two tuning forks of frequencies 256 Hz and 260 Hz are sounded together. The time between two successive maxima of loudness is",
+    "options": [
+      "0.25 s",
+      "4 s",
+      "0.5 s",
+      "0.0019 s"
+    ],
+    "answer": 0,
+    "explanation": "The beat frequency is $260 - 256 = 4$ Hz, so the beat period is $\\frac{1}{4} = 0.25$ s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Sound",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Sound waves of frequency above about 20 kHz, which the human ear cannot hear, are called",
+    "options": [
+      "infrasonic waves",
+      "supersonic waves",
+      "audible waves",
+      "ultrasonic waves"
+    ],
+    "answer": 3,
+    "explanation": "The audible range is roughly 20 Hz to 20 kHz; above it is ultrasound and below it infrasound. Supersonic refers to speed, not frequency."
+  },
+  {
+    "subject": "physics",
+    "topic": "Stationary Waves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In a stationary wave of wavelength $\\lambda$, the distance between a node and the nearest antinode is",
+    "options": [
+      "$\\frac{\\lambda}{2}$",
+      "$\\lambda$",
+      "$\\frac{\\lambda}{4}$",
+      "$\\frac{\\lambda}{8}$"
+    ],
+    "answer": 2,
+    "explanation": "Adjacent nodes are $\\frac{\\lambda}{2}$ apart and an antinode lies midway between them, at $\\frac{\\lambda}{4}$ from each."
+  },
+  {
+    "subject": "physics",
+    "topic": "Stationary Waves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A string 1.2 m long, fixed at both ends, vibrates at 150 Hz in a stationary wave pattern of three loops. The speed of the waves along the string is",
+    "options": [
+      "$120\\ \\mathrm{m\\,s^{-1}}$",
+      "$60\\ \\mathrm{m\\,s^{-1}}$",
+      "$180\\ \\mathrm{m\\,s^{-1}}$",
+      "$240\\ \\mathrm{m\\,s^{-1}}$"
+    ],
+    "answer": 0,
+    "explanation": "Each loop is $\\frac{\\lambda}{2} = 0.4$ m, so $\\lambda = 0.8$ m and $v = f\\lambda = 150 \\times 0.8 = 120\\ \\mathrm{m\\,s^{-1}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Stationary Waves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about a stationary wave on a string is correct?",
+    "options": [
+      "All particles vibrate with the same amplitude",
+      "There is no net flow of energy along the string",
+      "The nodes move along the string at the wave speed",
+      "Particles at the nodes vibrate with the largest amplitude"
+    ],
+    "answer": 1,
+    "explanation": "A stationary wave is the sum of two equal waves travelling in opposite directions, so their energy flows cancel and energy stays trapped between the nodes."
+  },
+  {
+    "subject": "physics",
+    "topic": "Stationary Waves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A stationary wave is given by $y = 4\\sin\\left(\\frac{\\pi x}{15}\\right)\\cos(96\\pi t)$, where $x$ and $y$ are in cm and $t$ in s. The speed of each of the two travelling waves that form it is",
+    "options": [
+      "$28.8\\ \\mathrm{m\\,s^{-1}}$",
+      "$7.2\\ \\mathrm{m\\,s^{-1}}$",
+      "$1440\\ \\mathrm{m\\,s^{-1}}$",
+      "$14.4\\ \\mathrm{m\\,s^{-1}}$"
+    ],
+    "answer": 3,
+    "explanation": "$v = \\frac{\\omega}{k} = \\frac{96\\pi}{\\pi/15} = 1440\\ \\mathrm{cm\\,s^{-1}} = 14.4\\ \\mathrm{m\\,s^{-1}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Stationary Waves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two successive resonant frequencies of an organ pipe are 750 Hz and 1050 Hz. The pipe is",
+    "options": [
+      "open at both ends, with fundamental frequency 300 Hz",
+      "closed at one end, with fundamental frequency 300 Hz",
+      "open at both ends, with fundamental frequency 150 Hz",
+      "closed at one end, with fundamental frequency 150 Hz"
+    ],
+    "answer": 3,
+    "explanation": "Successive modes differ by 300 Hz; 750 and 1050 are not multiples of 300 but are 5 and 7 times 150 Hz, so only odd harmonics of 150 Hz occur: a closed pipe."
+  },
+  {
+    "subject": "physics",
+    "topic": "Stationary Waves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A string fixed at both ends resonates at 420 Hz, and the next higher resonant frequency is 490 Hz. The 420 Hz mode is the string's",
+    "options": [
+      "6th harmonic",
+      "5th harmonic",
+      "7th harmonic",
+      "3rd harmonic"
+    ],
+    "answer": 0,
+    "explanation": "The fundamental is $490 - 420 = 70$ Hz, and $\\frac{420}{70} = 6$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Stationary Waves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A stretched string of fixed length, driven at a fixed frequency, vibrates in 3 loops when its tension is 40 N. For it to vibrate in 2 loops at the same frequency, the tension must be",
+    "options": [
+      "60 N",
+      "26.7 N",
+      "90 N",
+      "160 N"
+    ],
+    "answer": 2,
+    "explanation": "$f = \\frac{p}{2l}\\sqrt{\\frac{T}{\\mu}}$, so $p\\sqrt{T}$ is constant: $T_2 = 40 \\times \\left(\\frac{3}{2}\\right)^2 = 90$ N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Stationary Waves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An organ pipe open at both ends is 50 cm long. If the speed of sound in air is $340\\ \\mathrm{m\\,s^{-1}}$ and end corrections are neglected, the frequency of its second overtone is",
+    "options": [
+      "680 Hz",
+      "1360 Hz",
+      "510 Hz",
+      "1020 Hz"
+    ],
+    "answer": 3,
+    "explanation": "The fundamental is $\\frac{v}{2L} = 340$ Hz; the second overtone of an open pipe is the third harmonic, $3 \\times 340 = 1020$ Hz."
+  },
+  {
+    "subject": "physics",
+    "topic": "Stationary Waves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In the stationary wave set up in an organ pipe, the open end of the pipe is",
+    "options": [
+      "a displacement node and a pressure antinode",
+      "a node of both displacement and pressure",
+      "a displacement antinode and a pressure node",
+      "an antinode of both displacement and pressure"
+    ],
+    "answer": 2,
+    "explanation": "Air at an open end moves freely but its pressure stays close to atmospheric, so displacement is largest and pressure variation is zero there."
+  }
+]
