@@ -35,14 +35,14 @@ Android project's `strings.xml`. The Android app id is `app.exam.prep`.
 
 ## The question bank
 
-26,533 questions ship in `backend/seed/questions/`:
+26,623 questions ship in `backend/seed/questions/`:
 
 | Exam | Questions |
 | --- | --- |
 | CEE Medical | 10,013 (zoology 1,660, botany 1,660, chemistry 2,662, physics 2,662, mental agility 1,369) |
 | IOE Entrance | 10,061 (mathematics 3,100, physics 2,667, chemistry 2,664, English 1,630) |
 | Loksewa | 2,545, all in Nepali (Nepal GK 904, constitution 540, world GK 549, IQ 552) |
-| Job Interviews | 3,914 (245 HR cards, 720 CS cards, 2,949 aptitude questions) |
+| Job Interviews | 4,004 (245 HR cards, 720 CS cards, 3,039 aptitude questions) |
 
 The mental agility questions include 359 "count the shapes" problems with line
 drawings (see Drawings in `backend/seed/FORMAT.md`).
