@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "mat",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The gaps between neighbouring terms of 2, 3, 11, 38, 102 follow a pattern of powers. Which term comes after 102?",
+    "options": [
+      "227",
+      "166",
+      "216",
+      "229"
+    ],
+    "answer": 0,
+    "explanation": "The gaps 1, 8, 27, 64 are the cubes of 1, 2, 3, 4. The next gap is $5^3 = 125$, so 102 + 125 = 227."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Two series are written alternately in 3, 4, 9, 8, 27, 16, 81, ?. What replaces the question mark?",
+    "options": [
+      "243",
+      "32",
+      "24",
+      "64"
+    ],
+    "answer": 1,
+    "explanation": "The terms in the even places are 4, 8, 16, each double the last, so the next one is 32. (The odd places hold the powers of 3.)"
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In the series 2, 5, 16, 65, 326, ? each term is found by multiplying the one before it and then adding a fixed number. What is the next term?",
+    "options": [
+      "1956",
+      "1631",
+      "1957",
+      "1630"
+    ],
+    "answer": 2,
+    "explanation": "The rule is ×2 + 1, ×3 + 1, ×4 + 1, ×5 + 1, so the next step is ×6 + 1: 326 × 6 + 1 = 1957."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Complete the series 4, 18, 48, 100, 180, ?",
+    "options": [
+      "252",
+      "280",
+      "270",
+      "294"
+    ],
+    "answer": 3,
+    "explanation": "The terms are $n^2(n-1)$ for n = 2 to 6: 4 × 1, 9 × 2, 16 × 3, 25 × 4, 36 × 5. The next is 49 × 6 = 294."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Each term of 6, 15, 35, 77, 143 is the product of two prime numbers that follow each other. What is the next term?",
+    "options": [
+      "187",
+      "169",
+      "209",
+      "221"
+    ],
+    "answer": 3,
+    "explanation": "6 = 2 × 3, 15 = 3 × 5, 35 = 5 × 7, 77 = 7 × 11, 143 = 11 × 13, so the next is 13 × 17 = 221."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is the next number in the series 1, 2, 5, 26, ?",
+    "options": [
+      "626",
+      "677",
+      "130",
+      "676"
+    ],
+    "answer": 1,
+    "explanation": "Each term is the square of the one before it plus 1: $1^2+1 = 2$, $2^2+1 = 5$, $5^2+1 = 26$, so the next is $26^2 + 1 = 677$."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "From the third term on, each term of 1, 3, 5, 11, 21, 43 is formed from the two terms just before it. Which number comes next?",
+    "options": [
+      "85",
+      "86",
+      "87",
+      "64"
+    ],
+    "answer": 0,
+    "explanation": "Each term is the previous term plus twice the one before that: 5 = 3 + 2 × 1, 11 = 5 + 2 × 3, ..., 43 = 21 + 2 × 11. Next: 43 + 2 × 21 = 85."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The series 2, 4, 9, 28, 125, ? is linked to factorials. Find the missing term.",
+    "options": [
+      "721",
+      "625",
+      "726",
+      "750"
+    ],
+    "answer": 2,
+    "explanation": "The n-th term is $n! + n$: 1 + 1, 2 + 2, 6 + 3, 24 + 4, 120 + 5. The sixth is 720 + 6 = 726."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Write down the term that follows 61 in 11, 22, 34, 47, 61.",
+    "options": [
+      "75",
+      "77",
+      "74",
+      "76"
+    ],
+    "answer": 3,
+    "explanation": "The gaps are 11, 12, 13, 14, so the next gap is 15 and 61 + 15 = 76."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which number should follow 124 in the series 0, 7, 26, 63, 124?",
+    "options": [
+      "217",
+      "215",
+      "214",
+      "225"
+    ],
+    "answer": 1,
+    "explanation": "Each term is one less than a cube: $1^3-1, 2^3-1, \\ldots, 5^3-1$. The next is $6^3 - 1 = 215$."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "One number in the series 3, 5, 9, 17, 33, 66, 129 does not follow the rule of the others. Which one?",
+    "options": [
+      "33",
+      "17",
+      "66",
+      "129"
+    ],
+    "answer": 2,
+    "explanation": "Each term is twice the one before minus 1: 3, 5, 9, 17, 33, 65, 129. So 66 should be 65."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Spot the wrong term in 1, 8, 27, 64, 124, 216.",
+    "options": [
+      "124",
+      "216",
+      "27",
+      "64"
+    ],
+    "answer": 0,
+    "explanation": "The terms are the cubes 1, 8, 27, 64, 125, 216; the fifth should be $5^3 = 125$, not 124."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In the series 10, 14, 23, 39, 62, 100, 149 the gaps between terms follow a pattern, but one term is wrong. Which term is it?",
+    "options": [
+      "39",
+      "100",
+      "23",
+      "62"
+    ],
+    "answer": 3,
+    "explanation": "The gaps should be 4, 9, 16, 25, 36, 49 (squares of 2 to 7). After 39 comes 39 + 25 = 64, so 62 is wrong; 64 + 36 = 100 confirms it."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which number is out of place in the series 6, 12, 32, 144, 720, 4320?",
+    "options": [
+      "144",
+      "32",
+      "720",
+      "12"
+    ],
+    "answer": 1,
+    "explanation": "The multipliers are 2, 3, 4, 5, 6: 6, 12, 36, 144, 720, 4320. The third term should be 12 × 3 = 36, not 32."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A student wrote the series 1, 4, 10, 22, 46, 96, 190, where each term comes from the one before by the same two steps, and made one mistake. Which term is wrong?",
+    "options": [
+      "96",
+      "46",
+      "22",
+      "190"
+    ],
+    "answer": 0,
+    "explanation": "The rule is ×2 + 2: 1, 4, 10, 22, 46, 94, 190. So 96 should be 94, and 94 × 2 + 2 = 190 fits the last term."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Find the term that breaks the pattern in 2, 7, 22, 66, 202, 607.",
+    "options": [
+      "22",
+      "202",
+      "66",
+      "607"
+    ],
+    "answer": 2,
+    "explanation": "Each term is three times the one before plus 1: 2, 7, 22, 67, 202, 607. So 66 should be 67."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Fill the blank: 7, 13, 25, __, 97, 193",
+    "options": [
+      "48",
+      "49",
+      "37",
+      "50"
+    ],
+    "answer": 1,
+    "explanation": "Each term is double the one before minus 1: 25 × 2 − 1 = 49, and 49 × 2 − 1 = 97 checks."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What number goes in the gap of the series 2, 3, 7, 16, __, 57?",
+    "options": [
+      "31",
+      "33",
+      "41",
+      "32"
+    ],
+    "answer": 3,
+    "explanation": "The gaps are 1, 4, 9, 16, 25. So 16 + 16 = 32, and 32 + 25 = 57 checks."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The series 120, 99, 80, __, 48, 35 has one term missing. What is it?",
+    "options": [
+      "63",
+      "64",
+      "61",
+      "60"
+    ],
+    "answer": 0,
+    "explanation": "The terms are one less than the squares 121, 100, 81, 64, 49, 36, so the missing term is 64 − 1 = 63."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two steps take turns in the series 5, 15, 12, 36, __, 99. Which number fills the blank?",
+    "options": [
+      "108",
+      "39",
+      "33",
+      "32"
+    ],
+    "answer": 2,
+    "explanation": "The steps are ×3 and −3 in turn: 5 → 15 → 12 → 36 → 33 → 99."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Analogy",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Find the missing number: 8 : 65 :: 11 : ?",
+    "options": [
+      "121",
+      "122",
+      "132",
+      "99"
+    ],
+    "answer": 1,
+    "explanation": "65 = $8^2 + 1$, so the answer is $11^2 + 1 = 122$."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Analogy",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "4 is related to 60 in the same way as 7 is related to",
+    "options": [
+      "343",
+      "294",
+      "336",
+      "350"
+    ],
+    "answer": 2,
+    "explanation": "60 = $4^3 - 4$ (that is 3 × 4 × 5). In the same way $7^3 - 7 = 336$ (6 × 7 × 8)."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Analogy",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The triads (4, 16, 64) and (5, 25, ?) follow the same rule. What is the missing number?",
+    "options": [
+      "100",
+      "75",
+      "120",
+      "125"
+    ],
+    "answer": 3,
+    "explanation": "Each triad holds a number, its square and its cube, so the answer is $5^3 = 125$."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Analogy",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The pairs 23 → 6 and 35 → 15 are formed from the digits of the first number. By the same rule 47 → ?",
+    "options": [
+      "28",
+      "11",
+      "74",
+      "21"
+    ],
+    "answer": 0,
+    "explanation": "The second number is the product of the digits of the first: 2 × 3 = 6, 3 × 5 = 15, so 4 × 7 = 28."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Analogy",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Choose the number that completes the analogy 9 : 72 :: 13 : ?",
+    "options": [
+      "169",
+      "156",
+      "144",
+      "182"
+    ],
+    "answer": 1,
+    "explanation": "72 = 9 × 8, a number times the one just below it. So 13 × 12 = 156."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Analogy",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Given 13 : 31 and 25 : 52, which number goes with 47?",
+    "options": [
+      "76",
+      "71",
+      "56",
+      "74"
+    ],
+    "answer": 3,
+    "explanation": "The digits are written in reverse order, so 47 becomes 74."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Analogy",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "3 is paired with 30 and 6 with 222 by one rule. Which number should be paired with 4?",
+    "options": [
+      "68",
+      "64",
+      "66",
+      "72"
+    ],
+    "answer": 0,
+    "explanation": "30 = $3^3 + 3$ and 222 = $6^3 + 6$, so 4 gives $4^3 + 4 = 68$."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Analogy",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The number triads (3, 5, 34) and (2, 6, 40) are formed by one rule. By the same rule, what completes (4, 1, ?)",
+    "options": [
+      "15",
+      "20",
+      "17",
+      "25"
+    ],
+    "answer": 2,
+    "explanation": "The third number is the sum of the squares of the first two: 9 + 25 = 34, 4 + 36 = 40, so 16 + 1 = 17."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Analogy",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Find the number that stands to 12 as 10 stands to 5 and 28 stands to 8.",
+    "options": [
+      "72",
+      "66",
+      "78",
+      "60"
+    ],
+    "answer": 1,
+    "explanation": "The second number is $\\frac{n(n-1)}{2}$: 5 × 4 ÷ 2 = 10, 8 × 7 ÷ 2 = 28, so 12 × 11 ÷ 2 = 66."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Analogy",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Since 16 goes with 5 and 25 goes with 6, which number goes with 49?",
+    "options": [
+      "7",
+      "10",
+      "8",
+      "9"
+    ],
+    "answer": 2,
+    "explanation": "The second number is the square root of the first plus 1: 4 + 1 = 5, 5 + 1 = 6, so 7 + 1 = 8."
+  },
+  {
+    "subject": "mat",
+    "topic": "Ages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A father's age and his son's age are in the ratio 7 : 2, and the father is 30 years older. After how many years will the father be exactly twice as old as the son?",
+    "options": [
+      "12 years",
+      "15 years",
+      "24 years",
+      "18 years"
+    ],
+    "answer": 3,
+    "explanation": "7 − 2 = 5 parts = 30 years, so the ages are 42 and 12. 42 + x = 2(12 + x) gives x = 18."
+  },
+  {
+    "subject": "mat",
+    "topic": "Averages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A committee has 12 members. A member aged 58 retires and a new member takes the place, and the average age of the committee falls by 3 years. How old is the new member?",
+    "options": [
+      "22 years",
+      "25 years",
+      "33 years",
+      "55 years"
+    ],
+    "answer": 0,
+    "explanation": "The total age falls by 12 × 3 = 36 years, so the new member is 58 − 36 = 22 years old."
+  },
+  {
+    "subject": "mat",
+    "topic": "Percentage",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A price is raised by 10%, the new price is raised by 20%, and that price is then cut by 25%. Compared with the first price, the final price is",
+    "options": [
+      "5% higher",
+      "the same",
+      "5% lower",
+      "1% lower"
+    ],
+    "answer": 3,
+    "explanation": "1.1 × 1.2 × 0.75 = 0.99, so the final price is 99% of the first, which is 1% lower."
+  },
+  {
+    "subject": "mat",
+    "topic": "Ratio and Proportion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Jar P holds milk and water in the ratio 3 : 1 and jar Q in the ratio 5 : 3. Equal volumes from the two jars are mixed. What is the ratio of milk to water in the mixture?",
+    "options": [
+      "2 : 1",
+      "11 : 5",
+      "15 : 7",
+      "7 : 3"
+    ],
+    "answer": 1,
+    "explanation": "Take 8 litres of each: P gives 6 milk + 2 water, Q gives 5 milk + 3 water. Together 11 : 5."
+  },
+  {
+    "subject": "mat",
+    "topic": "Time and Work",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A works for 6 days, B for 9 days and C for 4 days on a job. Their daily wages are in the ratio 3 : 4 : 5, and together they are paid Rs. 7,400. How much does C get?",
+    "options": [
+      "Rs. 2,000",
+      "Rs. 1,800",
+      "Rs. 3,600",
+      "Rs. 2,400"
+    ],
+    "answer": 0,
+    "explanation": "Earnings are in the ratio 6 × 3 : 9 × 4 : 4 × 5 = 18 : 36 : 20. C gets 20/74 of Rs. 7,400 = Rs. 2,000."
+  },
+  {
+    "subject": "mat",
+    "topic": "Speed and Distance",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two friends 21 km apart walk towards each other at 4 km/h and 3 km/h. Their dog starts with one of them and runs back and forth between them at 10 km/h without stopping until they meet. How far does the dog run?",
+    "options": [
+      "21 km",
+      "15 km",
+      "30 km",
+      "35 km"
+    ],
+    "answer": 2,
+    "explanation": "They close the gap at 4 + 3 = 7 km/h, so they meet after 21 ÷ 7 = 3 hours. The dog runs 10 × 3 = 30 km."
+  },
+  {
+    "subject": "mat",
+    "topic": "Simple and Compound Interest",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "At simple interest a sum of money amounts to Rs. 9,800 in 5 years and to Rs. 12,005 in 8 years. What is the rate of interest per year?",
+    "options": [
+      "10%",
+      "15%",
+      "12%",
+      "12.5%"
+    ],
+    "answer": 2,
+    "explanation": "Three years' interest is 12,005 − 9,800 = 2,205, so one year's is 735. The sum is 9,800 − 5 × 735 = 6,125, and 735 ÷ 6,125 = 12%."
+  },
+  {
+    "subject": "mat",
+    "topic": "Simple and Compound Interest",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "At compound interest a sum of money doubles in 4 years. In how many years will it become 8 times itself at the same rate?",
+    "options": [
+      "16 years",
+      "8 years",
+      "24 years",
+      "12 years"
+    ],
+    "answer": 3,
+    "explanation": "8 = $2^3$, so it must double three times: 3 × 4 = 12 years."
+  },
+  {
+    "subject": "mat",
+    "topic": "Percentage",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If each side of a square is made 30% longer, by what per cent does its area increase?",
+    "options": [
+      "69%",
+      "60%",
+      "90%",
+      "30%"
+    ],
+    "answer": 0,
+    "explanation": "The new area is $1.3^2 = 1.69$ times the old, an increase of 69%."
+  },
+  {
+    "subject": "mat",
+    "topic": "Speed and Distance",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If a cyclist rode 3 km/h faster, he would take 1 hour less for a trip; if he rode 2 km/h slower, he would take 1 hour more. How long is the trip?",
+    "options": [
+      "48 km",
+      "60 km",
+      "72 km",
+      "36 km"
+    ],
+    "answer": 1,
+    "explanation": "From the two facts 3d = v(v + 3) and 2d = v(v − 2), so 3(v − 2) = 2(v + 3), giving v = 12 km/h and d = 12 × 15 ÷ 3 = 60 km."
+  },
+  {
+    "subject": "mat",
+    "topic": "Mathematical Operations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If + means ×, × means −, − means ÷ and ÷ means +, what is the value of 18 − 3 + 4 × 6 ÷ 5?",
+    "options": [
+      "23",
+      "13",
+      "30",
+      "27"
+    ],
+    "answer": 0,
+    "explanation": "Rewriting gives 18 ÷ 3 × 4 − 6 + 5 = 6 × 4 − 6 + 5 = 24 − 1 = 23."
+  },
+  {
+    "subject": "mat",
+    "topic": "Mathematical Operations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If the signs × and − are interchanged, which of these statements becomes correct?",
+    "options": [
+      "9 × 2 − 4 = 10",
+      "6 − 4 × 2 = 22",
+      "7 − 3 × 2 = 11",
+      "8 × 5 − 3 = 21"
+    ],
+    "answer": 1,
+    "explanation": "With the signs swapped, 6 − 4 × 2 = 22 reads 6 × 4 − 2 = 22, which is true. The others become 9 − 2 × 4 = 1, 7 × 3 − 2 = 19 and 8 − 5 × 3 = −7."
+  },
+  {
+    "subject": "mat",
+    "topic": "Mathematical Operations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If x ⊕ y means xy + x + y, for what value of x is x ⊕ 5 = 41?",
+    "options": [
+      "5",
+      "7",
+      "6",
+      "8"
+    ],
+    "answer": 2,
+    "explanation": "x ⊕ 5 = 5x + x + 5 = 6x + 5 = 41, so x = 6."
+  },
+  {
+    "subject": "mat",
+    "topic": "Mathematical Operations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If 7 @ 3 = 40, 9 @ 5 = 56 and 6 @ 2 = 32, then 8 @ 3 = ?",
+    "options": [
+      "64",
+      "48",
+      "73",
+      "55"
+    ],
+    "answer": 3,
+    "explanation": "a @ b = (a + b)(a − b): 10 × 4 = 40, 14 × 4 = 56, 8 × 4 = 32. So 8 @ 3 = 11 × 5 = 55."
+  },
+  {
+    "subject": "mat",
+    "topic": "Mathematical Operations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If P stands for ×, Q for +, R for − and S for ÷, which of these expressions has the value 20?",
+    "options": [
+      "6 Q 4 P 3 R 2",
+      "18 S 3 Q 4 P 4",
+      "9 R 3 P 2 Q 16",
+      "8 P 3 R 12 S 3"
+    ],
+    "answer": 3,
+    "explanation": "8 P 3 R 12 S 3 = 8 × 3 − 12 ÷ 3 = 24 − 4 = 20. The others give 16, 22 and 19."
+  },
+  {
+    "subject": "mat",
+    "topic": "Mathematical Operations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a certain code 5 + 3 = 28, 9 + 1 = 810 and 8 + 6 = 214. Following the same code, 7 + 3 = ?",
+    "options": [
+      "410",
+      "104",
+      "421",
+      "310"
+    ],
+    "answer": 0,
+    "explanation": "The answer is the difference followed by the sum: 5 − 3 = 2 and 5 + 3 = 8 give 28. So 7 + 3 gives 4 and 10, written 410."
+  },
+  {
+    "subject": "mat",
+    "topic": "Mathematical Operations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If the numbers 2 and 9 change places and the signs + and ÷ change places, what is the value of 2 ÷ 6 + 9 × 3?",
+    "options": [
+      "4",
+      "18",
+      "27",
+      "12"
+    ],
+    "answer": 1,
+    "explanation": "After both changes it reads 9 + 6 ÷ 2 × 3 = 9 + 3 × 3 = 9 + 9 = 18."
+  },
+  {
+    "subject": "mat",
+    "topic": "Mathematical Operations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If a ◇ b means $a^2 \\div b$, what is the value of (6 ◇ 4) ◇ 3?",
+    "options": [
+      "12",
+      "9",
+      "27",
+      "36"
+    ],
+    "answer": 2,
+    "explanation": "6 ◇ 4 = 36 ÷ 4 = 9, and then 9 ◇ 3 = 81 ÷ 3 = 27."
+  },
+  {
+    "subject": "mat",
+    "topic": "Mathematical Operations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which two numbers must be interchanged to make the statement 9 + 4 × 3 − 8 ÷ 2 = 13 correct?",
+    "options": [
+      "9 and 3",
+      "8 and 2",
+      "4 and 3",
+      "4 and 2"
+    ],
+    "answer": 3,
+    "explanation": "Interchanging 4 and 2 gives 9 + 2 × 3 − 8 ÷ 4 = 13, which is correct."
+  },
+  {
+    "subject": "mat",
+    "topic": "Mathematical Operations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A faulty screen shows every number with its digits in reverse order, so the sum 12 + 34 = 46 appears as 21 + 43 = 64. If the screen shows the question 52 + 63, what answer will it show?",
+    "options": [
+      "115",
+      "511",
+      "16",
+      "61"
+    ],
+    "answer": 2,
+    "explanation": "The real numbers are 25 and 36, whose sum is 61. The screen reverses it and shows 16."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Grid Puzzles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In each row the third number comes from the first two by one rule: 5 4 11 / 7 3 11 / 6 6 24 / 9 2 7 / 8 5 ?. What is the missing number?",
+    "options": [
+      "27",
+      "40",
+      "26",
+      "13"
+    ],
+    "answer": 0,
+    "explanation": "Third = product − sum: 5 × 4 − 9 = 11, 7 × 3 − 10 = 11, 6 × 6 − 12 = 24. So 8 × 5 − 13 = 27."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Grid Puzzles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Each row follows the same rule: 5 3 22 / 4 7 9 / 6 10 26 / 7 9 ?. Find the number that replaces the question mark.",
+    "options": [
+      "49",
+      "40",
+      "58",
+      "37"
+    ],
+    "answer": 1,
+    "explanation": "Third = square of the first − second: 25 − 3 = 22, 16 − 7 = 9, 36 − 10 = 26. So 49 − 9 = 40."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Grid Puzzles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Rows: 3 1 16 / 2 4 36 / 1 6 49 / 5 3 ?. All rows obey one rule. What is the missing number?",
+    "options": [
+      "34",
+      "60",
+      "64",
+      "81"
+    ],
+    "answer": 2,
+    "explanation": "The third number is the square of the sum of the first two: $(3+1)^2 = 16$, $(2+4)^2 = 36$. So $(5+3)^2 = 64$."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Grid Puzzles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Each row has four numbers, and the fourth comes from the first three by one rule: 6 3 5 13 / 4 7 8 20 / 9 2 10 8 / 5 6 7 ?. What is the last number of the final row?",
+    "options": [
+      "23",
+      "37",
+      "18",
+      "25"
+    ],
+    "answer": 0,
+    "explanation": "Fourth = first × second − third: 18 − 5 = 13, 28 − 8 = 20, 18 − 10 = 8. So 30 − 7 = 23."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Grid Puzzles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Study the rows 4 5 23 / 6 2 18 / 1 7 23 / 5 4 ? and find the missing number.",
+    "options": [
+      "23",
+      "20",
+      "26",
+      "22"
+    ],
+    "answer": 3,
+    "explanation": "Third = twice the first + three times the second: 8 + 15 = 23, 12 + 6 = 18, 2 + 21 = 23. So 10 + 12 = 22."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Grid Puzzles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In each row the third number is formed from the digits of the first two: 34 27 16 / 51 63 15 / 28 44 ?. What replaces the question mark?",
+    "options": [
+      "72",
+      "18",
+      "16",
+      "19"
+    ],
+    "answer": 1,
+    "explanation": "The third number is the sum of all four digits: 3 + 4 + 2 + 7 = 16, 5 + 1 + 6 + 3 = 15. So 2 + 8 + 4 + 4 = 18."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Grid Puzzles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "One rule links the numbers in every row: 2 5 3 / 3 7 20 / 4 14 50 / 5 25 ?. What is the missing number?",
+    "options": [
+      "125",
+      "75",
+      "115",
+      "100"
+    ],
+    "answer": 3,
+    "explanation": "Third = cube of the first − second: 8 − 5 = 3, 27 − 7 = 20, 64 − 14 = 50. So 125 − 25 = 100."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Grid Puzzles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Find the missing number: 6 4 12 / 8 5 20 / 10 3 15 / 7 6 ?",
+    "options": [
+      "13",
+      "42",
+      "21",
+      "24"
+    ],
+    "answer": 2,
+    "explanation": "The third number is half the product of the first two: 24 ÷ 2, 40 ÷ 2, 30 ÷ 2. So 42 ÷ 2 = 21."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Grid Puzzles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In each row the middle number is formed from the two outer numbers: 3 40 7 / 2 21 5 / 4 ? 9. What is the missing middle number?",
+    "options": [
+      "65",
+      "97",
+      "36",
+      "77"
+    ],
+    "answer": 0,
+    "explanation": "Middle = (sum of outer numbers) × (their difference): 10 × 4 = 40, 7 × 3 = 21. So 13 × 5 = 65."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Grid Puzzles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The rows 2 3 4 20 / 1 5 3 18 / 6 1 2 14 / 4 2 5 ? each have four numbers linked by one rule. Which number completes the last row?",
+    "options": [
+      "22",
+      "30",
+      "40",
+      "13"
+    ],
+    "answer": 1,
+    "explanation": "Fourth = (first + second) × third: 5 × 4 = 20, 6 × 3 = 18, 7 × 2 = 14. So 6 × 5 = 30."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Puzzles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A two-digit number is 7 times the sum of its digits. When its digits are reversed, the number becomes 18 smaller. What is the number?",
+    "options": [
+      "24",
+      "63",
+      "42",
+      "84"
+    ],
+    "answer": 2,
+    "explanation": "10a + b = 7(a + b) gives a = 2b, and 9(a − b) = 18 gives a − b = 2. So b = 2, a = 4 and the number is 42."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Puzzles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is the last digit of $7^{95}$?",
+    "options": [
+      "3",
+      "7",
+      "9",
+      "1"
+    ],
+    "answer": 0,
+    "explanation": "Last digits of powers of 7 repeat in the cycle 7, 9, 3, 1. 95 leaves remainder 3 on division by 4, so the last digit is 3."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Puzzles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "How many zeros are there at the end of the product 1 × 2 × 3 × ... × 60?",
+    "options": [
+      "12",
+      "6",
+      "15",
+      "14"
+    ],
+    "answer": 3,
+    "explanation": "Each zero needs a factor 5 (there are plenty of 2s). 60 ÷ 5 = 12 multiples of 5, plus 2 more from 25 and 50, so 14 zeros."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Puzzles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A heap of $3^{25}$ beads is packed into bags of 8, every bag full. How many beads are left over?",
+    "options": [
+      "1",
+      "3",
+      "5",
+      "7"
+    ],
+    "answer": 1,
+    "explanation": "$3^2 = 9$ leaves 1 on division by 8, so $3^{24} = (3^2)^{12}$ leaves 1 and $3^{25}$ leaves 1 × 3 = 3."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Puzzles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A two-digit number added to the number formed by reversing its digits gives 121, and the product of its digits is 30. What is the positive difference between the number and its reverse?",
+    "options": [
+      "11",
+      "18",
+      "9",
+      "1"
+    ],
+    "answer": 2,
+    "explanation": "11(a + b) = 121 gives a + b = 11, and ab = 30 gives digits 5 and 6. The numbers are 56 and 65, which differ by 9."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Puzzles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which digit must replace * so that the number 54*26 is divisible by 9?",
+    "options": [
+      "3",
+      "1",
+      "0",
+      "8"
+    ],
+    "answer": 1,
+    "explanation": "The digit sum 5 + 4 + 2 + 6 = 17 must be raised to a multiple of 9; 18 needs * = 1."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Puzzles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A number leaves a remainder of 3 when divided by 7. What remainder does its square leave when divided by 7?",
+    "options": [
+      "3",
+      "6",
+      "4",
+      "2"
+    ],
+    "answer": 3,
+    "explanation": "Write the number as 7k + 3. Its square leaves the same remainder as $3^2 = 9$, which is 2."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Puzzles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is the largest four-digit number that is exactly divisible by 12, 15 and 18?",
+    "options": [
+      "9900",
+      "9720",
+      "9990",
+      "9960"
+    ],
+    "answer": 0,
+    "explanation": "The LCM of 12, 15 and 18 is 180. 9999 ÷ 180 gives 55 and some remainder, so the answer is 55 × 180 = 9900."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Puzzles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of these numbers is divisible by 11?",
+    "options": [
+      "52789",
+      "52798",
+      "63451",
+      "71824"
+    ],
+    "answer": 0,
+    "explanation": "For 52789 the alternate-digit sums are (5 + 7 + 9) − (2 + 8) = 21 − 10 = 11, a multiple of 11; 52789 = 11 × 4799."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Puzzles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "What is the units digit of the product 23 × 47 × 89 × 64?",
+    "options": [
+      "4",
+      "2",
+      "8",
+      "6"
+    ],
+    "answer": 3,
+    "explanation": "Multiply only the last digits: 3 × 7 = 21 → 1, 1 × 9 = 9, 9 × 4 = 36 → 6."
+  },
+  {
+    "subject": "mat",
+    "topic": "Counting and Patterns",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "How many numbers between 100 and 300 are exactly divisible by 7?",
+    "options": [
+      "29",
+      "28",
+      "27",
+      "30"
+    ],
+    "answer": 1,
+    "explanation": "The first is 105 = 7 × 15 and the last is 294 = 7 × 42, so there are 42 − 15 + 1 = 28."
+  },
+  {
+    "subject": "mat",
+    "topic": "Counting and Patterns",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Everyone at a meeting shook hands once with every other person. The number of handshakes was three times the number of people. How many people were there?",
+    "options": [
+      "6",
+      "8",
+      "7",
+      "9"
+    ],
+    "answer": 2,
+    "explanation": "n(n − 1)/2 = 3n gives n − 1 = 6, so n = 7 (21 handshakes)."
+  },
+  {
+    "subject": "mat",
+    "topic": "Counting and Patterns",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a tournament 7 teams each play every other team once. The top four then play semi-finals and a final. How many matches are played in all?",
+    "options": [
+      "24",
+      "21",
+      "25",
+      "28"
+    ],
+    "answer": 0,
+    "explanation": "The league has 7 × 6 ÷ 2 = 21 matches; the semi-finals and final add 3, making 24."
+  },
+  {
+    "subject": "mat",
+    "topic": "Counting and Patterns",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A sign painter paints the house numbers 1 to 199 on a street. How many times does he paint the figure 1?",
+    "options": [
+      "120",
+      "40",
+      "140",
+      "139"
+    ],
+    "answer": 2,
+    "explanation": "Units place: 20 times; tens place: 10–19 and 110–119, 20 times; hundreds place: 100–199, 100 times. Total 140."
+  },
+  {
+    "subject": "mat",
+    "topic": "Counting and Patterns",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "How many of the numbers from 1 to 500 are multiples of 4 but not multiples of 6?",
+    "options": [
+      "83",
+      "84",
+      "125",
+      "42"
+    ],
+    "answer": 1,
+    "explanation": "There are 125 multiples of 4. Those that are also multiples of 6 are the multiples of 12, which number 41. So 125 − 41 = 84."
+  },
+  {
+    "subject": "mat",
+    "topic": "Counting and Patterns",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "How many three-digit numbers have digits that add up to 5?",
+    "options": [
+      "21",
+      "10",
+      "12",
+      "15"
+    ],
+    "answer": 3,
+    "explanation": "With first digit 1 to 5 the other two digits must add to 4, 3, 2, 1, 0, giving 5 + 4 + 3 + 2 + 1 = 15 numbers."
+  },
+  {
+    "subject": "mat",
+    "topic": "Counting and Patterns",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "How many whole numbers from 1 to 1000 are both perfect squares and perfect cubes?",
+    "options": [
+      "3",
+      "2",
+      "4",
+      "1"
+    ],
+    "answer": 0,
+    "explanation": "Such numbers are sixth powers: $1^6 = 1$, $2^6 = 64$, $3^6 = 729$. $4^6$ is over 1000, so there are 3."
+  },
+  {
+    "subject": "mat",
+    "topic": "Counting and Patterns",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "How many numbers from 1 to 100 leave a remainder of 2 when divided by 5 and a remainder of 3 when divided by 4?",
+    "options": [
+      "4",
+      "6",
+      "20",
+      "5"
+    ],
+    "answer": 3,
+    "explanation": "The smallest such number is 7, and they repeat every 20: 7, 27, 47, 67, 87. That is 5 numbers."
+  },
+  {
+    "subject": "mat",
+    "topic": "Counting and Patterns",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "How many two-digit numbers have a tens digit greater than the units digit?",
+    "options": [
+      "36",
+      "44",
+      "45",
+      "50"
+    ],
+    "answer": 2,
+    "explanation": "With tens digit t there are t choices (0 to t − 1) for the units digit, so 1 + 2 + ... + 9 = 45."
+  },
+  {
+    "subject": "mat",
+    "topic": "Counting and Patterns",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In a league each team played every other team twice, and 90 matches were played in all. How many teams took part?",
+    "options": [
+      "9",
+      "10",
+      "15",
+      "45"
+    ],
+    "answer": 1,
+    "explanation": "With n teams there are n(n − 1) matches, and n(n − 1) = 90 gives n = 10."
+  },
+  {
+    "subject": "mat",
+    "topic": "Quantity Puzzles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A dark drawer holds 6 red, 8 blue and 10 black socks. What is the smallest number of socks you must take out to be sure of getting two of the same colour?",
+    "options": [
+      "4",
+      "3",
+      "11",
+      "25"
+    ],
+    "answer": 0,
+    "explanation": "With 3 socks you could have one of each colour; the 4th must match one of them."
+  },
+  {
+    "subject": "mat",
+    "topic": "Quantity Puzzles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A dark drawer holds 6 red, 8 blue and 10 black socks. What is the smallest number of socks you must take out to be sure of getting at least two black socks?",
+    "options": [
+      "12",
+      "2",
+      "16",
+      "15"
+    ],
+    "answer": 2,
+    "explanation": "In the worst case all 6 red and 8 blue come out first; 2 more then must be black: 6 + 8 + 2 = 16."
+  },
+  {
+    "subject": "mat",
+    "topic": "Quantity Puzzles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is the smallest number of people in a group that makes it certain that at least three of them were born in the same month?",
+    "options": [
+      "24",
+      "36",
+      "37",
+      "25"
+    ],
+    "answer": 3,
+    "explanation": "24 people could be spread 2 to each of the 12 months; the 25th makes three in some month."
+  },
+  {
+    "subject": "mat",
+    "topic": "Quantity Puzzles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Nine coins look alike, but one is slightly heavier than the others. Using only a two-pan balance, what is the least number of weighings that is sure to find the heavy coin?",
+    "options": [
+      "3",
+      "2",
+      "4",
+      "1"
+    ],
+    "answer": 1,
+    "explanation": "Weigh 3 against 3: the heavier side, or the 3 left off if they balance, holds the coin. Then weigh 1 against 1 from that group. Two weighings suffice."
+  },
+  {
+    "subject": "mat",
+    "topic": "Quantity Puzzles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Weights may be put in either pan of a balance. What is the least number of weights needed to weigh every whole number of kilograms from 1 kg to 40 kg?",
+    "options": [
+      "6",
+      "5",
+      "4",
+      "3"
+    ],
+    "answer": 2,
+    "explanation": "Weights of 1, 3, 9 and 27 kg, placed on either side, give every amount from 1 to 1 + 3 + 9 + 27 = 40 kg. Three weights reach at most 13 kg this way."
+  },
+  {
+    "subject": "mat",
+    "topic": "Quantity Puzzles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "With two unmarked jugs of 6 litres and 9 litres and plenty of water, you may only fill a jug, empty it, or pour one into the other. Which of these amounts can be measured exactly?",
+    "options": [
+      "3 litres",
+      "4 litres",
+      "5 litres",
+      "7 litres"
+    ],
+    "answer": 0,
+    "explanation": "Every amount you can make is a multiple of 3, the HCF of 6 and 9. Filling the 9 L jug and pouring into the 6 L jug leaves 3 litres."
+  },
+  {
+    "subject": "mat",
+    "topic": "Quantity Puzzles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A bag holds 5 red, 4 green and 3 white balls. What is the least number of balls you must draw, without looking, to be sure of having at least one ball of each colour?",
+    "options": [
+      "3",
+      "10",
+      "6",
+      "9"
+    ],
+    "answer": 1,
+    "explanation": "In the worst case all 5 red and 4 green come first (9 balls); the 10th must be white."
+  },
+  {
+    "subject": "mat",
+    "topic": "Quantity Puzzles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "On a balance, 3 apples and 2 oranges weigh the same as 1 melon, and 1 melon with 1 apple weighs the same as 6 oranges. All apples weigh the same, and so do all oranges. How many apples weigh the same as one melon?",
+    "options": [
+      "4",
+      "3",
+      "6",
+      "5"
+    ],
+    "answer": 3,
+    "explanation": "Put the first fact into the second: 3 apples + 2 oranges + 1 apple = 6 oranges, so 1 apple = 1 orange. Then a melon = 3 + 2 = 5 apples."
+  },
+  {
+    "subject": "mat",
+    "topic": "Quantity Puzzles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Ten keys fit ten locks, one key to each lock, but they are mixed up. What is the greatest number of trials you might need to match every key to its lock?",
+    "options": [
+      "45",
+      "55",
+      "10",
+      "100"
+    ],
+    "answer": 0,
+    "explanation": "The first key may need 9 trials (if 9 fail, the tenth lock is its own), the next 8, and so on: 9 + 8 + ... + 1 = 45."
+  },
+  {
+    "subject": "mat",
+    "topic": "Quantity Puzzles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Five candle stubs can be melted to make one new candle. Starting with 25 candles and reusing every stub, how many candles can be burnt in all?",
+    "options": [
+      "30",
+      "31",
+      "25",
+      "32"
+    ],
+    "answer": 1,
+    "explanation": "25 candles leave 25 stubs → 5 new candles; these leave 5 stubs → 1 more. Total 25 + 5 + 1 = 31."
+  }
+]

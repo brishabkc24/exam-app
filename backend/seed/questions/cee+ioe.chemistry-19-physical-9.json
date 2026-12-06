@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "chemistry",
+    "topic": "Redox Reactions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Peroxodisulphuric acid, $\\mathrm{H_2S_2O_8}$, contains one peroxide ($\\mathrm{O-O}$) linkage between the two sulphur atoms. The oxidation number of sulphur in it is",
+    "options": [
+      "$+6$",
+      "$+7$",
+      "$+5$",
+      "$+8$"
+    ],
+    "answer": 0,
+    "explanation": "Six oxygens are oxide oxygens ($-2$) and two are peroxide oxygens ($-1$): $2(+1) + 2x - 12 - 2 = 0$, so $x = +6$. Taking every oxygen as $-2$ wrongly gives $+7$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Redox Reactions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The average oxidation number of carbon in carbon suboxide, $\\mathrm{C_3O_2}$, is",
+    "options": [
+      "$+2$",
+      "$+4$",
+      "$+\\frac{2}{3}$",
+      "$+\\frac{4}{3}$"
+    ],
+    "answer": 3,
+    "explanation": "$3x + 2(-2) = 0$ gives $x = +\\frac{4}{3}$; the value is an average over the three carbon atoms."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Redox Reactions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Sulphur dioxide is oxidised by acidified dichromate: $\\mathrm{Cr_2O_7^{2-} + SO_2 + H^+ \\to Cr^{3+} + SO_4^{2-} + H_2O}$. When this equation is balanced with the smallest whole numbers, the hydrogen ions appear as",
+    "options": [
+      "14 $\\mathrm{H^+}$ on the reactant side",
+      "2 $\\mathrm{H^+}$ on the product side",
+      "4 $\\mathrm{H^+}$ on the reactant side",
+      "2 $\\mathrm{H^+}$ on the reactant side"
+    ],
+    "answer": 3,
+    "explanation": "Adding $\\mathrm{Cr_2O_7^{2-} + 14H^+ + 6e^- \\to 2Cr^{3+} + 7H_2O}$ to three times $\\mathrm{SO_2 + 2H_2O \\to SO_4^{2-} + 4H^+ + 2e^-}$ cancels 12 $\\mathrm{H^+}$ and 6 $\\mathrm{H_2O}$, leaving $\\mathrm{Cr_2O_7^{2-} + 3SO_2 + 2H^+ \\to 2Cr^{3+} + 3SO_4^{2-} + H_2O}$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Redox Reactions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In neutral or faintly alkaline solution, permanganate oxidises iodide to iodine and is itself reduced to $\\mathrm{MnO_2}$. In the ionic equation balanced with water and hydroxide ions (smallest whole numbers), the hydroxide ions appear as",
+    "options": [
+      "4 $\\mathrm{OH^-}$ on the reactant side",
+      "8 $\\mathrm{OH^-}$ on the reactant side",
+      "8 $\\mathrm{OH^-}$ on the product side",
+      "4 $\\mathrm{OH^-}$ on the product side"
+    ],
+    "answer": 2,
+    "explanation": "$\\mathrm{2MnO_4^- + 6I^- + 4H_2O \\to 2MnO_2 + 3I_2 + 8OH^-}$: each Mn gains 3 electrons and each pair of $\\mathrm{I^-}$ loses 2, and 8 $\\mathrm{OH^-}$ on the right balance the charge of $-8$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Redox Reactions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Consider hydrogen peroxide (H = 1, O = 16). Statement I: its equivalent weight is 17 when it acts as an oxidising agent and is reduced to water. Statement II: its equivalent weight is 34 when it acts as a reducing agent and is oxidised to oxygen. Which is correct?",
+    "options": [
+      "Both statements are true",
+      "Statement I is false, statement II is true",
+      "Statement I is true, statement II is false",
+      "Both statements are false"
+    ],
+    "answer": 2,
+    "explanation": "Oxygen changes by one unit per atom in both cases ($-1 \\to -2$ or $-1 \\to 0$), so one $\\mathrm{H_2O_2}$ takes or gives 2 electrons either way: equivalent weight $= \\frac{34}{2} = 17$ in both roles."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Redox Reactions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Arsenic(III) sulphide is oxidised by concentrated nitric acid: $\\mathrm{As_2S_3 \\to H_3AsO_4 + H_2SO_4}$ (arsenic goes to +5 and sulphur to +6). The equivalent weight of $\\mathrm{As_2S_3}$ in this change is (As = 75, S = 32)",
+    "options": [
+      "8.79",
+      "10.25",
+      "61.5",
+      "9.46"
+    ],
+    "answer": 0,
+    "explanation": "Each As loses 2 electrons ($+3 \\to +5$) and each S loses 8 ($-2 \\to +6$): $n = 2(2) + 3(8) = 28$. Molar mass $= 246$, so equivalent weight $= \\frac{246}{28} = 8.79$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Redox Reactions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Potassium bromate, $\\mathrm{KBrO_3}$, is used as an oxidant in acid solution, where it is reduced to bromide ion. Its equivalent weight in this reaction is (K = 39, Br = 80, O = 16)",
+    "options": [
+      "33.4",
+      "27.8",
+      "83.5",
+      "167"
+    ],
+    "answer": 1,
+    "explanation": "Bromine falls from $+5$ to $-1$, a gain of 6 electrons, so equivalent weight $= \\frac{167}{6} = 27.8$. (33.4 would be for reduction only to $\\mathrm{Br_2}$.)"
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Redox Reactions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of the following species can NOT undergo disproportionation?",
+    "options": [
+      "$\\mathrm{ClO_3^-}$",
+      "$\\mathrm{ClO^-}$",
+      "$\\mathrm{Cl_2}$",
+      "$\\mathrm{ClO_4^-}$"
+    ],
+    "answer": 3,
+    "explanation": "Disproportionation needs an element in an intermediate state that can go both up and down. Chlorine in $\\mathrm{ClO_4^-}$ is already at its highest state, $+7$, so it can only be reduced."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Redox Reactions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "One mole of $\\mathrm{FeSO_4}$ and, separately, one mole of $\\mathrm{FeC_2O_4}$ are fully oxidised by acidified $\\mathrm{KMnO_4}$ ($\\mathrm{Fe^{2+} \\to Fe^{3+}}$, $\\mathrm{C_2O_4^{2-} \\to CO_2}$). The ratio of the moles of $\\mathrm{KMnO_4}$ used in the two cases is",
+    "options": [
+      "1 : 2",
+      "1 : 3",
+      "3 : 1",
+      "1 : 1"
+    ],
+    "answer": 1,
+    "explanation": "$\\mathrm{FeSO_4}$ gives 1 electron, needing $\\frac{1}{5}$ mol $\\mathrm{KMnO_4}$; $\\mathrm{FeC_2O_4}$ gives $1 + 2 = 3$ electrons, needing $\\frac{3}{5}$ mol. Ratio $= 1 : 3$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Redox Reactions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In the reaction $\\mathrm{3Cu + 8HNO_3 \\to 3Cu(NO_3)_2 + 2NO + 4H_2O}$, the percentage of the nitric acid that acts as an oxidising agent is",
+    "options": [
+      "75%",
+      "100%",
+      "25%",
+      "50%"
+    ],
+    "answer": 2,
+    "explanation": "Only the 2 nitrogen atoms that end up in NO are reduced ($+5 \\to +2$); the other 6 stay as nitrate. So $\\frac{2}{8} = 25\\%$ acts as the oxidant and 75% only as an acid."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Volumetric Analysis",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "0.25 g of a pure metal carbonate $\\mathrm{MCO_3}$ is dissolved in 50 mL of 0.1 M HCl, and the acid left over needs 10 mL of 0.1 M NaOH. The metal M is (Zn = 65, Ca = 40, Mg = 24, Ba = 137, C = 12, O = 16)",
+    "options": [
+      "Calcium",
+      "Magnesium",
+      "Barium",
+      "Zinc"
+    ],
+    "answer": 3,
+    "explanation": "HCl used $= 5 - 1 = 4$ mmol, so $\\mathrm{MCO_3} = 2$ mmol and its molar mass $= \\frac{0.25}{0.002} = 125$. The metal's atomic mass is $125 - 60 = 65$: zinc."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Volumetric Analysis",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A solution of $\\mathrm{Na_2CO_3}$ and $\\mathrm{NaHCO_3}$ is titrated with 0.1 M HCl. With phenolphthalein, 10 mL of acid is needed; methyl orange is then added and a further 30 mL of acid is needed. The mole ratio $\\mathrm{Na_2CO_3 : NaHCO_3}$ in the solution is",
+    "options": [
+      "1 : 3",
+      "1 : 1",
+      "2 : 1",
+      "1 : 2"
+    ],
+    "answer": 3,
+    "explanation": "The phenolphthalein step turns $\\mathrm{CO_3^{2-}}$ into $\\mathrm{HCO_3^-}$: 1 mmol $\\mathrm{Na_2CO_3}$. The 3 mmol of acid in the second step neutralise this 1 mmol of $\\mathrm{HCO_3^-}$ plus 2 mmol of the original $\\mathrm{NaHCO_3}$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Volumetric Analysis",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Phenolphthalein is NOT a suitable indicator for titrating aqueous ammonia with hydrochloric acid because",
+    "options": [
+      "phenolphthalein reacts with ammonia to form a coloured complex",
+      "the solution at the equivalence point is acidic, below the pH range (about 8.3–10) in which phenolphthalein changes colour",
+      "the solution at the equivalence point is strongly basic, above the range of phenolphthalein",
+      "phenolphthalein changes colour only in the presence of a strong base and a strong acid together"
+    ],
+    "answer": 1,
+    "explanation": "At equivalence the flask holds $\\mathrm{NH_4Cl}$, whose hydrolysis gives a pH near 5. Methyl orange (about 3.1–4.4) changes near this point; phenolphthalein would lose its colour well before it."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Volumetric Analysis",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of the following is NOT a requirement for a substance to be used as a primary standard?",
+    "options": [
+      "It should be available in a highly pure form",
+      "It should be stable in air and in solution",
+      "It should absorb moisture readily from the air",
+      "It should have a fairly high equivalent weight"
+    ],
+    "answer": 2,
+    "explanation": "A primary standard must be weighed accurately, so it should be pure, stable and non-hygroscopic; a high equivalent weight reduces the weighing error. A substance that absorbs moisture changes mass while being weighed."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Volumetric Analysis",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "1 L of 0.2 N HCl is to be made by mixing 0.5 N HCl with 0.1 N HCl. The volume of the 0.5 N acid needed is",
+    "options": [
+      "250 mL",
+      "750 mL",
+      "200 mL",
+      "400 mL"
+    ],
+    "answer": 0,
+    "explanation": "With $V$ litres of 0.5 N acid: $0.5V + 0.1(1 - V) = 0.2$, so $0.4V = 0.1$ and $V = 0.25$ L $= 250$ mL."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Volumetric Analysis",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "10 mL of a hydrogen peroxide solution is diluted to 100 mL. 20 mL of the diluted solution needs 25 mL of 0.02 M $\\mathrm{KMnO_4}$ in acidic medium ($\\mathrm{2MnO_4^- + 5H_2O_2 + 6H^+ \\to 2Mn^{2+} + 5O_2 + 8H_2O}$). Given that 1 mol of $\\mathrm{H_2O_2}$ gives 11.2 L of $\\mathrm{O_2}$ at STP on decomposition, the volume strength of the original solution is",
+    "options": [
+      "0.7 volume",
+      "2.8 volume",
+      "14.0 volume",
+      "7.0 volume"
+    ],
+    "answer": 3,
+    "explanation": "$\\mathrm{MnO_4^-} = 0.5$ mmol, so $\\mathrm{H_2O_2} = 1.25$ mmol in 20 mL: 0.0625 M diluted, 0.625 M original. Volume strength $= 0.625 \\times 11.2 = 7.0$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Volumetric Analysis",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Phosphorous acid, $\\mathrm{H_3PO_3}$, has only two replaceable hydrogen atoms. The normality of a 0.1 M solution of it, when it is fully neutralised by NaOH, is",
+    "options": [
+      "0.2 N",
+      "0.3 N",
+      "0.1 N",
+      "0.05 N"
+    ],
+    "answer": 0,
+    "explanation": "$\\mathrm{H_3PO_3}$ is dibasic (one H is bonded directly to P), so its basicity is 2 and $N = 2 \\times 0.1 = 0.2$ N."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Volumetric Analysis",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Statement I: in an iodometric titration, iodine set free from potassium iodide by an oxidising agent is titrated with sodium thiosulphate. Statement II: the starch indicator is added at the very start of an iodometric titration, before any thiosulphate is run in. Which is correct?",
+    "options": [
+      "Both statements are true",
+      "Statement I is false, statement II is true",
+      "Both statements are false",
+      "Statement I is true, statement II is false"
+    ],
+    "answer": 3,
+    "explanation": "Starch is added near the end point, when the iodine colour has faded to pale yellow; with much iodine present, starch forms a complex that releases iodine slowly and blurs the end point."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Volumetric Analysis",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "20 mL of an oxalic acid solution is exactly neutralised by 20 mL of 0.1 M NaOH. The volume of 0.02 M $\\mathrm{KMnO_4}$ needed to oxidise another 20 mL of the same oxalic acid solution in acidic medium is",
+    "options": [
+      "40 mL",
+      "20 mL",
+      "50 mL",
+      "10 mL"
+    ],
+    "answer": 1,
+    "explanation": "2 mmol NaOH neutralise 1 mmol $\\mathrm{H_2C_2O_4}$ (dibasic). That 1 mmol gives 2 mmol of electrons, which need $\\frac{2}{5} = 0.4$ mmol $\\mathrm{KMnO_4}$: $\\frac{0.4}{0.02} = 20$ mL."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Volumetric Analysis",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "When sodium carbonate is titrated with HCl using phenolphthalein, the end point comes when $\\mathrm{Na_2CO_3}$ has become $\\mathrm{NaHCO_3}$. The equivalent mass of $\\mathrm{Na_2CO_3}$ in this titration is (molar mass 106 g/mol)",
+    "options": [
+      "53",
+      "212",
+      "106",
+      "26.5"
+    ],
+    "answer": 2,
+    "explanation": "Up to the phenolphthalein end point each $\\mathrm{CO_3^{2-}}$ takes only one $\\mathrm{H^+}$, so the equivalent mass is $\\frac{106}{1} = 106$; with methyl orange (two $\\mathrm{H^+}$) it would be 53."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For which of the following equilibria is $K_p = K_c(RT)^2$?",
+    "options": [
+      "$\\mathrm{PCl_5(g) \\rightleftharpoons PCl_3(g) + Cl_2(g)}$",
+      "$\\mathrm{2NO_2(g) \\rightleftharpoons N_2O_4(g)}$",
+      "$\\mathrm{NH_4HS(s) \\rightleftharpoons NH_3(g) + H_2S(g)}$",
+      "$\\mathrm{CaCO_3(s) \\rightleftharpoons CaO(s) + CO_2(g)}$"
+    ],
+    "answer": 2,
+    "explanation": "$K_p = K_c(RT)^{\\Delta n}$, counting only gas moles. For $\\mathrm{NH_4HS}$, $\\Delta n = 2 - 0 = 2$; the others have $\\Delta n = 1$, $-1$ and $1$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $\\mathrm{N_2O_4(g) \\rightleftharpoons 2NO_2(g)}$, $\\Delta H = +57$ kJ. Which change increases the degree of dissociation of $\\mathrm{N_2O_4}$?",
+    "options": [
+      "Adding more $\\mathrm{NO_2}$ at constant volume",
+      "Compressing the mixture to a smaller volume",
+      "Raising the temperature at constant pressure",
+      "Adding helium at constant volume"
+    ],
+    "answer": 2,
+    "explanation": "The forward change is endothermic, so heating raises $K$ and more $\\mathrm{N_2O_4}$ dissociates. Extra $\\mathrm{NO_2}$ and compression push it back; helium at constant volume changes no partial pressure."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For the gas-phase change $\\mathrm{A \\rightleftharpoons B}$, $K_c = 4$ at a certain temperature. 1 mol of A and 1 mol of B are put into a 1 L vessel at this temperature. The concentration of A when equilibrium is reached is",
+    "options": [
+      "0.2 mol/L",
+      "0.6 mol/L",
+      "0.4 mol/L",
+      "0.8 mol/L"
+    ],
+    "answer": 2,
+    "explanation": "$Q_c = 1 < 4$, so A changes into B: $\\frac{1 + x}{1 - x} = 4$ gives $x = 0.6$, leaving $[\\mathrm{A}] = 1 - 0.6 = 0.4$ mol/L."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "$\\mathrm{PCl_5}$ dissociates only slightly at a certain temperature ($\\mathrm{PCl_5 \\rightleftharpoons PCl_3 + Cl_2}$, $K_c$ fixed). If the same amount of $\\mathrm{PCl_5}$ is heated in a vessel of four times the volume at the same temperature, its degree of dissociation",
+    "options": [
+      "becomes about four times as large",
+      "is about halved",
+      "about doubles",
+      "does not change"
+    ],
+    "answer": 2,
+    "explanation": "$K_c = \\frac{n\\alpha^2}{V(1 - \\alpha)} \\approx \\frac{n\\alpha^2}{V}$ when $\\alpha$ is small, so $\\alpha \\propto \\sqrt{V}$: four times the volume gives about twice the degree of dissociation."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For $\\mathrm{2NaHCO_3(s) \\rightleftharpoons Na_2CO_3(s) + CO_2(g) + H_2O(g)}$, $K_p = 0.04\\ \\mathrm{atm^2}$ at a certain temperature. Solid $\\mathrm{NaHCO_3}$ is heated at this temperature in a flask that already holds $\\mathrm{CO_2}$ at 0.3 atm. The pressure of water vapour at equilibrium is",
+    "options": [
+      "0.2 atm",
+      "0.1 atm",
+      "0.133 atm",
+      "0.05 atm"
+    ],
+    "answer": 1,
+    "explanation": "Let $p_{\\mathrm{H_2O}} = x$; then $p_{\\mathrm{CO_2}} = 0.3 + x$ and $x(0.3 + x) = 0.04$, so $x^2 + 0.3x - 0.04 = 0$ and $x = 0.1$ atm. (Without the added $\\mathrm{CO_2}$ it would be 0.2 atm.)"
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "0.6 mol of $\\mathrm{SO_3}$ is heated in a closed 2 L vessel. At equilibrium, 50% of it has decomposed by $\\mathrm{2SO_3(g) \\rightleftharpoons 2SO_2(g) + O_2(g)}$. The value of $K_c$ is",
+    "options": [
+      "0.15 mol/L",
+      "0.0375 mol/L",
+      "0.075 mol/L",
+      "0.3 mol/L"
+    ],
+    "answer": 2,
+    "explanation": "Initially $[\\mathrm{SO_3}] = 0.3$ M; at equilibrium $[\\mathrm{SO_3}] = [\\mathrm{SO_2}] = 0.15$ M and $[\\mathrm{O_2}] = 0.075$ M. $K_c = \\frac{(0.15)^2(0.075)}{(0.15)^2} = 0.075$ mol/L."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Statement I: raising the total pressure increases the value of $K_p$ for $\\mathrm{N_2(g) + 3H_2(g) \\rightleftharpoons 2NH_3(g)}$. Statement II: raising the total pressure increases the equilibrium yield of ammonia. Which is correct?",
+    "options": [
+      "Both statements are true",
+      "Statement I is true, statement II is false",
+      "Both statements are false",
+      "Statement I is false, statement II is true"
+    ],
+    "answer": 3,
+    "explanation": "An equilibrium constant depends only on temperature. Pressure shifts the position towards fewer gas moles (4 to 2), so the yield of ammonia rises while $K_p$ stays the same."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The unit of $K_c$ for $\\mathrm{4NH_3(g) + 5O_2(g) \\rightleftharpoons 4NO(g) + 6H_2O(g)}$ is",
+    "options": [
+      "$\\mathrm{L\\,mol^{-1}}$",
+      "$\\mathrm{mol\\,L^{-1}}$",
+      "$\\mathrm{mol^2\\,L^{-2}}$",
+      "It has no unit"
+    ],
+    "answer": 1,
+    "explanation": "$\\Delta n = (4 + 6) - (4 + 5) = 1$, so $K_c$ has the unit $(\\mathrm{mol\\,L^{-1}})^1$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "When pressure is applied to the equilibrium $\\mathrm{ice \\rightleftharpoons water}$ at 0 °C, more ice melts. This is because",
+    "options": [
+      "melting of ice is an exothermic change",
+      "ice occupies a smaller volume than the same mass of water",
+      "water occupies a smaller volume than the same mass of ice",
+      "pressure raises the melting point of ice"
+    ],
+    "answer": 2,
+    "explanation": "By Le Chatelier's principle, higher pressure favours the denser, smaller-volume side, which is liquid water; this is why pressure lowers the melting point of ice."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The equilibrium $\\mathrm{PCl_5(g) \\rightleftharpoons PCl_3(g) + Cl_2(g)}$ is set up in a closed vessel. The volume is suddenly doubled at constant temperature. Just after the change,",
+    "options": [
+      "$Q_c$ becomes $2K_c$, so the equilibrium shifts towards $\\mathrm{PCl_5}$",
+      "$Q_c$ becomes $\\frac{K_c}{2}$, so more $\\mathrm{PCl_5}$ then dissociates",
+      "$Q_c$ becomes $\\frac{K_c}{4}$, so more $\\mathrm{PCl_5}$ then dissociates",
+      "$Q_c$ stays equal to $K_c$, so nothing shifts"
+    ],
+    "answer": 1,
+    "explanation": "Every concentration is halved: $Q_c = \\frac{(c_1/2)(c_2/2)}{c_3/2} = \\frac{K_c}{2} < K_c$, so the forward reaction runs until $Q_c$ rises back to $K_c$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Ionic Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Equal volumes of two HCl solutions, one of pH 2 and one of pH 4, are mixed. The pH of the mixture is about ($\\log 5.05 = 0.703$)",
+    "options": [
+      "2.30",
+      "3.00",
+      "2.00",
+      "2.70"
+    ],
+    "answer": 0,
+    "explanation": "$[\\mathrm{H^+}] = \\frac{10^{-2} + 10^{-4}}{2} = 5.05 \\times 10^{-3}$ M, so pH $= 3 - 0.703 = 2.30$. Averaging the two pH values (3.00) is the common slip."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Ionic Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Compare 0.1 M and 0.001 M solutions of acetic acid, in both of which the degree of ionisation is small. The hydrogen ion concentration of the 0.1 M solution is",
+    "options": [
+      "about 100 times that of the 0.001 M solution",
+      "about 10 times that of the 0.001 M solution",
+      "about 3.2 times that of the 0.001 M solution",
+      "about the same as that of the 0.001 M solution"
+    ],
+    "answer": 1,
+    "explanation": "$[\\mathrm{H^+}] = \\sqrt{K_aC}$, so the ratio is $\\sqrt{\\frac{0.1}{0.001}} = 10$. The dilute acid is more ionised ($\\alpha = \\sqrt{K_a/C}$), which is why the ratio is not 100."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Ionic Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The pH of an aqueous solution of ammonium cyanide at 25 °C is about ($\\mathrm{p}K_a$ of HCN = 9.30, $\\mathrm{p}K_b$ of $\\mathrm{NH_3}$ = 4.74)",
+    "options": [
+      "4.72",
+      "11.57",
+      "7.00",
+      "9.28"
+    ],
+    "answer": 3,
+    "explanation": "For a salt of a weak acid and a weak base, pH $= 7 + \\frac{1}{2}(\\mathrm{p}K_a - \\mathrm{p}K_b) = 7 + \\frac{1}{2}(9.30 - 4.74) = 9.28$. $\\mathrm{CN^-}$ hydrolyses more than $\\mathrm{NH_4^+}$, so the solution is basic."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Ionic Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "$K_{sp}$ of $\\mathrm{PbI_2}$ is $3.2 \\times 10^{-8}$. When the solvent is changed from pure water to 0.1 M KI solution, the molar solubility of $\\mathrm{PbI_2}$ falls by a factor of about",
+    "options": [
+      "625",
+      "1250",
+      "20",
+      "6.25"
+    ],
+    "answer": 0,
+    "explanation": "In water $4s^3 = 3.2 \\times 10^{-8}$, so $s = 2 \\times 10^{-3}$ M. In 0.1 M KI, $s = \\frac{3.2 \\times 10^{-8}}{(0.1)^2} = 3.2 \\times 10^{-6}$ M. Ratio $= 625$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Ionic Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Four acetic acid–sodium acetate buffers are made. Which of them resists a change of pH best when a little strong acid or base is added?",
+    "options": [
+      "0.01 M $\\mathrm{CH_3COOH}$ + 0.01 M $\\mathrm{CH_3COONa}$",
+      "0.1 M $\\mathrm{CH_3COOH}$ + 0.1 M $\\mathrm{CH_3COONa}$",
+      "0.1 M $\\mathrm{CH_3COOH}$ + 0.01 M $\\mathrm{CH_3COONa}$",
+      "0.01 M $\\mathrm{CH_3COOH}$ + 0.1 M $\\mathrm{CH_3COONa}$"
+    ],
+    "answer": 1,
+    "explanation": "Buffer capacity is greatest when the acid and its salt are present in equal amounts (pH $= \\mathrm{p}K_a$) and when their concentrations are high."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Ionic Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In group III of the qualitative analysis of cations, ammonium chloride is added before ammonium hydroxide. The purpose is to",
+    "options": [
+      "raise $[\\mathrm{OH^-}]$, so that all metal hydroxides precipitate together",
+      "form soluble ammine complexes with $\\mathrm{Fe^{3+}}$ and $\\mathrm{Al^{3+}}$",
+      "make the solution acidic enough to dissolve the group II sulphides",
+      "lower $[\\mathrm{OH^-}]$ by the common ion effect, so that only hydroxides with very low $K_{sp}$, such as $\\mathrm{Fe(OH)_3}$ and $\\mathrm{Al(OH)_3}$, precipitate"
+    ],
+    "answer": 3,
+    "explanation": "$\\mathrm{NH_4^+}$ suppresses the ionisation of $\\mathrm{NH_4OH}$. The small $[\\mathrm{OH^-}]$ still exceeds the ionic-product needs of group III hydroxides but not those of $\\mathrm{Mg(OH)_2}$, $\\mathrm{Zn(OH)_2}$ and others."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Ionic Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Acetic acid has $K_a = 1.8 \\times 10^{-5}$. The concentration at which it is 1% ionised (by Ostwald's dilution law with small $\\alpha$) is",
+    "options": [
+      "0.18 M",
+      "0.0018 M",
+      "1.8 M",
+      "0.018 M"
+    ],
+    "answer": 0,
+    "explanation": "$K_a = C\\alpha^2$, so $C = \\frac{1.8 \\times 10^{-5}}{(0.01)^2} = 0.18$ M."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Ionic Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "50 mL of 0.1 M aqueous ammonia is titrated with 0.1 M HCl. The pH at the equivalence point at 25 °C is ($\\mathrm{p}K_b$ of $\\mathrm{NH_3}$ = 4.74, $\\log 2 = 0.301$)",
+    "options": [
+      "5.13",
+      "5.28",
+      "8.72",
+      "7.00"
+    ],
+    "answer": 1,
+    "explanation": "At equivalence the volume is 100 mL and $[\\mathrm{NH_4Cl}] = 0.05$ M. pH $= 7 - \\frac{1}{2}\\mathrm{p}K_b - \\frac{1}{2}\\log C = 7 - 2.37 + 0.65 = 5.28$. Forgetting the dilution gives 5.13."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Ionic Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of the following can act both as a Brønsted acid and as a Brønsted base in water?",
+    "options": [
+      "$\\mathrm{CO_3^{2-}}$",
+      "$\\mathrm{HCO_3^-}$",
+      "$\\mathrm{NH_4^+}$",
+      "$\\mathrm{Cl^-}$"
+    ],
+    "answer": 1,
+    "explanation": "$\\mathrm{HCO_3^-}$ can give a proton (to form $\\mathrm{CO_3^{2-}}$) or take one (to form $\\mathrm{H_2CO_3}$), so it is amphiprotic."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Ionic Equilibrium",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which change increases the degree of hydrolysis of the acetate ion in a sodium acetate solution?",
+    "options": [
+      "Adding a little sodium hydroxide",
+      "Dissolving more sodium acetate in it",
+      "Diluting the solution with water",
+      "Cooling the solution"
+    ],
+    "answer": 2,
+    "explanation": "For a salt of a weak acid and strong base, $h = \\sqrt{\\frac{K_w}{K_aC}}$, so lowering $C$ raises $h$. Added $\\mathrm{OH^-}$ suppresses hydrolysis, and cooling lowers $K_w$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Kinetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A first-order reaction has a rate constant of $1.155 \\times 10^{-3}\\ \\mathrm{s^{-1}}$. The time needed for the concentration of the reactant to fall to one-sixteenth of its starting value is ($\\ln 2 = 0.693$)",
+    "options": [
+      "160 min",
+      "80 min",
+      "30 min",
+      "40 min"
+    ],
+    "answer": 3,
+    "explanation": "$t_{1/2} = \\frac{0.693}{1.155 \\times 10^{-3}} = 600$ s $= 10$ min. One-sixteenth is reached after 4 half-lives, i.e. 40 min."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Kinetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The initial rate of a first-order reaction is $4.0 \\times 10^{-3}\\ \\mathrm{mol\\,L^{-1}\\,s^{-1}}$. The rate when 75% of the reactant has been used up is",
+    "options": [
+      "$3.0 \\times 10^{-3}\\ \\mathrm{mol\\,L^{-1}\\,s^{-1}}$",
+      "$1.0 \\times 10^{-3}\\ \\mathrm{mol\\,L^{-1}\\,s^{-1}}$",
+      "$4.0 \\times 10^{-3}\\ \\mathrm{mol\\,L^{-1}\\,s^{-1}}$",
+      "$2.5 \\times 10^{-4}\\ \\mathrm{mol\\,L^{-1}\\,s^{-1}}$"
+    ],
+    "answer": 1,
+    "explanation": "For a first-order reaction the rate is proportional to the concentration. With 25% of the reactant left, the rate is $0.25 \\times 4.0 \\times 10^{-3} = 1.0 \\times 10^{-3}\\ \\mathrm{mol\\,L^{-1}\\,s^{-1}}$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Kinetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of the following reactions is of zero order?",
+    "options": [
+      "Acid-catalysed hydrolysis of ethyl acetate in excess water",
+      "Decomposition of $\\mathrm{N_2O_5}$ in the gas phase",
+      "Reaction of NO with $\\mathrm{O_2}$ to give $\\mathrm{NO_2}$",
+      "Decomposition of ammonia on a hot platinum surface at high pressure"
+    ],
+    "answer": 3,
+    "explanation": "At high pressure the platinum surface is fully covered with ammonia, so the rate is fixed by the surface and does not depend on the ammonia pressure. Ester hydrolysis is pseudo-first-order, $\\mathrm{N_2O_5}$ decomposition is first order and $\\mathrm{2NO + O_2}$ is third order."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Kinetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Two first-order reactions, $\\mathrm{A \\to products}$ ($t_{1/2} = 10$ min) and $\\mathrm{B \\to products}$ ($t_{1/2} = 20$ min), start with equal concentrations of A and B. After 40 min, the ratio $[\\mathrm{A}] : [\\mathrm{B}]$ is",
+    "options": [
+      "1 : 2",
+      "1 : 16",
+      "4 : 1",
+      "1 : 4"
+    ],
+    "answer": 3,
+    "explanation": "In 40 min A goes through 4 half-lives ($\\frac{1}{16}$ left) and B through 2 ($\\frac{1}{4}$ left). Ratio $= \\frac{1/16}{1/4} = 1 : 4$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Kinetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The reaction $\\mathrm{2NO(g) + Br_2(g) \\to 2NOBr(g)}$ is thought to go in two steps: $\\mathrm{NO + Br_2 \\rightleftharpoons NOBr_2}$ (fast equilibrium), then $\\mathrm{NOBr_2 + NO \\to 2NOBr}$ (slow). The rate law in terms of the concentrations of NO and $\\mathrm{Br_2}$ is",
+    "options": [
+      "rate $= k[\\mathrm{NO}][\\mathrm{Br_2}]$",
+      "rate $= k[\\mathrm{NO}]^2[\\mathrm{Br_2}]^2$",
+      "rate $= k[\\mathrm{NO}]^2[\\mathrm{Br_2}]$",
+      "rate $= k[\\mathrm{NO}][\\mathrm{Br_2}]^2$"
+    ],
+    "answer": 2,
+    "explanation": "Rate $= k_2[\\mathrm{NOBr_2}][\\mathrm{NO}]$, and the fast equilibrium gives $[\\mathrm{NOBr_2}] = K[\\mathrm{NO}][\\mathrm{Br_2}]$. So rate $= k_2K[\\mathrm{NO}]^2[\\mathrm{Br_2}]$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Kinetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A reaction has an activation energy of 57.4 kJ/mol. At 300 K, the fraction of molecules with energy equal to or greater than the activation energy, given by $e^{-E_a/RT}$, is about ($R = 8.314\\ \\mathrm{J\\,K^{-1}\\,mol^{-1}}$, $e^{-23} = 1.0 \\times 10^{-10}$)",
+    "options": [
+      "$1.0 \\times 10^{-10}$",
+      "$1.0 \\times 10^{-5}$",
+      "$1.0 \\times 10^{-23}$",
+      "$2.3 \\times 10^{-2}$"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{E_a}{RT} = \\frac{57400}{8.314 \\times 300} \\approx 23$, so the fraction is $e^{-23} \\approx 1.0 \\times 10^{-10}$: only a tiny fraction of collisions is energetic enough."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Kinetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "When the concentration of A alone is doubled, the rate of a reaction increases by a factor of 2.83. The order of the reaction with respect to A is",
+    "options": [
+      "$\\frac{3}{2}$",
+      "$\\frac{1}{2}$",
+      "2",
+      "3"
+    ],
+    "answer": 0,
+    "explanation": "$2^n = 2.83 = 2\\sqrt{2} = 2^{3/2}$, so $n = \\frac{3}{2}$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Kinetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Statement I: the half-life of a first-order reaction does not depend on the initial concentration. Statement II: the half-life of a zero-order reaction is directly proportional to the initial concentration. Which is correct?",
+    "options": [
+      "Statement I is true, statement II is false",
+      "Both statements are true",
+      "Statement I is false, statement II is true",
+      "Both statements are false"
+    ],
+    "answer": 1,
+    "explanation": "For first order $t_{1/2} = \\frac{0.693}{k}$; for zero order $t_{1/2} = \\frac{[\\mathrm{A}]_0}{2k}$, which grows in step with $[\\mathrm{A}]_0$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Kinetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For an endothermic reaction with enthalpy change $\\Delta H$, which statement about the activation energy of the forward reaction, $E_f$, and of the backward reaction, $E_b$, is always true?",
+    "options": [
+      "$E_f$ is less than $E_b$",
+      "$E_f$ is greater than $\\Delta H$",
+      "$E_f$ is equal to $\\Delta H$",
+      "$E_b$ is greater than $E_f$"
+    ],
+    "answer": 1,
+    "explanation": "$\\Delta H = E_f - E_b$ and $E_b > 0$, so $E_f = \\Delta H + E_b > \\Delta H$. For an endothermic change $E_f > E_b$, so the other options fail."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Kinetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a zero-order reaction, the concentration of the reactant falls from 0.8 mol/L to 0.4 mol/L in 40 min. If the reaction were started at 0.4 mol/L instead, at the same temperature, its half-life would be",
+    "options": [
+      "40 min",
+      "20 min",
+      "80 min",
+      "10 min"
+    ],
+    "answer": 1,
+    "explanation": "$k = \\frac{0.8 - 0.4}{40} = 0.01\\ \\mathrm{mol\\,L^{-1}\\,min^{-1}}$. For zero order $t_{1/2} = \\frac{[\\mathrm{A}]_0}{2k} = \\frac{0.4}{0.02} = 20$ min; halving the start halves the half-life."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Energetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Given: $\\mathrm{S(s) + O_2(g) \\to SO_2(g)}$, $\\Delta H = -297$ kJ, and $\\mathrm{2SO_2(g) + O_2(g) \\to 2SO_3(g)}$, $\\Delta H = -198$ kJ. The standard enthalpy of formation of $\\mathrm{SO_3(g)}$ is",
+    "options": [
+      "$-495$ kJ/mol",
+      "$-99$ kJ/mol",
+      "$-396$ kJ/mol",
+      "$-198$ kJ/mol"
+    ],
+    "answer": 2,
+    "explanation": "$\\mathrm{S + \\frac{3}{2}O_2 \\to SO_3}$ is the first equation plus half the second: $-297 + \\frac{-198}{2} = -396$ kJ/mol. Adding the full $-198$ gives the wrong $-495$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Energetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Using the bond energies C–H 413, O=O 498, C=O (in $\\mathrm{CO_2}$) 799 and O–H 463 kJ/mol, the enthalpy change for $\\mathrm{CH_4(g) + 2O_2(g) \\to CO_2(g) + 2H_2O(g)}$ is",
+    "options": [
+      "$+802$ kJ",
+      "$-1300$ kJ",
+      "$-802$ kJ",
+      "$-401$ kJ"
+    ],
+    "answer": 2,
+    "explanation": "Bonds broken: $4(413) + 2(498) = 2648$ kJ. Bonds formed: $2(799) + 4(463) = 3450$ kJ. $\\Delta H = 2648 - 3450 = -802$ kJ."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Energetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For the vaporisation of benzene, $\\Delta H = 30.8$ kJ/mol and $\\Delta S = 87.3\\ \\mathrm{J\\,K^{-1}\\,mol^{-1}}$, both taken as independent of temperature. The normal boiling point of benzene is about",
+    "options": [
+      "353 K",
+      "2690 K",
+      "373 K",
+      "323 K"
+    ],
+    "answer": 0,
+    "explanation": "At the boiling point the liquid and vapour are in equilibrium, so $\\Delta G = 0$ and $T = \\frac{\\Delta H}{\\Delta S} = \\frac{30800}{87.3} \\approx 353$ K."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Energetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The standard Gibbs energy change of a reaction at 298 K is $-5.71$ kJ/mol. Its equilibrium constant at this temperature is about ($R = 8.314\\ \\mathrm{J\\,K^{-1}\\,mol^{-1}}$)",
+    "options": [
+      "100",
+      "10",
+      "1",
+      "0.1"
+    ],
+    "answer": 1,
+    "explanation": "$\\log K = \\frac{-\\Delta G^\\circ}{2.303RT} = \\frac{5710}{2.303 \\times 8.314 \\times 298} = 1.0$, so $K = 10$. A negative $\\Delta G^\\circ$ means $K > 1$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Energetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Taking $\\Delta H$ and $\\Delta S$ as independent of temperature, which combination makes a reaction non-spontaneous at every temperature?",
+    "options": [
+      "$\\Delta H > 0$ and $\\Delta S < 0$",
+      "$\\Delta H < 0$ and $\\Delta S > 0$",
+      "$\\Delta H > 0$ and $\\Delta S > 0$",
+      "$\\Delta H < 0$ and $\\Delta S < 0$"
+    ],
+    "answer": 0,
+    "explanation": "$\\Delta G = \\Delta H - T\\Delta S$. With $\\Delta H$ positive and $-T\\Delta S$ also positive, $\\Delta G$ is positive at every temperature."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Energetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The enthalpy of hydrogenation of cyclohexene to cyclohexane is $-120$ kJ/mol, and that of benzene to cyclohexane is $-208$ kJ/mol. The resonance (stabilisation) energy of benzene is",
+    "options": [
+      "88 kJ/mol",
+      "152 kJ/mol",
+      "208 kJ/mol",
+      "360 kJ/mol"
+    ],
+    "answer": 1,
+    "explanation": "A benzene with three isolated C=C bonds would release $3 \\times 120 = 360$ kJ/mol on hydrogenation. Benzene releases only 208, so it is $360 - 208 = 152$ kJ/mol more stable."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Energetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Liquid ethanol is burnt in a bomb calorimeter at 298 K: $\\mathrm{C_2H_5OH(l) + 3O_2(g) \\to 2CO_2(g) + 3H_2O(l)}$, and $\\Delta U = -1364.5$ kJ/mol. The enthalpy of combustion of ethanol is ($R = 8.314\\ \\mathrm{J\\,K^{-1}\\,mol^{-1}}$)",
+    "options": [
+      "$-1362.0$ kJ/mol",
+      "$-1367.0$ kJ/mol",
+      "$-1364.5$ kJ/mol",
+      "$-1369.5$ kJ/mol"
+    ],
+    "answer": 1,
+    "explanation": "$\\Delta n_g = 2 - 3 = -1$, so $\\Delta H = \\Delta U + \\Delta n_gRT = -1364.5 - 2.48 = -1367.0$ kJ/mol."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Energetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The standard molar entropies of $\\mathrm{N_2(g)}$, $\\mathrm{H_2(g)}$ and $\\mathrm{NH_3(g)}$ are 191.6, 130.7 and 192.5 $\\mathrm{J\\,K^{-1}\\,mol^{-1}}$. The standard entropy change of $\\mathrm{N_2(g) + 3H_2(g) \\to 2NH_3(g)}$ is",
+    "options": [
+      "$+198.7\\ \\mathrm{J\\,K^{-1}}$",
+      "$-129.8\\ \\mathrm{J\\,K^{-1}}$",
+      "$+62.7\\ \\mathrm{J\\,K^{-1}}$",
+      "$-198.7\\ \\mathrm{J\\,K^{-1}}$"
+    ],
+    "answer": 3,
+    "explanation": "$\\Delta S^\\circ = 2(192.5) - [191.6 + 3(130.7)] = 385.0 - 583.7 = -198.7\\ \\mathrm{J\\,K^{-1}}$; four gas moles become two, so entropy falls."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Energetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The standard enthalpy of formation of which of the following is NOT zero?",
+    "options": [
+      "$\\mathrm{O_3(g)}$",
+      "$\\mathrm{O_2(g)}$",
+      "C(graphite)",
+      "$\\mathrm{Br_2(l)}$"
+    ],
+    "answer": 0,
+    "explanation": "Only an element in its most stable form at 1 bar and 298 K has $\\Delta H_f^\\circ = 0$. Ozone is a less stable form of oxygen, so its enthalpy of formation is positive."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Energetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The enthalpy of combustion of glucose, $\\mathrm{C_6H_{12}O_6}$ (molar mass 180 g/mol), is $-2808$ kJ/mol. The mass of glucose that must be burnt to release 702 kJ of heat is",
+    "options": [
+      "90 g",
+      "22.5 g",
+      "180 g",
+      "45 g"
+    ],
+    "answer": 3,
+    "explanation": "Moles needed $= \\frac{702}{2808} = 0.25$ mol, so mass $= 0.25 \\times 180 = 45$ g."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Electrochemistry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The limiting molar conductivities of $\\mathrm{NH_4Cl}$, NaOH and NaCl are 130, 248 and 126 $\\mathrm{S\\,cm^2\\,mol^{-1}}$. The molar conductivity of 0.01 M $\\mathrm{NH_4OH}$ is $12.6\\ \\mathrm{S\\,cm^2\\,mol^{-1}}$. Its degree of dissociation is",
+    "options": [
+      "2.5%",
+      "9.7%",
+      "5.0%",
+      "50%"
+    ],
+    "answer": 2,
+    "explanation": "By Kohlrausch's law $\\Lambda^\\circ(\\mathrm{NH_4OH}) = 130 + 248 - 126 = 252$. Then $\\alpha = \\frac{12.6}{252} = 0.05 = 5.0\\%$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Electrochemistry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A platinum wire dips into a solution that is 0.1 M in $\\mathrm{Fe^{3+}}$ and 0.001 M in $\\mathrm{Fe^{2+}}$. Its reduction potential at 25 °C is ($E^\\circ(\\mathrm{Fe^{3+}/Fe^{2+}}) = +0.77$ V)",
+    "options": [
+      "$+0.888$ V",
+      "$+0.652$ V",
+      "$+0.829$ V",
+      "$+0.770$ V"
+    ],
+    "answer": 0,
+    "explanation": "$E = E^\\circ + 0.0591\\log\\frac{[\\mathrm{Fe^{3+}}]}{[\\mathrm{Fe^{2+}}]} = 0.77 + 0.0591 \\times 2 = +0.888$ V."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Electrochemistry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Given $E^\\circ(\\mathrm{Cu^{2+}/Cu}) = +0.34$ V and $E^\\circ(\\mathrm{Ag^+/Ag}) = +0.80$ V, the equilibrium constant at 25 °C of $\\mathrm{Cu(s) + 2Ag^+(aq) \\rightleftharpoons Cu^{2+}(aq) + 2Ag(s)}$ is about ($10^{0.57} = 3.7$)",
+    "options": [
+      "$6.1 \\times 10^{7}$",
+      "$2.7 \\times 10^{-16}$",
+      "$1.4 \\times 10^{31}$",
+      "$3.7 \\times 10^{15}$"
+    ],
+    "answer": 3,
+    "explanation": "$E^\\circ_{cell} = 0.80 - 0.34 = 0.46$ V and $n = 2$, so $\\log K = \\frac{2 \\times 0.46}{0.0591} = 15.57$ and $K = 3.7 \\times 10^{15}$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Electrochemistry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A current of 1.93 A is passed for 1000 s through silver nitrate solution, and all the silver is deposited evenly on one face, of area 10 $\\mathrm{cm^2}$, of a plate. The thickness of the silver layer is (Ag = 108, density of silver = 10.5 $\\mathrm{g\\,cm^{-3}}$, 1 F = 96500 C)",
+    "options": [
+      "0.206 cm",
+      "0.0103 cm",
+      "0.00206 cm",
+      "0.0206 cm"
+    ],
+    "answer": 3,
+    "explanation": "Charge $= 1930$ C $= 0.02$ F, which deposits $0.02 \\times 108 = 2.16$ g of Ag. Volume $= \\frac{2.16}{10.5} = 0.206\\ \\mathrm{cm^3}$, so thickness $= \\frac{0.206}{10} = 0.0206$ cm."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Electrochemistry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "An underground iron pipe is protected from rusting by joining it to a block of another metal, which corrodes instead of the iron. The most suitable metal for this block is",
+    "options": [
+      "Copper",
+      "Tin",
+      "Lead",
+      "Magnesium"
+    ],
+    "answer": 3,
+    "explanation": "The sacrificial anode must be oxidised more easily than iron, i.e. have a more negative reduction potential. Magnesium does; copper, tin and lead are less reactive than iron and would speed up its rusting."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Electrochemistry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Statement I: the limiting molar conductivity of a strong electrolyte such as KCl can be found by extrapolating a plot of $\\Lambda_m$ against $\\sqrt{c}$ to zero concentration. Statement II: the same extrapolation gives the limiting molar conductivity of acetic acid accurately. Which is correct?",
+    "options": [
+      "Both statements are true",
+      "Statement I is false, statement II is true",
+      "Both statements are false",
+      "Statement I is true, statement II is false"
+    ],
+    "answer": 3,
+    "explanation": "For a strong electrolyte $\\Lambda_m$ falls almost linearly with $\\sqrt{c}$. For a weak electrolyte $\\Lambda_m$ rises steeply at very low concentration, so its $\\Lambda^\\circ$ is found from Kohlrausch's law instead."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Electrochemistry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "While a lead storage battery is being recharged, the reaction at the electrode joined to the negative terminal of the charger is",
+    "options": [
+      "$\\mathrm{Pb + SO_4^{2-} \\to PbSO_4 + 2e^-}$",
+      "$\\mathrm{PbSO_4 + 2H_2O \\to PbO_2 + SO_4^{2-} + 4H^+ + 2e^-}$",
+      "$\\mathrm{PbSO_4 + 2e^- \\to Pb + SO_4^{2-}}$",
+      "$\\mathrm{PbO_2 + SO_4^{2-} + 4H^+ + 2e^- \\to PbSO_4 + 2H_2O}$"
+    ],
+    "answer": 2,
+    "explanation": "On charging, the cell reactions are reversed. The electrode joined to the negative terminal receives electrons, and lead sulphate on it is reduced back to spongy lead."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Electrochemistry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Aqueous potassium iodide is electrolysed between platinum electrodes. The products at the cathode and the anode are",
+    "options": [
+      "hydrogen at the cathode and iodine at the anode",
+      "potassium at the cathode and iodine at the anode",
+      "hydrogen at the cathode and oxygen at the anode",
+      "potassium at the cathode and oxygen at the anode"
+    ],
+    "answer": 0,
+    "explanation": "Water is reduced far more easily than $\\mathrm{K^+}$, giving $\\mathrm{H_2}$ (and $\\mathrm{OH^-}$). At the anode, $\\mathrm{I^-}$ is oxidised more easily than water, giving $\\mathrm{I_2}$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Electrochemistry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For the cell $\\mathrm{Zn\\,|\\,Zn^{2+}(0.1\\ M)\\,\\|\\,Cu^{2+}(0.01\\ M)\\,|\\,Cu}$ at 25 °C, $E^\\circ_{cell} = 1.10$ V. The Gibbs energy change of the cell reaction under these conditions is (1 F = 96500 C/mol)",
+    "options": [
+      "$-206.6$ kJ/mol",
+      "$-212.3$ kJ/mol",
+      "$-103.3$ kJ/mol",
+      "$-218.0$ kJ/mol"
+    ],
+    "answer": 0,
+    "explanation": "$E = 1.10 - \\frac{0.0591}{2}\\log\\frac{0.1}{0.01} = 1.0705$ V. $\\Delta G = -nFE = -2 \\times 96500 \\times 1.0705 = -206.6$ kJ/mol."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Electrochemistry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of the following metals can NOT be obtained by electrolysing an aqueous solution of one of its salts?",
+    "options": [
+      "Copper",
+      "Sodium",
+      "Silver",
+      "Nickel"
+    ],
+    "answer": 1,
+    "explanation": "$\\mathrm{Na^+}$ ($E^\\circ = -2.71$ V) is much harder to reduce than water, so hydrogen is set free at the cathode instead; sodium is made by electrolysing molten NaCl. Copper, silver and nickel are deposited from their aqueous salts."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Solutions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Liquids A and B form an ideal solution. At a certain temperature a solution with mole fraction of A = 0.25 has a total vapour pressure of 550 mmHg, and one with mole fraction of A = 0.50 has 600 mmHg. The vapour pressure of pure A at this temperature is",
+    "options": [
+      "500 mmHg",
+      "700 mmHg",
+      "600 mmHg",
+      "800 mmHg"
+    ],
+    "answer": 1,
+    "explanation": "$P = p_B^\\circ + (p_A^\\circ - p_B^\\circ)x_A$. From the two data, $p_A^\\circ - p_B^\\circ = \\frac{50}{0.25} = 200$ and $p_B^\\circ = 550 - 50 = 500$, so $p_A^\\circ = 700$ mmHg."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Solutions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The molar mass of NaCl worked out from the freezing-point depression of its dilute aqueous solution comes out as 32.5 g/mol. The degree of dissociation of NaCl in this solution is (Na = 23, Cl = 35.5)",
+    "options": [
+      "55.6%",
+      "80%",
+      "20%",
+      "90%"
+    ],
+    "answer": 1,
+    "explanation": "$i = \\frac{58.5}{32.5} = 1.8$. For $\\mathrm{NaCl \\to Na^+ + Cl^-}$, $i = 1 + \\alpha$, so $\\alpha = 0.8 = 80\\%$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Solutions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "100 mL of 0.1 M urea solution is mixed with 100 mL of 0.2 M glucose solution. The osmotic pressure of the mixture at 27 °C is about ($R = 0.0821$ L atm $\\mathrm{mol^{-1}\\,K^{-1}}$)",
+    "options": [
+      "7.39 atm",
+      "3.69 atm",
+      "1.23 atm",
+      "2.46 atm"
+    ],
+    "answer": 1,
+    "explanation": "Total solute $= 0.01 + 0.02 = 0.03$ mol in 0.2 L, i.e. 0.15 M. $\\pi = CRT = 0.15 \\times 0.0821 \\times 300 = 3.69$ atm."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Solutions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Assuming complete dissociation, the depression of freezing point of a 0.1 molal aqueous solution of $\\mathrm{Al_2(SO_4)_3}$ is how many times that of a 0.1 molal aqueous solution of urea?",
+    "options": [
+      "4",
+      "3",
+      "5",
+      "1"
+    ],
+    "answer": 2,
+    "explanation": "$\\mathrm{Al_2(SO_4)_3 \\to 2Al^{3+} + 3SO_4^{2-}}$ gives 5 particles ($i = 5$), while urea does not ionise ($i = 1$). $\\Delta T_f$ is proportional to $i \\times m$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Solutions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An aqueous solution of a non-volatile non-electrolyte boils at 100.26 °C at 1 atm. The same solution freezes at ($K_b = 0.52$, $K_f = 1.86\\ \\mathrm{K\\,kg\\,mol^{-1}}$ for water)",
+    "options": [
+      "$-0.26$ °C",
+      "$-0.93$ °C",
+      "$-0.47$ °C",
+      "$-1.86$ °C"
+    ],
+    "answer": 1,
+    "explanation": "Molality $= \\frac{0.26}{0.52} = 0.5$ m, so $\\Delta T_f = 1.86 \\times 0.5 = 0.93$ K and the solution freezes at $-0.93$ °C."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Solutions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "9 g of a non-volatile solute dissolved in 90 g of water lowers the vapour pressure of the water by 1%. Taking the relative lowering as equal to $\\frac{n_{solute}}{n_{water}}$ for this dilute solution, the molar mass of the solute is (H = 1, O = 16)",
+    "options": [
+      "180 g/mol",
+      "18 g/mol",
+      "1800 g/mol",
+      "90 g/mol"
+    ],
+    "answer": 0,
+    "explanation": "$n_{water} = \\frac{90}{18} = 5$ mol, so $n_{solute} = 0.01 \\times 5 = 0.05$ mol and $M = \\frac{9}{0.05} = 180$ g/mol."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Solutions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of the following liquid pairs shows a positive deviation from Raoult's law?",
+    "options": [
+      "Ethanol and water",
+      "Nitric acid and water",
+      "Acetone and chloroform",
+      "Benzene and toluene"
+    ],
+    "answer": 0,
+    "explanation": "Adding water breaks some of the hydrogen bonds between ethanol molecules, so the mixture escapes more easily and forms a minimum-boiling azeotrope. Nitric acid–water and acetone–chloroform show negative deviation; benzene–toluene is nearly ideal."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Solutions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Potassium ferricyanide, $\\mathrm{K_3[Fe(CN)_6]}$, is 50% dissociated in a certain aqueous solution. Its van't Hoff factor in this solution is",
+    "options": [
+      "2.5",
+      "2.0",
+      "4.0",
+      "1.5"
+    ],
+    "answer": 0,
+    "explanation": "One formula unit gives 4 ions ($\\mathrm{3K^+ + [Fe(CN)_6]^{3-}}$), so $i = 1 + (4 - 1)\\alpha = 1 + 3(0.5) = 2.5$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Solutions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Statement I: the relative lowering of vapour pressure of a dilute solution of a non-volatile solute depends on the chemical nature of the solute. Statement II: it equals the mole fraction of the solute. Which is correct?",
+    "options": [
+      "Statement I is false, statement II is true",
+      "Both statements are true",
+      "Statement I is true, statement II is false",
+      "Both statements are false"
+    ],
+    "answer": 0,
+    "explanation": "By Raoult's law $\\frac{p^\\circ - p}{p^\\circ} = x_{solute}$: it depends only on the number of solute particles, not on what they are, which makes it a colligative property."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Solutions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "2.5 g of a non-volatile non-electrolyte dissolved in 100 g of benzene raises its boiling point by 0.32 K. If $K_b$ of benzene is $2.53\\ \\mathrm{K\\,kg\\,mol^{-1}}$, the molar mass of the solute is about",
+    "options": [
+      "19.8 g/mol",
+      "99 g/mol",
+      "198 g/mol",
+      "396 g/mol"
+    ],
+    "answer": 2,
+    "explanation": "$M = \\frac{K_b \\times w \\times 1000}{\\Delta T_b \\times W} = \\frac{2.53 \\times 2.5 \\times 1000}{0.32 \\times 100} \\approx 198$ g/mol."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Surface Chemistry and Colloids",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "According to the Langmuir adsorption isotherm, the amount of gas adsorbed per gram of solid",
+    "options": [
+      "is independent of the pressure at low pressure and proportional to it at high pressure",
+      "goes on increasing in proportion to the pressure at all pressures",
+      "decreases as the pressure increases",
+      "is proportional to the pressure at low pressure and becomes nearly independent of pressure at high pressure"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{x}{m} = \\frac{ap}{1 + bp}$: when $bp \\ll 1$ it is about $ap$, and when $bp \\gg 1$ it levels off at $\\frac{a}{b}$ because the surface is covered by a single layer."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Surface Chemistry and Colloids",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In electrophoresis, the particles of a ferric hydroxide sol made by hydrolysing $\\mathrm{FeCl_3}$ in hot water move towards the",
+    "options": [
+      "anode, because they carry a negative charge",
+      "anode, because they carry a positive charge",
+      "cathode, because they carry a positive charge",
+      "cathode, because they carry a negative charge"
+    ],
+    "answer": 2,
+    "explanation": "The $\\mathrm{Fe(OH)_3}$ particles adsorb $\\mathrm{Fe^{3+}}$ ions from the solution, become positively charged, and so move to the negative electrode, the cathode."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Surface Chemistry and Colloids",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The flocculation (coagulation) values of two electrolytes X and Y for the same sol are 0.1 mmol/L and 50 mmol/L. Which statement is correct?",
+    "options": [
+      "X has the greater coagulating power, about 500 times that of Y",
+      "Y has the greater coagulating power, about 500 times that of X",
+      "X has the greater coagulating power, about 50 times that of Y",
+      "Both have the same coagulating power, since they act on the same sol"
+    ],
+    "answer": 0,
+    "explanation": "Coagulating power is inversely proportional to the flocculation value, so X is $\\frac{50}{0.1} = 500$ times as effective as Y."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Surface Chemistry and Colloids",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which pair of a substance and its type of colloid is NOT correctly matched?",
+    "options": [
+      "Cheese — gel (liquid dispersed in solid)",
+      "Smoke — aerosol (solid dispersed in gas)",
+      "Pumice stone — solid sol (solid dispersed in solid)",
+      "Milk — emulsion (liquid dispersed in liquid)"
+    ],
+    "answer": 2,
+    "explanation": "Pumice stone has gas bubbles trapped in solid, so it is a solid foam (gas in solid). Coloured gem glass is an example of a solid sol."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Surface Chemistry and Colloids",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which statement about enzyme catalysis is NOT correct?",
+    "options": [
+      "Each enzyme is highly specific for a particular reaction",
+      "Enzymes work best at an optimum pH",
+      "Enzymes are biological catalysts that are proteins",
+      "The activity of an enzyme keeps rising as the temperature is raised up to 100 °C"
+    ],
+    "answer": 3,
+    "explanation": "Enzymes show the greatest activity at an optimum temperature (about 37 °C in the human body); at much higher temperatures the protein is denatured and the activity is lost."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Surface Chemistry and Colloids",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In the Haber process for ammonia, iron is the catalyst and a small amount of molybdenum is added. The molybdenum acts as a",
+    "options": [
+      "catalytic poison",
+      "inhibitor",
+      "promoter",
+      "negative catalyst"
+    ],
+    "answer": 2,
+    "explanation": "Molybdenum is not a catalyst itself here, but it increases the activity of the iron catalyst; such a substance is called a promoter."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Surface Chemistry and Colloids",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Statement I: the extent of physical adsorption of a gas on a solid decreases as the temperature is raised. Statement II: the extent of chemisorption first increases and then decreases as the temperature is raised. Which is correct?",
+    "options": [
+      "Both statements are true",
+      "Statement I is true, statement II is false",
+      "Statement I is false, statement II is true",
+      "Both statements are false"
+    ],
+    "answer": 0,
+    "explanation": "Physisorption is exothermic and needs no activation, so heating lowers it. Chemisorption needs activation energy, so it first rises with temperature, then falls because it is also exothermic."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Surface Chemistry and Colloids",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The adsorption of a gas on charcoal obeys the Freundlich isotherm $\\frac{x}{m} = kp^{1/n}$. The value of $\\frac{x}{m}$ is 0.2 at 1 atm and 0.4 at 8 atm. The value of $\\frac{1}{n}$ is",
+    "options": [
+      "$\\frac{1}{3}$",
+      "$\\frac{1}{2}$",
+      "3",
+      "$\\frac{1}{4}$"
+    ],
+    "answer": 0,
+    "explanation": "Dividing the two results, $2 = 8^{1/n} = 2^{3/n}$, so $\\frac{3}{n} = 1$ and $\\frac{1}{n} = \\frac{1}{3}$ (with $k = 0.2$)."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Surface Chemistry and Colloids",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Colloidal sols of metals such as gold and platinum are usually prepared by",
+    "options": [
+      "Bredig's arc method",
+      "Peptisation",
+      "Dialysis",
+      "Double decomposition"
+    ],
+    "answer": 0,
+    "explanation": "An electric arc struck between metal electrodes under water vaporises the metal, which condenses into colloidal particles. Dialysis purifies sols; it does not make them."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Surface Chemistry and Colloids",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of the following is an example of homogeneous catalysis?",
+    "options": [
+      "Oxidation of $\\mathrm{SO_2}$ with $\\mathrm{V_2O_5}$ in the contact process",
+      "Synthesis of ammonia over iron in the Haber process",
+      "Hydrogenation of vegetable oil over finely divided nickel",
+      "Oxidation of $\\mathrm{SO_2}$ by $\\mathrm{O_2}$ with nitric oxide in the lead chamber process"
+    ],
+    "answer": 3,
+    "explanation": "In the lead chamber process the reactants and the catalyst (NO) are all gases, i.e. in one phase. The other three use solid catalysts with gaseous or liquid reactants, which is heterogeneous catalysis."
+  }
+]

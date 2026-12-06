@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "botany",
+    "topic": "Genetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Mendel found the garden pea well suited to his experiments mainly because",
+    "options": [
+      "Its flowers are unisexual, so no emasculation is needed before crossing",
+      "It is pollinated by insects, so hybrids form naturally in the field",
+      "It has many clearly contrasting characters and normally self-pollinates, yet can be cross-pollinated by hand",
+      "It has a long life cycle, so a single plant can be used for many years of crosses"
+    ],
+    "answer": 2,
+    "explanation": "The pea has sharply contrasting forms of several characters, bisexual flowers that self-pollinate in the bud, and a short life cycle, while artificial cross-pollination is easy."
+  },
+  {
+    "subject": "botany",
+    "topic": "Genetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In pea, tall ($T$) is dominant over dwarf ($t$). A $Tt$ plant is self-pollinated. Every tall plant of this F2 is then crossed with a dwarf plant, and all the seeds from these crosses are pooled. What fraction of the plants raised from the pooled seeds will be dwarf?",
+    "options": [
+      "1/3",
+      "1/6",
+      "1/4",
+      "1/2"
+    ],
+    "answer": 0,
+    "explanation": "Tall F2 plants are 1/3 $TT$ and 2/3 $Tt$. Crossed with $tt$, only the $Tt$ plants give dwarfs, half of their offspring, so the dwarf fraction is $\\frac{2}{3} \\times \\frac{1}{2} = \\frac{1}{3}$."
+  },
+  {
+    "subject": "botany",
+    "topic": "Genetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A cross between an F1 hybrid and either of its two parents is called a",
+    "options": [
+      "Reciprocal cross",
+      "Dihybrid cross",
+      "Self cross",
+      "Back cross"
+    ],
+    "answer": 3,
+    "explanation": "Crossing the F1 back to one of its parents is a back cross; when that parent is the homozygous recessive one, the back cross is also a test cross."
+  },
+  {
+    "subject": "botany",
+    "topic": "Genetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Consider two statements. I: In a diploid plant, the two alleles of every gene separate from each other when gametes are formed. II: Every pair of genes in a plant assorts independently of every other pair. Which option is correct?",
+    "options": [
+      "I is correct but II is not correct",
+      "Both I and II are correct",
+      "I is not correct but II is correct",
+      "Neither I nor II is correct"
+    ],
+    "answer": 0,
+    "explanation": "Segregation of the two alleles of a gene happens in every meiosis. Independent assortment holds only for genes on different chromosomes or far apart on one; linked genes do not assort independently."
+  },
+  {
+    "subject": "botany",
+    "topic": "Genetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two pea plants, both $RrYy$, are crossed and the genes assort independently. What fraction of the offspring is heterozygous for exactly one of the two genes?",
+    "options": [
+      "1/4",
+      "1/2",
+      "1/8",
+      "3/8"
+    ],
+    "answer": 1,
+    "explanation": "For each gene P(heterozygous) = 1/2 and P(homozygous) = 1/2. Exactly one heterozygous: $2 \\times \\frac{1}{2} \\times \\frac{1}{2} = \\frac{1}{2}$ (8 of the 16 boxes)."
+  },
+  {
+    "subject": "botany",
+    "topic": "Genetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A round, yellow-seeded F2 pea plant from Mendel's dihybrid cross is test-crossed with a wrinkled, green-seeded plant ($rryy$). Its offspring are round-yellow and round-green in equal numbers, with no wrinkled seeds. The genotype of the F2 plant is",
+    "options": [
+      "Heterozygous round and homozygous yellow",
+      "Heterozygous for both genes",
+      "Homozygous round and heterozygous yellow",
+      "Homozygous for both genes"
+    ],
+    "answer": 2,
+    "explanation": "No wrinkled offspring means the plant has no $r$ allele, so it is $RR$; a 1 : 1 split of yellow and green means it is $Yy$."
+  },
+  {
+    "subject": "botany",
+    "topic": "Genetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A plant $AaBb$ is crossed with a plant $Aabb$, where both genes show complete dominance and assort independently. The numbers of different genotypes and phenotypes among the offspring are",
+    "options": [
+      "9 genotypes and 4 phenotypes",
+      "6 genotypes and 4 phenotypes",
+      "6 genotypes and 6 phenotypes",
+      "4 genotypes and 4 phenotypes"
+    ],
+    "answer": 1,
+    "explanation": "Gene A ($Aa \\times Aa$) gives 3 genotypes and 2 phenotypes; gene B ($Bb \\times bb$) gives 2 genotypes and 2 phenotypes. So $3 \\times 2 = 6$ genotypes and $2 \\times 2 = 4$ phenotypes."
+  },
+  {
+    "subject": "botany",
+    "topic": "Genetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In pea, round ($R$) is dominant over wrinkled ($r$) and yellow ($Y$) over green ($y$). A plant $RrYy$ is crossed with $rrYy$. The ratio of round-yellow : round-green : wrinkled-yellow : wrinkled-green among the offspring is",
+    "options": [
+      "9 : 3 : 3 : 1",
+      "1 : 1 : 1 : 1",
+      "3 : 1 : 3 : 1",
+      "3 : 3 : 1 : 1"
+    ],
+    "answer": 2,
+    "explanation": "Seed shape gives 1/2 round and 1/2 wrinkled; colour gives 3/4 yellow and 1/4 green. Multiplying gives 3/8, 1/8, 3/8, 1/8, that is 3 : 1 : 3 : 1."
+  },
+  {
+    "subject": "botany",
+    "topic": "Genetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A plant heterozygous for four independently assorting genes ($AaBbCcDd$) is self-pollinated. What fraction of the offspring is homozygous (dominant or recessive) for all four genes?",
+    "options": [
+      "1/256",
+      "1/8",
+      "1/16",
+      "81/256"
+    ],
+    "answer": 2,
+    "explanation": "For each gene, half the offspring are homozygous ($AA$ or $aa$). For all four: $(\\frac{1}{2})^4 = \\frac{1}{16}$."
+  },
+  {
+    "subject": "botany",
+    "topic": "Genetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A pea plant $RrYy$ is self-pollinated and two of its seeds are picked at random. What is the probability that one of them is round-yellow and the other wrinkled-green, in either order?",
+    "options": [
+      "9/256",
+      "9/16",
+      "9/128",
+      "1/16"
+    ],
+    "answer": 2,
+    "explanation": "P(round-yellow) = 9/16 and P(wrinkled-green) = 1/16. Two orders are possible: $2 \\times \\frac{9}{16} \\times \\frac{1}{16} = \\frac{18}{256} = \\frac{9}{128}$."
+  },
+  {
+    "subject": "botany",
+    "topic": "Genetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In snapdragon, red ($RR$) and white ($rr$) give pink ($Rr$) hybrids. A red plant is crossed with a white one, the F1 is selfed, and then every F2 plant is selfed and the F3 seeds are pooled. What fraction of the F3 plants will be pink?",
+    "options": [
+      "1/2",
+      "3/8",
+      "1/8",
+      "1/4"
+    ],
+    "answer": 3,
+    "explanation": "Only the pink half of the F2 gives pink offspring, and only half of their offspring are pink: $\\frac{1}{2} \\times \\frac{1}{2} = \\frac{1}{4}$."
+  },
+  {
+    "subject": "botany",
+    "topic": "Genetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Both parents have blood group AB ($I^AI^B$). The blood groups expected among their children, and their ratio, are",
+    "options": [
+      "A, AB and B in the ratio 1 : 2 : 1",
+      "A and B only, in the ratio 1 : 1",
+      "A, AB, B and O in the ratio 1 : 1 : 1 : 1",
+      "All AB"
+    ],
+    "answer": 0,
+    "explanation": "Each parent gives $I^A$ or $I^B$, so the children are $I^AI^A$ (A), $I^AI^B$ (AB) and $I^BI^B$ (B) in 1 : 2 : 1; no $i$ allele is present, so O is impossible."
+  },
+  {
+    "subject": "botany",
+    "topic": "Genetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a plant with gametophytic self-incompatibility, a pollen grain cannot grow down a style that carries the same S allele as the pollen. A plant $S_1S_2$ is pollinated by a plant $S_2S_3$. The seeds formed will have the genotypes",
+    "options": [
+      "$S_1S_3$ and $S_2S_3$ only",
+      "$S_1S_2$ and $S_2S_3$ only",
+      "$S_1S_2$, $S_1S_3$, $S_2S_2$ and $S_2S_3$",
+      "No seed is formed, as the plants share $S_2$"
+    ],
+    "answer": 0,
+    "explanation": "Pollen carrying $S_2$ matches the style and fails; only $S_3$ pollen works, fertilising eggs carrying $S_1$ or $S_2$ to give $S_1S_3$ and $S_2S_3$."
+  },
+  {
+    "subject": "botany",
+    "topic": "Genetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In summer squash, fruits are disc-shaped when dominant alleles of both genes A and B are present, spherical when a dominant allele of only one of them is present, and elongated in $aabb$. A plant $AaBb$ is self-pollinated. What fraction of the offspring bears spherical fruits?",
+    "options": [
+      "9/16",
+      "1/16",
+      "3/8",
+      "3/16"
+    ],
+    "answer": 2,
+    "explanation": "This is the 9 : 6 : 1 ratio of duplicate genes with a cumulative effect. Spherical = $A\\_bb$ (3/16) + $aaB\\_$ (3/16) = 6/16 = 3/8."
+  },
+  {
+    "subject": "botany",
+    "topic": "Genetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In sweet pea, purple flowers appear only when dominant alleles of both genes C and P are present; all other plants are white. A purple $CcPp$ plant is test-crossed with a white $ccpp$ plant. The ratio of purple to white offspring is",
+    "options": [
+      "1 : 3",
+      "1 : 1",
+      "9 : 7",
+      "3 : 1"
+    ],
+    "answer": 0,
+    "explanation": "The test cross gives $CcPp$, $Ccpp$, $ccPp$ and $ccpp$ in equal numbers; only $CcPp$ is purple, so purple : white = 1 : 3."
+  },
+  {
+    "subject": "botany",
+    "topic": "Genetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In summer squash, the dominant allele $W$ makes the fruit white whatever the second gene is; in $ww$ plants, $Y$ gives yellow and $yy$ gives green fruit. A $WwYy$ plant is test-crossed with $wwyy$. The ratio white : yellow : green among the offspring is",
+    "options": [
+      "2 : 1 : 1",
+      "12 : 3 : 1",
+      "1 : 1 : 2",
+      "1 : 2 : 1"
+    ],
+    "answer": 0,
+    "explanation": "Half the offspring are $Ww$ and white. Of the $ww$ half, $Yy$ (yellow) and $yy$ (green) are equal, so the ratio is 2 : 1 : 1."
+  },
+  {
+    "subject": "botany",
+    "topic": "Genetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which F2 ratio is correctly matched with the kind of gene interaction that produces it?",
+    "options": [
+      "9 : 7, dominant epistasis",
+      "12 : 3 : 1, recessive epistasis",
+      "15 : 1, duplicate dominant genes",
+      "9 : 3 : 4, duplicate genes with cumulative effect"
+    ],
+    "answer": 2,
+    "explanation": "15 : 1 arises when a dominant allele of either of two genes gives the same effect. 9 : 7 is complementary genes, 12 : 3 : 1 dominant epistasis and 9 : 3 : 4 recessive epistasis."
+  },
+  {
+    "subject": "botany",
+    "topic": "Genetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a polygenic character with equal, additive genes, two extreme pure varieties are crossed and the F1 is selfed. Only 1 in 256 of the F2 plants is as extreme as one of the parents. The number of gene pairs involved and the number of phenotypic classes in the F2 are",
+    "options": [
+      "4 gene pairs; 9 phenotypic classes",
+      "8 gene pairs; 17 phenotypic classes",
+      "4 gene pairs; 16 phenotypic classes",
+      "2 gene pairs; 5 phenotypic classes"
+    ],
+    "answer": 0,
+    "explanation": "For n gene pairs one extreme is $(\\frac{1}{4})^n$ of the F2; $(\\frac{1}{4})^4 = \\frac{1}{256}$, so n = 4. The number of classes is $2n + 1 = 9$."
+  },
+  {
+    "subject": "botany",
+    "topic": "Genetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Kernel colour in wheat is controlled by three gene pairs, each dominant allele adding the same amount of red. In the F2 of $AABBCC \\times aabbcc$, what fraction of plants carries exactly three dominant alleles and so has the medium colour midway between the parents?",
+    "options": [
+      "1/64",
+      "3/32",
+      "15/64",
+      "5/16"
+    ],
+    "answer": 3,
+    "explanation": "Each F2 plant has six allele positions, each dominant with chance 1/2. Exactly three dominant: $\\binom{6}{3}/64 = 20/64 = 5/16$."
+  },
+  {
+    "subject": "botany",
+    "topic": "Genetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In maize, albino seedlings ($aa$) cannot make chlorophyll and die soon after their food reserve is used up. A green $Aa$ plant is self-pollinated. Among the green seedlings that survive, what fraction carries the albino allele?",
+    "options": [
+      "1/2",
+      "1/3",
+      "2/3",
+      "3/4"
+    ],
+    "answer": 2,
+    "explanation": "The seedlings are $AA$ : $Aa$ : $aa$ = 1 : 2 : 1; the $aa$ albinos die, so 2 of every 3 survivors are $Aa$."
+  },
+  {
+    "subject": "botany",
+    "topic": "Genetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A dominant allele $L$ gives a plant golden leaves but is lethal when homozygous. A separate, independently assorting gene has tall ($T$) dominant over dwarf ($t$). Two plants $LlTt$ are crossed. Among the offspring that survive, what fraction is golden and tall?",
+    "options": [
+      "9/16",
+      "1/2",
+      "3/8",
+      "1/4"
+    ],
+    "answer": 1,
+    "explanation": "Among survivors, golden ($Ll$) is 2/3 because $LL$ dies; tall is 3/4. So golden and tall = $\\frac{2}{3} \\times \\frac{3}{4} = \\frac{1}{2}$."
+  },
+  {
+    "subject": "botany",
+    "topic": "Genetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A plant that received $ABC$ from one parent and $abc$ from the other is test-crossed with $abc/abc$. The offspring are: ABC 390, abc 380, Abc 50, aBC 55, ABc 60, abC 55, AbC 5, aBc 5. Which gene lies in the middle of the three?",
+    "options": [
+      "A",
+      "C",
+      "B",
+      "It cannot be told without the map distances"
+    ],
+    "answer": 2,
+    "explanation": "The rarest classes, AbC and aBc, are the double crossovers. Compared with the parental ABC and abc, only the allele of B has switched, so B is the middle gene."
+  },
+  {
+    "subject": "botany",
+    "topic": "Genetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A plant $DEF/def$ is test-crossed and 1,000 offspring are classified: DEF 400, def 390, dEF 48, Def 42, DEf 52, deF 48, DeF 12, dEf 8. The map distance between the two outer genes, D and F, is",
+    "options": [
+      "19 map units",
+      "23 map units",
+      "21 map units",
+      "12 map units"
+    ],
+    "answer": 1,
+    "explanation": "E is the middle gene (DeF and dEf are the double crossovers). D-E = (48 + 42 + 12 + 8)/1000 = 11% and E-F = (52 + 48 + 12 + 8)/1000 = 12%, so D-F = 11 + 12 = 23 map units; counting D-F recombinants directly (19%) misses the double crossovers."
+  },
+  {
+    "subject": "botany",
+    "topic": "Genetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Four linked genes show these recombination frequencies: P-Q 12%, Q-R 4%, P-R 8%, P-S 3% and S-R 11%. The order of the genes on the chromosome is",
+    "options": [
+      "P - S - R - Q",
+      "S - P - Q - R",
+      "P - R - S - Q",
+      "S - P - R - Q"
+    ],
+    "answer": 3,
+    "explanation": "S-R (11) = S-P (3) + P-R (8), so P lies between S and R; P-Q (12) = P-R (8) + R-Q (4), so R lies between P and Q. The order is S-P-R-Q."
+  },
+  {
+    "subject": "botany",
+    "topic": "Genetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A plant received $AB$ from one parent and $ab$ from the other, the two genes being linked. This arrangement, with both dominant alleles on the same chromosome, is called the",
+    "options": [
+      "Repulsion (trans) phase",
+      "Coupling (cis) phase",
+      "Complete linkage",
+      "Independent assortment"
+    ],
+    "answer": 1,
+    "explanation": "When the two dominant alleles sit on one homologue and the two recessive alleles on the other, the genes are in coupling (cis) phase."
+  },
+  {
+    "subject": "botany",
+    "topic": "Genetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Two genes lie very far apart on the same long chromosome, so that one or more crossovers almost always occur between them. In a test cross of a plant heterozygous for both, the recombinant offspring will be about",
+    "options": [
+      "100%",
+      "50%",
+      "0%",
+      "25%"
+    ],
+    "answer": 1,
+    "explanation": "Multiple crossovers between distant genes make the recombinant and parental gametes about equal, so recombination tops out near 50% and the genes behave as if unlinked."
+  },
+  {
+    "subject": "botany",
+    "topic": "Genetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A plant $AB/ab$ is test-crossed with $ab/ab$. If the genes A and B show complete linkage, the offspring will be",
+    "options": [
+      "$AaBb$, $Aabb$, $aaBb$ and $aabb$ in equal numbers",
+      "Only $AaBb$ and $aabb$, in the ratio 1 : 1",
+      "$AaBb$, $Aabb$, $aaBb$ and $aabb$ in the ratio 9 : 3 : 3 : 1",
+      "Only $AaBb$"
+    ],
+    "answer": 1,
+    "explanation": "With no crossing over the plant forms only the parental gametes AB and ab in equal numbers, so the test cross gives only the two parental types, 1 : 1."
+  },
+  {
+    "subject": "botany",
+    "topic": "Genetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Genes A, B and C lie in that order, with A-B 10 map units and B-C 15 map units apart. The interference in this region is 0.6. Among 2,000 offspring of a three-point test cross, how many double crossovers are expected?",
+    "options": [
+      "12",
+      "30",
+      "18",
+      "6"
+    ],
+    "answer": 0,
+    "explanation": "Expected without interference: $0.10 \\times 0.15 \\times 2000 = 30$. Coefficient of coincidence = 1 - 0.6 = 0.4, so $30 \\times 0.4 = 12$."
+  },
+  {
+    "subject": "botany",
+    "topic": "Genetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A plant received $Ab$ from its mother and $aB$ from its father. Genes A and B are 16 map units apart. What percentage of its gametes will carry the same combination, $Ab$, that it received from its mother?",
+    "options": [
+      "42%",
+      "8%",
+      "16%",
+      "84%"
+    ],
+    "answer": 0,
+    "explanation": "Recombinant gametes (AB and ab) are 16% in all, so parental gametes are 84%, split equally between Ab and aB: 42% each."
+  },
+  {
+    "subject": "botany",
+    "topic": "Genetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The worker and queen honey bees have 32 chromosomes in their body cells. A male honey bee (drone) has",
+    "options": [
+      "32 chromosomes, the same as the female",
+      "31 chromosomes, because it lacks a Y chromosome",
+      "48 chromosomes, because it is triploid",
+      "16 chromosomes, because it develops from an unfertilised egg"
+    ],
+    "answer": 3,
+    "explanation": "Honey bees show haplodiploidy: fertilised eggs give diploid females and unfertilised eggs give haploid males with 16 chromosomes."
+  },
+  {
+    "subject": "botany",
+    "topic": "Genetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In Drosophila, sex depends on the ratio of X chromosomes to sets of autosomes (X/A): 1.0 gives a female and 0.5 a male. A fly has two X chromosomes and three sets of autosomes. It will develop as",
+    "options": [
+      "A normal female",
+      "A normal male",
+      "A metafemale (superfemale)",
+      "An intersex"
+    ],
+    "answer": 3,
+    "explanation": "X/A = 2/3 = 0.67, which lies between 0.5 and 1.0, so the fly is an intersex (Bridges' genic balance theory)."
+  },
+  {
+    "subject": "botany",
+    "topic": "Genetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A haemophilic man marries a woman with normal blood clotting whose father was haemophilic. What is the probability that a daughter of this couple is haemophilic?",
+    "options": [
+      "0",
+      "1/2",
+      "1/4",
+      "1"
+    ],
+    "answer": 1,
+    "explanation": "The woman is a carrier ($X^HX^h$) and every daughter gets $X^h$ from her father. Half get $X^h$ from the mother too, so half the daughters are haemophilic."
+  },
+  {
+    "subject": "botany",
+    "topic": "Genetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A gene located on the part of the Y chromosome that has no counterpart on the X chromosome is passed on",
+    "options": [
+      "From a mother to all her sons",
+      "From a father to all his sons, and never to his daughters",
+      "From a father to all his daughters",
+      "Equally to sons and daughters of an affected father"
+    ],
+    "answer": 1,
+    "explanation": "Such holandric genes travel only with the Y chromosome, which a father gives to every son and to no daughter."
+  },
+  {
+    "subject": "botany",
+    "topic": "Genetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Cytoplasmic male sterility, used widely in producing hybrid seed of maize and rice, is caused by genes in the",
+    "options": [
+      "Nucleus, and it forces the plants to self-pollinate",
+      "Mitochondria, and it saves plant breeders the work of emasculating flowers",
+      "Chloroplasts, and it increases photosynthesis in the hybrid",
+      "Y chromosome, and it is passed only through the pollen"
+    ],
+    "answer": 1,
+    "explanation": "The sterility factor lies in the mitochondrial genome and passes through the egg cytoplasm; male-sterile female lines need no hand emasculation."
+  },
+  {
+    "subject": "botany",
+    "topic": "Genetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Reciprocal crosses between two pure lines of a plant give F1 offspring that always resemble the female parent for a certain character. This suggests that the character is",
+    "options": [
+      "Controlled by two completely linked nuclear genes",
+      "Inherited through the cytoplasm (extranuclear inheritance)",
+      "Showing incomplete dominance",
+      "Controlled by an autosomal recessive gene"
+    ],
+    "answer": 1,
+    "explanation": "Nuclear genes give the same F1 whichever way the cross is made; a result that follows the mother points to genes in the egg cytoplasm, such as plastid or mitochondrial genes."
+  },
+  {
+    "subject": "botany",
+    "topic": "Genetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A chromosome segment breaks off at two points and rejoins after turning through 180°, so the order of genes in it is reversed. This change is called",
+    "options": [
+      "Translocation",
+      "Inversion",
+      "Duplication",
+      "Deletion"
+    ],
+    "answer": 1,
+    "explanation": "Reversal of a segment within the same chromosome is an inversion; no genetic material is gained or lost."
+  },
+  {
+    "subject": "botany",
+    "topic": "Genetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A mutation changes the codon GGU to GGC in an mRNA. Both codons code for glycine, so the protein is unchanged. Such a mutation is called a",
+    "options": [
+      "Missense mutation",
+      "Nonsense mutation",
+      "Frame-shift mutation",
+      "Silent (same-sense) mutation"
+    ],
+    "answer": 3,
+    "explanation": "Because the genetic code is degenerate, a change in the third base often gives a codon for the same amino acid; this is a silent mutation."
+  },
+  {
+    "subject": "botany",
+    "topic": "Genetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In the coding region of a gene, three adjacent base pairs that make up exactly one codon (not the start or stop codon) are deleted. The protein made from the mutant gene will most likely",
+    "options": [
+      "Have every amino acid after the deletion changed",
+      "Stop at the point of the deletion",
+      "Be one amino acid longer",
+      "Lack one amino acid, with the rest of the sequence unchanged"
+    ],
+    "answer": 3,
+    "explanation": "Removing a whole codon keeps the reading frame intact, so only the one amino acid is lost; a frame shift needs a deletion that is not a multiple of three."
+  },
+  {
+    "subject": "botany",
+    "topic": "Genetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Nitrous acid ($\\mathrm{HNO_2}$) acts as a chemical mutagen mainly because it",
+    "options": [
+      "Removes amino groups from bases, for example turning cytosine into uracil",
+      "Joins adjacent thymines into dimers",
+      "Slips between stacked bases and causes frame shifts",
+      "Breaks chromosomes by ionising atoms, like X-rays"
+    ],
+    "answer": 0,
+    "explanation": "Nitrous acid causes oxidative deamination; deaminated cytosine becomes uracil, which pairs with adenine, giving a C-G to T-A change."
+  },
+  {
+    "subject": "botany",
+    "topic": "Genetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Ultraviolet rays, a non-ionising radiation, damage DNA mainly by",
+    "options": [
+      "Replacing thymine by its analogue 5-bromouracil",
+      "Removing amino groups from cytosine",
+      "Breaking the sugar into two parts",
+      "Joining adjacent thymine bases on a strand into dimers"
+    ],
+    "answer": 3,
+    "explanation": "UV light links neighbouring pyrimidines, chiefly thymines, into dimers that distort the helix and disturb replication."
+  },
+  {
+    "subject": "botany",
+    "topic": "Genetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A diploid plant species has $2n = 16$. The chromosome numbers of a monosomic plant and a tetrasomic plant of this species are, respectively,",
+    "options": [
+      "8 and 32",
+      "15 and 18",
+      "14 and 17",
+      "15 and 17"
+    ],
+    "answer": 1,
+    "explanation": "A monosomic lacks one chromosome ($2n - 1 = 15$); a tetrasomic has one chromosome four times, that is two extra ($2n + 2 = 18$)."
+  },
+  {
+    "subject": "botany",
+    "topic": "Genetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Bread wheat (Triticum aestivum) is an allohexaploid with the genomes AABBDD. Its D genome came from the wild grass",
+    "options": [
+      "Secale cereale (rye)",
+      "Aegilops tauschii (Aegilops squarrosa)",
+      "Triticum monococcum (einkorn)",
+      "Zea mays (maize)"
+    ],
+    "answer": 1,
+    "explanation": "Bread wheat arose when tetraploid wheat (AABB) hybridised with the diploid goat grass Aegilops tauschii (DD) and the hybrid doubled its chromosomes."
+  },
+  {
+    "subject": "botany",
+    "topic": "Genetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about polyploidy in plants is NOT correct?",
+    "options": [
+      "Autopolyploids often have larger cells, leaves, flowers and fruits",
+      "Colchicine is used to induce polyploidy by stopping spindle formation",
+      "Polyploidy always makes plants smaller and weaker than their diploid relatives",
+      "Doubling the chromosomes of a sterile interspecific hybrid can make it fertile"
+    ],
+    "answer": 2,
+    "explanation": "Polyploids are often larger and more vigorous (the gigas effect), which is why polyploidy is used in breeding; the other three statements are true."
+  },
+  {
+    "subject": "botany",
+    "topic": "Genetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Species X ($2n = 14$) is crossed with species Y ($2n = 20$). The sterile hybrid has its chromosome number doubled to give a fertile amphidiploid. How many bivalents are formed at metaphase I of meiosis in the amphidiploid?",
+    "options": [
+      "34",
+      "17",
+      "10",
+      "7"
+    ],
+    "answer": 1,
+    "explanation": "The hybrid has 7 + 10 = 17 unpaired chromosomes; after doubling it has 34, that is two copies of each, which pair as 17 bivalents."
+  },
+  {
+    "subject": "botany",
+    "topic": "Genetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A couple, both with normal colour vision, have a colour-blind son. From which parent did the son receive the allele for colour blindness?",
+    "options": [
+      "His father, through the Y chromosome",
+      "His father, through the X chromosome",
+      "Either parent with equal chance",
+      "His mother, who is a carrier"
+    ],
+    "answer": 3,
+    "explanation": "A son gets his only X chromosome from his mother and the Y from his father, so the X-linked allele must have come from his mother, a carrier with normal vision."
+  },
+  {
+    "subject": "botany",
+    "topic": "Genetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which chromosomal change is correctly described?",
+    "options": [
+      "Deletion: a segment is present twice on the chromosome",
+      "Translocation: a segment moves to a non-homologous chromosome",
+      "Duplication: a segment is turned through 180°",
+      "Inversion: a segment is lost from the chromosome"
+    ],
+    "answer": 1,
+    "explanation": "Translocation transfers a segment to a non-homologous chromosome; deletion loses a segment, duplication repeats one and inversion reverses one."
+  },
+  {
+    "subject": "botany",
+    "topic": "Genetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about Mendel's monohybrid F2 between pure tall and pure dwarf peas is NOT correct?",
+    "options": [
+      "All the tall plants in the F2 are homozygous",
+      "One quarter of the F2 plants are dwarf",
+      "The phenotypic ratio is 3 : 1",
+      "The dwarf plants breed true when self-pollinated"
+    ],
+    "answer": 0,
+    "explanation": "Two out of every three tall F2 plants are $Tt$, so not all tall plants are homozygous; the dwarfs are $tt$ and breed true."
+  },
+  {
+    "subject": "botany",
+    "topic": "Genetics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of the following base changes in DNA is a transversion?",
+    "options": [
+      "Adenine replaced by guanine",
+      "Cytosine replaced by thymine",
+      "Guanine replaced by adenine",
+      "Adenine replaced by thymine"
+    ],
+    "answer": 3,
+    "explanation": "A transversion replaces a purine by a pyrimidine or the reverse; A (purine) to T (pyrimidine) is one, while the other three swap like for like (transitions)."
+  },
+  {
+    "subject": "botany",
+    "topic": "Molecular Biology",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In the Hershey-Chase experiment, bacteria were infected with phages whose protein coats were labelled with ${}^{35}\\mathrm{S}$, then blended and centrifuged. The radioactivity was found",
+    "options": [
+      "Mostly in the supernatant, with the empty phage coats",
+      "Mostly in the bacterial pellet",
+      "Mostly in the progeny phages released later",
+      "Equally in the pellet and the supernatant"
+    ],
+    "answer": 0,
+    "explanation": "Sulphur labels protein, and the protein coat stays outside the cell; blending strips the coats off and they remain in the supernatant, showing that protein does not enter the bacterium."
+  },
+  {
+    "subject": "botany",
+    "topic": "Molecular Biology",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "E. coli cells whose DNA contains only light nitrogen (${}^{14}\\mathrm{N}$) are moved to a medium containing only heavy nitrogen (${}^{15}\\mathrm{N}$) and allowed to replicate twice. Assuming semiconservative replication, what fraction of the DNA molecules is fully heavy?",
+    "options": [
+      "1/2",
+      "1/4",
+      "3/4",
+      "0"
+    ],
+    "answer": 0,
+    "explanation": "After one round all molecules are hybrid (one light, one heavy strand). In the second round each hybrid gives one hybrid and one fully heavy molecule, so half are fully heavy."
+  },
+  {
+    "subject": "botany",
+    "topic": "Molecular Biology",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In one strand of a double-stranded DNA molecule the ratio $\\frac{A+T}{G+C}$ is 0.4. The value of this ratio for the whole double-stranded molecule is",
+    "options": [
+      "2.5",
+      "1.0",
+      "0.4",
+      "0.2"
+    ],
+    "answer": 2,
+    "explanation": "A pairs with T and G with C, so the complementary strand has the same A + T and G + C totals; the ratio stays 0.4 for the other strand and for the whole molecule."
+  },
+  {
+    "subject": "botany",
+    "topic": "Molecular Biology",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Methionine has one codon, while leucine and arginine have six codons each. How many different mRNA sequences could code for the tripeptide Met-Leu-Arg, not counting the stop codon?",
+    "options": [
+      "18",
+      "13",
+      "216",
+      "36"
+    ],
+    "answer": 3,
+    "explanation": "Each position may use any of its codons independently: $1 \\times 6 \\times 6 = 36$ sequences."
+  },
+  {
+    "subject": "botany",
+    "topic": "Molecular Biology",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of the following is NOT a property of the genetic code?",
+    "options": [
+      "It is a triplet code",
+      "It is degenerate",
+      "It is overlapping, so each base is read as part of three neighbouring codons",
+      "It is nearly universal"
+    ],
+    "answer": 2,
+    "explanation": "The code is non-overlapping: each base belongs to only one codon in a reading frame. It is triplet, degenerate and almost universal."
+  },
+  {
+    "subject": "botany",
+    "topic": "Molecular Biology",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a transcription unit, the promoter lies",
+    "options": [
+      "Towards the 5' end of the coding strand, upstream of the structural gene",
+      "Towards the 3' end of the coding strand, downstream of the structural gene",
+      "Inside the first intron of the gene",
+      "On the mRNA, just before the start codon"
+    ],
+    "answer": 0,
+    "explanation": "By convention the promoter is placed upstream, at the 5' end of the coding strand; the terminator lies downstream at the 3' end."
+  },
+  {
+    "subject": "botany",
+    "topic": "Molecular Biology",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In bacteria, the rho ($\\rho$) factor takes part in transcription by",
+    "options": [
+      "Recognising the promoter so that transcription can start",
+      "Joining exons after introns are removed",
+      "Helping RNA polymerase stop transcription at certain terminators",
+      "Adding the poly-A tail to the mRNA"
+    ],
+    "answer": 2,
+    "explanation": "The sigma factor starts transcription and the rho factor helps end it; bacterial mRNA is neither spliced nor polyadenylated in the eukaryotic way."
+  },
+  {
+    "subject": "botany",
+    "topic": "Molecular Biology",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In eukaryotes, the introns of a primary transcript are removed and the exons joined by",
+    "options": [
+      "Spliceosomes, made of small nuclear RNAs and proteins",
+      "Ribosomes in the cytoplasm",
+      "RNA polymerase III",
+      "Restriction endonucleases"
+    ],
+    "answer": 0,
+    "explanation": "Splicing happens in the nucleus on spliceosomes, which are built of snRNPs (small nuclear ribonucleoproteins)."
+  },
+  {
+    "subject": "botany",
+    "topic": "Molecular Biology",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The lac operon of E. coli is transcribed at its highest rate when the medium contains",
+    "options": [
+      "Lactose but no glucose",
+      "Glucose but no lactose",
+      "Both glucose and lactose",
+      "Neither glucose nor lactose"
+    ],
+    "answer": 0,
+    "explanation": "Lactose (as allolactose) removes the repressor, and in the absence of glucose the cAMP-CAP complex strongly promotes transcription; glucose lowers cAMP and keeps the rate low."
+  },
+  {
+    "subject": "botany",
+    "topic": "Molecular Biology",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In the lac operon of E. coli, the enzyme transacetylase is coded by the gene",
+    "options": [
+      "lacZ",
+      "lacY",
+      "lacI",
+      "lacA"
+    ],
+    "answer": 3,
+    "explanation": "lacZ codes for $\\beta$-galactosidase, lacY for permease and lacA for transacetylase; lacI codes for the repressor."
+  },
+  {
+    "subject": "botany",
+    "topic": "Molecular Biology",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "DNA polymerase can remove a wrongly paired nucleotide that it has just added. This proofreading depends on its",
+    "options": [
+      "5' to 3' polymerase activity",
+      "Ligase activity",
+      "3' to 5' exonuclease activity",
+      "Primase activity"
+    ],
+    "answer": 2,
+    "explanation": "While building a strand 5' to 3', the polymerase can step back and cut off the last nucleotide from the 3' end; this 3' to 5' exonuclease action keeps errors very low."
+  },
+  {
+    "subject": "botany",
+    "topic": "Molecular Biology",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A double-stranded DNA fragment of 500 base pairs has 1,300 hydrogen bonds between its two strands. How many of its base pairs are G-C pairs?",
+    "options": [
+      "200",
+      "300",
+      "650",
+      "433"
+    ],
+    "answer": 1,
+    "explanation": "With x A-T pairs (2 bonds) and y G-C pairs (3 bonds): x + y = 500 and 2x + 3y = 1300, giving y = 1300 - 1000 = 300."
+  },
+  {
+    "subject": "botany",
+    "topic": "Molecular Biology",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A tRNA has the anticodon 3'-UAC-5'. Which amino acid does it carry? (AUG codes for methionine, UAC for tyrosine, CAU for histidine and GUA for valine.)",
+    "options": [
+      "Tyrosine",
+      "Methionine",
+      "Histidine",
+      "Valine"
+    ],
+    "answer": 1,
+    "explanation": "Anticodon 3'-UAC-5' pairs with the codon 5'-AUG-3', which codes for methionine."
+  },
+  {
+    "subject": "botany",
+    "topic": "Molecular Biology",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "An mRNA reads 5'-AUG UUC UGG AAA UAA-3' and codes for a short peptide. A mutation changes its 9th base from G to A. How many amino acids will the mutant peptide contain?",
+    "options": [
+      "2",
+      "4",
+      "3",
+      "1"
+    ],
+    "answer": 0,
+    "explanation": "The original peptide has 4 amino acids (Met-Phe-Trp-Lys). The change turns the third codon UGG into UGA, a stop codon, so only Met-Phe, 2 amino acids, are made: a nonsense mutation."
+  },
+  {
+    "subject": "botany",
+    "topic": "Molecular Biology",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which statement about transcription is NOT correct?",
+    "options": [
+      "The RNA is made in the 5' to 3' direction",
+      "RNA polymerase needs a short primer before it can start an RNA chain",
+      "Only one strand of the DNA serves as the template for a given gene",
+      "Uracil is placed opposite adenine of the template"
+    ],
+    "answer": 1,
+    "explanation": "Unlike DNA polymerase, RNA polymerase starts a chain on its own without a primer; the other statements are true."
+  },
+  {
+    "subject": "botany",
+    "topic": "Biotechnology",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In the name of the restriction enzyme HindIII, the letters 'Hin' stand for the bacterium",
+    "options": [
+      "Escherichia coli",
+      "Bacillus amyloliquefaciens",
+      "Thermus aquaticus",
+      "Haemophilus influenzae"
+    ],
+    "answer": 3,
+    "explanation": "Restriction enzymes are named from their source: the first letter is the genus and the next two the species, so Hin is Haemophilus influenzae, and d the strain."
+  },
+  {
+    "subject": "botany",
+    "topic": "Biotechnology",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which restriction enzyme cuts both strands at the centre of its recognition site and so produces blunt ends?",
+    "options": [
+      "EcoRI",
+      "BamHI",
+      "SmaI",
+      "HindIII"
+    ],
+    "answer": 2,
+    "explanation": "SmaI cuts CCC^GGG in the middle on both strands, leaving blunt ends; EcoRI, BamHI and HindIII cut off-centre and leave sticky ends."
+  },
+  {
+    "subject": "botany",
+    "topic": "Biotechnology",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A circular plasmid and a linear DNA molecule are each cut completely by the same restriction enzyme, and each gives 4 fragments. The numbers of recognition sites in the plasmid and in the linear DNA are, respectively,",
+    "options": [
+      "4 and 3",
+      "4 and 4",
+      "3 and 4",
+      "4 and 5"
+    ],
+    "answer": 0,
+    "explanation": "A circle cut at n sites gives n fragments, while a line cut at n sites gives n + 1. So the plasmid has 4 sites and the linear DNA 3."
+  },
+  {
+    "subject": "botany",
+    "topic": "Biotechnology",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A circular plasmid is 6.0 kb long. Measured clockwise from its single EcoRI site, it has a single BamHI site at 1.5 kb and a single HindIII site at 4.0 kb. When it is cut with BamHI and HindIII together, the fragments obtained are",
+    "options": [
+      "1.5 kb and 4.5 kb",
+      "1.5 kb, 2.5 kb and 2.0 kb",
+      "4.0 kb and 2.0 kb",
+      "2.5 kb and 3.5 kb"
+    ],
+    "answer": 3,
+    "explanation": "Two cuts in a circle give two fragments: from 1.5 to 4.0 kb is 2.5 kb, and the rest of the circle is 6.0 - 2.5 = 3.5 kb. EcoRI does not cut here."
+  },
+  {
+    "subject": "botany",
+    "topic": "Biotechnology",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A PCR is started with one double-stranded DNA molecule and runs for 5 cycles, every cycle doubling the DNA. How many primer molecules are built into new DNA strands by the end?",
+    "options": [
+      "32",
+      "64",
+      "31",
+      "62"
+    ],
+    "answer": 3,
+    "explanation": "After 5 cycles there are $2^5 = 32$ molecules, that is 64 strands, of which 2 are the original strands. Each of the 62 new strands begins with one primer."
+  },
+  {
+    "subject": "botany",
+    "topic": "Biotechnology",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In each cycle of the polymerase chain reaction, the usual temperatures for denaturation, annealing of primers and extension are, respectively, about",
+    "options": [
+      "55 °C, 94 °C and 72 °C",
+      "94 °C, 55 °C and 72 °C",
+      "72 °C, 55 °C and 94 °C",
+      "94 °C, 72 °C and 37 °C"
+    ],
+    "answer": 1,
+    "explanation": "The strands are separated near 94 °C, primers bind at about 50-60 °C, and Taq polymerase extends them best at about 72 °C."
+  },
+  {
+    "subject": "botany",
+    "topic": "Biotechnology",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Agarose, the gel used to separate DNA fragments by electrophoresis, is a polysaccharide obtained from",
+    "options": [
+      "Seaweeds (red algae)",
+      "Bacterial cell walls",
+      "Fungal hyphae",
+      "Cotton fibres"
+    ],
+    "answer": 0,
+    "explanation": "Agarose is a purified fraction of agar, which comes from red seaweeds such as Gelidium and Gracilaria."
+  },
+  {
+    "subject": "botany",
+    "topic": "Biotechnology",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which method of bringing DNA into cells is correctly described?",
+    "options": [
+      "Electroporation: short electric pulses open temporary pores in the cell membrane",
+      "Microinjection: cells are bombarded with DNA-coated gold particles",
+      "Biolistics: DNA is injected through a fine glass needle into the nucleus",
+      "Heat shock: DNA is carried into cells by a disarmed virus"
+    ],
+    "answer": 0,
+    "explanation": "Electroporation uses electric pulses; microinjection uses a fine needle, biolistics shoots DNA-coated gold or tungsten particles, and heat shock follows calcium chloride treatment."
+  },
+  {
+    "subject": "botany",
+    "topic": "Biotechnology",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A good cloning vector should have only one recognition site for the restriction enzyme to be used, because",
+    "options": [
+      "A single site makes the vector replicate many times faster",
+      "Ligase can seal only one cut in a DNA molecule",
+      "Restriction enzymes cannot cut a molecule more than once",
+      "Several sites would cut the vector into many fragments, so it could not be rejoined into one working vector"
+    ],
+    "answer": 3,
+    "explanation": "With a single site the vector simply opens at one point to accept the insert; extra sites would chop it into pieces and lose essential parts such as ori or markers."
+  },
+  {
+    "subject": "botany",
+    "topic": "Biotechnology",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In Bt cotton, the toxins coded by the genes cryIAc and cryIIAb protect the plant against",
+    "options": [
+      "Aphids",
+      "Root-knot nematodes",
+      "Fungal wilt",
+      "Cotton bollworms"
+    ],
+    "answer": 3,
+    "explanation": "The proteins of cryIAc and cryIIAb kill lepidopteran larvae such as the cotton bollworm; cryIAb is used against the corn borer in maize."
+  },
+  {
+    "subject": "botany",
+    "topic": "Biotechnology",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Biopiracy means",
+    "options": [
+      "The illegal hunting of endangered animals in national parks",
+      "The use of a country's bio-resources or traditional knowledge by others without proper permission or compensation",
+      "The release of untested genetically modified crops into fields",
+      "The spread of crop diseases from one country to another through trade"
+    ],
+    "answer": 1,
+    "explanation": "Patenting or exploiting plants and traditional knowledge (for example of neem, turmeric or basmati rice) without authorisation or fair payment to the people concerned is biopiracy."
+  },
+  {
+    "subject": "botany",
+    "topic": "Biotechnology",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Consider two statements. I: Insect-resistant transgenic crops can reduce the amount of chemical pesticide sprayed. II: Transgenic crops need no biosafety testing before release because the introduced genes come from living organisms. Which option is correct?",
+    "options": [
+      "Both I and II are correct",
+      "I is not correct but II is correct",
+      "I is correct but II is not correct",
+      "Neither I nor II is correct"
+    ],
+    "answer": 2,
+    "explanation": "Bt crops make their own toxin and need less spraying, but every genetically modified organism must be tested for safety to people and the environment before release."
+  },
+  {
+    "subject": "botany",
+    "topic": "Biotechnology",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In recombinant DNA work, the vector and the foreign DNA are usually cut with the same restriction enzyme because",
+    "options": [
+      "A single enzyme can also join the fragments afterwards",
+      "This gives both of them complementary sticky ends that can pair and then be sealed by ligase",
+      "Different enzymes would destroy the antibiotic-resistance genes",
+      "Only one enzyme can be active in a test tube at a time"
+    ],
+    "answer": 1,
+    "explanation": "Cuts made by the same enzyme leave matching single-stranded overhangs, so the insert and the vector anneal and DNA ligase seals the joints."
+  },
+  {
+    "subject": "botany",
+    "topic": "Applied Botany",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In tissue culture, the formation of embryo-like structures directly from somatic (body) cells, rather than from a zygote, is called",
+    "options": [
+      "Organogenesis",
+      "Parthenocarpy",
+      "Apomixis by polyembryony",
+      "Somatic embryogenesis"
+    ],
+    "answer": 3,
+    "explanation": "Somatic embryos arise from body cells in culture and pass through stages like a zygotic embryo; organogenesis gives shoots or roots, not embryos."
+  },
+  {
+    "subject": "botany",
+    "topic": "Applied Botany",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Plant breeders value anther (pollen) culture because haploid plants obtained from it",
+    "options": [
+      "Are always larger and higher yielding than diploids",
+      "Are naturally fertile and need no further treatment",
+      "Carry two different sets of chromosomes from both parents",
+      "Give completely homozygous lines in one step when their chromosomes are doubled"
+    ],
+    "answer": 3,
+    "explanation": "Doubling the single set of a haploid gives a doubled haploid homozygous at every locus, saving the many generations of selfing otherwise needed for a pure line."
+  },
+  {
+    "subject": "botany",
+    "topic": "Applied Botany",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In some wide crosses the hybrid embryo starts to form but dies because the endosperm fails. Removing such an embryo early and growing it on a nutrient medium is called",
+    "options": [
+      "Meristem culture",
+      "Protoplast fusion",
+      "Embryo rescue (embryo culture)",
+      "Micrografting"
+    ],
+    "answer": 2,
+    "explanation": "Embryo rescue saves hybrid embryos that would abort in the seed, allowing hybrids between distant species to be raised."
+  },
+  {
+    "subject": "botany",
+    "topic": "Applied Botany",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A cybrid is formed when",
+    "options": [
+      "A whole protoplast fuses with a protoplast whose nucleus has been removed, so the product has one nucleus but mixed cytoplasm",
+      "Two complete protoplasts of different species fuse, nuclei and all",
+      "Pollen of one species fertilises the egg of another",
+      "A callus is treated with colchicine"
+    ],
+    "answer": 0,
+    "explanation": "In a cytoplasmic hybrid the nucleus of only one parent remains, but cytoplasmic organelles of both parents are present; it is used, for example, to transfer cytoplasmic male sterility."
+  },
+  {
+    "subject": "botany",
+    "topic": "Applied Botany",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Plants are regenerated from cultured endosperm of a diploid angiosperm with $2n = 24$. The number of chromosomes in the body cells of these plants will be",
+    "options": [
+      "24",
+      "12",
+      "48",
+      "36"
+    ],
+    "answer": 3,
+    "explanation": "Endosperm is triploid, formed from two polar nuclei and one male gamete: $3n = 3 \\times 12 = 36$."
+  },
+  {
+    "subject": "botany",
+    "topic": "Applied Botany",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which bacterium is used as a biofertiliser because it fixes nitrogen while living loosely associated with the roots of cereals and grasses?",
+    "options": [
+      "Azospirillum",
+      "Rhizobium",
+      "Frankia",
+      "Lactobacillus"
+    ],
+    "answer": 0,
+    "explanation": "Azospirillum lives in close association with the roots of cereals such as maize and sorghum and fixes nitrogen; Rhizobium nodulates legumes and Frankia forms nodules on Alnus."
+  },
+  {
+    "subject": "botany",
+    "topic": "Applied Botany",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which biological control agent is correctly matched with the pest it controls?",
+    "options": [
+      "Trichoderma: leaf-eating caterpillars",
+      "Bacillus thuringiensis: fungal root diseases",
+      "Ladybird beetle: aphids",
+      "Nucleopolyhedrovirus: broad-leaved weeds"
+    ],
+    "answer": 2,
+    "explanation": "Ladybird beetles prey on aphids. Trichoderma controls fungal pathogens, Bt kills insect larvae and nucleopolyhedroviruses attack insects."
+  },
+  {
+    "subject": "botany",
+    "topic": "Applied Botany",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Baculoviruses of the genus Nucleopolyhedrovirus are well suited as biopesticides in integrated pest management mainly because they",
+    "options": [
+      "Kill every kind of insect in the field, useful or harmful",
+      "Also act as nitrogen-fixing biofertilisers",
+      "Are species-specific and do not harm plants, mammals, birds or useful insects",
+      "Remain in the soil for ever and so are sprayed only once"
+    ],
+    "answer": 2,
+    "explanation": "Their narrow host range lets them kill the target insect pests while sparing non-target organisms, which suits conservation of beneficial insects."
+  },
+  {
+    "subject": "botany",
+    "topic": "Applied Botany",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which microbe is NOT correctly matched with the product obtained from it?",
+    "options": [
+      "Trichoderma polysporum: cyclosporin A",
+      "Penicillium notatum: streptokinase",
+      "Clostridium butylicum: butyric acid",
+      "Lactobacillus: lactic acid"
+    ],
+    "answer": 1,
+    "explanation": "Streptokinase, the clot-dissolving enzyme, is obtained from Streptococcus; Penicillium notatum gives penicillin. The other three pairs are correct."
+  },
+  {
+    "subject": "botany",
+    "topic": "Plant Breeding and Economic Botany",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The semi-dwarf, high-yielding rice variety IR-8, important in the green revolution, was developed at the",
+    "options": [
+      "International Maize and Wheat Improvement Centre (CIMMYT) in Mexico",
+      "Indian Agricultural Research Institute in New Delhi",
+      "International Rice Research Institute (IRRI) in the Philippines",
+      "Rothamsted Experimental Station in England"
+    ],
+    "answer": 2,
+    "explanation": "IR-8 was bred at IRRI from a cross involving the semi-dwarf Taiwanese variety Dee-geo-woo-gen; CIMMYT in Mexico bred the semi-dwarf wheats."
+  },
+  {
+    "subject": "botany",
+    "topic": "Plant Breeding and Economic Botany",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The semi-dwarf wheat varieties that drove the green revolution were developed under Norman Borlaug at",
+    "options": [
+      "CIMMYT in Mexico",
+      "IRRI in the Philippines",
+      "ICRISAT in India",
+      "NARC in Nepal"
+    ],
+    "answer": 0,
+    "explanation": "Borlaug's programme in Mexico, later CIMMYT, bred disease-resistant semi-dwarf wheats that respond to fertiliser without lodging."
+  },
+  {
+    "subject": "botany",
+    "topic": "Plant Breeding and Economic Botany",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A pure line is",
+    "options": [
+      "A mixture of seed from many selected plants of a cross-pollinated crop",
+      "The F1 obtained by crossing two different varieties",
+      "A group of plants raised from cuttings of one plant",
+      "The progeny of a single homozygous plant obtained by repeated self-pollination"
+    ],
+    "answer": 3,
+    "explanation": "Johannsen's pure line descends from one self-pollinated homozygous plant and so is genetically uniform; seed pooled from many plants is mass selection, and cuttings give a clone."
+  },
+  {
+    "subject": "botany",
+    "topic": "Plant Breeding and Economic Botany",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Inbreeding depression, the loss of vigour and fertility when a normally cross-pollinated plant is selfed for several generations, is mainly due to",
+    "options": [
+      "New mutations caused by self-pollination",
+      "Loss of chromosomes during repeated selfing",
+      "Harmful recessive alleles becoming homozygous and so being expressed",
+      "Increase in heterozygosity in each generation"
+    ],
+    "answer": 2,
+    "explanation": "Selfing raises homozygosity, exposing deleterious recessive alleles that were hidden in heterozygotes of the cross-pollinated population."
+  },
+  {
+    "subject": "botany",
+    "topic": "Plant Breeding and Economic Botany",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "An F1 plant heterozygous for three independent genes ($AaBbCc$) is selfed to give the F2, and the line is selfed every generation after that. In the F4, what fraction of the plants is expected to be homozygous for all three genes?",
+    "options": [
+      "1/8",
+      "7/8",
+      "343/512",
+      "27/64"
+    ],
+    "answer": 2,
+    "explanation": "Each selfing halves heterozygosity; from F1 to F4 there are three selfings, so each gene is homozygous in $1 - (\\frac{1}{2})^3 = \\frac{7}{8}$. For all three: $(\\frac{7}{8})^3 = \\frac{343}{512}$."
+  }
+]

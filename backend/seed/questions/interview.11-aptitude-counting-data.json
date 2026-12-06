@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "How many different arrangements can be made using all the letters of the word POKHARA?",
+    "options": [
+      "5,040",
+      "2,520",
+      "1,260",
+      "720"
+    ],
+    "answer": 1,
+    "explanation": "POKHARA has 7 letters with A appearing twice, so the count is $\\frac{7!}{2!} = 2520$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In how many distinct ways can all the letters of the word ENGINEER be arranged?",
+    "options": [
+      "6,720",
+      "40,320",
+      "1,120",
+      "3,360"
+    ],
+    "answer": 3,
+    "explanation": "ENGINEER has 8 letters with E three times and N twice, so the count is $\\frac{8!}{3!\\,2!} = \\frac{40320}{12} = 3360$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Four boys and four girls stand in a row for a photograph. In how many ways can they stand if boys and girls must alternate?",
+    "options": [
+      "576",
+      "40,320",
+      "288",
+      "1,152"
+    ],
+    "answer": 3,
+    "explanation": "The row can start with a boy or with a girl (2 ways), and then the boys and the girls can each be ordered in 4! ways: $2 \\times 24 \\times 24 = 1152$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Seven friends, including Asha and Bina, sit around a round table. In how many ways can they be seated if Asha and Bina must sit next to each other?",
+    "options": [
+      "240",
+      "720",
+      "120",
+      "1,440"
+    ],
+    "answer": 0,
+    "explanation": "Treat Asha and Bina as one unit: 6 units around a table give $(6-1)! = 120$ ways, and the two can swap places, so $120 \\times 2 = 240$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A family of eight sits around a round dinner table. Two brothers in the family must not sit next to each other. In how many ways can the family be seated?",
+    "options": [
+      "4,320",
+      "3,600",
+      "1,440",
+      "5,040"
+    ],
+    "answer": 1,
+    "explanation": "All seatings: $7! = 5040$. Seatings with the brothers together: $6! \\times 2 = 1440$. So $5040 - 1440 = 3600$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Six candidates are to be interviewed one after another. Three of them come from the same college and must be interviewed one straight after another. In how many orders can the interviews be held?",
+    "options": [
+      "720",
+      "144",
+      "24",
+      "36"
+    ],
+    "answer": 1,
+    "explanation": "Treat the three as one block: 4 units can be ordered in $4! = 24$ ways and the three inside the block in $3! = 6$ ways, giving $24 \\times 6 = 144$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Eight runners take part in a race. In how many ways can the gold, silver and bronze medals be awarded if there are no ties?",
+    "options": [
+      "56",
+      "512",
+      "336",
+      "24"
+    ],
+    "answer": 2,
+    "explanation": "Order matters: $8 \\times 7 \\times 6 = 336$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "How many arrangements of all the letters of the word LETTER begin and end with T?",
+    "options": [
+      "24",
+      "180",
+      "6",
+      "12"
+    ],
+    "answer": 3,
+    "explanation": "With T fixed at both ends, the middle four letters L, E, E, R can be arranged in $\\frac{4!}{2!} = 12$ ways."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In how many ways can all the letters of the word ORANGE be arranged so that the vowels occupy only the odd positions (1st, 3rd and 5th)?",
+    "options": [
+      "36",
+      "72",
+      "144",
+      "720"
+    ],
+    "answer": 0,
+    "explanation": "The 3 vowels O, A, E fill the 3 odd places in $3! = 6$ ways and the 3 consonants fill the even places in $3! = 6$ ways: $6 \\times 6 = 36$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In how many arrangements of all the letters of the word GARDEN does the letter A come somewhere before the letter E?",
+    "options": [
+      "720",
+      "360",
+      "120",
+      "240"
+    ],
+    "answer": 1,
+    "explanation": "Of the $6! = 720$ arrangements, exactly half have A before E, by symmetry: $\\frac{720}{2} = 360$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A candidate must answer any 8 questions out of 10 in an exam. In how many ways can the candidate choose the questions?",
+    "options": [
+      "90",
+      "80",
+      "45",
+      "10"
+    ],
+    "answer": 2,
+    "explanation": "Choosing 8 of 10 is ${}^{10}C_8 = {}^{10}C_2 = 45$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An exam has 10 questions, of which a student must answer 7. The first 3 questions are compulsory. In how many ways can the student make the choice?",
+    "options": [
+      "120",
+      "70",
+      "21",
+      "35"
+    ],
+    "answer": 3,
+    "explanation": "The 3 compulsory questions are fixed, so 4 more are chosen from the other 7: ${}^{7}C_4 = 35$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A paper has Section A with 5 questions and Section B with 5 questions. A student must answer 6 questions in all, with at least 2 from each section. In how many ways can the 6 be chosen?",
+    "options": [
+      "200",
+      "210",
+      "100",
+      "250"
+    ],
+    "answer": 0,
+    "explanation": "Splits (A, B) of (2, 4), (3, 3), (4, 2) give $10 \\times 5 + 10 \\times 10 + 5 \\times 10 = 200$. Check: ${}^{10}C_6 - 10 = 200$, removing the 1 + 5 and 5 + 1 splits."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Nine points are marked on paper, and no three of them lie on one straight line. How many different straight lines can be drawn, each through two of the points?",
+    "options": [
+      "72",
+      "36",
+      "84",
+      "18"
+    ],
+    "answer": 1,
+    "explanation": "Each line is fixed by a pair of points: ${}^{9}C_2 = 36$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Six points are marked on one straight line and four points on another line parallel to it. How many triangles have all three corners among these ten points?",
+    "options": [
+      "120",
+      "116",
+      "96",
+      "100"
+    ],
+    "answer": 2,
+    "explanation": "A triangle needs points from both lines: ${}^{6}C_2 \\times 4 + {}^{4}C_2 \\times 6 = 60 + 36 = 96$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a league, every team plays every other team twice, once at home and once away. A season has 90 matches in all. How many teams are in the league?",
+    "options": [
+      "9",
+      "12",
+      "15",
+      "10"
+    ],
+    "answer": 3,
+    "explanation": "Each ordered pair of teams gives one match, so $n(n-1) = 90$, which gives $n = 10$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A committee of 5 is to be formed from 6 men and 5 women. In how many ways can this be done if the committee has at most 2 women?",
+    "options": [
+      "281",
+      "200",
+      "275",
+      "462"
+    ],
+    "answer": 0,
+    "explanation": "0 women: ${}^{6}C_5 = 6$; 1 woman: ${}^{6}C_4 \\times 5 = 75$; 2 women: ${}^{6}C_3 \\times {}^{5}C_2 = 200$. Total $6 + 75 + 200 = 281$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A team of 4 is to be chosen from 8 employees. Two of the employees refuse to work together, so they cannot both be on the team. How many teams are possible?",
+    "options": [
+      "15",
+      "55",
+      "50",
+      "70"
+    ],
+    "answer": 1,
+    "explanation": "All teams: ${}^{8}C_4 = 70$. Teams with both of them: ${}^{6}C_2 = 15$. So $70 - 15 = 55$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A reader picks 3 books from 5 Nepali novels and 2 books from 4 English novels. In how many ways can the 5 books be chosen?",
+    "options": [
+      "126",
+      "16",
+      "60",
+      "40"
+    ],
+    "answer": 2,
+    "explanation": "${}^{5}C_3 \\times {}^{4}C_2 = 10 \\times 6 = 60$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Five horizontal lines are crossed by four vertical lines, all equally spaced, forming a grid. How many rectangles (of any size) have their sides along these lines?",
+    "options": [
+      "12",
+      "20",
+      "120",
+      "60"
+    ],
+    "answer": 3,
+    "explanation": "A rectangle needs 2 of the 5 horizontal lines and 2 of the 4 vertical lines: ${}^{5}C_2 \\times {}^{4}C_2 = 10 \\times 6 = 60$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A card is drawn at random from a well-shuffled pack of 52 cards. What is the probability that it is a red face card (jack, queen or king)?",
+    "options": [
+      "$\\frac{3}{26}$",
+      "$\\frac{3}{13}$",
+      "$\\frac{1}{13}$",
+      "$\\frac{1}{26}$"
+    ],
+    "answer": 0,
+    "explanation": "There are 6 red face cards (3 hearts, 3 diamonds), so the probability is $\\frac{6}{52} = \\frac{3}{26}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A bag has 3 white and 5 black balls. A ball is drawn, its colour noted, and it is put back; then a second ball is drawn. What is the probability that both balls are black?",
+    "options": [
+      "$\\frac{5}{14}$",
+      "$\\frac{25}{64}$",
+      "$\\frac{5}{8}$",
+      "$\\frac{15}{64}$"
+    ],
+    "answer": 1,
+    "explanation": "With replacement the draws are independent: $\\frac{5}{8} \\times \\frac{5}{8} = \\frac{25}{64}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A box holds 4 red and 6 green pens. Two pens are taken out one after the other without replacement. What is the probability that the first is red and the second is green?",
+    "options": [
+      "$\\frac{6}{25}$",
+      "$\\frac{8}{15}$",
+      "$\\frac{4}{15}$",
+      "$\\frac{2}{5}$"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{4}{10} \\times \\frac{6}{9} = \\frac{24}{90} = \\frac{4}{15}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A student guesses the answers to three true-or-false questions at random. What is the probability that at least one of the guesses is right?",
+    "options": [
+      "$\\frac{1}{8}$",
+      "$\\frac{3}{4}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{7}{8}$"
+    ],
+    "answer": 3,
+    "explanation": "The only way to fail is to get all three wrong, with probability $(\\frac{1}{2})^3 = \\frac{1}{8}$, so the answer is $1 - \\frac{1}{8} = \\frac{7}{8}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two fair dice are thrown. What is the probability that the two numbers shown differ by exactly 2?",
+    "options": [
+      "$\\frac{2}{9}$",
+      "$\\frac{1}{9}$",
+      "$\\frac{5}{18}$",
+      "$\\frac{1}{6}$"
+    ],
+    "answer": 0,
+    "explanation": "The pairs (1,3), (2,4), (3,5), (4,6) and their reverses give 8 of 36 outcomes: $\\frac{8}{36} = \\frac{2}{9}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two fair dice are thrown and you are told that the total is 8. Given this, what is the probability that one of the dice shows a 3?",
+    "options": [
+      "$\\frac{1}{18}$",
+      "$\\frac{2}{5}$",
+      "$\\frac{1}{3}$",
+      "$\\frac{5}{36}$"
+    ],
+    "answer": 1,
+    "explanation": "A total of 8 comes from (2,6), (3,5), (4,4), (5,3), (6,2); two of these five contain a 3, so the probability is $\\frac{2}{5}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A family has two children, and each child is equally likely to be a boy or a girl. If at least one of the children is a boy, what is the probability that both are boys?",
+    "options": [
+      "$\\frac{1}{2}$",
+      "$\\frac{1}{4}$",
+      "$\\frac{1}{3}$",
+      "$\\frac{2}{3}$"
+    ],
+    "answer": 2,
+    "explanation": "The equally likely cases with at least one boy are BB, BG and GB; only BB has two boys, so the probability is $\\frac{1}{3}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The probability that Kiran clears a bank's written test is 0.8, and the probability that Laxmi clears it is 0.6, independently of each other. What is the probability that exactly one of them clears the test?",
+    "options": [
+      "0.48",
+      "0.92",
+      "0.56",
+      "0.44"
+    ],
+    "answer": 3,
+    "explanation": "Kiran only: $0.8 \\times 0.4 = 0.32$; Laxmi only: $0.2 \\times 0.6 = 0.12$. Exactly one: $0.32 + 0.12 = 0.44$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A card is drawn at random from a well-shuffled pack of 52 cards. What is the probability that it is neither a spade nor a king?",
+    "options": [
+      "$\\frac{9}{13}$",
+      "$\\frac{35}{52}$",
+      "$\\frac{3}{4}$",
+      "$\\frac{4}{13}$"
+    ],
+    "answer": 0,
+    "explanation": "Spades or kings number $13 + 4 - 1 = 16$, so the rest number 36: $\\frac{36}{52} = \\frac{9}{13}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Bag A holds 3 red and 2 black balls; bag B holds 1 red and 4 black balls. A fair coin is tossed: on heads a ball is drawn from bag A, on tails from bag B. What is the probability that the ball drawn is red?",
+    "options": [
+      "$\\frac{1}{2}$",
+      "$\\frac{2}{5}$",
+      "$\\frac{3}{10}$",
+      "$\\frac{4}{5}$"
+    ],
+    "answer": 1,
+    "explanation": "$\\frac{1}{2} \\times \\frac{3}{5} + \\frac{1}{2} \\times \\frac{1}{5} = \\frac{3}{10} + \\frac{1}{10} = \\frac{2}{5}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Sets and Venn Diagrams",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In a class of 50 students, 30 play football, 25 play cricket and 10 play both games. How many students play neither game?",
+    "options": [
+      "15",
+      "10",
+      "5",
+      "0"
+    ],
+    "answer": 2,
+    "explanation": "Students playing at least one game: $30 + 25 - 10 = 45$, so $50 - 45 = 5$ play neither."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Sets and Venn Diagrams",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Each of 70 office workers likes tea or coffee or both. 45 like tea and 37 like coffee. How many like coffee but not tea?",
+    "options": [
+      "37",
+      "12",
+      "33",
+      "25"
+    ],
+    "answer": 3,
+    "explanation": "Those who like both: $45 + 37 - 70 = 12$. Coffee only: $37 - 12 = 25$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Sets and Venn Diagrams",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a survey of 200 households, 120 read newspaper P, 90 read newspaper Q and 40 read both. How many households read exactly one of the two papers?",
+    "options": [
+      "130",
+      "170",
+      "210",
+      "90"
+    ],
+    "answer": 0,
+    "explanation": "P only: $120 - 40 = 80$; Q only: $90 - 40 = 50$; exactly one: $80 + 50 = 130$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Sets and Venn Diagrams",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Of 100 students, 50 study Maths, 40 study Science and 35 study English. 15 study Maths and Science, 10 study Science and English, 12 study Maths and English, and 5 study all three. How many study none of the three subjects?",
+    "options": [
+      "12",
+      "7",
+      "0",
+      "5"
+    ],
+    "answer": 1,
+    "explanation": "At least one subject: $50 + 40 + 35 - 15 - 10 - 12 + 5 = 93$, so $100 - 93 = 7$ study none."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Sets and Venn Diagrams",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A club's members can join three activity groups. Hiking has 40 members, Chess 35 and Music 30. Hiking and Chess share 12 members, Chess and Music share 10, Hiking and Music share 8, and 4 belong to all three. How many members belong to exactly two of the groups?",
+    "options": [
+      "30",
+      "26",
+      "18",
+      "22"
+    ],
+    "answer": 2,
+    "explanation": "Remove those in all three from each pair: $(12 - 4) + (10 - 4) + (8 - 4) = 18$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Sets and Venn Diagrams",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a group of 60 people, 40 like cricket and 30 like football. What is the smallest possible number of people who like both?",
+    "options": [
+      "0",
+      "30",
+      "20",
+      "10"
+    ],
+    "answer": 3,
+    "explanation": "Both $= 40 + 30 - (\\text{at least one})$, and at least one can be at most 60, so both is at least $70 - 60 = 10$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Sets and Venn Diagrams",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a survey, 70 people like at least one of apples and bananas, and 10 like both. The number who like only apples is twice the number who like only bananas. How many people like apples?",
+    "options": [
+      "50",
+      "40",
+      "60",
+      "30"
+    ],
+    "answer": 0,
+    "explanation": "If $x$ like only bananas, $2x + x + 10 = 70$, so $x = 20$. Apples: $2x + 10 = 50$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Sets and Venn Diagrams",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An office has 120 staff. 70 hold a motorbike licence, 50 hold a car licence and 30 hold neither. How many hold a car licence but not a motorbike licence?",
+    "options": [
+      "50",
+      "20",
+      "30",
+      "40"
+    ],
+    "answer": 1,
+    "explanation": "At least one licence: $120 - 30 = 90$; both: $70 + 50 - 90 = 30$; car only: $50 - 30 = 20$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Sets and Venn Diagrams",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Every student in a hostel plays at least one of three games. 30 play exactly one game, 12 play exactly two and 5 play all three. If the three team lists are added together, how many names are on them in all?",
+    "options": [
+      "47",
+      "59",
+      "69",
+      "74"
+    ],
+    "answer": 2,
+    "explanation": "A student is listed once per game played: $30 \\times 1 + 12 \\times 2 + 5 \\times 3 = 69$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Sets and Venn Diagrams",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "How many of the whole numbers from 1 to 100 are divisible by neither 2 nor 5?",
+    "options": [
+      "30",
+      "50",
+      "60",
+      "40"
+    ],
+    "answer": 3,
+    "explanation": "Divisible by 2 or 5: $50 + 20 - 10 = 60$, so $100 - 60 = 40$ are divisible by neither."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Units sold by an appliance shop in each quarter (Q1, Q2, Q3, Q4): Rice cookers: 40, 55, 35, 70; Fans: 20, 60, 90, 30; Heaters: 70, 25, 10, 85. In which quarter were the shop's total sales the lowest?",
+    "options": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+    ],
+    "answer": 0,
+    "explanation": "Totals: Q1 = 130, Q2 = 140, Q3 = 135, Q4 = 185, so Q1 is the lowest."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Marks (Maths, Science, English) of four trainees: Anita: 78, 85, 66; Bikash: 92, 70, 74; Chiran: 65, 88, 81; Dipa: 80, 76, 79. Who has the highest total?",
+    "options": [
+      "Anita",
+      "Bikash",
+      "Chiran",
+      "Dipa"
+    ],
+    "answer": 1,
+    "explanation": "Totals: Anita 229, Bikash 236, Chiran 234, Dipa 235, so Bikash is highest."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Cement output (thousand tonnes) of three plants in 2020, 2021 and 2022: Plant P: 120, 150, 180; Plant Q: 200, 190, 240; Plant R: 80, 110, 100. By what percentage did the total output of the three plants rise from 2020 to 2022?",
+    "options": [
+      "30%",
+      "20%",
+      "25%",
+      "35%"
+    ],
+    "answer": 0,
+    "explanation": "Total in 2020: 400; in 2022: 520. Rise $= \\frac{120}{400} \\times 100 = 30\\%$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Staff of a firm by department (men, women): Sales: 48, 32; Accounts: 18, 22; IT: 54, 26. What is the ratio of the total number of women to the total number of men?",
+    "options": [
+      "3 : 2",
+      "2 : 3",
+      "3 : 5",
+      "2 : 5"
+    ],
+    "answer": 1,
+    "explanation": "Men: $48 + 18 + 54 = 120$; women: $32 + 22 + 26 = 80$. Ratio $80 : 120 = 2 : 3$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Loans paid out by a bank branch (Rs. lakh) by month: Baisakh 42, Jestha 38, Asar 55, Shrawan 61. What was the average amount paid out per month?",
+    "options": [
+      "Rs. 48 lakh",
+      "Rs. 50 lakh",
+      "Rs. 49 lakh",
+      "Rs. 51 lakh"
+    ],
+    "answer": 2,
+    "explanation": "Total $= 42 + 38 + 55 + 61 = 196$, and $\\frac{196}{4} = 49$ lakh."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Admissions to a college (Science, Management, Humanities): 2021: 150, 200, 50; 2022: 180, 240, 80. What percentage of the 2022 admissions were in Management?",
+    "options": [
+      "50%",
+      "46%",
+      "40%",
+      "48%"
+    ],
+    "answer": 3,
+    "explanation": "2022 total $= 180 + 240 + 80 = 500$, and $\\frac{240}{500} \\times 100 = 48\\%$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Revenue (Rs. lakh) of four branches in Year 1 and Year 2: Biratnagar: 80, 96; Butwal: 120, 138; Dhangadhi: 50, 62; Hetauda: 75, 87. Which branch had the highest percentage growth?",
+    "options": [
+      "Biratnagar",
+      "Butwal",
+      "Dhangadhi",
+      "Hetauda"
+    ],
+    "answer": 2,
+    "explanation": "Growth: Biratnagar 20%, Butwal 15%, Dhangadhi 24%, Hetauda 16%. Dhangadhi is highest."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A hotel's rooms on offer and rooms occupied over three nights: Friday: 80 offered, 60 occupied; Saturday: 100 offered, 90 occupied; Sunday: 60 offered, 30 occupied. What was the occupancy rate for the three nights taken together?",
+    "options": [
+      "75%",
+      "71 2/3%",
+      "80%",
+      "70%"
+    ],
+    "answer": 0,
+    "explanation": "Occupied $= 60 + 90 + 30 = 180$ out of $80 + 100 + 60 = 240$ offered: $\\frac{180}{240} = 75\\%$. Averaging the three nightly rates (71 2/3%) is wrong because the nights differ in size."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A stationery shop's sales in one month (units sold, price per unit): Notebook: 550 at Rs. 60; Pen: 1,400 at Rs. 25; Bag: 40 at Rs. 850; Geometry box: 320 at Rs. 110. Which item brought in the most money?",
+    "options": [
+      "Notebook",
+      "Pen",
+      "Bag",
+      "Geometry box"
+    ],
+    "answer": 3,
+    "explanation": "Revenue: Notebook Rs. 33,000, Pen Rs. 35,000, Bag Rs. 34,000, Geometry box Rs. 35,200. The geometry box is highest."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A dairy's milk collection (thousand litres) by quarter: Q1 120, Q2 150, Q3 135, Q4 195. What percentage of the year's collection came in the first half of the year?",
+    "options": [
+      "55%",
+      "45%",
+      "50%",
+      "40%"
+    ],
+    "answer": 1,
+    "explanation": "First half $= 120 + 150 = 270$ out of a total of 600: $\\frac{270}{600} \\times 100 = 45\\%$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A pie chart shows how a company spends its budget of Rs. 80 lakh: Salaries 35%, Raw material 25%, Marketing 15%, Rent 10%, Others 15%. How much is spent on raw material and marketing together?",
+    "options": [
+      "Rs. 28 lakh",
+      "Rs. 30 lakh",
+      "Rs. 32 lakh",
+      "Rs. 36 lakh"
+    ],
+    "answer": 2,
+    "explanation": "Raw material and marketing take $25\\% + 15\\% = 40\\%$ of Rs. 80 lakh, which is Rs. 32 lakh."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A pie chart of a student's 24-hour day gives sleep a sector of 120°, study 90°, college 105° and other activities the rest. How many hours a day does the student spend studying?",
+    "options": [
+      "4 hours",
+      "8 hours",
+      "7 hours",
+      "6 hours"
+    ],
+    "answer": 3,
+    "explanation": "Study takes $\\frac{90}{360} = \\frac{1}{4}$ of the day, which is $\\frac{24}{4} = 6$ hours."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A pie chart shows the votes in a class election: Asmita 40%, Bibek 25%, Chetana 20%, Dorje 15%. Asmita got 75 more votes than Dorje. How many votes were cast in all?",
+    "options": [
+      "300",
+      "250",
+      "375",
+      "500"
+    ],
+    "answer": 0,
+    "explanation": "The gap is $40\\% - 15\\% = 25\\%$ of the votes, so 25% is 75 votes and 100% is $75 \\times 4 = 300$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A bar chart shows the new accounts a bank opened each year: 2019: 1,200; 2020: 1,500; 2021: 1,350; 2022: 1,800; 2023: 2,250. By what percentage did new accounts fall from 2020 to 2021?",
+    "options": [
+      "11 1/9%",
+      "10%",
+      "15%",
+      "12.5%"
+    ],
+    "answer": 1,
+    "explanation": "The fall is $1500 - 1350 = 150$, and $\\frac{150}{1500} \\times 100 = 10\\%$. (Dividing by 1,350 instead gives the wrong 11 1/9%.)"
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A bar chart shows monthly visitors to a website (thousands): January 20, February 30, March 28, April 32. By what percentage is the March–April average higher than the January–February average?",
+    "options": [
+      "16 2/3%",
+      "25%",
+      "20%",
+      "10%"
+    ],
+    "answer": 2,
+    "explanation": "The averages are 25 and 30 thousand, so the rise is $\\frac{5}{25} \\times 100 = 20\\%$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A pie chart shows a firm's sales by region: North 30%, South 25%, East 20%, West 25%. By how many degrees is the central angle of the North sector larger than that of the East sector?",
+    "options": [
+      "10°",
+      "18°",
+      "72°",
+      "36°"
+    ],
+    "answer": 3,
+    "explanation": "The difference is $30\\% - 20\\% = 10\\%$ of $360°$, which is $36°$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A pie chart of a family's monthly income of Rs. 50,000 gives food a 30% share. Next year the income rises by 10% and the food share in the new pie chart is 28%. What happens to the amount spent on food?",
+    "options": [
+      "It rises by Rs. 400",
+      "It falls by Rs. 1,000",
+      "It rises by Rs. 1,500",
+      "It falls by Rs. 400"
+    ],
+    "answer": 0,
+    "explanation": "This year: 30% of 50,000 = Rs. 15,000. Next year: 28% of 55,000 = Rs. 15,400, a rise of Rs. 400."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A bar chart shows a country's exports and imports (Rs. crore): Year 1: 40 and 100; Year 2: 45 and 120; Year 3: 60 and 125; Year 4: 66 and 150. In which year was the ratio of exports to imports the highest?",
+    "options": [
+      "Year 1",
+      "Year 2",
+      "Year 3",
+      "Year 4"
+    ],
+    "answer": 2,
+    "explanation": "Ratios: Year 1 0.40, Year 2 0.375, Year 3 0.48, Year 4 0.44, so Year 3 is highest."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A pie chart splits the cost of printing a book: Paper 25%, Printing 20%, Binding 15%, Royalty 10%, Others 30%. If the printing cost is Rs. 36 per copy, what is the royalty per copy?",
+    "options": [
+      "Rs. 36",
+      "Rs. 18",
+      "Rs. 27",
+      "Rs. 24"
+    ],
+    "answer": 1,
+    "explanation": "Royalty is half of printing ($10\\%$ against $20\\%$), so it is $\\frac{36}{2} = $ Rs. 18."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Interpretation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A bar chart shows the profits (Rs. lakh) of two companies over three years: X: 20, 25, 30; Y: 15, 24, 33. Over the three years taken together, Y's profit is what percentage of X's?",
+    "options": [
+      "104 1/6%",
+      "95%",
+      "96%",
+      "92%"
+    ],
+    "answer": 2,
+    "explanation": "Totals: X = 75, Y = 72, so $\\frac{72}{75} \\times 100 = 96\\%$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Sufficiency",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "What is the price of one pen? Statement I: Four pens together cost Rs. 100. Statement II: A pen costs Rs. 15 more than a pencil. Which of the following is true?",
+    "options": [
+      "Statement I alone is sufficient",
+      "Statement II alone is sufficient",
+      "Both statements together are needed",
+      "The two statements together are not sufficient"
+    ],
+    "answer": 0,
+    "explanation": "Statement I gives $\\frac{100}{4} = $ Rs. 25. Statement II needs the pencil's price, which is not given."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Sufficiency",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Five numbers are 3, 8, 12, 20 and x. What is their median? Statement I: x is greater than 12. Statement II: x is an even number. Which of the following is true?",
+    "options": [
+      "Statement I alone is sufficient",
+      "Statement II alone is sufficient",
+      "Both statements together are needed",
+      "The two statements together are not sufficient"
+    ],
+    "answer": 0,
+    "explanation": "If $x > 12$, the order is 3, 8, 12, then 20 and x in some order, so the median is 12. Statement II alone allows $x = 2$ (median 8) or $x = 14$ (median 12)."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Sufficiency",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Is the whole number n divisible by 6? Statement I: n is divisible by 12. Statement II: n is divisible by 3. Which of the following is true?",
+    "options": [
+      "Statement I alone is sufficient",
+      "Statement II alone is sufficient",
+      "Both statements together are needed",
+      "The two statements together are not sufficient"
+    ],
+    "answer": 0,
+    "explanation": "Every multiple of 12 is a multiple of 6, so I settles it. Under II, $n = 3$ says no and $n = 6$ says yes."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Sufficiency",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "What is the average of four numbers? Statement I: The largest of them is 30 and the smallest is 10. Statement II: The four numbers add up to 84. Which of the following is true?",
+    "options": [
+      "Statement I alone is sufficient",
+      "Statement II alone is sufficient",
+      "Both statements together are needed",
+      "The two statements together are not sufficient"
+    ],
+    "answer": 1,
+    "explanation": "Statement II gives the average $\\frac{84}{4} = 21$. Statement I says nothing about the two middle numbers."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Sufficiency",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In which year was a cooperative founded? Statement I: In 2020 it was more than 10 years old. Statement II: It celebrated its 25th anniversary in 2019. Which of the following is true?",
+    "options": [
+      "Statement I alone is sufficient",
+      "Statement II alone is sufficient",
+      "Both statements together are needed",
+      "The two statements together are not sufficient"
+    ],
+    "answer": 1,
+    "explanation": "Statement II gives $2019 - 25 = 1994$. Statement I only says it was founded before 2010."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Sufficiency",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "How many students are there in a class? Statement I: The ratio of boys to girls is 4 : 5. Statement II: There are 8 more girls than boys. Which of the following is true?",
+    "options": [
+      "Statement I alone is sufficient",
+      "Statement II alone is sufficient",
+      "Both statements together are needed",
+      "The two statements together are not sufficient"
+    ],
+    "answer": 2,
+    "explanation": "Together: girls exceed boys by one part of the ratio, so one part is 8 and the class has $9 \\times 8 = 72$ students. Neither statement alone fixes the number."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Sufficiency",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "x and y are real numbers. Is x greater than y? Statement I: $x^2 > y^2$ Statement II: $x + y > 0$ Which of the following is true?",
+    "options": [
+      "Statement I alone is sufficient",
+      "Statement II alone is sufficient",
+      "Both statements together are needed",
+      "The two statements together are not sufficient"
+    ],
+    "answer": 2,
+    "explanation": "I alone fails ($x = -3$, $y = 1$). Together, $x^2 - y^2 = (x - y)(x + y) > 0$ with $x + y > 0$ forces $x - y > 0$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Sufficiency",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "What is the area of a triangle? Statement I: Two of its sides are 6 cm and 8 cm. Statement II: Its perimeter is 24 cm. Which of the following is true?",
+    "options": [
+      "Statement I alone is sufficient",
+      "Statement II alone is sufficient",
+      "Both statements together are needed",
+      "The two statements together are not sufficient"
+    ],
+    "answer": 2,
+    "explanation": "Together the third side is $24 - 6 - 8 = 10$ cm, and 6, 8, 10 is a right triangle with area $\\frac{1}{2} \\times 6 \\times 8 = 24$ sq cm. Alone, neither fixes the triangle."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Sufficiency",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "What is the profit percentage on a jacket? Statement I: It was sold for Rs. 1,200. Statement II: A discount of 20% was given on its marked price. Which of the following is true?",
+    "options": [
+      "Statement I alone is sufficient",
+      "Statement II alone is sufficient",
+      "Both statements together are needed",
+      "The two statements together are not sufficient"
+    ],
+    "answer": 3,
+    "explanation": "Profit percentage needs the cost price, and neither statement gives it, even together."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Data Sufficiency",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An office has 40 employees. How many of them own a car? Statement I: 25 own a motorbike. Statement II: 10 own neither a car nor a motorbike. Which of the following is true?",
+    "options": [
+      "Statement I alone is sufficient",
+      "Statement II alone is sufficient",
+      "Both statements together are needed",
+      "The two statements together are not sufficient"
+    ],
+    "answer": 3,
+    "explanation": "Together, 30 own at least one vehicle, but the number owning both is unknown, so car owners could be anything from 5 to 30."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "What is the median of the data 7, 3, 9, 12, 5, 8?",
+    "options": [
+      "7",
+      "8",
+      "10.5",
+      "7.5"
+    ],
+    "answer": 3,
+    "explanation": "In order: 3, 5, 7, 8, 9, 12. With six values the median is the mean of the 3rd and 4th: $\\frac{7 + 8}{2} = 7.5$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A shoe shop's sales on one morning, by shoe size, were 6, 7, 7, 8, 9, 7, 8, 10, 6. What is the modal size?",
+    "options": [
+      "7",
+      "8",
+      "6",
+      "10"
+    ],
+    "answer": 0,
+    "explanation": "Size 7 appears three times, more often than any other size, so the mode is 7."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The noon temperatures (°C) in a town over a week were 14, 19, 11, 22, 17, 9, 20. By how many degrees does the median exceed the mean?",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "3"
+    ],
+    "answer": 1,
+    "explanation": "Mean $= \\frac{112}{7} = 16$. In order: 9, 11, 14, 17, 19, 20, 22, so the median is 17. Difference $= 1$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The data set 4, 7, 9, 12, 15 gets one more value, 20. By how much does the median go up?",
+    "options": [
+      "0",
+      "3",
+      "1.5",
+      "2.5"
+    ],
+    "answer": 2,
+    "explanation": "The old median is 9. With six values the new median is $\\frac{9 + 12}{2} = 10.5$, a rise of 1.5."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A data set of 20 values has a mean of 12. Each value is first increased by 5 and the result is then doubled. What is the new mean?",
+    "options": [
+      "29",
+      "24",
+      "17",
+      "34"
+    ],
+    "answer": 3,
+    "explanation": "Adding 5 to every value raises the mean to 17, and doubling every value doubles the mean: $17 \\times 2 = 34$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A course grade is worked out as 20% assignments, 30% mid-term test and 50% final exam. Rekha scores 80 in assignments, 65 in the mid-term and 72 in the final. What is her course grade?",
+    "options": [
+      "71.5",
+      "72.3",
+      "70",
+      "73.5"
+    ],
+    "answer": 0,
+    "explanation": "Weighted mean $= 0.2 \\times 80 + 0.3 \\times 65 + 0.5 \\times 72 = 16 + 19.5 + 36 = 71.5$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A canteen sold 120 cups of tea at Rs. 25 a cup and 30 cups of coffee at Rs. 60 a cup in a day. What was the average price of a cup sold?",
+    "options": [
+      "Rs. 42.50",
+      "Rs. 32",
+      "Rs. 35",
+      "Rs. 30"
+    ],
+    "answer": 1,
+    "explanation": "Takings $= 3000 + 1800 = $ Rs. 4,800 for 150 cups, so the average is $\\frac{4800}{150} = $ Rs. 32."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Five numbers written in increasing order are 3, 5, x, 11, y. Their median is 8 and their mean is also 8. What is y?",
+    "options": [
+      "12",
+      "14",
+      "13",
+      "8"
+    ],
+    "answer": 2,
+    "explanation": "The median is the middle value, so $x = 8$. The sum is $5 \\times 8 = 40$, so $y = 40 - (3 + 5 + 8 + 11) = 13$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A survey of 20 families recorded the number of children: 0 children: 3 families; 1 child: 7 families; 2 children: 6 families; 3 children: 4 families. What is the median number of children per family?",
+    "options": [
+      "1",
+      "2",
+      "1.55",
+      "1.5"
+    ],
+    "answer": 3,
+    "explanation": "In order, the 10th value is 1 (the first 10 families have 0 or 1) and the 11th is 2, so the median is $\\frac{1 + 2}{2} = 1.5$. (1.55 is the mean.)"
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A data set has a mean of 20 and a range of 15. One more value, exactly 20, is added to it. Which statement must be true?",
+    "options": [
+      "The mean is still 20",
+      "The median is still the same",
+      "The mode becomes 20",
+      "The range increases"
+    ],
+    "answer": 0,
+    "explanation": "Adding a value equal to the mean leaves the mean unchanged. The median can move (10, 25, 25 has median 25; with 20 added it is 22.5), and since 20 lies inside the range, the range stays 15."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Business Arithmetic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A workshop's fixed costs are Rs. 1,20,000. Each chair sells for Rs. 250 and costs Rs. 170 in materials and labour. How many chairs must be sold to break even?",
+    "options": [
+      "480",
+      "1,500",
+      "1,200",
+      "1,800"
+    ],
+    "answer": 1,
+    "explanation": "Each chair contributes $250 - 170 = $ Rs. 80 towards fixed costs, so break-even is $\\frac{120000}{80} = 1500$ chairs."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Business Arithmetic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A small factory has fixed costs of Rs. 90,000 a month. It sells a product at Rs. 60 that costs Rs. 45 per unit to make. How many units must it sell in a month to earn a profit of Rs. 30,000?",
+    "options": [
+      "6,000",
+      "2,000",
+      "8,000",
+      "12,000"
+    ],
+    "answer": 2,
+    "explanation": "Units $= \\frac{\\text{fixed costs} + \\text{target profit}}{\\text{price} - \\text{unit cost}} = \\frac{120000}{15} = 8000$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Business Arithmetic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A company's revenue grew from Rs. 50 lakh to Rs. 72 lakh in two years, at the same percentage rate each year. What was the yearly growth rate?",
+    "options": [
+      "22%",
+      "44%",
+      "21%",
+      "20%"
+    ],
+    "answer": 3,
+    "explanation": "$50(1 + r)^2 = 72$ gives $(1 + r)^2 = 1.44$, so $1 + r = 1.2$ and $r = 20\\%$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Business Arithmetic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A shop's sales grew by 25% in the first year and by 20% in the second year, reaching Rs. 90 lakh at the end of the second year. What were the sales at the start?",
+    "options": [
+      "Rs. 60 lakh",
+      "Rs. 49.5 lakh",
+      "Rs. 54 lakh",
+      "Rs. 63 lakh"
+    ],
+    "answer": 0,
+    "explanation": "Sales were multiplied by $1.25 \\times 1.2 = 1.5$, so the start was $\\frac{90}{1.5} = $ Rs. 60 lakh."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Business Arithmetic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In a year, 40,000 motorbike helmets were sold in a city, and one brand sold 9,000 of them. What was that brand's market share?",
+    "options": [
+      "25%",
+      "22.5%",
+      "20%",
+      "22%"
+    ],
+    "answer": 1,
+    "explanation": "Market share $= \\frac{9000}{40000} \\times 100 = 22.5\\%$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Business Arithmetic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A firm held a 20% share of a market of 50,000 units. The next year the market grew by 20% and the firm sold 13,800 units. What was its new market share?",
+    "options": [
+      "27.6%",
+      "20%",
+      "23%",
+      "25%"
+    ],
+    "answer": 2,
+    "explanation": "The market became $50000 \\times 1.2 = 60000$ units, so the share is $\\frac{13800}{60000} \\times 100 = 23\\%$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Business Arithmetic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A product sells at Rs. 400 a unit. Its variable cost is 60% of the selling price, and fixed costs are Rs. 2,40,000. What is the break-even sales value in rupees?",
+    "options": [
+      "Rs. 4,00,000",
+      "Rs. 2,40,000",
+      "Rs. 6,40,000",
+      "Rs. 6,00,000"
+    ],
+    "answer": 3,
+    "explanation": "Each unit contributes 40% of Rs. 400 = Rs. 160, so break-even is $\\frac{240000}{160} = 1500$ units, worth $1500 \\times 400 = $ Rs. 6,00,000."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Business Arithmetic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A bakery has monthly fixed costs of Rs. 50,000. A cake sells for Rs. 120 and costs Rs. 70 to make. What is the bakery's profit in a month when it sells 1,600 cakes?",
+    "options": [
+      "Rs. 30,000",
+      "Rs. 80,000",
+      "Rs. 1,42,000",
+      "Rs. 20,000"
+    ],
+    "answer": 0,
+    "explanation": "Contribution $= 1600 \\times (120 - 70) = $ Rs. 80,000; less fixed costs of Rs. 50,000 leaves Rs. 30,000."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Business Arithmetic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Three firms share a market: A holds 45%, B holds 35% and C holds the rest. If C sells 12,000 units, how many units does A sell?",
+    "options": [
+      "24,000",
+      "27,000",
+      "21,000",
+      "30,000"
+    ],
+    "answer": 1,
+    "explanation": "C holds 20%, so the market is $\\frac{12000}{0.2} = 60000$ units and A sells 45% of it, 27,000 units."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Business Arithmetic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A shop cuts the price of a product by 10%, and the number of units sold rises by 30%. By what percentage does the revenue from the product change?",
+    "options": [
+      "It rises by 20%",
+      "It rises by 40%",
+      "It rises by 17%",
+      "It rises by 13%"
+    ],
+    "answer": 2,
+    "explanation": "New revenue $= 0.9 \\times 1.3 = 1.17$ times the old, a rise of 17%."
+  }
+]

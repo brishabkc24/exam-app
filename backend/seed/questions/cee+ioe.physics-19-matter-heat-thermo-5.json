@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two wires A and B are made of the same metal. A has length $L$ and radius $r$; B has length $2L$ and radius $2r$. Both are given the same extension within the elastic limit. The ratio of the elastic energy stored in A to that stored in B is",
+    "options": [
+      "2 : 1",
+      "1 : 2",
+      "1 : 4",
+      "1 : 8"
+    ],
+    "answer": 1,
+    "explanation": "$U = \\frac{YAx^2}{2L}$, so for the same extension $U \\propto \\frac{r^2}{L}$: A gives $\\frac{r^2}{L}$ and B gives $\\frac{4r^2}{2L} = \\frac{2r^2}{L}$, a ratio of 1 : 2."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "On the stress-strain curve of a ductile metal wire, the wire begins to extend a great deal with almost no increase in stress at the",
+    "options": [
+      "yield point",
+      "proportional limit",
+      "breaking point",
+      "point of greatest (ultimate) stress"
+    ],
+    "answer": 0,
+    "explanation": "Beyond the yield point the wire flows plastically: its strain grows rapidly while the stress hardly rises."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Two materials are stretched until they break. Material P shows a long plastic region between its elastic limit and its fracture point; material Q fractures soon after its elastic limit. Which description is correct?",
+    "options": [
+      "P is ductile and Q is brittle",
+      "P is brittle and Q is ductile",
+      "Both are brittle, P being the stronger",
+      "Both are ductile, Q being the more ductile"
+    ],
+    "answer": 0,
+    "explanation": "A ductile material undergoes large plastic deformation before breaking, while a brittle one breaks soon after the elastic limit."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A wire obeys Hooke's law. The work done in stretching it through the first 1 mm is $W$. The further work needed to stretch it through the next 1 mm is",
+    "options": [
+      "$W$",
+      "$3W$",
+      "$2W$",
+      "$4W$"
+    ],
+    "answer": 1,
+    "explanation": "Work $= \\frac{1}{2}kx^2$, so stretching to 2 mm needs $4W$ in all; the second millimetre therefore needs $4W - W = 3W$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A load of mass $M$ is hung on a vertical wire and lowered gently by hand until the wire supports it at rest, the extension then being $x$. The load loses gravitational potential energy $Mgx$. The elastic energy stored in the wire is",
+    "options": [
+      "$Mgx$",
+      "$2Mgx$",
+      "$\\frac{1}{4}Mgx$",
+      "$\\frac{1}{2}Mgx$"
+    ],
+    "answer": 3,
+    "explanation": "The tension rises steadily from 0 to $Mg$, so the stored energy is $\\frac{1}{2}Mgx$; the other half of the lost potential energy is taken up by the hand that lowers the load."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For a metal, Young's modulus is $2.4 \\times 10^{11}\\ \\mathrm{N\\,m^{-2}}$ and Poisson's ratio is 0.2. Using $Y = 2\\eta(1 + \\sigma)$, its modulus of rigidity $\\eta$ is",
+    "options": [
+      "$1.2 \\times 10^{11}\\ \\mathrm{N\\,m^{-2}}$",
+      "$1.5 \\times 10^{11}\\ \\mathrm{N\\,m^{-2}}$",
+      "$2.0 \\times 10^{11}\\ \\mathrm{N\\,m^{-2}}$",
+      "$1.0 \\times 10^{11}\\ \\mathrm{N\\,m^{-2}}$"
+    ],
+    "answer": 3,
+    "explanation": "$\\eta = \\frac{Y}{2(1 + \\sigma)} = \\frac{2.4 \\times 10^{11}}{2.4} = 1.0 \\times 10^{11}\\ \\mathrm{N\\,m^{-2}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Taking the bulk modulus of water as $2 \\times 10^9\\ \\mathrm{N\\,m^{-2}}$, its density as $1000\\ \\mathrm{kg\\,m^{-3}}$ and $g = 10\\ \\mathrm{m\\,s^{-2}}$, the density of the water at a depth of 1 km in a lake is greater than at the surface by about",
+    "options": [
+      "0.05%",
+      "5%",
+      "1%",
+      "0.5%"
+    ],
+    "answer": 3,
+    "explanation": "Extra pressure $= \\rho g h = 10^7$ Pa, so $\\frac{\\Delta V}{V} = \\frac{10^7}{2 \\times 10^9} = 0.005$; the volume falls by 0.5%, so the density rises by about 0.5%."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two wires of the same material have equal masses, and their lengths are in the ratio 1 : 2. The same load is hung from each. The ratio of their extensions is",
+    "options": [
+      "1 : 4",
+      "1 : 2",
+      "1 : 8",
+      "4 : 1"
+    ],
+    "answer": 0,
+    "explanation": "Equal mass means $AL$ is the same, so $A \\propto \\frac{1}{L}$; then $x = \\frac{FL}{AY} \\propto L^2$, giving 1 : 4."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A load hangs from a wire fixed to the ceiling of a lift. When the lift is at rest the wire is stretched by 2.0 mm. When the lift accelerates upward at $\\frac{g}{4}$, the extension is",
+    "options": [
+      "1.5 mm",
+      "2.0 mm",
+      "4.0 mm",
+      "2.5 mm"
+    ],
+    "answer": 3,
+    "explanation": "The tension becomes $m(g + \\frac{g}{4}) = 1.25mg$, and extension is proportional to tension: $1.25 \\times 2.0 = 2.5$ mm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Elasticity",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For most metals, a rise in temperature makes Young's modulus",
+    "options": [
+      "increase",
+      "stay exactly the same",
+      "first increase and then decrease",
+      "decrease"
+    ],
+    "answer": 3,
+    "explanation": "Heating weakens the interatomic forces, so a metal becomes slightly less stiff and its Young's modulus falls."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a person standing upright, the feet are 1.2 m below the heart. Taking the density of blood as $1050\\ \\mathrm{kg\\,m^{-3}}$ and $g = 10\\ \\mathrm{m\\,s^{-2}}$, and ignoring the effect of the flow, the blood pressure in the feet exceeds that at heart level by about",
+    "options": [
+      "12.6 kPa",
+      "1.26 kPa",
+      "126 kPa",
+      "6.3 kPa"
+    ],
+    "answer": 0,
+    "explanation": "$\\Delta p = \\rho g h = 1050 \\times 10 \\times 1.2 = 12600$ Pa $\\approx 12.6$ kPa."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A saline drip must push liquid into a vein where the gauge pressure of the blood is 1.8 kPa. Taking the density of the saline as $1000\\ \\mathrm{kg\\,m^{-3}}$ and $g = 10\\ \\mathrm{m\\,s^{-2}}$, the bag must hang above the vein by at least",
+    "options": [
+      "1.8 cm",
+      "1.8 m",
+      "18 cm",
+      "9 cm"
+    ],
+    "answer": 2,
+    "explanation": "$h = \\frac{p}{\\rho g} = \\frac{1800}{1000 \\times 10} = 0.18$ m $= 18$ cm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A layer of oil of density $600\\ \\mathrm{kg\\,m^{-3}}$ floats on water of density $1000\\ \\mathrm{kg\\,m^{-3}}$. A solid block of density $800\\ \\mathrm{kg\\,m^{-3}}$ comes to rest wholly below the top of the oil, partly in the oil and partly in the water. The fraction of its volume that lies in the water is",
+    "options": [
+      "$\\frac{1}{4}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{3}{4}$",
+      "$\\frac{4}{5}$"
+    ],
+    "answer": 1,
+    "explanation": "Weight = total upthrust: $800 = 1000x + 600(1 - x)$, so $400x = 200$ and $x = \\frac{1}{2}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A block of ice with a small stone frozen inside it floats in a glass of water. When all the ice has melted, the water level in the glass",
+    "options": [
+      "rises",
+      "falls",
+      "stays the same",
+      "first rises and then falls"
+    ],
+    "answer": 1,
+    "explanation": "While held in the floating ice, the stone displaces its own weight of water; at the bottom it displaces only its own volume, which is less since it is denser than water. The melted ice just fills the space its own share displaced."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In a hydraulic jack the large piston has 40 times the area of the small one. When the small piston is pushed down through 20 cm, the large piston rises through",
+    "options": [
+      "8 m",
+      "20 cm",
+      "0.5 cm",
+      "5 cm"
+    ],
+    "answer": 2,
+    "explanation": "The liquid volume pushed out equals that received: $A \\times 20 = 40A \\times h$, so $h = 0.5$ cm (the force is multiplied, the distance divided)."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A vertical rectangular gate 2 m wide holds back water standing 3 m deep on one side of it. Taking the density of water as $1000\\ \\mathrm{kg\\,m^{-3}}$ and $g = 10\\ \\mathrm{m\\,s^{-2}}$, and leaving out atmospheric pressure, the total force of the water on the gate is",
+    "options": [
+      "90 kN",
+      "180 kN",
+      "60 kN",
+      "45 kN"
+    ],
+    "answer": 0,
+    "explanation": "Pressure rises linearly from 0 to $\\rho g h$, so the average pressure is $\\frac{1000 \\times 10 \\times 3}{2} = 15000$ Pa; force $= 15000 \\times (2 \\times 3) = 90$ kN."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A raft made of wood of density $700\\ \\mathrm{kg\\,m^{-3}}$ has a volume of $0.8\\ \\mathrm{m^3}$. The largest load it can carry in fresh water (density $1000\\ \\mathrm{kg\\,m^{-3}}$) without going completely under is",
+    "options": [
+      "560 kg",
+      "240 kg",
+      "800 kg",
+      "120 kg"
+    ],
+    "answer": 1,
+    "explanation": "Fully submerged, the upthrust supports $1000 \\times 0.8 = 800$ kg; the raft itself is $700 \\times 0.8 = 560$ kg, leaving $240$ kg for the load."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A tank of water is carried on a truck moving along a level road with a steady acceleration of $2.5\\ \\mathrm{m\\,s^{-2}}$. Taking $g = 10\\ \\mathrm{m\\,s^{-2}}$, once the water has settled, its free surface makes an angle $\\theta$ with the horizontal given by",
+    "options": [
+      "$\\sin\\theta = 0.25$",
+      "$\\tan\\theta = 4$",
+      "$\\tan\\theta = 0.25$",
+      "$\\theta = 0$"
+    ],
+    "answer": 2,
+    "explanation": "In the truck's frame the effective gravity has components $g$ downward and $a$ backward; the surface sets perpendicular to it, so $\\tan\\theta = \\frac{a}{g} = 0.25$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A beaker of water standing on a weighing scale gives a reading of 1000 g. A 200 g metal block of volume $25\\ \\mathrm{cm^3}$, hanging from a thread held by hand, is lowered until it is fully under water without touching the beaker. The scale now reads",
+    "options": [
+      "1000 g",
+      "1200 g",
+      "1025 g",
+      "1175 g"
+    ],
+    "answer": 2,
+    "explanation": "The water pushes up on the block with an upthrust equal to the weight of 25 g of water, so the block pushes down on the water with an equal force; the thread carries the rest."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A hydrometer floats upright in several liquids in turn. It sinks deepest in the liquid of",
+    "options": [
+      "highest density",
+      "highest viscosity",
+      "highest surface tension",
+      "lowest density"
+    ],
+    "answer": 3,
+    "explanation": "A floating hydrometer must displace its own weight of liquid; in a less dense liquid it needs a larger volume, so it sinks further."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "An air bubble of radius 0.1 mm is 10 cm below the surface of water. Taking atmospheric pressure as $1.00 \\times 10^5$ Pa, the surface tension of water as $0.07\\ \\mathrm{N\\,m^{-1}}$, its density as $1000\\ \\mathrm{kg\\,m^{-3}}$ and $g = 10\\ \\mathrm{m\\,s^{-2}}$, the pressure of the air inside the bubble is",
+    "options": [
+      "$1.038 \\times 10^5$ Pa",
+      "$1.014 \\times 10^5$ Pa",
+      "$1.010 \\times 10^5$ Pa",
+      "$1.024 \\times 10^5$ Pa"
+    ],
+    "answer": 3,
+    "explanation": "$p = p_0 + \\rho g h + \\frac{2T}{r} = 10^5 + 1000 + \\frac{2 \\times 0.07}{10^{-4}} = 10^5 + 1000 + 1400 = 1.024 \\times 10^5$ Pa (an air bubble in a liquid has one surface)."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "When a clean glass capillary tube is dipped into mercury, the mercury inside the tube",
+    "options": [
+      "stands below the outside level, with a convex meniscus",
+      "rises above the outside level, with a concave meniscus",
+      "stands below the outside level, with a concave meniscus",
+      "stands at the outside level, with a flat meniscus"
+    ],
+    "answer": 0,
+    "explanation": "The angle of contact of mercury with glass is obtuse, so $h = \\frac{2T\\cos\\theta}{r\\rho g}$ is negative: the level is depressed and the meniscus is convex."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A little detergent is stirred into the water in which a vertical glass capillary tube stands. The height of the water column in the tube",
+    "options": [
+      "increases, because the detergent lowers the surface tension",
+      "does not change, because the radius of the tube is unchanged",
+      "increases, because the detergent raises the density of the water",
+      "decreases, because the detergent lowers the surface tension"
+    ],
+    "answer": 3,
+    "explanation": "Capillary rise $h = \\frac{2T\\cos\\theta}{r\\rho g}$ is proportional to the surface tension, which the detergent reduces."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two soap bubbles of radii 3 cm and 4 cm, blown from the same solution, join in a vacuum at constant temperature to form a single bubble. Its radius is",
+    "options": [
+      "7 cm",
+      "5 cm",
+      "4.5 cm",
+      "3.5 cm"
+    ],
+    "answer": 1,
+    "explanation": "In a vacuum $p = \\frac{4T}{r}$, so $pV \\propto r^2$; the amount of air is conserved, giving $r^2 = 3^2 + 4^2$ and $r = 5$ cm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A soap film is held in a rectangular wire frame, one side of which is a light wire 10 cm long that can slide. Taking the surface tension of the soap solution as $0.025\\ \\mathrm{N\\,m^{-1}}$, the force needed to hold the sliding wire in place is",
+    "options": [
+      "$2.5 \\times 10^{-3}$ N",
+      "$1 \\times 10^{-2}$ N",
+      "$5 \\times 10^{-3}$ N",
+      "$2.5 \\times 10^{-4}$ N"
+    ],
+    "answer": 2,
+    "explanation": "The film has two surfaces, so $F = 2TL = 2 \\times 0.025 \\times 0.10 = 5 \\times 10^{-3}$ N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Water rises in a vertical glass capillary tube. If a tube of the same glass but twice the radius is used instead, the mass of water raised above the outside level becomes",
+    "options": [
+      "half as large",
+      "twice as large",
+      "the same",
+      "four times as large"
+    ],
+    "answer": 1,
+    "explanation": "$h \\propto \\frac{1}{r}$, so the mass $\\pi r^2 h \\rho \\propto r$; equivalently the weight held up equals $2\\pi r T\\cos\\theta$, which doubles."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Water drips slowly from the end of a vertical tube of outer radius 1 mm. Taking the surface tension of water as $0.07\\ \\mathrm{N\\,m^{-1}}$ and assuming a drop breaks away when its weight just equals the surface tension force around the rim, the weight of each drop is",
+    "options": [
+      "$0.7\\pi \\times 10^{-4}$ N",
+      "$2.8\\pi \\times 10^{-4}$ N",
+      "$1.4\\pi \\times 10^{-7}$ N",
+      "$1.4\\pi \\times 10^{-4}$ N"
+    ],
+    "answer": 3,
+    "explanation": "$W = 2\\pi r T = 2\\pi \\times 10^{-3} \\times 0.07 = 1.4\\pi \\times 10^{-4}$ N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A waterproofing agent sprayed on cloth works mainly by making the angle of contact between water and the fibres",
+    "options": [
+      "zero, so water spreads thinly over the fibres",
+      "acute, so water rises quickly through the fibres",
+      "exactly 90°, so water rests as a flat film on the cloth",
+      "obtuse, so water does not wet or soak into the cloth"
+    ],
+    "answer": 3,
+    "explanation": "With an obtuse angle of contact water does not wet the fibres; it stays as beads and is not drawn into the narrow gaps by capillary action."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Premature babies often have breathing difficulty because their lungs lack enough surfactant. The surfactant normally helps breathing because it",
+    "options": [
+      "raises the surface tension of the fluid lining the alveoli, making them rigid",
+      "raises the viscosity of the air entering the lungs",
+      "makes the walls of the alveoli impermeable to oxygen",
+      "lowers the surface tension of the fluid lining the alveoli, so less pressure is needed to inflate them"
+    ],
+    "answer": 3,
+    "explanation": "The excess pressure needed to expand a small wet alveolus is about $\\frac{2T}{r}$; reducing $T$ reduces the effort of breathing."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Water rises to a height of 6 cm in a capillary tube kept in a lift at rest. If the lift accelerates upward at $\\frac{g}{2}$, the height of the water column becomes",
+    "options": [
+      "9 cm",
+      "3 cm",
+      "4 cm",
+      "12 cm"
+    ],
+    "answer": 2,
+    "explanation": "$h \\propto \\frac{1}{g_{\\text{eff}}}$ and $g_{\\text{eff}} = g + \\frac{g}{2} = \\frac{3g}{2}$, so $h = \\frac{6}{1.5} = 4$ cm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Blood flows steadily through an artery under a fixed pressure difference. Deposits on its wall reduce the radius of the artery by 20% along its whole length. Treating the flow as streamline (Poiseuille) flow, the rate of flow becomes about",
+    "options": [
+      "80% of its earlier value",
+      "64% of its earlier value",
+      "51% of its earlier value",
+      "41% of its earlier value"
+    ],
+    "answer": 3,
+    "explanation": "Poiseuille: rate $\\propto r^4$, so it becomes $0.8^4 = 0.41$ of its earlier value."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Blood leaves the heart through the aorta, of cross-sectional area $3\\ \\mathrm{cm^2}$, at an average speed of $30\\ \\mathrm{cm\\,s^{-1}}$. All of it later passes through the capillaries, whose total cross-sectional area is about $1800\\ \\mathrm{cm^2}$. The average speed of the blood in the capillaries is about",
+    "options": [
+      "$0.5\\ \\mathrm{mm\\,s^{-1}}$",
+      "$5\\ \\mathrm{mm\\,s^{-1}}$",
+      "$0.05\\ \\mathrm{mm\\,s^{-1}}$",
+      "$5\\ \\mathrm{cm\\,s^{-1}}$"
+    ],
+    "answer": 0,
+    "explanation": "Continuity: $v = \\frac{3 \\times 30}{1800} = 0.05\\ \\mathrm{cm\\,s^{-1}} = 0.5\\ \\mathrm{mm\\,s^{-1}}$; the slow flow gives time for exchange with the tissues."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A tiny water droplet of radius 0.09 mm falls through still air. Taking the viscosity of air as $1.8 \\times 10^{-5}$ Pa s, the density of water as $1000\\ \\mathrm{kg\\,m^{-3}}$, $g = 10\\ \\mathrm{m\\,s^{-2}}$ and neglecting the density of air, its terminal velocity is",
+    "options": [
+      "$0.5\\ \\mathrm{m\\,s^{-1}}$",
+      "$1.0\\ \\mathrm{m\\,s^{-1}}$",
+      "$2.0\\ \\mathrm{m\\,s^{-1}}$",
+      "$0.1\\ \\mathrm{m\\,s^{-1}}$"
+    ],
+    "answer": 1,
+    "explanation": "$v = \\frac{2r^2\\rho g}{9\\eta} = \\frac{2 \\times (9 \\times 10^{-5})^2 \\times 1000 \\times 10}{9 \\times 1.8 \\times 10^{-5}} = 1.0\\ \\mathrm{m\\,s^{-1}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two balls of the same radius, of densities $2000$ and $3000\\ \\mathrm{kg\\,m^{-3}}$, fall through the same liquid of density $1000\\ \\mathrm{kg\\,m^{-3}}$. The ratio of their terminal velocities is",
+    "options": [
+      "1 : 2",
+      "2 : 3",
+      "4 : 9",
+      "1 : 3"
+    ],
+    "answer": 0,
+    "explanation": "$v = \\frac{2r^2(\\rho - \\sigma)g}{9\\eta} \\propto (\\rho - \\sigma)$: $(2000 - 1000) : (3000 - 1000) = 1 : 2$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two horizontal tubes of the same length are joined end to end, the radius of the second being half that of the first, and a liquid flows steadily (streamline) through both. If the total pressure difference across the pair is 17 kPa, the pressure difference across the narrower tube is",
+    "options": [
+      "16 kPa",
+      "1 kPa",
+      "8.5 kPa",
+      "13.6 kPa"
+    ],
+    "answer": 0,
+    "explanation": "Flow resistance $\\propto \\frac{L}{r^4}$, so the narrow tube has 16 times the resistance; with the same flow through both, it takes $\\frac{16}{17}$ of 17 kPa $= 16$ kPa."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Air (density $1.2\\ \\mathrm{kg\\,m^{-3}}$) flows past the wings of a small aircraft at $70\\ \\mathrm{m\\,s^{-1}}$ over the upper surface and $60\\ \\mathrm{m\\,s^{-1}}$ under the lower surface. If the total wing area is $20\\ \\mathrm{m^2}$, Bernoulli's principle gives an upward force on the wings of about",
+    "options": [
+      "7.8 kN",
+      "15.6 kN",
+      "1.2 kN",
+      "31.2 kN"
+    ],
+    "answer": 1,
+    "explanation": "$\\Delta p = \\frac{1}{2}\\rho(v_1^2 - v_2^2) = 0.6 \\times (4900 - 3600) = 780$ Pa; force $= 780 \\times 20 = 15600$ N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Water flows at $1\\ \\mathrm{m\\,s^{-1}}$ through a garden hose of cross-sectional area $2\\ \\mathrm{cm^2}$ and leaves through a nozzle of area $0.5\\ \\mathrm{cm^2}$ pointing vertically upward. Taking $g = 10\\ \\mathrm{m\\,s^{-2}}$ and neglecting air resistance, the water rises above the nozzle to a height of about",
+    "options": [
+      "0.2 m",
+      "0.05 m",
+      "0.8 m",
+      "1.6 m"
+    ],
+    "answer": 2,
+    "explanation": "Continuity gives $v = 1 \\times \\frac{2}{0.5} = 4\\ \\mathrm{m\\,s^{-1}}$ at the nozzle; then $h = \\frac{v^2}{2g} = \\frac{16}{20} = 0.8$ m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In steady streamline flow of a liquid through a pipe, the velocity of the liquid at a fixed point in the pipe",
+    "options": [
+      "does not change with time",
+      "is the same at every point of the pipe",
+      "increases steadily with time",
+      "is always zero at the centre of the pipe"
+    ],
+    "answer": 0,
+    "explanation": "Steady flow means the velocity at each fixed point stays constant in time, though it may differ from point to point."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A small steel ball is released from rest just inside a tall jar of glycerine. As it falls, its speed",
+    "options": [
+      "increases uniformly for as long as it falls",
+      "rises to a maximum and then falls back to zero",
+      "increases at a decreasing rate and approaches a constant value",
+      "stays constant from the moment it is released"
+    ],
+    "answer": 2,
+    "explanation": "The viscous drag grows with speed until drag plus upthrust balance the weight; the acceleration then becomes zero and the ball moves at its terminal velocity."
+  },
+  {
+    "subject": "physics",
+    "topic": "Fluid Mechanics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A siphon tube draws water from a large open tank, its outlet being 1.25 m below the water surface in the tank. Treating the water as ideal and taking $g = 10\\ \\mathrm{m\\,s^{-2}}$, the speed with which water leaves the outlet is",
+    "options": [
+      "$5\\ \\mathrm{m\\,s^{-1}}$",
+      "$2.5\\ \\mathrm{m\\,s^{-1}}$",
+      "$25\\ \\mathrm{m\\,s^{-1}}$",
+      "$3.5\\ \\mathrm{m\\,s^{-1}}$"
+    ],
+    "answer": 0,
+    "explanation": "Bernoulli between the tank surface and the outlet, both at atmospheric pressure: $v = \\sqrt{2gh} = \\sqrt{2 \\times 10 \\times 1.25} = 5\\ \\mathrm{m\\,s^{-1}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A clinical thermometer has a narrow constriction in its capillary just above the bulb so that",
+    "options": [
+      "the mercury expands more for each degree of temperature rise",
+      "the thermometer can read temperatures up to 110 °C",
+      "the mercury thread does not fall back into the bulb before the reading is taken",
+      "the bulb takes in heat from the body more quickly"
+    ],
+    "answer": 2,
+    "explanation": "When the thermometer is taken from the mouth, the thread breaks at the constriction and stays in place, so the highest temperature can be read later."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For an ideal gas held at constant pressure, the cubical expansivity $\\frac{1}{V}\\frac{dV}{dT}$ at 27 °C is",
+    "options": [
+      "$\\frac{1}{273}$ per K",
+      "$\\frac{1}{27}$ per K",
+      "$\\frac{1}{300}$ per K",
+      "$\\frac{1}{3}$ per K"
+    ],
+    "answer": 2,
+    "explanation": "$V \\propto T$ at constant pressure, so $\\frac{1}{V}\\frac{dV}{dT} = \\frac{1}{T} = \\frac{1}{300}$ per K at 300 K."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A steel ball of diameter 2.002 cm rests on a circular hole of diameter 2.000 cm in a brass plate, both at 20 °C. The linear expansivities of brass and steel are $2.0 \\times 10^{-5}$ and $1.2 \\times 10^{-5}$ per °C. If the ball and the plate are heated together, the ball just slips through the hole at about",
+    "options": [
+      "125 °C",
+      "70 °C",
+      "It never slips through, since the ball also expands",
+      "145 °C"
+    ],
+    "answer": 3,
+    "explanation": "The hole gains on the ball by $2 \\times (2.0 - 1.2) \\times 10^{-5}$ cm per °C $= 1.6 \\times 10^{-5}$ cm per °C; closing a 0.002 cm gap needs about 125 °C of heating, i.e. up to about 145 °C."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A metal has a linear expansivity of $1 \\times 10^{-5}$ per °C. When a solid block of it is heated through 100 °C, its density",
+    "options": [
+      "decreases by about 0.1%",
+      "decreases by about 0.3%",
+      "increases by about 0.3%",
+      "stays the same"
+    ],
+    "answer": 1,
+    "explanation": "The volume rises by $3\\alpha\\Delta T = 3 \\times 10^{-5} \\times 100 = 0.003$, i.e. 0.3%, while the mass is unchanged, so the density falls by about 0.3%."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A steel metre scale is correct at 0 °C. A brass rod that is exactly 100 cm long at 0 °C is measured with this scale when both are at 40 °C. Taking the linear expansivities of brass and steel as $2.0 \\times 10^{-5}$ and $1.2 \\times 10^{-5}$ per °C, the scale reading is about",
+    "options": [
+      "100.080 cm",
+      "100.048 cm",
+      "100.032 cm",
+      "99.968 cm"
+    ],
+    "answer": 2,
+    "explanation": "The rod grows by $100 \\times 2.0 \\times 10^{-5} \\times 40 = 0.080$ cm, but each scale division also grows by $1.2 \\times 10^{-5} \\times 40$; the reading is about $100 + 100 \\times 0.8 \\times 10^{-5} \\times 40 = 100.032$ cm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A thick glass tumbler often cracks when very hot water is poured into it, mainly because",
+    "options": [
+      "glass contracts when it is heated",
+      "the outer surface expands faster than the inner surface",
+      "its inner surface heats and expands before the outer surface does, glass being a poor conductor",
+      "hot water reacts chemically with glass"
+    ],
+    "answer": 2,
+    "explanation": "The unequal expansion of the hot inner layer and the still-cold outer layer sets up large stresses that crack the glass."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The pendulum rods of accurate clocks and the measuring tapes of surveyors are often made of invar, an alloy of iron and nickel, because invar",
+    "options": [
+      "has a very large thermal conductivity",
+      "has a very high specific heat capacity",
+      "has a very high density",
+      "has a very small linear expansivity"
+    ],
+    "answer": 3,
+    "explanation": "Invar hardly changes its length with temperature, so the period of the pendulum and the length of the tape stay nearly constant."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A constant-volume gas thermometer shows a pressure of 80.0 cm of mercury at the ice point and 109.3 cm of mercury at the steam point. Taking the pressure to vary linearly with Celsius temperature and to become zero at absolute zero, absolute zero on the Celsius scale comes out as about",
+    "options": [
+      "−253 °C",
+      "−293 °C",
+      "−273 °C",
+      "−373 °C"
+    ],
+    "answer": 2,
+    "explanation": "The pressure rises by 29.3 cm over 100 °C; falling by 80.0 cm needs $\\frac{80.0}{29.3} \\times 100 \\approx 273$ °C below the ice point."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermometry and Expansion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A metal rod expands by 0.6 mm when heated through 50 °C. Another rod of the same metal, twice as long, is heated through 25 °C. It expands by",
+    "options": [
+      "0.3 mm",
+      "1.2 mm",
+      "0.6 mm",
+      "2.4 mm"
+    ],
+    "answer": 2,
+    "explanation": "$\\Delta L = L\\alpha\\Delta T$: doubling $L$ and halving $\\Delta T$ leaves $\\Delta L$ unchanged at 0.6 mm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Food cooks faster in a pressure cooker than in an open pan because",
+    "options": [
+      "the higher pressure inside raises the boiling point of water, so the food is cooked at a higher temperature",
+      "the higher pressure inside lowers the boiling point of water, so the water boils sooner",
+      "steam at high pressure has no latent heat to give out",
+      "the sealed lid makes the water boil at exactly 100 °C"
+    ],
+    "answer": 0,
+    "explanation": "Raising the pressure raises the boiling point to about 120 °C, and food cooks faster at that higher temperature."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "During hard exercise a person of mass 60 kg loses 350 g of sweat by evaporation. Taking the latent heat of evaporation of sweat as $2.4 \\times 10^6\\ \\mathrm{J\\,kg^{-1}}$ and the average specific heat capacity of the body as $3500\\ \\mathrm{J\\,kg^{-1}\\,K^{-1}}$, the heat carried away would, if kept in the body, have raised its temperature by",
+    "options": [
+      "4 °C",
+      "0.4 °C",
+      "14 °C",
+      "40 °C"
+    ],
+    "answer": 0,
+    "explanation": "Heat removed $= 0.35 \\times 2.4 \\times 10^6 = 8.4 \\times 10^5$ J; $\\Delta T = \\frac{8.4 \\times 10^5}{60 \\times 3500} = 4$ °C."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Three liquids that do not react are mixed in an insulated vessel of negligible heat capacity: 1 kg at 80 °C with specific heat capacity $2000\\ \\mathrm{J\\,kg^{-1}\\,K^{-1}}$, 2 kg at 20 °C with $1500\\ \\mathrm{J\\,kg^{-1}\\,K^{-1}}$, and 0.5 kg at 65 °C with $4000\\ \\mathrm{J\\,kg^{-1}\\,K^{-1}}$. The final temperature is",
+    "options": [
+      "50 °C",
+      "55 °C",
+      "43.6 °C",
+      "40 °C"
+    ],
+    "answer": 0,
+    "explanation": "The heat capacities are 2000, 3000 and 2000 J/K, so $T = \\frac{2000 \\times 80 + 3000 \\times 20 + 2000 \\times 65}{7000} = \\frac{350000}{7000} = 50$ °C."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A calorimeter of water equivalent 20 g holds 180 g of water at 34 °C. Taking the specific heat capacity of ice as 0.5 cal per g per °C, that of water as 1 cal per g per °C and the latent heat of fusion of ice as 80 cal per g, the largest mass of ice at −10 °C that can be added if all of it is to melt is",
+    "options": [
+      "85 g",
+      "72 g",
+      "76.5 g",
+      "80 g"
+    ],
+    "answer": 3,
+    "explanation": "Heat available in cooling to 0 °C $= (20 + 180) \\times 34 = 6800$ cal; each gram of ice needs $0.5 \\times 10 + 80 = 85$ cal, so $m = \\frac{6800}{85} = 80$ g."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A heater of constant power is placed in 1 kg of ice at −20 °C, with no heat losses. The ice reaches 0 °C after 1 minute. Taking the specific heat capacity of ice as $2100\\ \\mathrm{J\\,kg^{-1}\\,K^{-1}}$ and its specific latent heat of fusion as $3.36 \\times 10^5\\ \\mathrm{J\\,kg^{-1}}$, the further time needed to melt all of it is",
+    "options": [
+      "4 min",
+      "16 min",
+      "9 min",
+      "8 min"
+    ],
+    "answer": 3,
+    "explanation": "Power $= \\frac{1 \\times 2100 \\times 20}{60} = 700$ W; melting needs $\\frac{3.36 \\times 10^5}{700} = 480$ s $= 8$ min."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A copper block is replaced by another copper block of twice the mass. Its specific heat capacity and its heat capacity respectively become",
+    "options": [
+      "doubled and unchanged",
+      "both doubled",
+      "unchanged and doubled",
+      "both unchanged"
+    ],
+    "answer": 2,
+    "explanation": "Specific heat capacity is a property of the material, while heat capacity $= mc$ grows with the mass."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A 42 g bullet, already at 0 °C, moving at $400\\ \\mathrm{m\\,s^{-1}}$ is stopped inside a large block of ice at 0 °C. If all its kinetic energy goes into melting ice, the mass of ice melted is (specific latent heat of fusion of ice $= 3.36 \\times 10^5\\ \\mathrm{J\\,kg^{-1}}$)",
+    "options": [
+      "20 g",
+      "5 g",
+      "10 g",
+      "1 g"
+    ],
+    "answer": 2,
+    "explanation": "KE $= \\frac{1}{2} \\times 0.042 \\times 400^2 = 3360$ J; mass melted $= \\frac{3360}{3.36 \\times 10^5} = 0.01$ kg $= 10$ g."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Water kept in an unglazed earthen pot stays cooler than the air on a hot dry day because",
+    "options": [
+      "clay is a good conductor and carries heat away to the ground",
+      "water seeps through the pores and evaporates from the outer surface, taking latent heat from the water inside",
+      "clay reflects all the radiation falling on it",
+      "water in clay has a lower specific heat capacity"
+    ],
+    "answer": 1,
+    "explanation": "Evaporation needs latent heat, which is drawn largely from the pot and the water in it, so the water cools."
+  },
+  {
+    "subject": "physics",
+    "topic": "Calorimetry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A solid is heated at a constant rate with no heat losses. On its temperature-time graph, the straight rising part for the liquid is less steep than the straight rising part for the solid. This shows that",
+    "options": [
+      "the liquid has a smaller specific heat capacity than the solid",
+      "the latent heat of fusion is greater than the latent heat of vaporisation",
+      "the liquid has a greater specific heat capacity than the solid",
+      "the liquid loses heat faster than the solid"
+    ],
+    "answer": 2,
+    "explanation": "For a constant power and mass, the slope $\\frac{dT}{dt} = \\frac{P}{mc}$; a smaller slope means a larger $c$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A house wall is a layer of brick 20 cm thick (thermal conductivity $0.8\\ \\mathrm{W\\,m^{-1}\\,K^{-1}}$) covered by a layer of insulation 5 cm thick (thermal conductivity $0.05\\ \\mathrm{W\\,m^{-1}\\,K^{-1}}$). If the inside face is at 25 °C and the outside face at −5 °C, the steady rate of heat loss through each square metre of the wall is",
+    "options": [
+      "120 W",
+      "30 W",
+      "150 W",
+      "24 W"
+    ],
+    "answer": 3,
+    "explanation": "Thermal resistances per square metre add: $\\frac{0.20}{0.8} + \\frac{0.05}{0.05} = 1.25\\ \\mathrm{K\\,W^{-1}}$; rate $= \\frac{30}{1.25} = 24$ W."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two identical metal rods placed end to end between a hot and a cold reservoir conduct heat at a rate $H$. If the same rods are instead placed side by side, each connecting the same two reservoirs directly, the rate of heat flow becomes",
+    "options": [
+      "$4H$",
+      "$2H$",
+      "$H$",
+      "$\\frac{H}{2}$"
+    ],
+    "answer": 0,
+    "explanation": "End to end the resistance is $2R$; side by side it is $\\frac{R}{2}$, which is 4 times smaller, so the rate becomes $4H$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Newton's law of cooling, that the rate of loss of heat is proportional to the excess temperature over the surroundings, holds well only when",
+    "options": [
+      "the body is a perfect black body",
+      "the surroundings are at absolute zero",
+      "the excess temperature of the body is small",
+      "the body is placed in a vacuum"
+    ],
+    "answer": 2,
+    "explanation": "Newton's law is an approximation of Stefan's law, $T^4 - T_0^4 \\approx 4T_0^3(T - T_0)$, valid when $T - T_0$ is small."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A cup of hot tea is to be drunk 10 minutes from now and should then be as cool as possible. A fixed amount of cold milk is to be added to it. By Newton's law of cooling, the milk should be added",
+    "options": [
+      "at the start, straight away",
+      "at the end of the 10 minutes, just before drinking",
+      "half-way through the 10 minutes",
+      "at any time, since it makes no difference"
+    ],
+    "answer": 1,
+    "explanation": "Hotter tea loses heat faster to the room, so keeping it hot (without milk) during the wait lets it lose the most heat; the milk then gives the same mixing drop at the end."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Treating human skin at 310 K as a black body and taking Wien's constant as $2.9 \\times 10^{-3}$ m K, the wavelength at which it radiates most strongly is about",
+    "options": [
+      "$0.94\\ \\mu\\mathrm{m}$",
+      "$9.4\\ \\mu\\mathrm{m}$",
+      "$94\\ \\mu\\mathrm{m}$",
+      "$9.4$ nm"
+    ],
+    "answer": 1,
+    "explanation": "$\\lambda_m = \\frac{b}{T} = \\frac{2.9 \\times 10^{-3}}{310} \\approx 9.4 \\times 10^{-6}$ m, in the infrared; this is the range used by thermal cameras."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A black body radiates power $P$. If its absolute temperature is doubled and its surface area is halved, it radiates power",
+    "options": [
+      "$16P$",
+      "$8P$",
+      "$4P$",
+      "$32P$"
+    ],
+    "answer": 1,
+    "explanation": "$P \\propto AT^4$: $\\frac{1}{2} \\times 2^4 = 8$, so the power becomes $8P$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Heat flows at 2 kW through the flat aluminium base of a cooking pot, 4 mm thick and of area $0.02\\ \\mathrm{m^2}$, into boiling water. Taking the thermal conductivity of aluminium as $200\\ \\mathrm{W\\,m^{-1}\\,K^{-1}}$, the outer face of the base is hotter than the inner face by",
+    "options": [
+      "0.2 °C",
+      "2 °C",
+      "20 °C",
+      "200 °C"
+    ],
+    "answer": 1,
+    "explanation": "$\\Delta T = \\frac{Hd}{kA} = \\frac{2000 \\times 0.004}{200 \\times 0.02} = 2$ °C."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Three rods of the same length and cross-section are joined at one end to a common junction, and the rods are lagged. The free end of rod P, of thermal conductivity $3K$, is kept at 100 °C, while the free ends of rods Q and R, each of thermal conductivity $K$, are kept at 0 °C. In the steady state the temperature of the junction is",
+    "options": [
+      "60 °C",
+      "75 °C",
+      "50 °C",
+      "33.3 °C"
+    ],
+    "answer": 0,
+    "explanation": "Heat in = heat out at the junction: $3K(100 - T) = K T + K T$, so $300 = 5T$ and $T = 60$ °C."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "On a cold morning a steel railing feels much colder to the hand than a wooden bench, though both are at the same temperature. This is because steel",
+    "options": [
+      "is actually at a lower temperature than the wood",
+      "is a much better conductor and draws heat from the hand faster",
+      "has a much higher specific heat capacity than wood",
+      "radiates cold towards the hand"
+    ],
+    "answer": 1,
+    "explanation": "The sensation depends on how fast heat leaves the skin; steel conducts it away far faster than wood."
+  },
+  {
+    "subject": "physics",
+    "topic": "Heat Transfer",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Equal volumes of water and of an oil are cooled in turn in the same vessel in the same surroundings; the heat capacity of the vessel can be neglected. The water (density $1000\\ \\mathrm{kg\\,m^{-3}}$, specific heat capacity $4200\\ \\mathrm{J\\,kg^{-1}\\,K^{-1}}$) takes 2 minutes to cool from 50 °C to 40 °C. The oil (density $800\\ \\mathrm{kg\\,m^{-3}}$, specific heat capacity $2100\\ \\mathrm{J\\,kg^{-1}\\,K^{-1}}$) cools through the same range in",
+    "options": [
+      "60 s",
+      "48 s",
+      "96 s",
+      "5 min"
+    ],
+    "answer": 1,
+    "explanation": "The rate of heat loss is the same, so time $\\propto \\rho c$: $t = 120 \\times \\frac{800 \\times 2100}{1000 \\times 4200} = 48$ s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinetic Theory of Gases",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Taking $R = 8.3\\ \\mathrm{J\\,mol^{-1}\\,K^{-1}}$, the rms speed of nitrogen molecules ($M = 28$ g/mol) at 300 K is about",
+    "options": [
+      "$422\\ \\mathrm{m\\,s^{-1}}$",
+      "$476\\ \\mathrm{m\\,s^{-1}}$",
+      "$16\\ \\mathrm{m\\,s^{-1}}$",
+      "$517\\ \\mathrm{m\\,s^{-1}}$"
+    ],
+    "answer": 3,
+    "explanation": "$v_{rms} = \\sqrt{\\frac{3RT}{M}} = \\sqrt{\\frac{3 \\times 8.3 \\times 300}{0.028}} \\approx 517\\ \\mathrm{m\\,s^{-1}}$ (the molar mass must be in kg/mol)."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinetic Theory of Gases",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The molecules of gas X at absolute temperature $T$ have an rms speed $v$. Gas Y, whose molar mass is twice that of X, is at absolute temperature $2T$. The rms speed of the molecules of Y is",
+    "options": [
+      "$2v$",
+      "$v$",
+      "$\\sqrt{2}v$",
+      "$\\frac{v}{2}$"
+    ],
+    "answer": 1,
+    "explanation": "$v_{rms} \\propto \\sqrt{\\frac{T}{M}}$, and doubling both $T$ and $M$ leaves the ratio unchanged."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinetic Theory of Gases",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A vessel holds 2 mol of helium and 1 mol of oxygen at 300 K, both behaving as ideal gases with rigid molecules. Taking $R = 8.3\\ \\mathrm{J\\,mol^{-1}\\,K^{-1}}$, the total internal energy of the mixture is about",
+    "options": [
+      "11.2 kJ",
+      "16.2 kJ",
+      "18.7 kJ",
+      "13.7 kJ"
+    ],
+    "answer": 3,
+    "explanation": "$U = \\left(2 \\times \\frac{3}{2} + 1 \\times \\frac{5}{2}\\right)RT = 5.5 \\times 8.3 \\times 300 \\approx 13.7$ kJ."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinetic Theory of Gases",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "An ideal gas has $\\gamma = \\frac{C_p}{C_v} = \\frac{5}{3}$. Each of its molecules has",
+    "options": [
+      "5 degrees of freedom, as for a diatomic gas",
+      "6 degrees of freedom, as for a non-linear polyatomic gas",
+      "7 degrees of freedom, as for a vibrating diatomic gas",
+      "3 degrees of freedom, as for a monatomic gas"
+    ],
+    "answer": 3,
+    "explanation": "$\\gamma = 1 + \\frac{2}{f}$; $\\gamma = \\frac{5}{3}$ gives $f = 3$, the three translational degrees of a monatomic gas."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinetic Theory of Gases",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A gas contains $2.5 \\times 10^{25}$ molecules per cubic metre, and the mean translational kinetic energy of a molecule is $6 \\times 10^{-21}$ J. The pressure of the gas is",
+    "options": [
+      "$1.5 \\times 10^5$ Pa",
+      "$5.0 \\times 10^4$ Pa",
+      "$1.0 \\times 10^5$ Pa",
+      "$3.0 \\times 10^5$ Pa"
+    ],
+    "answer": 2,
+    "explanation": "$p = \\frac{1}{3}nmv^2 = \\frac{2}{3}n\\bar{E} = \\frac{2}{3} \\times 2.5 \\times 10^{25} \\times 6 \\times 10^{-21} = 1.0 \\times 10^5$ Pa."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinetic Theory of Gases",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The Moon has practically no atmosphere. According to kinetic theory, the main reason is that",
+    "options": [
+      "many gas molecules at its surface temperatures move fast compared with its low escape speed, so gases gradually escape",
+      "its surface is too cold for any substance to exist as a gas",
+      "its gravity is too strong for gas molecules to move freely",
+      "the Sun's light turns every gas on it into a solid"
+    ],
+    "answer": 0,
+    "explanation": "The Moon's escape speed is only about 2.4 km/s; a good fraction of molecules in the high-speed tail of the distribution exceed it, so over time the gases leak away."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinetic Theory of Gases",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A thermally insulated box containing an ideal monatomic gas of molar mass $M$ moves with speed $v$ and is suddenly stopped. If all the kinetic energy of the gas's ordered motion becomes internal energy of the gas, its temperature rises by",
+    "options": [
+      "$\\frac{Mv^2}{3R}$",
+      "$\\frac{Mv^2}{2R}$",
+      "$\\frac{Mv^2}{5R}$",
+      "$\\frac{2Mv^2}{3R}$"
+    ],
+    "answer": 0,
+    "explanation": "Per mole, $\\frac{1}{2}Mv^2 = \\frac{3}{2}R\\Delta T$, so $\\Delta T = \\frac{Mv^2}{3R}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinetic Theory of Gases",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The ratio of the rms speed of the molecules of a gas at 27 °C to that at 927 °C is",
+    "options": [
+      "1 : 2",
+      "1 : 4",
+      "$1 : \\sqrt{2}$",
+      "$\\sqrt{3} : \\sqrt{103}$"
+    ],
+    "answer": 0,
+    "explanation": "$v_{rms} \\propto \\sqrt{T}$ with $T$ in kelvin: $\\sqrt{\\frac{300}{1200}} = \\frac{1}{2}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinetic Theory of Gases",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Taking $R = 8.3\\ \\mathrm{J\\,mol^{-1}\\,K^{-1}}$, the specific heat capacity at constant volume of helium (an ideal monatomic gas, $M = 4$ g/mol) is about",
+    "options": [
+      "$5.2 \\times 10^3\\ \\mathrm{J\\,kg^{-1}\\,K^{-1}}$",
+      "$3.1 \\times 10^3\\ \\mathrm{J\\,kg^{-1}\\,K^{-1}}$",
+      "$2.1 \\times 10^3\\ \\mathrm{J\\,kg^{-1}\\,K^{-1}}$",
+      "$3.1\\ \\mathrm{J\\,kg^{-1}\\,K^{-1}}$"
+    ],
+    "answer": 1,
+    "explanation": "$c_v = \\frac{C_v}{M} = \\frac{1.5 \\times 8.3}{0.004} \\approx 3.1 \\times 10^3\\ \\mathrm{J\\,kg^{-1}\\,K^{-1}}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Kinetic Theory of Gases",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "At high temperatures the molecules of a diatomic gas also vibrate, which adds two more quadratic energy terms (one kinetic, one potential) per molecule. Treating the gas as ideal, its $\\gamma = \\frac{C_p}{C_v}$ then becomes",
+    "options": [
+      "$\\frac{9}{7}$",
+      "$\\frac{7}{5}$",
+      "$\\frac{4}{3}$",
+      "$\\frac{5}{3}$"
+    ],
+    "answer": 0,
+    "explanation": "Now $f = 7$, so $C_v = \\frac{7}{2}R$, $C_p = \\frac{9}{2}R$ and $\\gamma = \\frac{9}{7}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "2 mol of an ideal monatomic gas is heated at constant pressure so that its temperature rises by 50 K. Taking $R = 8.3\\ \\mathrm{J\\,mol^{-1}\\,K^{-1}}$, the heat supplied is",
+    "options": [
+      "1245 J",
+      "830 J",
+      "2075 J",
+      "2905 J"
+    ],
+    "answer": 2,
+    "explanation": "$Q = nC_p\\Delta T = 2 \\times \\frac{5}{2} \\times 8.3 \\times 50 = 2075$ J."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "An ideal gas is compressed slowly at constant temperature, 500 J of work being done on it. During the compression the gas",
+    "options": [
+      "takes in 500 J of heat, its internal energy staying the same",
+      "gives out 500 J of heat, its internal energy staying the same",
+      "gains 500 J of internal energy and exchanges no heat",
+      "gives out 250 J of heat and gains 250 J of internal energy"
+    ],
+    "answer": 1,
+    "explanation": "For an ideal gas at constant temperature $\\Delta U = 0$, so by the first law $Q = W = -500$ J: 500 J of heat leaves the gas."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Air ($\\gamma = 1.4$) is compressed adiabatically to half its volume. Taking $2^{0.4} = 1.32$, its pressure becomes about",
+    "options": [
+      "2.64 times its original value",
+      "2.00 times its original value",
+      "1.32 times its original value",
+      "2.80 times its original value"
+    ],
+    "answer": 0,
+    "explanation": "$pV^\\gamma$ is constant, so $\\frac{p_2}{p_1} = 2^{1.4} = 2 \\times 2^{0.4} = 2.64$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An ideal gas expands from state A (2 L, $3 \\times 10^5$ Pa) to state B (6 L, $1 \\times 10^5$ Pa) along a straight line on its pressure–volume diagram. The work done by the gas is",
+    "options": [
+      "400 J",
+      "1200 J",
+      "800 J",
+      "1600 J"
+    ],
+    "answer": 2,
+    "explanation": "Work = area under the line, a trapezium: $\\frac{(3 + 1) \\times 10^5}{2} \\times 4 \\times 10^{-3} = 800$ J."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A sample of an ideal diatomic gas ($\\gamma = 1.4$) needs 700 J of heat for a certain rise in temperature at constant pressure. The heat needed to give the same sample the same rise in temperature at constant volume is",
+    "options": [
+      "980 J",
+      "500 J",
+      "700 J",
+      "200 J"
+    ],
+    "answer": 1,
+    "explanation": "$\\frac{Q_p}{Q_v} = \\frac{C_p}{C_v} = 1.4$, so $Q_v = \\frac{700}{1.4} = 500$ J."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "When a car tyre bursts, the air rushing out feels cool. This is because",
+    "options": [
+      "the rubber of the tyre absorbs heat from the air",
+      "the air expands suddenly, almost adiabatically, doing work against the atmosphere at the expense of its internal energy",
+      "the air expands at constant temperature",
+      "air at high pressure is always colder than the atmosphere"
+    ],
+    "answer": 1,
+    "explanation": "In a rapid expansion there is no time for heat exchange ($Q = 0$), so $\\Delta U = -W$ and the temperature falls."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An inventor claims an engine that takes in heat at 400 K, rejects heat at 300 K, and has an efficiency of 30%. This claim",
+    "options": [
+      "is possible, because 30% is less than 100%",
+      "is possible, because the greatest efficiency between these temperatures is about 33%",
+      "is possible only if the engine runs very slowly",
+      "is impossible, because no engine working between these temperatures can exceed 25%"
+    ],
+    "answer": 3,
+    "explanation": "The Carnot limit is $1 - \\frac{300}{400} = 25\\%$, and no engine between the same two temperatures can do better."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A Carnot engine has an efficiency of $\\frac{1}{6}$. When the temperature of its sink is lowered by 62 K, the source being unchanged, its efficiency becomes $\\frac{1}{3}$. The temperatures of the source and the sink at first were",
+    "options": [
+      "310 K and 248 K",
+      "372 K and 248 K",
+      "186 K and 155 K",
+      "372 K and 310 K"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{T_2}{T_1} = \\frac{5}{6}$ and $\\frac{T_2 - 62}{T_1} = \\frac{2}{3}$; subtracting gives $\\frac{62}{T_1} = \\frac{1}{6}$, so $T_1 = 372$ K and $T_2 = 310$ K."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In which of the following does the entropy of the substance named decrease?",
+    "options": [
+      "Water freezing into ice",
+      "Ice melting into water",
+      "A gas expanding freely into a vacuum",
+      "Sugar dissolving in water"
+    ],
+    "answer": 0,
+    "explanation": "Freezing turns a disordered liquid into an ordered crystal while heat leaves it, so its entropy falls; the other three increase disorder."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A refrigerator is left running with its door open inside a closed, well-insulated room. Over a long time, the temperature of the room",
+    "options": [
+      "slowly rises",
+      "slowly falls",
+      "stays the same",
+      "falls until it equals the temperature of the freezer"
+    ],
+    "answer": 0,
+    "explanation": "The heat pumped out at the back equals the heat taken from inside plus the electrical work; with the door open the net effect is the electrical work turning into heat in the room."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "When a system is taken from state A to state B along path ACB, it takes in 80 J of heat and does 30 J of work. Along another path ADB it does 10 J of work. The heat it takes in along ADB is",
+    "options": [
+      "40 J",
+      "100 J",
+      "60 J",
+      "90 J"
+    ],
+    "answer": 2,
+    "explanation": "$\\Delta U = 80 - 30 = 50$ J is the same for any path; along ADB, $Q = \\Delta U + W = 50 + 10 = 60$ J."
+  },
+  {
+    "subject": "physics",
+    "topic": "Thermodynamics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An ideal gas expands isothermally from volume $V$ to $2V$, doing work $W$. Continuing at the same temperature, it expands further from $2V$ to $4V$. The work it does in this second stage is",
+    "options": [
+      "$2W$",
+      "$W$",
+      "$\\frac{W}{2}$",
+      "$4W$"
+    ],
+    "answer": 1,
+    "explanation": "Isothermal work $= nRT\\ln\\frac{V_2}{V_1}$ depends only on the ratio of volumes, which is 2 in both stages."
+  }
+]

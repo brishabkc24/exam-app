@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Of 100 people surveyed, 50 use app A, 45 use app B and 40 use app C; 20 use both A and B, 15 use both B and C, 18 use both A and C, and 12 use none of the three. The number of people who use all three apps is",
+    "options": [
+      "9",
+      "12",
+      "6",
+      "4"
+    ],
+    "answer": 2,
+    "explanation": "$n(A \\cup B \\cup C) = 100 - 12 = 88$ and $88 = 50 + 45 + 40 - 20 - 15 - 18 + x = 82 + x$, so $x = 6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Among the readers of three newspapers $X$, $Y$ and $Z$, 12 read both $X$ and $Y$, 9 read both $Y$ and $Z$, 7 read both $X$ and $Z$, and 4 read all three. The number of readers who read exactly two of the three papers is",
+    "options": [
+      "28",
+      "20",
+      "24",
+      "16"
+    ],
+    "answer": 3,
+    "explanation": "Exactly two $= (12 + 9 + 7) - 3 \\times 4 = 16$, because each reader of all three is counted in all three pairwise figures."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Let $A = \\{1, 2, 3\\}$ and $B = \\{2, 3, 5\\}$. The number of elements in $(A \\times B) \\cap (B \\times A)$ is",
+    "options": [
+      "9",
+      "2",
+      "6",
+      "4"
+    ],
+    "answer": 3,
+    "explanation": "$(A \\times B) \\cap (B \\times A) = (A \\cap B) \\times (A \\cap B)$ and $A \\cap B = \\{2, 3\\}$, so it has $2 \\times 2 = 4$ elements."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The number of different equivalence relations that can be defined on the set $\\{a, b, c, d\\}$ is",
+    "options": [
+      "16",
+      "24",
+      "15",
+      "14"
+    ],
+    "answer": 2,
+    "explanation": "Equivalence relations correspond to partitions: one block 1, blocks 3+1: 4, 2+2: 3, 2+1+1: 6, four singletons 1; total $1 + 4 + 3 + 6 + 1 = 15$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "On the set $\\{1, 2, 3\\}$, how many symmetric relations contain the ordered pair $(1, 2)$?",
+    "options": [
+      "64",
+      "32",
+      "16",
+      "128"
+    ],
+    "answer": 1,
+    "explanation": "A symmetric relation is fixed by choosing the 3 diagonal pairs and the 3 unordered pairs $\\{a, b\\}$ freely ($2^6$ ways); $\\{1, 2\\}$ is forced in, leaving $2^5 = 32$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The number of equivalence relations on the set $\\{1, 2, 3\\}$ that contain the ordered pair $(1, 2)$ is",
+    "options": [
+      "1",
+      "3",
+      "5",
+      "2"
+    ],
+    "answer": 3,
+    "explanation": "1 and 2 must be in the same class, so the partition is either $\\{1, 2\\}, \\{3\\}$ or $\\{1, 2, 3\\}$: 2 relations."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "On the set of all straight lines in a plane, the relation $R$ is defined by $l\\,R\\,m$ if and only if $l$ is perpendicular to $m$. Then $R$ is",
+    "options": [
+      "an equivalence relation",
+      "reflexive and symmetric but not transitive",
+      "transitive but not symmetric",
+      "symmetric but neither reflexive nor transitive"
+    ],
+    "answer": 3,
+    "explanation": "No line is perpendicular to itself; if $l \\perp m$ then $m \\perp l$; but $l \\perp m$ and $m \\perp n$ give $l \\parallel n$, so transitivity fails."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "On the set $\\{1, 2, 3, \\ldots, 10\\}$ the relation $R$ is defined by $a\\,R\\,b$ if and only if $a^2 - b^2$ is divisible by 5. The number of ordered pairs in $R$ is",
+    "options": [
+      "36",
+      "40",
+      "32",
+      "28"
+    ],
+    "answer": 0,
+    "explanation": "$a^2 \\bmod 5$ splits the set into classes $\\{5, 10\\}$, $\\{1, 4, 6, 9\\}$ and $\\{2, 3, 7, 8\\}$, so $R$ has $2^2 + 4^2 + 4^2 = 36$ pairs."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "$A$ has 3 elements and $B$ has 4 elements. The number of functions from $A$ to $B$ that are not one-one is",
+    "options": [
+      "24",
+      "57",
+      "36",
+      "40"
+    ],
+    "answer": 3,
+    "explanation": "All functions: $4^3 = 64$; one-one functions: $4 \\times 3 \\times 2 = 24$; so $64 - 24 = 40$ are not one-one."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The number of functions $f: \\{1, 2, 3\\} \\to \\{1, 2, 3, 4, 5, 6\\}$ with $f(1) < f(2) < f(3)$ is",
+    "options": [
+      "120",
+      "56",
+      "20",
+      "216"
+    ],
+    "answer": 2,
+    "explanation": "Each choice of 3 different values from the 6 gives exactly one increasing function, so the count is $C(6, 3) = 20$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The domain of the real function $f(x) = \\log_{x - 1}(5 - x)$ is",
+    "options": [
+      "$(1, 5)$",
+      "$(2, 5)$",
+      "$(-\\infty, 2) \\cup (2, 5)$",
+      "$(1, 2) \\cup (2, 5)$"
+    ],
+    "answer": 3,
+    "explanation": "Need $5 - x > 0$, base $x - 1 > 0$ and base $x - 1 \\ne 1$: $1 < x < 5$ with $x \\ne 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The range of the function $f(x) = 4^x - 2^{x + 1} + 3$, where $x$ is any real number, is",
+    "options": [
+      "$[2, \\infty)$",
+      "$(2, \\infty)$",
+      "$[3, \\infty)$",
+      "$(3, \\infty)$"
+    ],
+    "answer": 0,
+    "explanation": "With $t = 2^x > 0$, $f = t^2 - 2t + 3 = (t - 1)^2 + 2$; the least value 2 is taken at $t = 1$ ($x = 0$) and $f$ grows without bound."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The range of the function $f(x) = |x - 1| - |x + 2|$, where $x$ is any real number, is",
+    "options": [
+      "$(-3, 3)$",
+      "$[0, 3]$",
+      "$[-1, 3]$",
+      "$[-3, 3]$"
+    ],
+    "answer": 3,
+    "explanation": "For $x \\le -2$, $f = 3$; for $x \\ge 1$, $f = -3$; between them $f = -2x - 1$ runs from 3 to $-3$. So the range is $[-3, 3]$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of the following functions of the real variable $x$ is NOT an odd function?",
+    "options": [
+      "$x|x|$",
+      "$\\ln\\left(x + \\sqrt{x^2 + 1}\\right)$",
+      "$\\frac{2^x - 1}{2^x + 1}$",
+      "$x \\sin x$"
+    ],
+    "answer": 3,
+    "explanation": "$(-x)\\sin(-x) = x\\sin x$, so $x \\sin x$ is even; each of the others satisfies $f(-x) = -f(x)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For real $x$, $[x]$ denotes the greatest integer not exceeding $x$. Which of the following functions is NOT periodic?",
+    "options": [
+      "$\\sin x + \\cos 2x$",
+      "$\\tan x + |\\cos x|$",
+      "$\\sin x + \\cos \\pi x$",
+      "$x - [x]$"
+    ],
+    "answer": 2,
+    "explanation": "$\\sin x$ has period $2\\pi$ and $\\cos \\pi x$ has period 2; their ratio $\\pi$ is irrational, so no common period exists. The others have periods $2\\pi$, $\\pi$ and 1."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The function $f: \\mathbb{R} \\to (-1, 1)$ given by $f(x) = \\frac{e^x - e^{-x}}{e^x + e^{-x}}$ is one-one and onto. Its inverse $f^{-1}(x)$ is",
+    "options": [
+      "$\\ln\\frac{1 + x}{1 - x}$",
+      "$\\frac{1}{2}\\ln\\frac{1 - x}{1 + x}$",
+      "$\\frac{1}{2}\\ln\\frac{1 + x}{1 - x}$",
+      "$2\\ln\\frac{1 + x}{1 - x}$"
+    ],
+    "answer": 2,
+    "explanation": "From $y = \\frac{e^{2x} - 1}{e^{2x} + 1}$, $e^{2x} = \\frac{1 + y}{1 - y}$, so $x = \\frac{1}{2}\\ln\\frac{1 + y}{1 - y}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The function $f: \\mathbb{Z} \\to \\mathbb{Z}$, where $\\mathbb{Z}$ is the set of integers, is defined by $f(n) = n + (-1)^n$. Then $f$ is",
+    "options": [
+      "one-one and onto",
+      "one-one but not onto",
+      "onto but not one-one",
+      "neither one-one nor onto"
+    ],
+    "answer": 0,
+    "explanation": "$f$ sends each even $n$ to $n + 1$ and each odd $n$ to $n - 1$, so it swaps $2m$ and $2m + 1$; it is its own inverse, hence a bijection."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sets and Functions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The domain of the real function $f(x) = \\sqrt{\\log_{10}\\frac{5x - x^2}{4}}$ is",
+    "options": [
+      "$[1, 4]$",
+      "$(0, 5)$",
+      "$(1, 4)$",
+      "$[1, 4)$"
+    ],
+    "answer": 0,
+    "explanation": "Need $\\log_{10}\\frac{5x - x^2}{4} \\ge 0$, that is $\\frac{5x - x^2}{4} \\ge 1$, so $x^2 - 5x + 4 \\le 0$, giving $1 \\le x \\le 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The number of integers $x$ that satisfy $2 \\le |x - 3| < 5$ is",
+    "options": [
+      "9",
+      "8",
+      "6",
+      "4"
+    ],
+    "answer": 2,
+    "explanation": "$|x - 3|$ must be 2, 3 or 4, so $x - 3 = \\pm 2, \\pm 3, \\pm 4$, giving $x = -1, 0, 1, 5, 6, 7$: six integers."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The set of all real $x$ that satisfy $|x^2 - 3x| < 2$ is",
+    "options": [
+      "$(1, 2)$",
+      "$\\left(\\frac{3 - \\sqrt{17}}{2}, 1\\right) \\cup \\left(2, \\frac{3 + \\sqrt{17}}{2}\\right)$",
+      "$\\left(\\frac{3 - \\sqrt{17}}{2}, \\frac{3 + \\sqrt{17}}{2}\\right)$",
+      "$(-\\infty, 1) \\cup (2, \\infty)$"
+    ],
+    "answer": 1,
+    "explanation": "Need $x^2 - 3x + 2 > 0$ (so $x < 1$ or $x > 2$) and $x^2 - 3x - 2 < 0$ (so $\\frac{3 - \\sqrt{17}}{2} < x < \\frac{3 + \\sqrt{17}}{2}$); intersect the two."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The set of real numbers $x$ for which $|x| + |x - 2| > 4$ is",
+    "options": [
+      "$(-1, 3)$",
+      "$(-\\infty, -2) \\cup (2, \\infty)$",
+      "$(-\\infty, -1) \\cup (3, \\infty)$",
+      "$(-\\infty, 1) \\cup (3, \\infty)$"
+    ],
+    "answer": 2,
+    "explanation": "For $x \\ge 2$ the sum is $2x - 2 > 4$, so $x > 3$; for $x \\le 0$ it is $2 - 2x > 4$, so $x < -1$; on $[0, 2]$ it equals 2."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The number of real solutions of the equation $|x^2 - 4x| = 4$ is",
+    "options": [
+      "4",
+      "3",
+      "2",
+      "1"
+    ],
+    "answer": 1,
+    "explanation": "$x^2 - 4x = 4$ gives $x = 2 \\pm 2\\sqrt{2}$ (two roots) and $x^2 - 4x = -4$ gives $(x - 2)^2 = 0$, $x = 2$ (one root): 3 in all."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Real Number System and Logic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $-1 \\le x \\le 3$, then $x^2$ lies in the interval",
+    "options": [
+      "$[1, 9]$",
+      "$[-1, 9]$",
+      "$[0, 9]$",
+      "$(0, 9]$"
+    ],
+    "answer": 2,
+    "explanation": "$x$ can be 0, which gives $x^2 = 0$, and the largest $|x|$ is 3, which gives 9; so $0 \\le x^2 \\le 9$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $\\alpha$, $\\beta$ and $\\gamma$ are the roots of $x^3 - 2x^2 + 3x - 4 = 0$, then $\\alpha^2 + \\beta^2 + \\gamma^2$ equals",
+    "options": [
+      "10",
+      "2",
+      "$-8$",
+      "$-2$"
+    ],
+    "answer": 3,
+    "explanation": "$\\sum\\alpha = 2$ and $\\sum\\alpha\\beta = 3$, so $\\sum\\alpha^2 = 2^2 - 2 \\times 3 = -2$ (two of the roots are non-real)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $\\alpha$, $\\beta$ and $\\gamma$ are the roots of $x^3 - 3x^2 + 2x - 1 = 0$, then the sum $\\alpha^2\\beta + \\alpha^2\\gamma + \\beta^2\\alpha + \\beta^2\\gamma + \\gamma^2\\alpha + \\gamma^2\\beta$ equals",
+    "options": [
+      "9",
+      "6",
+      "5",
+      "3"
+    ],
+    "answer": 3,
+    "explanation": "This sum equals $(\\sum\\alpha)(\\sum\\alpha\\beta) - 3\\alpha\\beta\\gamma = 3 \\times 2 - 3 \\times 1 = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The roots of $x^3 - 12x^2 + 39x - k = 0$ are in arithmetic progression. The value of $k$ is",
+    "options": [
+      "36",
+      "28",
+      "20",
+      "30"
+    ],
+    "answer": 1,
+    "explanation": "The middle root is $\\frac{12}{3} = 4$, so $64 - 192 + 156 - k = 0$ and $k = 28$; the roots are 1, 4, 7."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The roots of $x^3 - 7x^2 + kx - 8 = 0$ are in geometric progression. The value of $k$ is",
+    "options": [
+      "12",
+      "14",
+      "16",
+      "7"
+    ],
+    "answer": 1,
+    "explanation": "If the roots are $\\frac{a}{r}$, $a$, $ar$, their product $a^3 = 8$ gives $a = 2$; then $8 - 28 + 2k - 8 = 0$, so $k = 14$ (roots 1, 2, 4)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The equations $x^2 + kx + 1 = 0$ and $x^2 + x + k = 0$, where $k \\ne 1$, have a common root. The value of $k$ is",
+    "options": [
+      "1",
+      "$-2$",
+      "2",
+      "$-1$"
+    ],
+    "answer": 1,
+    "explanation": "Subtracting gives $(k - 1)x = k - 1$, so the common root is $x = 1$; then $1 + k + 1 = 0$ and $k = -2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For real $x$, the set of all values taken by $\\frac{x + 1}{x^2 + 3}$ is",
+    "options": [
+      "$\\left[-\\frac{1}{6}, \\frac{1}{2}\\right]$",
+      "$\\left[-\\frac{1}{2}, \\frac{1}{2}\\right]$",
+      "$\\left[0, \\frac{1}{2}\\right]$",
+      "$\\left[-\\frac{1}{6}, \\frac{1}{3}\\right]$"
+    ],
+    "answer": 0,
+    "explanation": "$y(x^2 + 3) = x + 1$ has a real $x$ when $1 - 4y(3y - 1) \\ge 0$, that is $(6y + 1)(2y - 1) \\le 0$, so $-\\frac{1}{6} \\le y \\le \\frac{1}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Both roots of $x^2 - 2kx + k^2 + k - 5 = 0$ are real and less than 5 exactly when",
+    "options": [
+      "$k \\le 5$",
+      "$k < 4$",
+      "$4 < k \\le 5$",
+      "$k < 5$"
+    ],
+    "answer": 1,
+    "explanation": "Real roots need $4k^2 - 4(k^2 + k - 5) \\ge 0$, so $k \\le 5$; both below 5 also needs $f(5) = k^2 - 9k + 20 > 0$ and $k < 5$, which together give $k < 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The roots of $x^2 - (k - 2)x + k - 4 = 0$ are of opposite signs and the positive root is the larger in absolute value exactly when",
+    "options": [
+      "$k < 4$",
+      "$k > 2$",
+      "$k < 2$",
+      "$2 < k < 4$"
+    ],
+    "answer": 3,
+    "explanation": "Opposite signs need product $k - 4 < 0$; the positive root being larger in size needs sum $k - 2 > 0$. Together $2 < k < 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $\\alpha$ and $\\beta$ are the roots of $2x^2 - 3x + 5 = 0$, the equation whose roots are $\\alpha + 2$ and $\\beta + 2$ is",
+    "options": [
+      "$2x^2 + 5x + 7 = 0$",
+      "$2x^2 - 11x + 19 = 0$",
+      "$2x^2 - 7x + 11 = 0$",
+      "$2x^2 - 11x + 15 = 0$"
+    ],
+    "answer": 1,
+    "explanation": "Replace $x$ by $x - 2$: $2(x - 2)^2 - 3(x - 2) + 5 = 2x^2 - 11x + 19$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The number of complex numbers $z$ that satisfy $z^2 = \\bar{z}$ is",
+    "options": [
+      "3",
+      "2",
+      "1",
+      "4"
+    ],
+    "answer": 3,
+    "explanation": "$|z|^2 = |z|$ gives $z = 0$ or $|z| = 1$; then $z^3 = z\\bar{z} = 1$, so $z$ is a cube root of unity. Solutions: $0, 1, \\omega, \\omega^2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The set of points $z$ in the Argand plane that satisfy $|z - 1| + |z + 1| = 4$ is",
+    "options": [
+      "a circle with centre at the origin",
+      "a hyperbola with foci at $1$ and $-1$",
+      "the line segment joining $-1$ and $1$",
+      "an ellipse with foci at $1$ and $-1$"
+    ],
+    "answer": 3,
+    "explanation": "The sum of distances from the fixed points $1$ and $-1$ is the constant 4, which is more than the distance 2 between them; this defines an ellipse."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $z = x + iy$ with $x$, $y$ real, the points for which the imaginary part of $z^2$ equals 4 lie on",
+    "options": [
+      "the hyperbola $x^2 - y^2 = 4$",
+      "the rectangular hyperbola $xy = 4$",
+      "the rectangular hyperbola $xy = 2$",
+      "the circle $x^2 + y^2 = 4$"
+    ],
+    "answer": 2,
+    "explanation": "$z^2 = x^2 - y^2 + 2ixy$, so $2xy = 4$, that is $xy = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A complex number $z$ satisfies $\\left|z - \\frac{4}{z}\\right| = 2$. The greatest possible value of $|z|$ is",
+    "options": [
+      "$\\sqrt{5} + 1$",
+      "$\\sqrt{5} - 1$",
+      "$4$",
+      "$\\sqrt{3} + 1$"
+    ],
+    "answer": 0,
+    "explanation": "$|z| - \\frac{4}{|z|} \\le \\left|z - \\frac{4}{z}\\right| = 2$, so $|z|^2 - 2|z| - 4 \\le 0$ and $|z| \\le 1 + \\sqrt{5}$; the value is reached at $z = 1 + \\sqrt{5}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For a positive integer $n$, $\\left(\\frac{1 + \\cos\\theta + i\\sin\\theta}{1 + \\cos\\theta - i\\sin\\theta}\\right)^n$ equals",
+    "options": [
+      "$\\cos n\\theta + i\\sin n\\theta$",
+      "$\\cos n\\theta - i\\sin n\\theta$",
+      "$\\cos\\frac{n\\theta}{2} + i\\sin\\frac{n\\theta}{2}$",
+      "$\\cos 2n\\theta + i\\sin 2n\\theta$"
+    ],
+    "answer": 0,
+    "explanation": "With $w = e^{i\\theta}$ the fraction is $\\frac{1 + w}{1 + \\bar{w}} = \\frac{1 + w}{1 + 1/w} = w$, so its $n$th power is $e^{in\\theta}$ by De Moivre."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Let $\\alpha = \\cos\\frac{2\\pi}{5} + i\\sin\\frac{2\\pi}{5}$. The value of $(1 - \\alpha)(1 - \\alpha^2)(1 - \\alpha^3)(1 - \\alpha^4)$ is",
+    "options": [
+      "0",
+      "5",
+      "1",
+      "4"
+    ],
+    "answer": 1,
+    "explanation": "$x^5 - 1 = (x - 1)(x - \\alpha)(x - \\alpha^2)(x - \\alpha^3)(x - \\alpha^4)$, so the product equals $1 + x + x^2 + x^3 + x^4$ at $x = 1$, which is 5."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $z = x + iy$ with $x$ and $y$ real, then $|e^{iz}|$ equals",
+    "options": [
+      "$e^{-y}$",
+      "$e^{y}$",
+      "$e^{x}$",
+      "$e^{-x}$"
+    ],
+    "answer": 0,
+    "explanation": "$e^{iz} = e^{ix - y} = e^{-y}(\\cos x + i\\sin x)$, whose modulus is $e^{-y}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For non-zero complex numbers $z_1$ and $z_2$, $|z_1 + z_2| = |z_1| + |z_2|$. Then $\\arg z_1 - \\arg z_2$ equals",
+    "options": [
+      "$\\frac{\\pi}{2}$",
+      "0",
+      "$\\pi$",
+      "$\\frac{\\pi}{4}$"
+    ],
+    "answer": 1,
+    "explanation": "Equality in the triangle inequality holds only when $z_1$ and $z_2$ point in the same direction from the origin, so their arguments are equal."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Complex Numbers",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Let $z = \\frac{\\sqrt{3} + i}{2}$. The least positive integer $n$ for which $z^n = -i$ is",
+    "options": [
+      "9",
+      "3",
+      "6",
+      "12"
+    ],
+    "answer": 0,
+    "explanation": "$z = \\cos\\frac{\\pi}{6} + i\\sin\\frac{\\pi}{6}$, so $z^n$ has argument $\\frac{n\\pi}{6}$; $-i$ has argument $\\frac{3\\pi}{2}$, giving $n = 9$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In an arithmetic progression the sum of the first $p$ terms equals the sum of the first $q$ terms, where $p \\ne q$. The sum of its first $p + q$ terms is",
+    "options": [
+      "$p + q$",
+      "$-(p + q)$",
+      "$pq$",
+      "0"
+    ],
+    "answer": 3,
+    "explanation": "$S_p = S_q$ gives $(p - q)[2a + (p + q - 1)d] = 0$, so $2a + (p + q - 1)d = 0$ and $S_{p+q} = \\frac{p + q}{2} \\times 0 = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The sum to infinity of the series $1 + \\frac{4}{5} + \\frac{7}{5^2} + \\frac{10}{5^3} + \\cdots$ is",
+    "options": [
+      "$\\frac{35}{16}$",
+      "$\\frac{5}{4}$",
+      "$\\frac{25}{16}$",
+      "$\\frac{15}{8}$"
+    ],
+    "answer": 0,
+    "explanation": "For $a + (a + d)r + (a + 2d)r^2 + \\cdots$ the sum is $\\frac{a}{1 - r} + \\frac{dr}{(1 - r)^2} = \\frac{5}{4} + \\frac{3 \\cdot \\frac{1}{5}}{\\frac{16}{25}} = \\frac{5}{4} + \\frac{15}{16} = \\frac{35}{16}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The sum to infinity of the series $\\frac{1}{1 \\cdot 2 \\cdot 3} + \\frac{1}{2 \\cdot 3 \\cdot 4} + \\frac{1}{3 \\cdot 4 \\cdot 5} + \\cdots$ is",
+    "options": [
+      "$\\frac{1}{2}$",
+      "$\\frac{1}{4}$",
+      "$\\frac{1}{6}$",
+      "$\\frac{1}{3}$"
+    ],
+    "answer": 1,
+    "explanation": "$\\frac{1}{r(r + 1)(r + 2)} = \\frac{1}{2}\\left[\\frac{1}{r(r + 1)} - \\frac{1}{(r + 1)(r + 2)}\\right]$, so the terms telescope to $\\frac{1}{2} \\cdot \\frac{1}{1 \\cdot 2} = \\frac{1}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The sum of the first 10 terms of the series $1 + (1 + 2) + (1 + 2 + 3) + (1 + 2 + 3 + 4) + \\cdots$ is",
+    "options": [
+      "220",
+      "55",
+      "385",
+      "165"
+    ],
+    "answer": 0,
+    "explanation": "The $r$th term is $\\frac{r(r + 1)}{2}$, and $\\sum_{r=1}^{n}\\frac{r(r + 1)}{2} = \\frac{n(n + 1)(n + 2)}{6} = \\frac{10 \\cdot 11 \\cdot 12}{6} = 220$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Between two positive numbers $a$ and $b$, one arithmetic mean $A$ is inserted, and separately two geometric means $G_1$ and $G_2$ are inserted. Then $\\frac{G_1^2}{G_2} + \\frac{G_2^2}{G_1}$ equals",
+    "options": [
+      "$2A$",
+      "$A$",
+      "$A^2$",
+      "$\\frac{A}{2}$"
+    ],
+    "answer": 0,
+    "explanation": "$a, G_1, G_2, b$ is a GP, so $G_1^2 = aG_2$ and $G_2^2 = bG_1$; the sum is $a + b = 2A$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The first three terms of a harmonic progression are 3, 4 and 6. Its fourth term is",
+    "options": [
+      "8",
+      "9",
+      "12",
+      "10"
+    ],
+    "answer": 2,
+    "explanation": "The reciprocals $\\frac{1}{3}, \\frac{1}{4}, \\frac{1}{6}$ form an AP with difference $-\\frac{1}{12}$; the next is $\\frac{1}{12}$, so the fourth term is 12."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Positive numbers $a$, $b$, $c$ (none equal to 1) are in geometric progression, and $a^{1/x} = b^{1/y} = c^{1/z}$. Then $x$, $y$, $z$ are in",
+    "options": [
+      "geometric progression",
+      "arithmetic progression",
+      "harmonic progression",
+      "the ratio $1 : 2 : 4$"
+    ],
+    "answer": 1,
+    "explanation": "Let the common value be $t$; then $\\log a = x\\log t$, $\\log b = y\\log t$, $\\log c = z\\log t$. Since $b^2 = ac$, $2y = x + z$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The value of $1^2 - 2^2 + 3^2 - 4^2 + \\cdots + 19^2 - 20^2$ is",
+    "options": [
+      "$-210$",
+      "$-200$",
+      "$-420$",
+      "210"
+    ],
+    "answer": 0,
+    "explanation": "Each pair gives $(2r - 1)^2 - (2r)^2 = -(4r - 1)$, and $\\sum_{r=1}^{10}(4r - 1) = 220 - 10 = 210$, so the value is $-210$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Sequence and Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The $m$th term of a harmonic progression is $n$ and its $n$th term is $m$, where $m \\ne n$. Its $(mn)$th term is",
+    "options": [
+      "$mn$",
+      "$m + n$",
+      "$\\frac{1}{mn}$",
+      "1"
+    ],
+    "answer": 3,
+    "explanation": "The reciprocals form an AP with $a + (m - 1)d = \\frac{1}{n}$ and $a + (n - 1)d = \\frac{1}{m}$, giving $a = d = \\frac{1}{mn}$; its $(mn)$th term is $mn \\cdot \\frac{1}{mn} = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The largest natural number that divides $n^5 - n$ for every natural number $n$ is",
+    "options": [
+      "10",
+      "60",
+      "120",
+      "30"
+    ],
+    "answer": 3,
+    "explanation": "$n^5 - n = (n - 1)n(n + 1)(n^2 + 1)$ is always divisible by 2, 3 and (by Fermat) 5, so by 30; at $n = 2$ it equals 30, so nothing larger works."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Let $P(n)$ be the statement $2 + 4 + 6 + \\cdots + 2n = n^2 + n + 2$. Which of the following is correct?",
+    "options": [
+      "$P(n)$ is true for every natural number $n$",
+      "$P(1)$ is true but $P(k)$ does not imply $P(k + 1)$",
+      "If $P(k)$ is true then $P(k + 1)$ is true, but $P(n)$ is false for every $n$",
+      "$P(n)$ is true only for $n = 1$"
+    ],
+    "answer": 2,
+    "explanation": "Adding $2(k + 1)$ to $k^2 + k + 2$ gives $(k + 1)^2 + (k + 1) + 2$, so the step works; but the true sum is $n^2 + n$, so the base case and every case fail."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The least natural number $m$ such that $n! > 3^n$ for every natural number $n \\ge m$ is",
+    "options": [
+      "6",
+      "7",
+      "8",
+      "5"
+    ],
+    "answer": 1,
+    "explanation": "$6! = 720 < 729 = 3^6$ but $7! = 5040 > 2187 = 3^7$, and if $k! > 3^k$ with $k \\ge 7$ then $(k + 1)! > (k + 1)3^k > 3^{k+1}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For positive real numbers $a$, $b$ and $c$, the least value of $(a + b + c)\\left(\\frac{1}{a} + \\frac{1}{b} + \\frac{1}{c}\\right)$ is",
+    "options": [
+      "3",
+      "6",
+      "9",
+      "1"
+    ],
+    "answer": 2,
+    "explanation": "By AM-GM, $a + b + c \\ge 3\\sqrt[3]{abc}$ and $\\frac{1}{a} + \\frac{1}{b} + \\frac{1}{c} \\ge \\frac{3}{\\sqrt[3]{abc}}$, so the product is at least 9, with equality when $a = b = c$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Positive numbers $x$ and $y$ satisfy $xy^2 = 32$. The least possible value of $x + y$ is",
+    "options": [
+      "8",
+      "12",
+      "6",
+      "$4\\sqrt{2}$"
+    ],
+    "answer": 2,
+    "explanation": "Write $x + y = x + \\frac{y}{2} + \\frac{y}{2} \\ge 3\\sqrt[3]{\\frac{xy^2}{4}} = 3\\sqrt[3]{8} = 6$, with equality at $x = \\frac{y}{2}$, that is $x = 2$, $y = 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Mathematical Induction and Inequalities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For every natural number $n$, the sum $1 \\cdot 1! + 2 \\cdot 2! + 3 \\cdot 3! + \\cdots + n \\cdot n!$ equals",
+    "options": [
+      "$(n + 1)!$",
+      "$n! + n - 1$",
+      "$(n + 2)! - 2$",
+      "$(n + 1)! - 1$"
+    ],
+    "answer": 3,
+    "explanation": "$r \\cdot r! = (r + 1)! - r!$, so the sum telescopes to $(n + 1)! - 1! = (n + 1)! - 1$; induction confirms it."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "All the 120 arrangements of the letters of the word SURYA are listed in dictionary (alphabetical) order. The word in the 50th place is",
+    "options": [
+      "SARYU",
+      "SARUY",
+      "SAURY",
+      "RYUSA"
+    ],
+    "answer": 0,
+    "explanation": "Words beginning with A and with R take $24 + 24 = 48$ places; then come SARUY (49th) and SARYU (50th)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The number of positive divisors of 10800 that are multiples of 15 is",
+    "options": [
+      "60",
+      "30",
+      "24",
+      "20"
+    ],
+    "answer": 1,
+    "explanation": "$10800 = 2^4 \\cdot 3^3 \\cdot 5^2$. A multiple of 15 must have $3^1$ to $3^3$ and $5^1$ to $5^2$: $5 \\times 3 \\times 2 = 30$ choices."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The sum of all the positive divisors of 72 is",
+    "options": [
+      "123",
+      "196",
+      "195",
+      "180"
+    ],
+    "answer": 2,
+    "explanation": "$72 = 2^3 \\cdot 3^2$, so the sum is $(1 + 2 + 4 + 8)(1 + 3 + 9) = 15 \\times 13 = 195$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The letters of the word GARDEN are arranged in a row. In how many arrangements does the word begin with G and the vowel A come somewhere before the vowel E?",
+    "options": [
+      "120",
+      "60",
+      "360",
+      "48"
+    ],
+    "answer": 1,
+    "explanation": "With G fixed first, the other 5 letters give $5! = 120$ orders; in exactly half of them A comes before E, so 60."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Six people, including A, B and C, sit at a round table; arrangements that differ only by a rotation are counted as the same. In how many arrangements does B sit next to A while C does not sit next to A?",
+    "options": [
+      "36",
+      "48",
+      "24",
+      "72"
+    ],
+    "answer": 0,
+    "explanation": "Fix A's seat. B takes one of A's 2 neighbouring seats, C one of the 3 seats not next to A, and the other 3 people fill the rest in $3!$ ways: $2 \\times 3 \\times 6 = 36$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The number of ordered triples $(x, y, z)$ of positive integers with $xyz = 30$ is",
+    "options": [
+      "27",
+      "9",
+      "6",
+      "18"
+    ],
+    "answer": 0,
+    "explanation": "$30 = 2 \\cdot 3 \\cdot 5$, and each of the three primes can go to any one of $x$, $y$, $z$: $3^3 = 27$ triples."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The number of different selections of 2 letters that can be made from the letters of the word COMMITTEE is",
+    "options": [
+      "15",
+      "36",
+      "18",
+      "21"
+    ],
+    "answer": 2,
+    "explanation": "The distinct letters are C, O, M, I, T, E: $C(6, 2) = 15$ pairs of different letters, plus MM, TT and EE: $15 + 3 = 18$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The number of triangles whose vertices are vertices of a regular decagon and none of whose sides is a side of the decagon is",
+    "options": [
+      "120",
+      "70",
+      "50",
+      "60"
+    ],
+    "answer": 2,
+    "explanation": "Of $C(10, 3) = 120$ triangles, 10 share two sides with the decagon and $10 \\times 6 = 60$ share exactly one; $120 - 10 - 60 = 50$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Permutation and Combination",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The number of four-digit numbers in which at least one digit is repeated is",
+    "options": [
+      "4536",
+      "3024",
+      "4464",
+      "5464"
+    ],
+    "answer": 2,
+    "explanation": "There are 9000 four-digit numbers and $9 \\times 9 \\times 8 \\times 7 = 4536$ with all digits different, so $9000 - 4536 = 4464$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The greatest coefficient in the expansion of $(1 + 2x)^7$ is",
+    "options": [
+      "560",
+      "672",
+      "448",
+      "35"
+    ],
+    "answer": 1,
+    "explanation": "$\\frac{T_{r+1}}{T_r} = \\frac{2(8 - r)}{r} \\ge 1$ while $r \\le 5$, so the greatest is $C(7, 5) \\cdot 2^5 = 21 \\times 32 = 672$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The value of $C(5, 0) + \\frac{C(5, 1)}{2} + \\frac{C(5, 2)}{3} + \\frac{C(5, 3)}{4} + \\frac{C(5, 4)}{5} + \\frac{C(5, 5)}{6}$ is",
+    "options": [
+      "$\\frac{16}{3}$",
+      "$\\frac{21}{2}$",
+      "$\\frac{63}{5}$",
+      "$\\frac{31}{6}$"
+    ],
+    "answer": 1,
+    "explanation": "$\\frac{C(n, r)}{r + 1} = \\frac{C(n + 1, r + 1)}{n + 1}$, so the sum is $\\frac{2^6 - 1}{6} = \\frac{63}{6} = \\frac{21}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For a positive integer $n$, the coefficient of the middle term in the expansion of $(1 + x)^{2n}$ equals",
+    "options": [
+      "$\\frac{1 \\cdot 3 \\cdot 5 \\cdots (2n - 1)}{n!}\\, 2^n$",
+      "$\\frac{1 \\cdot 3 \\cdot 5 \\cdots (2n - 1)}{n!}$",
+      "$2^n \\, n!$",
+      "$\\frac{(2n)!}{n!}$"
+    ],
+    "answer": 0,
+    "explanation": "It is $C(2n, n) = \\frac{(2n)!}{n!\\,n!}$, and $(2n)! = [1 \\cdot 3 \\cdots (2n - 1)][2 \\cdot 4 \\cdots 2n] = [1 \\cdot 3 \\cdots (2n - 1)]\\, 2^n n!$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $x$ is so small that $x^2$ and higher powers can be neglected, then $\\sqrt{1 + 2x}\\,(1 - 3x)^{-2}$ is approximately",
+    "options": [
+      "$1 - 5x$",
+      "$1 + 4x$",
+      "$1 + 6x$",
+      "$1 + 7x$"
+    ],
+    "answer": 3,
+    "explanation": "$\\sqrt{1 + 2x} \\approx 1 + x$ and $(1 - 3x)^{-2} \\approx 1 + 6x$, so the product is about $1 + 7x$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The expansion of $\\left(x^2 + \\frac{1}{x}\\right)^n$, where $n$ is a positive integer, contains a term independent of $x$ exactly when $n$ is",
+    "options": [
+      "an even number",
+      "a multiple of 3",
+      "a multiple of 4",
+      "an odd number"
+    ],
+    "answer": 1,
+    "explanation": "The general term has $x^{2(n - r) - r} = x^{2n - 3r}$; this power is 0 for an integer $r$ exactly when $3 \\mid 2n$, that is $3 \\mid n$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Write $5^{99} = 13q + r$, where $q$ and $r$ are integers and $0 \\le r < 13$. Using $5^4 = 625$, the value of $r$ is",
+    "options": [
+      "8",
+      "5",
+      "1",
+      "12"
+    ],
+    "answer": 0,
+    "explanation": "$5^4 = 625 = 13 \\times 48 + 1$, so $5^{96} = (5^4)^{24} \\equiv 1$ and $5^{99} \\equiv 5^3 = 125 = 13 \\times 9 + 8$, remainder 8."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "When $(1 - 3x + x^2)^{11}$ is multiplied out fully, the coefficients of all its terms add up to",
+    "options": [
+      "$-1$",
+      "1",
+      "0",
+      "$-11$"
+    ],
+    "answer": 0,
+    "explanation": "The sum of the coefficients is the value at $x = 1$: $(1 - 3 + 1)^{11} = (-1)^{11} = -1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Binomial Theorem",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In the expansion of $(1 + x + x^2)^5$, the sum of the coefficients of the even powers of $x$ (including the constant term) is",
+    "options": [
+      "121",
+      "243",
+      "61",
+      "122"
+    ],
+    "answer": 3,
+    "explanation": "Put $x = 1$ and $x = -1$: the sums $3^5 = 243$ and $1^5 = 1$ add to twice the even-power sum, so it is $\\frac{243 + 1}{2} = 122$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The sum of the infinite series $\\frac{2}{2!} + \\frac{2^2}{3!} + \\frac{2^3}{4!} + \\frac{2^4}{5!} + \\cdots$ is",
+    "options": [
+      "$\\frac{e^2 - 1}{2}$",
+      "$\\frac{e^2 - 3}{2}$",
+      "$e^2 - 3$",
+      "$\\frac{e^2 - 2}{2}$"
+    ],
+    "answer": 1,
+    "explanation": "$\\sum_{n \\ge 1}\\frac{2^n}{(n + 1)!} = \\frac{1}{2}\\sum_{m \\ge 2}\\frac{2^m}{m!} = \\frac{1}{2}(e^2 - 1 - 2) = \\frac{e^2 - 3}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The coefficient of $x^4$ in the expansion of $\\ln(1 + x + x^2 + x^3)$ in ascending powers of $x$ is",
+    "options": [
+      "$\\frac{1}{4}$",
+      "$-\\frac{1}{4}$",
+      "$-\\frac{3}{4}$",
+      "$\\frac{3}{4}$"
+    ],
+    "answer": 2,
+    "explanation": "$1 + x + x^2 + x^3 = \\frac{1 - x^4}{1 - x}$, so the log is $\\ln(1 - x^4) - \\ln(1 - x)$; the $x^4$ coefficients are $-1$ and $+\\frac{1}{4}$, total $-\\frac{3}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The product of the two values of $x$ that satisfy $\\log_2 x + \\log_x 2 = \\frac{5}{2}$ is",
+    "options": [
+      "8",
+      "$2\\sqrt{2}$",
+      "4",
+      "$4\\sqrt{2}$"
+    ],
+    "answer": 3,
+    "explanation": "With $t = \\log_2 x$, $t + \\frac{1}{t} = \\frac{5}{2}$ gives $t = 2$ or $\\frac{1}{2}$, so $x = 4$ or $\\sqrt{2}$; their product is $4\\sqrt{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The set of real $x$ that satisfy $\\log_2(x^2 - 3x) < 2$ is",
+    "options": [
+      "$(-1, 4)$",
+      "$(0, 3)$",
+      "$(-1, 0) \\cup (3, 4)$",
+      "$(-\\infty, 0) \\cup (3, \\infty)$"
+    ],
+    "answer": 2,
+    "explanation": "Need $x^2 - 3x > 0$ ($x < 0$ or $x > 3$) and $x^2 - 3x < 4$ ($-1 < x < 4$); together $(-1, 0) \\cup (3, 4)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Logarithm and Exponential Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The coefficient of $x^3$ in the expansion of $\\frac{e^x}{1 - x}$ in ascending powers of $x$ (for $|x| < 1$) is",
+    "options": [
+      "$\\frac{8}{3}$",
+      "$\\frac{1}{6}$",
+      "$\\frac{5}{2}$",
+      "3"
+    ],
+    "answer": 0,
+    "explanation": "Multiplying $e^x$ by $1 + x + x^2 + \\cdots$ gives the $x^3$ coefficient $1 + 1 + \\frac{1}{2!} + \\frac{1}{3!} = \\frac{8}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The rank of the matrix $\\begin{pmatrix} 1 & 2 & 3 \\\\ 2 & 4 & 6 \\\\ 1 & 1 & 1 \\end{pmatrix}$ is",
+    "options": [
+      "2",
+      "1",
+      "3",
+      "0"
+    ],
+    "answer": 0,
+    "explanation": "The determinant is 0 because row 2 is twice row 1, so the rank is less than 3; rows 1 and 3 are not proportional, so the rank is 2."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The area of the triangle with vertices $(k, 0)$, $(4, 0)$ and $(0, 2)$ is 4 square units. The possible values of $k$ are",
+    "options": [
+      "8 only",
+      "0 or 8",
+      "$-4$ or 4",
+      "0 or $-8$"
+    ],
+    "answer": 1,
+    "explanation": "Area $= \\frac{1}{2}\\left|\\begin{vmatrix} k & 0 & 1 \\\\ 4 & 0 & 1 \\\\ 0 & 2 & 1 \\end{vmatrix}\\right| = |4 - k| = 4$, so $k = 0$ or $8$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For the matrix $A = \\begin{pmatrix} 3 & -4 \\\\ 2 & -3 \\end{pmatrix}$, the inverse $A^{-1}$ equals",
+    "options": [
+      "$-A$",
+      "$A$",
+      "$A^T$",
+      "$I$, the unit matrix"
+    ],
+    "answer": 1,
+    "explanation": "$A^2 = \\begin{pmatrix} 9 - 8 & -12 + 12 \\\\ 6 - 6 & -8 + 9 \\end{pmatrix} = I$, so $A^{-1} = A$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For any angles $A$, $B$, $C$, the value of $\\begin{vmatrix} \\sin^2 A & \\cos^2 A & 1 \\\\ \\sin^2 B & \\cos^2 B & 1 \\\\ \\sin^2 C & \\cos^2 C & 1 \\end{vmatrix}$ is",
+    "options": [
+      "1",
+      "$\\sin A \\sin B \\sin C$",
+      "$-1$",
+      "0"
+    ],
+    "answer": 3,
+    "explanation": "Adding column 1 to column 2 makes column 2 all ones ($\\sin^2\\theta + \\cos^2\\theta = 1$), equal to column 3, so the determinant is 0."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$A$ is a square matrix of order 3 with $|A| = 3$. The value of $|A^{-1}\\,\\text{adj}\\,A|$ is",
+    "options": [
+      "1",
+      "3",
+      "9",
+      "$\\frac{1}{3}$"
+    ],
+    "answer": 1,
+    "explanation": "$|A^{-1}| = \\frac{1}{3}$ and $|\\text{adj}\\,A| = |A|^{2} = 9$, so the product is $\\frac{1}{3} \\times 9 = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Statement I: for every square matrix $A$, the matrix $A + A^T$ is symmetric. Statement II: for every square matrix $A$, the matrix $AA^T$ is symmetric. Which is correct?",
+    "options": [
+      "Both statements are true",
+      "Only Statement I is true",
+      "Only Statement II is true",
+      "Neither statement is true"
+    ],
+    "answer": 0,
+    "explanation": "$(A + A^T)^T = A^T + A$ and $(AA^T)^T = (A^T)^T A^T = AA^T$, so both are symmetric."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For $A = \\begin{pmatrix} 1 & 1 & 3 \\\\ 5 & 2 & 6 \\\\ -2 & -1 & -3 \\end{pmatrix}$, the least positive integer $k$ for which $A^k$ is the null matrix is",
+    "options": [
+      "2",
+      "4",
+      "3",
+      "6"
+    ],
+    "answer": 2,
+    "explanation": "$A^2 = \\begin{pmatrix} 0 & 0 & 0 \\\\ 3 & 3 & 9 \\\\ -1 & -1 & -3 \\end{pmatrix} \\ne O$, and multiplying once more by $A$ gives $A^3 = O$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Matrices and Determinants",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$A$ and $B$ are non-zero square matrices of the same order with $AB = O$, the null matrix. Then",
+    "options": [
+      "$A$ is singular but $B$ may be non-singular",
+      "$BA = O$ as well",
+      "both $A$ and $B$ are singular",
+      "one of $A$ and $B$ must be the null matrix"
+    ],
+    "answer": 2,
+    "explanation": "If $A$ were invertible, $B = A^{-1}AB = O$; if $B$ were invertible, $A = O$. Both are non-zero, so both are singular. ($BA$ need not be $O$.)"
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The three equations $x + y = 2$, $2x + 2y = k$ and $x - y = 0$ in the two unknowns $x$ and $y$ have a common solution when $k$ equals",
+    "options": [
+      "2",
+      "0",
+      "1",
+      "4"
+    ],
+    "answer": 3,
+    "explanation": "The first and third give $x = y = 1$; this must also satisfy the second, so $k = 2 + 2 = 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The homogeneous system $x + y + z = 0$, $x - y + z = 0$, $x + y - z = 0$ has",
+    "options": [
+      "infinitely many solutions",
+      "no solution",
+      "only the solution $x = y = z = 0$",
+      "exactly two solutions"
+    ],
+    "answer": 2,
+    "explanation": "The coefficient determinant is $\\begin{vmatrix} 1 & 1 & 1 \\\\ 1 & -1 & 1 \\\\ 1 & 1 & -1 \\end{vmatrix} = 4 \\ne 0$, so the only solution is the trivial one."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A system of three linear equations in $x$, $y$, $z$ has determinants $D = 4$, $D_x = 8$, $D_y = -4$ and $D_z = 12$ in Cramer's rule. Then $x + y + z$ equals",
+    "options": [
+      "4",
+      "16",
+      "2",
+      "3"
+    ],
+    "answer": 0,
+    "explanation": "$x = \\frac{8}{4} = 2$, $y = \\frac{-4}{4} = -1$, $z = \\frac{12}{4} = 3$, so $x + y + z = 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "System of Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The system $ax + y = a^2$, $x + ay = 1$ in the unknowns $x$ and $y$ has no solution exactly when $a$ equals",
+    "options": [
+      "1",
+      "$-1$",
+      "$\\pm 1$",
+      "0"
+    ],
+    "answer": 1,
+    "explanation": "The determinant $a^2 - 1$ vanishes for $a = \\pm 1$. For $a = 1$ both equations are $x + y = 1$ (infinitely many solutions); for $a = -1$ they become $x - y = -1$ and $x - y = 1$, which contradict."
+  }
+]

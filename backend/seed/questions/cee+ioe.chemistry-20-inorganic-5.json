@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "chemistry",
+    "topic": "Hydrogen, Oxygen and Water",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In ordinary hydrogen gas at room temperature, ortho hydrogen and para hydrogen are present in the ratio of about",
+    "options": [
+      "1 : 1",
+      "1 : 3",
+      "3 : 1",
+      "1 : 0"
+    ],
+    "answer": 2,
+    "explanation": "At room temperature equilibrium hydrogen is about 75% ortho (parallel nuclear spins) and 25% para, a ratio of 3 : 1."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Hydrogen, Oxygen and Water",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Ordinary hydrogen is cooled to about 20 K in contact with a catalyst such as activated charcoal. It changes almost completely into",
+    "options": [
+      "ortho hydrogen",
+      "a 3 : 1 mixture of ortho and para hydrogen",
+      "para hydrogen",
+      "atomic hydrogen"
+    ],
+    "answer": 2,
+    "explanation": "Para hydrogen, with antiparallel nuclear spins, is the lower-energy form, so at very low temperature the equilibrium lies almost wholly on the para side."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Hydrogen, Oxygen and Water",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of the following hydrides is electron-deficient?",
+    "options": [
+      "$\\mathrm{CH_4}$",
+      "$\\mathrm{NH_3}$",
+      "$\\mathrm{B_2H_6}$",
+      "$\\mathrm{H_2O}$"
+    ],
+    "answer": 2,
+    "explanation": "Boron has only three valence electrons, so diborane does not have enough electrons for ordinary two-electron bonds. Methane is electron-precise, while ammonia and water carry lone pairs (electron-rich)."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Hydrogen, Oxygen and Water",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Calcium carbide is treated with heavy water. The gas evolved is",
+    "options": [
+      "$\\mathrm{C_2D_2}$",
+      "$\\mathrm{CD_4}$",
+      "$\\mathrm{C_2H_2}$",
+      "$\\mathrm{D_2}$"
+    ],
+    "answer": 0,
+    "explanation": "$\\mathrm{CaC_2 + 2D_2O \\rightarrow C_2D_2 + Ca(OD)_2}$: the deuterium of the heavy water ends up in dideuteroacetylene."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Hydrogen, Oxygen and Water",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Heavy water is concentrated from ordinary water by prolonged electrolysis. This works because",
+    "options": [
+      "protium is set free at the cathode faster than deuterium, so the remaining water becomes richer in $\\mathrm{D_2O}$",
+      "heavy water conducts better and is decomposed first",
+      "heavy water has the lower boiling point and escapes as vapour",
+      "deuterium ions are discharged at the anode and collected separately"
+    ],
+    "answer": 0,
+    "explanation": "The lighter isotope is discharged more readily, so the gas carries away mostly $\\mathrm{H_2}$ and the undecomposed water is enriched in $\\mathrm{D_2O}$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Hydrogen, Oxygen and Water",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which of the following is greater for heavy water, $\\mathrm{D_2O}$, than for ordinary water?",
+    "options": [
+      "Boiling point",
+      "Dielectric constant",
+      "Ionic product",
+      "Solubility of common salt in it"
+    ],
+    "answer": 0,
+    "explanation": "$\\mathrm{D_2O}$ boils at 101.4 °C against 100 °C. Its dielectric constant, its ionic product and its power to dissolve ionic salts such as NaCl are all slightly lower than those of $\\mathrm{H_2O}$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Hydrogen, Oxygen and Water",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Hydrogen peroxide is added to an acidified solution of potassium dichromate and the mixture is shaken with ether. The ether layer turns deep blue. The blue colour is due to",
+    "options": [
+      "$\\mathrm{Cr_2(SO_4)_3}$",
+      "$\\mathrm{CrO_4^{2-}}$",
+      "$\\mathrm{CrO_5}$, chromium peroxide",
+      "$\\mathrm{CrO_2Cl_2}$"
+    ],
+    "answer": 2,
+    "explanation": "$\\mathrm{H_2O_2}$ converts dichromate into the blue peroxo compound $\\mathrm{CrO_5}$, which is more stable in ether; this is a test for hydrogen peroxide. Chromium(III) sulphate is green and chromate is yellow."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Hydrogen, Oxygen and Water",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The normality of an '11.2 volume' solution of hydrogen peroxide is (molar volume of a gas at STP = 22.4 L)",
+    "options": [
+      "2 N",
+      "1 N",
+      "0.5 N",
+      "4 N"
+    ],
+    "answer": 0,
+    "explanation": "1 L gives 11.2 L = 0.5 mol $\\mathrm{O_2}$; since $\\mathrm{2H_2O_2 \\rightarrow 2H_2O + O_2}$, it holds 1 mol $\\mathrm{H_2O_2}$ (1 M). With an n-factor of 2, the normality is 2 N."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Hydrogen, Oxygen and Water",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of the following statements about ozone is NOT correct?",
+    "options": [
+      "It is a stronger oxidising agent than oxygen",
+      "It is paramagnetic, like oxygen",
+      "Its formation from oxygen is endothermic",
+      "Its molecule is not linear"
+    ],
+    "answer": 1,
+    "explanation": "All the electrons in the ozone molecule are paired, so ozone is diamagnetic; it is $\\mathrm{O_2}$ that is paramagnetic."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Oxides",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of the following is a mixed oxide?",
+    "options": [
+      "$\\mathrm{Fe_2O_3}$",
+      "$\\mathrm{Fe_3O_4}$",
+      "$\\mathrm{Na_2O_2}$",
+      "$\\mathrm{MnO_2}$"
+    ],
+    "answer": 1,
+    "explanation": "$\\mathrm{Fe_3O_4}$ behaves as $\\mathrm{FeO \\cdot Fe_2O_3}$, containing iron in both the +2 and +3 states. $\\mathrm{Na_2O_2}$ is a peroxide and $\\mathrm{MnO_2}$ a dioxide."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Oxides",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The oxides CrO, $\\mathrm{Cr_2O_3}$ and $\\mathrm{CrO_3}$ are, respectively,",
+    "options": [
+      "acidic, amphoteric and basic",
+      "basic, acidic and amphoteric",
+      "basic, amphoteric and acidic",
+      "all three amphoteric"
+    ],
+    "answer": 2,
+    "explanation": "The acidic character of an element's oxides rises with its oxidation state: CrO (+2) is basic, $\\mathrm{Cr_2O_3}$ (+3) amphoteric and $\\mathrm{CrO_3}$ (+6) acidic."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Oxides",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Both oxides in which of the following pairs are amphoteric?",
+    "options": [
+      "MgO and ZnO",
+      "CaO and $\\mathrm{Al_2O_3}$",
+      "$\\mathrm{SiO_2}$ and BeO",
+      "BeO and ZnO"
+    ],
+    "answer": 3,
+    "explanation": "BeO and ZnO each react with acids and with alkalis. MgO and CaO are basic, and $\\mathrm{SiO_2}$ is acidic."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Oxides",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Sodium peroxide is added to ice-cold water. The products are",
+    "options": [
+      "sodium hydroxide and hydrogen peroxide",
+      "sodium hydroxide and oxygen",
+      "sodium oxide and oxygen",
+      "sodium hydroxide and hydrogen"
+    ],
+    "answer": 0,
+    "explanation": "In ice-cold water, $\\mathrm{Na_2O_2 + 2H_2O \\rightarrow 2NaOH + H_2O_2}$. At room temperature the peroxide formed decomposes, so oxygen is given off instead."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Hydrogen, Oxygen and Water",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Liquid oxygen is drawn into the gap between the poles of a strong magnet. This is because the oxygen molecule",
+    "options": [
+      "contains a triple bond",
+      "has all its electrons paired",
+      "is a polar molecule",
+      "has two unpaired electrons in its antibonding $\\pi^*$ orbitals"
+    ],
+    "answer": 3,
+    "explanation": "Molecular orbital theory places two unpaired electrons in the two $\\pi^*$ orbitals of $\\mathrm{O_2}$, which makes it paramagnetic."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Oxides",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which oxide reacts with water to give two different oxoacids, and is therefore called a mixed anhydride?",
+    "options": [
+      "$\\mathrm{NO_2}$",
+      "$\\mathrm{N_2O_5}$",
+      "$\\mathrm{SO_3}$",
+      "$\\mathrm{CO_2}$"
+    ],
+    "answer": 0,
+    "explanation": "$\\mathrm{2NO_2 + H_2O \\rightarrow HNO_2 + HNO_3}$: nitrogen in the +4 state disproportionates to +3 and +5. The other three each give a single acid."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Nitrogen and Its Compounds",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In the Haber process, $\\mathrm{N_2 + 3H_2 \\rightleftharpoons 2NH_3}$, a high pressure increases the equilibrium yield of ammonia because",
+    "options": [
+      "the forward reaction decreases the number of moles of gas",
+      "the forward reaction is endothermic",
+      "pressure makes the iron catalyst more active",
+      "ammonia decomposes faster at low pressure"
+    ],
+    "answer": 0,
+    "explanation": "Four moles of gas give two moles of ammonia, so by Le Chatelier's principle raising the pressure shifts the equilibrium forward."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Nitrogen and Its Compounds",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Ammonia is passed over heated copper(II) oxide: $\\mathrm{3CuO + 2NH_3 \\rightarrow 3Cu + N_2 + 3H_2O}$. In this reaction ammonia acts as",
+    "options": [
+      "an oxidising agent",
+      "a base",
+      "a reducing agent",
+      "a dehydrating agent"
+    ],
+    "answer": 2,
+    "explanation": "Nitrogen goes from −3 in ammonia to 0 in $\\mathrm{N_2}$ while copper(II) is reduced to the metal, so ammonia is the reducing agent."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Nitrogen and Its Compounds",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of the following metals gives hydrogen gas with very dilute (about 2%) nitric acid?",
+    "options": [
+      "Copper",
+      "Silver",
+      "Mercury",
+      "Magnesium"
+    ],
+    "answer": 3,
+    "explanation": "Magnesium (and manganese) are reactive enough to liberate hydrogen from very dilute nitric acid. Copper, silver and mercury lie below hydrogen and reduce the nitrate ion to oxides of nitrogen instead."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Nitrogen and Its Compounds",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The oxide of nitrogen that is a blue solid at low temperature and is the anhydride of nitrous acid is",
+    "options": [
+      "$\\mathrm{N_2O_5}$",
+      "$\\mathrm{N_2O_3}$",
+      "$\\mathrm{N_2O}$",
+      "$\\mathrm{N_2O_4}$"
+    ],
+    "answer": 1,
+    "explanation": "$\\mathrm{N_2O_3 + H_2O \\rightarrow 2HNO_2}$; dinitrogen trioxide is blue. $\\mathrm{N_2O_5}$ is the anhydride of nitric acid."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Nitrogen and Its Compounds",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Nitrous oxide, like oxygen, rekindles a glowing splinter. Which test tells the two gases apart?",
+    "options": [
+      "A glowing splinter: only oxygen rekindles it",
+      "Lime water: only nitrous oxide turns it milky",
+      "Mixing with nitric oxide: only oxygen gives brown fumes",
+      "Moist blue litmus: only nitrous oxide turns it red"
+    ],
+    "answer": 2,
+    "explanation": "Oxygen combines with NO to form brown $\\mathrm{NO_2}$, while $\\mathrm{N_2O}$ does not. Nitrous oxide is a neutral oxide, so it affects neither lime water nor litmus."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Carbon, Phosphorus and Sulphur",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Phosphine is bubbled through copper sulphate solution and a black precipitate forms. The precipitate is",
+    "options": [
+      "copper(II) sulphide",
+      "copper(I) oxide",
+      "copper phosphide, $\\mathrm{Cu_3P_2}$",
+      "copper(II) hydroxide"
+    ],
+    "answer": 2,
+    "explanation": "$\\mathrm{3CuSO_4 + 2PH_3 \\rightarrow Cu_3P_2 + 3H_2SO_4}$. No sulphide forms because phosphine supplies no sulphur."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Nitrogen and Its Compounds",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "10 L of nitrogen is mixed with 30 L of hydrogen and 20% of the nitrogen is converted into ammonia. All volumes being measured at the same temperature and pressure, the total volume of gas after the reaction is",
+    "options": [
+      "40 L",
+      "36 L",
+      "32 L",
+      "38 L"
+    ],
+    "answer": 1,
+    "explanation": "2 L of $\\mathrm{N_2}$ reacts with 6 L of $\\mathrm{H_2}$ to give 4 L of $\\mathrm{NH_3}$. Gas left: 8 L $\\mathrm{N_2}$ + 24 L $\\mathrm{H_2}$ + 4 L $\\mathrm{NH_3}$ = 36 L."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Nitrogen and Its Compounds",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In the Haber process, the ammonia in the gas leaving the converter is separated from the unreacted nitrogen and hydrogen by",
+    "options": [
+      "passing the gases over quicklime",
+      "cooling, which liquefies the ammonia",
+      "absorbing the hydrogen in palladium",
+      "burning off the hydrogen in air"
+    ],
+    "answer": 1,
+    "explanation": "Because of hydrogen bonding, ammonia liquefies far more easily than nitrogen or hydrogen, so cooling condenses it out and the remaining gases are recycled."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Nitrogen and Its Compounds",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A white crystalline nitrate crackles when heated and gives off brown fumes, leaving a yellow residue. The nitrate is",
+    "options": [
+      "sodium nitrate",
+      "potassium nitrate",
+      "ammonium nitrate",
+      "lead nitrate"
+    ],
+    "answer": 3,
+    "explanation": "$\\mathrm{2Pb(NO_3)_2 \\rightarrow 2PbO + 4NO_2 + O_2}$; the crystals decrepitate and the residue PbO is yellow. Sodium and potassium nitrates give only oxygen, and ammonium nitrate gives $\\mathrm{N_2O}$ and leaves no residue."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Carbon, Phosphorus and Sulphur",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Plastic (amorphous) sulphur is obtained by",
+    "options": [
+      "letting molten sulphur cool slowly in a crucible",
+      "evaporating a solution of sulphur in carbon disulphide",
+      "pouring boiling sulphur into cold water",
+      "keeping rhombic sulphur at 96 °C"
+    ],
+    "answer": 2,
+    "explanation": "Sudden cooling of boiling sulphur traps its long chains as a rubbery plastic mass. Slow cooling of the melt gives monoclinic sulphur, and the carbon disulphide solution gives rhombic crystals."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Carbon, Phosphorus and Sulphur",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of the following statements about sulphur dioxide is NOT correct?",
+    "options": [
+      "It is a neutral oxide",
+      "It dissolves in water to form sulphurous acid",
+      "It can act both as an oxidising and as a reducing agent",
+      "It is denser than air"
+    ],
+    "answer": 0,
+    "explanation": "$\\mathrm{SO_2}$ is an acidic oxide: $\\mathrm{SO_2 + H_2O \\rightarrow H_2SO_3}$. Sulphur is in the +4 state, between −2 and +6, so it can be oxidised or reduced."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Carbon, Phosphorus and Sulphur",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In the contact process, the gases from the sulphur burner are freed from dust and arsenic compounds before they enter the converter, because these impurities",
+    "options": [
+      "turn the sulphur trioxide back into sulphur",
+      "poison the catalyst",
+      "make the mixture explosive",
+      "raise the pressure in the converter"
+    ],
+    "answer": 1,
+    "explanation": "Dust and arsenic oxide settle on the catalyst surface and destroy its activity, so the gases are washed, dried and tested before conversion."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Carbon, Phosphorus and Sulphur",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Sulphur is heated with concentrated sulphuric acid. The products are",
+    "options": [
+      "hydrogen sulphide and water",
+      "sulphur dioxide and water",
+      "sulphur trioxide and hydrogen",
+      "sulphurous acid only"
+    ],
+    "answer": 1,
+    "explanation": "$\\mathrm{S + 2H_2SO_4 \\rightarrow 3SO_2 + 2H_2O}$: the hot concentrated acid oxidises sulphur and is itself reduced, both ending at the +4 state."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Carbon, Phosphorus and Sulphur",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A colourless solution gives a white precipitate with silver nitrate solution, which quickly turns yellow, then brown and finally black. The solution contains",
+    "options": [
+      "sodium chloride",
+      "sodium sulphate",
+      "sodium thiosulphate",
+      "sodium nitrate"
+    ],
+    "answer": 2,
+    "explanation": "Silver thiosulphate, $\\mathrm{Ag_2S_2O_3}$, is white but is hydrolysed at once to black silver sulphide, $\\mathrm{Ag_2S}$, passing through yellow and brown. Silver chloride stays white, and sulphate and nitrate give no lasting precipitate."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Carbon, Phosphorus and Sulphur",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Sodium thiosulphate is used as an 'antichlor' to remove the chlorine left in bleached cloth. In this reaction the thiosulphate is oxidised to",
+    "options": [
+      "tetrathionate",
+      "sulphur",
+      "sulphate",
+      "sulphide"
+    ],
+    "answer": 2,
+    "explanation": "Chlorine, a strong oxidising agent, takes thiosulphate all the way to sulphate: $\\mathrm{Na_2S_2O_3 + 4Cl_2 + 5H_2O \\rightarrow 2NaHSO_4 + 8HCl}$. The milder oxidant iodine stops at tetrathionate."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Carbon, Phosphorus and Sulphur",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The correct order of acid strength of the hydrides of group 16 in water is",
+    "options": [
+      "$\\mathrm{H_2O > H_2S > H_2Se > H_2Te}$",
+      "$\\mathrm{H_2S > H_2Se > H_2Te > H_2O}$",
+      "$\\mathrm{H_2O > H_2Te > H_2Se > H_2S}$",
+      "$\\mathrm{H_2Te > H_2Se > H_2S > H_2O}$"
+    ],
+    "answer": 3,
+    "explanation": "Down the group the central atom grows larger and the H–E bond becomes longer and weaker, so the proton is lost more easily; $\\mathrm{H_2Te}$ is the strongest acid and water the weakest."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Carbon, Phosphorus and Sulphur",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In the converter of the contact process, $\\mathrm{2SO_2 + O_2 \\rightarrow 2SO_3}$. The volume of oxygen at STP needed to convert 128 g of sulphur dioxide completely into sulphur trioxide is (S = 32, O = 16; molar volume = 22.4 L)",
+    "options": [
+      "44.8 L",
+      "11.2 L",
+      "22.4 L",
+      "33.6 L"
+    ],
+    "answer": 2,
+    "explanation": "128 g of $\\mathrm{SO_2}$ is 128/64 = 2 mol, which needs 1 mol of $\\mathrm{O_2}$, that is 22.4 L at STP."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Carbon, Phosphorus and Sulphur",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Iodine reacts exactly with 25 mL of 0.1 M sodium thiosulphate solution: $\\mathrm{I_2 + 2Na_2S_2O_3 \\rightarrow 2NaI + Na_2S_4O_6}$. The mass of iodine is (I = 127)",
+    "options": [
+      "0.635 g",
+      "0.1588 g",
+      "0.254 g",
+      "0.3175 g"
+    ],
+    "answer": 3,
+    "explanation": "Moles of thiosulphate = 0.025 × 0.1 = 0.0025; moles of $\\mathrm{I_2}$ = 0.00125; mass = 0.00125 × 254 = 0.3175 g."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Halogens",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Interhalogen compounds have the general formula $\\mathrm{XX'_n}$, where X is the larger halogen. The value of n can be",
+    "options": [
+      "2, 4 or 6",
+      "1, 3, 5 or 7",
+      "1 only",
+      "1, 2, 3 or 4"
+    ],
+    "answer": 1,
+    "explanation": "The larger atom uses its valence electrons in pairs, so it bonds to an odd number of the smaller halogen atoms, as in ClF, $\\mathrm{ClF_3}$, $\\mathrm{BrF_5}$ and $\\mathrm{IF_7}$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Halogens",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The shape of iodine heptafluoride, $\\mathrm{IF_7}$, is",
+    "options": [
+      "octahedral",
+      "pentagonal bipyramidal",
+      "trigonal bipyramidal",
+      "square pyramidal"
+    ],
+    "answer": 1,
+    "explanation": "Iodine has seven bond pairs and no lone pair ($\\mathrm{sp^3d^3}$), which gives a pentagonal bipyramid."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Halogens",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Iodine monochloride, ICl, is hydrolysed by water. The products are",
+    "options": [
+      "HI and HOCl",
+      "HCl and HI",
+      "HCl and HOI",
+      "HOCl and HOI"
+    ],
+    "answer": 2,
+    "explanation": "The more electronegative chlorine becomes chloride, while the less electronegative iodine joins the OH group: $\\mathrm{ICl + H_2O \\rightarrow HCl + HOI}$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Halogens",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A clear solution of bleaching powder is heated with a small amount of cobalt chloride. The gas given off is",
+    "options": [
+      "chlorine",
+      "hydrogen chloride",
+      "chlorine monoxide",
+      "oxygen"
+    ],
+    "answer": 3,
+    "explanation": "Cobalt chloride catalyses the decomposition $\\mathrm{2CaOCl_2 \\rightarrow 2CaCl_2 + O_2}$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Halogens",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The correct order of boiling points of the hydrogen halides is",
+    "options": [
+      "$\\mathrm{HI > HBr > HCl > HF}$",
+      "$\\mathrm{HF > HCl > HBr > HI}$",
+      "$\\mathrm{HCl > HBr > HI > HF}$",
+      "$\\mathrm{HF > HI > HBr > HCl}$"
+    ],
+    "answer": 3,
+    "explanation": "Hydrogen bonding gives HF the highest boiling point. Among the others, boiling point rises with molecular size because dispersion forces grow, so HI > HBr > HCl."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Halogens",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The correct order of the reducing power of the hydrogen halides is",
+    "options": [
+      "$\\mathrm{HI > HBr > HCl > HF}$",
+      "$\\mathrm{HF > HCl > HBr > HI}$",
+      "$\\mathrm{HCl > HBr > HI > HF}$",
+      "$\\mathrm{HBr > HI > HCl > HF}$"
+    ],
+    "answer": 0,
+    "explanation": "The H–X bond becomes weaker and the halide ion gives up its electron more easily down the group, so HI is the strongest reducing agent and HF the weakest."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Noble Gases and Environment",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The noble gases have very low boiling points because",
+    "options": [
+      "their atoms are joined by covalent bonds",
+      "their atoms carry permanent dipoles",
+      "they form hydrogen bonds with one another",
+      "only weak dispersion (van der Waals) forces act between their atoms"
+    ],
+    "answer": 3,
+    "explanation": "Noble gas atoms are monatomic and non-polar, so only weak London dispersion forces hold them together in the liquid."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Noble Gases and Environment",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The shape of xenon oxytetrafluoride, $\\mathrm{XeOF_4}$, is",
+    "options": [
+      "octahedral",
+      "tetrahedral",
+      "square pyramidal",
+      "see-saw"
+    ],
+    "answer": 2,
+    "explanation": "Xenon has five bonding pairs and one lone pair ($\\mathrm{sp^3d^2}$), so the electron pairs are octahedral and the molecule is square pyramidal."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Halogens",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "1.12 L of chlorine, measured at STP, is passed into excess potassium iodide solution: $\\mathrm{Cl_2 + 2KI \\rightarrow 2KCl + I_2}$. The mass of iodine set free is (I = 127; molar volume = 22.4 L)",
+    "options": [
+      "12.7 g",
+      "25.4 g",
+      "6.35 g",
+      "1.27 g"
+    ],
+    "answer": 0,
+    "explanation": "1.12/22.4 = 0.05 mol $\\mathrm{Cl_2}$ gives 0.05 mol $\\mathrm{I_2}$; mass = 0.05 × 254 = 12.7 g."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Boron and Silicon",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Borax is heated strongly. It swells up and then melts into a clear glassy bead, which consists of",
+    "options": [
+      "sodium tetraborate decahydrate",
+      "boric acid",
+      "sodium oxide and boron",
+      "sodium metaborate and boric anhydride"
+    ],
+    "answer": 3,
+    "explanation": "$\\mathrm{Na_2B_4O_7 \\cdot 10H_2O}$ first loses its water and then $\\mathrm{Na_2B_4O_7 \\rightarrow 2NaBO_2 + B_2O_3}$, the glassy mixture used in the borax bead test."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Boron and Silicon",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Boric acid cannot be titrated accurately against sodium hydroxide with phenolphthalein, but it can after glycerol (or mannitol) is added. This is because the glycerol",
+    "options": [
+      "forms a complex with the borate so that boric acid behaves as a stronger acid",
+      "neutralises half of the sodium hydroxide",
+      "acts as the indicator in place of phenolphthalein",
+      "converts boric acid into a tribasic acid"
+    ],
+    "answer": 0,
+    "explanation": "Boric acid is a very weak monobasic Lewis acid that accepts $\\mathrm{OH^-}$. Polyhydroxy compounds such as glycerol bind the borate ion and drive this reaction forward, so the acid can be titrated sharply."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Boron and Silicon",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In diborane, $\\mathrm{B_2H_6}$, the number of hydrogen atoms that bridge the two boron atoms, and the type of bond they form, are",
+    "options": [
+      "two, in three-centre two-electron bonds",
+      "two, in ordinary two-centre two-electron bonds",
+      "four, in three-centre two-electron bonds",
+      "none, the boron atoms being joined by a B–B bond"
+    ],
+    "answer": 0,
+    "explanation": "Four terminal B–H bonds are normal, while two hydrogens bridge the borons; each B–H–B unit shares only two electrons over three atoms (a banana bond)."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Carbon, Phosphorus and Sulphur",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A molecule of buckminsterfullerene, $\\mathrm{C_{60}}$, is a closed cage made up of",
+    "options": [
+      "20 five-membered and 12 six-membered rings",
+      "12 five-membered and 20 six-membered rings",
+      "30 five-membered and 30 six-membered rings",
+      "60 six-membered rings only"
+    ],
+    "answer": 1,
+    "explanation": "Like a football, $\\mathrm{C_{60}}$ has 12 pentagons and 20 hexagons; a closed cage needs exactly 12 pentagons, and no two of them share an edge."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Carbon, Phosphorus and Sulphur",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In the analysis of a gas mixture, carbon monoxide is removed by passing the gas through",
+    "options": [
+      "ammoniacal cuprous chloride solution",
+      "potassium hydroxide solution",
+      "alkaline pyrogallol solution",
+      "lime water"
+    ],
+    "answer": 0,
+    "explanation": "Carbon monoxide forms an addition compound with ammoniacal (or acidic) cuprous chloride. KOH and lime water absorb $\\mathrm{CO_2}$, and alkaline pyrogallol absorbs oxygen."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Boron and Silicon",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In pyroxenes (single-chain silicates), each $\\mathrm{SiO_4}$ tetrahedron shares two of its oxygen atoms with neighbouring tetrahedra. The simplest repeating unit is",
+    "options": [
+      "$\\mathrm{SiO_4^{4-}}$",
+      "$\\mathrm{(SiO_3)^{2-}}$",
+      "$\\mathrm{Si_2O_7^{6-}}$",
+      "$\\mathrm{SiO_2}$"
+    ],
+    "answer": 1,
+    "explanation": "Each silicon keeps two oxygens of its own and has a half share in two others: $2 + 2 \\times \\frac{1}{2} = 3$ oxygens, giving $\\mathrm{SiO_3}$ with charge $4 - 6 = -2$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Boron and Silicon",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A blue colour is given to glass by adding a small amount of",
+    "options": [
+      "chromium(III) oxide",
+      "manganese dioxide",
+      "copper(I) oxide",
+      "cobalt oxide"
+    ],
+    "answer": 3,
+    "explanation": "Cobalt oxide gives blue glass. Chromium(III) oxide gives green, manganese dioxide violet and copper(I) oxide red glass."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Applied Chemistry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The main compounds present in Portland cement are",
+    "options": [
+      "calcium silicates and calcium aluminates",
+      "calcium carbonate and calcium sulphate",
+      "sodium silicate and calcium silicate",
+      "calcium oxide and magnesium carbonate"
+    ],
+    "answer": 0,
+    "explanation": "Limestone and clay heated together form cement clinker, mainly dicalcium and tricalcium silicates with tricalcium aluminate."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Boron and Silicon",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Silicon tetrachloride is readily hydrolysed by water, but carbon tetrachloride is not. This is because",
+    "options": [
+      "the C–Cl bond is much weaker than the Si–Cl bond",
+      "silicon has vacant d orbitals that can accept a lone pair from a water molecule",
+      "carbon tetrachloride is a polar molecule",
+      "silicon is more electronegative than carbon"
+    ],
+    "answer": 1,
+    "explanation": "Water first attacks silicon by donating a lone pair into its empty 3d orbitals. Carbon has no d orbitals in its valence shell, so this route is not open to $\\mathrm{CCl_4}$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Alkali and Alkaline Earth Metals",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In the Castner–Kellner cell, the sodium amalgam formed at the mercury cathode is made to react with water in a separate compartment. This reaction gives",
+    "options": [
+      "sodium hydroxide and chlorine",
+      "sodium hydroxide and hydrogen",
+      "sodium oxide and hydrogen",
+      "sodium chloride and oxygen"
+    ],
+    "answer": 1,
+    "explanation": "$\\mathrm{2Na(Hg) + 2H_2O \\rightarrow 2NaOH + H_2 + 2Hg}$; the mercury is set free and returned to the cell. Chlorine is given off at the anode in the other compartment."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Alkali and Alkaline Earth Metals",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which reagent distinguishes a solution of magnesium chloride from one of aluminium chloride?",
+    "options": [
+      "Ammonium hydroxide solution",
+      "Silver nitrate solution",
+      "Sodium hydroxide solution, added in excess",
+      "Dilute hydrochloric acid"
+    ],
+    "answer": 2,
+    "explanation": "Both give white hydroxide precipitates with NaOH, but $\\mathrm{Al(OH)_3}$ dissolves in excess as sodium meta-aluminate while $\\mathrm{Mg(OH)_2}$ does not. Ammonia precipitates both and silver nitrate gives AgCl with both."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Alkali and Alkaline Earth Metals",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The main by-product of the Solvay process for sodium carbonate is",
+    "options": [
+      "ammonium chloride",
+      "sodium bicarbonate",
+      "calcium carbonate",
+      "calcium chloride"
+    ],
+    "answer": 3,
+    "explanation": "Ammonium chloride is heated with slaked lime to recover the ammonia, which leaves calcium chloride as the waste product."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Alkali and Alkaline Earth Metals",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "An aqueous solution of sodium carbonate turns red litmus blue because",
+    "options": [
+      "the carbonate ion is hydrolysed, giving hydroxide ions",
+      "the sodium ion is hydrolysed, giving hydrogen ions",
+      "sodium carbonate contains hydroxide groups",
+      "carbon dioxide escapes from the solution"
+    ],
+    "answer": 0,
+    "explanation": "$\\mathrm{CO_3^{2-} + H_2O \\rightleftharpoons HCO_3^- + OH^-}$: it is the salt of a strong base and a weak acid."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Alkali and Alkaline Earth Metals",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which test distinguishes solid sodium bicarbonate from solid sodium carbonate?",
+    "options": [
+      "Adding dilute hydrochloric acid: only the bicarbonate effervesces",
+      "Heating the dry solid: only the bicarbonate gives a gas that turns lime water milky",
+      "Flame test: only the carbonate gives a golden yellow flame",
+      "Adding water: only the bicarbonate dissolves"
+    ],
+    "answer": 1,
+    "explanation": "$\\mathrm{2NaHCO_3 \\rightarrow Na_2CO_3 + H_2O + CO_2}$ on heating, while sodium carbonate is stable to heat. Both effervesce with acid, both give a yellow flame and both dissolve in water."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Alkali and Alkaline Earth Metals",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In the extraction of magnesium from sea water, the magnesium ions are first precipitated as",
+    "options": [
+      "magnesium hydroxide, by adding lime",
+      "magnesium carbonate, by passing carbon dioxide",
+      "magnesium sulphate, by adding sulphuric acid",
+      "magnesium oxide, by boiling the water"
+    ],
+    "answer": 0,
+    "explanation": "Lime precipitates $\\mathrm{Mg(OH)_2}$, which is changed into magnesium chloride with HCl; the fused chloride is then electrolysed."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Alkali and Alkaline Earth Metals",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Calcium carbide is heated in nitrogen at about 1100 °C. The product, used as a fertiliser, is",
+    "options": [
+      "calcium cyanamide, $\\mathrm{CaCN_2}$",
+      "calcium nitride, $\\mathrm{Ca_3N_2}$",
+      "calcium cyanide, $\\mathrm{Ca(CN)_2}$",
+      "calcium nitrate, $\\mathrm{Ca(NO_3)_2}$"
+    ],
+    "answer": 0,
+    "explanation": "$\\mathrm{CaC_2 + N_2 \\rightarrow CaCN_2 + C}$; the mixture of calcium cyanamide and carbon is sold as nitrolim."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Alkali and Alkaline Earth Metals",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of the following salts does NOT colour a Bunsen flame?",
+    "options": [
+      "Calcium chloride",
+      "Strontium chloride",
+      "Barium chloride",
+      "Magnesium chloride"
+    ],
+    "answer": 3,
+    "explanation": "The electrons of the small magnesium atom are held so firmly that the light emitted on excitation lies outside the visible region. Calcium gives brick red, strontium crimson and barium apple green."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Alkali and Alkaline Earth Metals",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In the Solvay process, $\\mathrm{NaCl + NH_3 + CO_2 + H_2O \\rightarrow NaHCO_3 + NH_4Cl}$. The maximum mass of sodium bicarbonate that 117 kg of sodium chloride can give is (Na = 23, Cl = 35.5, H = 1, C = 12, O = 16)",
+    "options": [
+      "84 kg",
+      "168 kg",
+      "106 kg",
+      "212 kg"
+    ],
+    "answer": 1,
+    "explanation": "117/58.5 = 2 kmol NaCl gives 2 kmol $\\mathrm{NaHCO_3}$ = 2 × 84 = 168 kg."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Heavy Metals",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In the blast furnace, hot air enters through the tuyeres near the bottom, where the temperature rises to about 2000 K. The main reaction in this lowest zone is",
+    "options": [
+      "$\\mathrm{Fe_2O_3 + 3CO \\rightarrow 2Fe + 3CO_2}$",
+      "$\\mathrm{C + O_2 \\rightarrow CO_2}$",
+      "$\\mathrm{CaCO_3 \\rightarrow CaO + CO_2}$",
+      "$\\mathrm{3Fe_2O_3 + CO \\rightarrow 2Fe_3O_4 + CO_2}$"
+    ],
+    "answer": 1,
+    "explanation": "Coke burns in the blast of hot air at the bottom (zone of combustion), which supplies the heat. Reduction of the ore by CO and the decomposition of limestone happen higher up, at lower temperatures."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Metallurgy",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In the electrolytic refining of copper, the electrolyte is",
+    "options": [
+      "fused copper(II) chloride",
+      "sodium chloride solution",
+      "copper nitrate dissolved in ammonia",
+      "copper sulphate solution acidified with sulphuric acid"
+    ],
+    "answer": 3,
+    "explanation": "Copper dissolves from the impure anode into acidified $\\mathrm{CuSO_4}$ and deposits as pure copper on the cathode."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Heavy Metals",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Bordeaux mixture, used to protect crops from fungi, is made from",
+    "options": [
+      "zinc sulphate and slaked lime",
+      "copper sulphate and sodium chloride",
+      "copper sulphate and slaked lime",
+      "iron(II) sulphate and sulphur"
+    ],
+    "answer": 2,
+    "explanation": "Blue vitriol mixed with milk of lime gives Bordeaux mixture, one of the main uses of copper sulphate."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Metallurgy",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In the Bayer process, pure aluminium hydroxide is obtained from the sodium aluminate solution by",
+    "options": [
+      "adding more sodium hydroxide",
+      "boiling it with coke",
+      "electrolysing the solution",
+      "neutralising it with carbon dioxide or seeding it with a little freshly made $\\mathrm{Al(OH)_3}$"
+    ],
+    "answer": 3,
+    "explanation": "Lowering the alkalinity (with $\\mathrm{CO_2}$) or seeding makes $\\mathrm{Al(OH)_3}$ come out; it is then heated to give pure alumina."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Heavy Metals",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Silver nitrate leaves black stains on the skin because it",
+    "options": [
+      "forms silver oxide with sweat",
+      "is converted into silver chloride",
+      "is reduced to finely divided silver by organic matter",
+      "absorbs moisture and turns into silver hydroxide"
+    ],
+    "answer": 2,
+    "explanation": "Organic matter in the skin reduces $\\mathrm{Ag^+}$ to finely divided silver, which looks black; hence the name lunar caustic."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Heavy Metals",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Gold dissolves in aqua regia. The gold-containing product is",
+    "options": [
+      "gold(III) nitrate",
+      "chloroauric acid, $\\mathrm{HAuCl_4}$",
+      "gold(III) oxide",
+      "gold(I) cyanide"
+    ],
+    "answer": 1,
+    "explanation": "$\\mathrm{Au + 4H^+ + NO_3^- + 4Cl^- \\rightarrow AuCl_4^- + NO + 2H_2O}$; the complex ion $\\mathrm{AuCl_4^-}$ is formed."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Heavy Metals",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Calomel is prepared by heating corrosive sublimate with",
+    "options": [
+      "mercury",
+      "chlorine",
+      "sodium chloride",
+      "sulphur"
+    ],
+    "answer": 0,
+    "explanation": "$\\mathrm{HgCl_2 + Hg \\rightarrow Hg_2Cl_2}$: mercury reduces mercury(II) chloride to mercury(I) chloride, which sublimes off. Chlorine would do the opposite."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Metallurgy",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which pair of refining method and metal is NOT correctly matched?",
+    "options": [
+      "Mond process – zirconium",
+      "Zone refining – germanium",
+      "Distillation – zinc",
+      "Poling – copper"
+    ],
+    "answer": 0,
+    "explanation": "The Mond process refines nickel through $\\mathrm{Ni(CO)_4}$. Zirconium is refined by the van Arkel method."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Metallurgy",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Tin stone (cassiterite) is often mixed with wolframite. The two are separated by",
+    "options": [
+      "froth flotation",
+      "gravity separation with running water",
+      "leaching with sodium hydroxide",
+      "magnetic separation, since wolframite is magnetic"
+    ],
+    "answer": 3,
+    "explanation": "Both minerals are heavy, so washing cannot part them, but wolframite (an iron–manganese tungstate) is attracted by a magnet while cassiterite is not."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Metallurgy",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In the electrolytic refining of copper, a current of 5 A is passed for 32 minutes 10 seconds. The mass of copper deposited on the cathode is (Cu = 63.5; F = 96500 C)",
+    "options": [
+      "6.35 g",
+      "3.175 g",
+      "1.5875 g",
+      "31.75 g"
+    ],
+    "answer": 1,
+    "explanation": "Charge = 5 × 1930 = 9650 C = 0.1 F. Since $\\mathrm{Cu^{2+} + 2e^- \\rightarrow Cu}$, 0.05 mol of copper deposits: 0.05 × 63.5 = 3.175 g."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Heavy Metals",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Ammonia solution is added to mercury(II) chloride solution. The white precipitate formed is",
+    "options": [
+      "$\\mathrm{Hg(NH_2)Cl}$",
+      "$\\mathrm{Hg_2Cl_2}$",
+      "$\\mathrm{HgO}$",
+      "$\\mathrm{[Hg(NH_3)_4]Cl_2}$"
+    ],
+    "answer": 0,
+    "explanation": "$\\mathrm{HgCl_2 + 2NH_3 \\rightarrow Hg(NH_2)Cl + NH_4Cl}$, the 'infusible white precipitate'. Calomel would instead turn black with ammonia."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Transition Metals",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In the manufacture of potassium permanganate, the green potassium manganate obtained by fusing pyrolusite with potassium hydroxide in air is converted into permanganate by",
+    "options": [
+      "reduction with sulphur dioxide",
+      "fusing it with more potassium hydroxide",
+      "adding ammonia solution",
+      "electrolytic oxidation in alkaline solution"
+    ],
+    "answer": 3,
+    "explanation": "At the anode $\\mathrm{MnO_4^{2-} \\rightarrow MnO_4^- + e^-}$: manganese is oxidised from +6 to +7, so an oxidation, not a reduction, is needed."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Transition Metals",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The equivalent mass of potassium permanganate when it acts as an oxidising agent in acidic solution is (molar mass = 158 g/mol)",
+    "options": [
+      "31.6",
+      "52.7",
+      "158",
+      "79"
+    ],
+    "answer": 0,
+    "explanation": "In acid $\\mathrm{MnO_4^- + 8H^+ + 5e^- \\rightarrow Mn^{2+} + 4H_2O}$, so the equivalent mass is 158/5 = 31.6. (In neutral solution it is 158/3 = 52.7.)"
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Transition Metals",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In titrations with potassium permanganate, the solution is acidified with dilute sulphuric acid rather than hydrochloric acid because",
+    "options": [
+      "permanganate oxidises hydrochloric acid to chlorine, so extra permanganate is used up",
+      "hydrochloric acid is a weak acid",
+      "hydrochloric acid precipitates manganese(II) chloride",
+      "hydrochloric acid reduces the iron(III) formed back to iron(II)"
+    ],
+    "answer": 0,
+    "explanation": "Permanganate oxidises chloride ions to chlorine, so part of it is consumed by the acid and the titre comes out too high."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Coordination Compounds",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which of the following complex ions is diamagnetic? (Mn = 25, Fe = 26, Co = 27)",
+    "options": [
+      "$\\mathrm{[CoF_6]^{3-}}$",
+      "$\\mathrm{[Fe(H_2O)_6]^{2+}}$",
+      "$\\mathrm{[MnCl_4]^{2-}}$",
+      "$\\mathrm{[Fe(CN)_6]^{4-}}$"
+    ],
+    "answer": 3,
+    "explanation": "In $\\mathrm{[Fe(CN)_6]^{4-}}$ the strong-field cyanide pairs the six 3d electrons of $\\mathrm{Fe^{2+}}$ ($\\mathrm{d^2sp^3}$), leaving none unpaired. The other three are high-spin with 4, 4 and 5 unpaired electrons."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Transition Metals",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Copper(I) chloride is white, whereas copper(II) compounds are coloured. This is because the $\\mathrm{Cu^+}$ ion",
+    "options": [
+      "has one unpaired electron",
+      "has a completely filled $3d^{10}$ configuration, so no d–d transition is possible",
+      "is larger than the $\\mathrm{Cu^{2+}}$ ion",
+      "has an empty 3d subshell"
+    ],
+    "answer": 1,
+    "explanation": "Colour from d–d transitions needs a partly filled d subshell. $\\mathrm{Cu^+}$ is $3d^{10}$, while $\\mathrm{Cu^{2+}}$ is $3d^9$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Coordination Compounds",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The IUPAC name of $\\mathrm{K_2[PtCl_6]}$ is",
+    "options": [
+      "Potassium hexachloroplatinum(IV)",
+      "Potassium hexachloroplatinate(II)",
+      "Potassium hexachloroplatinate(IV)",
+      "Dipotassium platinum(IV) hexachloride"
+    ],
+    "answer": 2,
+    "explanation": "The complex is an anion, so the metal takes the ending -ate; with two K⁺ and six Cl⁻, platinum is +4."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Coordination Compounds",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The IUPAC name of $\\mathrm{[Co(NH_3)_5Cl]Cl_2}$ is",
+    "options": [
+      "Chloropentaamminecobalt(III) chloride",
+      "Pentaamminechlorocobalt(II) chloride",
+      "Pentaamminecobalt(III) trichloride",
+      "Pentaamminechlorocobalt(III) chloride"
+    ],
+    "answer": 3,
+    "explanation": "Ligands are named in alphabetical order (ammine before chloro); the two outer chloride ions and one inner chloride make cobalt +3."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Coordination Compounds",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The complex ion $\\mathrm{[Co(NH_3)_6]^{3+}}$ is diamagnetic. The hybridisation of cobalt and the shape of the ion are",
+    "options": [
+      "$\\mathrm{sp^3d^2}$, octahedral",
+      "$\\mathrm{dsp^2}$, square planar",
+      "$\\mathrm{sp^3}$, tetrahedral",
+      "$\\mathrm{d^2sp^3}$, octahedral"
+    ],
+    "answer": 3,
+    "explanation": "$\\mathrm{Co^{3+}}$ is $3d^6$. Being diamagnetic, all six electrons are paired in three inner d orbitals, leaving two 3d orbitals free for $\\mathrm{d^2sp^3}$ (inner-orbital) octahedral bonding."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Transition Metals",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Solid potassium permanganate is heated to about 513 K. The products are",
+    "options": [
+      "$\\mathrm{K_2O}$, MnO and $\\mathrm{O_2}$",
+      "$\\mathrm{K_2MnO_4}$, $\\mathrm{MnO_2}$ and $\\mathrm{O_2}$",
+      "$\\mathrm{Mn_2O_7}$ and $\\mathrm{K_2O}$",
+      "$\\mathrm{KMnO_3}$ and $\\mathrm{O_2}$"
+    ],
+    "answer": 1,
+    "explanation": "$\\mathrm{2KMnO_4 \\rightarrow K_2MnO_4 + MnO_2 + O_2}$: part of the manganese is reduced to +6 and part to +4, while oxygen is set free."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Qualitative Analysis",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Hydrogen sulphide is passed into a salt solution acidified with dilute hydrochloric acid, and a yellow precipitate forms. Which of the following cations could be present?",
+    "options": [
+      "$\\mathrm{Zn^{2+}}$",
+      "$\\mathrm{Pb^{2+}}$",
+      "$\\mathrm{Cd^{2+}}$",
+      "$\\mathrm{Cu^{2+}}$"
+    ],
+    "answer": 2,
+    "explanation": "CdS is yellow and comes down in group II. PbS and CuS are black, and ZnS is not precipitated in acid solution."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Qualitative Analysis",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In the borax bead test, a salt gives a deep blue bead in both the oxidising and the reducing flame. The metal present is",
+    "options": [
+      "cobalt",
+      "copper",
+      "nickel",
+      "manganese"
+    ],
+    "answer": 0,
+    "explanation": "Cobalt metaborate is blue in both flames. A copper bead is blue-green in the oxidising flame but red and opaque in the reducing flame."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Qualitative Analysis",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In group V analysis, the carbonate precipitate is dissolved in acetic acid and potassium chromate solution is added. A yellow precipitate indicates",
+    "options": [
+      "$\\mathrm{Ca^{2+}}$",
+      "$\\mathrm{Sr^{2+}}$",
+      "$\\mathrm{Mg^{2+}}$",
+      "$\\mathrm{Ba^{2+}}$"
+    ],
+    "answer": 3,
+    "explanation": "Barium chromate is insoluble in acetic acid and separates as a yellow precipitate. Strontium and calcium chromates stay in solution, and $\\mathrm{Mg^{2+}}$ is not a group V ion."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Qualitative Analysis",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Magnesium ion is confirmed by a white crystalline precipitate formed with disodium hydrogen phosphate in the presence of ammonium chloride and ammonium hydroxide. The precipitate is",
+    "options": [
+      "$\\mathrm{Mg_3(PO_4)_2}$",
+      "$\\mathrm{MgHPO_4}$",
+      "$\\mathrm{MgNH_4PO_4}$",
+      "$\\mathrm{Mg(OH)_2}$"
+    ],
+    "answer": 2,
+    "explanation": "$\\mathrm{Mg^{2+} + NH_4^+ + HPO_4^{2-} + OH^- \\rightarrow MgNH_4PO_4 + H_2O}$ (crystallising as the hexahydrate). Ammonium chloride keeps $\\mathrm{Mg(OH)_2}$ from separating."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Qualitative Analysis",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A neutral salt solution gives a yellow precipitate with sodium cobaltinitrite, $\\mathrm{Na_3[Co(NO_2)_6]}$. The cation present is",
+    "options": [
+      "$\\mathrm{Na^+}$",
+      "$\\mathrm{Ca^{2+}}$",
+      "$\\mathrm{Mg^{2+}}$",
+      "$\\mathrm{K^+}$"
+    ],
+    "answer": 3,
+    "explanation": "Potassium ions form sparingly soluble yellow $\\mathrm{K_3[Co(NO_2)_6]}$; this is the usual confirmatory test for potassium."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Qualitative Analysis",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The group IV sulphide precipitate is treated with cold dilute hydrochloric acid, and a black residue remains undissolved. The residue may contain",
+    "options": [
+      "ZnS",
+      "MnS",
+      "NiS or CoS",
+      "FeS"
+    ],
+    "answer": 2,
+    "explanation": "Once precipitated, NiS and CoS do not dissolve in cold dilute HCl, while ZnS and MnS do. FeS also dissolves, and iron is removed earlier in group III."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Qualitative Analysis",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A salt solution gives a white precipitate with dilute hydrochloric acid. The precipitate dissolves in hot water, and this hot solution gives a yellow precipitate with potassium chromate. The cation is",
+    "options": [
+      "$\\mathrm{Ag^+}$",
+      "$\\mathrm{Hg_2^{2+}}$",
+      "$\\mathrm{Pb^{2+}}$",
+      "$\\mathrm{Ba^{2+}}$"
+    ],
+    "answer": 2,
+    "explanation": "$\\mathrm{PbCl_2}$ is soluble in hot water, and the solution gives yellow $\\mathrm{PbCrO_4}$. AgCl and $\\mathrm{Hg_2Cl_2}$ do not dissolve in hot water, and barium gives no chloride precipitate."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Qualitative Analysis",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A salt solution gives a white precipitate with barium chloride. The precipitate dissolves in dilute hydrochloric acid, giving off a gas that turns acidified potassium dichromate paper green. The anion is",
+    "options": [
+      "sulphate",
+      "sulphite",
+      "carbonate",
+      "sulphide"
+    ],
+    "answer": 1,
+    "explanation": "$\\mathrm{BaSO_3}$ dissolves in dilute HCl, releasing $\\mathrm{SO_2}$, which reduces dichromate to green chromium(III). $\\mathrm{BaSO_4}$ does not dissolve, and the $\\mathrm{CO_2}$ from a carbonate does not affect dichromate."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Qualitative Analysis",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The group II sulphide precipitate is warmed with yellow ammonium sulphide. Which of the following sulphides dissolves, so that it can be separated from the others?",
+    "options": [
+      "CuS",
+      "$\\mathrm{As_2S_3}$",
+      "PbS",
+      "CdS"
+    ],
+    "answer": 1,
+    "explanation": "The sulphides of arsenic, antimony and tin (group IIB) dissolve in yellow ammonium sulphide as thio-salts. Those of copper, lead, cadmium, bismuth and mercury (group IIA) do not."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Qualitative Analysis",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In group III analysis, ammonium chloride is added before ammonium hydroxide. The purpose is to",
+    "options": [
+      "increase the hydroxide ion concentration of the solution",
+      "suppress the ionisation of ammonium hydroxide, so that the hydroxides of later groups are not precipitated",
+      "precipitate the group III cations as their chlorides",
+      "oxidise iron(II) to iron(III)"
+    ],
+    "answer": 1,
+    "explanation": "The common ion $\\mathrm{NH_4^+}$ lowers $\\mathrm{[OH^-]}$, so only the very insoluble hydroxides of $\\mathrm{Fe^{3+}}$, $\\mathrm{Al^{3+}}$ and $\\mathrm{Cr^{3+}}$ precipitate. Iron(II) is oxidised separately with concentrated nitric acid."
+  }
+]

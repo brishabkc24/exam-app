@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The integral $\\int \\frac{x + 2}{x^2 + 2x + 2}\\,dx$ is equal to",
+    "options": [
+      "$\\frac{1}{2}\\ln(x^2 + 2x + 2) + \\tan^{-1}(x + 1) + C$",
+      "$\\frac{1}{2}\\ln(x^2 + 2x + 2) - \\tan^{-1}(x + 1) + C$",
+      "$\\ln(x^2 + 2x + 2) + \\tan^{-1}(x + 1) + C$",
+      "$\\frac{1}{2}\\ln(x^2 + 2x + 2) + 2\\tan^{-1}(x + 1) + C$"
+    ],
+    "answer": 0,
+    "explanation": "Write $x + 2 = \\frac{1}{2}(2x + 2) + 1$. The first part gives $\\frac{1}{2}\\ln(x^2 + 2x + 2)$ and the second gives $\\int \\frac{dx}{(x + 1)^2 + 1} = \\tan^{-1}(x + 1)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $|x| < 2$, the integral $\\int \\sqrt{4 - x^2}\\,dx$ is equal to",
+    "options": [
+      "$\\frac{x}{2}\\sqrt{4 - x^2} + 4\\sin^{-1}\\frac{x}{2} + C$",
+      "$x\\sqrt{4 - x^2} + 2\\sin^{-1}\\frac{x}{2} + C$",
+      "$\\frac{x}{2}\\sqrt{4 - x^2} - 2\\sin^{-1}\\frac{x}{2} + C$",
+      "$\\frac{x}{2}\\sqrt{4 - x^2} + 2\\sin^{-1}\\frac{x}{2} + C$"
+    ],
+    "answer": 3,
+    "explanation": "By the standard form $\\int \\sqrt{a^2 - x^2}\\,dx = \\frac{x}{2}\\sqrt{a^2 - x^2} + \\frac{a^2}{2}\\sin^{-1}\\frac{x}{a} + C$ with $a = 2$, the second term is $2\\sin^{-1}\\frac{x}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The integral $\\int e^{2x}\\sin x\\,dx$ is equal to",
+    "options": [
+      "$\\frac{e^{2x}}{5}(2\\sin x + \\cos x) + C$",
+      "$\\frac{e^{2x}}{5}(\\sin x - 2\\cos x) + C$",
+      "$\\frac{e^{2x}}{3}(2\\sin x - \\cos x) + C$",
+      "$\\frac{e^{2x}}{5}(2\\sin x - \\cos x) + C$"
+    ],
+    "answer": 3,
+    "explanation": "Using $\\int e^{ax}\\sin bx\\,dx = \\frac{e^{ax}}{a^2 + b^2}(a\\sin bx - b\\cos bx) + C$ with $a = 2$, $b = 1$ gives $\\frac{e^{2x}}{5}(2\\sin x - \\cos x) + C$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $x > 1$, the integral $\\int \\frac{x + 1}{(x - 1)^2}\\,dx$ is equal to",
+    "options": [
+      "$\\ln(x - 1) + \\frac{2}{x - 1} + C$",
+      "$\\ln(x - 1) - \\frac{1}{x - 1} + C$",
+      "$\\ln(x - 1) - \\frac{2}{x - 1} + C$",
+      "$2\\ln(x - 1) - \\frac{2}{x - 1} + C$"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{x + 1}{(x - 1)^2} = \\frac{1}{x - 1} + \\frac{2}{(x - 1)^2}$, whose integrals are $\\ln(x - 1)$ and $-\\frac{2}{x - 1}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $x > 1$, the integral $\\int \\frac{x^2}{x^2 - 1}\\,dx$ is equal to",
+    "options": [
+      "$x + \\frac{1}{2}\\ln\\frac{x - 1}{x + 1} + C$",
+      "$x + \\ln\\frac{x - 1}{x + 1} + C$",
+      "$x - \\frac{1}{2}\\ln\\frac{x - 1}{x + 1} + C$",
+      "$\\frac{1}{2}\\ln\\frac{x - 1}{x + 1} + C$"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{x^2}{x^2 - 1} = 1 + \\frac{1}{x^2 - 1}$, and $\\int \\frac{dx}{x^2 - 1} = \\frac{1}{2}\\ln\\frac{x - 1}{x + 1}$, so the answer is $x + \\frac{1}{2}\\ln\\frac{x - 1}{x + 1} + C$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The integral $\\int \\sin 3x\\cos 2x\\,dx$ is equal to",
+    "options": [
+      "$-\\frac{\\cos 5x}{10} - \\frac{\\cos x}{2} + C$",
+      "$\\frac{\\cos 5x}{10} + \\frac{\\cos x}{2} + C$",
+      "$-\\frac{\\cos 5x}{5} - \\cos x + C$",
+      "$-\\frac{\\cos 5x}{10} + \\frac{\\cos x}{2} + C$"
+    ],
+    "answer": 0,
+    "explanation": "$\\sin 3x\\cos 2x = \\frac{1}{2}(\\sin 5x + \\sin x)$, which integrates to $-\\frac{\\cos 5x}{10} - \\frac{\\cos x}{2} + C$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $-\\frac{\\pi}{2} < x < \\frac{\\pi}{2}$, the integral $\\int \\tan^3 x\\,dx$ is equal to",
+    "options": [
+      "$\\frac{\\tan^2 x}{2} - \\ln(\\cos x) + C$",
+      "$\\frac{\\tan^4 x}{4} + C$",
+      "$\\tan^2 x + \\ln(\\cos x) + C$",
+      "$\\frac{\\tan^2 x}{2} + \\ln(\\cos x) + C$"
+    ],
+    "answer": 3,
+    "explanation": "$\\tan^3 x = \\tan x\\sec^2 x - \\tan x$; the first part gives $\\frac{\\tan^2 x}{2}$ and $\\int \\tan x\\,dx = -\\ln(\\cos x)$, so the sum is $\\frac{\\tan^2 x}{2} + \\ln(\\cos x) + C$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $x > 0$, the integral $\\int x^2\\ln x\\,dx$ is equal to",
+    "options": [
+      "$\\frac{x^3}{3}\\ln x - \\frac{x^3}{3} + C$",
+      "$\\frac{x^3}{3}\\ln x + \\frac{x^3}{9} + C$",
+      "$\\frac{x^3}{3}\\ln x - \\frac{x^3}{9} + C$",
+      "$x^3\\ln x - \\frac{x^3}{3} + C$"
+    ],
+    "answer": 2,
+    "explanation": "By parts with $u = \\ln x$, $dv = x^2\\,dx$: $\\frac{x^3}{3}\\ln x - \\int \\frac{x^3}{3}\\cdot\\frac{1}{x}\\,dx = \\frac{x^3}{3}\\ln x - \\frac{x^3}{9} + C$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For $x > 0$, the integral $\\int \\frac{e^x(1 + x\\ln x)}{x}\\,dx$ is equal to",
+    "options": [
+      "$\\frac{e^x}{x} + C$",
+      "$xe^x\\ln x + C$",
+      "$e^x\\ln x + C$",
+      "$\\frac{e^x\\ln x}{x} + C$"
+    ],
+    "answer": 2,
+    "explanation": "The integrand is $e^x\\left(\\ln x + \\frac{1}{x}\\right) = e^x\\left(g(x) + g'(x)\\right)$ with $g(x) = \\ln x$, so the integral is $e^x\\ln x + C$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For $x > 0$, the integral $\\int \\frac{\\sin\\sqrt{x}}{\\sqrt{x}}\\,dx$ is equal to",
+    "options": [
+      "$2\\cos\\sqrt{x} + C$",
+      "$-2\\cos\\sqrt{x} + C$",
+      "$-\\cos\\sqrt{x} + C$",
+      "$2\\sin\\sqrt{x} + C$"
+    ],
+    "answer": 1,
+    "explanation": "Put $u = \\sqrt{x}$, so $\\frac{dx}{\\sqrt{x}} = 2\\,du$ and the integral becomes $\\int 2\\sin u\\,du = -2\\cos\\sqrt{x} + C$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $x > 0$, the integral $\\int \\frac{dx}{\\sqrt{x + 1} - \\sqrt{x}}$ is equal to",
+    "options": [
+      "$\\frac{2}{3}\\left[(x + 1)^{\\frac{3}{2}} - x^{\\frac{3}{2}}\\right] + C$",
+      "$\\frac{3}{2}\\left[(x + 1)^{\\frac{3}{2}} + x^{\\frac{3}{2}}\\right] + C$",
+      "$\\frac{2}{3}\\left[(x + 1)^{\\frac{3}{2}} + x^{\\frac{3}{2}}\\right] + C$",
+      "$\\frac{1}{2}\\left[(x + 1)^{-\\frac{1}{2}} + x^{-\\frac{1}{2}}\\right] + C$"
+    ],
+    "answer": 2,
+    "explanation": "Rationalising, $\\frac{1}{\\sqrt{x + 1} - \\sqrt{x}} = \\frac{\\sqrt{x + 1} + \\sqrt{x}}{(x + 1) - x} = \\sqrt{x + 1} + \\sqrt{x}$, which integrates to $\\frac{2}{3}\\left[(x + 1)^{3/2} + x^{3/2}\\right] + C$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $\\int f(x)\\,dx = g(x) + C$, then $\\int f(2x + 3)\\,dx$ equals",
+    "options": [
+      "$2g(2x + 3) + C$",
+      "$\\frac{1}{2}g(2x + 3) + C$",
+      "$g(2x + 3) + C$",
+      "$\\frac{1}{2}g(x) + C$"
+    ],
+    "answer": 1,
+    "explanation": "Put $u = 2x + 3$, so $dx = \\frac{du}{2}$ and $\\int f(u)\\frac{du}{2} = \\frac{1}{2}g(2x + 3) + C$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A continuous function $f$ satisfies $f(x) + f(2 - x) = 4$ for every real $x$. The value of $\\int_0^2 f(x)\\,dx$ is",
+    "options": [
+      "$8$",
+      "$2$",
+      "$4$",
+      "$0$"
+    ],
+    "answer": 2,
+    "explanation": "With $I = \\int_0^2 f(x)\\,dx = \\int_0^2 f(2 - x)\\,dx$, adding gives $2I = \\int_0^2 4\\,dx = 8$, so $I = 4$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For real $x$, $\\lfloor x \\rfloor$ denotes the greatest integer not exceeding $x$. The value of $\\int_0^{10} (x - \\lfloor x \\rfloor)\\,dx$ is",
+    "options": [
+      "$5$",
+      "$\\frac{1}{2}$",
+      "$10$",
+      "$45$"
+    ],
+    "answer": 0,
+    "explanation": "$x - \\lfloor x \\rfloor$ has period 1 and $\\int_0^1 x\\,dx = \\frac{1}{2}$, so over 10 periods the value is $10 \\times \\frac{1}{2} = 5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For real $x$, $\\lfloor x \\rfloor$ denotes the greatest integer not exceeding $x$. The value of $\\int_{-2}^{2} \\lfloor x \\rfloor\\,dx$ is",
+    "options": [
+      "$-2$",
+      "$0$",
+      "$2$",
+      "$-4$"
+    ],
+    "answer": 0,
+    "explanation": "On the unit intervals from $-2$ to $2$ the integrand is $-2, -1, 0, 1$, so the integral is $-2 - 1 + 0 + 1 = -2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The value of $\\int_{-1}^{1} e^{|x|}\\,dx$ is",
+    "options": [
+      "$e - \\frac{1}{e}$",
+      "$2(e - 1)$",
+      "$0$",
+      "$e - 1$"
+    ],
+    "answer": 1,
+    "explanation": "$e^{|x|}$ is even, so the integral is $2\\int_0^1 e^x\\,dx = 2(e - 1)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The value of $\\int_{\\frac{\\pi}{6}}^{\\frac{\\pi}{3}} \\frac{dx}{1 + \\sqrt{\\tan x}}$ is",
+    "options": [
+      "$\\frac{\\pi}{12}$",
+      "$\\frac{\\pi}{6}$",
+      "$\\frac{\\pi}{4}$",
+      "$\\frac{\\pi}{24}$"
+    ],
+    "answer": 0,
+    "explanation": "Replacing $x$ by $\\frac{\\pi}{6} + \\frac{\\pi}{3} - x$ turns $\\tan x$ into $\\cot x$, giving $I = \\int \\frac{\\sqrt{\\tan x}}{1 + \\sqrt{\\tan x}}\\,dx$. Adding, $2I = \\frac{\\pi}{3} - \\frac{\\pi}{6} = \\frac{\\pi}{6}$, so $I = \\frac{\\pi}{12}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The value of $\\int_0^{\\frac{\\pi}{2}} \\sin 2x\\,\\ln(\\tan x)\\,dx$ is",
+    "options": [
+      "$1$",
+      "$\\ln 2$",
+      "$\\frac{\\pi}{4}$",
+      "$0$"
+    ],
+    "answer": 3,
+    "explanation": "Replacing $x$ by $\\frac{\\pi}{2} - x$ leaves $\\sin 2x$ unchanged and turns $\\ln(\\tan x)$ into $-\\ln(\\tan x)$, so $I = -I$ and $I = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For $x > 1$, let $F(x) = \\int_x^{x^2} \\ln t\\,dt$. The value of $F'(e)$ is",
+    "options": [
+      "$4e$",
+      "$2e - 1$",
+      "$4e + 1$",
+      "$4e - 1$"
+    ],
+    "answer": 3,
+    "explanation": "$F'(x) = 2x\\ln(x^2) - \\ln x = 4x\\ln x - \\ln x$, so $F'(e) = 4e - 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The value of $\\lim_{n \\to \\infty} \\sum_{r = 1}^{n} \\frac{r}{n^2 + r^2}$ is",
+    "options": [
+      "$\\ln 2$",
+      "$\\frac{\\pi}{4}$",
+      "$\\frac{1}{2}\\ln 2$",
+      "$\\frac{\\pi}{8}$"
+    ],
+    "answer": 2,
+    "explanation": "The sum is $\\frac{1}{n}\\sum \\frac{r/n}{1 + (r/n)^2}$, which tends to $\\int_0^1 \\frac{x}{1 + x^2}\\,dx = \\frac{1}{2}\\ln 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The value of $\\int_0^2 x\\sqrt{2 - x}\\,dx$ is",
+    "options": [
+      "$\\frac{8\\sqrt{2}}{15}$",
+      "$\\frac{16}{15}$",
+      "$\\frac{16\\sqrt{2}}{15}$",
+      "$\\frac{32\\sqrt{2}}{15}$"
+    ],
+    "answer": 2,
+    "explanation": "Using $x \\to 2 - x$, $I = \\int_0^2 (2 - x)\\sqrt{x}\\,dx = \\frac{4}{3}(2)^{3/2} - \\frac{2}{5}(2)^{5/2} = \\frac{8\\sqrt{2}}{3} - \\frac{8\\sqrt{2}}{5} = \\frac{16\\sqrt{2}}{15}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Statement I: $\\int_{-1}^{1} x^2|x|\\,dx = \\frac{1}{2}$. Statement II: $\\int_0^{\\pi} \\sin^3 x\\,dx = 0$. Which is correct?",
+    "options": [
+      "Only Statement I is true",
+      "Only Statement II is true",
+      "Both statements are true",
+      "Neither statement is true"
+    ],
+    "answer": 0,
+    "explanation": "$x^2|x|$ is even, so I equals $2\\int_0^1 x^3\\,dx = \\frac{1}{2}$ (true). But $\\sin^3 x \\ge 0$ on $[0, \\pi]$ and the integral is $\\frac{4}{3}$, so II is false."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $f$ is continuous and $\\int_0^3 f(x)\\,dx = 7$, then $\\int_0^1 f(3x)\\,dx$ equals",
+    "options": [
+      "$21$",
+      "$\\frac{7}{3}$",
+      "$7$",
+      "$3$"
+    ],
+    "answer": 1,
+    "explanation": "Put $u = 3x$: $\\int_0^1 f(3x)\\,dx = \\frac{1}{3}\\int_0^3 f(u)\\,du = \\frac{7}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The value of $\\int_0^{\\frac{\\pi}{4}} \\ln(1 + \\tan x)\\,dx$ is",
+    "options": [
+      "$\\frac{\\pi}{8}\\ln 2$",
+      "$\\frac{\\pi}{4}\\ln 2$",
+      "$\\frac{\\pi}{2}\\ln 2$",
+      "$\\frac{\\pi}{16}\\ln 2$"
+    ],
+    "answer": 0,
+    "explanation": "With $x \\to \\frac{\\pi}{4} - x$, $1 + \\tan x$ becomes $\\frac{2}{1 + \\tan x}$, so $I = \\frac{\\pi}{4}\\ln 2 - I$ and $I = \\frac{\\pi}{8}\\ln 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Integration",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For real $x$, $\\lfloor x \\rfloor$ denotes the greatest integer not exceeding $x$. The value of $\\int_0^{\\pi} \\lfloor 2\\sin x \\rfloor\\,dx$ is",
+    "options": [
+      "$\\frac{\\pi}{3}$",
+      "$\\frac{2\\pi}{3}$",
+      "$\\pi$",
+      "$\\frac{4\\pi}{3}$"
+    ],
+    "answer": 1,
+    "explanation": "$\\lfloor 2\\sin x \\rfloor = 1$ where $\\frac{1}{2} \\le \\sin x < 1$, that is on $\\left[\\frac{\\pi}{6}, \\frac{5\\pi}{6}\\right]$ apart from the single point $\\frac{\\pi}{2}$, and 0 elsewhere. The integral is $\\frac{5\\pi}{6} - \\frac{\\pi}{6} = \\frac{2\\pi}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The area of the region enclosed between the curve $y = \\sqrt{x}$ and the line $y = \\frac{x}{2}$ is (in square units)",
+    "options": [
+      "$\\frac{16}{3}$",
+      "$\\frac{4}{3}$",
+      "$\\frac{8}{3}$",
+      "$4$"
+    ],
+    "answer": 1,
+    "explanation": "They meet at $x = 0$ and $x = 4$. Area $= \\int_0^4 \\left(\\sqrt{x} - \\frac{x}{2}\\right)dx = \\frac{16}{3} - 4 = \\frac{4}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The area of the region enclosed by the curve $|x| + |y| = 2$ is (in square units)",
+    "options": [
+      "$4$",
+      "$8$",
+      "$16$",
+      "$2$"
+    ],
+    "answer": 1,
+    "explanation": "The curve is a square with vertices $(\\pm 2, 0)$ and $(0, \\pm 2)$; each quarter is a triangle of area $\\frac{1}{2}\\cdot 2\\cdot 2 = 2$, so the area is $4 \\times 2 = 8$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The area bounded by the curve $y = \\sin 2x$ and the $x$-axis between $x = 0$ and $x = \\frac{\\pi}{2}$ is (in square units)",
+    "options": [
+      "$2$",
+      "$1$",
+      "$\\frac{1}{2}$",
+      "$0$"
+    ],
+    "answer": 1,
+    "explanation": "$\\sin 2x \\ge 0$ there, and $\\int_0^{\\pi/2} \\sin 2x\\,dx = \\left[-\\frac{\\cos 2x}{2}\\right]_0^{\\pi/2} = \\frac{1}{2} + \\frac{1}{2} = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The area of the region in the first quadrant bounded by the parabola $y = x^2$, the $y$-axis and the lines $y = 1$ and $y = 4$ is (in square units)",
+    "options": [
+      "$21$",
+      "$\\frac{14}{3}$",
+      "$\\frac{16}{3}$",
+      "$7$"
+    ],
+    "answer": 1,
+    "explanation": "Using horizontal strips, area $= \\int_1^4 \\sqrt{y}\\,dy = \\frac{2}{3}(8 - 1) = \\frac{14}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For $k > 1$, the area bounded by the curve $y = \\frac{1}{x^2}$, the $x$-axis and the lines $x = 1$ and $x = k$ is $\\frac{1}{2}$ square unit. The value of $k$ is",
+    "options": [
+      "$\\frac{3}{2}$",
+      "$4$",
+      "$\\sqrt{2}$",
+      "$2$"
+    ],
+    "answer": 3,
+    "explanation": "Area $= \\int_1^k \\frac{dx}{x^2} = 1 - \\frac{1}{k} = \\frac{1}{2}$, so $k = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The area of the region bounded by the curve $y = x^3$, the $y$-axis and the line $y = 8$ is (in square units)",
+    "options": [
+      "$4$",
+      "$12$",
+      "$16$",
+      "$6$"
+    ],
+    "answer": 1,
+    "explanation": "Area $= \\int_0^8 y^{1/3}\\,dy = \\frac{3}{4}\\cdot 8^{4/3} = \\frac{3}{4}\\cdot 16 = 12$ (equivalently, $16 - \\int_0^2 x^3\\,dx = 16 - 4$)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The area of the region bounded by the parabola $y = x^2$, the $x$-axis and the tangent to the parabola at the point $(1, 1)$ is (in square units)",
+    "options": [
+      "$\\frac{1}{3}$",
+      "$\\frac{1}{6}$",
+      "$\\frac{1}{4}$",
+      "$\\frac{1}{12}$"
+    ],
+    "answer": 3,
+    "explanation": "The tangent is $y = 2x - 1$, meeting the $x$-axis at $x = \\frac{1}{2}$. Area $= \\int_0^1 x^2\\,dx - \\frac{1}{2}\\cdot\\frac{1}{2}\\cdot 1 = \\frac{1}{3} - \\frac{1}{4} = \\frac{1}{12}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Area Under Curves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For $k > 0$, the area under the curve $y = kx^2$ above the $x$-axis from $x = 0$ to $x = 3$ is 27 square units. The value of $k$ is",
+    "options": [
+      "$9$",
+      "$1$",
+      "$3$",
+      "$\\frac{1}{3}$"
+    ],
+    "answer": 2,
+    "explanation": "Area $= k\\int_0^3 x^2\\,dx = 9k = 27$, so $k = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The order and degree of the differential equation $\\left(\\frac{d^2y}{dx^2}\\right)^{\\frac{2}{3}} = 1 + \\frac{dy}{dx}$ are respectively",
+    "options": [
+      "2 and 2",
+      "2 and 3",
+      "3 and 2",
+      "1 and 3"
+    ],
+    "answer": 0,
+    "explanation": "Cubing both sides removes the fractional power: $\\left(\\frac{d^2y}{dx^2}\\right)^2 = \\left(1 + \\frac{dy}{dx}\\right)^3$. The highest derivative is second order and its power is 2."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The order of the differential equation of all parabolas $y = ax^2 + bx + c$ with axis parallel to the $y$-axis is",
+    "options": [
+      "3",
+      "2",
+      "1",
+      "4"
+    ],
+    "answer": 0,
+    "explanation": "The family has three independent arbitrary constants $a$, $b$, $c$, so eliminating them needs three differentiations; the equation is $\\frac{d^3y}{dx^3} = 0$, of order 3."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The differential equation of the family of ellipses $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$, where $a$ and $b$ are arbitrary constants, is",
+    "options": [
+      "$xy\\frac{d^2y}{dx^2} + x\\left(\\frac{dy}{dx}\\right)^2 + y\\frac{dy}{dx} = 0$",
+      "$y\\frac{d^2y}{dx^2} + \\left(\\frac{dy}{dx}\\right)^2 = 0$",
+      "$x\\frac{d^2y}{dx^2} + \\frac{dy}{dx} = 0$",
+      "$xy\\frac{d^2y}{dx^2} + x\\left(\\frac{dy}{dx}\\right)^2 - y\\frac{dy}{dx} = 0$"
+    ],
+    "answer": 3,
+    "explanation": "Differentiating, $\\frac{yy'}{x} = -\\frac{b^2}{a^2}$, a constant. Differentiating again, $x(yy'' + y'^2) - yy' = 0$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The curves that cut every member of the family $y = cx^2$ at right angles (its orthogonal trajectories) form the family",
+    "options": [
+      "$2x^2 + y^2 = k$",
+      "$x^2 - 2y^2 = k$",
+      "$x^2 + y^2 = k$",
+      "$x^2 + 2y^2 = k$"
+    ],
+    "answer": 3,
+    "explanation": "For $y = cx^2$, $\\frac{dy}{dx} = \\frac{2y}{x}$. The orthogonal curves satisfy $\\frac{dy}{dx} = -\\frac{x}{2y}$, so $2y\\,dy = -x\\,dx$, giving $x^2 + 2y^2 = k$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The solution of $\\frac{dy}{dx} = y\\tan x$ that satisfies $y(0) = 2$, for $-\\frac{\\pi}{2} < x < \\frac{\\pi}{2}$, is",
+    "options": [
+      "$y = 2\\cos x$",
+      "$y = 1 + \\sec x$",
+      "$y = 2e^{\\sin x}$",
+      "$y = 2\\sec x$"
+    ],
+    "answer": 3,
+    "explanation": "Separating, $\\frac{dy}{y} = \\tan x\\,dx$, so $\\ln y = \\ln(\\sec x) + c$ and $y = C\\sec x$. Then $y(0) = C = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For $x > 0$, the general solution of the homogeneous equation $(x - y)\\,dy = (x + y)\\,dx$ is",
+    "options": [
+      "$\\ln(x^2 + y^2) = -2\\tan^{-1}\\frac{y}{x} + C$",
+      "$\\ln(x^2 + y^2) = \\tan^{-1}\\frac{y}{x} + C$",
+      "$\\ln(x^2 + y^2) = 2\\tan^{-1}\\frac{y}{x} + C$",
+      "$x^2 - y^2 = 2\\tan^{-1}\\frac{y}{x} + C$"
+    ],
+    "answer": 2,
+    "explanation": "With $y = vx$: $v + x\\frac{dv}{dx} = \\frac{1 + v}{1 - v}$, so $\\frac{(1 - v)\\,dv}{1 + v^2} = \\frac{dx}{x}$. Integrating, $\\tan^{-1}v - \\frac{1}{2}\\ln(1 + v^2) = \\ln x + c$, that is $\\ln(x^2 + y^2) = 2\\tan^{-1}\\frac{y}{x} + C$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The general solution of $\\frac{dy}{dx} - y = e^{2x}$ is",
+    "options": [
+      "$y = e^{2x} + Ce^{-x}$",
+      "$y = \\frac{1}{2}e^{2x} + Ce^{x}$",
+      "$y = e^{2x} + Ce^{x}$",
+      "$y = e^{x} + Ce^{2x}$"
+    ],
+    "answer": 2,
+    "explanation": "The integrating factor is $e^{-x}$: $\\frac{d}{dx}(ye^{-x}) = e^{x}$, so $ye^{-x} = e^x + C$ and $y = e^{2x} + Ce^x$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For $y > 0$, treating $x$ as a function of $y$, the general solution of $y\\,dx = (x + y^2)\\,dy$ is",
+    "options": [
+      "$x = y^2 + C$",
+      "$x = \\frac{y^2}{2} + Cy$",
+      "$y = x^2 + Cx$",
+      "$x = y^2 + Cy$"
+    ],
+    "answer": 3,
+    "explanation": "Write it as $\\frac{dx}{dy} - \\frac{x}{y} = y$, linear in $x$ with integrating factor $\\frac{1}{y}$. Then $\\frac{d}{dy}\\left(\\frac{x}{y}\\right) = 1$, so $\\frac{x}{y} = y + C$ and $x = y^2 + Cy$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of the following differential equations is exact?",
+    "options": [
+      "$y\\,dx - x\\,dy = 0$",
+      "$(y + 2x)\\,dx + (x + 3y^2)\\,dy = 0$",
+      "$x^2y\\,dx + xy^2\\,dy = 0$",
+      "$2y\\,dx + x\\,dy = 0$"
+    ],
+    "answer": 1,
+    "explanation": "$M\\,dx + N\\,dy = 0$ is exact when $\\frac{\\partial M}{\\partial y} = \\frac{\\partial N}{\\partial x}$. For the first, both equal 1; the others give $1 \\ne -1$, $x^2 \\ne y^2$ and $2 \\ne 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A substance decays at a rate proportional to the amount present. A sample of 100 g becomes 80 g in 2 hours. The amount left after 6 hours is (in grams)",
+    "options": [
+      "$40$",
+      "$51.2$",
+      "$60$",
+      "$64$"
+    ],
+    "answer": 1,
+    "explanation": "$A = 100e^{-kt}$ with $e^{-2k} = 0.8$, so $A(6) = 100(0.8)^3 = 51.2$ g."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The solution of $\\frac{d^2y}{dx^2} = \\cos x$ with $y(0) = 0$ and $y'(0) = 1$ is",
+    "options": [
+      "$y = x - 1 + \\cos x$",
+      "$y = x + 1 - \\cos x$",
+      "$y = 1 - \\cos x$",
+      "$y = x - \\cos x$"
+    ],
+    "answer": 1,
+    "explanation": "Integrating, $y' = \\sin x + C_1$ with $C_1 = 1$, then $y = -\\cos x + x + C_2$; $y(0) = -1 + C_2 = 0$ gives $C_2 = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Differential Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of the following differential equations is linear in $y$?",
+    "options": [
+      "$\\frac{dy}{dx} + y^2 = x$",
+      "$\\frac{dy}{dx} + x^2y = \\sin x$",
+      "$y\\frac{dy}{dx} + x = 0$",
+      "$\\frac{dy}{dx} + \\sin y = x$"
+    ],
+    "answer": 1,
+    "explanation": "A linear equation has $y$ and $\\frac{dy}{dx}$ only to the first power and not multiplied together; only $\\frac{dy}{dx} + x^2y = \\sin x$ has the form $\\frac{dy}{dx} + P(x)y = Q(x)$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of the following cannot be the direction cosines of a line?",
+    "options": [
+      "$\\frac{1}{\\sqrt{3}}, \\frac{1}{\\sqrt{3}}, \\frac{1}{\\sqrt{3}}$",
+      "$\\frac{1}{2}, \\frac{1}{2}, \\frac{1}{\\sqrt{2}}$",
+      "$\\frac{1}{2}, \\frac{1}{2}, \\frac{1}{2}$",
+      "$0, \\frac{3}{5}, \\frac{4}{5}$"
+    ],
+    "answer": 2,
+    "explanation": "Direction cosines satisfy $l^2 + m^2 + n^2 = 1$. For $\\frac{1}{2}, \\frac{1}{2}, \\frac{1}{2}$ the sum is $\\frac{3}{4}$; each of the others gives 1."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The vertices $A$ and $B$ of a triangle $ABC$ have position vectors $\\hat{i} + 2\\hat{j}$ and $3\\hat{i} - \\hat{j} + \\hat{k}$, and its centroid has position vector $\\hat{i} + \\hat{j} + \\hat{k}$. The position vector of $C$ is",
+    "options": [
+      "$-3\\hat{i}$",
+      "$-\\hat{i} + 2\\hat{j} + 2\\hat{k}$",
+      "$7\\hat{i} + 4\\hat{j} + 4\\hat{k}$",
+      "$-2\\hat{i} + \\hat{j} + \\hat{k}$"
+    ],
+    "answer": 1,
+    "explanation": "$\\vec{g} = \\frac{\\vec{a} + \\vec{b} + \\vec{c}}{3}$, so $\\vec{c} = 3\\vec{g} - \\vec{a} - \\vec{b} = (3 - 1 - 3)\\hat{i} + (3 - 2 + 1)\\hat{j} + (3 - 0 - 1)\\hat{k} = -\\hat{i} + 2\\hat{j} + 2\\hat{k}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$\\vec{a}$ and $\\vec{b}$ are non-collinear vectors. The points with position vectors $\\vec{a} + \\vec{b}$, $2\\vec{a} - \\vec{b}$ and $\\lambda\\vec{a} + 7\\vec{b}$ are collinear when $\\lambda$ equals",
+    "options": [
+      "$-2$",
+      "$2$",
+      "$-4$",
+      "$4$"
+    ],
+    "answer": 0,
+    "explanation": "$\\vec{PQ} = \\vec{a} - 2\\vec{b}$ and $\\vec{PR} = (\\lambda - 1)\\vec{a} + 6\\vec{b}$ must be parallel, so $\\frac{\\lambda - 1}{1} = \\frac{6}{-2} = -3$, giving $\\lambda = -2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If $3\\hat{i} + \\hat{j} = x(\\hat{i} + \\hat{j}) + y(\\hat{i} - \\hat{j})$, then",
+    "options": [
+      "$x = 2$, $y = 1$",
+      "$x = 1$, $y = 2$",
+      "$x = 2$, $y = -1$",
+      "$x = 3$, $y = 1$"
+    ],
+    "answer": 0,
+    "explanation": "Comparing components, $x + y = 3$ and $x - y = 1$, so $x = 2$ and $y = 1$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A vector of magnitude $2\\sqrt{3}$ makes equal acute angles with the three coordinate axes. The vector is",
+    "options": [
+      "$\\sqrt{3}(\\hat{i} + \\hat{j} + \\hat{k})$",
+      "$2\\hat{i} + 2\\hat{j} + 2\\hat{k}$",
+      "$\\frac{2}{\\sqrt{3}}(\\hat{i} + \\hat{j} + \\hat{k})$",
+      "$2\\sqrt{3}(\\hat{i} + \\hat{j} + \\hat{k})$"
+    ],
+    "answer": 1,
+    "explanation": "Equal acute angles give direction cosines $\\frac{1}{\\sqrt{3}}$ each, so the vector is $2\\sqrt{3}\\cdot\\frac{1}{\\sqrt{3}}(\\hat{i} + \\hat{j} + \\hat{k}) = 2\\hat{i} + 2\\hat{j} + 2\\hat{k}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For any two vectors $\\vec{a}$ and $\\vec{b}$, the vector $(\\vec{a} - \\vec{b}) \\times (\\vec{a} + \\vec{b})$ equals",
+    "options": [
+      "$\\vec{0}$",
+      "$2(\\vec{a} \\times \\vec{b})$",
+      "$-2(\\vec{a} \\times \\vec{b})$",
+      "$|\\vec{a}|^2 - |\\vec{b}|^2$"
+    ],
+    "answer": 1,
+    "explanation": "Expanding, $\\vec{a} \\times \\vec{a} + \\vec{a} \\times \\vec{b} - \\vec{b} \\times \\vec{a} - \\vec{b} \\times \\vec{b} = \\vec{a} \\times \\vec{b} + \\vec{a} \\times \\vec{b} = 2(\\vec{a} \\times \\vec{b})$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The area of the triangle $OAB$, where $O$ is the origin, $\\vec{OA} = 2\\hat{i} + \\hat{j}$ and $\\vec{OB} = \\hat{i} + 3\\hat{j}$, is (in square units)",
+    "options": [
+      "$5$",
+      "$\\frac{7}{2}$",
+      "$7$",
+      "$\\frac{5}{2}$"
+    ],
+    "answer": 3,
+    "explanation": "$\\vec{OA} \\times \\vec{OB} = (2\\cdot 3 - 1\\cdot 1)\\hat{k} = 5\\hat{k}$, so the area is $\\frac{1}{2}\\cdot 5 = \\frac{5}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For any three vectors $\\vec{a}$, $\\vec{b}$ and $\\vec{c}$, the scalar triple product $[\\vec{a} - \\vec{b}\\ \\ \\vec{b} - \\vec{c}\\ \\ \\vec{c} - \\vec{a}]$ equals",
+    "options": [
+      "$0$",
+      "$[\\vec{a}\\ \\vec{b}\\ \\vec{c}]$",
+      "$2[\\vec{a}\\ \\vec{b}\\ \\vec{c}]$",
+      "$3[\\vec{a}\\ \\vec{b}\\ \\vec{c}]$"
+    ],
+    "answer": 0,
+    "explanation": "The three vectors add up to $\\vec{0}$, so one is a combination of the other two; they are coplanar and the triple product is 0."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $[\\vec{a}\\ \\vec{b}\\ \\vec{c}] = 2$, then $[2\\vec{b}\\ \\ \\vec{a}\\ \\ 3\\vec{c}]$ equals",
+    "options": [
+      "$12$",
+      "$-6$",
+      "$6$",
+      "$-12$"
+    ],
+    "answer": 3,
+    "explanation": "Scalars come out as $2 \\times 3 = 6$, and swapping $\\vec{a}$ and $\\vec{b}$ changes the sign: $6 \\times (-2) = -12$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The volume of the tetrahedron with vertices $A(1, 1, 1)$, $B(2, 1, 1)$, $C(1, 2, 1)$ and $D(1, 1, 3)$ is (in cubic units)",
+    "options": [
+      "$2$",
+      "$\\frac{2}{3}$",
+      "$1$",
+      "$\\frac{1}{3}$"
+    ],
+    "answer": 3,
+    "explanation": "$\\vec{AB} = \\hat{i}$, $\\vec{AC} = \\hat{j}$, $\\vec{AD} = 2\\hat{k}$, so $[\\vec{AB}\\ \\vec{AC}\\ \\vec{AD}] = 2$ and the volume is $\\frac{2}{6} = \\frac{1}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The value of $\\hat{i} \\times (\\hat{j} \\times \\hat{k}) + \\hat{j} \\times (\\hat{k} \\times \\hat{i}) + \\hat{k} \\times (\\hat{i} \\times \\hat{j})$ is",
+    "options": [
+      "$\\hat{i} + \\hat{j} + \\hat{k}$",
+      "$-(\\hat{i} + \\hat{j} + \\hat{k})$",
+      "$\\vec{0}$",
+      "$\\hat{i} - \\hat{j} + \\hat{k}$"
+    ],
+    "answer": 2,
+    "explanation": "$\\hat{j} \\times \\hat{k} = \\hat{i}$, $\\hat{k} \\times \\hat{i} = \\hat{j}$, $\\hat{i} \\times \\hat{j} = \\hat{k}$, so each term is a vector crossed with itself, which is $\\vec{0}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$\\hat{a}$ and $\\hat{b}$ are unit vectors with angle $\\theta$ between them. Then $|\\hat{a} - \\hat{b}|$ equals",
+    "options": [
+      "$2\\cos\\frac{\\theta}{2}$",
+      "$2\\sin\\theta$",
+      "$\\sqrt{2}\\sin\\frac{\\theta}{2}$",
+      "$2\\sin\\frac{\\theta}{2}$"
+    ],
+    "answer": 3,
+    "explanation": "$|\\hat{a} - \\hat{b}|^2 = 1 + 1 - 2\\cos\\theta = 4\\sin^2\\frac{\\theta}{2}$, so $|\\hat{a} - \\hat{b}| = 2\\sin\\frac{\\theta}{2}$ for $0 \\le \\theta \\le \\pi$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The vectors $\\hat{i} + \\lambda\\hat{j}$ and $\\lambda\\hat{i} + \\hat{j}$ are collinear when",
+    "options": [
+      "$\\lambda = 1$ only",
+      "$\\lambda = -1$ only",
+      "$\\lambda = \\pm 1$",
+      "$\\lambda = 0$"
+    ],
+    "answer": 2,
+    "explanation": "Collinear means $\\frac{1}{\\lambda} = \\frac{\\lambda}{1}$, so $\\lambda^2 = 1$ and $\\lambda = \\pm 1$; both values work ($\\lambda = -1$ gives $\\hat{i} - \\hat{j}$ and $-(\\hat{i} - \\hat{j})$)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$\\vec{a}$ is any vector of magnitude 3 and $\\vec{b} = \\hat{i} + 2\\hat{j} + 2\\hat{k}$. The greatest possible value of $\\vec{a} \\cdot \\vec{b}$ is",
+    "options": [
+      "$3$",
+      "$6$",
+      "$5$",
+      "$9$"
+    ],
+    "answer": 3,
+    "explanation": "$\\vec{a} \\cdot \\vec{b} = |\\vec{a}||\\vec{b}|\\cos\\theta \\le 3 \\times 3 = 9$, reached when $\\vec{a}$ points along $\\vec{b}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Three vectors satisfy $\\vec{a} + \\vec{b} + \\vec{c} = \\vec{0}$. Which of the following must be true?",
+    "options": [
+      "$\\vec{a} \\times \\vec{b} = \\vec{0}$",
+      "$\\vec{a} \\cdot \\vec{b} = \\vec{b} \\cdot \\vec{c} = \\vec{c} \\cdot \\vec{a}$",
+      "$\\vec{a} \\times \\vec{b} = \\vec{b} \\times \\vec{c} = \\vec{c} \\times \\vec{a}$",
+      "$\\vec{a} \\times \\vec{b} + \\vec{b} \\times \\vec{c} + \\vec{c} \\times \\vec{a} = \\vec{0}$"
+    ],
+    "answer": 2,
+    "explanation": "Crossing $\\vec{a} + \\vec{b} + \\vec{c} = \\vec{0}$ with $\\vec{a}$ gives $\\vec{a} \\times \\vec{b} = \\vec{c} \\times \\vec{a}$, and crossing with $\\vec{b}$ gives $\\vec{a} \\times \\vec{b} = \\vec{b} \\times \\vec{c}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The scalar projection of $\\vec{a} = \\lambda\\hat{i} + \\hat{j} + 4\\hat{k}$ on $\\vec{b} = 2\\hat{i} + 6\\hat{j} + 3\\hat{k}$ is 4. The value of $\\lambda$ is",
+    "options": [
+      "$5$",
+      "$4$",
+      "$9$",
+      "$\\frac{23}{2}$"
+    ],
+    "answer": 0,
+    "explanation": "$|\\vec{b}| = 7$, so $\\frac{2\\lambda + 6 + 12}{7} = 4$, giving $2\\lambda = 10$ and $\\lambda = 5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A force $\\vec{F} = 2\\hat{i} + \\lambda\\hat{j} + \\hat{k}$ does no work when its point of application moves from $(1, 2, 3)$ to $(3, 0, 5)$. The value of $\\lambda$ is",
+    "options": [
+      "$-3$",
+      "$1$",
+      "$3$",
+      "$2$"
+    ],
+    "answer": 2,
+    "explanation": "The displacement is $2\\hat{i} - 2\\hat{j} + 2\\hat{k}$, and zero work means $\\vec{F} \\cdot \\vec{d} = 4 - 2\\lambda + 2 = 0$, so $\\lambda = 3$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For $\\vec{a} = \\hat{i} + \\hat{j} + \\hat{k}$, a vector $\\vec{b}$ satisfies $\\vec{a} \\times \\vec{b} = \\hat{j} - \\hat{k}$ and $\\vec{a} \\cdot \\vec{b} = 1$. Then $\\vec{b}$ is",
+    "options": [
+      "$\\hat{i}$",
+      "$\\hat{j}$",
+      "$\\hat{k}$",
+      "$\\hat{i} + \\hat{j}$"
+    ],
+    "answer": 0,
+    "explanation": "Try $\\vec{b} = \\hat{i}$: $\\vec{a} \\cdot \\hat{i} = 1$ and $(\\hat{i} + \\hat{j} + \\hat{k}) \\times \\hat{i} = -\\hat{k} + \\hat{j}$. Both conditions fix $\\vec{b}$ uniquely, so $\\vec{b} = \\hat{i}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In a triangle $ABC$, $D$ is the midpoint of $BC$. Then $\\vec{AB} + \\vec{AC}$ equals",
+    "options": [
+      "$2\\vec{AD}$",
+      "$\\vec{AD}$",
+      "$\\vec{BC}$",
+      "$2\\vec{BD}$"
+    ],
+    "answer": 0,
+    "explanation": "$\\vec{AD} = \\frac{\\vec{AB} + \\vec{AC}}{2}$ by the midpoint formula, so $\\vec{AB} + \\vec{AC} = 2\\vec{AD}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$\\vec{a}$ and $\\vec{b}$ are perpendicular, with $|\\vec{a}| = 2$ and $|\\vec{b}| = 1$. The cosine of the angle between $\\vec{a} + \\vec{b}$ and $\\vec{a} - \\vec{b}$ is",
+    "options": [
+      "$\\frac{4}{5}$",
+      "$\\frac{1}{5}$",
+      "$\\frac{3}{5}$",
+      "$0$"
+    ],
+    "answer": 2,
+    "explanation": "$(\\vec{a} + \\vec{b}) \\cdot (\\vec{a} - \\vec{b}) = 4 - 1 = 3$ and $|\\vec{a} \\pm \\vec{b}| = \\sqrt{4 + 1} = \\sqrt{5}$, so the cosine is $\\frac{3}{5}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A unit vector in the $xy$-plane that is perpendicular to $3\\hat{i} + 4\\hat{j}$ is",
+    "options": [
+      "$\\frac{1}{5}(3\\hat{i} - 4\\hat{j})$",
+      "$\\frac{1}{5}(4\\hat{i} + 3\\hat{j})$",
+      "$4\\hat{i} - 3\\hat{j}$",
+      "$\\frac{1}{5}(4\\hat{i} - 3\\hat{j})$"
+    ],
+    "answer": 3,
+    "explanation": "$(4\\hat{i} - 3\\hat{j}) \\cdot (3\\hat{i} + 4\\hat{j}) = 12 - 12 = 0$, and dividing by its length 5 makes it a unit vector."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For two vectors, $|\\vec{a} \\times \\vec{b}| = 3$. The area of the parallelogram whose adjacent sides are $2\\vec{a} + \\vec{b}$ and $\\vec{a} - 2\\vec{b}$ is (in square units)",
+    "options": [
+      "$9$",
+      "$12$",
+      "$15$",
+      "$6$"
+    ],
+    "answer": 2,
+    "explanation": "$(2\\vec{a} + \\vec{b}) \\times (\\vec{a} - 2\\vec{b}) = -4(\\vec{a} \\times \\vec{b}) + \\vec{b} \\times \\vec{a} = -5(\\vec{a} \\times \\vec{b})$, whose magnitude is $5 \\times 3 = 15$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Vectors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The sine of the angle between the vectors $\\hat{i} + \\hat{j}$ and $\\hat{i} + \\hat{k}$ is",
+    "options": [
+      "$\\frac{\\sqrt{3}}{2}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{1}{\\sqrt{2}}$",
+      "$\\sqrt{\\frac{2}{3}}$"
+    ],
+    "answer": 0,
+    "explanation": "$(\\hat{i} + \\hat{j}) \\times (\\hat{i} + \\hat{k}) = \\hat{i} - \\hat{j} - \\hat{k}$ of length $\\sqrt{3}$, and each vector has length $\\sqrt{2}$, so $\\sin\\theta = \\frac{\\sqrt{3}}{2}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Each observation $x$ is changed to $y = 3 - 2x$. Statement I: $\\bar{y} = 3 - 2\\bar{x}$. Statement II: the variance of $y$ is twice the variance of $x$. Which is correct?",
+    "options": [
+      "Only Statement II is true",
+      "Both statements are true",
+      "Only Statement I is true",
+      "Neither statement is true"
+    ],
+    "answer": 2,
+    "explanation": "The mean follows the same change, so I is true. A change of origin does not affect variance, but the scale factor $-2$ multiplies it by $(-2)^2 = 4$, so II is false."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Every observation in a set of positive data is multiplied by 5. Which of these measures stays the same?",
+    "options": [
+      "the mean",
+      "the coefficient of variation",
+      "the standard deviation",
+      "the variance"
+    ],
+    "answer": 1,
+    "explanation": "The mean and standard deviation both become 5 times as large (the variance 25 times), so their ratio, the coefficient of variation, does not change."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "One group of 6 observations has mean 8 and variance 3, and another group of 4 observations has mean 13 and variance 8 (variances with divisor $n$). The variance of all 10 observations together is",
+    "options": [
+      "$5$",
+      "$11$",
+      "$5.5$",
+      "$8$"
+    ],
+    "answer": 1,
+    "explanation": "The combined mean is $\\frac{48 + 52}{10} = 10$. Variance $= \\frac{6(3 + 2^2) + 4(8 + 3^2)}{10} = \\frac{42 + 68}{10} = 11$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The coefficient of range of the observations 12, 18, 25, 30 and 40 is",
+    "options": [
+      "$\\frac{7}{13}$",
+      "$28$",
+      "$\\frac{13}{7}$",
+      "$\\frac{7}{26}$"
+    ],
+    "answer": 0,
+    "explanation": "Coefficient of range $= \\frac{L - S}{L + S} = \\frac{40 - 12}{40 + 12} = \\frac{28}{52} = \\frac{7}{13}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For a distribution, the first quartile is 20 and the third quartile is 30. The coefficient of quartile deviation is",
+    "options": [
+      "$\\frac{1}{5}$",
+      "$5$",
+      "$\\frac{1}{10}$",
+      "$\\frac{2}{5}$"
+    ],
+    "answer": 0,
+    "explanation": "Coefficient of quartile deviation $= \\frac{Q_3 - Q_1}{Q_3 + Q_1} = \\frac{10}{50} = \\frac{1}{5}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The sample variance of the observations 2, 4, 6 and 8, computed with divisor $n - 1$, is",
+    "options": [
+      "$\\frac{20}{3}$",
+      "$5$",
+      "$20$",
+      "$\\frac{10}{3}$"
+    ],
+    "answer": 0,
+    "explanation": "The mean is 5 and the squared deviations add to $9 + 1 + 1 + 9 = 20$. With divisor $n - 1 = 3$ the variance is $\\frac{20}{3}$ (divisor $n$ would give 5)."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For two variables, the regression coefficient of $y$ on $x$ is 1.6, the correlation coefficient is 0.8 and $\\sigma_x = 3$. The standard deviation $\\sigma_y$ is",
+    "options": [
+      "$3.84$",
+      "$6$",
+      "$1.5$",
+      "$2.4$"
+    ],
+    "answer": 1,
+    "explanation": "$b_{yx} = r\\frac{\\sigma_y}{\\sigma_x}$, so $\\sigma_y = \\frac{1.6 \\times 3}{0.8} = 6$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For paired data, $\\bar{x} = 10$, $\\bar{y} = 20$ and the regression coefficient of $y$ on $x$ is 1.5. The estimate of $y$ from the regression line of $y$ on $x$ when $x = 14$ is",
+    "options": [
+      "$41$",
+      "$6$",
+      "$14$",
+      "$26$"
+    ],
+    "answer": 3,
+    "explanation": "$y - \\bar{y} = b_{yx}(x - \\bar{x})$ gives $y = 20 + 1.5(14 - 10) = 26$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Statistics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which pair cannot be the two regression coefficients $b_{yx}$ and $b_{xy}$ of the same data?",
+    "options": [
+      "0.8 and 1.5",
+      "0.4 and 0.9",
+      "$-0.5$ and $-1.2$",
+      "2 and 0.3"
+    ],
+    "answer": 0,
+    "explanation": "$b_{yx}b_{xy} = r^2$ must lie between 0 and 1 and both must have the same sign. $0.8 \\times 1.5 = 1.2 > 1$, which is impossible; the other products are 0.36, 0.6 and 0.6."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For events $A$ and $B$, $P(A) = 0.3$, $P(B) = 0.4$ and $P(A \\cap B) = 0.1$. The probability that exactly one of $A$ and $B$ happens is",
+    "options": [
+      "$0.6$",
+      "$0.7$",
+      "$0.4$",
+      "$0.5$"
+    ],
+    "answer": 3,
+    "explanation": "$P(\\text{exactly one}) = P(A) + P(B) - 2P(A \\cap B) = 0.3 + 0.4 - 0.2 = 0.5$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A biased coin shows a head with probability $\\frac{1}{3}$. It is tossed three times. The probability of exactly two heads is",
+    "options": [
+      "$\\frac{4}{9}$",
+      "$\\frac{1}{9}$",
+      "$\\frac{2}{27}$",
+      "$\\frac{2}{9}$"
+    ],
+    "answer": 3,
+    "explanation": "$P = \\binom{3}{2}\\left(\\frac{1}{3}\\right)^2\\left(\\frac{2}{3}\\right) = 3 \\cdot \\frac{1}{9} \\cdot \\frac{2}{3} = \\frac{2}{9}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For events $A$ and $B$, $P(A) = 0.6$, $P(B) = 0.4$ and $P(A \\mid B) = 0.5$. The value of $P(B \\mid A)$ is",
+    "options": [
+      "$\\frac{1}{5}$",
+      "$\\frac{1}{3}$",
+      "$\\frac{1}{2}$",
+      "$\\frac{2}{3}$"
+    ],
+    "answer": 1,
+    "explanation": "$P(A \\cap B) = P(A \\mid B)P(B) = 0.2$, so $P(B \\mid A) = \\frac{0.2}{0.6} = \\frac{1}{3}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "$A$ and $B$ are independent events with $P(A) = 0.3$ and $P(B) = 0.6$. The probability that neither happens is",
+    "options": [
+      "$0.28$",
+      "$0.1$",
+      "$0.18$",
+      "$0.72$"
+    ],
+    "answer": 0,
+    "explanation": "Complements of independent events are independent, so $P(A' \\cap B') = 0.7 \\times 0.4 = 0.28$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a test with four options per question, a student knows the answer to a question with probability $\\frac{3}{4}$ and otherwise guesses at random. Given that the student answered a question correctly, the probability that the student knew the answer is",
+    "options": [
+      "$\\frac{3}{4}$",
+      "$\\frac{13}{16}$",
+      "$\\frac{9}{13}$",
+      "$\\frac{12}{13}$"
+    ],
+    "answer": 3,
+    "explanation": "By Bayes' theorem, $P = \\frac{\\frac{3}{4} \\cdot 1}{\\frac{3}{4} \\cdot 1 + \\frac{1}{4} \\cdot \\frac{1}{4}} = \\frac{3/4}{13/16} = \\frac{12}{13}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A binomial random variable $X$ has mean 4 and variance 3. The value of $P(X = 0)$ is",
+    "options": [
+      "$\\left(\\frac{1}{4}\\right)^{16}$",
+      "$\\left(\\frac{3}{4}\\right)^{16}$",
+      "$\\left(\\frac{3}{4}\\right)^{4}$",
+      "$1 - \\left(\\frac{3}{4}\\right)^{16}$"
+    ],
+    "answer": 1,
+    "explanation": "$q = \\frac{npq}{np} = \\frac{3}{4}$, so $p = \\frac{1}{4}$ and $n = \\frac{4}{1/4} = 16$. Then $P(X = 0) = q^{16} = \\left(\\frac{3}{4}\\right)^{16}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A random variable $X$ takes the values 0, 1, 2 and 3 with probabilities $k$, $2k$, $3k$ and $4k$. The expected value of $X$ is",
+    "options": [
+      "$\\frac{1}{10}$",
+      "$3$",
+      "$2$",
+      "$\\frac{5}{2}$"
+    ],
+    "answer": 2,
+    "explanation": "$10k = 1$ gives $k = \\frac{1}{10}$, so $E(X) = \\frac{0 + 2 + 6 + 12}{10} = 2$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A random variable $X$ takes the values 1, 2 and 3 with probabilities $\\frac{1}{2}$, $\\frac{1}{3}$ and $\\frac{1}{6}$. The variance of $X$ is",
+    "options": [
+      "$\\frac{5}{9}$",
+      "$\\frac{10}{3}$",
+      "$\\frac{5}{3}$",
+      "$\\frac{25}{9}$"
+    ],
+    "answer": 0,
+    "explanation": "$E(X) = \\frac{1}{2} + \\frac{2}{3} + \\frac{1}{2} = \\frac{5}{3}$ and $E(X^2) = \\frac{1}{2} + \\frac{4}{3} + \\frac{3}{2} = \\frac{10}{3}$, so $\\mathrm{Var}(X) = \\frac{10}{3} - \\frac{25}{9} = \\frac{5}{9}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Two fair dice are thrown. The probability that the product of the numbers shown is even is",
+    "options": [
+      "$\\frac{1}{2}$",
+      "$\\frac{1}{4}$",
+      "$\\frac{2}{3}$",
+      "$\\frac{3}{4}$"
+    ],
+    "answer": 3,
+    "explanation": "The product is odd only when both numbers are odd: $\\frac{3}{6} \\cdot \\frac{3}{6} = \\frac{1}{4}$. So $P(\\text{even}) = 1 - \\frac{1}{4} = \\frac{3}{4}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A three-digit number is formed at random from the digits 1, 2, 3, 4 and 5, with no digit repeated. The probability that the number is divisible by 5 is",
+    "options": [
+      "$\\frac{1}{4}$",
+      "$\\frac{2}{5}$",
+      "$\\frac{1}{5}$",
+      "$\\frac{12}{125}$"
+    ],
+    "answer": 2,
+    "explanation": "There are $5 \\times 4 \\times 3 = 60$ numbers; those ending in 5 number $4 \\times 3 = 12$, so the probability is $\\frac{12}{60} = \\frac{1}{5}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Three cards are drawn together at random from a pack of 52 playing cards. The probability that exactly two of them are hearts is",
+    "options": [
+      "$\\frac{9}{64}$",
+      "$\\frac{11}{850}$",
+      "$\\frac{117}{850}$",
+      "$\\frac{39}{850}$"
+    ],
+    "answer": 2,
+    "explanation": "$P = \\frac{\\binom{13}{2}\\binom{39}{1}}{\\binom{52}{3}} = \\frac{78 \\times 39}{22100} = \\frac{117}{850}$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For events $A$ and $B$, $P(A \\cup B) = 0.8$ and $P(A \\cap B) = 0.3$. The value of $P(A') + P(B')$ is",
+    "options": [
+      "$1.1$",
+      "$0.5$",
+      "$0.9$",
+      "$0.2$"
+    ],
+    "answer": 2,
+    "explanation": "$P(A) + P(B) = P(A \\cup B) + P(A \\cap B) = 1.1$, so $P(A') + P(B') = 2 - 1.1 = 0.9$."
+  },
+  {
+    "subject": "mathematics",
+    "topic": "Probability",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A bag holds 3 red and 5 black balls. Balls are drawn one at a time without replacement. The probability that the first red ball appears on the third draw is",
+    "options": [
+      "$\\frac{75}{512}$",
+      "$\\frac{5}{28}$",
+      "$\\frac{3}{8}$",
+      "$\\frac{1}{8}$"
+    ],
+    "answer": 1,
+    "explanation": "The first two must be black and the third red: $\\frac{5}{8} \\cdot \\frac{4}{7} \\cdot \\frac{3}{6} = \\frac{5}{28}$."
+  }
+]

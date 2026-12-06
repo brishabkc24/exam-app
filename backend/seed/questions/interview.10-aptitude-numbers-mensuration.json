@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "aptitude",
+    "topic": "Number System",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In the number 6,47,382, what is the difference between the place value and the face value of the digit 7?",
+    "options": [
+      "7,000",
+      "0",
+      "6,993",
+      "6,930"
+    ],
+    "answer": 2,
+    "explanation": "The place value of 7 is 7,000 and its face value is 7, so the difference is 7,000 − 7 = 6,993."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Number System",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is the units digit of $7^{95} + 3^{58}$?",
+    "options": [
+      "2",
+      "0",
+      "4",
+      "6"
+    ],
+    "answer": 0,
+    "explanation": "Units digits of powers of 7 repeat 7, 9, 3, 1 and those of 3 repeat 3, 9, 7, 1. Since 95 leaves remainder 3 and 58 leaves remainder 2 on division by 4, the units digits are 3 and 9, and 3 + 9 = 12 ends in 2."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Number System",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "How many zeros are there at the end of the product 5 × 10 × 15 × 20 × … × 100?",
+    "options": [
+      "24",
+      "20",
+      "18",
+      "22"
+    ],
+    "answer": 2,
+    "explanation": "The product is $5^{20} \\times 20!$. It has 20 + 4 = 24 factors of 5 but only 18 factors of 2 (all from 20!), and each zero needs one 2 and one 5, so there are 18 zeros."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Number System",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "How many odd divisors does 1,440 have?",
+    "options": [
+      "36",
+      "12",
+      "6",
+      "18"
+    ],
+    "answer": 2,
+    "explanation": "$1440 = 2^5 \\times 3^2 \\times 5$. Odd divisors use no factor 2, so their number is (2 + 1)(1 + 1) = 6."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Number System",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "How many prime numbers lie between 60 and 90?",
+    "options": [
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "answer": 1,
+    "explanation": "The primes are 61, 67, 71, 73, 79, 83 and 89, which makes 7."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Number System",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of these numbers is divisible by 24?",
+    "options": [
+      "46,524",
+      "58,832",
+      "27,330",
+      "35,616"
+    ],
+    "answer": 3,
+    "explanation": "A number is divisible by 24 when it is divisible by both 8 and 3. For 35,616 the last three digits 616 = 8 × 77 and the digit sum 21 is a multiple of 3; each other number fails one of the two tests."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Number System",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is the remainder when 1,234 × 1,235 × 1,236 is divided by 7?",
+    "options": [
+      "2",
+      "4",
+      "6",
+      "3"
+    ],
+    "answer": 3,
+    "explanation": "The remainders of 1,234, 1,235 and 1,236 on division by 7 are 2, 3 and 4. Their product 24 leaves remainder 3 on division by 7."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Number System",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is the smallest number by which 1,350 must be multiplied to make it a perfect cube?",
+    "options": [
+      "20",
+      "4",
+      "10",
+      "30"
+    ],
+    "answer": 0,
+    "explanation": "$1350 = 2 \\times 3^3 \\times 5^2$. To make every power a multiple of 3 we need $2^2 \\times 5 = 20$ more, giving $27000 = 30^3$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "HCF and LCM",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Three bells ring at intervals of 9, 12 and 15 minutes. They ring together at 8:00 a.m. At what time will they next ring together?",
+    "options": [
+      "10:00 a.m.",
+      "11:00 a.m.",
+      "10:30 a.m.",
+      "11:30 a.m."
+    ],
+    "answer": 1,
+    "explanation": "LCM of 9, 12 and 15 is 180 minutes, which is 3 hours, so they ring together again at 11:00 a.m."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "HCF and LCM",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Four bells ring at intervals of 6, 8, 12 and 18 seconds. They start by ringing together. How many times do they ring together in 20 minutes, counting the first time?",
+    "options": [
+      "16",
+      "18",
+      "15",
+      "17"
+    ],
+    "answer": 3,
+    "explanation": "LCM of 6, 8, 12 and 18 is 72 seconds. In 1,200 seconds there are 16 full gaps of 72 seconds, so with the start they ring together 16 + 1 = 17 times."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "HCF and LCM",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A hall floor measures 6 m 24 cm by 4 m 32 cm. It is to be covered with identical square tiles of the largest possible size, without cutting any tile. How many tiles are needed?",
+    "options": [
+      "117",
+      "108",
+      "126",
+      "96"
+    ],
+    "answer": 0,
+    "explanation": "The largest tile side is HCF(624, 432) = 48 cm. The number of tiles is (624 ÷ 48) × (432 ÷ 48) = 13 × 9 = 117."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "HCF and LCM",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "What is the least number which leaves a remainder of 5 when divided by 8, 12 or 18, and is itself exactly divisible by 7?",
+    "options": [
+      "149",
+      "77",
+      "221",
+      "365"
+    ],
+    "answer": 1,
+    "explanation": "Such numbers have the form 72k + 5, since LCM(8, 12, 18) = 72. For k = 1 we get 77 = 7 × 11, which is divisible by 7."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "HCF and LCM",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "What is the greatest number that divides 43, 91 and 183 leaving the same remainder in each case?",
+    "options": [
+      "8",
+      "12",
+      "2",
+      "4"
+    ],
+    "answer": 3,
+    "explanation": "If the remainders are equal, the divisor divides every difference: 48, 92 and 140. HCF(48, 92, 140) = 4."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "HCF and LCM",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is the LCM of $\\frac{2}{3}$, $\\frac{4}{9}$ and $\\frac{5}{6}$?",
+    "options": [
+      "$\\frac{20}{3}$",
+      "$\\frac{10}{3}$",
+      "$\\frac{20}{9}$",
+      "$\\frac{2}{9}$"
+    ],
+    "answer": 0,
+    "explanation": "LCM of fractions = LCM of numerators ÷ HCF of denominators = LCM(2, 4, 5) ÷ HCF(3, 9, 6) = $\\frac{20}{3}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "HCF and LCM",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two numbers are in the ratio 3 : 5 and their LCM is 360. What is their HCF?",
+    "options": [
+      "12",
+      "24",
+      "36",
+      "72"
+    ],
+    "answer": 1,
+    "explanation": "Write the numbers as 3x and 5x with HCF x. Their LCM is 15x = 360, so x = 24."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "HCF and LCM",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Three runners take 48, 60 and 72 seconds to complete one lap of a circular track. They start together from the same point and run in the same direction. After how many minutes will all three be at the starting point together again?",
+    "options": [
+      "6 minutes",
+      "12 minutes",
+      "18 minutes",
+      "24 minutes"
+    ],
+    "answer": 1,
+    "explanation": "LCM of 48, 60 and 72 is 720 seconds, which is 12 minutes."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Surds and Indices",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "What is the value of $\\sqrt{0.000169}$?",
+    "options": [
+      "0.013",
+      "0.13",
+      "0.0013",
+      "0.00013"
+    ],
+    "answer": 0,
+    "explanation": "$0.000169 = \\frac{169}{10^6}$, so its square root is $\\frac{13}{10^3} = 0.013$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Surds and Indices",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is the value of $(243)^{0.8}$?",
+    "options": [
+      "81",
+      "27",
+      "9",
+      "729"
+    ],
+    "answer": 0,
+    "explanation": "$243 = 3^5$ and $0.8 = \\frac{4}{5}$, so $(3^5)^{4/5} = 3^4 = 81$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Surds and Indices",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $2^{x+3} = 4^{x-1}$, what is the value of x?",
+    "options": [
+      "4",
+      "1",
+      "7",
+      "5"
+    ],
+    "answer": 3,
+    "explanation": "$4^{x-1} = 2^{2x-2}$, so x + 3 = 2x − 2 and x = 5."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Surds and Indices",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which is the largest of $\\sqrt{2}$, $\\sqrt[3]{3}$, $\\sqrt[4]{5}$ and $\\sqrt[6]{10}$?",
+    "options": [
+      "$\\sqrt{2}$",
+      "$\\sqrt[3]{3}$",
+      "$\\sqrt[6]{10}$",
+      "$\\sqrt[4]{5}$"
+    ],
+    "answer": 3,
+    "explanation": "Raise each to the 12th power: they become 64, 81, 125 and 100. The largest, 125, comes from the fourth root of 5."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Surds and Indices",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "$\\frac{1}{\\sqrt{5} - \\sqrt{3}}$ is equal to",
+    "options": [
+      "$\\sqrt{5} + \\sqrt{3}$",
+      "$\\frac{\\sqrt{5} + \\sqrt{3}}{2}$",
+      "$\\frac{\\sqrt{5} - \\sqrt{3}}{2}$",
+      "$\\frac{\\sqrt{5} + \\sqrt{3}}{8}$"
+    ],
+    "answer": 1,
+    "explanation": "Multiply top and bottom by $\\sqrt{5} + \\sqrt{3}$: the denominator becomes 5 − 3 = 2."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Surds and Indices",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is the cube root of $4\\frac{17}{27}$?",
+    "options": [
+      "$1\\frac{1}{3}$",
+      "$2\\frac{1}{3}$",
+      "$1\\frac{5}{9}$",
+      "$1\\frac{2}{3}$"
+    ],
+    "answer": 3,
+    "explanation": "$4\\frac{17}{27} = \\frac{125}{27}$, and $\\sqrt[3]{\\frac{125}{27}} = \\frac{5}{3} = 1\\frac{2}{3}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Surds and Indices",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If $x = 3 + 2\\sqrt{2}$, what is the value of $\\sqrt{x} + \\frac{1}{\\sqrt{x}}$?",
+    "options": [
+      "6",
+      "2",
+      "$2\\sqrt{2}$",
+      "$2\\sqrt{3}$"
+    ],
+    "answer": 2,
+    "explanation": "$3 + 2\\sqrt{2} = (1 + \\sqrt{2})^2$, so $\\sqrt{x} = 1 + \\sqrt{2}$ and $\\frac{1}{\\sqrt{x}} = \\sqrt{2} - 1$. Their sum is $2\\sqrt{2}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A school bought 40 tickets for a play, some for teachers at Rs. 150 each and the rest for students at Rs. 90 each. It paid Rs. 4,320 in all. How many teachers' tickets did it buy?",
+    "options": [
+      "12",
+      "28",
+      "18",
+      "16"
+    ],
+    "answer": 0,
+    "explanation": "If t tickets were for teachers, 150t + 90(40 − t) = 4,320, so 60t = 720 and t = 12."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If 3 is added to both the numerator and the denominator of a fraction, it becomes 2/3. If 2 is subtracted from both, it becomes 1/2. What is the fraction?",
+    "options": [
+      "$\\frac{5}{8}$",
+      "$\\frac{9}{14}$",
+      "$\\frac{7}{12}$",
+      "$\\frac{7}{10}$"
+    ],
+    "answer": 2,
+    "explanation": "From the two conditions, 3n − 2d = −3 and d = 2n − 2. Solving gives n = 7 and d = 12, and indeed $\\frac{10}{15} = \\frac{2}{3}$, $\\frac{5}{10} = \\frac{1}{2}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Ten years ago a mother was four times as old as her daughter. Ten years from now she will be twice as old as her daughter. How old is the mother now?",
+    "options": [
+      "40 years",
+      "45 years",
+      "60 years",
+      "50 years"
+    ],
+    "answer": 3,
+    "explanation": "With present ages m and d: m − 10 = 4(d − 10) and m + 10 = 2(d + 10). Subtracting gives 2d = 40, so d = 20 and m = 50."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A money box holds 36 coins, all Rs. 5 and Rs. 10 coins, worth Rs. 260 in all. How many Rs. 10 coins are there?",
+    "options": [
+      "20",
+      "18",
+      "12",
+      "16"
+    ],
+    "answer": 3,
+    "explanation": "If all 36 were Rs. 5 coins the total would be Rs. 180. Each Rs. 10 coin adds Rs. 5 more, so there are (260 − 180) ÷ 5 = 16 of them."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A 50-question test gives 4 marks for each correct answer and takes away 1 mark for each wrong one. A candidate answers every question and scores 130. How many answers were wrong?",
+    "options": [
+      "14",
+      "36",
+      "16",
+      "12"
+    ],
+    "answer": 0,
+    "explanation": "With c correct, 4c − (50 − c) = 130, so 5c = 180 and c = 36. The wrong answers number 50 − 36 = 14."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If 3x + 2y = 19 and 2x − y = 1, what is the value of x + y?",
+    "options": [
+      "8",
+      "7",
+      "9",
+      "2"
+    ],
+    "answer": 0,
+    "explanation": "Doubling the second equation gives 4x − 2y = 2; adding it to the first gives 7x = 21, so x = 3 and y = 5. Hence x + y = 8."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "4 pens and 3 notebooks cost Rs. 290, while 3 pens and 5 notebooks cost Rs. 355. What is the cost of one pen and one notebook together?",
+    "options": [
+      "Rs. 85",
+      "Rs. 80",
+      "Rs. 90",
+      "Rs. 95"
+    ],
+    "answer": 0,
+    "explanation": "Solving 4p + 3n = 290 and 3p + 5n = 355 gives p = 35 and n = 50, so one of each costs Rs. 85."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Linear Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For what value of k do the equations 2x + 3y = 7 and 6x + ky = 21 have infinitely many solutions?",
+    "options": [
+      "9",
+      "3",
+      "6",
+      "12"
+    ],
+    "answer": 0,
+    "explanation": "The equations must be multiples of each other: 6/2 = k/3 = 21/7 = 3, so k = 9."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If α and β are the roots of $2x^2 - 5x - 3 = 0$, what is the value of $α^2 + β^2$?",
+    "options": [
+      "$\\frac{13}{4}$",
+      "$\\frac{19}{4}$",
+      "$\\frac{25}{4}$",
+      "$\\frac{37}{4}$"
+    ],
+    "answer": 3,
+    "explanation": "α + β = $\\frac{5}{2}$ and αβ = $-\\frac{3}{2}$, so $α^2 + β^2 = \\frac{25}{4} + 3 = \\frac{37}{4}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The product of two consecutive positive odd numbers is 323. What is their sum?",
+    "options": [
+      "34",
+      "38",
+      "40",
+      "36"
+    ],
+    "answer": 3,
+    "explanation": "n(n + 2) = 323 gives $n^2 + 2n - 323 = 0$, so n = 17. The numbers are 17 and 19, with sum 36."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A rectangular plot is 5 m longer than it is wide, and its area is 300 square metres. What is its perimeter?",
+    "options": [
+      "35 m",
+      "60 m",
+      "70 m",
+      "80 m"
+    ],
+    "answer": 2,
+    "explanation": "w(w + 5) = 300 gives w = 15, so the plot is 20 m by 15 m and its perimeter is 2(20 + 15) = 70 m."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Equation I: $x^2 - 9x + 20 = 0$. Equation II: $y^2 - 7y + 12 = 0$. Which relation between x and y always holds?",
+    "options": [
+      "$x > y$",
+      "$x \\ge y$",
+      "$x < y$",
+      "$x \\le y$"
+    ],
+    "answer": 1,
+    "explanation": "Equation I gives x = 4 or 5 and equation II gives y = 3 or 4. Every x is at least every y, and x = y = 4 is possible, so x ≥ y."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For what value of k does $x^2 - 8x + k = 0$ have two equal roots?",
+    "options": [
+      "16",
+      "8",
+      "4",
+      "64"
+    ],
+    "answer": 0,
+    "explanation": "Equal roots need the discriminant to be zero: $64 - 4k = 0$, so k = 16."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "How many integers x satisfy 3 < 2x − 5 ≤ 11?",
+    "options": [
+      "3",
+      "5",
+      "4",
+      "8"
+    ],
+    "answer": 2,
+    "explanation": "Adding 5 and halving gives 4 < x ≤ 8, so x can be 5, 6, 7 or 8: four integers."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Quadratic Equations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For which values of x is $x^2 - 5x + 6 < 0$?",
+    "options": [
+      "x < 2 or x > 3",
+      "−3 < x < −2",
+      "2 < x < 3",
+      "x > 3"
+    ],
+    "answer": 2,
+    "explanation": "$x^2 - 5x + 6 = (x - 2)(x - 3)$, which is negative only when x lies between the roots 2 and 3."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Progressions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which term of the arithmetic progression 7, 11, 15, … is 115?",
+    "options": [
+      "27th",
+      "29th",
+      "26th",
+      "28th"
+    ],
+    "answer": 3,
+    "explanation": "7 + (n − 1) × 4 = 115 gives n − 1 = 27, so n = 28."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Progressions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Bina saves Rs. 500 in the first month of a year and Rs. 100 more each month than in the month before. How much does she save in the whole year?",
+    "options": [
+      "Rs. 11,400",
+      "Rs. 1,600",
+      "Rs. 13,200",
+      "Rs. 12,600"
+    ],
+    "answer": 3,
+    "explanation": "The savings form an AP with a = 500, d = 100, n = 12. Sum = 6 × (2 × 500 + 11 × 100) = 6 × 2,100 = Rs. 12,600."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Progressions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Logs are stacked with 20 logs in the bottom row, 19 in the next row, 18 in the row above that, and so on, with 5 logs in the top row. How many logs are there in the stack?",
+    "options": [
+      "210",
+      "200",
+      "190",
+      "225"
+    ],
+    "answer": 1,
+    "explanation": "There are 20 − 5 + 1 = 16 rows, so the total is 16 × (20 + 5) ÷ 2 = 200."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Progressions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The 3rd term of a geometric progression is 12 and its 6th term is 96. What is its first term?",
+    "options": [
+      "6",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 2,
+    "explanation": "$r^3 = 96 ÷ 12 = 8$, so r = 2 and the first term is 12 ÷ $2^2$ = 3."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Progressions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is the sum of the first 7 terms of 1 + 3 + 9 + 27 + …?",
+    "options": [
+      "729",
+      "1,092",
+      "1,093",
+      "3,280"
+    ],
+    "answer": 2,
+    "explanation": "Sum = $\\frac{3^7 - 1}{3 - 1} = \\frac{2186}{2} = 1093$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Progressions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A ball is dropped from a height of 12 m. After each bounce it rises to two-thirds of the height it fell from. What total distance does it travel before it comes to rest?",
+    "options": [
+      "36 m",
+      "48 m",
+      "72 m",
+      "60 m"
+    ],
+    "answer": 3,
+    "explanation": "It falls 12 m, then each rise is matched by an equal fall. The rises add to 8 + 16/3 + … = 8 ÷ (1 − 2/3) = 24 m, so the total is 12 + 2 × 24 = 60 m."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Progressions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Three numbers in arithmetic progression add up to 27 and their product is 504. What is the largest of them?",
+    "options": [
+      "12",
+      "13",
+      "15",
+      "14"
+    ],
+    "answer": 3,
+    "explanation": "Take them as 9 − d, 9, 9 + d (the middle one is 27 ÷ 3). Then $9(81 - d^2) = 504$ gives $d^2 = 25$, so the numbers are 4, 9 and 14."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Progressions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "How many three-digit numbers are divisible by 6?",
+    "options": [
+      "150",
+      "149",
+      "151",
+      "166"
+    ],
+    "answer": 0,
+    "explanation": "They run 102, 108, …, 996, an AP with difference 6. The count is (996 − 102) ÷ 6 + 1 = 150."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Logarithms",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is the value of $\\log_{\\sqrt{2}} 32$?",
+    "options": [
+      "5",
+      "10",
+      "16",
+      "8"
+    ],
+    "answer": 1,
+    "explanation": "$32 = 2^5 = (\\sqrt{2})^{10}$, so the logarithm is 10."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Logarithms",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Given $\\log_{10} 2 = 0.3010$, what is $\\log_{10} 80$?",
+    "options": [
+      "0.9030",
+      "2.4080",
+      "1.6020",
+      "1.9030"
+    ],
+    "answer": 3,
+    "explanation": "$\\log 80 = \\log(2^3 \\times 10) = 3(0.3010) + 1 = 1.9030$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Logarithms",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If $\\log_x \\frac{1}{8} = -\\frac{3}{2}$, what is x?",
+    "options": [
+      "4",
+      "2",
+      "8",
+      "16"
+    ],
+    "answer": 0,
+    "explanation": "$x^{-3/2} = \\frac{1}{8}$ means $x^{3/2} = 8$, so $x = 8^{2/3} = 4$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Logarithms",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Given $\\log_{10} 2 = 0.3010$, how many digits does $2^{50}$ have?",
+    "options": [
+      "15",
+      "16",
+      "17",
+      "50"
+    ],
+    "answer": 1,
+    "explanation": "$\\log_{10} 2^{50} = 50 \\times 0.3010 = 15.05$. A number whose logarithm has integer part 15 has 15 + 1 = 16 digits."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Logarithms",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is the value of $\\log_3 4 \\times \\log_4 5 \\times \\log_5 9$?",
+    "options": [
+      "2",
+      "1",
+      "3",
+      "9"
+    ],
+    "answer": 0,
+    "explanation": "By the change-of-base rule the product telescopes to $\\log_3 9 = 2$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Logarithms",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Solve $\\log_{10} x + \\log_{10}(x + 3) = 1$.",
+    "options": [
+      "x = 2",
+      "x = −5",
+      "x = 5",
+      "x = 7"
+    ],
+    "answer": 0,
+    "explanation": "The equation gives x(x + 3) = 10, so x = 2 or x = −5. A logarithm needs a positive argument, so only x = 2 works."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Areas and Perimeters",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A rectangular lawn 40 m long and 25 m wide has a path 2.5 m wide all round it on the outside. What is the area of the path?",
+    "options": [
+      "300 sq m",
+      "175 sq m",
+      "350 sq m",
+      "400 sq m"
+    ],
+    "answer": 2,
+    "explanation": "With the path the outer rectangle is 45 m by 30 m. Path area = 45 × 30 − 40 × 25 = 1,350 − 1,000 = 350 sq m."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Areas and Perimeters",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A square field has an area of 1,764 square metres. What does it cost to fence it at Rs. 25 per metre?",
+    "options": [
+      "Rs. 2,100",
+      "Rs. 1,050",
+      "Rs. 44,100",
+      "Rs. 4,200"
+    ],
+    "answer": 3,
+    "explanation": "The side is √1764 = 42 m, so the perimeter is 168 m and the cost is 168 × 25 = Rs. 4,200."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Areas and Perimeters",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The circumference of a circle is 88 cm. What is its area? (Take π = 22/7.)",
+    "options": [
+      "616 sq cm",
+      "154 sq cm",
+      "308 sq cm",
+      "1,232 sq cm"
+    ],
+    "answer": 0,
+    "explanation": "2πr = 88 gives r = 14 cm, so the area is (22/7) × 14 × 14 = 616 sq cm."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Areas and Perimeters",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is the area of a sector of a circle of radius 21 cm whose angle at the centre is 60°? (Take π = 22/7.)",
+    "options": [
+      "462 sq cm",
+      "22 sq cm",
+      "115.5 sq cm",
+      "231 sq cm"
+    ],
+    "answer": 3,
+    "explanation": "Sector area = (60/360) × (22/7) × 21 × 21 = 1,386 ÷ 6 = 231 sq cm."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Areas and Perimeters",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If the radius of a circle is reduced by 20%, by what percentage does its area decrease?",
+    "options": [
+      "20%",
+      "40%",
+      "36%",
+      "44%"
+    ],
+    "answer": 2,
+    "explanation": "The new area is $(0.8)^2 = 0.64$ of the old one, a decrease of 36%."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Areas and Perimeters",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is the area of a triangle whose sides are 13 cm, 14 cm and 15 cm?",
+    "options": [
+      "91 sq cm",
+      "84 sq cm",
+      "105 sq cm",
+      "42 sq cm"
+    ],
+    "answer": 1,
+    "explanation": "Semi-perimeter s = 21, so by Heron's formula the area is $\\sqrt{21 \\times 8 \\times 7 \\times 6} = \\sqrt{7056} = 84$ sq cm."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Areas and Perimeters",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The perimeter of an equilateral triangle is 36 cm. What is its area?",
+    "options": [
+      "$48\\sqrt{3}$ sq cm",
+      "$36\\sqrt{3}$ sq cm",
+      "$72\\sqrt{3}$ sq cm",
+      "$12\\sqrt{3}$ sq cm"
+    ],
+    "answer": 1,
+    "explanation": "Each side is 12 cm, and the area is $\\frac{\\sqrt{3}}{4} \\times 12^2 = 36\\sqrt{3}$ sq cm."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Areas and Perimeters",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A wheel has a diameter of 70 cm. How many complete turns does it make in covering 1.1 km? (Take π = 22/7.)",
+    "options": [
+      "500",
+      "250",
+      "1,000",
+      "400"
+    ],
+    "answer": 0,
+    "explanation": "One turn covers πd = (22/7) × 70 = 220 cm. 1.1 km = 1,10,000 cm, and 1,10,000 ÷ 220 = 500."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Areas and Perimeters",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A park 80 m long and 60 m wide has two roads, each 5 m wide, running through its middle, one parallel to the length and the other parallel to the width. What does it cost to gravel the roads at Rs. 40 per square metre?",
+    "options": [
+      "Rs. 28,000",
+      "Rs. 26,000",
+      "Rs. 13,500",
+      "Rs. 27,000"
+    ],
+    "answer": 3,
+    "explanation": "Road area = 5 × 80 + 5 × 60 − 5 × 5 = 675 sq m, since the 5 m square where they cross is counted twice. Cost = 675 × 40 = Rs. 27,000."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Volume and Surface Area",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "How many bricks, each 25 cm × 12.5 cm × 7.5 cm, are needed to build a wall 5 m long, 2 m high and 30 cm thick?",
+    "options": [
+      "1,200",
+      "1,350",
+      "1,280",
+      "640"
+    ],
+    "answer": 2,
+    "explanation": "Wall volume = 500 × 200 × 30 = 30,00,000 cu cm and one brick is 2,343.75 cu cm, so 30,00,000 ÷ 2,343.75 = 1,280 bricks."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Volume and Surface Area",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The total surface area of a cube is 294 sq cm. What is its volume?",
+    "options": [
+      "343 cu cm",
+      "49 cu cm",
+      "216 cu cm",
+      "512 cu cm"
+    ],
+    "answer": 0,
+    "explanation": "$6a^2 = 294$ gives $a^2 = 49$, so a = 7 cm and the volume is $7^3 = 343$ cu cm."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Volume and Surface Area",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "What is the curved surface area of a cylinder of radius 7 cm and height 10 cm? (Take π = 22/7.)",
+    "options": [
+      "1,540 sq cm",
+      "748 sq cm",
+      "440 sq cm",
+      "220 sq cm"
+    ],
+    "answer": 2,
+    "explanation": "Curved surface area = 2πrh = 2 × (22/7) × 7 × 10 = 440 sq cm."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Volume and Surface Area",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A solid metal sphere of radius 6 cm is melted and drawn into a wire of radius 2 mm. How long is the wire?",
+    "options": [
+      "36 m",
+      "7.2 m",
+      "72 m",
+      "144 m"
+    ],
+    "answer": 2,
+    "explanation": "Sphere volume = $\\frac{4}{3}\\pi \\times 6^3 = 288\\pi$ cu cm. Wire volume = $\\pi (0.2)^2 L$, so L = 288 ÷ 0.04 = 7,200 cm = 72 m."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Volume and Surface Area",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A solid cone of base radius 6 cm and height 24 cm is melted and recast into a solid sphere. What is the radius of the sphere?",
+    "options": [
+      "6 cm",
+      "3 cm",
+      "4 cm",
+      "8 cm"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{1}{3}\\pi \\times 36 \\times 24 = \\frac{4}{3}\\pi r^3$ gives $r^3 = 216$, so r = 6 cm."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Volume and Surface Area",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Water flows at 5 km/h through a pipe of internal diameter 14 cm into a rectangular tank 50 m long and 44 m wide. How long will it take to raise the water level in the tank by 7 cm? (Take π = 22/7.)",
+    "options": [
+      "1 hour",
+      "2 hours",
+      "4 hours",
+      "3.5 hours"
+    ],
+    "answer": 1,
+    "explanation": "Each hour the pipe delivers (22/7) × 0.07 × 0.07 × 5,000 = 77 cu m. The tank needs 50 × 44 × 0.07 = 154 cu m, which takes 154 ÷ 77 = 2 hours."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Volume and Surface Area",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A room is 8 m long, 6 m wide and 4 m high. It has one door 2 m × 1 m and two windows each 1.5 m × 1 m. What does it cost to paint its four walls at Rs. 30 per square metre?",
+    "options": [
+      "Rs. 3,360",
+      "Rs. 3,210",
+      "Rs. 4,650",
+      "Rs. 3,300"
+    ],
+    "answer": 1,
+    "explanation": "Four walls = 2 × (8 + 6) × 4 = 112 sq m. Taking away the door (2 sq m) and the windows (3 sq m) leaves 107 sq m, costing 107 × 30 = Rs. 3,210."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Volume and Surface Area",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A conical tent has a base radius of 7 m and a height of 24 m. How much canvas is needed for its curved surface? (Take π = 22/7.)",
+    "options": [
+      "528 sq m",
+      "550 sq m",
+      "704 sq m",
+      "1,232 sq m"
+    ],
+    "answer": 1,
+    "explanation": "Slant height = $\\sqrt{7^2 + 24^2} = 25$ m. Curved surface = πrl = (22/7) × 7 × 25 = 550 sq m."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Volume and Surface Area",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A cylindrical water tank has an inside diameter of 1.4 m and a depth of 2 m. How many litres of water can it hold? (Take π = 22/7.)",
+    "options": [
+      "12,320 litres",
+      "1,540 litres",
+      "3,080 litres",
+      "308 litres"
+    ],
+    "answer": 2,
+    "explanation": "Volume = (22/7) × 0.7 × 0.7 × 2 = 3.08 cu m, and 1 cu m holds 1,000 litres, so the tank holds 3,080 litres."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Each interior angle of a regular polygon is 156°. How many sides does it have?",
+    "options": [
+      "12",
+      "18",
+      "20",
+      "15"
+    ],
+    "answer": 3,
+    "explanation": "Each exterior angle is 180° − 156° = 24°, and the exterior angles add to 360°, so there are 360 ÷ 24 = 15 sides."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "What is the sum of the interior angles of a polygon with 11 sides?",
+    "options": [
+      "1,800°",
+      "1,620°",
+      "1,440°",
+      "1,980°"
+    ],
+    "answer": 1,
+    "explanation": "Sum = (n − 2) × 180° = 9 × 180° = 1,620°."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A 13 m ladder leans against a wall with its foot 5 m from the wall. The foot is then pulled 7 m further away from the wall. How far does the top of the ladder slide down?",
+    "options": [
+      "5 m",
+      "6 m",
+      "7 m",
+      "8 m"
+    ],
+    "answer": 2,
+    "explanation": "At first the top is √(169 − 25) = 12 m high. With the foot 12 m away the top is √(169 − 144) = 5 m high, so it slides down 12 − 5 = 7 m."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A man 1.8 m tall casts a shadow 2.4 m long. At the same time a pole casts a shadow 16 m long. How tall is the pole?",
+    "options": [
+      "9.6 m",
+      "15 m",
+      "12 m",
+      "20 m"
+    ],
+    "answer": 2,
+    "explanation": "The triangles are similar, so height ÷ shadow is the same: pole = 1.8 × 16 ÷ 2.4 = 12 m."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A chord AB of a circle subtends an angle of 110° at the centre. What angle does it subtend at a point C on the major arc?",
+    "options": [
+      "110°",
+      "55°",
+      "70°",
+      "125°"
+    ],
+    "answer": 1,
+    "explanation": "An angle at the circumference is half the angle at the centre on the same arc: 110° ÷ 2 = 55°. (A point on the minor arc would give 125°.)"
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a cyclic quadrilateral ABCD, angle A = (2x + 10)° and angle C = (3x − 20)°. What is angle A?",
+    "options": [
+      "94°",
+      "38°",
+      "86°",
+      "76°"
+    ],
+    "answer": 2,
+    "explanation": "Opposite angles of a cyclic quadrilateral add to 180°: 5x − 10 = 180, so x = 38 and angle A = 86°."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two similar triangles have areas 81 sq cm and 144 sq cm. A side of the smaller triangle is 6 cm. How long is the matching side of the larger triangle?",
+    "options": [
+      "10 cm",
+      "8 cm",
+      "12 cm",
+      "9 cm"
+    ],
+    "answer": 1,
+    "explanation": "Areas of similar triangles are in the ratio of the squares of their sides, so the side ratio is $\\sqrt{144/81} = 4/3$ and the side is 6 × 4/3 = 8 cm."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The angles of a triangle are in the ratio 2 : 3 : 7. What is the largest angle?",
+    "options": [
+      "105°",
+      "75°",
+      "90°",
+      "120°"
+    ],
+    "answer": 0,
+    "explanation": "The parts add to 12, so the largest angle is 7/12 × 180° = 105°."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Coordinate Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "What is the distance between the points (−3, 4) and (5, −2)?",
+    "options": [
+      "8 units",
+      "10 units",
+      "14 units",
+      "6 units"
+    ],
+    "answer": 1,
+    "explanation": "Distance = $\\sqrt{8^2 + 6^2} = \\sqrt{100} = 10$ units."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Coordinate Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The midpoint of AB is (2, −1) and A is (−4, 3). What are the coordinates of B?",
+    "options": [
+      "(−1, 1)",
+      "(8, −5)",
+      "(6, −4)",
+      "(8, −4)"
+    ],
+    "answer": 1,
+    "explanation": "B = (2 × 2 − (−4), 2 × (−1) − 3) = (8, −5)."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Coordinate Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "What is the slope of the line through (2, −3) and (6, 9)?",
+    "options": [
+      "$\\frac{1}{3}$",
+      "−3",
+      "3",
+      "2"
+    ],
+    "answer": 2,
+    "explanation": "Slope = (9 − (−3)) ÷ (6 − 2) = 12 ÷ 4 = 3."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Coordinate Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For what value of k are the points (1, 2), (3, k) and (7, 14) on one straight line?",
+    "options": [
+      "4",
+      "8",
+      "5",
+      "6"
+    ],
+    "answer": 3,
+    "explanation": "The slope from (1, 2) to (7, 14) is 12 ÷ 6 = 2, so from (1, 2) to (3, k) we need (k − 2) ÷ 2 = 2, giving k = 6."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Coordinate Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is the area of the triangle with vertices (2, 1), (8, 1) and (5, 7)?",
+    "options": [
+      "36 sq units",
+      "9 sq units",
+      "18 sq units",
+      "24 sq units"
+    ],
+    "answer": 2,
+    "explanation": "The base from (2, 1) to (8, 1) is 6 and the height to (5, 7) is 6, so the area is ½ × 6 × 6 = 18 sq units."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Coordinate Geometry",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which point on the x-axis is equidistant from (2, −5) and (−2, 9)?",
+    "options": [
+      "(7, 0)",
+      "(−7, 0)",
+      "(0, −7)",
+      "(−5, 0)"
+    ],
+    "answer": 1,
+    "explanation": "For (x, 0): $(x - 2)^2 + 25 = (x + 2)^2 + 81$, which simplifies to −8x = 56, so x = −7."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Number Puzzles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A two-digit number is four times the sum of its digits. When 18 is added to it, its digits are reversed. What is the number?",
+    "options": [
+      "42",
+      "36",
+      "24",
+      "48"
+    ],
+    "answer": 2,
+    "explanation": "10a + b = 4(a + b) gives b = 2a, and adding 18 reverses the digits so b − a = 2. Hence a = 2, b = 4 and the number is 24."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Number Puzzles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The sum of four consecutive odd numbers is 136. What is the largest of them?",
+    "options": [
+      "35",
+      "39",
+      "31",
+      "37"
+    ],
+    "answer": 3,
+    "explanation": "With the numbers n, n + 2, n + 4, n + 6: 4n + 12 = 136, so n = 31 and the largest is 37."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Number Puzzles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The sum of two numbers is 50 and their difference is 14. What is their product?",
+    "options": [
+      "576",
+      "600",
+      "616",
+      "525"
+    ],
+    "answer": 0,
+    "explanation": "The numbers are (50 + 14) ÷ 2 = 32 and (50 − 14) ÷ 2 = 18, and 32 × 18 = 576."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Number Puzzles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The sum of two numbers is 17 and the sum of their squares is 157. What is their product?",
+    "options": [
+      "132",
+      "70",
+      "66",
+      "60"
+    ],
+    "answer": 2,
+    "explanation": "$(a + b)^2 = a^2 + b^2 + 2ab$, so 289 = 157 + 2ab and ab = 66."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Number Puzzles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "One-third of a number is 14 more than one-fifth of it. What is the number?",
+    "options": [
+      "105",
+      "70",
+      "90",
+      "210"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{x}{3} - \\frac{x}{5} = \\frac{2x}{15} = 14$, so x = 105."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Number Puzzles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The difference between a two-digit number and the number formed by reversing its digits is 36. What is the difference between its two digits?",
+    "options": [
+      "3",
+      "6",
+      "9",
+      "4"
+    ],
+    "answer": 3,
+    "explanation": "(10a + b) − (10b + a) = 9(a − b) = 36, so a − b = 4."
+  }
+]

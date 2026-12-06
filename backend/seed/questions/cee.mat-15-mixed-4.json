@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "mat",
+    "topic": "Mirror and Water Images",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A clock seen in a plane mirror appears to show 1:50. What is the smaller angle between the hour hand and the minute hand of the real clock?",
+    "options": [
+      "$115^\\circ$",
+      "$95^\\circ$",
+      "$125^\\circ$",
+      "$105^\\circ$"
+    ],
+    "answer": 0,
+    "explanation": "The real time is 12:00 − 1:50 = 10:10, where the angle is $|300 + 5 - 60| = 245^\\circ$, so the smaller angle is $115^\\circ$. A mirror never changes the angle between the hands, so 1:50 gives the same answer."
+  },
+  {
+    "subject": "mat",
+    "topic": "Mirror and Water Images",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "At which of these real times does the mirror image of a clock show a time exactly 2 hours later than the real time?",
+    "options": [
+      "7:00",
+      "5:00",
+      "2:00",
+      "10:00"
+    ],
+    "answer": 1,
+    "explanation": "The mirror shows 12:00 minus the real time. At 5:00 the image shows 7:00, which is 2 hours later; at 7:00 the image shows 5:00, which is 2 hours earlier."
+  },
+  {
+    "subject": "mat",
+    "topic": "Mirror and Water Images",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A clock seen in a mirror appears to show 10:50. After how much time will the real clock and its mirror image first show exactly the same time?",
+    "options": [
+      "4 hours 50 minutes",
+      "10 hours 50 minutes",
+      "1 hour 10 minutes",
+      "5 hours 10 minutes"
+    ],
+    "answer": 0,
+    "explanation": "The real time is 12:00 − 10:50 = 1:10. A clock and its mirror image agree only at 6:00 and 12:00, and the next of these after 1:10 is 6:00, which is 4 hours 50 minutes away."
+  },
+  {
+    "subject": "mat",
+    "topic": "Mirror and Water Images",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Still water below a word written in capital letters shows the word upside down, with the letters in their usual order. Which of these words looks exactly the same in its water image?",
+    "options": [
+      "BOOK",
+      "MOON",
+      "TOOL",
+      "HAWK"
+    ],
+    "answer": 0,
+    "explanation": "Every letter of BOOK (B, O, O, K) is the same above and below a horizontal middle line, so its water image is unchanged. MOON has M and N, TOOL has T and L, and HAWK has A and W, which turn upside down."
+  },
+  {
+    "subject": "mat",
+    "topic": "Mirror and Water Images",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A calculator shows 5208 in seven-segment digits, the straight-bar digits of a digital display. In a mirror held upright beside it, the image is read as an ordinary number. What number does it appear to show?",
+    "options": [
+      "8025",
+      "2508",
+      "5802",
+      "8052"
+    ],
+    "answer": 3,
+    "explanation": "A mirror reverses the order of the digits, giving 8, 0, 2, 5, and also flips each digit left to right. In seven-segment form 8 and 0 stay the same while 2 and 5 turn into each other, so the image reads 8052."
+  },
+  {
+    "subject": "mat",
+    "topic": "Mirror and Water Images",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The word MATHEMATICS is written in capital letters. Counting repeated letters each time they occur, how many of its 11 letters look exactly the same in a mirror held upright beside them?",
+    "options": [
+      "6",
+      "7",
+      "9",
+      "8"
+    ],
+    "answer": 3,
+    "explanation": "The letters with a vertical line of symmetry are M, A, T, H, M, A, T and I, which makes 8. E, C and S change in a mirror."
+  },
+  {
+    "subject": "mat",
+    "topic": "Mirror and Water Images",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A card shows the capital letter F. Its image is seen in an upright mirror, and that mirror image is then seen reflected in still water below it. The final image is the same as the letter F",
+    "options": [
+      "turned through $90^\\circ$ clockwise",
+      "turned through a half turn ($180^\\circ$)",
+      "turned through $90^\\circ$ anticlockwise",
+      "left exactly as it was"
+    ],
+    "answer": 1,
+    "explanation": "The mirror swaps left and right and the water swaps top and bottom. Doing both is the same as turning the letter through $180^\\circ$ in its own plane."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Grid Puzzles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The rows (5, 3, 7), (6, 4, 14) and (7, 5, 23) follow one rule that links the third number to the first two. By the same rule, which number completes the row (8, 6, ?)?",
+    "options": [
+      "32",
+      "34",
+      "38",
+      "36"
+    ],
+    "answer": 1,
+    "explanation": "The third number is the product of the first two minus their sum: $5 \\times 3 - 8 = 7$, $6 \\times 4 - 10 = 14$, $7 \\times 5 - 12 = 23$. So $8 \\times 6 - 14 = 34$."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Grid Puzzles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A 3 × 3 grid reads 2, 5, 3 in its top row and 4, 1, 6 in its middle row. Its bottom row reads 8, 5, ?. Each number in the bottom row comes from the two numbers above it by the same rule. What is the missing number?",
+    "options": [
+      "9",
+      "18",
+      "12",
+      "21"
+    ],
+    "answer": 1,
+    "explanation": "Each bottom number is the product of the two above it: $2 \\times 4 = 8$, $5 \\times 1 = 5$, so $3 \\times 6 = 18$."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Grid Puzzles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a letter grid the rows read A C F, then B E I, then C G ?. Which letter completes the grid?",
+    "options": [
+      "K",
+      "L",
+      "M",
+      "J"
+    ],
+    "answer": 1,
+    "explanation": "In row 1 the letters move on 2 then 3 places (A, C, F); in row 2 they move on 3 then 4 (B, E, I); in row 3 they move on 4 then 5, so G + 5 = L."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Grid Puzzles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A table has three rows: C, 10, G; then E, 13, H; then K, ?, M. Which number belongs in the gap?",
+    "options": [
+      "23",
+      "25",
+      "22",
+      "24"
+    ],
+    "answer": 3,
+    "explanation": "The number is the sum of the alphabet positions of the two letters: C + G = 3 + 7 = 10 and E + H = 5 + 8 = 13. So K + M = 11 + 13 = 24."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Grid Puzzles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Look at the columns of this table. First column: 5, 3, 16. Second column: 7, 2, 45. Third column: 6, 4, ?. The bottom number of each column is made from the two numbers above it by one rule. What is the missing number?",
+    "options": [
+      "52",
+      "20",
+      "24",
+      "10"
+    ],
+    "answer": 1,
+    "explanation": "The bottom number is the difference of the squares: $5^2 - 3^2 = 16$ and $7^2 - 2^2 = 45$. So $6^2 - 4^2 = 36 - 16 = 20$."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Grid Puzzles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In each row of numbers, the second number and the third number are made from the first in the same way: 73, 37, 36 and 82, 28, 54. Complete the row 91, 19, ?.",
+    "options": [
+      "72",
+      "110",
+      "81",
+      "68"
+    ],
+    "answer": 0,
+    "explanation": "The second number is the first with its digits reversed, and the third is their difference: 73 − 37 = 36 and 82 − 28 = 54. So 91 − 19 = 72."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Grid Puzzles",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In every row of a table, the last number is formed from the first three by one rule. The rows are 2, 3, 4, 24; then 1, 5, 6, 30; then 3, 2, ?, 42. What number is missing?",
+    "options": [
+      "37",
+      "14",
+      "6",
+      "7"
+    ],
+    "answer": 3,
+    "explanation": "The last number is the product of the first three: $2 \\times 3 \\times 4 = 24$ and $1 \\times 5 \\times 6 = 30$. So $3 \\times 2 \\times ? = 42$ gives 7."
+  },
+  {
+    "subject": "mat",
+    "topic": "Word Formation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Using each letter no more often than it occurs in EXAMINATION, which of these words CANNOT be formed?",
+    "options": [
+      "MOTION",
+      "NATION",
+      "ANIMATE",
+      "TAXI"
+    ],
+    "answer": 0,
+    "explanation": "EXAMINATION has only one O, but MOTION needs two. NATION, ANIMATE and TAXI can all be made, since EXAMINATION has two A's, two I's and two N's."
+  },
+  {
+    "subject": "mat",
+    "topic": "Word Formation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of these words cannot be made from the letters of the word DEPARTMENT, if each letter may be used only as many times as it appears there?",
+    "options": [
+      "TEMPTED",
+      "DAMPEN",
+      "PARTNER",
+      "PATTERN"
+    ],
+    "answer": 2,
+    "explanation": "DEPARTMENT has only one R, and PARTNER needs two. TEMPTED and PATTERN use the two T's and two E's that DEPARTMENT has, and DAMPEN fits easily."
+  },
+  {
+    "subject": "mat",
+    "topic": "Word Formation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The letters of the word PLANET are rearranged in alphabetical order. How many letters stay in the same position as in the original word?",
+    "options": [
+      "1",
+      "3",
+      "2",
+      "0"
+    ],
+    "answer": 2,
+    "explanation": "In alphabetical order PLANET becomes AELNPT. Comparing PLANET with AELNPT, only N (4th) and T (6th) stay in place."
+  },
+  {
+    "subject": "mat",
+    "topic": "Word Formation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In which of these words are the letters already in alphabetical order from left to right?",
+    "options": [
+      "FRONT",
+      "FIRST",
+      "THING",
+      "BLAME"
+    ],
+    "answer": 1,
+    "explanation": "F, I, R, S, T come in alphabetical order. FRONT breaks it at R–O, THING at T–H and BLAME at L–A."
+  },
+  {
+    "subject": "mat",
+    "topic": "Word Formation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The letters of which of these jumbled words can be rearranged, using every letter exactly once, to give the name of a planet?",
+    "options": [
+      "NETPUNE",
+      "RAMSH",
+      "SEUVNA",
+      "THERAS"
+    ],
+    "answer": 0,
+    "explanation": "NETPUNE rearranges to NEPTUNE. RAMSH has an extra H (MARSH), SEUVNA has an extra A, and THERAS has an extra S (HEARTS), so none of them is exactly a planet's name."
+  },
+  {
+    "subject": "mat",
+    "topic": "Word Formation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In which pair is each word made from exactly the same letters as the other?",
+    "options": [
+      "WORDS – SWORE",
+      "FRIES – FIRST",
+      "CRATE – TRACK",
+      "NIGHT – THING"
+    ],
+    "answer": 3,
+    "explanation": "NIGHT and THING both use N, I, G, H, T. The other pairs differ by a letter: WORDS has D where SWORE has E, FRIES has E where FIRST has T, and CRATE has E where TRACK has K."
+  },
+  {
+    "subject": "mat",
+    "topic": "Word Formation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of these words CAN be formed from the letters of HOSPITAL, using each letter at most once?",
+    "options": [
+      "PILOTS",
+      "PHOTOS",
+      "SPLASH",
+      "TOPICAL"
+    ],
+    "answer": 0,
+    "explanation": "PILOTS uses P, I, L, O, T, S, all found once in HOSPITAL. PHOTOS needs two O's, SPLASH two S's, and TOPICAL a C, which HOSPITAL does not have."
+  },
+  {
+    "subject": "mat",
+    "topic": "Word Formation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of these words gives another English word when its letters are read from right to left?",
+    "options": [
+      "PLANT",
+      "GRASS",
+      "TRAIN",
+      "STRAW"
+    ],
+    "answer": 3,
+    "explanation": "STRAW read backwards is WARTS, a word. PLANT gives TNALP, GRASS gives SSARG and TRAIN gives NIART, which are not words."
+  },
+  {
+    "subject": "mat",
+    "topic": "Paper Folding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A square sheet of paper is folded in half, and then folded in half again. One hole is punched through all the layers, away from every edge. How many holes will the sheet have when it is opened out?",
+    "options": [
+      "4",
+      "2",
+      "6",
+      "8"
+    ],
+    "answer": 0,
+    "explanation": "Two folds make $2 \\times 2 = 4$ layers, and the punch goes through each layer once, giving 4 holes."
+  },
+  {
+    "subject": "mat",
+    "topic": "Paper Folding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A sheet of paper is folded in half three times, each fold halving the folded piece. Two holes are then punched through all the layers, both away from the folds and edges. How many holes appear when the sheet is opened?",
+    "options": [
+      "8",
+      "6",
+      "12",
+      "16"
+    ],
+    "answer": 3,
+    "explanation": "Three folds give $2^3 = 8$ layers, and each of the 2 punches makes a hole in every layer: $8 \\times 2 = 16$."
+  },
+  {
+    "subject": "mat",
+    "topic": "Paper Folding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A square sheet is folded along one diagonal to form a triangle, and that triangle is folded in half again to form a smaller triangle. A hole is punched once through the middle of the small triangle. How many holes does the opened sheet have?",
+    "options": [
+      "4",
+      "2",
+      "3",
+      "8"
+    ],
+    "answer": 0,
+    "explanation": "Each fold doubles the layers, so two folds give 4 layers, and one punch makes a hole in each: 4 holes."
+  },
+  {
+    "subject": "mat",
+    "topic": "Paper Folding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A square sheet is folded in half from left to right and then in half from top to bottom. A small piece is cut off at the corner of the folded square where the two folds meet, that is, the point that was the centre of the sheet. When the sheet is opened, how many holes does it have?",
+    "options": [
+      "4",
+      "2",
+      "1",
+      "0"
+    ],
+    "answer": 2,
+    "explanation": "Every layer's cut lies at the same point, the centre of the original sheet, so the four cut-outs join into a single hole in the middle."
+  },
+  {
+    "subject": "mat",
+    "topic": "Paper Folding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A square sheet is folded in half from left to right, and then folded in half from top to bottom. A hole is punched through the middle of the second fold line (the folded edge made by the second fold), away from all corners. When the sheet is opened, how many separate holes are there?",
+    "options": [
+      "4",
+      "1",
+      "2",
+      "3"
+    ],
+    "answer": 2,
+    "explanation": "The second fold crease runs through two pairs of layers that are joined there. A hole punched across a crease opens into one hole shared by the two layers joined at it, so the 4 layers give 2 holes, both lying on the sheet's middle line."
+  },
+  {
+    "subject": "mat",
+    "topic": "Paper Folding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A large sheet of newspaper is folded in half again and again, five times in all. How many layers of paper are there in the final folded piece?",
+    "options": [
+      "10",
+      "32",
+      "25",
+      "16"
+    ],
+    "answer": 1,
+    "explanation": "Each fold doubles the number of layers: 2, 4, 8, 16, 32. After five folds there are $2^5 = 32$ layers."
+  },
+  {
+    "subject": "mat",
+    "topic": "Paper Folding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A square sheet is folded in half and then in half again to make a small square. The four free corners of the original sheet now lie together at one corner of the small square. That corner is cut off with one straight cut. What shape is the sheet when it is opened?",
+    "options": [
+      "A hexagon (a square with two corners cut off)",
+      "An octagon (a square with all four corners cut off)",
+      "A square with one corner cut off",
+      "A square with a hole in its centre"
+    ],
+    "answer": 1,
+    "explanation": "The cut passes through all four original corners at once, so every corner of the square is trimmed. A square with all four corners cut off has 8 sides, an octagon."
+  },
+  {
+    "subject": "mat",
+    "topic": "Dice and Cubes",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Cubes are stacked to form a solid pyramid: a 4 × 4 square layer at the bottom, a 3 × 3 layer on it, then a 2 × 2 layer, and one cube on top. How many cubes are used in all?",
+    "options": [
+      "20",
+      "16",
+      "30",
+      "64"
+    ],
+    "answer": 2,
+    "explanation": "The layers hold 16 + 9 + 4 + 1 = 30 cubes."
+  },
+  {
+    "subject": "mat",
+    "topic": "Dice and Cubes",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A solid block of 125 unit cubes measures 5 × 5 × 5. Three straight tunnels, each one cube wide, are cut right through its centre: one from front to back, one from left to right and one from top to bottom. How many unit cubes remain?",
+    "options": [
+      "110",
+      "113",
+      "112",
+      "115"
+    ],
+    "answer": 2,
+    "explanation": "Each tunnel removes 5 cubes, but the centre cube is shared by all three, so $5 + 5 + 5 - 2 = 13$ cubes are removed and $125 - 13 = 112$ remain."
+  },
+  {
+    "subject": "mat",
+    "topic": "Dice and Cubes",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A cube painted on all its faces is cut into equal small cubes, n along each edge. The number of small cubes with exactly one painted face is the same as the number with no paint at all. What is n?",
+    "options": [
+      "6",
+      "4",
+      "10",
+      "8"
+    ],
+    "answer": 3,
+    "explanation": "One painted face: $6(n-2)^2$; no paint: $(n-2)^3$. Setting them equal gives $n - 2 = 6$, so $n = 8$."
+  },
+  {
+    "subject": "mat",
+    "topic": "Dice and Cubes",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A wooden cube is painted on only three of its faces, the three that meet at one corner. It is then cut into 27 equal small cubes. How many small cubes have paint on exactly one face?",
+    "options": [
+      "9",
+      "6",
+      "18",
+      "12"
+    ],
+    "answer": 3,
+    "explanation": "Each painted face has a 3 × 3 block of 9 small cubes; on each face, the 5 cubes along its two edges shared with the other painted faces have two or three painted faces. That leaves $3 \\times 4 = 12$ cubes with exactly one painted face."
+  },
+  {
+    "subject": "mat",
+    "topic": "Dice and Cubes",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Cubes are piled in a triangular stack. The top layer has 1 cube, the layer below has 3 cubes arranged in a triangle, the next has 6, and each layer is a triangle with one more row than the layer above. How many cubes are there in a stack of four layers?",
+    "options": [
+      "16",
+      "20",
+      "24",
+      "30"
+    ],
+    "answer": 1,
+    "explanation": "The layers hold 1, 3, 6 and 10 cubes, the triangular numbers, which add up to 20."
+  },
+  {
+    "subject": "mat",
+    "topic": "Dice and Cubes",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A stack of unit cubes rests on a table, each cube either on the table or on another cube. Seen from the front it looks like a full 3 × 3 square, and seen from the right side it also looks like a full 3 × 3 square. What is the least number of cubes the stack can have?",
+    "options": [
+      "27",
+      "3",
+      "15",
+      "9"
+    ],
+    "answer": 3,
+    "explanation": "Each of the 3 layers must show 3 cubes from the front and 3 from the side, so each layer needs at least 3 cubes. Three columns 3 cubes tall standing along a diagonal of the base achieve this, giving 9."
+  },
+  {
+    "subject": "mat",
+    "topic": "Dice and Cubes",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "From a 3 × 3 × 3 cube built of 27 unit cubes, the unit cube at the centre of each of the six faces is removed, and so is the very centre cube. How many unit cubes are left?",
+    "options": [
+      "21",
+      "20",
+      "19",
+      "24"
+    ],
+    "answer": 1,
+    "explanation": "Six face-centre cubes and one centre cube make 7, so $27 - 7 = 20$ cubes are left."
+  },
+  {
+    "subject": "mat",
+    "topic": "Counting and Patterns",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A town has 6 straight streets running north–south and 3 running east–west, crossing to form a grid. A cyclist goes from the south-west corner of the grid to the north-east corner along the streets, never going west or south. How many different routes can she take?",
+    "options": [
+      "28",
+      "36",
+      "18",
+      "21"
+    ],
+    "answer": 3,
+    "explanation": "6 north–south streets enclose 5 blocks across and 3 east–west streets enclose 2 blocks up. A route is 5 moves east and 2 north in some order: $\\binom{7}{2} = 21$."
+  },
+  {
+    "subject": "mat",
+    "topic": "Counting and Patterns",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A square park is laid out as a 4-by-4 grid of blocks. A runner goes from one corner to the opposite corner by a shortest route along the paths. The crossing at the exact centre of the park is closed. How many shortest routes are still open?",
+    "options": [
+      "70",
+      "36",
+      "32",
+      "34"
+    ],
+    "answer": 3,
+    "explanation": "All shortest routes: $\\binom{8}{4} = 70$. Routes through the centre: $\\binom{4}{2} \\times \\binom{4}{2} = 36$. Open routes: $70 - 36 = 34$."
+  },
+  {
+    "subject": "mat",
+    "topic": "Counting and Patterns",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An ant walks along the edges of a cube from one corner to the corner farthest from it, using as few edges as possible. How many such shortest routes are there?",
+    "options": [
+      "3",
+      "6",
+      "9",
+      "12"
+    ],
+    "answer": 1,
+    "explanation": "Every shortest route uses one edge in each of the three directions, in any order: $3! = 6$ routes."
+  },
+  {
+    "subject": "mat",
+    "topic": "Counting and Patterns",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "On a 3-by-3 grid of blocks, a walker goes from the south-west corner to the north-east corner moving only east or north. At no point may she have gone more blocks north than east. How many such routes are there?",
+    "options": [
+      "20",
+      "10",
+      "5",
+      "6"
+    ],
+    "answer": 2,
+    "explanation": "Listing them with E for east and N for north: EEENNN, EENENN, EENNEN, ENEENN, ENENEN. That is 5 routes (out of the 20 shortest routes in all)."
+  },
+  {
+    "subject": "mat",
+    "topic": "Counting and Patterns",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A 2 × 2 × 2 cube is built from 8 unit cubes. An ant walks along the edges of the unit cubes from one corner of the big cube to the opposite corner, always moving closer to its target. How many different routes can it take?",
+    "options": [
+      "20",
+      "36",
+      "90",
+      "120"
+    ],
+    "answer": 2,
+    "explanation": "Each route has 2 steps in each of the three directions, 6 steps in all, so the number of orders is $\\frac{6!}{2! \\, 2! \\, 2!} = 90$."
+  },
+  {
+    "subject": "mat",
+    "topic": "Counting and Patterns",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A messenger must go 3 blocks east and 3 blocks north along a grid of streets, moving only east or north. How many of the shortest routes begin with a move to the east?",
+    "options": [
+      "20",
+      "10",
+      "6",
+      "15"
+    ],
+    "answer": 1,
+    "explanation": "After the first move east, 2 moves east and 3 north remain, which can be ordered in $\\binom{5}{2} = 10$ ways."
+  },
+  {
+    "subject": "mat",
+    "topic": "Ages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In the year 2030, Arun's age in years will be equal to the sum of the digits of the year in which he was born. In which year was he born?",
+    "options": [
+      "2021",
+      "2023",
+      "2019",
+      "2025"
+    ],
+    "answer": 1,
+    "explanation": "If he was born in 2023 he will be 7 in 2030, and 2 + 0 + 2 + 3 = 7. No other birth year from 1900 to 2030 makes the two equal."
+  },
+  {
+    "subject": "mat",
+    "topic": "Calendar",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A girl was born on 29 February 2008. She can celebrate her birthday on its actual date only in leap years. How many times can she do so from 2009 up to the end of 2040?",
+    "options": [
+      "7",
+      "9",
+      "32",
+      "8"
+    ],
+    "answer": 3,
+    "explanation": "The leap years from 2009 to 2040 are 2012, 2016, 2020, 2024, 2028, 2032, 2036 and 2040, which makes 8."
+  },
+  {
+    "subject": "mat",
+    "topic": "Calendar",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A month of 31 days begins on a Thursday. Which of these days does NOT occur five times in that month?",
+    "options": [
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "answer": 3,
+    "explanation": "31 days are 4 full weeks and 3 extra days. The extra days are the first three, Thursday, Friday and Saturday, so only these occur five times; Sunday occurs four times."
+  },
+  {
+    "subject": "mat",
+    "topic": "Calendar",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A club meets every 9 days. Its first meeting is on a Sunday. On which day of the week is its 10th meeting held?",
+    "options": [
+      "Wednesday",
+      "Friday",
+      "Sunday",
+      "Thursday"
+    ],
+    "answer": 3,
+    "explanation": "The 10th meeting is $9 \\times 9 = 81$ days after the first. $81 = 11 \\times 7 + 4$, so it is 4 days after Sunday, a Thursday."
+  },
+  {
+    "subject": "mat",
+    "topic": "Ages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Six years ago, the average age of the four members of a family was 24 years. A child has been born since then, and the average age of the five members today is 25 years. How old is the child?",
+    "options": [
+      "5 years",
+      "1 year",
+      "6 years",
+      "4 years"
+    ],
+    "answer": 0,
+    "explanation": "Six years ago the four had $4 \\times 24 = 96$ years; today they have $96 + 24 = 120$. The five have $5 \\times 25 = 125$, so the child is $125 - 120 = 5$ years old."
+  },
+  {
+    "subject": "mat",
+    "topic": "Clock",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "How many times do the hour hand and the minute hand of a clock point exactly the same way between 11 a.m. and 1 p.m.?",
+    "options": [
+      "2",
+      "1",
+      "3",
+      "0"
+    ],
+    "answer": 1,
+    "explanation": "The hands meet every $65\\frac{5}{11}$ minutes: at about 10:54, then 12:00, then about 1:05. Only the meeting at 12:00 lies between 11 a.m. and 1 p.m."
+  },
+  {
+    "subject": "mat",
+    "topic": "Ages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A man was born on 1 January of the year 30 BC and died on 1 January of the year 30 AD. Keeping in mind that the calendar has no year 0, how old was he when he died?",
+    "options": [
+      "60 years",
+      "61 years",
+      "59 years",
+      "30 years"
+    ],
+    "answer": 2,
+    "explanation": "From 30 BC to 1 BC is 30 years and from 1 AD to 30 AD is 29 more, since 1 BC is followed directly by 1 AD. So he lived $30 + 29 = 59$ years."
+  },
+  {
+    "subject": "mat",
+    "topic": "Calendar",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Asha remembers that her teacher's birthday is after 14 March but before 18 March. Bimal remembers that it is after 16 March but before 20 March. If both are right, on which date is the birthday?",
+    "options": [
+      "17 March",
+      "16 March",
+      "18 March",
+      "15 March"
+    ],
+    "answer": 0,
+    "explanation": "Asha's dates are 15, 16 and 17 March; Bimal's are 17, 18 and 19 March. The only date common to both is 17 March."
+  },
+  {
+    "subject": "mat",
+    "topic": "Odd One Out",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Three of the numbers 253, 374, 495 and 563 follow one pattern. Which is the odd one out?",
+    "options": [
+      "563",
+      "253",
+      "374",
+      "495"
+    ],
+    "answer": 0,
+    "explanation": "In 253, 374 and 495 the middle digit is the sum of the outer two (2 + 3 = 5, 3 + 4 = 7, 4 + 5 = 9), which also makes them multiples of 11. In 563, 5 + 3 = 8, not 6."
+  },
+  {
+    "subject": "mat",
+    "topic": "Odd One Out",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which fraction is the odd one out: $\\frac{3}{8}$, $\\frac{5}{12}$, $\\frac{7}{16}$, $\\frac{9}{22}$?",
+    "options": [
+      "$\\frac{3}{8}$",
+      "$\\frac{5}{12}$",
+      "$\\frac{9}{22}$",
+      "$\\frac{7}{16}$"
+    ],
+    "answer": 2,
+    "explanation": "In the others the denominator is twice the numerator plus 2: $2 \\times 3 + 2 = 8$, $2 \\times 5 + 2 = 12$, $2 \\times 7 + 2 = 16$. For $\\frac{9}{22}$ the rule gives 20, not 22."
+  },
+  {
+    "subject": "mat",
+    "topic": "Odd One Out",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Three of the numbers 135, 357, 579 and 469 have digits built in the same way. Which number is built differently?",
+    "options": [
+      "135",
+      "469",
+      "357",
+      "579"
+    ],
+    "answer": 1,
+    "explanation": "In 135, 357 and 579 the digits go up by the same step of 2 (1, 3, 5 / 3, 5, 7 / 5, 7, 9). In 469 the steps are 2 and 3."
+  },
+  {
+    "subject": "mat",
+    "topic": "Odd One Out",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which is the odd one out: Tabla, Madal, Sarangi, Dholak?",
+    "options": [
+      "Tabla",
+      "Madal",
+      "Sarangi",
+      "Dholak"
+    ],
+    "answer": 2,
+    "explanation": "Tabla, madal and dholak are drums, played by striking. The sarangi is a string instrument played with a bow."
+  },
+  {
+    "subject": "mat",
+    "topic": "Odd One Out",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which is the odd one out: Hexagon, Octagon, Decagon, Nonagon?",
+    "options": [
+      "Hexagon",
+      "Octagon",
+      "Decagon",
+      "Nonagon"
+    ],
+    "answer": 3,
+    "explanation": "A hexagon, octagon and decagon have 6, 8 and 10 sides, an even number; a nonagon has 9 sides."
+  },
+  {
+    "subject": "mat",
+    "topic": "Odd One Out",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which word is the odd one out: EDUCATION, SEQUOIA, FACETIOUS, MOUNTAIN?",
+    "options": [
+      "EDUCATION",
+      "MOUNTAIN",
+      "SEQUOIA",
+      "FACETIOUS"
+    ],
+    "answer": 1,
+    "explanation": "EDUCATION, SEQUOIA and FACETIOUS each contain all five vowels A, E, I, O and U. MOUNTAIN has no E."
+  },
+  {
+    "subject": "mat",
+    "topic": "Odd One Out",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Three of these letter–number groups follow one rule: C9, E25, G49, H63. Which group does not?",
+    "options": [
+      "C9",
+      "E25",
+      "H63",
+      "G49"
+    ],
+    "answer": 2,
+    "explanation": "The number is the square of the letter's position in the alphabet: C = 3 and $3^2 = 9$, E = 5 and $5^2 = 25$, G = 7 and $7^2 = 49$. H = 8 needs 64, not 63."
+  },
+  {
+    "subject": "mat",
+    "topic": "Odd One Out",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which letter group is the odd one out: PQRT, FGHJ, KLMO, WXYZ?",
+    "options": [
+      "WXYZ",
+      "PQRT",
+      "FGHJ",
+      "KLMO"
+    ],
+    "answer": 0,
+    "explanation": "In PQRT, FGHJ and KLMO three letters follow one another and then one letter is skipped (S, I, N). WXYZ has four letters in a row with none skipped."
+  },
+  {
+    "subject": "mat",
+    "topic": "Critical Reasoning",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Statement: Should students get a short break between two long examination papers held on the same day? Arguments: I. Yes, a rest helps students recover their concentration for the second paper. II. No, great scientists of the past worked for long hours without breaks. Which is correct?",
+    "options": [
+      "Only argument II is strong",
+      "Only argument I is strong",
+      "Both arguments are strong",
+      "Neither argument is strong"
+    ],
+    "answer": 1,
+    "explanation": "Argument I gives a direct and relevant reason. Argument II leans on an unrelated example from a different situation, so it is weak."
+  },
+  {
+    "subject": "mat",
+    "topic": "Critical Reasoning",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Statement: Should mobile phones be banned inside examination halls? Arguments: I. Yes, phones can be used to copy answers from outside. II. Yes, a ringing phone disturbs the other candidates. Which is correct?",
+    "options": [
+      "Both arguments are strong",
+      "Only argument I is strong",
+      "Only argument II is strong",
+      "Neither argument is strong"
+    ],
+    "answer": 0,
+    "explanation": "Both arguments give real and relevant harms that a ban would prevent, so both are strong."
+  },
+  {
+    "subject": "mat",
+    "topic": "Critical Reasoning",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Statement: Should every school make its students wear a uniform? Arguments: I. Yes, all the best schools in the world have uniforms. II. No, uniforms are usually blue and many students dislike blue. Which is correct?",
+    "options": [
+      "Only argument I is strong",
+      "Only argument II is strong",
+      "Both arguments are strong",
+      "Neither argument is strong"
+    ],
+    "answer": 3,
+    "explanation": "Argument I is a sweeping claim that is not true and gives no reason of its own. Argument II rests on a trivial point about colour. Neither is strong."
+  },
+  {
+    "subject": "mat",
+    "topic": "Critical Reasoning",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Statement: Many cases of dengue have been reported in one ward of a city after the monsoon. Courses of action: I. The municipality should clear the stagnant water where mosquitoes breed. II. All the residents of the ward should be moved to another city. Which course of action follows?",
+    "options": [
+      "Only II follows",
+      "Only I follows",
+      "Both I and II follow",
+      "Neither I nor II follows"
+    ],
+    "answer": 1,
+    "explanation": "Clearing stagnant water attacks the cause of dengue and is practical. Moving a whole ward's people to another city is neither needed nor practical."
+  },
+  {
+    "subject": "mat",
+    "topic": "Critical Reasoning",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Statement: Large cracks have appeared in a highway bridge after a flood. Courses of action: I. Traffic on the bridge should be stopped until it is checked. II. Engineers should be sent at once to inspect and repair the bridge. Which course of action follows?",
+    "options": [
+      "Both I and II follow",
+      "Only I follows",
+      "Only II follows",
+      "Neither I nor II follows"
+    ],
+    "answer": 0,
+    "explanation": "Stopping traffic prevents an accident in the meantime, and sending engineers deals with the problem itself. Both steps are sensible and needed."
+  },
+  {
+    "subject": "mat",
+    "topic": "Critical Reasoning",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Notice: \"Entry to the examination hall closes at 9:00 a.m. sharp. No candidate will be allowed in after that.\" Conclusions: I. A candidate who reaches the hall at 9:10 a.m. will not be let in. II. The examination ends at 12 noon. Which conclusion follows?",
+    "options": [
+      "Only II follows",
+      "Both I and II follow",
+      "Only I follows",
+      "Neither I nor II follows"
+    ],
+    "answer": 2,
+    "explanation": "Conclusion I follows directly from the notice. The notice says nothing about when the examination ends, so II does not follow."
+  },
+  {
+    "subject": "mat",
+    "topic": "Critical Reasoning",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An advertisement says: \"Use toothpaste Z for strong and healthy teeth.\" Assumptions: I. People want strong and healthy teeth. II. Toothpaste Z is the cheapest toothpaste in the market. Which assumption is implicit in the advertisement?",
+    "options": [
+      "Only II is implicit",
+      "Both I and II are implicit",
+      "Only I is implicit",
+      "Neither I nor II is implicit"
+    ],
+    "answer": 2,
+    "explanation": "The advertisement only works if people care about strong teeth, so I is assumed. It makes no claim about price, so II is not."
+  },
+  {
+    "subject": "mat",
+    "topic": "Critical Reasoning",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A report claims: \"Students who sit in the front row of a class score higher marks, so sitting in the front row raises a student's marks.\" Which of these, if true, most weakens the claim?",
+    "options": [
+      "The front row is closer to the blackboard than the other rows",
+      "Every row in the classroom has the same number of seats",
+      "Students who already score the highest marks are allowed to choose their seats first, and they pick the front row",
+      "Most classrooms in the school have five rows of seats"
+    ],
+    "answer": 2,
+    "explanation": "If high scorers choose the front row, their high marks explain where they sit, not the other way round, so the seat need not raise marks. The other statements either fit the claim or have nothing to do with it."
+  },
+  {
+    "subject": "mat",
+    "topic": "Data Sufficiency",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Question: On which day of the week does 1 March fall in a certain year? Statement I: 1 February of that year is a Monday. Statement II: That year is a leap year. Which is correct?",
+    "options": [
+      "Both statements together are needed, but neither alone is enough",
+      "Statement I alone is enough, but II alone is not",
+      "Statement II alone is enough, but I alone is not",
+      "Even both statements together are not enough"
+    ],
+    "answer": 0,
+    "explanation": "I alone leaves February with 28 or 29 days, so 1 March could be a Monday or a Tuesday. With II, February has 29 days and 1 March is a Tuesday. Both are needed."
+  },
+  {
+    "subject": "mat",
+    "topic": "Data Sufficiency",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Question: n is a whole number. Is n odd? Statement I: $n(n+1)$ is even. Statement II: $n + 4$ is odd. Which is correct?",
+    "options": [
+      "Statement II alone is enough, but I alone is not",
+      "Statement I alone is enough, but II alone is not",
+      "Each statement alone is enough",
+      "Both statements together are needed, but neither alone is enough"
+    ],
+    "answer": 0,
+    "explanation": "$n(n+1)$ is even for every whole number, so I tells nothing. If $n + 4$ is odd then n is odd, so II alone answers the question."
+  },
+  {
+    "subject": "mat",
+    "topic": "Data Sufficiency",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Question: How many children do Mr. and Mrs. Thapa have? Statement I: Each of their sons has as many sisters as brothers. Statement II: Each of their daughters has twice as many brothers as sisters. Which is correct?",
+    "options": [
+      "Statement I alone is enough, but II alone is not",
+      "Statement II alone is enough, but I alone is not",
+      "Both statements together are needed, but neither alone is enough",
+      "Even both statements together are not enough"
+    ],
+    "answer": 2,
+    "explanation": "I gives sons − 1 = daughters, which fits many families. Adding II, brothers = 2 × (daughters − 1), so with s = d + 1 we get d = 3 and s = 4: 7 children. Both are needed."
+  },
+  {
+    "subject": "mat",
+    "topic": "Data Sufficiency",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Question: Who is heavier, P or Q? Statement I: P is heavier than R. Statement II: R is heavier than Q. Which is correct?",
+    "options": [
+      "Both statements together are needed, but neither alone is enough",
+      "Statement I alone is enough, but II alone is not",
+      "Each statement alone is enough",
+      "Even both statements together are not enough"
+    ],
+    "answer": 0,
+    "explanation": "Neither statement alone compares P with Q. Together they give P > R > Q, so P is heavier."
+  },
+  {
+    "subject": "mat",
+    "topic": "Data Sufficiency",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Question: What is the value of $x + y$? Statement I: $2x + 2y = 18$. Statement II: $x - y = 3$. Which is correct?",
+    "options": [
+      "Statement I alone is enough, but II alone is not",
+      "Statement II alone is enough, but I alone is not",
+      "Both statements together are needed, but neither alone is enough",
+      "Each statement alone is enough"
+    ],
+    "answer": 0,
+    "explanation": "I gives $x + y = 9$ at once. II alone allows many pairs with different sums, such as (4, 1) and (5, 2)."
+  },
+  {
+    "subject": "mat",
+    "topic": "Data Sufficiency",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Question: What is the area of a rectangle? Statement I: Its perimeter is 28 cm. Statement II: Its diagonal is 10 cm long. Which is correct?",
+    "options": [
+      "Statement I alone is enough, but II alone is not",
+      "Statement II alone is enough, but I alone is not",
+      "Even both statements together are not enough",
+      "Both statements together are needed, but neither alone is enough"
+    ],
+    "answer": 3,
+    "explanation": "Together, $l + w = 14$ and $l^2 + w^2 = 100$, so $2lw = 196 - 100 = 96$ and the area is 48 sq cm. Either statement alone fits rectangles of many areas."
+  },
+  {
+    "subject": "mat",
+    "topic": "Data Sufficiency",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Question: How old is Bina? Statement I: Bina is 3 years younger than Asha. Statement II: The ages of Asha and Bina add up to an odd number. Which is correct?",
+    "options": [
+      "Statement I alone is enough, but II alone is not",
+      "Statement II alone is enough, but I alone is not",
+      "Even both statements together are not enough",
+      "Both statements together are needed, but neither alone is enough"
+    ],
+    "answer": 2,
+    "explanation": "II adds nothing to I: any two ages that differ by 3 already have an odd sum. So even both together do not fix Bina's age."
+  },
+  {
+    "subject": "mat",
+    "topic": "Data Sufficiency",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Question: Is the real number x greater than the real number y? Statement I: $x^2 > y^2$. Statement II: $x - y > 0$. Which is correct?",
+    "options": [
+      "Statement I alone is enough, but II alone is not",
+      "Each statement alone is enough",
+      "Statement II alone is enough, but I alone is not",
+      "Both statements together are needed, but neither alone is enough"
+    ],
+    "answer": 2,
+    "explanation": "II says directly that x is greater than y. I does not: $x = -3, y = 1$ gives $x^2 > y^2$ with x smaller."
+  },
+  {
+    "subject": "mat",
+    "topic": "Mental Arithmetic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of these fractions is the largest: $\\frac{5}{8}$, $\\frac{7}{11}$, $\\frac{9}{14}$, $\\frac{3}{5}$?",
+    "options": [
+      "$\\frac{7}{11}$",
+      "$\\frac{9}{14}$",
+      "$\\frac{5}{8}$",
+      "$\\frac{3}{5}$"
+    ],
+    "answer": 1,
+    "explanation": "Each fraction is 1 minus a small part: $\\frac{3}{8}$, $\\frac{4}{11}$, $\\frac{5}{14}$, $\\frac{2}{5}$. The smallest of these is $\\frac{5}{14} \\approx 0.357$, so $\\frac{9}{14} \\approx 0.643$ is the largest."
+  },
+  {
+    "subject": "mat",
+    "topic": "Mental Arithmetic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "What is the unit digit of $2^{31} \\times 3^{42}$?",
+    "options": [
+      "8",
+      "6",
+      "4",
+      "2"
+    ],
+    "answer": 3,
+    "explanation": "Unit digits of powers of 2 repeat 2, 4, 8, 6 and of 3 repeat 3, 9, 7, 1. As 31 leaves 3 and 42 leaves 2 on division by 4, the unit digits are 8 and 9, and $8 \\times 9 = 72$ ends in 2."
+  },
+  {
+    "subject": "mat",
+    "topic": "Mental Arithmetic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of these numbers is exactly divisible by 11?",
+    "options": [
+      "918082",
+      "517386",
+      "734251",
+      "628413"
+    ],
+    "answer": 0,
+    "explanation": "A number is divisible by 11 when the difference between the sums of its alternate digits is 0 or a multiple of 11. For 918082 this difference is 22; for the others it is not a multiple of 11."
+  },
+  {
+    "subject": "mat",
+    "topic": "Mental Arithmetic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Without working it out exactly, $(49.8 \\times 20.2) \\div 9.9$ is closest to",
+    "options": [
+      "10",
+      "1000",
+      "50",
+      "100"
+    ],
+    "answer": 3,
+    "explanation": "Rounding gives $(50 \\times 20) \\div 10 = 100$; the exact value is about 101.6."
+  },
+  {
+    "subject": "mat",
+    "topic": "Mental Arithmetic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which is the greatest: $2^{60}$, $3^{40}$, $5^{20}$, $7^{15}$?",
+    "options": [
+      "$2^{60}$",
+      "$5^{20}$",
+      "$3^{40}$",
+      "$7^{15}$"
+    ],
+    "answer": 2,
+    "explanation": "Write $2^{60} = 8^{20}$, $3^{40} = 9^{20}$ and $5^{20}$; with the same power, $9^{20}$ is the largest of these. Also $7^{15} < 8^{15} < 8^{20}$, so $3^{40}$ is the greatest."
+  },
+  {
+    "subject": "mat",
+    "topic": "Mental Arithmetic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The factorials $1!, 2!, 3!, \\ldots, 50!$ are all added together. What remainder does the total leave when divided by 6?",
+    "options": [
+      "0",
+      "1",
+      "5",
+      "3"
+    ],
+    "answer": 3,
+    "explanation": "From $3! = 6$ onwards every factorial is a multiple of 6, so only $1! + 2! = 3$ matters. The remainder is 3."
+  },
+  {
+    "subject": "mat",
+    "topic": "Mental Arithmetic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The three-digit number 3A6, where A is a single digit, is exactly divisible by 36. What is A?",
+    "options": [
+      "9",
+      "0",
+      "3",
+      "6"
+    ],
+    "answer": 0,
+    "explanation": "For 9: $3 + A + 6$ must be 9 or 18, so A is 0 or 9. For 4: the last two digits A6 must be divisible by 4, which rules out 06. So A = 9, giving 396."
+  },
+  {
+    "subject": "mat",
+    "topic": "Mental Arithmetic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "How many zeros are there at the end of the product $1 \\times 2 \\times 3 \\times \\cdots \\times 60$?",
+    "options": [
+      "12",
+      "14",
+      "6",
+      "16"
+    ],
+    "answer": 1,
+    "explanation": "Each zero needs a pair $2 \\times 5$, and factors 2 are far more plentiful than factors 5, so count the 5s. Multiples of 5 up to 60 give 12 fives, and 25 and 50 each give one more: 12 + 2 = 14."
+  },
+  {
+    "subject": "mat",
+    "topic": "Mental Arithmetic",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of these fractions lies between $\\frac{1}{3}$ and $\\frac{2}{5}$?",
+    "options": [
+      "$\\frac{2}{7}$",
+      "$\\frac{5}{12}$",
+      "$\\frac{3}{8}$",
+      "$\\frac{4}{9}$"
+    ],
+    "answer": 2,
+    "explanation": "$\\frac{1}{3} \\approx 0.333$ and $\\frac{2}{5} = 0.4$, while $\\frac{3}{8} = 0.375$ lies between them. $\\frac{2}{7} \\approx 0.286$ is too small, and $\\frac{5}{12} \\approx 0.417$ and $\\frac{4}{9} \\approx 0.444$ are too large."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Pyramids",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a number pyramid, each number is the sum of the two numbers just below it. The bottom row reads 2, ?, 5, the middle row has two numbers, and the single number at the top is 21. What is the missing number in the bottom row?",
+    "options": [
+      "14",
+      "9",
+      "6",
+      "7"
+    ],
+    "answer": 3,
+    "explanation": "With the missing number x, the middle row is $2 + x$ and $x + 5$, and the top is $2x + 7 = 21$, so $x = 7$."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Pyramids",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a number pyramid, each number is the product of the two numbers just below it. The bottom row reads 1, ?, 4 and the top number is 144. What is the missing number?",
+    "options": [
+      "12",
+      "6",
+      "36",
+      "9"
+    ],
+    "answer": 1,
+    "explanation": "With the missing number x, the middle row is x and 4x, and the top is $x \\times 4x = 4x^2 = 144$. So $x^2 = 36$ and $x = 6$."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Pyramids",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A triangle of numbers is written row by row: 1; then 1 1; then 1 2 1; then 1 3 3 1; and so on, each inside number being the sum of the two numbers above it. What is the sum of the numbers in the 8th row?",
+    "options": [
+      "64",
+      "256",
+      "128",
+      "36"
+    ],
+    "answer": 2,
+    "explanation": "The row sums are 1, 2, 4, 8, ..., doubling each time, so the 8th row adds up to $2^7 = 128$."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Pyramids",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The odd numbers are written in rows: row 1 is 1; row 2 is 3, 5; row 3 is 7, 9, 11; row 4 is 13, 15, 17, 19; and so on. What is the sum of the numbers in row 10?",
+    "options": [
+      "100",
+      "910",
+      "1000",
+      "1100"
+    ],
+    "answer": 2,
+    "explanation": "Row sums are 1, 8, 27, 64, ..., the cubes of the row numbers (row 3: 7 + 9 + 11 = 27). So row 10 adds up to $10^3 = 1000$."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Pyramids",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The even numbers are written in rows: row 1 is 2; row 2 is 4, 6; row 3 is 8, 10, 12; each row having one more number than the row before. What is the first number in row 9?",
+    "options": [
+      "74",
+      "72",
+      "82",
+      "64"
+    ],
+    "answer": 0,
+    "explanation": "Rows 1 to 8 hold $1 + 2 + \\cdots + 8 = 36$ numbers, so row 9 starts with the 37th even number, $2 \\times 37 = 74$."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Pyramids",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Each triangle has a number at each corner and one in the middle. Triangle 1: top 5, bottom-left 3, bottom-right 4, middle 35. Triangle 2: top 1, bottom-left 2, bottom-right 6, middle 8. Triangle 3: top 4, bottom-left 5, bottom-right 1. Using the same rule, what is its middle number?",
+    "options": [
+      "24",
+      "20",
+      "10",
+      "9"
+    ],
+    "answer": 0,
+    "explanation": "The middle number is the top number times the sum of the bottom two: $5 \\times (3 + 4) = 35$ and $1 \\times (2 + 6) = 8$. So $4 \\times (5 + 1) = 24$."
+  },
+  {
+    "subject": "mat",
+    "topic": "Number Pyramids",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a brick wall pyramid, each brick holds the difference (larger minus smaller) of the two bricks it rests on. The bottom row reads 9, 4, 7, 1. What number is on the single top brick?",
+    "options": [
+      "2",
+      "1",
+      "3",
+      "0"
+    ],
+    "answer": 1,
+    "explanation": "Row 2: 5, 3, 6. Row 3: 2, 3. Top: 3 − 2 = 1."
+  }
+]

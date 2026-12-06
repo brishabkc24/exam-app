@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "chemistry",
+    "topic": "Mole Concept",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which pair of compounds illustrates the law of multiple proportions?",
+    "options": [
+      "$\\mathrm{NaCl}$ and $\\mathrm{KCl}$",
+      "$\\mathrm{CO_2}$ and $\\mathrm{SO_2}$",
+      "$\\mathrm{CH_4}$ and $\\mathrm{CCl_4}$",
+      "$\\mathrm{H_2O}$ and $\\mathrm{H_2O_2}$"
+    ],
+    "answer": 3,
+    "explanation": "The same two elements, hydrogen and oxygen, form both compounds; the masses of oxygen combining with a fixed mass of hydrogen are in the simple ratio 1 : 2."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Mole Concept",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Some compounds, such as wüstite of formula about $\\mathrm{Fe_{0.95}O}$, have a composition that varies slightly from sample to sample. Such non-stoichiometric compounds do not strictly obey the law of",
+    "options": [
+      "definite (constant) proportions",
+      "conservation of mass",
+      "gaseous volumes",
+      "reciprocal proportions"
+    ],
+    "answer": 0,
+    "explanation": "The law of definite proportions says a compound always has the same composition by mass; a compound whose iron-to-oxygen ratio varies breaks it, though mass is still conserved."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Mole Concept",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of the following statements about Gay-Lussac's law of gaseous volumes is NOT correct?",
+    "options": [
+      "The volumes of the reacting gases and gaseous products bear a simple whole-number ratio",
+      "It applies equally to the volumes of solids and liquids taking part in a reaction",
+      "All the volumes must be measured at the same temperature and pressure",
+      "Avogadro's hypothesis was put forward to explain it"
+    ],
+    "answer": 1,
+    "explanation": "The law concerns gases only; the volumes of solids and liquids do not follow simple ratios."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Mole Concept",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The percentage by mass of iron in Mohr's salt, $\\mathrm{FeSO_4 \\cdot (NH_4)_2SO_4 \\cdot 6H_2O}$ (molar mass 392 g/mol), is about (Fe = 56)",
+    "options": [
+      "36.8%",
+      "28.6%",
+      "14.3%",
+      "7.1%"
+    ],
+    "answer": 2,
+    "explanation": "One mole (392 g) contains 56 g of iron, so the percentage is $\\frac{56}{392} \\times 100 = 14.3\\%$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Mole Concept",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A bright orange salt contains 26.57% potassium, 35.36% chromium and 38.07% oxygen by mass. Its empirical formula is (K = 39, Cr = 52, O = 16)",
+    "options": [
+      "$\\mathrm{K_2CrO_4}$",
+      "$\\mathrm{KCrO_3}$",
+      "$\\mathrm{K_2Cr_2O_3}$",
+      "$\\mathrm{K_2Cr_2O_7}$"
+    ],
+    "answer": 3,
+    "explanation": "Moles: K $= 0.681$, Cr $= 0.680$, O $= 2.379$, a ratio of 1 : 1 : 3.5, which doubled gives 2 : 2 : 7."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Mole Concept",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A gaseous hydrocarbon has the empirical formula $\\mathrm{C_2H_5}$. A 1.45 g sample of it occupies 560 mL at STP. Its molecular formula is (C = 12, H = 1; molar volume at STP = 22.4 L)",
+    "options": [
+      "$\\mathrm{C_4H_{10}}$",
+      "$\\mathrm{C_2H_5}$",
+      "$\\mathrm{C_6H_{15}}$",
+      "$\\mathrm{C_8H_{20}}$"
+    ],
+    "answer": 0,
+    "explanation": "$M = \\frac{1.45}{0.025} = 58$ g/mol; the empirical-formula mass is 29, so $n = 2$ and the formula is $\\mathrm{C_4H_{10}}$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Mole Concept",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "0.59 g of an organic compound containing only carbon, hydrogen and nitrogen gives 1.32 g of $\\mathrm{CO_2}$ and 0.81 g of water on complete combustion. Its empirical formula is (C = 12, H = 1, N = 14, O = 16)",
+    "options": [
+      "$\\mathrm{C_2H_7N}$",
+      "$\\mathrm{C_3H_5N}$",
+      "$\\mathrm{C_3H_9N}$",
+      "$\\mathrm{CH_3N}$"
+    ],
+    "answer": 2,
+    "explanation": "C $= 1.32 \\times \\frac{12}{44} = 0.36$ g (0.03 mol), H $= 0.81 \\times \\frac{2}{18} = 0.09$ g (0.09 mol), N $= 0.59 - 0.45 = 0.14$ g (0.01 mol): ratio 3 : 9 : 1."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Mole Concept",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A metal forms two oxides containing 88.8% and 79.9% of the metal by mass. The masses of the metal that combine with a fixed mass of oxygen in the first and second oxide are in the ratio",
+    "options": [
+      "2 : 1",
+      "1 : 2",
+      "1 : 1",
+      "3 : 2"
+    ],
+    "answer": 0,
+    "explanation": "Per gram of oxygen: $\\frac{88.8}{11.2} = 7.93$ g and $\\frac{79.9}{20.1} = 3.98$ g of metal, a ratio of 2 : 1 (as in $\\mathrm{Cu_2O}$ and CuO)."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Mole Concept",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of the following statements about empirical and molecular formulas is NOT correct?",
+    "options": [
+      "Benzene, $\\mathrm{C_6H_6}$, and ethyne, $\\mathrm{C_2H_2}$, have the same empirical formula",
+      "The molecular formula is a whole-number multiple of the empirical formula",
+      "The empirical formula of a compound can never be the same as its molecular formula",
+      "Glucose, $\\mathrm{C_6H_{12}O_6}$, and ethanoic acid, $\\mathrm{C_2H_4O_2}$, have the same empirical formula"
+    ],
+    "answer": 2,
+    "explanation": "For many compounds, such as $\\mathrm{H_2O}$ and $\\mathrm{CO_2}$, the two formulas are identical (the multiple is 1)."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Mole Concept",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of the following iron compounds has the highest percentage of iron by mass? (Fe = 56, C = 12, O = 16)",
+    "options": [
+      "$\\mathrm{FeO}$",
+      "$\\mathrm{Fe_2O_3}$",
+      "$\\mathrm{Fe_3O_4}$",
+      "$\\mathrm{FeCO_3}$"
+    ],
+    "answer": 0,
+    "explanation": "Iron percentages: FeO 77.8%, $\\mathrm{Fe_3O_4}$ 72.4%, $\\mathrm{Fe_2O_3}$ 70.0%, $\\mathrm{FeCO_3}$ 48.3%."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Mole Concept",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Hydrated sodium sulphate, $\\mathrm{Na_2SO_4 \\cdot xH_2O}$, contains 55.9% water by mass. The value of x is (Na = 23, S = 32, O = 16, H = 1)",
+    "options": [
+      "7",
+      "5",
+      "12",
+      "10"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{18x}{142 + 18x} = 0.559$ gives $18x \\times 0.441 = 0.559 \\times 142$, so $x = 10$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Mole Concept",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "12.25 g of $\\mathrm{KClO_3}$ is decomposed completely, $\\mathrm{2KClO_3 \\to 2KCl + 3O_2}$, and all the oxygen produced is used to burn magnesium, $\\mathrm{2Mg + O_2 \\to 2MgO}$. The mass of magnesium oxide formed is (K = 39, Cl = 35.5, O = 16, Mg = 24)",
+    "options": [
+      "6.0 g",
+      "7.2 g",
+      "4.8 g",
+      "12.0 g"
+    ],
+    "answer": 3,
+    "explanation": "0.1 mol $\\mathrm{KClO_3}$ gives 0.15 mol $\\mathrm{O_2}$, which forms 0.30 mol MgO $= 0.30 \\times 40 = 12.0$ g."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Mole Concept",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "5.4 g of aluminium powder is ignited with 24 g of iron(III) oxide: $\\mathrm{2Al + Fe_2O_3 \\to Al_2O_3 + 2Fe}$. The mass of iron produced is (Al = 27, Fe = 56, O = 16)",
+    "options": [
+      "11.2 g",
+      "16.8 g",
+      "5.6 g",
+      "22.4 g"
+    ],
+    "answer": 0,
+    "explanation": "Al = 0.2 mol needs only 0.1 mol of the 0.15 mol $\\mathrm{Fe_2O_3}$, so Al is limiting and gives 0.2 mol Fe $= 11.2$ g."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Mole Concept",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "2.0 g of an impure marble sample reacts with excess dilute hydrochloric acid and gives 0.66 g of $\\mathrm{CO_2}$; the impurities give no gas. The percentage purity of the marble, taken as $\\mathrm{CaCO_3}$, is (Ca = 40, C = 12, O = 16)",
+    "options": [
+      "66%",
+      "33%",
+      "85%",
+      "75%"
+    ],
+    "answer": 3,
+    "explanation": "$\\mathrm{CO_2}$ = $\\frac{0.66}{44} = 0.015$ mol, so $\\mathrm{CaCO_3}$ = $0.015 \\times 100 = 1.5$ g, and purity $= \\frac{1.5}{2.0} \\times 100 = 75\\%$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Mole Concept",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A compound is made from a starting material in two successive steps, each step giving one mole of product per mole of reactant. The first step has a yield of 80% and the second a yield of 75%. Starting from 0.50 mol of the starting material, the amount of final product obtained is",
+    "options": [
+      "0.40 mol",
+      "0.375 mol",
+      "0.30 mol",
+      "0.39 mol"
+    ],
+    "answer": 2,
+    "explanation": "$0.50 \\times 0.80 = 0.40$ mol after step 1, and $0.40 \\times 0.75 = 0.30$ mol after step 2 (overall yield 60%)."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Mole Concept",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The number of neutrons in 3.4 g of ammonia made of $^{14}\\mathrm{N}$ and $^{1}\\mathrm{H}$ atoms only is ($N_A = 6.022 \\times 10^{23}\\ \\mathrm{mol^{-1}}$)",
+    "options": [
+      "$1.20 \\times 10^{24}$",
+      "$1.20 \\times 10^{23}$",
+      "$9.64 \\times 10^{23}$",
+      "$8.43 \\times 10^{23}$"
+    ],
+    "answer": 3,
+    "explanation": "3.4 g is 0.2 mol of $\\mathrm{NH_3}$; each molecule has 7 neutrons (all in N), so $0.2 \\times 7 \\times 6.022 \\times 10^{23} = 8.43 \\times 10^{23}$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Mole Concept",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Air contains 21% oxygen by volume. The volume of air at STP needed to burn 1.12 L of methane at STP completely, $\\mathrm{CH_4 + 2O_2 \\to CO_2 + 2H_2O}$, is about",
+    "options": [
+      "2.24 L",
+      "10.7 L",
+      "5.3 L",
+      "4.7 L"
+    ],
+    "answer": 1,
+    "explanation": "Oxygen needed $= 2 \\times 1.12 = 2.24$ L; air $= \\frac{2.24}{0.21} = 10.7$ L."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Mole Concept",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of the following statements about the limiting reagent of a reaction is NOT correct?",
+    "options": [
+      "It is always the reactant present in the smaller mass",
+      "It is used up completely when the reaction stops",
+      "It fixes the maximum (theoretical) amount of product",
+      "The other reactants are left partly unused"
+    ],
+    "answer": 0,
+    "explanation": "Which reactant limits depends on moles compared with the equation's ratio, not on mass: a small mass of a light reactant can be in excess."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Mole Concept",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A 10.0 g mixture of sodium carbonate and sodium hydrogencarbonate is heated strongly until its mass stops changing; the mass falls by 1.24 g. The mass of $\\mathrm{NaHCO_3}$ in the mixture was ($\\mathrm{2NaHCO_3 \\to Na_2CO_3 + H_2O + CO_2}$; Na = 23, H = 1, C = 12, O = 16)",
+    "options": [
+      "1.68 g",
+      "3.36 g",
+      "6.64 g",
+      "2.48 g"
+    ],
+    "answer": 1,
+    "explanation": "Every 168 g (2 mol) of $\\mathrm{NaHCO_3}$ loses 62 g ($\\mathrm{H_2O + CO_2}$); a loss of 1.24 g means 0.04 mol, i.e. $0.04 \\times 84 = 3.36$ g."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Mole Concept",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "$3.01 \\times 10^{22}$ atoms of an element have a mass of 2.0 g. The atomic mass of the element is ($N_A = 6.02 \\times 10^{23}\\ \\mathrm{mol^{-1}}$)",
+    "options": [
+      "40",
+      "20",
+      "80",
+      "4"
+    ],
+    "answer": 0,
+    "explanation": "$3.01 \\times 10^{22}$ atoms is 0.05 mol, so the molar mass is $\\frac{2.0}{0.05} = 40$ g/mol."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Mole Concept",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An iron ore contains 80% $\\mathrm{Fe_2O_3}$ by mass, the rest being free of iron. The maximum mass of iron that can be extracted from 1.0 kg of the ore is (Fe = 56, O = 16)",
+    "options": [
+      "700 g",
+      "560 g",
+      "800 g",
+      "448 g"
+    ],
+    "answer": 1,
+    "explanation": "The ore holds 800 g of $\\mathrm{Fe_2O_3}$, of which $\\frac{112}{160} = 70\\%$ is iron: $800 \\times 0.70 = 560$ g."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Mole Concept",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "20 mL of carbon monoxide is mixed with 30 mL of oxygen and the mixture is sparked: $\\mathrm{2CO + O_2 \\to 2CO_2}$. The volume of the gas mixture afterwards, at the original temperature and pressure, is",
+    "options": [
+      "50 mL",
+      "30 mL",
+      "20 mL",
+      "40 mL"
+    ],
+    "answer": 3,
+    "explanation": "20 mL CO uses 10 mL $\\mathrm{O_2}$ and gives 20 mL $\\mathrm{CO_2}$; 20 mL $\\mathrm{O_2}$ is left, so the total is 40 mL."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Solutions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "200 mL of 0.5 M $\\mathrm{H_2SO_4}$ is mixed with 300 mL of 1.0 M $\\mathrm{H_2SO_4}$. The molarity of the mixture is",
+    "options": [
+      "0.75 M",
+      "1.50 M",
+      "0.40 M",
+      "0.80 M"
+    ],
+    "answer": 3,
+    "explanation": "Moles of acid $= 0.10 + 0.30 = 0.40$ in 0.500 L, so $M = 0.80$ M."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Solutions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Phosphorous acid, $\\mathrm{H_3PO_3}$, is dibasic. The normality of a 0.3 M solution of it, used as an acid, is",
+    "options": [
+      "0.9 N",
+      "0.3 N",
+      "0.1 N",
+      "0.6 N"
+    ],
+    "answer": 3,
+    "explanation": "Only two of its hydrogens are replaceable, so the n-factor is 2 and $N = 0.3 \\times 2 = 0.6$ N."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Solutions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A water sample contains 50 ppm (by mass) of dissolved calcium carbonate. The mass of $\\mathrm{CaCO_3}$ in 2.0 kg of this water is",
+    "options": [
+      "0.01 g",
+      "1.0 g",
+      "0.1 g",
+      "0.025 g"
+    ],
+    "answer": 2,
+    "explanation": "50 ppm means 50 g per $10^6$ g, so 2000 g holds $2000 \\times 50 \\times 10^{-6} = 0.1$ g."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Solutions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The mass of water that must be added to 100 g of a 30% (w/w) sugar solution to bring its strength down to 20% (w/w) is",
+    "options": [
+      "10 g",
+      "150 g",
+      "33.3 g",
+      "50 g"
+    ],
+    "answer": 3,
+    "explanation": "The solution has 30 g of sugar; at 20% the total mass must be $\\frac{30}{0.20} = 150$ g, so $150 - 100 = 50$ g of water is added."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Solutions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which pair of concentration terms are both independent of temperature?",
+    "options": [
+      "Molarity and normality",
+      "Molarity and mole fraction",
+      "Molality and mole fraction",
+      "Normality and molality"
+    ],
+    "answer": 2,
+    "explanation": "Molality and mole fraction are based only on masses or amounts, which do not change with temperature; molarity and normality use the solution's volume, which does."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Solutions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The number of sodium ions in 250 mL of a 0.2 M solution of $\\mathrm{Na_2SO_4}$ is ($N_A = 6.022 \\times 10^{23}\\ \\mathrm{mol^{-1}}$)",
+    "options": [
+      "$6.022 \\times 10^{22}$",
+      "$3.011 \\times 10^{22}$",
+      "$1.204 \\times 10^{23}$",
+      "$1.506 \\times 10^{22}$"
+    ],
+    "answer": 0,
+    "explanation": "$\\mathrm{Na_2SO_4} = 0.250 \\times 0.2 = 0.05$ mol, giving 0.10 mol $\\mathrm{Na^+}$ $= 6.022 \\times 10^{22}$ ions."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Solutions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Taking the density of water as 1.0 g/mL, the molarity of pure water is about (H = 1, O = 16)",
+    "options": [
+      "55.56 M",
+      "1.00 M",
+      "18.00 M",
+      "5.56 M"
+    ],
+    "answer": 0,
+    "explanation": "One litre of water is 1000 g, i.e. $\\frac{1000}{18} = 55.56$ mol, so its molarity is 55.56 M."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Solutions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The mole fraction of NaOH in an aqueous solution that is 10% NaOH by mass is about (Na = 23, O = 16, H = 1)",
+    "options": [
+      "0.048",
+      "0.100",
+      "0.053",
+      "0.250"
+    ],
+    "answer": 0,
+    "explanation": "In 100 g: NaOH $= \\frac{10}{40} = 0.25$ mol, water $= \\frac{90}{18} = 5.0$ mol; $x = \\frac{0.25}{5.25} = 0.048$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Solutions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "50 mL of 0.1 M HCl is mixed with 50 mL of 0.1 M NaOH. The molar concentration of sodium chloride in the resulting solution is",
+    "options": [
+      "0.10 M",
+      "0.05 M",
+      "0.20 M",
+      "0.025 M"
+    ],
+    "answer": 1,
+    "explanation": "0.005 mol NaCl is formed and the volume doubles to 100 mL, so $[\\mathrm{NaCl}] = \\frac{0.005}{0.100} = 0.05$ M."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Solutions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A 1.0 M aqueous solution of glucose (molar mass 180 g/mol) has a density of 1.18 g/mL. The percentage by mass of glucose in it is about",
+    "options": [
+      "18.0%",
+      "15.3%",
+      "11.8%",
+      "21.2%"
+    ],
+    "answer": 1,
+    "explanation": "One litre has a mass of 1180 g and contains 180 g of glucose: $\\frac{180}{1180} \\times 100 = 15.3\\%$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Solutions",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of the following statements about concentration terms is NOT correct?",
+    "options": [
+      "The mole fractions of all the components of a solution add up to 1",
+      "A 1 molal aqueous solution contains 1 mol of solute in 1 L of solution",
+      "Normality equals molarity multiplied by the n-factor of the solute",
+      "For a very dilute aqueous solution, molarity and molality are nearly equal"
+    ],
+    "answer": 1,
+    "explanation": "1 molal means 1 mol of solute per kilogram of solvent; 1 mol per litre of solution is 1 molar."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Atomic Structure",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Using $E_n \\propto -\\frac{Z^2}{n^2}$, the ratio of the energy of the electron in the second orbit of the hydrogen atom to that in the third orbit of the $\\mathrm{Li^{2+}}$ ion is",
+    "options": [
+      "4 : 1",
+      "1 : 1",
+      "4 : 9",
+      "1 : 4"
+    ],
+    "answer": 3,
+    "explanation": "H, $n = 2$: $\\frac{1}{4}$; $\\mathrm{Li^{2+}}$, $n = 3$: $\\frac{9}{9} = 1$. The ratio is $\\frac{1}{4} : 1 = 1 : 4$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Atomic Structure",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "According to Bohr's theory, the angular momentum of the electron in the third orbit of the hydrogen atom is",
+    "options": [
+      "$\\frac{3h}{\\pi}$",
+      "$\\frac{3h}{2\\pi}$",
+      "$\\frac{h}{3\\pi}$",
+      "$\\frac{9h}{2\\pi}$"
+    ],
+    "answer": 1,
+    "explanation": "Angular momentum is quantised as $mvr = \\frac{nh}{2\\pi}$; for $n = 3$ it is $\\frac{3h}{2\\pi}$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Atomic Structure",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The maximum number of electrons in an atom that can have the quantum numbers $n = 3$ and $m_l = 0$ is",
+    "options": [
+      "2",
+      "6",
+      "3",
+      "18"
+    ],
+    "answer": 1,
+    "explanation": "For $n = 3$, each of $l = 0, 1, 2$ has exactly one orbital with $m_l = 0$; three orbitals hold 6 electrons."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Atomic Structure",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of the following ground-state electronic configurations is NOT correct? (Cr = 24, Mn = 25, Ni = 28, Cu = 29)",
+    "options": [
+      "$\\mathrm{Cu^{+}}$: $[\\mathrm{Ar}]\\,3d^{10}$",
+      "$\\mathrm{Cr^{3+}}$: $[\\mathrm{Ar}]\\,3d^2\\,4s^1$",
+      "$\\mathrm{Mn^{2+}}$: $[\\mathrm{Ar}]\\,3d^5$",
+      "$\\mathrm{Ni^{2+}}$: $[\\mathrm{Ar}]\\,3d^8$"
+    ],
+    "answer": 1,
+    "explanation": "Chromium is $[\\mathrm{Ar}]\\,3d^5\\,4s^1$; on forming the ion the 4s electron goes first, so $\\mathrm{Cr^{3+}}$ is $[\\mathrm{Ar}]\\,3d^3$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Atomic Structure",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which of the following elements has a ground-state electronic configuration that departs from the order predicted by the Aufbau $(n + l)$ rule?",
+    "options": [
+      "Manganese ($Z = 25$)",
+      "Molybdenum ($Z = 42$)",
+      "Iron ($Z = 26$)",
+      "Zinc ($Z = 30$)"
+    ],
+    "answer": 1,
+    "explanation": "Molybdenum is $[\\mathrm{Kr}]\\,4d^5\\,5s^1$ rather than $4d^4\\,5s^2$, because a half-filled d subshell is extra stable; Mn, Fe and Zn follow the rule."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Atomic Structure",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An electron and a proton are moving with the same de Broglie wavelength. They must have the same",
+    "options": [
+      "velocity",
+      "kinetic energy",
+      "momentum",
+      "total energy"
+    ],
+    "answer": 2,
+    "explanation": "Since $\\lambda = \\frac{h}{p}$, equal wavelengths mean equal momenta; with different masses their speeds and kinetic energies differ."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Atomic Structure",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For an electron, the uncertainties in position (in m) and in momentum (in kg m/s) are numerically equal. The minimum uncertainty in its velocity is about ($\\frac{h}{4\\pi} = 5.27 \\times 10^{-35}$ J s, mass of electron $= 9.1 \\times 10^{-31}$ kg)",
+    "options": [
+      "$7.98 \\times 10^{12}$ m/s",
+      "$5.79 \\times 10^{-5}$ m/s",
+      "$7.26 \\times 10^{-18}$ m/s",
+      "$7.98 \\times 10^{6}$ m/s"
+    ],
+    "answer": 0,
+    "explanation": "$\\Delta x \\cdot \\Delta p = \\frac{h}{4\\pi}$ with $\\Delta x = \\Delta p$ gives $\\Delta p = \\sqrt{5.27 \\times 10^{-35}} = 7.26 \\times 10^{-18}$; $\\Delta v = \\frac{\\Delta p}{m} = 7.98 \\times 10^{12}$ m/s."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Atomic Structure",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The energy carried by one mole of photons of wavelength 600 nm is about ($h = 6.626 \\times 10^{-34}$ J s, $c = 3 \\times 10^{8}$ m/s, $N_A = 6.022 \\times 10^{23}\\ \\mathrm{mol^{-1}}$)",
+    "options": [
+      "99.8 kJ",
+      "399.0 kJ",
+      "199.5 kJ",
+      "119.7 kJ"
+    ],
+    "answer": 2,
+    "explanation": "One photon: $\\frac{hc}{\\lambda} = 3.31 \\times 10^{-19}$ J; one mole: $3.31 \\times 10^{-19} \\times 6.022 \\times 10^{23} = 1.995 \\times 10^{5}$ J $= 199.5$ kJ."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Atomic Structure",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which electron transition in a hydrogen atom emits the photon of highest energy?",
+    "options": [
+      "$n = 6 \\to n = 2$",
+      "$n = 3 \\to n = 2$",
+      "$n = 4 \\to n = 3$",
+      "$n = 2 \\to n = 1$"
+    ],
+    "answer": 3,
+    "explanation": "$\\Delta E \\propto \\frac{1}{n_1^2} - \\frac{1}{n_2^2}$: 0.75 for $2 \\to 1$ against 0.22, 0.14 and 0.05 for the others."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Atomic Structure",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Consider two statements. I: In a hydrogen atom the 3s, 3p and 3d orbitals have the same energy. II: In a many-electron atom the 3s, 3p and 3d orbitals have the same energy. Which is correct?",
+    "options": [
+      "Both I and II are true",
+      "I is false but II is true",
+      "I is true but II is false",
+      "Both I and II are false"
+    ],
+    "answer": 2,
+    "explanation": "With one electron, energy depends on $n$ only; in many-electron atoms shielding and penetration split the subshells, so $3s < 3p < 3d$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Atomic Structure",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The valence electron of a ground-state potassium atom ($Z = 19$) can be described by the quantum numbers $(n, l, m_l, m_s)$",
+    "options": [
+      "$(4, 1, 0, +\\frac{1}{2})$",
+      "$(4, 0, 0, +\\frac{1}{2})$",
+      "$(3, 2, 0, +\\frac{1}{2})$",
+      "$(4, 0, 1, +\\frac{1}{2})$"
+    ],
+    "answer": 1,
+    "explanation": "Potassium is $[\\mathrm{Ar}]\\,4s^1$: $n = 4$, $l = 0$, and $m_l$ must be 0 when $l = 0$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Atomic Structure",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of the following orbital designations is NOT possible?",
+    "options": [
+      "3d",
+      "2d",
+      "4f",
+      "1s"
+    ],
+    "answer": 1,
+    "explanation": "For $n = 2$, $l$ can only be 0 or 1 (s and p); a d orbital needs $l = 2$, which requires $n \\geq 3$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Periodic Table",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The correct order of increasing ionic radius of the isoelectronic ions $\\mathrm{O^{2-}}$, $\\mathrm{F^-}$, $\\mathrm{Na^+}$, $\\mathrm{Mg^{2+}}$ and $\\mathrm{Al^{3+}}$ is",
+    "options": [
+      "$\\mathrm{Al^{3+} < Mg^{2+} < Na^+ < F^- < O^{2-}}$",
+      "$\\mathrm{O^{2-} < F^- < Na^+ < Mg^{2+} < Al^{3+}}$",
+      "$\\mathrm{Na^+ < Mg^{2+} < Al^{3+} < O^{2-} < F^-}$",
+      "$\\mathrm{Al^{3+} < Mg^{2+} < Na^+ < O^{2-} < F^-}$"
+    ],
+    "answer": 0,
+    "explanation": "All have 10 electrons; the more protons pull on them, the smaller the ion, so radius falls as nuclear charge rises from O (8) to Al (13)."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Periodic Table",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The correct order of increasing electronegativity of C, N, O and F is",
+    "options": [
+      "C < N < O < F",
+      "F < O < N < C",
+      "C < O < N < F",
+      "N < C < O < F"
+    ],
+    "answer": 0,
+    "explanation": "Electronegativity rises steadily across period 2 as nuclear charge increases and size decreases."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Periodic Table",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Lithium shows a diagonal relationship with magnesium. Which of the following is NOT a similarity between the two elements?",
+    "options": [
+      "Both burn in nitrogen to form nitrides",
+      "Their carbonates decompose on heating to give the oxide and carbon dioxide",
+      "Their chlorides are deliquescent and dissolve in ethanol",
+      "Both form stable solid hydrogencarbonates"
+    ],
+    "answer": 3,
+    "explanation": "Neither $\\mathrm{LiHCO_3}$ nor $\\mathrm{Mg(HCO_3)_2}$ exists as a solid; they are known only in solution."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Periodic Table",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Beryllium shows a diagonal relationship with aluminium. A property common to both is that",
+    "options": [
+      "their oxides and hydroxides are amphoteric",
+      "both form stable +3 ions",
+      "both belong to the same group",
+      "both have the same number of valence electrons"
+    ],
+    "answer": 0,
+    "explanation": "BeO and $\\mathrm{Al_2O_3}$ (and their hydroxides) dissolve in both acids and alkalis, owing to similar charge-to-radius ratios of the ions."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Periodic Table",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The correct order of increasing first ionisation energy of B, Be, C, N and O is",
+    "options": [
+      "Be < B < C < N < O",
+      "B < Be < C < O < N",
+      "B < Be < C < N < O",
+      "Be < B < C < O < N"
+    ],
+    "answer": 1,
+    "explanation": "Be (filled 2s) is above B, whose 2p electron is easily lost, and N (half-filled 2p) is above O, which loses a paired electron."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Periodic Table",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In tables of atomic radii, the radius of each noble gas is larger than that of the halogen just before it in the same period. The reason is that",
+    "options": [
+      "a noble-gas atom has one more electron shell than the halogen",
+      "the nuclear charge of a noble gas is smaller than that of the halogen",
+      "the noble-gas value is a van der Waals radius, while the halogen value is a covalent radius",
+      "the complete octet of a noble gas has no shielding effect"
+    ],
+    "answer": 2,
+    "explanation": "Noble gases form no covalent bonds, so their size is half the distance between non-bonded atoms, which is always larger than a covalent radius."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Periodic Table",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An ion $\\mathrm{X^{2+}}$ has the ground-state configuration $[\\mathrm{Ar}]\\,3d^6$. The element X lies in the modern periodic table in",
+    "options": [
+      "period 4, group 6",
+      "period 4, group 8",
+      "period 4, group 10",
+      "period 3, group 8"
+    ],
+    "answer": 1,
+    "explanation": "Adding back two 4s electrons gives $[\\mathrm{Ar}]\\,3d^6\\,4s^2$ ($Z = 26$, iron), which is in period 4, group $6 + 2 = 8$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Periodic Table",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of the following statements about electron gain enthalpy is NOT correct?",
+    "options": [
+      "The second electron gain enthalpy of oxygen is positive",
+      "Chlorine has the most negative electron gain enthalpy of all the elements",
+      "It generally becomes more negative from left to right across a period",
+      "Noble gases have large negative electron gain enthalpies"
+    ],
+    "answer": 3,
+    "explanation": "A noble gas has a full shell, so an added electron must enter the next shell; its electron gain enthalpy is positive."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Periodic Table",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which of the following period-3 elements has the highest first ionisation energy?",
+    "options": [
+      "Sulphur",
+      "Silicon",
+      "Phosphorus",
+      "Aluminium"
+    ],
+    "answer": 2,
+    "explanation": "Phosphorus has a stable half-filled 3p subshell; sulphur loses a paired 3p electron more easily, so P (1012 kJ/mol) is just above S (1000 kJ/mol)."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Periodic Table",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which pair of elements have nearly the same electronegativity on the Pauling scale?",
+    "options": [
+      "Sodium and chlorine",
+      "Lithium and fluorine",
+      "Carbon and sulphur",
+      "Magnesium and oxygen"
+    ],
+    "answer": 2,
+    "explanation": "C is 2.5 and S is 2.5 (2.55 and 2.58); the other pairs differ by 2 or more and form ionic compounds."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Periodic Table",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Mendeleev placed one pair of elements in the reverse order of their atomic masses so that each would fall in the group of chemically similar elements. That pair is",
+    "options": [
+      "nitrogen and oxygen",
+      "tellurium and iodine",
+      "sulphur and chlorine",
+      "calcium and scandium"
+    ],
+    "answer": 1,
+    "explanation": "Tellurium (127.6) is heavier than iodine (126.9), but iodine clearly belongs with the halogens, so Te was put before I."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Bonding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In which pair are both molecules pyramidal in shape?",
+    "options": [
+      "$\\mathrm{BF_3}$ and $\\mathrm{NH_3}$",
+      "$\\mathrm{SO_3}$ and $\\mathrm{PCl_3}$",
+      "$\\mathrm{NH_3}$ and $\\mathrm{PCl_3}$",
+      "$\\mathrm{BCl_3}$ and $\\mathrm{AlCl_3}$"
+    ],
+    "answer": 2,
+    "explanation": "Both N and P have three bond pairs and one lone pair ($sp^3$), giving a trigonal pyramid; $\\mathrm{BF_3}$, $\\mathrm{SO_3}$, $\\mathrm{BCl_3}$ are trigonal planar."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Bonding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which pair of molecules has the same hybridisation of the central atom but different shapes?",
+    "options": [
+      "$\\mathrm{CO_2}$ and $\\mathrm{BeCl_2}$",
+      "$\\mathrm{BF_3}$ and $\\mathrm{NH_3}$",
+      "$\\mathrm{H_2O}$ and $\\mathrm{NH_3}$",
+      "$\\mathrm{CH_4}$ and $\\mathrm{SF_4}$"
+    ],
+    "answer": 2,
+    "explanation": "O in water and N in ammonia are both $sp^3$, but two lone pairs make water bent while one lone pair makes ammonia pyramidal."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Bonding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of the following is NOT in agreement with Fajans' rules?",
+    "options": [
+      "A large cation polarises an anion more strongly than a small cation of the same charge",
+      "Covalent character increases as the charge on the cation increases",
+      "A large anion is polarised more easily than a small anion",
+      "A cation with an 18-electron outer shell polarises more strongly than a noble-gas-type cation of similar size"
+    ],
+    "answer": 0,
+    "explanation": "Polarising power is greater for a small, highly charged cation; a large cation spreads its charge and polarises less."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Bonding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "$\\mathrm{Na^+}$ and $\\mathrm{Ag^+}$ ions are of similar size, yet AgCl is far less soluble in water than NaCl. The best explanation is that",
+    "options": [
+      "$\\mathrm{Ag^+}$ is much smaller than $\\mathrm{Na^+}$",
+      "$\\mathrm{Ag^+}$, with an 18-electron outer shell, polarises the chloride ion strongly, so AgCl has much covalent character",
+      "silver is more electropositive than sodium",
+      "$\\mathrm{Ag^+}$ has a noble-gas electronic configuration"
+    ],
+    "answer": 1,
+    "explanation": "The $d^{10}$ electrons of $\\mathrm{Ag^+}$ shield the nucleus poorly, raising its polarising power; the more covalent AgCl is not easily separated into ions by water."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Bonding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of the following chloromethanes has the largest dipole moment?",
+    "options": [
+      "$\\mathrm{CH_2Cl_2}$",
+      "$\\mathrm{CH_3Cl}$",
+      "$\\mathrm{CHCl_3}$",
+      "$\\mathrm{CCl_4}$"
+    ],
+    "answer": 1,
+    "explanation": "As more C–Cl bonds are added in a tetrahedral arrangement their moments partly cancel: $\\mathrm{CH_3Cl > CH_2Cl_2 > CHCl_3 > CCl_4}$ (zero)."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Bonding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In which of the following molecules does the central atom have fewer than eight electrons in its valence shell?",
+    "options": [
+      "$\\mathrm{NH_3}$",
+      "$\\mathrm{CCl_4}$",
+      "$\\mathrm{H_2O}$",
+      "$\\mathrm{BF_3}$"
+    ],
+    "answer": 3,
+    "explanation": "Boron forms three bonds and has only six valence electrons in $\\mathrm{BF_3}$, an incomplete octet."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Bonding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "According to molecular orbital theory, which pair of species have the same bond order?",
+    "options": [
+      "$\\mathrm{O_2^-}$ and $\\mathrm{O_2}$",
+      "$\\mathrm{N_2^+}$ and $\\mathrm{N_2}$",
+      "$\\mathrm{O_2^+}$ and $\\mathrm{N_2}$",
+      "$\\mathrm{O_2^{2-}}$ and $\\mathrm{F_2}$"
+    ],
+    "answer": 3,
+    "explanation": "Both $\\mathrm{O_2^{2-}}$ and $\\mathrm{F_2}$ have 18 electrons and a bond order of 1; the other pairs are 1.5/2, 2.5/3 and 2.5/3."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Bonding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The correct order of increasing oxygen–oxygen bond length is",
+    "options": [
+      "$\\mathrm{O_2^+ < O_2 < O_2^- < O_2^{2-}}$",
+      "$\\mathrm{O_2^{2-} < O_2^- < O_2 < O_2^+}$",
+      "$\\mathrm{O_2 < O_2^+ < O_2^- < O_2^{2-}}$",
+      "$\\mathrm{O_2^+ < O_2^- < O_2 < O_2^{2-}}$"
+    ],
+    "answer": 0,
+    "explanation": "Bond orders are 2.5, 2, 1.5 and 1; the higher the bond order, the shorter the bond."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Bonding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "4-Nitrophenol (p-nitrophenol) boils at a much higher temperature than 2-nitrophenol (o-nitrophenol). This is because",
+    "options": [
+      "the para isomer has the larger molar mass",
+      "the ortho isomer forms hydrogen bonds between its molecules",
+      "the para isomer is an ionic compound",
+      "the para isomer forms hydrogen bonds between its molecules, while the ortho isomer forms them within each molecule"
+    ],
+    "answer": 3,
+    "explanation": "In o-nitrophenol the OH and NO2 groups are close enough to bond internally, leaving no intermolecular link; p-nitrophenol molecules associate through intermolecular hydrogen bonds."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Bonding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of the following species contains no coordinate (dative) bond?",
+    "options": [
+      "$\\mathrm{NH_4^+}$",
+      "$\\mathrm{CH_4}$",
+      "$\\mathrm{H_3O^+}$",
+      "$\\mathrm{H_3N{\\to}BF_3}$"
+    ],
+    "answer": 1,
+    "explanation": "In methane each C–H bond has one electron from each atom; the others contain a bond formed from a lone pair of N or O."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Bonding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "According to VSEPR theory, the shape of the $\\mathrm{XeOF_4}$ molecule is",
+    "options": [
+      "square pyramidal",
+      "octahedral",
+      "see-saw",
+      "trigonal bipyramidal"
+    ],
+    "answer": 0,
+    "explanation": "Xe has five bonding domains and one lone pair ($sp^3d^2$, octahedral arrangement); with the lone pair at one apex the shape is square pyramidal."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Chemical Bonding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The correct order of increasing bond angle in $\\mathrm{H_2O}$, $\\mathrm{OF_2}$ and $\\mathrm{Cl_2O}$ is",
+    "options": [
+      "$\\mathrm{OF_2 < H_2O < Cl_2O}$",
+      "$\\mathrm{Cl_2O < H_2O < OF_2}$",
+      "$\\mathrm{H_2O < OF_2 < Cl_2O}$",
+      "$\\mathrm{OF_2 < Cl_2O < H_2O}$"
+    ],
+    "answer": 0,
+    "explanation": "In $\\mathrm{OF_2}$ the bond pairs are drawn towards F and repel less (about 103°); water is 104.5°; the bulky Cl atoms open $\\mathrm{Cl_2O}$ to about 111°."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "States of Matter",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "1.6 g of methane and 2.8 g of nitrogen are put into an empty 10 L flask at 27 °C. The total pressure in the flask is about (C = 12, H = 1, N = 14; $R = 0.0821$ L atm $\\mathrm{mol^{-1}\\,K^{-1}}$)",
+    "options": [
+      "0.246 atm",
+      "0.985 atm",
+      "0.044 atm",
+      "0.493 atm"
+    ],
+    "answer": 3,
+    "explanation": "Total moles $= 0.1 + 0.1 = 0.2$; $P = \\frac{nRT}{V} = \\frac{0.2 \\times 0.0821 \\times 300}{10} = 0.493$ atm."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "States of Matter",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Equal masses of hydrogen and oxygen are kept in a vessel, which then develops a pin-hole. The ratio of the numbers of moles of hydrogen and oxygen escaping in the first moment is (H = 1, O = 16)",
+    "options": [
+      "16 : 1",
+      "4 : 1",
+      "64 : 1",
+      "1 : 4"
+    ],
+    "answer": 2,
+    "explanation": "Rate $\\propto \\frac{p}{\\sqrt{M}}$. Equal masses give a mole (pressure) ratio of 16 : 1, and $\\sqrt{32/2} = 4$, so the ratio is $16 \\times 4 = 64 : 1$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "States of Matter",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The average translational kinetic energy of one molecule of an ideal gas at 27 °C is about (Boltzmann constant $k = 1.38 \\times 10^{-23}\\ \\mathrm{J\\,K^{-1}}$)",
+    "options": [
+      "$4.14 \\times 10^{-21}$ J",
+      "$5.59 \\times 10^{-22}$ J",
+      "$6.21 \\times 10^{-21}$ J",
+      "$1.24 \\times 10^{-20}$ J"
+    ],
+    "answer": 2,
+    "explanation": "$\\overline{KE} = \\frac{3}{2}kT = 1.5 \\times 1.38 \\times 10^{-23} \\times 300 = 6.21 \\times 10^{-21}$ J."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "States of Matter",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of the following gases has the highest critical temperature?",
+    "options": [
+      "$\\mathrm{N_2}$",
+      "$\\mathrm{H_2}$",
+      "He",
+      "$\\mathrm{NH_3}$"
+    ],
+    "answer": 3,
+    "explanation": "Critical temperature rises with the strength of intermolecular attraction; hydrogen-bonded ammonia is liquefied far more easily than the others."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "States of Matter",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An air bubble doubles in volume as it rises from the bottom of a lake to the surface. Taking the temperature as constant and atmospheric pressure as equal to that of a 10 m column of water, the depth of the lake is",
+    "options": [
+      "20 m",
+      "5 m",
+      "10 m",
+      "30 m"
+    ],
+    "answer": 2,
+    "explanation": "By Boyle's law the pressure at the bottom is 2 atm, i.e. 1 atm of air plus 1 atm (10 m) of water, so the depth is 10 m."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "States of Matter",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "At 1 atm pressure, the temperature at which nitrogen gas has a density of 1.0 g/L is about (N = 14; $R = 0.0821$ L atm $\\mathrm{mol^{-1}\\,K^{-1}}$)",
+    "options": [
+      "171 K",
+      "273 K",
+      "341 K",
+      "682 K"
+    ],
+    "answer": 2,
+    "explanation": "$d = \\frac{PM}{RT}$, so $T = \\frac{PM}{dR} = \\frac{1 \\times 28}{1.0 \\times 0.0821} = 341$ K."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "States of Matter",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For a fixed mass of gas at constant pressure, a graph of volume against temperature in °C is a straight line which, extended backwards, meets the temperature axis at",
+    "options": [
+      "0 °C",
+      "$-273.15$ °C",
+      "$-100$ °C",
+      "273.15 °C"
+    ],
+    "answer": 1,
+    "explanation": "Volume would become zero at −273.15 °C, the temperature taken as absolute zero (0 K)."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "States of Matter",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of the following statements about an ideal gas is NOT correct?",
+    "options": [
+      "It can be liquefied if it is cooled and compressed enough",
+      "It obeys $PV = nRT$ at all temperatures and pressures",
+      "There are no attractive forces between its molecules",
+      "The volume of its molecules is negligible compared with the volume of the container"
+    ],
+    "answer": 0,
+    "explanation": "Liquefaction needs intermolecular attraction; an ideal gas has none, so it can never be liquefied."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "States of Matter",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "One mole of a real gas occupies 20.0 L at 300 K and 1.20 atm. Its compressibility factor $Z$ is about ($R = 0.0821$ L atm $\\mathrm{mol^{-1}\\,K^{-1}}$)",
+    "options": [
+      "1.026",
+      "0.821",
+      "0.974",
+      "1.200"
+    ],
+    "answer": 2,
+    "explanation": "$Z = \\frac{PV}{nRT} = \\frac{1.20 \\times 20.0}{1 \\times 0.0821 \\times 300} = \\frac{24.0}{24.63} = 0.974$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "States of Matter",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A mixture of $\\mathrm{NO_2}$ and $\\mathrm{N_2O_4}$ has a vapour density of 38.3. The mole fraction of $\\mathrm{NO_2}$ in the mixture is about (N = 14, O = 16)",
+    "options": [
+      "0.67",
+      "0.50",
+      "0.25",
+      "0.33"
+    ],
+    "answer": 3,
+    "explanation": "Average molar mass $= 2 \\times 38.3 = 76.6$; $46x + 92(1 - x) = 76.6$ gives $x = \\frac{15.4}{46} = 0.33$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "States of Matter",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A sealed steel cylinder holds a gas at 2.0 atm and 27 °C. If it is warmed to 77 °C, the pressure becomes about",
+    "options": [
+      "5.70 atm",
+      "1.71 atm",
+      "2.50 atm",
+      "2.33 atm"
+    ],
+    "answer": 3,
+    "explanation": "At constant volume $\\frac{P_1}{T_1} = \\frac{P_2}{T_2}$: $P_2 = 2.0 \\times \\frac{350}{300} = 2.33$ atm."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "States of Matter",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a cubic unit cell, atoms of B sit at all six face centres and atoms of A sit at the corners, but two of the eight corners are empty. The simplest formula of the compound is",
+    "options": [
+      "$\\mathrm{AB_3}$",
+      "$\\mathrm{A_3B_4}$",
+      "$\\mathrm{AB_4}$",
+      "$\\mathrm{A_2B_3}$"
+    ],
+    "answer": 2,
+    "explanation": "A: $6 \\times \\frac{1}{8} = \\frac{3}{4}$; B: $6 \\times \\frac{1}{2} = 3$. The ratio $\\frac{3}{4} : 3 = 1 : 4$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "States of Matter",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The coordination numbers of an atom in simple cubic, body-centred cubic and face-centred cubic lattices are respectively",
+    "options": [
+      "6, 12 and 8",
+      "6, 8 and 12",
+      "4, 8 and 12",
+      "8, 6 and 12"
+    ],
+    "answer": 1,
+    "explanation": "A simple cubic atom touches 6 neighbours, a bcc atom the 8 at the cube corners, and an fcc atom 12."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "States of Matter",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a body-centred cubic lattice of edge length $a$, the distance between the centres of two nearest-neighbour atoms is",
+    "options": [
+      "$\\frac{a}{\\sqrt{2}}$",
+      "$\\frac{\\sqrt{3}}{2}a$",
+      "$a$",
+      "$\\frac{\\sqrt{3}}{4}a$"
+    ],
+    "answer": 1,
+    "explanation": "Atoms touch along the body diagonal $\\sqrt{3}a$, which spans two nearest-neighbour distances, giving $\\frac{\\sqrt{3}}{2}a$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "States of Matter",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A cubic metal of atomic mass 27 has a density of 2.70 g/cm³ and a unit-cell edge of 405 pm. The number of atoms per unit cell, and so the type of cubic lattice, is ($N_A = 6.022 \\times 10^{23}\\ \\mathrm{mol^{-1}}$)",
+    "options": [
+      "2, body-centred cubic",
+      "1, simple cubic",
+      "8, body-centred cubic",
+      "4, face-centred cubic"
+    ],
+    "answer": 3,
+    "explanation": "$Z = \\frac{d a^3 N_A}{M} = \\frac{2.70 \\times (4.05 \\times 10^{-8})^3 \\times 6.022 \\times 10^{23}}{27} = 4.0$, the value for fcc."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "States of Matter",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of the following solids does not conduct electricity in the solid state but does conduct when molten?",
+    "options": [
+      "Copper",
+      "Diamond",
+      "Sodium chloride",
+      "Solid iodine"
+    ],
+    "answer": 2,
+    "explanation": "In an ionic solid the ions are fixed in the lattice; melting frees them to carry current."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "States of Matter",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of the following is NOT a property of amorphous solids such as glass?",
+    "options": [
+      "They are isotropic",
+      "They have a sharp melting point",
+      "Their particles have only short-range order",
+      "They break to give irregular surfaces"
+    ],
+    "answer": 1,
+    "explanation": "Amorphous solids soften over a range of temperature because their bonds are not all of equal strength; a sharp melting point is typical of crystals."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "States of Matter",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of the following liquids has the highest vapour pressure at 25 °C?",
+    "options": [
+      "Ethanol",
+      "Water",
+      "Diethyl ether",
+      "Glycerol"
+    ],
+    "answer": 2,
+    "explanation": "Diethyl ether has no hydrogen bonding between its molecules, so they escape most easily; glycerol, with three OH groups, has the lowest."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "States of Matter",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Consider two statements. I: A liquid boils at the temperature at which its vapour pressure equals the external pressure. II: Food cooks faster in a pressure cooker because the higher pressure lowers the boiling point of water. Which is correct?",
+    "options": [
+      "I is true but II is false",
+      "Both I and II are true",
+      "I is false but II is true",
+      "Both I and II are false"
+    ],
+    "answer": 0,
+    "explanation": "Statement I is the definition of boiling; raising the pressure raises the boiling point, so the cooker's water boils above 100 °C."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "States of Matter",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The SI unit of the coefficient of viscosity is",
+    "options": [
+      "$\\mathrm{N\\,s\\,m^{-2}}$",
+      "$\\mathrm{N\\,m^{-1}}$",
+      "$\\mathrm{N\\,m^{-2}\\,s^{-1}}$",
+      "$\\mathrm{kg\\,m\\,s^{-1}}$"
+    ],
+    "answer": 0,
+    "explanation": "From $F = \\eta A \\frac{dv}{dx}$, $\\eta$ has units $\\frac{\\mathrm{N}}{\\mathrm{m^2} \\cdot \\mathrm{s^{-1}}} = \\mathrm{N\\,s\\,m^{-2}}$ (Pa s); $\\mathrm{N\\,m^{-1}}$ is the unit of surface tension."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "States of Matter",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a cubic close-packed arrangement of $N$ atoms, the numbers of tetrahedral and octahedral voids are respectively",
+    "options": [
+      "$2N$ and $N$",
+      "$N$ and $2N$",
+      "$N$ and $N$",
+      "$2N$ and $2N$"
+    ],
+    "answer": 0,
+    "explanation": "Each atom of a close-packed lattice is associated with two tetrahedral voids and one octahedral void."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "States of Matter",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a crystal, oxide ions form a cubic close-packed lattice and metal ions M occupy two-thirds of the octahedral voids. The formula of the oxide is",
+    "options": [
+      "$\\mathrm{M_2O_3}$",
+      "$\\mathrm{M_3O_2}$",
+      "$\\mathrm{MO}$",
+      "$\\mathrm{MO_2}$"
+    ],
+    "answer": 0,
+    "explanation": "There is one octahedral void per oxide ion, so M : O $= \\frac{2}{3} : 1 = 2 : 3$, as in corundum, $\\mathrm{Al_2O_3}$."
+  }
+]

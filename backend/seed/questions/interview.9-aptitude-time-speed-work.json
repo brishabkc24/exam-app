@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "aptitude",
+    "topic": "Time and Work",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Prakash can finish a job alone in 18 days. After he has worked on it for 4 days, what fraction of the job is still left?",
+    "options": [
+      "$\\frac{2}{9}$",
+      "$\\frac{5}{9}$",
+      "$\\frac{3}{4}$",
+      "$\\frac{7}{9}$"
+    ],
+    "answer": 3,
+    "explanation": "In 4 days he does $\\frac{4}{18} = \\frac{2}{9}$ of the job, so $1 - \\frac{2}{9} = \\frac{7}{9}$ is left."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Time and Work",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Asha starts a job alone that she could finish in 24 days. After 6 days, Bimala, who could do the whole job alone in 12 days, joins her. How many days does the job take from start to finish?",
+    "options": [
+      "6 days",
+      "10 days",
+      "14 days",
+      "12 days"
+    ],
+    "answer": 3,
+    "explanation": "In 6 days Asha does 6/24 = 1/4, leaving 3/4. Together they do 1/24 + 1/12 = 1/8 a day, so 3/4 takes 6 more days: 6 + 6 = 12 days."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Time and Work",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A and B together can do a piece of work in 10 days. They work together for 4 days, then A leaves, and B alone finishes the rest in 9 days. In how many days could A alone do the whole work?",
+    "options": [
+      "15 days",
+      "20 days",
+      "25 days",
+      "30 days"
+    ],
+    "answer": 3,
+    "explanation": "In 4 days they do 4/10, leaving 3/5, which B does in 9 days, so B does 1/15 a day. A does 1/10 − 1/15 = 1/30 a day, so 30 days."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Time and Work",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The efficiencies of Hari, Gopal and Kumar are in the ratio 2 : 3 : 5. Working together they finish a job in 6 days. How long would Gopal take to do it alone?",
+    "options": [
+      "20 days",
+      "30 days",
+      "12 days",
+      "18 days"
+    ],
+    "answer": 0,
+    "explanation": "Their combined rate is 10 parts = 1/6 job a day, so one part is 1/60. Gopal does 3/60 = 1/20 a day, so he needs 20 days."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Time and Work",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A can do a job in 20 days and B in 30 days. They work together for 6 days, then B leaves and A finishes the job alone. The total payment of Rs. 5,000 is shared in proportion to the work each did. How much does B get?",
+    "options": [
+      "Rs. 1,000",
+      "Rs. 2,000",
+      "Rs. 1,250",
+      "Rs. 4,000"
+    ],
+    "answer": 0,
+    "explanation": "B worked only 6 days and did 6/30 = 1/5 of the job (A did the other 4/5). So B gets 1/5 of Rs. 5,000 = Rs. 1,000."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Time and Work",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a job, one man works as fast as three children, and one woman works as fast as two children. Four men can finish the job in 9 days. How long will 1 man, 2 women and 2 children take to finish it together?",
+    "options": [
+      "12 days",
+      "9 days",
+      "10 days",
+      "18 days"
+    ],
+    "answer": 0,
+    "explanation": "In child-units, 4 men = 12 units, so the job is 12 × 9 = 108 unit-days. 1 man + 2 women + 2 children = 3 + 4 + 2 = 9 units, so 108 ÷ 9 = 12 days."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Time and Work",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Kamal can finish a task in 6 days and Bishnu in 9 days. They work on alternate days, with Bishnu working on the first day. How many days does the task take in all?",
+    "options": [
+      "$7\\frac{1}{2}$ days",
+      "8 days",
+      "$7\\frac{1}{3}$ days",
+      "$7\\frac{2}{3}$ days"
+    ],
+    "answer": 2,
+    "explanation": "Each pair of days does $\\frac{1}{9} + \\frac{1}{6} = \\frac{5}{18}$; after 6 days $\\frac{15}{18}$ is done and day 7 (Bishnu) brings it to $\\frac{17}{18}$. On day 8 Kamal needs $\\frac{1}{18}$, which is $\\frac{1}{3}$ of his day, so the total is $7\\frac{1}{3}$ days."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Time and Work",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Ramesh is 25% less efficient than Suresh. Suresh alone can finish a job in 21 days. How long will they take to finish it working together?",
+    "options": [
+      "12 days",
+      "9 days",
+      "14 days",
+      "28 days"
+    ],
+    "answer": 0,
+    "explanation": "Ramesh does 3/4 of Suresh's daily work, i.e. 3/4 × 1/21 = 1/28 a day. Together: 1/21 + 1/28 = 1/12, so 12 days."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Time and Work",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A survey team completes three-fifths of a survey in 12 days. Working at the same pace, how many more days will it need to finish the survey?",
+    "options": [
+      "20 days",
+      "12 days",
+      "10 days",
+      "8 days"
+    ],
+    "answer": 3,
+    "explanation": "3/5 of the survey takes 12 days, so 1/5 takes 4 days. The remaining 2/5 takes 8 days."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Time and Work",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A can complete a job in 10 days and B in 15 days. They start together, but A leaves 5 days before the job is finished. How many days does the job take in all?",
+    "options": [
+      "6 days",
+      "8 days",
+      "11 days",
+      "9 days"
+    ],
+    "answer": 3,
+    "explanation": "If the job takes T days, A works T − 5 days and B works T days: (T − 5)/10 + T/15 = 1, so 3T − 15 + 2T = 30 and T = 9."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Time and Work",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A can finish a job in 20 days and B in 30 days. Which of these statements is NOT correct?",
+    "options": [
+      "Working together, they need 12 days",
+      "B is 50% less efficient than A",
+      "A is 50% more efficient than B",
+      "Together they finish half the job in 6 days"
+    ],
+    "answer": 1,
+    "explanation": "A does 1/20 and B 1/30 a day; together 1/12, so 12 days and half in 6 days. A's rate is 1.5 times B's, but B's rate is 2/3 of A's, which is 33⅓% less, not 50% less."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Time and Work",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A group of workers can finish a job in 20 days. If there had been 5 more workers, it would have been finished 4 days sooner. How many workers are in the group?",
+    "options": [
+      "25 workers",
+      "16 workers",
+      "20 workers",
+      "15 workers"
+    ],
+    "answer": 2,
+    "explanation": "The work is the same: 20M = 16(M + 5), so 4M = 80 and M = 20."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Pipes and Cisterns",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A tank holds 1,200 litres. A pipe pours water into it at 40 litres per minute. Starting from empty, how long does it take to fill three-quarters of the tank?",
+    "options": [
+      "30 minutes",
+      "20 minutes",
+      "25 minutes",
+      "22.5 minutes"
+    ],
+    "answer": 3,
+    "explanation": "Three-quarters of 1,200 L is 900 L, and 900 ÷ 40 = 22.5 minutes."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Pipes and Cisterns",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Pipe A fills a tank in 12 hours and pipe B empties the full tank in 18 hours. The tank is half full when both pipes are opened together. How long will it take to become full?",
+    "options": [
+      "18 hours",
+      "36 hours",
+      "9 hours",
+      "24 hours"
+    ],
+    "answer": 0,
+    "explanation": "Net filling rate = 1/12 − 1/18 = 1/36 of the tank per hour. Half the tank needs 1/2 ÷ 1/36 = 18 hours."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Pipes and Cisterns",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Pipes A and B can fill a cistern in 20 minutes and 30 minutes respectively. Both are opened together on the empty cistern. After how many minutes should pipe A be turned off so that the cistern is full in exactly 18 minutes?",
+    "options": [
+      "8 minutes",
+      "10 minutes",
+      "12 minutes",
+      "6 minutes"
+    ],
+    "answer": 0,
+    "explanation": "B runs all 18 minutes and fills 18/30 = 3/5. A must fill the other 2/5, which takes 2/5 × 20 = 8 minutes."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Pipes and Cisterns",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Pipe A can fill a tank in 4 hours and pipe B in 6 hours. They are opened one at a time for an hour each, A first, then B, then A, and so on. How long does it take to fill the empty tank?",
+    "options": [
+      "4 hours 48 minutes",
+      "5 hours",
+      "4 hours 30 minutes",
+      "4 hours 40 minutes"
+    ],
+    "answer": 3,
+    "explanation": "Every 2 hours the tank gains 1/4 + 1/6 = 5/12, so after 4 hours it is 10/12 full. In the 5th hour A needs 2/12, which takes 2/12 ÷ 1/4 = 2/3 hour = 40 minutes."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Pipes and Cisterns",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A tap lets 6 litres of water a minute into a tank. A leak at the bottom can empty the full tank in 8 hours. With the tap open and the leak working, the empty tank fills in 12 hours. What is the capacity of the tank?",
+    "options": [
+      "1,440 litres",
+      "2,160 litres",
+      "864 litres",
+      "1,728 litres"
+    ],
+    "answer": 3,
+    "explanation": "The tap gives 360 L an hour. If C is the capacity, 360 − C/8 = C/12, so 360 = 5C/24 and C = 1,728 litres."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Pipes and Cisterns",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "One pipe can fill a tank in 6 hours. How many such pipes, working together, are needed to fill the tank in 1 hour 30 minutes?",
+    "options": [
+      "3",
+      "5",
+      "6",
+      "4"
+    ],
+    "answer": 3,
+    "explanation": "n pipes fill it in 6/n hours; 6/n = 1.5 gives n = 4."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Pipes and Cisterns",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A pipe 2 cm in diameter fills a tank in 36 minutes. Assuming the flow of water is proportional to the cross-sectional area of the pipe, how long would a pipe 3 cm in diameter take to fill the same tank?",
+    "options": [
+      "24 minutes",
+      "54 minutes",
+      "12 minutes",
+      "16 minutes"
+    ],
+    "answer": 3,
+    "explanation": "Area goes as the square of the diameter, so the flow grows by (3/2)² = 9/4. Time = 36 × 4/9 = 16 minutes."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Pipes and Cisterns",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Three pipes A, B and C together fill a tank in 6 hours. After all three have run for 2 hours, C is closed and A and B fill the rest of the tank in 7 hours. How long would C alone take to fill the tank?",
+    "options": [
+      "21 hours",
+      "14 hours",
+      "12 hours",
+      "18 hours"
+    ],
+    "answer": 1,
+    "explanation": "In 2 hours they fill 2/6 = 1/3, leaving 2/3 for A and B in 7 hours, so A + B = 2/21 per hour. C = 1/6 − 2/21 = 1/14, so 14 hours."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Pipes and Cisterns",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "An inlet pours 8 litres a minute into a 360-litre tank while an outlet drains 5 litres a minute from it. If both are opened on the empty tank, how long does it take to fill?",
+    "options": [
+      "45 minutes",
+      "1 hour 12 minutes",
+      "2 hours",
+      "3 hours"
+    ],
+    "answer": 2,
+    "explanation": "The tank gains 8 − 5 = 3 litres a minute, so 360 ÷ 3 = 120 minutes = 2 hours."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Pipes and Cisterns",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two inlet pipes can fill a cistern in 12 minutes and 15 minutes. With both open, the cistern took 10 minutes to fill because an outlet at the bottom had been left open. How long would the outlet alone take to empty the full cistern?",
+    "options": [
+      "20 minutes",
+      "30 minutes",
+      "60 minutes",
+      "15 minutes"
+    ],
+    "answer": 0,
+    "explanation": "The inlets give 1/12 + 1/15 = 3/20 a minute, but the cistern gained only 1/10 = 2/20. The outlet removes 1/20 a minute, so it empties the cistern in 20 minutes."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Pipes and Cisterns",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Pipe A fills a tank in 10 hours and pipe B empties the full tank in 15 hours. Which of these statements is NOT correct?",
+    "options": [
+      "With both open, the empty tank fills in 30 hours",
+      "With both open, the tank gains 1/30 of its volume each hour",
+      "A alone fills 3/10 of the tank in 3 hours",
+      "B alone empties a half-full tank in 5 hours"
+    ],
+    "answer": 3,
+    "explanation": "Half the tank at 1/15 per hour takes 7.5 hours, not 5. The others hold: 1/10 − 1/15 = 1/30 per hour, so 30 hours, and A fills 3 × 1/10 = 3/10 in 3 hours."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Speed, Distance and Time",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of these speeds is the fastest?",
+    "options": [
+      "20 m/s",
+      "70 km/h",
+      "1,250 m per minute",
+      "1.1 km per minute"
+    ],
+    "answer": 2,
+    "explanation": "In km/h: 20 m/s = 72, 1.1 km per minute = 66, and 1,250 m per minute = 75, which beats 70 km/h too."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Speed, Distance and Time",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A truck covers three equal stretches of a road at 20 km/h, 30 km/h and 60 km/h. What is its average speed for the whole road?",
+    "options": [
+      "30 km/h",
+      "$36\\frac{2}{3}$ km/h",
+      "40 km/h",
+      "25 km/h"
+    ],
+    "answer": 0,
+    "explanation": "Take each stretch as 60 km: the times are 3 h, 2 h and 1 h, so 180 km in 6 h = 30 km/h."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Speed, Distance and Time",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A driver travels for 2 hours at 60 km/h and then for 3 hours at 50 km/h. What is the average speed for the whole drive?",
+    "options": [
+      "55 km/h",
+      "52 km/h",
+      "56 km/h",
+      "54 km/h"
+    ],
+    "answer": 3,
+    "explanation": "Distance = 120 + 150 = 270 km in 5 hours, so 270 ÷ 5 = 54 km/h."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Speed, Distance and Time",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "After a puncture halfway, a car covers the second half of its usual route at three-quarters of its usual speed and arrives 20 minutes late. How long does the whole route usually take?",
+    "options": [
+      "1 hour",
+      "1 hour 20 minutes",
+      "2 hours",
+      "2 hours 40 minutes"
+    ],
+    "answer": 2,
+    "explanation": "The second half usually takes $\\frac{T}{2}$; at $\\frac{3}{4}$ speed it takes $\\frac{4}{3}\\cdot\\frac{T}{2} = \\frac{2T}{3}$, an extra $\\frac{T}{6}$. So $\\frac{T}{6} = 20$ minutes and T = 120 minutes."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Speed, Distance and Time",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A car leaves Town P at 7 a.m. towards Town Q, 200 km away, at 40 km/h. Another car leaves Q at 8 a.m. towards P at 60 km/h. At what time do they meet?",
+    "options": [
+      "9:00 a.m.",
+      "9:36 a.m.",
+      "10:00 a.m.",
+      "9:48 a.m."
+    ],
+    "answer": 1,
+    "explanation": "By 8 a.m. the first car has done 40 km, leaving 160 km. They close the gap at 100 km/h, taking 1.6 h = 1 h 36 min, so they meet at 9:36 a.m."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Speed, Distance and Time",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A bus leaves a city at 9 a.m. at 40 km/h. A car leaves the same place at 11 a.m. on the same road at 60 km/h. At what time does the car catch up with the bus?",
+    "options": [
+      "1 p.m.",
+      "3 p.m.",
+      "5 p.m.",
+      "2 p.m."
+    ],
+    "answer": 1,
+    "explanation": "By 11 a.m. the bus is 80 km ahead. The car gains 20 km each hour, so it needs 4 hours and catches up at 3 p.m."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Speed, Distance and Time",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A courier rides to a branch office at 30 km/h and returns by the same road at 20 km/h. The round trip takes 5 hours of riding. How far is the branch office?",
+    "options": [
+      "50 km",
+      "75 km",
+      "60 km",
+      "120 km"
+    ],
+    "answer": 2,
+    "explanation": "d/30 + d/20 = 5 gives d(2 + 3)/60 = 5, so d = 60 km."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Speed, Distance and Time",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Excluding stops, a bus averages 60 km/h; including stops, it averages 45 km/h. For how many minutes does the bus stop in each hour?",
+    "options": [
+      "15 minutes",
+      "20 minutes",
+      "25 minutes",
+      "12 minutes"
+    ],
+    "answer": 0,
+    "explanation": "Because of stops it loses 15 km each hour, which takes 15/60 h = 15 minutes at its running speed of 60 km/h."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Speed, Distance and Time",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The speeds of Anil and Bina are in the ratio 3 : 4. Anil takes 20 minutes more than Bina to cover the same distance. How long does Bina take?",
+    "options": [
+      "80 minutes",
+      "60 minutes",
+      "45 minutes",
+      "40 minutes"
+    ],
+    "answer": 1,
+    "explanation": "Times are in the inverse ratio 4 : 3. The difference of 1 part is 20 minutes, so Bina takes 3 parts = 60 minutes."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Speed, Distance and Time",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two friends set off at the same moment from towns X and Y towards each other. After they meet, the one from X takes 9 hours to reach Y and the one from Y takes 4 hours to reach X. What is the ratio of the speed of the first to that of the second?",
+    "options": [
+      "4 : 9",
+      "3 : 2",
+      "9 : 4",
+      "2 : 3"
+    ],
+    "answer": 3,
+    "explanation": "The ratio of speeds is $\\sqrt{\\frac{4}{9}}$, the square root of the inverse ratio of the times after meeting, which is $\\frac{2}{3}$."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Speed, Distance and Time",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A man walks at 5 km/h and runs at 10 km/h. He covers 28 km in 4 hours, walking part of the way and running the rest. How far does he walk?",
+    "options": [
+      "16 km",
+      "12 km",
+      "8 km",
+      "14 km"
+    ],
+    "answer": 1,
+    "explanation": "w/5 + (28 − w)/10 = 4 gives 2w + 28 − w = 40, so w = 12 km."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Speed, Distance and Time",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A boy jogs the first kilometre at 6 km/h and walks the second kilometre at 4 km/h. How many minutes does he take for the 2 km?",
+    "options": [
+      "25 minutes",
+      "24 minutes",
+      "20 minutes",
+      "30 minutes"
+    ],
+    "answer": 0,
+    "explanation": "1 km at 6 km/h takes 10 minutes and 1 km at 4 km/h takes 15 minutes, 25 minutes in all."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Trains",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A train runs at 90 km/h. How many metres does it cover in 12 seconds?",
+    "options": [
+      "1,080 m",
+      "300 m",
+      "250 m",
+      "360 m"
+    ],
+    "answer": 1,
+    "explanation": "90 km/h = 90 × 5/18 = 25 m/s, and 25 × 12 = 300 m."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Trains",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A train crosses a 120 m platform in 15 seconds and a 270 m platform in 20 seconds. What is the length of the train?",
+    "options": [
+      "330 m",
+      "300 m",
+      "360 m",
+      "240 m"
+    ],
+    "answer": 0,
+    "explanation": "The extra 150 m takes 5 more seconds, so the speed is 30 m/s. In 15 s it covers 450 m = train + 120, so the train is 330 m."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Trains",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A train 110 m long runs at 60 km/h. A man runs at 6 km/h towards the train. How long does the train take to pass him?",
+    "options": [
+      "6.6 seconds",
+      "$7\\frac{1}{3}$ seconds",
+      "6 seconds",
+      "5 seconds"
+    ],
+    "answer": 2,
+    "explanation": "Moving towards each other, the relative speed is 66 km/h = 55/3 m/s, so 110 ÷ 55/3 = 6 seconds."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Trains",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A fast train at 72 km/h overtakes a slower train running at 54 km/h on a parallel track. A passenger sitting in the slower train sees the fast train pass him completely in 20 seconds. How long is the fast train?",
+    "options": [
+      "100 m",
+      "700 m",
+      "200 m",
+      "50 m"
+    ],
+    "answer": 0,
+    "explanation": "Only the fast train's length passes the passenger, at a relative speed of 18 km/h = 5 m/s, so 5 × 20 = 100 m."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Trains",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two trains, each 150 m long, take 12 seconds to cross each other when running in opposite directions and 60 seconds when running in the same direction. What is the speed of the faster train?",
+    "options": [
+      "54 km/h",
+      "36 km/h",
+      "90 km/h",
+      "45 km/h"
+    ],
+    "answer": 0,
+    "explanation": "Total length 300 m: sum of speeds = 300/12 = 25 m/s and difference = 300/60 = 5 m/s, so the faster is 15 m/s = 54 km/h."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Trains",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A train 200 m long running at 72 km/h passes completely through a tunnel in 40 seconds. How long is the tunnel?",
+    "options": [
+      "800 m",
+      "1,000 m",
+      "400 m",
+      "600 m"
+    ],
+    "answer": 3,
+    "explanation": "72 km/h = 20 m/s, so the train covers 800 m in 40 s. That is train + tunnel, so the tunnel is 800 − 200 = 600 m."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Trains",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A passenger in a train running at 45 km/h notices that a 280 m goods train coming the other way passes him in 8 seconds. What is the speed of the goods train?",
+    "options": [
+      "126 km/h",
+      "81 km/h",
+      "171 km/h",
+      "90 km/h"
+    ],
+    "answer": 1,
+    "explanation": "Relative speed = 280/8 = 35 m/s = 126 km/h. Since they move in opposite directions, the goods train runs at 126 − 45 = 81 km/h."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Trains",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A train passes two people walking beside the track in its own direction, one at 3 km/h and the other at 6 km/h. It passes the first in 9 seconds and the second in 10 seconds. What is the speed of the train?",
+    "options": [
+      "30 km/h",
+      "36 km/h",
+      "33 km/h",
+      "27 km/h"
+    ],
+    "answer": 2,
+    "explanation": "The train's length is the same: (v − 3) × 9 = (v − 6) × 10, so v = 33 km/h (the train is 75 m long)."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Trains",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A train leaves a station at 10:15 a.m. and runs 162 km at an average of 54 km/h. When does it arrive?",
+    "options": [
+      "12:15 p.m.",
+      "1:45 p.m.",
+      "1:15 p.m.",
+      "2:15 p.m."
+    ],
+    "answer": 2,
+    "explanation": "162 ÷ 54 = 3 hours, and 10:15 a.m. + 3 hours = 1:15 p.m."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Trains",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A 120 m train passes a pole in 6 seconds and a 180 m train passes the same pole in 9 seconds. If the two trains run towards each other on parallel tracks, how long do they take to cross each other?",
+    "options": [
+      "7.5 seconds",
+      "15 seconds",
+      "6 seconds",
+      "9 seconds"
+    ],
+    "answer": 0,
+    "explanation": "Each train runs at 20 m/s, so the relative speed is 40 m/s, and the total length 300 m takes 300 ÷ 40 = 7.5 seconds."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Trains",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A train covers each kilometre of track in 48 seconds. What is its speed in km/h?",
+    "options": [
+      "72 km/h",
+      "75 km/h",
+      "80 km/h",
+      "48 km/h"
+    ],
+    "answer": 1,
+    "explanation": "There are 3,600 seconds in an hour, so it covers 3,600 ÷ 48 = 75 km in an hour."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Boats and Streams",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A boat goes downstream at 18 km/h and upstream at 12 km/h. What is its speed in still water?",
+    "options": [
+      "3 km/h",
+      "30 km/h",
+      "15 km/h",
+      "12 km/h"
+    ],
+    "answer": 2,
+    "explanation": "Speed in still water = (downstream + upstream)/2 = (18 + 12)/2 = 15 km/h."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Boats and Streams",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A boat moves at 10 km/h in still water, and the river flows at 2 km/h. How long does it take to go 36 km downstream?",
+    "options": [
+      "4.5 hours",
+      "3 hours",
+      "3.6 hours",
+      "4 hours"
+    ],
+    "answer": 1,
+    "explanation": "Downstream speed = 10 + 2 = 12 km/h, so 36 ÷ 12 = 3 hours."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Boats and Streams",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A man rows three times as fast in still water as the river flows. It takes him 2 hours to row 8 km upstream. How long will he take to row back the 8 km downstream?",
+    "options": [
+      "1 hour",
+      "2 hours",
+      "40 minutes",
+      "1 hour 20 minutes"
+    ],
+    "answer": 0,
+    "explanation": "With current c, upstream speed is 3c − c = 2c = 8/2 = 4 km/h, so c = 2. Downstream speed is 4c = 8 km/h, giving 1 hour."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Boats and Streams",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A boat's speed in still water is 8 km/h and the stream flows at 2 km/h. What is the boat's average speed over a trip downstream and back up to the start?",
+    "options": [
+      "7.5 km/h",
+      "8 km/h",
+      "7 km/h",
+      "6.5 km/h"
+    ],
+    "answer": 0,
+    "explanation": "Downstream 10 km/h and upstream 6 km/h over equal distances: average = 2 × 10 × 6/(10 + 6) = 7.5 km/h."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Boats and Streams",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a river flowing at 2 km/h, a launch takes 2 hours longer to go 48 km upstream than to go 48 km downstream. What is the speed of the launch in still water?",
+    "options": [
+      "12 km/h",
+      "10 km/h",
+      "8 km/h",
+      "14 km/h"
+    ],
+    "answer": 1,
+    "explanation": "48/(b − 2) − 48/(b + 2) = 2 gives 192 = 2(b² − 4), so b² = 100 and b = 10 km/h. Check: 48/8 − 48/12 = 6 − 4 = 2."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Boats and Streams",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A log drifting with the current covers 3 km in 1.5 hours. A boat travels downstream on the same river at 14 km/h. What is the boat's speed upstream?",
+    "options": [
+      "12 km/h",
+      "16 km/h",
+      "10 km/h",
+      "8 km/h"
+    ],
+    "answer": 2,
+    "explanation": "The log moves with the current, so the current is 3 ÷ 1.5 = 2 km/h. Still-water speed = 14 − 2 = 12, and upstream speed = 12 − 2 = 10 km/h."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Boats and Streams",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A ferry that moves at 9 km/h in still water goes 36 km downstream and returns, taking 9 hours for the round trip. What is the speed of the current?",
+    "options": [
+      "2 km/h",
+      "4 km/h",
+      "3 km/h",
+      "1.5 km/h"
+    ],
+    "answer": 2,
+    "explanation": "36/(9 + c) + 36/(9 − c) = 9 gives 648 = 9(81 − c²), so c² = 9 and c = 3 km/h. Check: 36/12 + 36/6 = 3 + 6 = 9."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Boats and Streams",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A boat goes upstream at 7 km/h in a river that flows at 1.5 km/h. What is its speed downstream?",
+    "options": [
+      "8.5 km/h",
+      "9 km/h",
+      "10 km/h",
+      "11.5 km/h"
+    ],
+    "answer": 2,
+    "explanation": "Still-water speed = 7 + 1.5 = 8.5 km/h, so downstream speed = 8.5 + 1.5 = 10 km/h."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Boats and Streams",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A motorboat with a still-water speed of 20 km/h goes downstream for 1 hour 30 minutes on a river flowing at 5 km/h, then turns back. How long does the return trip take?",
+    "options": [
+      "1 hour 30 minutes",
+      "2 hours 30 minutes",
+      "1 hour 52 minutes 30 seconds",
+      "3 hours"
+    ],
+    "answer": 1,
+    "explanation": "Downstream it covers 25 × 1.5 = 37.5 km. Upstream speed is 15 km/h, so it needs 37.5 ÷ 15 = 2.5 hours."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Boats and Streams",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A man rows at 5 km/h in still water. On a river flowing at 1 km/h, he takes 1 hour to row to a point and back. How far away is the point?",
+    "options": [
+      "2.5 km",
+      "2.4 km",
+      "3 km",
+      "2 km"
+    ],
+    "answer": 1,
+    "explanation": "Downstream 6 km/h, upstream 4 km/h: d/6 + d/4 = 1, so 5d/12 = 1 and d = 2.4 km."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Boats and Streams",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A boat goes downstream at 15 km/h and upstream at 9 km/h. Which of these statements is NOT correct?",
+    "options": [
+      "The boat's speed in still water is 12 km/h",
+      "The current flows at 3 km/h",
+      "Rowing 45 km downstream takes 3 hours",
+      "Rowing 27 km upstream takes 2 hours"
+    ],
+    "answer": 3,
+    "explanation": "Still water = (15 + 9)/2 = 12 and current = (15 − 9)/2 = 3 km/h; 45 km downstream takes 45/15 = 3 hours. But 27 km upstream takes 27/9 = 3 hours, not 2."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Races and Circular Tracks",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In a 100 m race, Ajay runs at 10 m/s and Bijay at 8.5 m/s. By how many metres does Ajay win?",
+    "options": [
+      "20 m",
+      "10 m",
+      "12.5 m",
+      "15 m"
+    ],
+    "answer": 3,
+    "explanation": "Ajay finishes in 10 s, when Bijay has run 8.5 × 10 = 85 m, so Ajay wins by 15 m."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Races and Circular Tracks",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The speeds of Sagar and Rohit are in the ratio 6 : 5. In a 300 m race, Sagar gives Rohit a start of 30 m. By how many metres does Sagar win?",
+    "options": [
+      "20 m",
+      "10 m",
+      "30 m",
+      "50 m"
+    ],
+    "answer": 0,
+    "explanation": "While Sagar runs 300 m, Rohit runs 5/6 × 300 = 250 m, reaching 30 + 250 = 280 m. Sagar wins by 20 m."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Races and Circular Tracks",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A runs 1 km in 3 minutes and B runs it in 3 minutes 20 seconds. How much start should A give B so that the race ends in a dead heat?",
+    "options": [
+      "120 m",
+      "100 m",
+      "80 m",
+      "$111\\frac{1}{9}$ m"
+    ],
+    "answer": 1,
+    "explanation": "B's speed is 1,000/200 = 5 m/s. In A's 180 seconds, B runs 900 m, so B needs a 100 m start."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Races and Circular Tracks",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a 400 m race, A beats B by 50 m, and B beats C by 40 m. By how many metres does A beat C?",
+    "options": [
+      "90 m",
+      "80 m",
+      "75 m",
+      "85 m"
+    ],
+    "answer": 3,
+    "explanation": "When A runs 400, B runs 350; when B runs 400, C runs 360, so when B runs 350, C runs 315. A beats C by 400 − 315 = 85 m."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Races and Circular Tracks",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a 100 m race, A can give B a start of 10 m and C a start of 28 m. How much start can B give C in a 100 m race?",
+    "options": [
+      "18 m",
+      "20 m",
+      "22 m",
+      "25 m"
+    ],
+    "answer": 1,
+    "explanation": "When A runs 100, B runs 90 and C runs 72. So when B runs 100, C runs 72 × 100/90 = 80, and B can give C 20 m."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Races and Circular Tracks",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Two cyclists start from the same point on a 360 m circular track and ride in opposite directions at 5 m/s and 7 m/s. After how long do they first meet?",
+    "options": [
+      "180 seconds",
+      "30 seconds",
+      "60 seconds",
+      "36 seconds"
+    ],
+    "answer": 1,
+    "explanation": "In opposite directions they close the gap at 5 + 7 = 12 m/s, so they meet after 360 ÷ 12 = 30 seconds."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Races and Circular Tracks",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two athletes start together from the starting line of a 400 m track and run at 8 m/s and 5 m/s. After how long will they first be together again at the starting line?",
+    "options": [
+      "1 minute 20 seconds",
+      "4 minutes",
+      "6 minutes 40 seconds",
+      "13 minutes 20 seconds"
+    ],
+    "answer": 2,
+    "explanation": "Their lap times are 50 s and 80 s, and the first common multiple is LCM(50, 80) = 400 s = 6 minutes 40 seconds."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Races and Circular Tracks",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two cyclists start from the same point on a 1.6 km circular track and ride in opposite directions at 18 km/h and 12 km/h. How many times do they meet during the first hour?",
+    "options": [
+      "18",
+      "19",
+      "20",
+      "12"
+    ],
+    "answer": 0,
+    "explanation": "They close 30 km in an hour, so they meet every 1.6 km of closing, i.e. every 3.2 minutes. 60 ÷ 3.2 = 18.75, so they meet 18 times."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Races and Circular Tracks",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a 500 m race, Prabin beats Sujan by 50 m. Prabin finishes in 90 seconds. By how many seconds does Prabin beat Sujan?",
+    "options": [
+      "9 seconds",
+      "5 seconds",
+      "10 seconds",
+      "12 seconds"
+    ],
+    "answer": 2,
+    "explanation": "Sujan runs 450 m in 90 s, i.e. 5 m/s, so he needs 100 s for 500 m. Prabin wins by 100 − 90 = 10 seconds."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Races and Circular Tracks",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Over 400 m, Arun takes 50 seconds and Bharat takes 58 seconds. In a race, Bharat starts first and Arun starts 10 seconds later. What is the result?",
+    "options": [
+      "Bharat wins by 2 seconds",
+      "Arun wins by 2 seconds",
+      "Arun wins by 8 seconds",
+      "It is a dead heat"
+    ],
+    "answer": 0,
+    "explanation": "Measured from Bharat's start, Arun finishes at 10 + 50 = 60 s and Bharat at 58 s, so Bharat wins by 2 seconds."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Races and Circular Tracks",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Three runners start together from one point of a 600 m circular track and run in the same direction at 3 m/s, 5 m/s and 7 m/s. After how long are all three together again for the first time?",
+    "options": [
+      "10 minutes",
+      "20 minutes",
+      "5 minutes",
+      "2 minutes 30 seconds"
+    ],
+    "answer": 2,
+    "explanation": "Each faster runner gains 2 m/s on the next, so each pair meets every 600 ÷ 2 = 300 s. All three meet first after 300 s = 5 minutes."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Calendar and Clock",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "What is the angle between the hour hand and the minute hand of a clock at 2:15?",
+    "options": [
+      "30 degrees",
+      "22.5 degrees",
+      "15 degrees",
+      "37.5 degrees"
+    ],
+    "answer": 1,
+    "explanation": "The hour hand is at 60 + 15 × 0.5 = 67.5° and the minute hand at 90°, so the angle is 22.5°."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Calendar and Clock",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "When, for the first time after 2 o'clock, are the hands of a clock at right angles?",
+    "options": [
+      "$10\\frac{10}{11}$ minutes past 2",
+      "30 minutes past 2",
+      "25 minutes past 2",
+      "$27\\frac{3}{11}$ minutes past 2"
+    ],
+    "answer": 3,
+    "explanation": "The minute hand gains 5.5° a minute on the hour hand, which starts 60° ahead. It must get 90° ahead, gaining 150°: $150 \\div 5.5 = 27\\frac{3}{11}$ minutes."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Calendar and Clock",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A clock gains 5 minutes for every hour of correct time. It is set right at 6 a.m. Later the same day it shows 7 p.m. What is the correct time then?",
+    "options": [
+      "5:55 p.m.",
+      "6:05 p.m.",
+      "6 p.m.",
+      "6:30 p.m."
+    ],
+    "answer": 2,
+    "explanation": "The clock shows 65 minutes for every 60 real minutes. It has shown 13 hours = 780 minutes, so 780 × 60/65 = 720 real minutes = 12 hours have passed: 6 p.m."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Calendar and Clock",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A wall clock loses 10 minutes every day. It is set right at noon on Monday. What time will it show at the real noon on the following Thursday?",
+    "options": [
+      "12:30 p.m.",
+      "11:30 a.m.",
+      "11:40 a.m.",
+      "11:20 a.m."
+    ],
+    "answer": 1,
+    "explanation": "From Monday noon to Thursday noon is 3 days, so it loses 30 minutes and shows 11:30 a.m."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Calendar and Clock",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Today is Wednesday. What day of the week will it be 100 days from today?",
+    "options": [
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Tuesday"
+    ],
+    "answer": 1,
+    "explanation": "100 = 14 × 7 + 2, so the day moves 2 places on from Wednesday: Friday."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Calendar and Clock",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A run of 100 consecutive years contains 24 leap years. How many odd days (days left over after complete weeks) are there in these 100 years?",
+    "options": [
+      "3",
+      "5",
+      "4",
+      "6"
+    ],
+    "answer": 1,
+    "explanation": "76 ordinary years give 76 odd days and 24 leap years give 48, total 124. 124 = 17 × 7 + 5, so 5 odd days."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Calendar and Clock",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The calendar of 2023 (1 January was a Sunday) can be used again, date for date, in which later year?",
+    "options": [
+      "2034",
+      "2029",
+      "2028",
+      "2035"
+    ],
+    "answer": 0,
+    "explanation": "An ordinary year moves the weekday on by 1 and a leap year by 2. From 2023 the shifts add 1+2+1+1+1+2+1+1+1+2+1 = 14 by 1 January 2034, a multiple of 7, and 2034 is not a leap year, so it repeats 2023."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Calendar and Clock",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Through how many degrees does the hour hand of a clock turn in 20 minutes?",
+    "options": [
+      "120 degrees",
+      "20 degrees",
+      "5 degrees",
+      "10 degrees"
+    ],
+    "answer": 3,
+    "explanation": "The hour hand turns 30° in 60 minutes, i.e. 0.5° a minute, so 20 × 0.5 = 10°."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Calendar and Clock",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "How many times in a full day of 24 hours do the hands of a clock lie in one straight line, counting both when they overlap and when they point in opposite directions?",
+    "options": [
+      "22",
+      "24",
+      "44",
+      "48"
+    ],
+    "answer": 2,
+    "explanation": "In 12 hours the minute hand gains 11 full turns on the hour hand, i.e. 22 half-turns, so the hands are in a line 22 times; in 24 hours that is 44 times."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Calendar and Clock",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "At what time between 7 and 8 o'clock do the hands of a clock point in exactly opposite directions?",
+    "options": [
+      "5 minutes past 7",
+      "$38\\frac{2}{11}$ minutes past 7",
+      "$21\\frac{9}{11}$ minutes past 7",
+      "$5\\frac{5}{11}$ minutes past 7"
+    ],
+    "answer": 3,
+    "explanation": "At 7:00 the hour hand is 210° ahead. The gap must shrink to 180°, a gain of 30° at 5.5° a minute: $30 \\div 5.5 = 5\\frac{5}{11}$ minutes."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Calendar and Clock",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The 1st of a 31-day month is a Tuesday. On which day of the week does the 31st fall?",
+    "options": [
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday"
+    ],
+    "answer": 2,
+    "explanation": "The 31st is 30 days after the 1st, and 30 = 4 × 7 + 2, so it is 2 days after Tuesday: Thursday."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Workplace Rates",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "An office printer prints 24 pages a minute. How long does it take to print 1,800 pages?",
+    "options": [
+      "45 minutes",
+      "1 hour 30 minutes",
+      "1 hour 15 minutes",
+      "1 hour 5 minutes"
+    ],
+    "answer": 2,
+    "explanation": "1,800 ÷ 24 = 75 minutes = 1 hour 15 minutes."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Workplace Rates",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A 1.5 GB file is downloaded over a steady 100 Mbps (megabits per second) connection. Taking 1 GB = 1,000 MB and 1 byte = 8 bits, how long does the download take?",
+    "options": [
+      "15 seconds",
+      "2 minutes",
+      "16 minutes",
+      "20 minutes"
+    ],
+    "answer": 1,
+    "explanation": "100 megabits per second = 12.5 megabytes per second. 1,500 MB ÷ 12.5 = 120 seconds = 2 minutes."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Workplace Rates",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A machine makes 48 units an hour. The factory runs three 8-hour shifts a day, and the machine stands idle for a 30-minute break in each shift. How many units does it make in a day?",
+    "options": [
+      "1,080",
+      "1,152",
+      "1,008",
+      "360"
+    ],
+    "answer": 0,
+    "explanation": "Each shift has 7.5 working hours, so 48 × 7.5 = 360 units a shift and 360 × 3 = 1,080 a day."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Workplace Rates",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A car runs 15 km on a litre of petrol. Petrol costs Rs. 170 a litre. What is the fuel cost of a 360 km trip?",
+    "options": [
+      "Rs. 4,080",
+      "Rs. 3,400",
+      "Rs. 4,250",
+      "Rs. 5,100"
+    ],
+    "answer": 0,
+    "explanation": "The trip needs 360 ÷ 15 = 24 litres, costing 24 × 170 = Rs. 4,080."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Workplace Rates",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A van runs 12 km per litre in the city and 16 km per litre on the highway. On one trip it covers 96 km in the city and 192 km on the highway. What was its overall mileage for the trip?",
+    "options": [
+      "14 km per litre",
+      "14.4 km per litre",
+      "14.8 km per litre",
+      "13.6 km per litre"
+    ],
+    "answer": 1,
+    "explanation": "Fuel used = 96/12 + 192/16 = 8 + 12 = 20 litres for 288 km, so 288 ÷ 20 = 14.4 km per litre."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Workplace Rates",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Printer A prints 3,000 pages in 50 minutes and printer B prints 3,000 pages in 75 minutes. How many pages do the two print together in 12 minutes?",
+    "options": [
+      "1,000",
+      "1,440",
+      "720",
+      "1,200"
+    ],
+    "answer": 3,
+    "explanation": "A prints 60 pages a minute and B 40, so together 100 a minute and 1,200 pages in 12 minutes."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Workplace Rates",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A data-entry operator types 45 words a minute and must enter a document of 8,100 words. She takes a 10-minute break after every 50 minutes of typing. How long does she take from start to finish?",
+    "options": [
+      "3 hours",
+      "3 hours 30 minutes",
+      "3 hours 40 minutes",
+      "3 hours 36 minutes"
+    ],
+    "answer": 1,
+    "explanation": "Typing needs 8,100 ÷ 45 = 180 minutes. She takes breaks after 50, 100 and 150 minutes of typing, adding 30 minutes, so 210 minutes = 3 hours 30 minutes."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Workplace Rates",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Six identical machines fill 1,440 bottles in 4 hours. How many bottles will 9 such machines fill in 5 hours?",
+    "options": [
+      "2,160",
+      "1,800",
+      "2,700",
+      "3,600"
+    ],
+    "answer": 2,
+    "explanation": "One machine fills 1,440 ÷ (6 × 4) = 60 bottles an hour, so 9 machines in 5 hours fill 9 × 5 × 60 = 2,700."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Workplace Rates",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A call-centre agent works a 7.5-hour shift that includes 1.5 hours of breaks. Each call takes 4 minutes of talk plus 1 minute of note-taking. How many calls can she complete in one shift?",
+    "options": [
+      "90",
+      "96",
+      "60",
+      "72"
+    ],
+    "answer": 3,
+    "explanation": "Working time is 6 hours = 360 minutes, and each call takes 5 minutes, so 360 ÷ 5 = 72 calls."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Workplace Rates",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A machine produces 500 parts an hour, and 4% of them are rejected. How many hours does it need to produce 7,200 good parts?",
+    "options": [
+      "14.4 hours",
+      "16 hours",
+      "14 hours",
+      "15 hours"
+    ],
+    "answer": 3,
+    "explanation": "Good parts per hour = 96% of 500 = 480, so 7,200 ÷ 480 = 15 hours."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Workplace Rates",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A motorbike runs 45 km per litre and its tank holds 9 litres. Its rider travels 30 km to the office and 30 km back each working day. For how many complete working days does a full tank last?",
+    "options": [
+      "7",
+      "13",
+      "6",
+      "5"
+    ],
+    "answer": 2,
+    "explanation": "A full tank gives 45 × 9 = 405 km, and each day uses 60 km. 405 ÷ 60 = 6.75, so it lasts 6 complete days."
+  }
+]

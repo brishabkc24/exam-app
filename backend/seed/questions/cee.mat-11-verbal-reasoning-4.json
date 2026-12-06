@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "mat",
+    "topic": "Analogy",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Rickets is to vitamin D as goitre is to",
+    "options": [
+      "Iron",
+      "Calcium",
+      "Iodine",
+      "Vitamin A"
+    ],
+    "answer": 2,
+    "explanation": "Rickets is caused by a lack of vitamin D, and goitre (swelling of the thyroid) by a lack of iodine."
+  },
+  {
+    "subject": "mat",
+    "topic": "Analogy",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Pepsin is to proteins as lipase is to",
+    "options": [
+      "Nucleic acids",
+      "Cellulose",
+      "Starch",
+      "Fats"
+    ],
+    "answer": 3,
+    "explanation": "Pepsin is the enzyme that digests proteins; lipase is the enzyme that digests fats."
+  },
+  {
+    "subject": "mat",
+    "topic": "Analogy",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Gastritis is to stomach as rhinitis is to",
+    "options": [
+      "Ear",
+      "Skin",
+      "Nose",
+      "Throat"
+    ],
+    "answer": 2,
+    "explanation": "Gastritis is inflammation of the stomach lining; rhinitis is inflammation of the lining of the nose."
+  },
+  {
+    "subject": "mat",
+    "topic": "Analogy",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Xylem is to water as phloem is to",
+    "options": [
+      "Water",
+      "Food made in the leaves",
+      "Mineral salts",
+      "Oxygen"
+    ],
+    "answer": 1,
+    "explanation": "Xylem carries water (with dissolved minerals) up from the roots; phloem carries food made in the leaves to other parts."
+  },
+  {
+    "subject": "mat",
+    "topic": "Analogy",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Ohm is to resistance as henry is to",
+    "options": [
+      "Inductance",
+      "Capacitance",
+      "Magnetic flux",
+      "Conductance"
+    ],
+    "answer": 0,
+    "explanation": "The ohm is the SI unit of resistance; the henry is the SI unit of inductance (capacitance is in farads, flux in webers, conductance in siemens)."
+  },
+  {
+    "subject": "mat",
+    "topic": "Analogy",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "BDF is related to 12. In the same way, GIK is related to",
+    "options": [
+      "26",
+      "27",
+      "24",
+      "30"
+    ],
+    "answer": 1,
+    "explanation": "The number is the sum of the alphabet positions: B + D + F = 2 + 4 + 6 = 12, so G + I + K = 7 + 9 + 11 = 27."
+  },
+  {
+    "subject": "mat",
+    "topic": "Analogy",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "JUMP is to KTNO as WIND is to",
+    "options": [
+      "XJOE",
+      "XHOE",
+      "XHOC",
+      "VHMC"
+    ],
+    "answer": 2,
+    "explanation": "The 1st and 3rd letters move one place forward and the 2nd and 4th move one place back: J→K, U→T, M→N, P→O. So W→X, I→H, N→O, D→C, giving XHOC."
+  },
+  {
+    "subject": "mat",
+    "topic": "Analogy",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The pairs 2 : 12 and 3 : 31 follow the same rule. By that rule, 5 is related to",
+    "options": [
+      "131",
+      "133",
+      "129",
+      "125"
+    ],
+    "answer": 2,
+    "explanation": "Each second number is the cube of the first plus 4: $2^3 + 4 = 12$, $3^3 + 4 = 31$, so $5^3 + 4 = 129$."
+  },
+  {
+    "subject": "mat",
+    "topic": "Analogy",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "B is related to 25 and H is related to 19 by the same rule. By that rule, M is related to",
+    "options": [
+      "12",
+      "14",
+      "13",
+      "15"
+    ],
+    "answer": 1,
+    "explanation": "The number is the letter's position counted from Z backwards (27 minus its usual position): B = 27 − 2 = 25, H = 27 − 8 = 19, so M = 27 − 13 = 14."
+  },
+  {
+    "subject": "mat",
+    "topic": "Odd One Out",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which disease is the odd one out: cholera, typhoid, tuberculosis, measles?",
+    "options": [
+      "Measles",
+      "Cholera",
+      "Tuberculosis",
+      "Typhoid"
+    ],
+    "answer": 0,
+    "explanation": "Cholera, typhoid and tuberculosis are caused by bacteria; measles is caused by a virus."
+  },
+  {
+    "subject": "mat",
+    "topic": "Odd One Out",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Pick the odd one out: lithium, sodium, potassium, calcium.",
+    "options": [
+      "Potassium",
+      "Sodium",
+      "Calcium",
+      "Lithium"
+    ],
+    "answer": 2,
+    "explanation": "Lithium, sodium and potassium are alkali metals of group 1; calcium is an alkaline earth metal of group 2."
+  },
+  {
+    "subject": "mat",
+    "topic": "Odd One Out",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Three of these pairs link an organ with its basic functional unit. Which pair does not?",
+    "options": [
+      "Heart : Aorta",
+      "Brain : Neuron",
+      "Lung : Alveolus",
+      "Kidney : Nephron"
+    ],
+    "answer": 0,
+    "explanation": "The nephron, alveolus and neuron are the working units of the kidney, lung and brain; the aorta is only a blood vessel leaving the heart."
+  },
+  {
+    "subject": "mat",
+    "topic": "Odd One Out",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Find the odd pair: Pen : Write, Knife : Cut, Spade : Dig, Needle : Thread.",
+    "options": [
+      "Pen : Write",
+      "Spade : Dig",
+      "Knife : Cut",
+      "Needle : Thread"
+    ],
+    "answer": 3,
+    "explanation": "In the other pairs the second word is the action the tool does; thread is a material used with a needle, not its action (that would be 'sew')."
+  },
+  {
+    "subject": "mat",
+    "topic": "Odd One Out",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Three of the letter groups BCE, FGI, KLN and PRS are formed in the same way. Which one is different?",
+    "options": [
+      "PRS",
+      "FGI",
+      "KLN",
+      "BCE"
+    ],
+    "answer": 0,
+    "explanation": "In BCE, FGI and KLN the steps are +1 then +2; in PRS they are +2 then +1."
+  },
+  {
+    "subject": "mat",
+    "topic": "Odd One Out",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In three of the groups BKY, DRW, FPU and HOR, the first and last letters are opposite letters of the alphabet (like A and Z). Which group breaks this rule?",
+    "options": [
+      "DRW",
+      "FPU",
+      "HOR",
+      "BKY"
+    ],
+    "answer": 2,
+    "explanation": "B–Y, D–W and F–U are opposite pairs (positions adding to 27), but the opposite of H is S, not R."
+  },
+  {
+    "subject": "mat",
+    "topic": "Odd One Out",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of these is the odd one out: stethoscope, sphygmomanometer, thermometer, scalpel?",
+    "options": [
+      "Thermometer",
+      "Stethoscope",
+      "Scalpel",
+      "Sphygmomanometer"
+    ],
+    "answer": 2,
+    "explanation": "The stethoscope, sphygmomanometer and thermometer are used to examine or measure a patient; the scalpel is a cutting tool used in surgery."
+  },
+  {
+    "subject": "mat",
+    "topic": "Odd One Out",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Three of the words BEGIN, FIRST, BELOW and PLANT share a feature of their letters that the fourth does not. Which is the fourth?",
+    "options": [
+      "FIRST",
+      "PLANT",
+      "BELOW",
+      "BEGIN"
+    ],
+    "answer": 1,
+    "explanation": "In BEGIN, FIRST and BELOW the letters already stand in alphabetical order (B, E, G, I, N and so on); in PLANT they do not, since L comes before P."
+  },
+  {
+    "subject": "mat",
+    "topic": "Odd One Out",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Find the odd one out: B4, E25, G49, J90.",
+    "options": [
+      "E25",
+      "B4",
+      "G49",
+      "J90"
+    ],
+    "answer": 3,
+    "explanation": "Each number should be the square of the letter's position: B = 2 gives 4, E = 5 gives 25, G = 7 gives 49, but J = 10 should give 100, not 90."
+  },
+  {
+    "subject": "mat",
+    "topic": "Coding-Decoding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a code, the 1st letter of a word moves 1 place forward in the alphabet, the 2nd letter 2 places, the 3rd letter 3 places, and so on. A word coded this way reads OGUZJ. What is the word?",
+    "options": [
+      "NERDS",
+      "NEVER",
+      "MERGE",
+      "NERVE"
+    ],
+    "answer": 3,
+    "explanation": "Move each letter back by its place: O−1 = N, G−2 = E, U−3 = R, Z−4 = V, J−5 = E, giving NERVE."
+  },
+  {
+    "subject": "mat",
+    "topic": "Coding-Decoding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a code, GLAND is written as WMZOT. How is BLOOD written in that code?",
+    "options": [
+      "WLLPY",
+      "WLLOY",
+      "XLLOY",
+      "YOLLW"
+    ],
+    "answer": 1,
+    "explanation": "Each letter is replaced by its opposite letter (A↔Z, B↔Y, …) and the result is written backwards: GLAND → TOZMW → WMZOT. BLOOD → YOLLW → WLLOY."
+  },
+  {
+    "subject": "mat",
+    "topic": "Coding-Decoding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a code, the value of a word is the product of the alphabet positions of its letters, so BAD = 2 × 1 × 4 = 8. What is the value of FED?",
+    "options": [
+      "150",
+      "100",
+      "120",
+      "15"
+    ],
+    "answer": 2,
+    "explanation": "F = 6, E = 5 and D = 4, so FED = 6 × 5 × 4 = 120."
+  },
+  {
+    "subject": "mat",
+    "topic": "Coding-Decoding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a code language, 'lo pi ra' means 'take your medicine', 'ra nu ka' means 'medicine cures fever' and 'pi ka so' means 'your fever rises'. What does 'so' mean?",
+    "options": [
+      "rises",
+      "take",
+      "fever",
+      "your"
+    ],
+    "answer": 0,
+    "explanation": "'ra' = medicine (sentences 1 and 2), 'pi' = your (1 and 3) and 'ka' = fever (2 and 3). The word left in sentence 3 is 'so', so it means 'rises'."
+  },
+  {
+    "subject": "mat",
+    "topic": "Coding-Decoding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Letters are coded as follows: K = 2, M = 5, P = @, R = 7, T = #, E = 4, U = 9, A = %. Conditions: (i) if the first letter is a vowel and the last letter is a consonant, the codes of the first and last letters are interchanged; (ii) if the first and last letters are both consonants, both are coded as the symbol §. What is the code for EKMPR?",
+    "options": [
+      "425@7",
+      "§25@§",
+      "7254@",
+      "725@4"
+    ],
+    "answer": 3,
+    "explanation": "E is a vowel and R a consonant, so condition (i) applies: the plain codes 4 2 5 @ 7 become 7 2 5 @ 4 after the first and last codes swap."
+  },
+  {
+    "subject": "mat",
+    "topic": "Coding-Decoding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If doctor is called nurse, nurse is called patient, patient is called medicine, medicine is called hospital and hospital is called ward, then where is a sick person admitted for treatment?",
+    "options": [
+      "Medicine",
+      "Hospital",
+      "Ward",
+      "Nurse"
+    ],
+    "answer": 2,
+    "explanation": "A sick person is admitted to a hospital, and in this language a hospital is called 'ward'."
+  },
+  {
+    "subject": "mat",
+    "topic": "Coding-Decoding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a code, each letter of a word is replaced by the letter two places before it in the alphabet, and then the first and last letters of the result change places. How is SPINE written in this code?",
+    "options": [
+      "QNGLC",
+      "CNLGQ",
+      "CNGLQ",
+      "GRKPU"
+    ],
+    "answer": 2,
+    "explanation": "S, P, I, N, E become Q, N, G, L, C; swapping the first and last gives CNGLQ."
+  },
+  {
+    "subject": "mat",
+    "topic": "Coding-Decoding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In a code, every letter is given twice its alphabet position (A = 2, B = 4, C = 6, and so on). What is the total for the word HEAL?",
+    "options": [
+      "26",
+      "54",
+      "50",
+      "52"
+    ],
+    "answer": 3,
+    "explanation": "H = 16, E = 10, A = 2 and L = 24, and 16 + 10 + 2 + 24 = 52."
+  },
+  {
+    "subject": "mat",
+    "topic": "Coding-Decoding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a code, each letter is replaced by its partner in the reversed alphabet (A with Z, B with Y, C with X, and so on). A message reads SVZIG. What is the word?",
+    "options": [
+      "HATER",
+      "HEART",
+      "EARTH",
+      "HEARD"
+    ],
+    "answer": 1,
+    "explanation": "S↔H, V↔E, Z↔A, I↔R and G↔T, so SVZIG stands for HEART."
+  },
+  {
+    "subject": "mat",
+    "topic": "Coding-Decoding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If GOLD is written as 8-16-13-5, how is SILVER written in that code?",
+    "options": [
+      "20-10-13-23-6-19",
+      "21-11-14-24-7-20",
+      "20-10-13-22-6-19",
+      "19-9-12-22-5-18"
+    ],
+    "answer": 0,
+    "explanation": "Each letter is written as its alphabet position plus 1 (G = 7 → 8). SILVER = 19, 9, 12, 22, 5, 18, so it becomes 20-10-13-23-6-19."
+  },
+  {
+    "subject": "mat",
+    "topic": "Alphabet Test",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In the English alphabet, how many letters lie between the 7th letter from the left and the 5th letter from the right?",
+    "options": [
+      "12",
+      "14",
+      "13",
+      "15"
+    ],
+    "answer": 1,
+    "explanation": "The 7th letter from the left is G (7) and the 5th from the right is V (22). Letters between them: 22 − 7 − 1 = 14."
+  },
+  {
+    "subject": "mat",
+    "topic": "Alphabet Test",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of these words cannot be made from the letters of DETERMINATION, using each letter no more often than it appears there?",
+    "options": [
+      "MENTOR",
+      "DORMANT",
+      "TERMINATED",
+      "MONITOR"
+    ],
+    "answer": 3,
+    "explanation": "DETERMINATION has only one O, but MONITOR needs two O's. The other three words fit within its letters."
+  },
+  {
+    "subject": "mat",
+    "topic": "Alphabet Test",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If the words Medicine, Medal, Meditate, Media and Medium are arranged as in a dictionary, which word comes fourth?",
+    "options": [
+      "Medium",
+      "Medicine",
+      "Media",
+      "Meditate"
+    ],
+    "answer": 3,
+    "explanation": "The order is Medal, Media, Medicine, Meditate, Medium (after MED the letters A, I‑A, I‑C, I‑T, I‑U decide), so Meditate is fourth."
+  },
+  {
+    "subject": "mat",
+    "topic": "Alphabet Test",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The letters of the word GLIMPSE are rearranged in alphabetical order. How many letters stay in the same position as before?",
+    "options": [
+      "1",
+      "0",
+      "3",
+      "2"
+    ],
+    "answer": 0,
+    "explanation": "In alphabetical order the letters read E, G, I, L, M, P, S. Comparing with G, L, I, M, P, S, E, only I (3rd place) is unchanged."
+  },
+  {
+    "subject": "mat",
+    "topic": "Alphabet Test",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Every second letter of the English alphabet, starting from B (B, D, F, …), is removed. Which letter is 10th in what remains?",
+    "options": [
+      "T",
+      "R",
+      "U",
+      "S"
+    ],
+    "answer": 3,
+    "explanation": "What remains is A, C, E, G, I, K, M, O, Q, S, …; the 10th of these is S, the 19th letter of the alphabet."
+  },
+  {
+    "subject": "mat",
+    "topic": "Alphabet Test",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The first half of the English alphabet (A to M) is written in reverse order, followed by the second half (N to Z) in its usual order. Which letter is 8th to the left of the 18th letter from the left?",
+    "options": [
+      "D",
+      "C",
+      "J",
+      "E"
+    ],
+    "answer": 0,
+    "explanation": "The new order starts M, L, K, J, I, H, G, F, E, D, …, then N, O, P, Q, R. The 8th letter to the left of the 18th is the 10th, which is D."
+  },
+  {
+    "subject": "mat",
+    "topic": "Alphabet Test",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "All the vowels are removed from the word PLASMODIUM, and the remaining letters are written in reverse order. Which letter is third from the left?",
+    "options": [
+      "D",
+      "M",
+      "L",
+      "S"
+    ],
+    "answer": 1,
+    "explanation": "Without vowels PLASMODIUM leaves P, L, S, M, D, M. Reversed this is M, D, M, S, L, P, so the third letter is M."
+  },
+  {
+    "subject": "mat",
+    "topic": "Alphabet Test",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A meaningful English word is formed by using the 2nd, 4th, 5th and 10th letters of the word CHROMOSOME, each once. What is the last letter of that word?",
+    "options": [
+      "O",
+      "E",
+      "M",
+      "H"
+    ],
+    "answer": 1,
+    "explanation": "The letters are H, O, M and E, which form HOME, so the last letter is E."
+  },
+  {
+    "subject": "mat",
+    "topic": "Alphabet Test",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which letter of the English alphabet is 7th to the right of the letter that is 10th to the left of T?",
+    "options": [
+      "R",
+      "Q",
+      "D",
+      "P"
+    ],
+    "answer": 1,
+    "explanation": "T is the 20th letter. Ten to its left is the 10th letter, J; seven to the right of J is the 17th letter, Q."
+  },
+  {
+    "subject": "mat",
+    "topic": "Letter Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Find the next letter in the series: D, G, K, P, ?",
+    "options": [
+      "V",
+      "T",
+      "U",
+      "W"
+    ],
+    "answer": 0,
+    "explanation": "The gaps grow by one each time: +3, +4, +5, so the next step is +6. P (16) + 6 = 22, which is V."
+  },
+  {
+    "subject": "mat",
+    "topic": "Letter Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Find the next term: B2D, E5G, H8J, ?",
+    "options": [
+      "J11L",
+      "K11L",
+      "K10M",
+      "K11M"
+    ],
+    "answer": 3,
+    "explanation": "The first letter moves 3 places each time (B, E, H, K), the number is that letter's position, and the last letter is two places after the first. So K, 11, M."
+  },
+  {
+    "subject": "mat",
+    "topic": "Letter Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which pair comes next? AY, CV, FS, JP, ?",
+    "options": [
+      "NM",
+      "OL",
+      "OM",
+      "PM"
+    ],
+    "answer": 2,
+    "explanation": "First letters: A, C, F, J move +2, +3, +4, so next is +5: O. Second letters: Y, V, S, P move −3 each time, so next is M."
+  },
+  {
+    "subject": "mat",
+    "topic": "Letter Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "What comes next in the series Z1A, X2C, V3E, ?",
+    "options": [
+      "T4F",
+      "T4G",
+      "S4G",
+      "U4G"
+    ],
+    "answer": 1,
+    "explanation": "The first letter goes back 2 each time (Z, X, V, T), the number goes up by 1, and the last letter goes forward 2 (A, C, E, G)."
+  },
+  {
+    "subject": "mat",
+    "topic": "Letter Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "One term of the series DW, FU, HS, JR, LO is wrong. Which one?",
+    "options": [
+      "FU",
+      "LO",
+      "HS",
+      "JR"
+    ],
+    "answer": 3,
+    "explanation": "The first letters go +2 (D, F, H, J, L) and the second letters go −2 (W, U, S, Q, O). The fourth term should be JQ, so JR is wrong."
+  },
+  {
+    "subject": "mat",
+    "topic": "Letter Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which letters, filled into the blanks in order, complete the series? m n _ o m _ n o _ n n o",
+    "options": [
+      "nmn",
+      "nno",
+      "nnm",
+      "mnn"
+    ],
+    "answer": 2,
+    "explanation": "The block 'm n n o' repeats three times: m n n o | m n n o | m n n o. The blanks are n, n and m."
+  },
+  {
+    "subject": "mat",
+    "topic": "Letter Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Find the next term: 2A, 6C, 12F, 20J, ?",
+    "options": [
+      "30O",
+      "30P",
+      "28O",
+      "30N"
+    ],
+    "answer": 0,
+    "explanation": "The numbers are 1×2, 2×3, 3×4, 4×5, so next is 5×6 = 30. The letter positions 1, 3, 6, 10 rise by 2, 3, 4, so next is 15, the letter O."
+  },
+  {
+    "subject": "mat",
+    "topic": "Letter Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which group comes next? CEG, DGJ, EIM, ?",
+    "options": [
+      "FJO",
+      "GKP",
+      "FKP",
+      "FKO"
+    ],
+    "answer": 2,
+    "explanation": "The first letter moves one place each time (C, D, E, F). Inside the groups the gaps are 2, then 3, then 4, so the next group has gaps of 5: F, K, P."
+  },
+  {
+    "subject": "mat",
+    "topic": "Blood Relations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Arjun and his wife Bhawana have two children, a son Chirag and a daughter Diya. Diya is married to Eshan, and they have a son, Farhan. Chirag's wife is Gauri. How is Gauri related to Farhan?",
+    "options": [
+      "Maternal aunt (wife of his mother's brother)",
+      "Grandmother",
+      "Paternal aunt (his father's sister)",
+      "Cousin"
+    ],
+    "answer": 0,
+    "explanation": "Farhan's mother is Diya, and Chirag is Diya's brother, so Chirag is Farhan's maternal uncle and his wife Gauri is Farhan's maternal aunt."
+  },
+  {
+    "subject": "mat",
+    "topic": "Blood Relations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a code, 'A × B' means A is the brother of B, 'A − B' means A is the son of B and 'A ÷ B' means A is the wife of B. If K × L − M ÷ N, how is N related to K?",
+    "options": [
+      "Brother",
+      "Uncle",
+      "Grandfather",
+      "Father"
+    ],
+    "answer": 3,
+    "explanation": "M is the wife of N, and L is the son of M, so N is L's father. K is L's brother, so N is also K's father."
+  },
+  {
+    "subject": "mat",
+    "topic": "Blood Relations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a code, 'A @ B' means A is the daughter of B, 'A # B' means A is the father of B, 'A § B' means A is the husband of B and 'A & B' means A is the sister of B. Which expression shows that R is the paternal aunt of T?",
+    "options": [
+      "T # X & R",
+      "R @ X # T",
+      "R & X @ T",
+      "R & X # T"
+    ],
+    "answer": 3,
+    "explanation": "R & X # T says R is the sister of X and X is the father of T, so R is T's father's sister. R @ X # T makes R T's sister, T # X & R makes R a child of T, and R & X @ T makes R T's daughter."
+  },
+  {
+    "subject": "mat",
+    "topic": "Blood Relations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Pointing to a woman, Nabin says, \"She is the mother of my paternal grandfather's only grandson.\" How is the woman related to Nabin?",
+    "options": [
+      "Grandmother",
+      "Mother",
+      "Aunt",
+      "Sister"
+    ],
+    "answer": 1,
+    "explanation": "Nabin, a male, is himself a grandson of his paternal grandfather; since that grandfather has only one grandson, it is Nabin. So the woman is Nabin's mother."
+  },
+  {
+    "subject": "mat",
+    "topic": "Blood Relations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "How is Reena related to her husband's brother's wife's only son?",
+    "options": [
+      "Mother",
+      "Aunt",
+      "Grandmother",
+      "Cousin"
+    ],
+    "answer": 1,
+    "explanation": "Her husband's brother's wife's son is the son of her husband's brother, that is, her nephew. So Reena is his aunt (his father's brother's wife)."
+  },
+  {
+    "subject": "mat",
+    "topic": "Blood Relations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A family has six members, K, L, M, N, O and Q. K and L are a married couple, and L is the husband. M is the only son of K and L, and N is M's wife. O and Q are the children of M and N; O is a girl and Q is a boy. How many female members does the family have?",
+    "options": [
+      "4",
+      "3",
+      "1",
+      "2"
+    ],
+    "answer": 1,
+    "explanation": "The females are K (L's wife), N (M's wife) and O (a girl). L, M and Q are male, so there are 3 females."
+  },
+  {
+    "subject": "mat",
+    "topic": "Blood Relations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Atit's father has only one brother, Bijay. Bijay's wife is Elina. How is Elina related to Atit?",
+    "options": [
+      "Mother",
+      "Maternal aunt (his mother's sister)",
+      "Sister-in-law",
+      "Aunt (wife of his father's brother)"
+    ],
+    "answer": 3,
+    "explanation": "Bijay is Atit's paternal uncle, so Bijay's wife Elina is Atit's aunt on his father's side."
+  },
+  {
+    "subject": "mat",
+    "topic": "Blood Relations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "X is the mother of Y. Y is the sister of Z, and Z is the husband of W. Which of these is definitely true?",
+    "options": [
+      "Z is the son-in-law of X",
+      "W is the daughter-in-law of X",
+      "Y is the daughter of W",
+      "X is the mother-in-law of Y"
+    ],
+    "answer": 1,
+    "explanation": "Z is Y's brother, so Z is X's son. W is Z's wife, so W is X's daughter-in-law."
+  },
+  {
+    "subject": "mat",
+    "topic": "Blood Relations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Pointing to a boy, Meena says, \"He is the son of the only son of my father's father.\" How is the boy related to Meena?",
+    "options": [
+      "Brother",
+      "Cousin",
+      "Nephew",
+      "Son"
+    ],
+    "answer": 0,
+    "explanation": "The only son of Meena's father's father is Meena's father himself. The boy is her father's son, so he is Meena's brother."
+  },
+  {
+    "subject": "mat",
+    "topic": "Direction Sense",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Nirmal walks 12 m towards the south, turns left and walks 9 m, then turns left again and walks 24 m. How far is he from his starting point in a straight line?",
+    "options": [
+      "45 m",
+      "21 m",
+      "12 m",
+      "15 m"
+    ],
+    "answer": 3,
+    "explanation": "He ends 9 m east and 24 − 12 = 12 m north of the start. Distance = $\\sqrt{9^2 + 12^2} = 15$ m."
+  },
+  {
+    "subject": "mat",
+    "topic": "Direction Sense",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Soon after sunrise, Puja and Ritu stand back to back. Puja's shadow falls straight in front of her. Which direction is Ritu facing?",
+    "options": [
+      "West",
+      "North",
+      "East",
+      "South"
+    ],
+    "answer": 2,
+    "explanation": "After sunrise the sun is in the east, so shadows point west. Puja's shadow is in front of her, so she faces west, and Ritu, back to back with her, faces east."
+  },
+  {
+    "subject": "mat",
+    "topic": "Direction Sense",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Just before sunset, Hari walks straight towards the tip of his own shadow. He then turns left, then turns left again, and then turns right. Which direction is he facing now?",
+    "options": [
+      "South",
+      "West",
+      "East",
+      "North"
+    ],
+    "answer": 3,
+    "explanation": "Before sunset the sun is in the west, so his shadow points east and he is walking east. Left turns take him to north and then west; a right turn then gives north."
+  },
+  {
+    "subject": "mat",
+    "topic": "Direction Sense",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A drone flies 5 km north, then 8 km west, then 11 km south and finally 16 km east. How far is it from its starting point, and in which direction?",
+    "options": [
+      "14 km south-east",
+      "10 km south-west",
+      "10 km north-east",
+      "10 km south-east"
+    ],
+    "answer": 3,
+    "explanation": "Net east = 16 − 8 = 8 km and net south = 11 − 5 = 6 km, so the drone is $\\sqrt{8^2 + 6^2} = 10$ km to the south-east."
+  },
+  {
+    "subject": "mat",
+    "topic": "Direction Sense",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A girl is facing north-east. She turns through 270° anticlockwise. Which direction is she facing now?",
+    "options": [
+      "North-west",
+      "North",
+      "South-west",
+      "South-east"
+    ],
+    "answer": 3,
+    "explanation": "Turning 270° anticlockwise is the same as turning 90° clockwise, and 90° clockwise from north-east is south-east."
+  },
+  {
+    "subject": "mat",
+    "topic": "Direction Sense",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Point P is 6 km west of point Q, and point R is 8 km north of Q. Where is P with respect to R?",
+    "options": [
+      "14 km south-west",
+      "10 km north-west",
+      "10 km south-west",
+      "10 km south-east"
+    ],
+    "answer": 2,
+    "explanation": "From R, P lies 8 km south and 6 km west, so it is $\\sqrt{6^2 + 8^2} = 10$ km to the south-west."
+  },
+  {
+    "subject": "mat",
+    "topic": "Direction Sense",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Mohan walks 10 m, turns right and walks 5 m, then turns right again and walks 10 m. He is now facing west. In which direction did he start walking?",
+    "options": [
+      "East",
+      "South",
+      "North",
+      "West"
+    ],
+    "answer": 0,
+    "explanation": "Two right turns reverse a person's direction. He ends facing west, so he must have started facing east."
+  },
+  {
+    "subject": "mat",
+    "topic": "Direction Sense",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "House B is 10 m east of house A. House C is 10 m north of B. House D is 4 m west of C, and house E is 18 m south of D. How far is E from A?",
+    "options": [
+      "14 m",
+      "8 m",
+      "10 m",
+      "12 m"
+    ],
+    "answer": 2,
+    "explanation": "Taking A as (0, 0): B = (10, 0), C = (10, 10), D = (6, 10), E = (6, −8). So AE = $\\sqrt{6^2 + 8^2} = 10$ m."
+  },
+  {
+    "subject": "mat",
+    "topic": "Direction Sense",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The front door of Rohan's house faces north. He comes out of the front door, walks 20 m straight ahead, turns left and walks 15 m, then turns left again and walks 40 m. Where is he now with respect to his front door?",
+    "options": [
+      "25 m south-west",
+      "25 m north-west",
+      "25 m south-east",
+      "35 m south-west"
+    ],
+    "answer": 0,
+    "explanation": "He ends 15 m west and 40 − 20 = 20 m south of the door, which is $\\sqrt{15^2 + 20^2} = 25$ m to the south-west."
+  },
+  {
+    "subject": "mat",
+    "topic": "Ranking and Arrangement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a row of 30 girls, Mina is 17th from the left end and Nisha is 20th from the right end. How many girls stand between Mina and Nisha?",
+    "options": [
+      "4",
+      "6",
+      "7",
+      "5"
+    ],
+    "answer": 3,
+    "explanation": "Nisha is 30 − 20 + 1 = 11th from the left. Between the 11th and 17th places there are 17 − 11 − 1 = 5 girls."
+  },
+  {
+    "subject": "mat",
+    "topic": "Ranking and Arrangement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a row, Bikash is 11th from the left end and Chandan is 16th from the right end. When they interchange places, Bikash becomes 21st from the left end. What is Chandan's new position from the right end?",
+    "options": [
+      "25th",
+      "21st",
+      "26th",
+      "27th"
+    ],
+    "answer": 2,
+    "explanation": "Chandan's old place is 21st from the left and 16th from the right, so the row has 21 + 16 − 1 = 36 people. Chandan now stands 11th from the left, which is 36 − 11 + 1 = 26th from the right."
+  },
+  {
+    "subject": "mat",
+    "topic": "Ranking and Arrangement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Bina is taller than Elina but shorter than Dorje. Anish is shorter than Elina, and Chaitanya is taller than Dorje. Who is in the middle when the five are arranged by height?",
+    "options": [
+      "Dorje",
+      "Bina",
+      "Elina",
+      "Anish"
+    ],
+    "answer": 1,
+    "explanation": "From tallest: Chaitanya, Dorje, Bina, Elina, Anish. Bina is third, the middle one."
+  },
+  {
+    "subject": "mat",
+    "topic": "Ranking and Arrangement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a test, Hari scored more than Sita but less than Gopal. Rita scored less than Sita, and Pema scored more than Gopal. No two of them scored the same. Who scored the second lowest marks?",
+    "options": [
+      "Rita",
+      "Sita",
+      "Hari",
+      "Gopal"
+    ],
+    "answer": 1,
+    "explanation": "From highest: Pema, Gopal, Hari, Sita, Rita. The second lowest is Sita."
+  },
+  {
+    "subject": "mat",
+    "topic": "Ranking and Arrangement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a class, Kabita ranks 12th from the top. Sumit is 6 ranks below Kabita and is 25th from the bottom. How many students are in the class?",
+    "options": [
+      "37",
+      "41",
+      "42",
+      "43"
+    ],
+    "answer": 2,
+    "explanation": "Sumit is 12 + 6 = 18th from the top and 25th from the bottom, so the class has 18 + 25 − 1 = 42 students."
+  },
+  {
+    "subject": "mat",
+    "topic": "Ranking and Arrangement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a row of students facing north, Pawan is 10th from the left end, and Ritu is 4th to the right of Pawan. Ritu is 18th from the right end. How many students are in the row?",
+    "options": [
+      "32",
+      "27",
+      "31",
+      "28"
+    ],
+    "answer": 2,
+    "explanation": "Ritu is 10 + 4 = 14th from the left and 18th from the right, so the row has 14 + 18 − 1 = 31 students."
+  },
+  {
+    "subject": "mat",
+    "topic": "Ranking and Arrangement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Five books, Physics, Chemistry, Biology, Maths and English, stand in a row on a shelf. Biology is at the right end, and Maths is second from the left. English is not next to Biology. Chemistry is immediately to the right of Physics. Which book is in the middle?",
+    "options": [
+      "Maths",
+      "Chemistry",
+      "Physics",
+      "English"
+    ],
+    "answer": 2,
+    "explanation": "English cannot be 4th (next to Biology), and Physics–Chemistry need two neighbouring places, so English is 1st and Physics, Chemistry take 3rd and 4th. The order is English, Maths, Physics, Chemistry, Biology."
+  },
+  {
+    "subject": "mat",
+    "topic": "Ranking and Arrangement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A doctor sees five patients, Sabin, Tulsi, Umesh, Vinita and Yogesh, one after another. Tulsi is seen just before Yogesh, and Vinita is seen third. Sabin is seen after Umesh but is not the last. Who is seen last?",
+    "options": [
+      "Yogesh",
+      "Umesh",
+      "Sabin",
+      "Tulsi"
+    ],
+    "answer": 0,
+    "explanation": "Tulsi–Yogesh need two neighbouring places; 1st–2nd would leave 4th–5th for Umesh and Sabin, making Sabin last. So Tulsi is 4th and Yogesh 5th, with Umesh 1st and Sabin 2nd."
+  },
+  {
+    "subject": "mat",
+    "topic": "Ranking and Arrangement",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a row of 50 children, Ram is 20th from the left end and Shyam is 25th from the right end. Gita stands exactly midway between Ram and Shyam. What is Gita's position from the right end?",
+    "options": [
+      "27th",
+      "23rd",
+      "28th",
+      "29th"
+    ],
+    "answer": 2,
+    "explanation": "Shyam is 50 − 25 + 1 = 26th from the left, so Gita is midway between the 20th and 26th places, at the 23rd from the left, which is 50 − 23 + 1 = 28th from the right."
+  },
+  {
+    "subject": "mat",
+    "topic": "Logical Sequence of Words",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Arrange these in a meaningful order: 1. Diagnosis, 2. Symptoms, 3. Treatment, 4. Recovery, 5. Consultation",
+    "options": [
+      "2, 5, 1, 3, 4",
+      "5, 2, 1, 3, 4",
+      "2, 1, 5, 3, 4",
+      "2, 5, 3, 1, 4"
+    ],
+    "answer": 0,
+    "explanation": "A person first notices symptoms, then consults a doctor, gets a diagnosis, receives treatment and finally recovers."
+  },
+  {
+    "subject": "mat",
+    "topic": "Logical Sequence of Words",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Arrange these farm activities in their natural order: 1. Harvesting, 2. Sowing, 3. Ploughing, 4. Irrigation, 5. Marketing",
+    "options": [
+      "3, 2, 4, 1, 5",
+      "3, 4, 2, 1, 5",
+      "2, 3, 4, 1, 5",
+      "3, 2, 1, 4, 5"
+    ],
+    "answer": 0,
+    "explanation": "The field is ploughed, seeds are sown, the crop is irrigated as it grows, then harvested and finally sold."
+  },
+  {
+    "subject": "mat",
+    "topic": "Logical Sequence of Words",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Arrange the stages in the life cycle of a mosquito in order: 1. Pupa, 2. Egg, 3. Adult, 4. Larva",
+    "options": [
+      "2, 4, 1, 3",
+      "2, 1, 4, 3",
+      "2, 4, 3, 1",
+      "4, 2, 1, 3"
+    ],
+    "answer": 0,
+    "explanation": "A mosquito goes from egg to larva (wriggler) to pupa and then to the adult."
+  },
+  {
+    "subject": "mat",
+    "topic": "Logical Sequence of Words",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Arrange these in a meaningful order: 1. Rain, 2. Evaporation, 3. Cloud, 4. Condensation, 5. Sea",
+    "options": [
+      "5, 2, 3, 4, 1",
+      "5, 2, 4, 3, 1",
+      "2, 5, 4, 3, 1",
+      "5, 4, 2, 3, 1"
+    ],
+    "answer": 1,
+    "explanation": "Water from the sea evaporates, the vapour condenses into droplets that form clouds, and the clouds bring rain."
+  },
+  {
+    "subject": "mat",
+    "topic": "Logical Sequence of Words",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Arrange these words in the order in which they appear in a dictionary: 1. Pharynx, 2. Phalanx, 3. Pharmacy, 4. Phantom, 5. Phase",
+    "options": [
+      "4, 2, 3, 1, 5",
+      "2, 3, 4, 1, 5",
+      "2, 4, 1, 3, 5",
+      "2, 4, 3, 1, 5"
+    ],
+    "answer": 3,
+    "explanation": "After PHA the next letters are L (Phalanx), N (Phantom), R (Pharmacy, Pharynx) and S (Phase); Pharmacy comes before Pharynx since M comes before Y."
+  },
+  {
+    "subject": "mat",
+    "topic": "Logical Sequence of Words",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Arrange from the smallest to the largest: 1. Atom, 2. Molecule, 3. Electron, 4. Cell, 5. Tissue",
+    "options": [
+      "3, 1, 2, 4, 5",
+      "3, 1, 2, 5, 4",
+      "1, 3, 2, 4, 5",
+      "3, 2, 1, 4, 5"
+    ],
+    "answer": 0,
+    "explanation": "An electron is part of an atom, atoms join into molecules, molecules build a cell, and many cells form a tissue."
+  },
+  {
+    "subject": "mat",
+    "topic": "Logical Sequence of Words",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Arrange the path of blood returning from the body through the heart and lungs: 1. Right atrium, 2. Lungs, 3. Right ventricle, 4. Left atrium, 5. Left ventricle",
+    "options": [
+      "1, 3, 2, 5, 4",
+      "1, 3, 2, 4, 5",
+      "1, 2, 3, 4, 5",
+      "3, 1, 2, 4, 5"
+    ],
+    "answer": 1,
+    "explanation": "Blood from the body enters the right atrium, passes to the right ventricle, is pumped to the lungs, returns to the left atrium and then goes to the left ventricle."
+  },
+  {
+    "subject": "mat",
+    "topic": "Logical Sequence of Words",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Arrange the parts of the alimentary canal in the order food passes through them: 1. Stomach, 2. Oesophagus, 3. Large intestine, 4. Mouth, 5. Small intestine, 6. Pharynx",
+    "options": [
+      "6, 4, 2, 1, 5, 3",
+      "4, 6, 2, 1, 5, 3",
+      "4, 6, 2, 1, 3, 5",
+      "4, 2, 6, 1, 5, 3"
+    ],
+    "answer": 1,
+    "explanation": "Food goes from the mouth to the pharynx, down the oesophagus to the stomach, then through the small intestine and finally the large intestine."
+  },
+  {
+    "subject": "mat",
+    "topic": "Statement and Conclusion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Statement: A hospital notice reads, 'Visitors are allowed only between 4 p.m. and 6 p.m.' Conclusions: I. A visitor arriving at 7 p.m. will not be allowed in to see a patient. II. Patients in this hospital do not need visitors. Which is correct?",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Conclusions I and II both follow",
+      "Neither I nor II follows"
+    ],
+    "answer": 0,
+    "explanation": "I follows directly from 'only between 4 p.m. and 6 p.m.' Nothing in the notice says patients do not need visitors, so II does not follow."
+  },
+  {
+    "subject": "mat",
+    "topic": "Statement and Conclusion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Statement: Regular exercise lowers the risk of heart disease. Conclusions: I. People who exercise regularly can never get heart disease. II. Exercise is one way of reducing the chance of heart disease. Which is correct?",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Conclusions I and II both follow",
+      "Neither I nor II follows"
+    ],
+    "answer": 1,
+    "explanation": "Lowering a risk is not removing it, so I goes too far. II simply restates the statement, so only II follows."
+  },
+  {
+    "subject": "mat",
+    "topic": "Statement and Conclusion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Statement: All the seats on the 10 a.m. bus to Pokhara have been booked. Conclusions: I. Some people who wanted to travel on this bus could not get a seat. II. The bus will leave without any passengers. Which is correct?",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Conclusions I and II both follow",
+      "Neither I nor II follows"
+    ],
+    "answer": 3,
+    "explanation": "A full booking does not prove that anyone was turned away, so I does not follow; II contradicts the statement. Neither follows."
+  },
+  {
+    "subject": "mat",
+    "topic": "Statement and Conclusion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Statement: Every student who scores above 90% in the test will receive a scholarship. Rina scored 94% in the test. Conclusions: I. Rina will receive a scholarship. II. No student scoring below 90% will receive any kind of scholarship. Which is correct?",
+    "options": [
+      "Only conclusion I follows",
+      "Only conclusion II follows",
+      "Conclusions I and II both follow",
+      "Neither I nor II follows"
+    ],
+    "answer": 0,
+    "explanation": "Rina scored above 90%, so I follows. The statement says nothing about students below 90%, who might get other scholarships, so II does not follow."
+  },
+  {
+    "subject": "mat",
+    "topic": "Statement and Assumption",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Statement: A health worker advises, 'Boil water before drinking it.' Assumptions: I. Boiling kills germs that may be present in water. II. People will refuse to drink water that has not been boiled. Which is correct?",
+    "options": [
+      "Only assumption I is implicit",
+      "Only assumption II is implicit",
+      "Assumptions I and II are both implicit",
+      "Neither I nor II is implicit"
+    ],
+    "answer": 0,
+    "explanation": "The advice makes sense only if boiling makes water safer, so I is implicit. Nothing in the advice depends on people refusing unboiled water, so II is not."
+  },
+  {
+    "subject": "mat",
+    "topic": "Statement and Assumption",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Statement: The college will hold extra classes for weak students during the vacation. Assumptions: I. All weak students live in the college hostel. II. Weak students will surely fail without the extra classes. Which is correct?",
+    "options": [
+      "Only assumption I is implicit",
+      "Only assumption II is implicit",
+      "Assumptions I and II are both implicit",
+      "Neither I nor II is implicit"
+    ],
+    "answer": 3,
+    "explanation": "The plan only assumes the classes will help. It does not need all weak students to live in the hostel, nor that they will certainly fail without the classes, so neither is implicit."
+  },
+  {
+    "subject": "mat",
+    "topic": "Statement and Assumption",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Statement: A sign in a building reads, 'In case of fire, use the stairs; do not use the lift.' Assumptions: I. The lift may be unsafe during a fire. II. Fires break out often in this building. Which is correct?",
+    "options": [
+      "Only assumption I is implicit",
+      "Only assumption II is implicit",
+      "Assumptions I and II are both implicit",
+      "Neither I nor II is implicit"
+    ],
+    "answer": 0,
+    "explanation": "The warning against the lift assumes it may be unsafe in a fire, so I is implicit. A sign that prepares people for a fire says nothing about how often fires happen, so II is not implicit."
+  },
+  {
+    "subject": "mat",
+    "topic": "Cause and Effect",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Statement I: Heavy rain fell for three days in the hill districts. Statement II: Several landslides blocked the highway in those districts. Which is correct?",
+    "options": [
+      "Statement I is the cause and statement II is its effect",
+      "Statement II is the cause and statement I is its effect",
+      "Statements I and II are effects of some common cause",
+      "Statements I and II are independent causes"
+    ],
+    "answer": 0,
+    "explanation": "Days of heavy rain loosen the slopes and cause landslides, so I is the cause and II its effect."
+  },
+  {
+    "subject": "mat",
+    "topic": "Cause and Effect",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Statement I: The price of onions has risen sharply in the city markets. Statement II: Unseasonal hail destroyed the onion crop in the main growing areas. Which is correct?",
+    "options": [
+      "Statement I is the cause and statement II is its effect",
+      "Statement II is the cause and statement I is its effect",
+      "Statements I and II are effects of some common cause",
+      "Statements I and II are independent causes"
+    ],
+    "answer": 1,
+    "explanation": "Hail destroying the crop cuts the supply, which pushes up the price, so II is the cause and I its effect."
+  },
+  {
+    "subject": "mat",
+    "topic": "Cause and Effect",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Statement I: All schools in the valley remained closed on Monday. Statement II: All government offices in the valley also remained closed on Monday. Which is correct?",
+    "options": [
+      "Statement I is the cause and statement II is its effect",
+      "Statement II is the cause and statement I is its effect",
+      "Statements I and II are effects of some common cause",
+      "Statements I and II are independent causes"
+    ],
+    "answer": 2,
+    "explanation": "Schools closing does not close offices, nor the other way round; both are best explained by one common cause, such as a public holiday or a general strike."
+  }
+]

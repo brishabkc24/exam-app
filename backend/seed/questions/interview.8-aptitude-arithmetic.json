@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "aptitude",
+    "topic": "Percentages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A municipality had 50,000 residents. In the first year the number rose by 10%, and in the second year it fell by 4% as families moved away. How many residents were there at the end of the two years?",
+    "options": [
+      "53,000",
+      "52,800",
+      "52,000",
+      "52,500"
+    ],
+    "answer": 1,
+    "explanation": "50,000 × 1.10 = 55,000; 55,000 × 0.96 = 52,800."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Percentages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A laptop loses 10% of its value every year. Two years after it was bought it is worth Rs. 72,900. What was its price when new?",
+    "options": [
+      "Rs. 90,000",
+      "Rs. 87,480",
+      "Rs. 91,125",
+      "Rs. 89,100"
+    ],
+    "answer": 0,
+    "explanation": "Value after 2 years = price × 0.9 × 0.9 = 0.81 × price, so price = 72,900 ÷ 0.81 = Rs. 90,000."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Percentages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The price of a bag of cement rises by 10%, rises by another 10% the next month, and then falls by 10%. What is the overall change in its price?",
+    "options": [
+      "An increase of 10%",
+      "An increase of 9%",
+      "An increase of 8.1%",
+      "An increase of 8.9%"
+    ],
+    "answer": 3,
+    "explanation": "1.1 × 1.1 × 0.9 = 1.089, so the price ends 8.9% higher than it started."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Percentages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of the following is equal to 18% of 50?",
+    "options": [
+      "18% of 5",
+      "9% of 50",
+      "36% of 18",
+      "50% of 18"
+    ],
+    "answer": 3,
+    "explanation": "x% of y always equals y% of x, since both are xy/100. Here both are 9."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Percentages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A number is increased by 25%, and the result is then decreased by 25%. The final value is 300. What was the original number?",
+    "options": [
+      "300",
+      "320",
+      "330",
+      "310"
+    ],
+    "answer": 1,
+    "explanation": "The number is multiplied by 1.25 × 0.75 = 0.9375, so it is 300 ÷ 0.9375 = 320."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Percentages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A district has 2,50,000 people. Each year the birth rate is 3.2% and the death rate is 1.2% of the population at the start of the year. What will the population be after 2 years?",
+    "options": [
+      "2,60,000",
+      "2,55,000",
+      "2,60,100",
+      "2,66,200"
+    ],
+    "answer": 2,
+    "explanation": "Net growth is 3.2 − 1.2 = 2% a year, so 2,50,000 × 1.02 × 1.02 = 2,60,100."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Percentages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A bank raises its interest rate on fixed deposits from 8% to 10% per annum. By what percentage has the interest rate gone up?",
+    "options": [
+      "2%",
+      "20%",
+      "10%",
+      "25%"
+    ],
+    "answer": 3,
+    "explanation": "The rise is 2 percentage points on a base of 8, which is 2/8 × 100 = 25%."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Percentages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A is 20% more than B, and B is 25% less than C. A is what percentage of C?",
+    "options": [
+      "95%",
+      "105%",
+      "85%",
+      "90%"
+    ],
+    "answer": 3,
+    "explanation": "Take C = 100. Then B = 75 and A = 1.2 × 75 = 90, which is 90% of C."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Profit and Loss",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Two successive discounts of 20% and 10% are the same as a single discount of",
+    "options": [
+      "30%",
+      "28%",
+      "25%",
+      "27%"
+    ],
+    "answer": 1,
+    "explanation": "The buyer pays 0.8 × 0.9 = 0.72 of the marked price, so the total discount is 28%."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Profit and Loss",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A shopkeeper marks a refrigerator 25% above its cost price and then allows a discount of 12%. His profit on it is Rs. 1,000. What is the cost price?",
+    "options": [
+      "Rs. 8,000",
+      "Rs. 12,500",
+      "Rs. 9,000",
+      "Rs. 10,000"
+    ],
+    "answer": 3,
+    "explanation": "Selling price = 1.25 × 0.88 = 1.10 × cost, so the profit is 10% of cost. Cost = 1,000 ÷ 0.10 = Rs. 10,000."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Profit and Loss",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A dealer sells pulses at 10% below his cost price, but he gives only 750 g when he charges for 1 kg. What is his actual gain or loss percentage?",
+    "options": [
+      "Loss of 10%",
+      "Gain of 15%",
+      "Gain of 20%",
+      "Gain of 33 1/3%"
+    ],
+    "answer": 2,
+    "explanation": "For 750 g that cost him 0.75 of a kilogram's cost, he receives 0.9 of it. 0.9 ÷ 0.75 = 1.2, a gain of 20%."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Profit and Loss",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If the selling price of an article is doubled, the profit on it becomes three times as large. What is the profit percentage at the original selling price?",
+    "options": [
+      "100%",
+      "50%",
+      "200%",
+      "66 2/3%"
+    ],
+    "answer": 0,
+    "explanation": "With cost c and price s: 2s − c = 3(s − c), so s = 2c. The profit is c, which is 100% of the cost."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Profit and Loss",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A pair of shoes has a marked price of Rs. 1,500. The shop gives a 20% discount and then adds 13% VAT on the discounted price. How much does the customer pay?",
+    "options": [
+      "Rs. 1,395",
+      "Rs. 1,200",
+      "Rs. 1,413",
+      "Rs. 1,356"
+    ],
+    "answer": 3,
+    "explanation": "Discounted price = 1,500 × 0.8 = Rs. 1,200; with VAT, 1,200 × 1.13 = Rs. 1,356."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Profit and Loss",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "For an item marked at Rs. 5,000, one shop offers a single discount of 30% and another offers successive discounts of 20% and 10%. Which offer is cheaper for the buyer, and by how much?",
+    "options": [
+      "The two discounts, by Rs. 100",
+      "The single 30% discount, by Rs. 100",
+      "Both offers cost the same",
+      "The single 30% discount, by Rs. 150"
+    ],
+    "answer": 1,
+    "explanation": "Single discount: 5,000 × 0.7 = Rs. 3,500. Successive: 5,000 × 0.8 × 0.9 = Rs. 3,600. The single discount saves Rs. 100."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Profit and Loss",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A shirt costs a shop Rs. 1,200 and is marked at Rs. 1,800. What is the largest discount percentage the shop can give and still earn a profit of 20%?",
+    "options": [
+      "33 1/3%",
+      "25%",
+      "30%",
+      "20%"
+    ],
+    "answer": 3,
+    "explanation": "The selling price must be 1,200 × 1.2 = Rs. 1,440. The discount is 360 on 1,800, which is 20%."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Profit and Loss",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A trader cheats both ways: when buying he takes 10% more than the quantity he pays for, and when selling he gives 10% less than the quantity he charges for. He buys and sells at the same listed price. What is his gain percentage?",
+    "options": [
+      "20%",
+      "21%",
+      "23 1/3%",
+      "22 2/9%"
+    ],
+    "answer": 3,
+    "explanation": "For the cost of 1 unit he gets 1.1 units; each 0.9 unit sells for the price of 1 unit. Gain = 1.1 ÷ 0.9 − 1 = 2/9 = 22 2/9%."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Simple Interest",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A cooperative charges Rs. 30 as interest every month on a loan of Rs. 3,000. What is the yearly rate of simple interest?",
+    "options": [
+      "1%",
+      "10%",
+      "6%",
+      "12%"
+    ],
+    "answer": 3,
+    "explanation": "Yearly interest = 30 × 12 = Rs. 360, and 360/3,000 × 100 = 12%."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Simple Interest",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "At simple interest, a sum of money doubles itself in 10 years. In how many years will it become four times itself?",
+    "options": [
+      "30 years",
+      "20 years",
+      "40 years",
+      "25 years"
+    ],
+    "answer": 0,
+    "explanation": "Doubling means interest equal to the sum in 10 years, so the rate is 10%. Becoming four times needs interest of 3 times the sum, which takes 30 years."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Simple Interest",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is the simple interest on Rs. 7,300 at 10% per annum for 73 days? (Take a year as 365 days.)",
+    "options": [
+      "Rs. 146",
+      "Rs. 730",
+      "Rs. 150",
+      "Rs. 73"
+    ],
+    "answer": 0,
+    "explanation": "73 days is 73/365 = 1/5 of a year, so interest = 7,300 × 10/100 × 1/5 = Rs. 146."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Simple Interest",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The simple interest on a sum of money for 6 years is three-fifths of the sum. What is the rate of interest per annum?",
+    "options": [
+      "9%",
+      "12%",
+      "10%",
+      "8%"
+    ],
+    "answer": 2,
+    "explanation": "Interest in 6 years = 60% of the sum, so the yearly rate is 60 ÷ 6 = 10%."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Simple Interest",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Rs. 5,000 is lent to Hari for 2 years and Rs. 3,000 to Shyam for 4 years, both at the same rate of simple interest. The two together pay Rs. 2,200 as interest. What is the rate?",
+    "options": [
+      "11%",
+      "8%",
+      "12.5%",
+      "10%"
+    ],
+    "answer": 3,
+    "explanation": "Interest = r/100 × (5,000 × 2 + 3,000 × 4) = r/100 × 22,000 = 2,200, so r = 10%."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Compound Interest",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An interest rate of 10% per annum compounded half-yearly gives the same return as what annual rate compounded once a year?",
+    "options": [
+      "10%",
+      "10.5%",
+      "10.2%",
+      "10.25%"
+    ],
+    "answer": 3,
+    "explanation": "Each half-year adds 5%: 1.05 × 1.05 = 1.1025, which is an effective yearly rate of 10.25%."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Compound Interest",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is the compound interest on Rs. 16,000 for 6 months at 20% per annum when interest is compounded every quarter?",
+    "options": [
+      "Rs. 1,600",
+      "Rs. 1,680",
+      "Rs. 3,360",
+      "Rs. 1,640"
+    ],
+    "answer": 3,
+    "explanation": "The quarterly rate is 5% and 6 months is 2 quarters: 16,000 × 1.05² = 17,640, so the interest is Rs. 1,640."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Compound Interest",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "On a certain sum, the simple interest for 2 years is Rs. 1,000 and the compound interest (compounded annually) for the same 2 years at the same rate is Rs. 1,050. What is the rate of interest?",
+    "options": [
+      "5%",
+      "10%",
+      "20%",
+      "12.5%"
+    ],
+    "answer": 1,
+    "explanation": "Simple interest for one year is Rs. 500. The extra Rs. 50 in compound interest is interest on that 500 for one year, so the rate is 50/500 = 10%."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Compound Interest",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Rs. 10,000 is invested for 2 years. Option X pays 10% per annum compound interest, compounded annually; option Y pays 10.5% per annum simple interest. Which gives the larger amount?",
+    "options": [
+      "Option X, by Rs. 50",
+      "Option Y, by Rs. 50",
+      "Both give the same amount",
+      "Option X, by Rs. 100"
+    ],
+    "answer": 2,
+    "explanation": "X: 10,000 × 1.1² = Rs. 12,100. Y: 10,000 + 10,000 × 0.105 × 2 = Rs. 12,100. They are equal."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Compound Interest",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Rs. 10,000 is deposited for 3 years at compound interest, with rates of 10%, 20% and 5% in the first, second and third years. What is the amount at the end?",
+    "options": [
+      "Rs. 13,860",
+      "Rs. 13,500",
+      "Rs. 13,310",
+      "Rs. 13,800"
+    ],
+    "answer": 0,
+    "explanation": "10,000 × 1.10 × 1.20 × 1.05 = Rs. 13,860."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ratio and Proportion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Asha invests Rs. 60,000 for 12 months, Bimal Rs. 80,000 for 6 months and Chandra Rs. 40,000 for 9 months in a shop. Out of a profit of Rs. 39,000, what is Chandra's share?",
+    "options": [
+      "Rs. 13,000",
+      "Rs. 9,000",
+      "Rs. 12,000",
+      "Rs. 8,000"
+    ],
+    "answer": 1,
+    "explanation": "Capital × months: 7,20,000 : 4,80,000 : 3,60,000 = 6 : 4 : 3. Chandra gets 3/13 × 39,000 = Rs. 9,000."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ratio and Proportion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Pradeep starts a business with Rs. 50,000 and Sunil joins at the same time with Rs. 40,000. After 6 months Pradeep takes out Rs. 20,000. At the end of the year the profit is Rs. 24,000. What is Pradeep's share?",
+    "options": [
+      "Rs. 12,000",
+      "Rs. 13,333",
+      "Rs. 10,000",
+      "Rs. 14,400"
+    ],
+    "answer": 0,
+    "explanation": "Pradeep: 50,000 × 6 + 30,000 × 6 = 4,80,000. Sunil: 40,000 × 12 = 4,80,000. The ratio is 1 : 1, so each gets Rs. 12,000."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ratio and Proportion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Rs. 1,300 is divided among three children in the inverse ratio of their ages, 2, 3 and 4 years. How much does the eldest child get?",
+    "options": [
+      "Rs. 400",
+      "Rs. 600",
+      "Rs. 300",
+      "Rs. 325"
+    ],
+    "answer": 2,
+    "explanation": "1/2 : 1/3 : 1/4 = 6 : 4 : 3, which adds to 13. The eldest gets 3/13 × 1,300 = Rs. 300."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ratio and Proportion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Rs. 7,200 is shared between Kiran and Laxmi in the ratio 5 : 3. Kiran then gives Rs. 900 of her share to Laxmi. What is the new ratio of their money?",
+    "options": [
+      "3 : 2",
+      "1 : 1",
+      "5 : 3",
+      "4 : 3"
+    ],
+    "answer": 1,
+    "explanation": "Kiran gets 4,500 and Laxmi 2,700. After the transfer each has Rs. 3,600, a ratio of 1 : 1."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ratio and Proportion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If (x + 3) : (x + 11) = 3 : 5, what is the value of x?",
+    "options": [
+      "6",
+      "9",
+      "12",
+      "3"
+    ],
+    "answer": 1,
+    "explanation": "5(x + 3) = 3(x + 11) gives 5x + 15 = 3x + 33, so x = 9."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ratio and Proportion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Three farmers rent a pasture for Rs. 8,000. Ram grazes 10 cows for 4 months, Shyam 15 cows for 4 months and Hari 20 cows for 5 months. How much rent should Hari pay?",
+    "options": [
+      "Rs. 4,000",
+      "Rs. 3,600",
+      "Rs. 2,400",
+      "Rs. 4,400"
+    ],
+    "answer": 0,
+    "explanation": "Cow-months: 40 : 60 : 100 = 2 : 3 : 5. Hari pays 5/10 × 8,000 = Rs. 4,000."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ratio and Proportion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The monthly salaries of two clerks are in the ratio 2 : 3. If each of them gets a raise of Rs. 4,000, the ratio becomes 3 : 4. What was their total monthly salary before the raise?",
+    "options": [
+      "Rs. 20,000",
+      "Rs. 16,000",
+      "Rs. 24,000",
+      "Rs. 18,000"
+    ],
+    "answer": 0,
+    "explanation": "Let the salaries be 2k and 3k. 4(2k + 4,000) = 3(3k + 4,000) gives k = 4,000, so the salaries were 8,000 and 12,000, together Rs. 20,000."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ratio and Proportion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Three numbers are in the ratio 2 : 3 : 5, and the sum of their squares is 1,368. What is the largest number?",
+    "options": [
+      "36",
+      "24",
+      "18",
+      "30"
+    ],
+    "answer": 3,
+    "explanation": "(2k)² + (3k)² + (5k)² = 38k² = 1,368, so k² = 36 and k = 6. The largest number is 5 × 6 = 30."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Averages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A courier covers three equal stretches of road at 20 km/h, 30 km/h and 60 km/h. What is the average speed for the whole trip?",
+    "options": [
+      "36 2/3 km/h",
+      "33 km/h",
+      "30 km/h",
+      "40 km/h"
+    ],
+    "answer": 2,
+    "explanation": "For each stretch of d km the times are d/20 + d/30 + d/60 = d/10. Average speed = 3d ÷ (d/10) = 30 km/h."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Averages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A batsman scores 87 runs in his 17th innings and thereby raises his average by 3 runs. What is his average after the 17th innings?",
+    "options": [
+      "36",
+      "39",
+      "42",
+      "38"
+    ],
+    "answer": 1,
+    "explanation": "If the old average is x, then 16x + 87 = 17(x + 3), so x = 36. The new average is 36 + 3 = 39."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Averages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A bus runs for 2 hours at 60 km/h and then for 3 hours at 50 km/h. What is its average speed for the 5 hours?",
+    "options": [
+      "55 km/h",
+      "53 km/h",
+      "52 km/h",
+      "54 km/h"
+    ],
+    "answer": 3,
+    "explanation": "Distance = 120 + 150 = 270 km in 5 hours, so the average is 270 ÷ 5 = 54 km/h."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Averages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The average of six numbers is 8. Each number is multiplied by 3 and then 2 is added to it. What is the new average?",
+    "options": [
+      "26",
+      "24",
+      "27",
+      "10"
+    ],
+    "answer": 0,
+    "explanation": "Multiplying every number by 3 and adding 2 does the same to the average: 3 × 8 + 2 = 26."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Averages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "What is the average of the first five multiples of 7?",
+    "options": [
+      "14",
+      "17.5",
+      "21",
+      "28"
+    ],
+    "answer": 2,
+    "explanation": "7 + 14 + 21 + 28 + 35 = 105, and 105 ÷ 5 = 21."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Averages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A family has four earning members whose average monthly income is Rs. 15,000. When one of them retires and stops earning, the average income of the other three is Rs. 14,000. What was the monthly income of the member who retired?",
+    "options": [
+      "Rs. 18,000",
+      "Rs. 14,000",
+      "Rs. 16,000",
+      "Rs. 15,000"
+    ],
+    "answer": 0,
+    "explanation": "Total before = 4 × 15,000 = 60,000; total after = 3 × 14,000 = 42,000. The retired member earned 60,000 − 42,000 = Rs. 18,000."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Averages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The average temperature from Monday to Wednesday was 30 °C, and from Tuesday to Thursday it was 32 °C. Thursday's temperature was 37 °C. What was Monday's temperature?",
+    "options": [
+      "33 °C",
+      "35 °C",
+      "31 °C",
+      "29 °C"
+    ],
+    "answer": 2,
+    "explanation": "Mon + Tue + Wed = 90 and Tue + Wed + Thu = 96, so Mon − Thu = −6 and Mon = 37 − 6 = 31 °C."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Averages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a 50-over match, a team scores at a run rate of 4.2 in the first 10 overs. What run rate is needed in the remaining 40 overs to reach a total of 282?",
+    "options": [
+      "5.5",
+      "7",
+      "6",
+      "6.5"
+    ],
+    "answer": 2,
+    "explanation": "Runs so far = 4.2 × 10 = 42. Needed: (282 − 42) ÷ 40 = 240 ÷ 40 = 6 runs per over."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Mixtures and Alligation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A jug is full of juice. One-third of it is poured out and the jug is filled up with water. This is done once more. What fraction of the jug is juice now?",
+    "options": [
+      "$\\frac{1}{3}$",
+      "$\\frac{5}{9}$",
+      "$\\frac{4}{9}$",
+      "$\\frac{2}{9}$"
+    ],
+    "answer": 2,
+    "explanation": "Each round keeps 2/3 of the juice, so after two rounds the juice is (2/3)² = 4/9 of the jug."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Mixtures and Alligation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A chemist has a 30% acid solution and a 60% acid solution. How many litres of the 30% solution must be used to make 12 litres of a 50% solution?",
+    "options": [
+      "8 litres",
+      "6 litres",
+      "4 litres",
+      "3 litres"
+    ],
+    "answer": 2,
+    "explanation": "By alligation the ratio of 30% to 60% solution is (60 − 50) : (50 − 30) = 1 : 2, so the 30% solution is 1/3 × 12 = 4 litres."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Mixtures and Alligation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A 40-litre can holds milk and water in the ratio 5 : 3. How many litres of the mixture must be taken out and replaced with water so that the can holds equal amounts of milk and water?",
+    "options": [
+      "8 litres",
+      "10 litres",
+      "5 litres",
+      "6 litres"
+    ],
+    "answer": 0,
+    "explanation": "Milk is 25 litres and must fall to 20 litres. Removing x litres leaves 25(1 − x/40) = 20 litres of milk, so x = 8."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Mixtures and Alligation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "3 litres of a 40% alcohol solution are mixed with 5 litres of a 24% alcohol solution. What is the alcohol percentage of the mixture?",
+    "options": [
+      "32%",
+      "30%",
+      "28%",
+      "31%"
+    ],
+    "answer": 1,
+    "explanation": "Alcohol = 1.2 + 1.2 = 2.4 litres in 8 litres, which is 2.4/8 = 30%."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Mixtures and Alligation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Tea leaves costing Rs. 120 per kg and Rs. 150 per kg are mixed in the ratio 2 : 1, and the blend is sold at Rs. 156 per kg. What is the profit percentage?",
+    "options": [
+      "20%",
+      "18%",
+      "25%",
+      "15%"
+    ],
+    "answer": 0,
+    "explanation": "Cost per kg = (2 × 120 + 150)/3 = Rs. 130. Profit = 26 on 130, which is 20%."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Mixtures and Alligation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a class, the boys have an average weight of 50 kg and the girls 40 kg. The average weight of the whole class is 46 kg. What is the ratio of boys to girls?",
+    "options": [
+      "2 : 3",
+      "3 : 1",
+      "5 : 4",
+      "3 : 2"
+    ],
+    "answer": 3,
+    "explanation": "By alligation, boys : girls = (46 − 40) : (50 − 46) = 6 : 4 = 3 : 2."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Mixtures and Alligation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "40 kg of sea water contains 10% salt by weight. How much water must evaporate so that the salt becomes 16% of what remains?",
+    "options": [
+      "6 kg",
+      "10 kg",
+      "15 kg",
+      "16 kg"
+    ],
+    "answer": 2,
+    "explanation": "Salt stays 4 kg. For it to be 16%, the total must be 4 ÷ 0.16 = 25 kg, so 40 − 25 = 15 kg of water evaporates."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Mixtures and Alligation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Three grades of rice costing Rs. 20, Rs. 30 and Rs. 40 per kg are mixed in the ratio 3 : 2 : 5. What is the cost of the mixture per kg?",
+    "options": [
+      "Rs. 32",
+      "Rs. 30",
+      "Rs. 31",
+      "Rs. 33"
+    ],
+    "answer": 0,
+    "explanation": "(3 × 20 + 2 × 30 + 5 × 40) ÷ 10 = 320 ÷ 10 = Rs. 32."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The present ages of two brothers are in the ratio 4 : 5. Six years ago the ratio was 2 : 3. How old is the elder brother now?",
+    "options": [
+      "12 years",
+      "20 years",
+      "18 years",
+      "15 years"
+    ],
+    "answer": 3,
+    "explanation": "With ages 4k and 5k: 3(4k − 6) = 2(5k − 6) gives k = 3, so the ages are 12 and 15."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A father is now three times as old as his son. In 15 years he will be twice as old as his son. How old is the father now?",
+    "options": [
+      "45 years",
+      "30 years",
+      "36 years",
+      "54 years"
+    ],
+    "answer": 0,
+    "explanation": "With the son's age s: 3s + 15 = 2(s + 15), so s = 15 and the father is 45."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Five children were born at intervals of 3 years, and the sum of their present ages is 60 years. How old is the youngest child?",
+    "options": [
+      "12 years",
+      "4 years",
+      "6 years",
+      "8 years"
+    ],
+    "answer": 2,
+    "explanation": "y + (y + 3) + (y + 6) + (y + 9) + (y + 12) = 5y + 30 = 60, so y = 6."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A mother was 28 years old when her daughter was born. Now she is three times as old as her daughter. After how many years will she be twice as old as her daughter?",
+    "options": [
+      "7 years",
+      "28 years",
+      "14 years",
+      "10 years"
+    ],
+    "answer": 2,
+    "explanation": "d + 28 = 3d gives d = 14 and mother 42. Then 42 + t = 2(14 + t) gives t = 14."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Ten years ago Anil was half as old as Binod. Their present ages are in the ratio 3 : 4. What is the sum of their present ages?",
+    "options": [
+      "28 years",
+      "35 years",
+      "42 years",
+      "40 years"
+    ],
+    "answer": 1,
+    "explanation": "Let the ages be 3k and 4k. 3k − 10 = (4k − 10)/2 gives k = 5, so they are 15 and 20, together 35."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The present ages of Ram and Sita differ by 6 years, and the product of their ages is 160. How old is the older of the two?",
+    "options": [
+      "10 years",
+      "20 years",
+      "16 years",
+      "12 years"
+    ],
+    "answer": 2,
+    "explanation": "Ages x and x + 6 with x(x + 6) = 160 give x = 10, so the older is 16."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Eight years from now Raju's age will be three times what it was eight years ago. How old is Raju now?",
+    "options": [
+      "16 years",
+      "12 years",
+      "24 years",
+      "20 years"
+    ],
+    "answer": 0,
+    "explanation": "x + 8 = 3(x − 8) gives 2x = 32, so x = 16."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Ages",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A grandfather is six times as old as his grandson, and their ages add up to 84 years. How old was the grandfather four years ago?",
+    "options": [
+      "68 years",
+      "72 years",
+      "76 years",
+      "64 years"
+    ],
+    "answer": 0,
+    "explanation": "7 × grandson's age = 84, so the grandson is 12 and the grandfather 72. Four years ago he was 68."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Salary, Tax and Commission",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A sales officer is paid Rs. 15,000 a month plus a commission of 4% on all sales above Rs. 2,00,000. In one month she sells goods worth Rs. 5,50,000. What does she earn that month?",
+    "options": [
+      "Rs. 37,000",
+      "Rs. 14,000",
+      "Rs. 29,000",
+      "Rs. 33,000"
+    ],
+    "answer": 2,
+    "explanation": "Commission = 4% of (5,50,000 − 2,00,000) = Rs. 14,000, so her earning is 15,000 + 14,000 = Rs. 29,000."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Salary, Tax and Commission",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Suppose a tax rule charges 1% on the first Rs. 5,00,000 of yearly income, 10% on the next Rs. 2,00,000, and 20% on all income above that. How much tax is due on a yearly income of Rs. 9,00,000?",
+    "options": [
+      "Rs. 45,000",
+      "Rs. 90,000",
+      "Rs. 1,80,000",
+      "Rs. 65,000"
+    ],
+    "answer": 3,
+    "explanation": "1% of 5,00,000 = 5,000; 10% of 2,00,000 = 20,000; 20% of the last 2,00,000 = 40,000. Total = Rs. 65,000."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Salary, Tax and Commission",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A teacher earns Rs. 48,000 a month. She spends one-fourth of it on rent, one-third on food and one-sixth on transport. How much is left each month?",
+    "options": [
+      "Rs. 9,000",
+      "Rs. 12,000",
+      "Rs. 16,000",
+      "Rs. 8,000"
+    ],
+    "answer": 1,
+    "explanation": "She spends 1/4 + 1/3 + 1/6 = 3/4 of her pay, leaving 1/4 × 48,000 = Rs. 12,000."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Salary, Tax and Commission",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "From an employee's gross monthly salary, 10% is cut for the provident fund and 1% for social security tax. The net salary paid is Rs. 35,600. What is the gross salary?",
+    "options": [
+      "Rs. 39,516",
+      "Rs. 39,160",
+      "Rs. 40,500",
+      "Rs. 40,000"
+    ],
+    "answer": 3,
+    "explanation": "The net is 89% of the gross, so gross = 35,600 ÷ 0.89 = Rs. 40,000."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Salary, Tax and Commission",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "An agent earns a commission of 5% on the first Rs. 1,00,000 of sales and 3% on sales beyond that. In one month his commission is Rs. 8,000. What were his total sales?",
+    "options": [
+      "Rs. 1,60,000",
+      "Rs. 2,00,000",
+      "Rs. 1,50,000",
+      "Rs. 2,50,000"
+    ],
+    "answer": 1,
+    "explanation": "The first Rs. 1,00,000 gives Rs. 5,000. The other Rs. 3,000 at 3% comes from Rs. 1,00,000 more, so sales were Rs. 2,00,000."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Salary, Tax and Commission",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A technician is paid Rs. 400 an hour for a 40-hour week, and overtime is paid at 1.5 times the normal rate. How much does he earn in a week in which he works 46 hours?",
+    "options": [
+      "Rs. 18,400",
+      "Rs. 19,600",
+      "Rs. 20,800",
+      "Rs. 19,200"
+    ],
+    "answer": 1,
+    "explanation": "Normal pay = 40 × 400 = 16,000; overtime = 6 × 600 = 3,600. Total = Rs. 19,600."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Salary, Tax and Commission",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A bill shows a total of Rs. 2,260, which includes 13% VAT. What was the price before VAT?",
+    "options": [
+      "Rs. 1,966.20",
+      "Rs. 2,000",
+      "Rs. 1,987",
+      "Rs. 2,013"
+    ],
+    "answer": 1,
+    "explanation": "The total is 113% of the price, so the price = 2,260 ÷ 1.13 = Rs. 2,000."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Salary, Tax and Commission",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "An officer's basic salary is Rs. 36,000 a month. He also gets a dearness allowance of 25% of basic and a house-rent allowance of 10% of basic. What is his gross monthly pay?",
+    "options": [
+      "Rs. 48,600",
+      "Rs. 45,000",
+      "Rs. 39,600",
+      "Rs. 49,500"
+    ],
+    "answer": 0,
+    "explanation": "Allowances = 35% of 36,000 = 12,600, so gross pay = 36,000 + 12,600 = Rs. 48,600."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Unitary Method and Variation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "15 notebooks cost Rs. 675. What do 22 such notebooks cost?",
+    "options": [
+      "Rs. 945",
+      "Rs. 990",
+      "Rs. 1,035",
+      "Rs. 980"
+    ],
+    "answer": 1,
+    "explanation": "One notebook costs 675 ÷ 15 = Rs. 45, so 22 cost 45 × 22 = Rs. 990."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Unitary Method and Variation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A camp has food for 300 trekkers for 40 days. After 10 days, 60 more trekkers join. How long will the remaining food last?",
+    "options": [
+      "30 days",
+      "25 days",
+      "20 days",
+      "24 days"
+    ],
+    "answer": 1,
+    "explanation": "Food left = 300 × 30 trekker-days. Shared by 360 trekkers it lasts 9,000 ÷ 360 = 25 days."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Unitary Method and Variation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "12 workers, working 8 hours a day, make 480 toys in 10 days. How many workers are needed to make 900 toys in 15 days, working 6 hours a day?",
+    "options": [
+      "15",
+      "24",
+      "18",
+      "20"
+    ],
+    "answer": 3,
+    "explanation": "Each toy takes 12 × 8 × 10 ÷ 480 = 2 worker-hours. 900 toys need 1,800 worker-hours, and 1,800 ÷ (15 × 6) = 20 workers."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Unitary Method and Variation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "y varies directly as x, and y = 18 when x = 4. What is y when x = 10?",
+    "options": [
+      "40",
+      "24",
+      "45",
+      "7.2"
+    ],
+    "answer": 2,
+    "explanation": "y = kx with k = 18/4 = 4.5, so y = 4.5 × 10 = 45."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Unitary Method and Variation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "y varies inversely as the square of x, and y = 9 when x = 4. What is y when x = 6?",
+    "options": [
+      "6",
+      "5",
+      "4",
+      "20.25"
+    ],
+    "answer": 2,
+    "explanation": "y = k/x² with k = 9 × 16 = 144, so y = 144 ÷ 36 = 4."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Unitary Method and Variation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "x varies jointly as y and z. When y = 3 and z = 4, x = 24. What is x when y = 5 and z = 6?",
+    "options": [
+      "50",
+      "60",
+      "72",
+      "40"
+    ],
+    "answer": 1,
+    "explanation": "x = kyz with k = 24 ÷ 12 = 2, so x = 2 × 5 × 6 = 60."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Unitary Method and Variation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A gear wheel with 42 teeth drives a smaller wheel with 18 teeth. How many turns does the smaller wheel make while the larger one makes 30 turns?",
+    "options": [
+      "60",
+      "70",
+      "75",
+      "84"
+    ],
+    "answer": 1,
+    "explanation": "The number of teeth passing is the same: 42 × 30 = 18 × n, so n = 1,260 ÷ 18 = 70."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Unitary Method and Variation",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "At a fruit stall, 5 apples cost as much as 3 oranges, and 4 oranges cost as much as 10 bananas. How many bananas cost as much as 12 apples?",
+    "options": [
+      "20",
+      "18",
+      "16",
+      "15"
+    ],
+    "answer": 1,
+    "explanation": "12 apples = 12 × 3/5 = 7.2 oranges, and 7.2 oranges = 7.2 × 10/4 = 18 bananas."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Simplification",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Simplify: 48 ÷ 6 × 2 + 3² − 5",
+    "options": [
+      "20",
+      "8",
+      "14",
+      "26"
+    ],
+    "answer": 0,
+    "explanation": "Division and multiplication go left to right: 48 ÷ 6 = 8, 8 × 2 = 16. Then 16 + 9 − 5 = 20."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Simplification",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Simplify: $\\left(\\frac{3}{4} + \\frac{5}{6}\\right) \\div \\frac{7}{12}$",
+    "options": [
+      "$\\frac{7}{19}$",
+      "$\\frac{19}{12}$",
+      "$\\frac{19}{7}$",
+      "$\\frac{133}{144}$"
+    ],
+    "answer": 2,
+    "explanation": "3/4 + 5/6 = 9/12 + 10/12 = 19/12, and 19/12 ÷ 7/12 = 19/7."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Simplification",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "What is the value of 0.25 × 0.04 ÷ 0.002?",
+    "options": [
+      "0.5",
+      "5",
+      "50",
+      "0.05"
+    ],
+    "answer": 1,
+    "explanation": "0.25 × 0.04 = 0.01, and 0.01 ÷ 0.002 = 5."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Simplification",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of the following is closest to the value of 39.97% of 799.8 + 25.01% of 1,599?",
+    "options": [
+      "680",
+      "760",
+      "800",
+      "720"
+    ],
+    "answer": 3,
+    "explanation": "Round to 40% of 800 = 320 and 25% of 1,600 = 400; the sum is about 720."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Simplification",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which fraction is equal to the recurring decimal $0.\\overline{36}$ (that is, 0.363636...)?",
+    "options": [
+      "$\\frac{4}{11}$",
+      "$\\frac{9}{25}$",
+      "$\\frac{4}{111}$",
+      "$\\frac{2}{5}$"
+    ],
+    "answer": 0,
+    "explanation": "A two-digit repeating block over 99: 0.3636... = 36/99 = 4/11."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Simplification",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What is the value of $\\sqrt{1.69} + \\sqrt{0.0169}$?",
+    "options": [
+      "1.313",
+      "1.56",
+      "0.143",
+      "1.43"
+    ],
+    "answer": 3,
+    "explanation": "√1.69 = 1.3 and √0.0169 = 0.13, so the sum is 1.43."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Simplification",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Simplify: $1 + \\dfrac{1}{1 + \\dfrac{1}{1 + \\frac{1}{2}}}$",
+    "options": [
+      "$\\frac{5}{3}$",
+      "$\\frac{13}{8}$",
+      "$\\frac{8}{5}$",
+      "$\\frac{5}{8}$"
+    ],
+    "answer": 2,
+    "explanation": "1 + 1/2 = 3/2; 1 + 2/3 = 5/3; 1 + 3/5 = 8/5."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Simplification",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "What is the value of $\\dfrac{0.87^3 + 0.13^3}{0.87^2 - 0.87 \\times 0.13 + 0.13^2}$?",
+    "options": [
+      "0.74",
+      "1",
+      "0.87",
+      "2"
+    ],
+    "answer": 1,
+    "explanation": "a³ + b³ = (a + b)(a² − ab + b²), so the expression equals a + b = 0.87 + 0.13 = 1."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Comparison of Quantities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of these fractions is the largest: 3/5, 5/8, 7/11, 4/7?",
+    "options": [
+      "$\\frac{7}{11}$",
+      "$\\frac{3}{5}$",
+      "$\\frac{5}{8}$",
+      "$\\frac{4}{7}$"
+    ],
+    "answer": 0,
+    "explanation": "As decimals: 3/5 = 0.6, 5/8 = 0.625, 7/11 ≈ 0.636, 4/7 ≈ 0.571. The largest is 7/11."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Comparison of Quantities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of the following numbers is the largest?",
+    "options": [
+      "$2^{30}$",
+      "$4^{14}$",
+      "$3^{20}$",
+      "$5^{10}$"
+    ],
+    "answer": 2,
+    "explanation": "Write each as a tenth power or compare: 2³⁰ = 8¹⁰, 3²⁰ = 9¹⁰, 4¹⁴ = 2²⁸ < 2³⁰, and 5¹⁰ < 8¹⁰. So 3²⁰ is the largest."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Comparison of Quantities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which is greater, 40% of 60 or 60% of 45, and by how much?",
+    "options": [
+      "60% of 45, by 3",
+      "40% of 60, by 3",
+      "They are equal",
+      "60% of 45, by 6"
+    ],
+    "answer": 0,
+    "explanation": "40% of 60 = 24 and 60% of 45 = 27, so 60% of 45 is greater by 3."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Comparison of Quantities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A 500 g pack of coffee costs Rs. 160 and a 750 g pack costs Rs. 225. By what percentage is the price per kg of the smaller pack higher than that of the larger pack?",
+    "options": [
+      "6 2/3%",
+      "6.25%",
+      "5%",
+      "4%"
+    ],
+    "answer": 0,
+    "explanation": "Per kg: small pack Rs. 320, large pack Rs. 300. The difference 20 is 20/300 = 6 2/3% of the larger pack's price."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Comparison of Quantities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which of these is the largest: $\\sqrt{2}$, $\\sqrt[3]{3}$, $\\sqrt[4]{5}$, $\\sqrt[6]{10}$?",
+    "options": [
+      "$\\sqrt[4]{5}$",
+      "$\\sqrt{2}$",
+      "$\\sqrt[3]{3}$",
+      "$\\sqrt[6]{10}$"
+    ],
+    "answer": 0,
+    "explanation": "Raise each to the 12th power: 2⁶ = 64, 3⁴ = 81, 5³ = 125, 10² = 100. The largest is the fourth root of 5."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Comparison of Quantities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Quantity I is x, where $x^2 - 5x + 6 = 0$. Quantity II is y, where $y^2 - 9y + 20 = 0$. How do the two quantities compare?",
+    "options": [
+      "Quantity I > Quantity II",
+      "Quantity I = Quantity II",
+      "The relation cannot be determined",
+      "Quantity I < Quantity II"
+    ],
+    "answer": 3,
+    "explanation": "x = 2 or 3, and y = 4 or 5. Every value of x is smaller than every value of y."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Comparison of Quantities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Quantity I is x, where $x^2 = 64$. Quantity II is $\\sqrt{64}$. Which statement is always true?",
+    "options": [
+      "Quantity I > Quantity II",
+      "Quantity I ≤ Quantity II",
+      "Quantity I < Quantity II",
+      "Quantity I ≥ Quantity II"
+    ],
+    "answer": 1,
+    "explanation": "x can be 8 or −8, while √64 is 8. So x is either equal to or less than Quantity II."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Comparison of Quantities",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Quantity I: simple interest on Rs. 10,000 at 10% per annum for 2 years. Quantity II: compound interest on Rs. 10,000 at 9% per annum for 2 years, compounded annually. How do they compare?",
+    "options": [
+      "Quantity I < Quantity II",
+      "Quantity I = Quantity II",
+      "Quantity I > Quantity II",
+      "The relation cannot be determined"
+    ],
+    "answer": 2,
+    "explanation": "I = Rs. 2,000. II = 10,000 × (1.09² − 1) = Rs. 1,881. So Quantity I is larger."
+  }
+]

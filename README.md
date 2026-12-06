@@ -35,16 +35,16 @@ Android project's `strings.xml`. The Android app id is `app.exam.prep`.
 
 ## The question bank
 
-13,259 questions ship in `backend/seed/questions/`:
+17,869 questions ship in `backend/seed/questions/`:
 
 | Exam | Questions |
 | --- | --- |
-| CEE Medical | 6,143 (zoology 1,120, botany 1,120, chemistry 1,492, physics 1,492, mental agility 919) |
-| IOE Entrance | 5,111 (mathematics 1,390, physics 1,497, chemistry 1,494, English 730) |
+| CEE Medical | 8,213 (zoology 1,480, botany 1,480, chemistry 1,942, physics 1,942, mental agility 1,369) |
+| IOE Entrance | 6,641 (mathematics 1,840, physics 1,947, chemistry 1,944, English 910) |
 | Loksewa | 1,489, all in Nepali (Nepal GK 467, constitution 280, world GK 370, IQ 372) |
-| Job Interviews | 516 (55 HR cards, 120 CS cards, 341 aptitude questions) |
+| Job Interviews | 1,526 (145 HR cards, 320 CS cards, 1,061 aptitude questions) |
 
-The mental agility questions include 269 "count the shapes" problems with line
+The mental agility questions include 359 "count the shapes" problems with line
 drawings (see Drawings in `backend/seed/FORMAT.md`).
 
 Physics and chemistry are shared: files named `cee+ioe.*.json` load into both
@@ -57,7 +57,8 @@ adding a file there, or through the admin page.
 The first 4,156 questions were each read by hand. Every later batch was answered a
 second time, blind, by a solver who had not seen the answers; each difference and
 each doubtful fact was then settled by hand, and every drawing was recounted by
-`backend/tools/check_figures.py`.
+`backend/tools/check_figures.py`. Interview cards have no options to answer blind, so each
+batch of cards was read by a second reviewer instead.
 
 Exams, subjects and mock tests are listed in `backend/seed/catalog.json`, which
 the server reads at every start. A mock test is hidden from students until each

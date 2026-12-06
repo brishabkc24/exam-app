@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "physics",
+    "topic": "Wave Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A wave travelling through a medium is described by $y = A\\sin(500\\pi t - 2.5\\pi x)$, with $x$ in metres and $t$ in seconds. The least distance between two particles whose vibrations differ in phase by $\\frac{\\pi}{3}$ is",
+    "options": [
+      "6.7 cm",
+      "40 cm",
+      "26.7 cm",
+      "13.3 cm"
+    ],
+    "answer": 3,
+    "explanation": "$\\Delta x = \\frac{\\Delta\\phi}{k} = \\frac{\\pi/3}{2.5\\pi} = \\frac{2}{15}$ m $\\approx 13.3$ cm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For the wave $y = 0.5\\sin(10\\pi t - 0.2\\pi x)$, with $x$ and $y$ in cm and $t$ in seconds, the ratio of the greatest speed of a particle of the medium to the speed of the wave is",
+    "options": [
+      "$0.1\\pi$",
+      "$\\frac{10}{\\pi}$",
+      "$0.2\\pi$",
+      "$5\\pi$"
+    ],
+    "answer": 0,
+    "explanation": "Greatest particle speed $= A\\omega$ and wave speed $= \\frac{\\omega}{k}$, so the ratio is $Ak = 0.5 \\times 0.2\\pi = 0.1\\pi$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A transverse wave travels along a stretched string in the positive $x$-direction. At a certain instant, at a point P the string slopes upward to the right (positive slope). At that instant the particle of the string at P is",
+    "options": [
+      "moving upward",
+      "momentarily at rest",
+      "moving downward",
+      "moving along the string in the $+x$-direction"
+    ],
+    "answer": 2,
+    "explanation": "For a wave moving in $+x$, the particle velocity is $v_y = -v\\frac{\\partial y}{\\partial x}$; a positive slope therefore means the particle is moving downward as the wave shape slides past."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A wave travels along a thin wire that is joined to a second wire of the same material but twice the radius, the tension being the same in both. When the wave passes into the thicker wire, its wavelength becomes",
+    "options": [
+      "one-quarter as long",
+      "half as long",
+      "twice as long",
+      "unchanged"
+    ],
+    "answer": 1,
+    "explanation": "Mass per unit length $\\mu \\propto r^2$ becomes 4 times, so $v = \\sqrt{T/\\mu}$ halves; the frequency is unchanged, so $\\lambda = \\frac{v}{f}$ is halved."
+  },
+  {
+    "subject": "physics",
+    "topic": "Sound",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "For air with $\\gamma = 1.4$, Newton's formula $v = \\sqrt{\\frac{P}{\\rho}}$ gives the speed of sound as 280 m/s under certain conditions. Under the same conditions, Laplace's corrected formula gives about",
+    "options": [
+      "331 m/s",
+      "392 m/s",
+      "237 m/s",
+      "280 m/s"
+    ],
+    "answer": 0,
+    "explanation": "Laplace's formula is $v = \\sqrt{\\frac{\\gamma P}{\\rho}}$, so $v = 280\\sqrt{1.4} \\approx 331$ m/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Sound",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Hydrogen ($M = 2$ g/mol) and oxygen ($M = 32$ g/mol) are both diatomic. The temperature at which sound travels through hydrogen at the same speed as it travels through oxygen at 127 °C is",
+    "options": [
+      "−223 °C",
+      "8 °C",
+      "−173 °C",
+      "−248 °C"
+    ],
+    "answer": 3,
+    "explanation": "$v \\propto \\sqrt{\\frac{T}{M}}$, so $\\frac{T_H}{2} = \\frac{400}{32}$, giving $T_H = 25$ K $= -248$ °C."
+  },
+  {
+    "subject": "physics",
+    "topic": "Sound",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Statement I: The speed of sound in a gas is proportional to the square root of its absolute temperature. Statement II: A tuning fork sounded in warm air gives a note of higher frequency than the same fork sounded in cold air. Which is correct?",
+    "options": [
+      "Both statements are true",
+      "Statement I is false and Statement II is true",
+      "Both statements are false",
+      "Statement I is true and Statement II is false"
+    ],
+    "answer": 3,
+    "explanation": "$v = \\sqrt{\\frac{\\gamma RT}{M}}$, so Statement I is true. The frequency is fixed by the fork; warmer air only increases the speed and hence the wavelength, so Statement II is false."
+  },
+  {
+    "subject": "physics",
+    "topic": "Sound",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Helium is monatomic ($\\gamma = \\frac{5}{3}$) with molar mass 4 g/mol. Taking $R = 8.31\\ \\mathrm{J\\,mol^{-1}\\,K^{-1}}$, the speed of sound in helium at 300 K is about",
+    "options": [
+      "790 m/s",
+      "1320 m/s",
+      "322 m/s",
+      "1019 m/s"
+    ],
+    "answer": 3,
+    "explanation": "$v = \\sqrt{\\frac{\\gamma RT}{M}} = \\sqrt{\\frac{(5/3)(8.31)(300)}{0.004}} \\approx 1019$ m/s."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Motion",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "For a stretched string of given material and cross-section, the speed of transverse waves along it does NOT depend on",
+    "options": [
+      "the tension in the string",
+      "the mass per unit length of the string",
+      "the frequency of the vibrator that sets up the waves",
+      "the density of the material of the string"
+    ],
+    "answer": 2,
+    "explanation": "$v = \\sqrt{\\frac{T}{\\mu}}$ depends only on tension and mass per unit length (which depends on density); a change of frequency changes the wavelength, not the speed."
+  },
+  {
+    "subject": "physics",
+    "topic": "Stationary Waves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A resonance tube has an internal diameter of 4 cm, and its end correction is $0.3D$. It is sounded with a 480 Hz tuning fork in air where sound travels at 336 m/s. The length of the air column at the first resonance is",
+    "options": [
+      "17.5 cm",
+      "18.7 cm",
+      "15.1 cm",
+      "16.3 cm"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{\\lambda}{4} = \\frac{336}{4 \\times 480}$ m $= 17.5$ cm, and the end correction is $0.3 \\times 4 = 1.2$ cm, so $l_1 = 17.5 - 1.2 = 16.3$ cm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Stationary Waves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a resonance tube experiment the first resonance occurs with an air column 16 cm long, and the end correction of the tube is known to be 1 cm. With the same tuning fork, the next resonance will occur with an air column of length",
+    "options": [
+      "48 cm",
+      "51 cm",
+      "50 cm",
+      "52 cm"
+    ],
+    "answer": 2,
+    "explanation": "$l_1 + e = \\frac{\\lambda}{4} = 17$ cm, and $l_2 + e = \\frac{3\\lambda}{4} = 51$ cm, so $l_2 = 50$ cm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Stationary Waves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A resonance tube experiment is done with the same tuning fork on a cold morning and again on a hot afternoon. On the hot afternoon the first resonating length is",
+    "options": [
+      "shorter, because warm air is less dense",
+      "the same, because the frequency of the fork does not change",
+      "longer, because the frequency of the fork rises with temperature",
+      "longer, because sound travels faster in warmer air and so its wavelength is greater"
+    ],
+    "answer": 3,
+    "explanation": "$v \\propto \\sqrt{T}$, and with $f$ fixed, $\\lambda = \\frac{v}{f}$ grows, so the resonating length $\\approx \\frac{\\lambda}{4}$ is longer."
+  },
+  {
+    "subject": "physics",
+    "topic": "Stationary Waves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A pipe closed at one end and a pipe open at both ends have the same length. Neglecting end corrections, the ratio of the frequency of the second overtone of the closed pipe to that of the first overtone of the open pipe is",
+    "options": [
+      "3 : 2",
+      "5 : 4",
+      "5 : 2",
+      "4 : 5"
+    ],
+    "answer": 1,
+    "explanation": "Second overtone of the closed pipe $= \\frac{5v}{4L}$; first overtone of the open pipe $= \\frac{2v}{2L} = \\frac{v}{L}$; ratio $= 5 : 4$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Stationary Waves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A guitar string is tightened so that its tension increases by 21%, its vibrating length staying the same. Its fundamental frequency rises by",
+    "options": [
+      "21%",
+      "42%",
+      "10%",
+      "4.6%"
+    ],
+    "answer": 2,
+    "explanation": "$f \\propto \\sqrt{T}$, so $\\frac{f'}{f} = \\sqrt{1.21} = 1.1$, a rise of 10%."
+  },
+  {
+    "subject": "physics",
+    "topic": "Stationary Waves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A pipe closed at one end is sounding its fundamental note. The variation of air pressure in the pipe is greatest",
+    "options": [
+      "at the closed end",
+      "at the open end",
+      "midway along the pipe",
+      "equally at every point of the pipe"
+    ],
+    "answer": 0,
+    "explanation": "The closed end is a displacement node, and a displacement node is a pressure antinode, so the pressure variation is greatest there."
+  },
+  {
+    "subject": "physics",
+    "topic": "Stationary Waves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "An organ pipe open at both ends is 85 cm long, and sound travels at 340 m/s. A sonometer wire 50 cm long, of mass per unit length $0.01\\ \\mathrm{kg\\,m^{-1}}$, vibrating in its fundamental mode, is in unison with the fundamental of the pipe. Neglecting end corrections, the tension in the wire is",
+    "options": [
+      "100 N",
+      "1600 N",
+      "400 N",
+      "40 N"
+    ],
+    "answer": 2,
+    "explanation": "Pipe: $f = \\frac{340}{2 \\times 0.85} = 200$ Hz. Wire: $200 = \\frac{1}{2 \\times 0.5}\\sqrt{\\frac{T}{0.01}}$, so $T = 400$ N."
+  },
+  {
+    "subject": "physics",
+    "topic": "Stationary Waves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two loudspeakers face each other and are driven by the same oscillator. A small microphone moved along the line joining them finds points of minimum loudness 17 cm apart. If sound travels at 340 m/s, the frequency of the oscillator is",
+    "options": [
+      "1000 Hz",
+      "500 Hz",
+      "2000 Hz",
+      "250 Hz"
+    ],
+    "answer": 0,
+    "explanation": "The two opposite waves form a stationary wave whose nodes are $\\frac{\\lambda}{2}$ apart, so $\\lambda = 34$ cm and $f = \\frac{340}{0.34} = 1000$ Hz."
+  },
+  {
+    "subject": "physics",
+    "topic": "Stationary Waves",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A pipe closed at one end is 20 cm long and has an internal radius of 1.5 cm. Taking the end correction as $0.6r$ and the speed of sound as 336 m/s, its fundamental frequency is about",
+    "options": [
+      "402 Hz",
+      "420 Hz",
+      "385 Hz",
+      "804 Hz"
+    ],
+    "answer": 0,
+    "explanation": "Effective length $= 20 + 0.6 \\times 1.5 = 20.9$ cm, so $f = \\frac{336}{4 \\times 0.209} \\approx 402$ Hz."
+  },
+  {
+    "subject": "physics",
+    "topic": "Sound",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A tuning fork gives 5 beats per second with a sonometer wire when the vibrating length of the wire is 95 cm, and again 5 beats per second when the length is 100 cm, the tension being unchanged. The frequency of the fork is",
+    "options": [
+      "200 Hz",
+      "195 Hz",
+      "190 Hz",
+      "205 Hz"
+    ],
+    "answer": 1,
+    "explanation": "$f \\propto \\frac{1}{l}$: $\\frac{k}{95} = n + 5$ and $\\frac{k}{100} = n - 5$. Subtracting gives $k = 19000$, so $n = 190 + 5 = 195$ Hz."
+  },
+  {
+    "subject": "physics",
+    "topic": "Sound",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Two sound waves reaching a listener are $y_1 = A\\sin(600\\pi t)$ and $y_2 = A\\sin(608\\pi t)$, with $t$ in seconds. The number of beats heard per second is",
+    "options": [
+      "8",
+      "2",
+      "604",
+      "4"
+    ],
+    "answer": 3,
+    "explanation": "The frequencies are $\\frac{600\\pi}{2\\pi} = 300$ Hz and $\\frac{608\\pi}{2\\pi} = 304$ Hz, so 4 beats per second are heard."
+  },
+  {
+    "subject": "physics",
+    "topic": "Sound",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "An ambulance moving away along a straight road at 20 m/s sounds a siren of frequency 700 Hz. A cyclist behind it rides after it at 10 m/s. If sound travels at 340 m/s in still air, the frequency heard by the cyclist is about",
+    "options": [
+      "720 Hz",
+      "681 Hz",
+      "660 Hz",
+      "642 Hz"
+    ],
+    "answer": 1,
+    "explanation": "$f' = f\\frac{v + v_o}{v + v_s} = 700 \\times \\frac{350}{360} \\approx 681$ Hz, the cyclist moving towards the source and the source moving away from the cyclist."
+  },
+  {
+    "subject": "physics",
+    "topic": "Sound",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A Doppler ultrasound probe sends 2.0 MHz waves into the body. Blood moving straight towards the probe at 0.30 m/s reflects them. If ultrasound travels at 1500 m/s in tissue, the shift in frequency of the returning waves is about",
+    "options": [
+      "400 Hz",
+      "1600 Hz",
+      "800 Hz",
+      "80 Hz"
+    ],
+    "answer": 2,
+    "explanation": "The moving blood first receives and then re-emits a shifted wave, so $\\Delta f \\approx \\frac{2vf}{c} = \\frac{2 \\times 0.30 \\times 2.0 \\times 10^6}{1500} = 800$ Hz."
+  },
+  {
+    "subject": "physics",
+    "topic": "Sound",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In case P a source of sound approaches a stationary listener at speed $u$; in case Q the listener approaches the stationary source at the same speed $u$, which is less than the speed of sound, in still air. Comparing the frequencies heard,",
+    "options": [
+      "the frequency heard is higher in case P",
+      "the frequency heard is higher in case Q",
+      "the two frequencies are equal, since only relative motion matters",
+      "the frequency heard is lower than the source frequency in both cases"
+    ],
+    "answer": 0,
+    "explanation": "P: $f\\frac{v}{v - u}$; Q: $f\\frac{v + u}{v}$. Since $\\frac{1}{1 - x} > 1 + x$ for $0 < x < 1$, the moving source gives the higher frequency."
+  },
+  {
+    "subject": "physics",
+    "topic": "Sound",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "One student reading aloud produces a sound intensity level of 50 dB at the back of a room. If many students read aloud equally loudly, the number needed to raise the level there to 70 dB is",
+    "options": [
+      "20",
+      "40",
+      "100",
+      "200"
+    ],
+    "answer": 2,
+    "explanation": "A rise of 20 dB means the intensity is $10^{20/10} = 100$ times larger, so 100 equally loud students are needed."
+  },
+  {
+    "subject": "physics",
+    "topic": "Sound",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A small siren sends sound out equally in all directions, and its intensity level is 100 dB at 5 m. Ignoring absorption by the air, the level falls to 80 dB at a distance of",
+    "options": [
+      "50 m",
+      "25 m",
+      "500 m",
+      "6.25 m"
+    ],
+    "answer": 0,
+    "explanation": "A fall of 20 dB means the intensity falls 100 times; since $I \\propto \\frac{1}{r^2}$, $r$ grows 10 times, to 50 m."
+  },
+  {
+    "subject": "physics",
+    "topic": "Sound",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Ultrasound rather than audible sound is used to obtain images of an unborn baby mainly because ultrasound",
+    "options": [
+      "travels much faster through tissue than audible sound does",
+      "has a short wavelength, so it shows fine detail, and it does not ionise tissue",
+      "is an electromagnetic wave and so passes through bone",
+      "is not reflected at boundaries between tissues"
+    ],
+    "answer": 1,
+    "explanation": "Its short wavelength gives good resolution, and being a mechanical wave of low energy it causes no ionisation; its speed in tissue is the same as that of audible sound."
+  },
+  {
+    "subject": "physics",
+    "topic": "Sound",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A medical scanner uses ultrasound of frequency 3 MHz. If ultrasound travels at 1540 m/s in soft tissue, its wavelength in the tissue is about",
+    "options": [
+      "0.11 mm",
+      "0.51 mm",
+      "5.1 mm",
+      "1.95 mm"
+    ],
+    "answer": 1,
+    "explanation": "$\\lambda = \\frac{v}{f} = \\frac{1540}{3 \\times 10^6} \\approx 5.1 \\times 10^{-4}$ m $= 0.51$ mm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Reflection and Mirrors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An object in front of a concave mirror of focal length 20 cm gives a real image four times its size. To get instead a virtual image four times its size, the object must be moved",
+    "options": [
+      "10 cm away from the mirror",
+      "20 cm towards the mirror",
+      "10 cm towards the mirror",
+      "5 cm towards the mirror"
+    ],
+    "answer": 2,
+    "explanation": "A magnification of 4 needs an object distance of $f(1 + \\frac{1}{4}) = 25$ cm for the real image and $f(1 - \\frac{1}{4}) = 15$ cm for the virtual one, so it moves 10 cm closer."
+  },
+  {
+    "subject": "physics",
+    "topic": "Reflection and Mirrors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A concave mirror of focal length 10 cm forms a real image three times the size of an object. The distance between the object and its image is about",
+    "options": [
+      "53.3 cm",
+      "26.7 cm",
+      "13.3 cm",
+      "40 cm"
+    ],
+    "answer": 1,
+    "explanation": "For a real image with magnification 3, the object is at $10(1 + \\frac{1}{3}) = 13.3$ cm and the image at $10(1 + 3) = 40$ cm, both in front of the mirror, so they are 26.7 cm apart."
+  },
+  {
+    "subject": "physics",
+    "topic": "Reflection and Mirrors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An object lies between the pole and the principal focus of a concave mirror. As it is moved slowly towards the focus, its image",
+    "options": [
+      "moves closer to the mirror and becomes smaller",
+      "moves farther behind the mirror and becomes larger",
+      "becomes real and inverted at once",
+      "stays the same size but moves farther behind the mirror"
+    ],
+    "answer": 1,
+    "explanation": "For an object inside the focus the image is virtual, with distance $\\frac{uf}{f - u}$ and magnification $\\frac{f}{f - u}$, both of which grow without limit as $u$ approaches $f$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Reflection and Mirrors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two plane mirrors A and B face each other, parallel and 30 cm apart. A small object is placed between them, 10 cm from A. The distance between the two images nearest to mirror B, seen in B, is",
+    "options": [
+      "20 cm",
+      "40 cm",
+      "10 cm",
+      "60 cm"
+    ],
+    "answer": 0,
+    "explanation": "The first image in B is 20 cm behind B. The image formed by A lies 10 cm behind A, i.e. 40 cm from B, so B forms its image 40 cm behind B. They are 20 cm apart."
+  },
+  {
+    "subject": "physics",
+    "topic": "Reflection and Mirrors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The angle between a ray falling on a plane mirror and the reflected ray is 110°. The angle between the incident ray and the surface of the mirror is",
+    "options": [
+      "55°",
+      "110°",
+      "70°",
+      "35°"
+    ],
+    "answer": 3,
+    "explanation": "The angle of incidence is $\\frac{110°}{2} = 55°$, measured from the normal, so the ray makes $90° - 55° = 35°$ with the mirror surface."
+  },
+  {
+    "subject": "physics",
+    "topic": "Reflection and Mirrors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A small object stands 50 cm in front of a convex mirror of focal length 25 cm. A plane mirror covering only part of the field of view is placed between them, parallel to the convex mirror and facing the object, so that the images formed by the two mirrors coincide (no parallax). The distance of the plane mirror from the object is about",
+    "options": [
+      "25 cm",
+      "16.7 cm",
+      "41.7 cm",
+      "33.3 cm"
+    ],
+    "answer": 3,
+    "explanation": "The convex mirror forms a virtual image $\\frac{50 \\times 25}{50 + 25} = 16.7$ cm behind it, i.e. 66.7 cm from the object. The plane mirror's image is twice its distance from the object, so that distance is $\\frac{66.7}{2} = 33.3$ cm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Reflection and Mirrors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of the following can form a virtual image that is larger than a real object?",
+    "options": [
+      "A convex mirror",
+      "A plane mirror",
+      "A concave mirror",
+      "A concave lens"
+    ],
+    "answer": 2,
+    "explanation": "A concave mirror with the object inside its focus forms a magnified virtual image; a convex mirror and a concave lens always give diminished virtual images, and a plane mirror gives same-size images."
+  },
+  {
+    "subject": "physics",
+    "topic": "Reflection and Mirrors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A needle placed in front of a concave mirror is moved until its real, inverted image coincides with it, with no parallax, at 40 cm from the mirror. The focal length of the mirror is",
+    "options": [
+      "40 cm",
+      "20 cm",
+      "80 cm",
+      "10 cm"
+    ],
+    "answer": 1,
+    "explanation": "An image coincides with its object only at the centre of curvature, so $R = 40$ cm and $f = \\frac{R}{2} = 20$ cm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Reflection and Mirrors",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Searchlights and large telescope mirrors are made parabolic rather than spherical because a parabolic mirror",
+    "options": [
+      "has no chromatic aberration, unlike a spherical mirror",
+      "always forms virtual images",
+      "has a focal length that does not depend on its size",
+      "brings all rays parallel to its axis to one point, so it has no spherical aberration"
+    ],
+    "answer": 3,
+    "explanation": "A wide spherical mirror focuses its edge rays closer than its central rays (spherical aberration); a paraboloid sends every axial parallel ray through one focus. Neither kind of mirror has chromatic aberration."
+  },
+  {
+    "subject": "physics",
+    "topic": "Refraction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A mark at the bottom of a tank filled with a liquid to a depth of 32 cm appears, when viewed from vertically above, to be only 24 cm below the surface. The critical angle for the liquid–air surface is",
+    "options": [
+      "$\\sin^{-1}\\frac{3}{4}$",
+      "$\\sin^{-1}\\frac{1}{4}$",
+      "$\\cos^{-1}\\frac{3}{4}$",
+      "$\\tan^{-1}\\frac{3}{4}$"
+    ],
+    "answer": 0,
+    "explanation": "$\\mu = \\frac{\\text{real depth}}{\\text{apparent depth}} = \\frac{32}{24} = \\frac{4}{3}$, so $\\sin C = \\frac{1}{\\mu} = \\frac{3}{4}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Refraction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "An optical fibre has a core of refractive index 1.50 and a cladding of refractive index 1.40, and it lies in air. The largest angle that a ray entering the end face may make with the fibre's axis and still be guided along the core by total internal reflection is about",
+    "options": [
+      "69.0°",
+      "21.0°",
+      "32.6°",
+      "5.7°"
+    ],
+    "answer": 2,
+    "explanation": "$\\sin\\theta_{max} = \\sqrt{\\mu_1^2 - \\mu_2^2} = \\sqrt{2.25 - 1.96} \\approx 0.539$, so $\\theta_{max} \\approx 32.6°$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Refraction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In the fibre bundles of a medical endoscope, each glass core is coated with a cladding of slightly lower refractive index. The main purpose of the cladding is to",
+    "options": [
+      "make the light inside the core travel faster",
+      "absorb any light that leaks out of the core so the fibre glows",
+      "make the fibre stiff enough to push through the body",
+      "keep total internal reflection at the core boundary even where fibres touch each other or get dirty"
+    ],
+    "answer": 3,
+    "explanation": "Total internal reflection needs a lower-index medium outside the core; the cladding provides it everywhere, so contact with other fibres, grease or tissue does not let light leak away."
+  },
+  {
+    "subject": "physics",
+    "topic": "Refraction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Light travels at $2.0 \\times 10^8$ m/s in medium A and at $2.4 \\times 10^8$ m/s in medium B. For light going from A towards B, the critical angle is",
+    "options": [
+      "$\\sin^{-1}\\frac{2}{3}$",
+      "$\\sin^{-1}\\frac{1}{2}$",
+      "$\\sin^{-1}\\frac{5}{6}$",
+      "$\\sin^{-1}\\frac{4}{5}$"
+    ],
+    "answer": 2,
+    "explanation": "$\\sin C = \\frac{\\mu_B}{\\mu_A} = \\frac{v_A}{v_B} = \\frac{2.0}{2.4} = \\frac{5}{6}$; A is the denser medium, so a critical angle exists."
+  },
+  {
+    "subject": "physics",
+    "topic": "Refraction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A swimming pool is looked at first from directly above and then at a slant from the side. Seen at a slant, the pool appears",
+    "options": [
+      "deeper than when seen from directly above",
+      "exactly as deep as when seen from directly above",
+      "at its true depth",
+      "even shallower than when seen from directly above"
+    ],
+    "answer": 3,
+    "explanation": "For oblique viewing the refracted rays leave the surface at larger angles and seem to come from a point still nearer the surface, so the apparent depth decreases further."
+  },
+  {
+    "subject": "physics",
+    "topic": "Refraction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Light passes normally through a glass plate 4 cm thick (refractive index 1.5) and then through a layer of water 6 cm thick (refractive index $\\frac{4}{3}$). The time it takes equals the time light would take to travel in vacuum a distance of",
+    "options": [
+      "10 cm",
+      "14 cm",
+      "7.2 cm",
+      "12.5 cm"
+    ],
+    "answer": 1,
+    "explanation": "The equivalent vacuum path is $\\sum \\mu t = 1.5 \\times 4 + \\frac{4}{3} \\times 6 = 6 + 8 = 14$ cm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Refraction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A ray inside glass (refractive index $\\frac{3}{2}$) meets a flat glass–water boundary at an angle of incidence of 30°. If the refractive index of water is $\\frac{4}{3}$, the angle of refraction in the water is",
+    "options": [
+      "$\\sin^{-1}\\frac{4}{9}$",
+      "$\\sin^{-1}\\frac{9}{16}$",
+      "$\\sin^{-1}\\frac{2}{3}$",
+      "$\\sin^{-1}\\frac{3}{8}$"
+    ],
+    "answer": 1,
+    "explanation": "$\\mu_g\\sin i = \\mu_w\\sin r$: $\\frac{3}{2} \\times \\frac{1}{2} = \\frac{4}{3}\\sin r$, so $\\sin r = \\frac{9}{16}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Refraction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Stars twinkle on a clear night, but this is not seen from a spacecraft above the atmosphere. The twinkling is due to",
+    "options": [
+      "reflection of starlight by dust in the atmosphere",
+      "refraction of starlight by layers of air whose density keeps changing",
+      "the stars themselves switching rapidly on and off",
+      "diffraction of starlight at the pupil of the eye"
+    ],
+    "answer": 1,
+    "explanation": "Turbulent air of varying density keeps changing the refraction of the narrow beam from a point-like star, so its apparent brightness and position flicker."
+  },
+  {
+    "subject": "physics",
+    "topic": "Refraction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In prism binoculars, a right-angled isosceles glass prism turns light through 90° by total internal reflection at its long face, where the angle of incidence is 45°. The least refractive index the glass may have is",
+    "options": [
+      "1.5",
+      "$\\sqrt{2}$",
+      "$\\sqrt{3}$",
+      "2"
+    ],
+    "answer": 1,
+    "explanation": "Total internal reflection at 45° needs $C \\le 45°$, i.e. $\\mu \\ge \\frac{1}{\\sin 45°} = \\sqrt{2}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Refraction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A prism of refracting angle $A$ is made of glass whose refractive index equals $\\cot\\frac{A}{2}$. Its angle of minimum deviation is",
+    "options": [
+      "$90° - A$",
+      "$180° - A$",
+      "$2A - 90°$",
+      "$180° - 2A$"
+    ],
+    "answer": 3,
+    "explanation": "$\\mu = \\frac{\\sin\\frac{A + \\delta}{2}}{\\sin\\frac{A}{2}} = \\frac{\\cos\\frac{A}{2}}{\\sin\\frac{A}{2}}$ gives $\\sin\\frac{A + \\delta}{2} = \\sin(90° - \\frac{A}{2})$, so $\\delta = 180° - 2A$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Refraction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A thin glass prism (refractive index 1.5) of refracting angle 6° is taken out of air and immersed in water of refractive index $\\frac{4}{3}$. The deviation it produces changes from 3° to",
+    "options": [
+      "2.25°",
+      "4°",
+      "0.75°",
+      "1.5°"
+    ],
+    "answer": 2,
+    "explanation": "In water the relative index is $\\frac{1.5}{4/3} = 1.125$, so $\\delta = (1.125 - 1) \\times 6° = 0.75°$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Refraction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A thin crown-glass prism of angle 5° ($\\mu_r = 1.514$, $\\mu_v = 1.524$, mean 1.519) is combined with a thin flint-glass prism ($\\mu_r = 1.645$, $\\mu_v = 1.665$, mean 1.655), set opposite to it, so that the pair gives no dispersion. The net deviation of light of mean colour is about",
+    "options": [
+      "4.23°",
+      "2.60°",
+      "0.96°",
+      "1.64°"
+    ],
+    "answer": 2,
+    "explanation": "No dispersion: $5 \\times 0.010 = A_f \\times 0.020$, so $A_f = 2.5°$. Net deviation $= 5 \\times 0.519 - 2.5 \\times 0.655 \\approx 2.60° - 1.64° = 0.96°$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Refraction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two thin prisms of different glasses, with refracting angles $A_1$ and $A_2$ and mean refractive indices $\\mu_1$ and $\\mu_2$, are placed with their refracting angles pointing opposite ways. White light passes through with no deviation of the mean ray but is still spread into colours. The condition for this is",
+    "options": [
+      "$A_1(\\mu_{v1} - \\mu_{r1}) = A_2(\\mu_{v2} - \\mu_{r2})$",
+      "$A_1\\mu_1 = A_2\\mu_2$",
+      "$\\frac{A_1}{\\mu_1 - 1} = \\frac{A_2}{\\mu_2 - 1}$",
+      "$A_1(\\mu_1 - 1) = A_2(\\mu_2 - 1)$"
+    ],
+    "answer": 3,
+    "explanation": "The mean deviations $(\\mu - 1)A$ of the two prisms must cancel; because the glasses differ in dispersive power, their dispersions do not cancel."
+  },
+  {
+    "subject": "physics",
+    "topic": "Refraction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A rainbow is formed when sunlight passes through raindrops, by",
+    "options": [
+      "diffraction of the light around the drops",
+      "refraction and dispersion of the light, with reflection inside the drops",
+      "interference between light reflected from neighbouring drops",
+      "scattering of the light by air molecules"
+    ],
+    "answer": 1,
+    "explanation": "Light is refracted and split into colours on entering a drop, reflected at its back surface, and refracted again on leaving."
+  },
+  {
+    "subject": "physics",
+    "topic": "Refraction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A thin prism deviates light of mean colour by 4°, and the angle between the red and violet rays that leave it is 0.12°. The dispersive power of the glass is",
+    "options": [
+      "0.48",
+      "0.03",
+      "0.12",
+      "33.3"
+    ],
+    "answer": 1,
+    "explanation": "Dispersive power $\\omega = \\frac{\\text{angular dispersion}}{\\text{mean deviation}} = \\frac{0.12°}{4°} = 0.03$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Refraction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which change increases the angle of minimum deviation produced by a given glass prism?",
+    "options": [
+      "Immersing the prism in water",
+      "Using red light in place of violet light",
+      "Using violet light in place of red light",
+      "Using a wider beam of the same light"
+    ],
+    "answer": 2,
+    "explanation": "$\\delta_{min}$ grows with the refractive index of the glass relative to its surroundings; glass has a larger index for violet light, while water lowers the relative index."
+  },
+  {
+    "subject": "physics",
+    "topic": "Refraction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A ray grazes along one face of a prism (angle of incidence 90°). The prism has a refracting angle of 60° and is made of glass of refractive index $\\sqrt{2}$. The ray leaves the other face at an angle of emergence of about",
+    "options": [
+      "21.5°",
+      "45°",
+      "30°",
+      "15°"
+    ],
+    "answer": 0,
+    "explanation": "At grazing incidence $r_1 = C = 45°$, so $r_2 = 60° - 45° = 15°$ and $\\sin e = \\sqrt{2}\\sin 15° \\approx 0.366$, giving $e \\approx 21.5°$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Refraction",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A ray falls on one face of a prism of refracting angle 60° at an angle of incidence of 50° and leaves the other face at an angle of emergence of 40°. The deviation of the ray is",
+    "options": [
+      "30°, and the ray is at minimum deviation",
+      "10°, and the ray is not at minimum deviation",
+      "150°, and the ray is not at minimum deviation",
+      "30°, and the ray is not at minimum deviation"
+    ],
+    "answer": 3,
+    "explanation": "$\\delta = i + e - A = 50° + 40° - 60° = 30°$. At minimum deviation $i = e$, which is not so here; the minimum deviation is a little less than 30°."
+  },
+  {
+    "subject": "physics",
+    "topic": "Lenses",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A thin meniscus (concavo-convex) lens is made of glass of refractive index 1.5. Both its faces curve the same way, with radii of curvature 10 cm and 20 cm. The lens is",
+    "options": [
+      "converging, with a focal length of 40 cm",
+      "diverging, with a focal length of 40 cm",
+      "converging, with a focal length of 13.3 cm",
+      "converging, with a focal length of 20 cm"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{1}{f} = (1.5 - 1)\\left(\\frac{1}{10} - \\frac{1}{20}\\right) = \\frac{1}{40}$; the more strongly curved face is convex, so the lens converges, $f = 40$ cm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Lenses",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "An equiconvex glass lens (refractive index 1.5) of focal length 20 cm rests on a flat glass plate, and the gap between them is filled with water of refractive index $\\frac{4}{3}$, forming a plano-concave water lens. The focal length of the lens and water together is",
+    "options": [
+      "60 cm",
+      "20 cm",
+      "15 cm",
+      "30 cm"
+    ],
+    "answer": 3,
+    "explanation": "$\\frac{1}{20} = 0.5 \\times \\frac{2}{R}$ gives $R = 20$ cm. The water lens has $\\frac{1}{f_w} = -\\frac{1/3}{20} = -\\frac{1}{60}$, so $\\frac{1}{F} = \\frac{1}{20} - \\frac{1}{60} = \\frac{1}{30}$, $F = 30$ cm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Lenses",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A real object is moved along the axis of a convex lens from a distance $2f$ towards the principal focus. Its real image",
+    "options": [
+      "moves away from the lens, from $2f$ towards infinity, and grows larger",
+      "moves towards the lens and becomes smaller",
+      "stays at $2f$ but grows larger",
+      "becomes virtual and erect as soon as the object moves"
+    ],
+    "answer": 0,
+    "explanation": "With $v = \\frac{uf}{u - f}$, as $u$ falls from $2f$ to $f$, $v$ rises from $2f$ to infinity, and the magnification $\\frac{v}{u}$ rises from 1 without limit."
+  },
+  {
+    "subject": "physics",
+    "topic": "Lenses",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A lens of power $+6$ D and a lens of power $-2$ D are placed in contact. An object is placed 50 cm in front of the pair. The image is formed",
+    "options": [
+      "25 cm behind the pair, real",
+      "16.7 cm behind the pair, real",
+      "100 cm behind the pair, real and magnified",
+      "50 cm behind the pair, real and the same size"
+    ],
+    "answer": 3,
+    "explanation": "Net power $= +4$ D, so $f = 25$ cm. The object is at $2f$, so a real, same-size image forms at $2f = 50$ cm on the other side."
+  },
+  {
+    "subject": "physics",
+    "topic": "Lenses",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Two thin convex lenses of focal lengths 10 cm and 20 cm are placed coaxially 5 cm apart. The equivalent focal length of the pair is",
+    "options": [
+      "8 cm",
+      "6.7 cm",
+      "10 cm",
+      "13.3 cm"
+    ],
+    "answer": 0,
+    "explanation": "$\\frac{1}{F} = \\frac{1}{f_1} + \\frac{1}{f_2} - \\frac{d}{f_1f_2} = \\frac{1}{10} + \\frac{1}{20} - \\frac{5}{200} = \\frac{1}{8}$, so $F = 8$ cm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Lenses",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A convex lens forms a real image of the same size as an object when the object is 40 cm from the lens. The power of the lens is",
+    "options": [
+      "+2.5 D",
+      "+10 D",
+      "−5 D",
+      "+5 D"
+    ],
+    "answer": 3,
+    "explanation": "A same-size real image means the object is at $2f$, so $f = 20$ cm $= 0.2$ m and $P = +5$ D."
+  },
+  {
+    "subject": "physics",
+    "topic": "Lenses",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two thin lenses of exactly the same shape, one of glass (refractive index 1.5) and one of plastic (refractive index 1.3), are used in air. The ratio of the focal length of the plastic lens to that of the glass lens is",
+    "options": [
+      "3 : 5",
+      "15 : 13",
+      "5 : 3",
+      "25 : 9"
+    ],
+    "answer": 2,
+    "explanation": "With the same radii, $f \\propto \\frac{1}{\\mu - 1}$, so $\\frac{f_p}{f_g} = \\frac{0.5}{0.3} = \\frac{5}{3}$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Lenses",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Statement I: The power of a convex glass lens increases when it is immersed in water. Statement II: A glass lens placed in a liquid of the same refractive index as the glass has zero power. Which is correct?",
+    "options": [
+      "Statement I is false and Statement II is true",
+      "Both statements are true",
+      "Statement I is true and Statement II is false",
+      "Both statements are false"
+    ],
+    "answer": 0,
+    "explanation": "Power $\\propto \\left(\\frac{\\mu_g}{\\mu_m} - 1\\right)$, which falls when the surrounding index rises, so I is false; when $\\mu_m = \\mu_g$ the factor is zero, so II is true."
+  },
+  {
+    "subject": "physics",
+    "topic": "Lenses",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A magnifying glass has a power of $+10$ D. To see an erect image of a small insect formed 25 cm from the lens, on the same side as the insect, the insect must be placed at a distance from the lens of about",
+    "options": [
+      "16.7 cm",
+      "7.1 cm",
+      "10 cm",
+      "5.0 cm"
+    ],
+    "answer": 1,
+    "explanation": "For a virtual image, $\\frac{1}{u} = \\frac{1}{f} + \\frac{1}{|v|} = \\frac{1}{10} + \\frac{1}{25}$, so $u = \\frac{50}{7} \\approx 7.1$ cm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Optical Instruments",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A short-sighted person's far point is 40 cm and near point 10 cm from the eye. Wearing spectacles that let the person see very distant objects clearly (lens close to the eye), the nearest point the person can now see clearly is about",
+    "options": [
+      "10 cm",
+      "8 cm",
+      "13.3 cm",
+      "50 cm"
+    ],
+    "answer": 2,
+    "explanation": "The spectacles are a concave lens of focal length 40 cm. An object at $u$ must have its virtual image at 10 cm: $\\frac{1}{u} = \\frac{1}{10} - \\frac{1}{40} = \\frac{3}{40}$, so $u \\approx 13.3$ cm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Optical Instruments",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A long-sighted person reads a book held 25 cm away comfortably while wearing spectacles of power $+2.5$ D. Without the spectacles, the person's near point is about",
+    "options": [
+      "67 cm",
+      "40 cm",
+      "15 cm",
+      "100 cm"
+    ],
+    "answer": 0,
+    "explanation": "$f = 40$ cm. The book at 25 cm must have its virtual image at the near point $x$: $\\frac{1}{x} = \\frac{1}{25} - \\frac{1}{40} = \\frac{3}{200}$, so $x \\approx 67$ cm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Optical Instruments",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In a cataract, the eye's lens becomes cloudy so that vision blurs. The usual treatment is",
+    "options": [
+      "spectacles with cylindrical lenses",
+      "surgery to remove the cloudy lens and put an artificial lens in its place",
+      "spectacles with concave lenses",
+      "eye drops that make the pupil smaller"
+    ],
+    "answer": 1,
+    "explanation": "A cataract is an opacity of the lens itself, which no spectacle lens can clear; it is removed surgically and replaced by an intraocular lens."
+  },
+  {
+    "subject": "physics",
+    "topic": "Optical Instruments",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "When a normal eye looks at a very distant object, its ciliary muscles are",
+    "options": [
+      "contracted, and the eye lens is thickest, with its shortest focal length",
+      "relaxed, and the eye lens is thinnest, with its longest focal length",
+      "relaxed, and the eye lens is thickest, with its shortest focal length",
+      "contracted, and the eye lens is thinnest, with its longest focal length"
+    ],
+    "answer": 1,
+    "explanation": "For distant vision the eye needs its least power; the ciliary muscles relax, the lens is pulled flat, and its focal length is greatest."
+  },
+  {
+    "subject": "physics",
+    "topic": "Optical Instruments",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A compound microscope has an objective of focal length 1 cm and an eyepiece of focal length 5 cm, and the final image is at infinity. Taking the least distance of distinct vision as 25 cm, for a magnifying power of 50 the distance between the two lenses must be",
+    "options": [
+      "11 cm",
+      "16 cm",
+      "6 cm",
+      "21 cm"
+    ],
+    "answer": 1,
+    "explanation": "The eyepiece gives $\\frac{25}{5} = 5$, so the objective must give 10. Its image is then at $f(1 + m) = 11$ cm, and for the final image at infinity it lies at the eyepiece focus: $11 + 5 = 16$ cm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Optical Instruments",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "An astronomical telescope has a magnifying power $M$ (greater than 1) in normal adjustment. If its objective and eyepiece are interchanged, its magnifying power in normal adjustment becomes",
+    "options": [
+      "$\\frac{1}{M}$",
+      "$M$",
+      "$M^2$",
+      "$-M$, the image being erect"
+    ],
+    "answer": 0,
+    "explanation": "$M = \\frac{f_o}{f_e}$; swapping the lenses gives $\\frac{f_e}{f_o} = \\frac{1}{M}$, so distant objects look smaller."
+  },
+  {
+    "subject": "physics",
+    "topic": "Optical Instruments",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A reflecting telescope uses a concave mirror of radius of curvature 4 m as its objective and an eyepiece of focal length 4 cm. In normal adjustment its magnifying power is",
+    "options": [
+      "50",
+      "100",
+      "25",
+      "200"
+    ],
+    "answer": 0,
+    "explanation": "The mirror's focal length is $\\frac{R}{2} = 2$ m $= 200$ cm, so $M = \\frac{200}{4} = 50$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Optical Instruments",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Prism binoculars contain two right-angled glass prisms in each tube. Their purpose is to",
+    "options": [
+      "split white light into colours to sharpen the image",
+      "magnify the image before it reaches the eyepiece",
+      "turn the inverted image upright and fold the light path by total internal reflection, keeping the instrument short",
+      "polarise the light to cut glare"
+    ],
+    "answer": 2,
+    "explanation": "Total internal reflections in the prisms invert the image back upright and fold a long light path into a short tube."
+  },
+  {
+    "subject": "physics",
+    "topic": "Optical Instruments",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "An elderly person's near point is 100 cm and far point 2 m. For bifocal spectacles that let the person read at 25 cm and also see distant objects, the powers of the reading part and the distance part should be",
+    "options": [
+      "+4 D and −0.5 D",
+      "+3 D and +0.5 D",
+      "+3 D and −0.5 D",
+      "−3 D and +2 D"
+    ],
+    "answer": 2,
+    "explanation": "Reading: $P = \\frac{1}{0.25} - \\frac{1}{1} = +3$ D. Distance: a concave lens with focal length equal to the far point, $P = -\\frac{1}{2} = -0.5$ D."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Optics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In Young's double-slit experiment the narrow source slit S is moved a little upward, parallel to the double slits. The fringe pattern on the screen",
+    "options": [
+      "shifts downward, with the fringe width unchanged",
+      "shifts upward, with the fringe width unchanged",
+      "stays in place, but the fringes become wider",
+      "disappears completely"
+    ],
+    "answer": 0,
+    "explanation": "The central fringe lies where the total path from S is equal via both slits, which is now on the opposite side of the axis; the spacing $\\frac{\\lambda D}{d}$ is unchanged."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Optics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In Young's double-slit experiment the width of the source slit is gradually increased. The fringes",
+    "options": [
+      "become sharper and brighter",
+      "become wider and stay sharp",
+      "become less distinct and finally disappear",
+      "move closer together and stay sharp"
+    ],
+    "answer": 2,
+    "explanation": "A wide source acts as many independent line sources whose fringe patterns are shifted relative to one another; they overlap and wash out the pattern."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Optics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two coherent waves of intensities $I$ and $4I$ meet at a point with a phase difference of $\\frac{\\pi}{2}$. The resultant intensity at that point is",
+    "options": [
+      "$5I$",
+      "$9I$",
+      "$I$",
+      "$3I$"
+    ],
+    "answer": 0,
+    "explanation": "$I_R = I_1 + I_2 + 2\\sqrt{I_1I_2}\\cos\\phi = I + 4I + 0 = 5I$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Optics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A soap film illuminated by white light looks coloured, but just before it bursts, where it is extremely thin, it looks black in reflected light. This is because",
+    "options": [
+      "the very thin film absorbs all wavelengths",
+      "the film becomes perfectly transparent and reflects nothing at either surface",
+      "the two reflected waves travel a path difference of one whole wavelength",
+      "light reflected from the front surface undergoes a phase change of $\\pi$ that the light from the back surface does not, so the two cancel"
+    ],
+    "answer": 3,
+    "explanation": "When the thickness is much less than $\\lambda$, the path difference is nearly zero, and the extra $\\pi$ shift on reflection at the air–soap boundary makes the two reflected waves cancel for every colour."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Optics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In Young's double-slit experiment the tenth bright fringe is 6 mm from the centre of the central bright fringe. The third dark fringe from the centre is at a distance of",
+    "options": [
+      "1.8 mm",
+      "1.2 mm",
+      "1.5 mm",
+      "2.1 mm"
+    ],
+    "answer": 2,
+    "explanation": "Fringe width $\\beta = \\frac{6}{10} = 0.6$ mm. The third dark fringe lies at $2.5\\beta = 1.5$ mm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Optics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In Young's double-slit experiment one of the two slits is made narrower, so that less light passes through it, the slit separation staying the same. As a result,",
+    "options": [
+      "the fringe width decreases",
+      "the fringes disappear completely",
+      "the dark fringes are no longer completely dark, while the fringe width is unchanged",
+      "the bright fringes become brighter and the dark fringes stay completely dark"
+    ],
+    "answer": 2,
+    "explanation": "With unequal amplitudes, $I_{min} = (\\sqrt{I_1} - \\sqrt{I_2})^2 > 0$, so contrast falls; the spacing $\\frac{\\lambda D}{d}$ does not depend on intensities."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Optics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In Young's double-slit experiment the slits are 2 mm apart and the screen is 1 m away, with light of wavelength 600 nm. A point on the screen 0.6 mm from the centre of the pattern lies on",
+    "options": [
+      "the second dark fringe",
+      "the second bright fringe",
+      "the third bright fringe",
+      "the first dark fringe"
+    ],
+    "answer": 1,
+    "explanation": "Path difference $= \\frac{yd}{D} = \\frac{0.6 \\times 10^{-3} \\times 2 \\times 10^{-3}}{1} = 1.2\\ \\mu$m $= 2\\lambda$, which gives the second bright fringe."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Optics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Statement I: In Young's double-slit experiment, doubling the distance from the slits to the screen doubles the fringe width. Statement II: Doing so also doubles the angular width of a fringe. Which is correct?",
+    "options": [
+      "Both statements are true",
+      "Statement I is true and Statement II is false",
+      "Statement I is false and Statement II is true",
+      "Both statements are false"
+    ],
+    "answer": 1,
+    "explanation": "$\\beta = \\frac{\\lambda D}{d}$ is proportional to $D$, so I is true, but the angular width $\\frac{\\lambda}{d}$ does not depend on $D$, so II is false."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Optics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In a double-slit interference pattern, the distance from the centre of the central bright fringe to the fourth dark fringe on one side is 7 mm. The fringe width is",
+    "options": [
+      "1.75 mm",
+      "1.4 mm",
+      "2.33 mm",
+      "2 mm"
+    ],
+    "answer": 3,
+    "explanation": "The fourth dark fringe lies at $3.5\\beta$, so $\\beta = \\frac{7}{3.5} = 2$ mm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Optics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Plane-polarised light passes through an analyser. Through what angle, measured from the position of maximum transmission, must the analyser be turned so that the transmitted intensity is 75% of its maximum?",
+    "options": [
+      "60°",
+      "41.4°",
+      "75°",
+      "30°"
+    ],
+    "answer": 3,
+    "explanation": "Malus's law: $\\cos^2\\theta = 0.75$, so $\\cos\\theta = \\frac{\\sqrt{3}}{2}$ and $\\theta = 30°$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Optics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Sunlight reflected from a calm water surface (refractive index $\\frac{4}{3}$) is found to be completely plane-polarised. The angle of refraction of the light that enters the water is about",
+    "options": [
+      "37°",
+      "53°",
+      "49°",
+      "41°"
+    ],
+    "answer": 0,
+    "explanation": "Complete polarisation occurs at Brewster's angle, $\\tan i_p = \\frac{4}{3}$, so $i_p \\approx 53°$; then the reflected and refracted rays are perpendicular, and $r = 90° - 53° = 37°$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Optics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Light from the clear sky, seen at right angles to the direction of the Sun, is largely plane-polarised. This is because of",
+    "options": [
+      "scattering of sunlight by the molecules of the air",
+      "reflection of sunlight from clouds",
+      "refraction of sunlight in the atmosphere",
+      "interference of sunlight in thin layers of air"
+    ],
+    "answer": 0,
+    "explanation": "Molecules set oscillating by sunlight radiate sideways; viewed at 90° to the beam, only the vibration perpendicular to the plane of scattering reaches the observer."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Optics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In the diffraction pattern of a single slit, the first minimum for light of wavelength 600 nm falls at the same angle as the first secondary maximum for light of another wavelength. Taking the first secondary maximum at $a\\sin\\theta \\approx \\frac{3\\lambda}{2}$, that wavelength is",
+    "options": [
+      "900 nm",
+      "400 nm",
+      "300 nm",
+      "450 nm"
+    ],
+    "answer": 1,
+    "explanation": "$a\\sin\\theta = 600$ nm for the minimum and $\\frac{3}{2}\\lambda'$ for the maximum, so $\\lambda' = \\frac{600}{1.5} = 400$ nm."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Optics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The two headlights of a car are 1.2 m apart. Taking the pupil of the eye as 3 mm across and the wavelength as 500 nm, and considering only diffraction at the pupil, the greatest distance at which the eye can just see the lights as two is about",
+    "options": [
+      "0.59 km",
+      "2.9 km",
+      "5.9 km",
+      "59 km"
+    ],
+    "answer": 2,
+    "explanation": "Least resolvable angle $\\theta = \\frac{1.22\\lambda}{D} = \\frac{1.22 \\times 500 \\times 10^{-9}}{3 \\times 10^{-3}} \\approx 2.03 \\times 10^{-4}$ rad, so $L = \\frac{1.2}{\\theta} \\approx 5.9$ km."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Optics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In an oil-immersion microscope, a drop of oil of high refractive index fills the space between the specimen and the objective. This improves the resolving power because",
+    "options": [
+      "the oil makes the light travel faster",
+      "it raises the numerical aperture $n\\sin\\theta$ of the objective, in effect shortening the wavelength",
+      "the oil magnifies the specimen like an extra lens",
+      "the oil stops the light from being polarised"
+    ],
+    "answer": 1,
+    "explanation": "The least resolvable separation is $\\frac{1.22\\lambda}{2n\\sin\\theta}$; a larger $n$ shortens the wavelength in the medium and so lets finer detail be resolved."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Optics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A single-slit diffraction experiment is set up in air and is then repeated with the whole apparatus under water, everything else unchanged. Under water the central bright band",
+    "options": [
+      "becomes narrower",
+      "becomes wider",
+      "stays the same width",
+      "disappears"
+    ],
+    "answer": 0,
+    "explanation": "The angular half-width of the central band is $\\frac{\\lambda}{a}$, and the wavelength in water is $\\frac{\\lambda}{n}$, smaller than in air, so the band narrows."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Optics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Unpolarised light of intensity $I_0$ passes through four polarisers in turn. The transmission axis of each polariser is turned 30° from that of the one before it, always in the same sense. The intensity that emerges is",
+    "options": [
+      "$\\frac{27}{128}I_0$",
+      "$\\frac{27}{64}I_0$",
+      "$\\frac{9}{32}I_0$",
+      "$\\frac{1}{16}I_0$"
+    ],
+    "answer": 0,
+    "explanation": "The first polariser passes $\\frac{I_0}{2}$, and each of the next three passes $\\cos^2 30° = \\frac{3}{4}$, giving $\\frac{I_0}{2}\\left(\\frac{3}{4}\\right)^3 = \\frac{27}{128}I_0$."
+  },
+  {
+    "subject": "physics",
+    "topic": "Wave Optics",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Compared with the polarising (Brewster) angle for light reflected from water (refractive index 1.33), the polarising angle for light reflected from glass (refractive index 1.5) is",
+    "options": [
+      "smaller",
+      "equal",
+      "zero, as glass cannot polarise light by reflection",
+      "larger"
+    ],
+    "answer": 3,
+    "explanation": "$\\tan i_p = \\mu$: about 56° for glass and 53° for water, so the angle for glass is larger."
+  }
+]

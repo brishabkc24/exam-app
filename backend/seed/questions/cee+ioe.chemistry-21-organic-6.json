@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "chemistry",
+    "topic": "Organic Nomenclature",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Give the IUPAC name of $\\mathrm{CH_3CH(CH_3)CH(OH)CH_3}$.",
+    "options": [
+      "2-Methylbutan-3-ol",
+      "2-Methylbutan-2-ol",
+      "1,2-Dimethylpropan-1-ol",
+      "3-Methylbutan-2-ol"
+    ],
+    "answer": 3,
+    "explanation": "The longest chain holding the -OH carbon has four carbons. Numbering from the end nearer the -OH puts it on C2 and the methyl on C3."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Organic Nomenclature",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The dicarboxylic acid $\\mathrm{HOOC-CH_2-CH(CH_3)-COOH}$ is named, by IUPAC rules,",
+    "options": [
+      "2-Methylbutanedioic acid",
+      "3-Methylbutanedioic acid",
+      "2-Methylpentanedioic acid",
+      "Pentanedioic acid"
+    ],
+    "answer": 0,
+    "explanation": "Both -COOH carbons belong to the four-carbon parent chain (butanedioic acid). Either end may be C1, so the methyl gets the lower locant, 2."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Organic Nomenclature",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "When a compound has more than one functional group, the group named as the suffix is chosen by priority. Which order of decreasing priority is correct?",
+    "options": [
+      "Aldehyde > carboxylic acid > ketone > alcohol",
+      "Alcohol > carboxylic acid > aldehyde > ketone",
+      "Carboxylic acid > alcohol > aldehyde > ketone",
+      "Carboxylic acid > aldehyde > ketone > alcohol"
+    ],
+    "answer": 3,
+    "explanation": "IUPAC priority runs acid > (anhydride, ester, acid halide, amide) > nitrile > aldehyde > ketone > alcohol > amine, so the acid becomes the suffix and an -OH becomes the prefix hydroxy-."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Organic Nomenclature",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Ethyl acetoacetate, $\\mathrm{CH_3COCH_2COOC_2H_5}$, has the IUPAC name",
+    "options": [
+      "Ethyl 2-oxobutanoate",
+      "Ethyl 4-oxobutanoate",
+      "Ethyl 3-oxobutanoate",
+      "1-Ethoxybutane-1,3-dione"
+    ],
+    "answer": 2,
+    "explanation": "The ester outranks the ketone, so the parent is butanoate numbered from the ester carbon (C1). The ketone carbon is C3, giving the prefix 3-oxo."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Organic Nomenclature",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The IUPAC name of propargyl alcohol, $\\mathrm{HC\\equiv C-CH_2OH}$, is",
+    "options": [
+      "Prop-1-yn-3-ol",
+      "Prop-2-en-1-ol",
+      "Propan-1-ol",
+      "Prop-2-yn-1-ol"
+    ],
+    "answer": 3,
+    "explanation": "The -OH is the principal group and takes locant 1. The triple bond then starts at C2, giving prop-2-yn-1-ol."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Organic Nomenclature",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Acetophenone, $\\mathrm{C_6H_5COCH_3}$, is named by IUPAC as",
+    "options": [
+      "2-Phenylethanal",
+      "1-Phenylethan-1-one",
+      "1-Phenylpropan-1-one",
+      "Methyl benzoate"
+    ],
+    "answer": 1,
+    "explanation": "The parent is the two-carbon ketone chain, ethanone, with the C=O at C1, and the phenyl group also sits on C1."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Organic Nomenclature",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The IUPAC name of $\\mathrm{ClCH_2CH_2CH_2COCl}$ is",
+    "options": [
+      "1,4-Dichlorobutan-1-one",
+      "4-Chlorobutanoyl chloride",
+      "3-Chloropropanoyl chloride",
+      "4-Chlorobutanal"
+    ],
+    "answer": 1,
+    "explanation": "The acid chloride group is the principal group, so the four-carbon chain is numbered from the COCl carbon (C1). The other chlorine is on C4 and is named as a prefix."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Organic Nomenclature",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The IUPAC name of $\\mathrm{CH_3COCH_2NH_2}$ is",
+    "options": [
+      "1-Aminopropan-2-one",
+      "3-Aminopropan-2-one",
+      "2-Oxopropan-1-amine",
+      "1-Aminopropanal"
+    ],
+    "answer": 0,
+    "explanation": "A ketone outranks an amine, so the name ends in -one and -NH2 becomes the prefix amino-. Numbering that gives the C=O the lowest locant (2) puts the amino group on C1."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Organic Fundamentals",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which of the following is an alicyclic compound?",
+    "options": [
+      "Benzene",
+      "Cyclohexane",
+      "Pyridine",
+      "Hexane"
+    ],
+    "answer": 1,
+    "explanation": "Alicyclic compounds have a ring of carbon atoms but are not aromatic. Benzene is aromatic, pyridine is heterocyclic and hexane is open-chain."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Organic Fundamentals",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The general formula $\\mathrm{C_nH_{2n}O}$ fits two homologous series that are functional isomers of each other. They are the saturated open-chain",
+    "options": [
+      "Alcohols and ethers",
+      "Aldehydes and ketones",
+      "Carboxylic acids and esters",
+      "Alkenes and cycloalkanes"
+    ],
+    "answer": 1,
+    "explanation": "Saturated aldehydes and ketones both have the formula $\\mathrm{C_nH_{2n}O}$, e.g. propanal and propanone. Alcohols and ethers are $\\mathrm{C_nH_{2n+2}O}$; acids and esters are $\\mathrm{C_nH_{2n}O_2}$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Organic Fundamentals",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "How many structural isomers of molecular formula $\\mathrm{C_7H_8O}$ contain a benzene ring? (Count phenols, alcohols and ethers.)",
+    "options": [
+      "4",
+      "3",
+      "5",
+      "6"
+    ],
+    "answer": 2,
+    "explanation": "Three cresols (2-, 3- and 4-methylphenol), benzyl alcohol and methoxybenzene (anisole): 3 + 1 + 1 = 5."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Organic Fundamentals",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Propan-1-ol and propan-2-ol have the same carbon chain and the same functional group, but the -OH group is on a different carbon. They are",
+    "options": [
+      "Chain isomers",
+      "Functional isomers",
+      "Position isomers",
+      "Metamers"
+    ],
+    "answer": 2,
+    "explanation": "Isomers that differ only in the position of the functional group on the same carbon skeleton are position isomers."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Organic Fundamentals",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of the following pairs are NOT isomers of each other?",
+    "options": [
+      "Propanal and propanone",
+      "Ethanol and ethanal",
+      "But-1-ene and cyclobutane",
+      "Methyl ethanoate and ethyl methanoate"
+    ],
+    "answer": 1,
+    "explanation": "Ethanol is $\\mathrm{C_2H_6O}$ and ethanal is $\\mathrm{C_2H_4O}$, so they have different molecular formulas. Each other pair shares one formula ($\\mathrm{C_3H_6O}$, $\\mathrm{C_4H_8}$, $\\mathrm{C_3H_6O_2}$)."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Organic Fundamentals",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of the following compounds does NOT show keto-enol tautomerism?",
+    "options": [
+      "Propanone",
+      "Ethanal",
+      "Benzaldehyde, $\\mathrm{C_6H_5CHO}$",
+      "Cyclohexanone"
+    ],
+    "answer": 2,
+    "explanation": "Keto-enol tautomerism needs a hydrogen on the carbon next to the C=O (an alpha-hydrogen). The CHO group of benzaldehyde is attached to a ring carbon that has no hydrogen."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Organic Fundamentals",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Cis-trans isomers are possible only when each carbon of the C=C bond carries two different groups. Which compound meets this condition?",
+    "options": [
+      "Propenoic acid, $\\mathrm{CH_2=CHCOOH}$",
+      "2-Methylpropene, $\\mathrm{(CH_3)_2C=CH_2}$",
+      "1,1-Dichloroethene, $\\mathrm{CH_2=CCl_2}$",
+      "But-2-enoic acid, $\\mathrm{CH_3CH=CHCOOH}$"
+    ],
+    "answer": 3,
+    "explanation": "In but-2-enoic acid one alkene carbon has H and CH3, the other H and COOH. Each of the others has a carbon bearing two identical groups."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Organic Fundamentals",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The open-chain form of glucose, $\\mathrm{HOCH_2(CHOH)_4CHO}$, has four chiral carbon atoms, all different. The maximum number of optical isomers for this structure is",
+    "options": [
+      "8",
+      "16",
+      "4",
+      "32"
+    ],
+    "answer": 1,
+    "explanation": "With n different chiral centres the number of optical isomers is $2^n = 2^4 = 16$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Organic Fundamentals",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which compound is optically inactive because of internal compensation, even though it contains chiral carbon atoms?",
+    "options": [
+      "Racemic lactic acid",
+      "(+)-Lactic acid",
+      "meso-Tartaric acid",
+      "Glycine"
+    ],
+    "answer": 2,
+    "explanation": "meso-Tartaric acid has a plane of symmetry, so the rotation by one half cancels that by the other half within the molecule. A racemic mixture is inactive by external compensation, and glycine has no chiral carbon."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Organic Fundamentals",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Statement I: Ethene, $\\mathrm{CH_2=CH_2}$, does not show geometrical isomerism. Statement II: Rotation about a carbon-carbon double bond is restricted. Which is correct?",
+    "options": [
+      "Both statements are true, and II is the reason for I",
+      "Statement I is true but statement II is false",
+      "Both statements are true, but II is not the reason for I",
+      "Statement I is false but statement II is true"
+    ],
+    "answer": 2,
+    "explanation": "Rotation about C=C is indeed restricted, but ethene lacks cis-trans isomers because each carbon carries two identical H atoms, not because of restricted rotation."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Organic Fundamentals",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "How many stereoisomers in all does pent-3-en-2-ol, $\\mathrm{CH_3CH=CH-CH(OH)CH_3}$, have?",
+    "options": [
+      "2",
+      "4",
+      "3",
+      "6"
+    ],
+    "answer": 1,
+    "explanation": "It has one chiral carbon (C2) and a C=C that can be cis or trans. These are independent, so 2 x 2 = 4 stereoisomers."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Organic Fundamentals",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "A pair of enantiomers differ from each other in their",
+    "options": [
+      "Melting points",
+      "Solubility in water",
+      "Boiling points",
+      "Direction of rotation of plane-polarised light"
+    ],
+    "answer": 3,
+    "explanation": "Enantiomers have identical physical properties except that they rotate plane-polarised light by equal amounts in opposite directions."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Organic Fundamentals",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Heterolytic fission of the C-Cl bond in 2-chloro-2-methylpropane, $\\mathrm{(CH_3)_3C-Cl}$, gives",
+    "options": [
+      "$\\mathrm{(CH_3)_3C^+}$ and $\\mathrm{Cl^-}$",
+      "$\\mathrm{(CH_3)_3C^-}$ and $\\mathrm{Cl^+}$",
+      "$\\mathrm{(CH_3)_3C\\cdot}$ and $\\mathrm{Cl\\cdot}$",
+      "$\\mathrm{(CH_3)_3C^+}$ and $\\mathrm{Cl\\cdot}$"
+    ],
+    "answer": 0,
+    "explanation": "In heterolysis both bonding electrons go to the more electronegative atom, chlorine, leaving a tertiary carbocation."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Organic Fundamentals",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The correct order of stability of the following carbocations is",
+    "options": [
+      "$\\mathrm{CH_3^+ > C_6H_5CH_2^+ > (C_6H_5)_2CH^+ > (C_6H_5)_3C^+}$",
+      "$\\mathrm{C_6H_5CH_2^+ > (C_6H_5)_2CH^+ > (C_6H_5)_3C^+ > CH_3^+}$",
+      "$\\mathrm{(C_6H_5)_2CH^+ > (C_6H_5)_3C^+ > C_6H_5CH_2^+ > CH_3^+}$",
+      "$\\mathrm{(C_6H_5)_3C^+ > (C_6H_5)_2CH^+ > C_6H_5CH_2^+ > CH_3^+}$"
+    ],
+    "answer": 3,
+    "explanation": "Each phenyl ring delocalises the positive charge by resonance, so the more phenyl groups on the cationic carbon, the more stable the ion; the methyl cation has no such help."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Organic Fundamentals",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A nucleophile that can attack through two different atoms is called ambident. Which of the following is an ambident nucleophile?",
+    "options": [
+      "$\\mathrm{OH^-}$",
+      "$\\mathrm{CN^-}$",
+      "$\\mathrm{Cl^-}$",
+      "$\\mathrm{NH_3}$"
+    ],
+    "answer": 1,
+    "explanation": "The cyanide ion can bond through carbon (giving nitriles) or through nitrogen (giving isocyanides)."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Organic Fundamentals",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "A carbene such as methylene, $\\mathrm{:CH_2}$, is best described as",
+    "options": [
+      "A negatively charged species with a carbon bearing a lone pair, which behaves as a nucleophile",
+      "A positively charged species with a carbon having six valence electrons",
+      "A neutral species with a divalent carbon having six valence electrons, which behaves as an electrophile",
+      "A neutral species with a trivalent carbon having seven valence electrons"
+    ],
+    "answer": 2,
+    "explanation": "A carbene carbon forms only two bonds and keeps two non-bonding electrons, so it has six valence electrons, no charge, and seeks electrons. The last option describes a free radical."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Organic Fundamentals",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The carbon atom of the methyl carbanion, $\\mathrm{CH_3^-}$, is",
+    "options": [
+      "$sp^2$ hybridised and planar, with an empty p orbital",
+      "$sp^3$ hybridised and pyramidal, with a lone pair in one hybrid orbital",
+      "$sp$ hybridised and linear",
+      "$sp^2$ hybridised and planar, with one unpaired electron in a p orbital"
+    ],
+    "answer": 1,
+    "explanation": "The carbanion carbon has three bond pairs and one lone pair, like ammonia, so it is sp3 and pyramidal. The planar sp2 descriptions fit the carbocation and the methyl radical."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Organic Fundamentals",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The stability of alkyl free radicals follows the order tertiary > secondary > primary > methyl. This is mainly explained by",
+    "options": [
+      "Hyperconjugation of the alpha C-H bonds with the half-filled p orbital",
+      "Resonance with lone pairs on the carbon",
+      "The electron-withdrawing inductive effect of alkyl groups",
+      "The electromeric effect of the alkyl groups"
+    ],
+    "answer": 0,
+    "explanation": "More alkyl groups give more alpha C-H bonds whose electrons can delocalise into the half-filled p orbital (helped by their +I effect), so the tertiary radical is the most stable."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Organic Fundamentals",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which group, when attached to a benzene ring, withdraws electrons by the inductive effect but releases electrons by the resonance (mesomeric) effect?",
+    "options": [
+      "$\\mathrm{-Cl}$",
+      "$\\mathrm{-NO_2}$",
+      "$\\mathrm{-CN}$",
+      "$\\mathrm{-CH_3}$"
+    ],
+    "answer": 0,
+    "explanation": "Chlorine is more electronegative than carbon (-I) but has lone pairs it can share with the ring (+R). -NO2 and -CN are -I and -R, and -CH3 is +I."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Organic Fundamentals",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Propene reacts with HBr in the dark, without any peroxide, to give 2-bromopropane. The reaction is an example of",
+    "options": [
+      "Nucleophilic addition",
+      "Free-radical substitution",
+      "Electrophilic substitution",
+      "Electrophilic addition"
+    ],
+    "answer": 3,
+    "explanation": "The proton (an electrophile) first attacks the $\\pi$ bond to form a carbocation, which then takes up bromide; two groups are added across the double bond."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Organic Fundamentals",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Statement I: The ethyl carbocation, $\\mathrm{CH_3CH_2^+}$, is more stable than the methyl carbocation, $\\mathrm{CH_3^+}$. Statement II: The methyl group in $\\mathrm{CH_3CH_2^+}$ withdraws electrons from the positive carbon by its inductive effect. Which is correct?",
+    "options": [
+      "Both statements are true, and II is the reason for I",
+      "Both statements are true, but II is not the reason for I",
+      "Statement I is false but statement II is true",
+      "Statement I is true but statement II is false"
+    ],
+    "answer": 3,
+    "explanation": "The ethyl cation is the more stable one, but because the methyl group releases electrons (+I effect and hyperconjugation), not because it withdraws them."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Organic Fundamentals",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of the following carbanions is the most stable?",
+    "options": [
+      "$\\mathrm{CH_2=CH^-}$",
+      "$\\mathrm{CH_3CH_2^-}$",
+      "$\\mathrm{(CH_3)_3C^-}$",
+      "$\\mathrm{HC\\equiv C^-}$"
+    ],
+    "answer": 3,
+    "explanation": "In the ethynide ion the lone pair is in an sp orbital (50% s-character), held closest to the nucleus. This is why terminal alkynes are more acidic than alkenes and alkanes."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Organic Fundamentals",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In Liebig's method, 0.24 g of an organic compound on complete combustion gave 0.66 g of $\\mathrm{CO_2}$ and 0.27 g of $\\mathrm{H_2O}$. The percentages of carbon and hydrogen in it are respectively (C = 12, H = 1, O = 16)",
+    "options": [
+      "75.0% and 6.2%",
+      "27.3% and 11.1%",
+      "75.0% and 12.5%",
+      "62.5% and 12.5%"
+    ],
+    "answer": 2,
+    "explanation": "Mass of C = $0.66 \\times \\frac{12}{44} = 0.18$ g, so C = 75.0%. Mass of H = $0.27 \\times \\frac{2}{18} = 0.03$ g, so H = 12.5%."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Organic Fundamentals",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "An organic compound contains 54.5% carbon, 9.1% hydrogen and the rest oxygen. Its vapour density is 44. Its molecular formula is (C = 12, H = 1, O = 16)",
+    "options": [
+      "$\\mathrm{C_2H_4O}$",
+      "$\\mathrm{C_4H_8O_2}$",
+      "$\\mathrm{C_3H_4O_3}$",
+      "$\\mathrm{C_5H_{12}O}$"
+    ],
+    "answer": 1,
+    "explanation": "Mole ratio C : H : O = 4.54 : 9.1 : 2.275 = 2 : 4 : 1, so the empirical formula is $\\mathrm{C_2H_4O}$ (44). Molar mass = 2 x 44 = 88, so the formula is $\\mathrm{C_4H_8O_2}$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Organic Fundamentals",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In Kjeldahl's method, the ammonia from 0.75 g of an organic compound was passed into 30 mL of 0.5 M $\\mathrm{H_2SO_4}$. The acid left over needed 20 mL of 1 M NaOH for neutralisation. The percentage of nitrogen in the compound is (N = 14)",
+    "options": [
+      "37.3%",
+      "18.7%",
+      "56.0%",
+      "9.3%"
+    ],
+    "answer": 1,
+    "explanation": "Acid taken = 30 x 0.5 x 2 = 30 mmol of $\\mathrm{H^+}$; NaOH used = 20 mmol, so $\\mathrm{NH_3}$ = 10 mmol. Mass of N = 0.14 g, and $\\frac{0.14}{0.75} \\times 100 = 18.7\\%$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Organic Fundamentals",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Kjeldahl's method cannot be used to estimate the nitrogen in which of the following compounds?",
+    "options": [
+      "Pyridine",
+      "Urea",
+      "Acetamide",
+      "Aniline"
+    ],
+    "answer": 0,
+    "explanation": "Nitrogen in a ring (pyridine) or in nitro and azo groups is not changed into ammonium sulphate by boiling with concentrated sulphuric acid."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Organic Fundamentals",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In Dumas method, 0.25 g of an organic compound gave 40 mL of nitrogen collected over water at 300 K and 725 mm Hg pressure. The aqueous tension at 300 K is 25 mm Hg. The percentage of nitrogen in the compound is (N = 14; molar volume at STP 22.4 L)",
+    "options": [
+      "17.4%",
+      "16.8%",
+      "18.4%",
+      "20.0%"
+    ],
+    "answer": 1,
+    "explanation": "Dry pressure = 700 mm. Volume at STP = $40 \\times \\frac{700}{760} \\times \\frac{273}{300} = 33.5$ mL; mass of $\\mathrm{N_2} = \\frac{33.5}{22400} \\times 28 = 0.0419$ g, which is 16.8% of 0.25 g."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Organic Fundamentals",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In the estimation of phosphorus, 0.20 g of an organic compound gave 0.111 g of magnesium pyrophosphate, $\\mathrm{Mg_2P_2O_7}$. The percentage of phosphorus in the compound is (Mg = 24, P = 31, O = 16)",
+    "options": [
+      "7.75%",
+      "24.2%",
+      "15.5%",
+      "31.0%"
+    ],
+    "answer": 2,
+    "explanation": "Molar mass of $\\mathrm{Mg_2P_2O_7}$ = 222 and it holds 62 g of P. Mass of P = $0.111 \\times \\frac{62}{222} = 0.031$ g, which is 15.5% of 0.20 g."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Organic Fundamentals",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In Lassaigne's test the organic compound is fused with sodium metal. The purpose of this is to",
+    "options": [
+      "Burn all the carbon to carbon dioxide",
+      "Remove the water of crystallisation from the compound",
+      "Make the compound soluble in organic solvents",
+      "Convert covalently bound nitrogen, sulphur and halogens into ionic salts such as NaCN, $\\mathrm{Na_2S}$ and NaX"
+    ],
+    "answer": 3,
+    "explanation": "Covalent elements do not give ionic tests directly; fusion with sodium turns them into water-soluble sodium salts that can be tested in the extract."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Organic Fundamentals",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Beilstein's test (a green flame with a heated copper wire) is not a sure test for halogens because",
+    "options": [
+      "The green colour comes from sodium, not from copper",
+      "Some compounds without halogen, such as urea and thiourea, also give a green flame",
+      "It works only for iodine compounds",
+      "The copper wire reacts with carbon to give a green carbide"
+    ],
+    "answer": 1,
+    "explanation": "Volatile copper halides colour the flame green, but certain nitrogen compounds such as urea and thiourea form volatile copper cyanide that does the same."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Organic Fundamentals",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The sodium extract of an organic compound is boiled with dilute $\\mathrm{HNO_3}$ and then treated with $\\mathrm{AgNO_3}$ solution. A yellow precipitate forms which does not dissolve in concentrated ammonia. The compound contains",
+    "options": [
+      "Chlorine",
+      "Bromine",
+      "Sulphur",
+      "Iodine"
+    ],
+    "answer": 3,
+    "explanation": "AgI is yellow and insoluble in ammonia; AgCl is white and dissolves readily, and AgBr is pale yellow and only partly soluble."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Organic Fundamentals",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In Liebig's combustion method, the U-tube containing anhydrous $\\mathrm{CaCl_2}$ and the bulbs containing concentrated KOH solution absorb respectively",
+    "options": [
+      "Carbon dioxide and water",
+      "Water and nitrogen",
+      "Water and carbon dioxide",
+      "Carbon monoxide and carbon dioxide"
+    ],
+    "answer": 2,
+    "explanation": "Anhydrous calcium chloride is a drying agent that takes up water vapour, and potassium hydroxide absorbs the acidic gas carbon dioxide."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Hydrocarbons",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which sodium salt gives propane when it is heated with soda lime?",
+    "options": [
+      "Sodium butanoate",
+      "Sodium propanoate",
+      "Sodium ethanoate",
+      "Sodium pentanoate"
+    ],
+    "answer": 0,
+    "explanation": "Soda-lime decarboxylation replaces -COONa by H, so the alkane has one carbon fewer than the salt: $\\mathrm{C_3H_7COONa + NaOH \\to C_3H_8 + Na_2CO_3}$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Hydrocarbons",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Iodoethane is reduced with a zinc-copper couple in ethanol. The hydrocarbon formed is",
+    "options": [
+      "Ethene",
+      "Butane",
+      "Ethane",
+      "Ethyne"
+    ],
+    "answer": 2,
+    "explanation": "Nascent hydrogen from the couple replaces iodine by hydrogen: $\\mathrm{C_2H_5I + 2[H] \\to C_2H_6 + HI}$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Hydrocarbons",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The staggered and eclipsed conformations of ethane cannot be separated at room temperature because",
+    "options": [
+      "The energy barrier to rotation is about 250 kJ/mol, so they react before separating",
+      "Both conformations have exactly the same energy",
+      "The energy barrier to rotation about the C-C bond, about 12.5 kJ/mol, is too small",
+      "The C-C bond in ethane has partial double-bond character"
+    ],
+    "answer": 2,
+    "explanation": "The eclipsed form is only about 12.5 kJ/mol higher in energy, so thermal energy at room temperature turns one into the other very rapidly."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Hydrocarbons",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In the staggered conformation of ethane (Newman projection), the smallest dihedral angle between a C-H bond on the front carbon and one on the back carbon is",
+    "options": [
+      "60°",
+      "0°",
+      "120°",
+      "180°"
+    ],
+    "answer": 0,
+    "explanation": "In the staggered form each back C-H bond lies midway between two front C-H bonds, 60° from each. In the eclipsed form this angle is 0°."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Hydrocarbons",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The reactivity of the halogens towards an alkane in free-radical halogenation follows the order",
+    "options": [
+      "$\\mathrm{F_2 > Cl_2 > Br_2 > I_2}$",
+      "$\\mathrm{I_2 > Br_2 > Cl_2 > F_2}$",
+      "$\\mathrm{Cl_2 > F_2 > Br_2 > I_2}$",
+      "$\\mathrm{Br_2 > Cl_2 > F_2 > I_2}$"
+    ],
+    "answer": 0,
+    "explanation": "Fluorination is explosive, chlorination and bromination need light or heat, and iodination is reversible and needs an oxidising agent."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Hydrocarbons",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Propane is brominated with $\\mathrm{Br_2}$ in light at about 400 K. The main monobromo product is",
+    "options": [
+      "1-Bromopropane",
+      "1,2-Dibromopropane",
+      "2-Bromopropane",
+      "Bromoethane"
+    ],
+    "answer": 2,
+    "explanation": "Bromine radicals are highly selective and remove the easier secondary hydrogen, so about 97% of the product is 2-bromopropane."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Hydrocarbons",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In the free-radical chlorination of methane, which step is a chain-termination step?",
+    "options": [
+      "$\\mathrm{Cl_2 \\to 2Cl\\cdot}$",
+      "$\\mathrm{CH_4 + Cl\\cdot \\to CH_3\\cdot + HCl}$",
+      "$\\mathrm{CH_3\\cdot + Cl\\cdot \\to CH_3Cl}$",
+      "$\\mathrm{CH_3\\cdot + Cl_2 \\to CH_3Cl + Cl\\cdot}$"
+    ],
+    "answer": 2,
+    "explanation": "Termination removes radicals by joining two of them. Splitting chlorine is initiation, and the two steps that use one radical and make another are propagation."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Hydrocarbons",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "n-Butane is heated with anhydrous $\\mathrm{AlCl_3}$ and HCl at about 573 K. The product is",
+    "options": [
+      "But-1-ene",
+      "2-Methylpropane",
+      "Cyclobutane",
+      "Octane"
+    ],
+    "answer": 1,
+    "explanation": "Anhydrous AlCl3 with HCl isomerises straight-chain alkanes into branched ones; butane gives isobutane."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Hydrocarbons",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "An open-chain alkane has a vapour density of 36. How many structural isomers does it have? (C = 12, H = 1)",
+    "options": [
+      "2",
+      "4",
+      "3",
+      "5"
+    ],
+    "answer": 2,
+    "explanation": "Molar mass = 2 x 36 = 72, and $14n + 2 = 72$ gives n = 5, i.e. $\\mathrm{C_5H_{12}}$: pentane, 2-methylbutane and 2,2-dimethylpropane."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Hydrocarbons",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "n-Hexane vapour is passed over $\\mathrm{Cr_2O_3}$ supported on alumina at about 773 K and 10-20 atm. The main product is",
+    "options": [
+      "Cyclohexane",
+      "Benzene",
+      "Hex-1-ene",
+      "Propane"
+    ],
+    "answer": 1,
+    "explanation": "This is aromatisation (dehydrocyclisation): hexane loses four molecules of hydrogen, closing a ring and forming benzene."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Hydrocarbons",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Propene is treated with HBr in the presence of benzoyl peroxide, and the product is boiled with aqueous KOH. The final product is",
+    "options": [
+      "Propan-1-ol",
+      "Propan-2-ol",
+      "Propene",
+      "Propane-1,2-diol"
+    ],
+    "answer": 0,
+    "explanation": "With peroxide, HBr adds anti-Markovnikov to give 1-bromopropane; aqueous KOH then replaces Br by OH."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Hydrocarbons",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In the anti-Markovnikov addition of HBr to propene in the presence of a peroxide, the species that first attacks the double bond is",
+    "options": [
+      "A proton, $\\mathrm{H^+}$",
+      "A bromine atom, $\\mathrm{Br\\cdot}$",
+      "A bromide ion, $\\mathrm{Br^-}$",
+      "A hydrogen atom, $\\mathrm{H\\cdot}$"
+    ],
+    "answer": 1,
+    "explanation": "Peroxide radicals take H from HBr to make Br atoms. Br adds to the end carbon so that the more stable secondary radical forms, which then takes H from HBr."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Hydrocarbons",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Hydrogen chloride does not show the peroxide effect with propene. The usual reason given is that",
+    "options": [
+      "Chlorine atoms cannot exist even for a short time",
+      "HCl is too weak an acid to add to alkenes",
+      "The H-Cl bond is too strong to be broken by the free radicals formed from the peroxide",
+      "HCl reacts with the peroxide to form chlorine gas"
+    ],
+    "answer": 2,
+    "explanation": "The H-Cl bond (about 431 kJ/mol) is much stronger than H-Br, so the radical chain does not start and addition follows Markovnikov's rule."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Hydrocarbons",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Cyclohexene is treated with ozone and the ozonide is decomposed with zinc and water. The product is",
+    "options": [
+      "Two molecules of propanal",
+      "Cyclohexanone",
+      "Hexanedioic acid, $\\mathrm{HOOC(CH_2)_4COOH}$",
+      "Hexanedial, $\\mathrm{OHC(CH_2)_4CHO}$"
+    ],
+    "answer": 3,
+    "explanation": "Ozonolysis cleaves the C=C bond; because the double bond is in a ring, the ring opens into one six-carbon chain with an aldehyde group at each end. Zinc prevents oxidation to the diacid."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Hydrocarbons",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In Baeyer's test for unsaturation, a positive result is seen as",
+    "options": [
+      "A white precipitate forming at once",
+      "A red-brown colour of bromine appearing",
+      "A silver mirror forming on the walls of the tube",
+      "The purple colour of the permanganate disappearing and a brown precipitate of $\\mathrm{MnO_2}$ forming"
+    ],
+    "answer": 3,
+    "explanation": "Cold, dilute, alkaline KMnO4 oxidises the C=C to a diol and is itself reduced to brown manganese dioxide."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Hydrocarbons",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Ethene heated to about 473 K under 1000-2000 atm with a trace of oxygen or a peroxide gives low-density polythene. The polymerisation goes by a",
+    "options": [
+      "Free-radical chain mechanism",
+      "Coordination mechanism using a Ziegler-Natta catalyst",
+      "Condensation mechanism with loss of water",
+      "Carbanion mechanism started by sodium"
+    ],
+    "answer": 0,
+    "explanation": "Oxygen or the peroxide supplies free radicals that add to ethene and set off a chain of additions; Ziegler-Natta catalysts give high-density polythene at low pressure."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Hydrocarbons",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "cis-But-2-ene is treated with cold, dilute, alkaline $\\mathrm{KMnO_4}$. The product is",
+    "options": [
+      "meso-Butane-2,3-diol",
+      "A racemic mixture of butane-2,3-diol",
+      "Butanone",
+      "Ethanoic acid"
+    ],
+    "answer": 0,
+    "explanation": "Baeyer's reagent adds two OH groups to the same face of the double bond (syn addition). On the cis alkene this gives the symmetrical meso diol."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Hydrocarbons",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The addition of bromine to an alkene in $\\mathrm{CCl_4}$ goes through which intermediate?",
+    "options": [
+      "A cyclic bromonium ion",
+      "A free radical",
+      "A carbanion",
+      "A carbene"
+    ],
+    "answer": 0,
+    "explanation": "The polarised Br2 molecule gives Br+ to the pi bond, forming a three-membered bromonium ion that bromide then opens from the opposite side (anti addition)."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Hydrocarbons",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The reactivity of the hydrogen halides towards addition to an alkene is in the order",
+    "options": [
+      "HI > HBr > HCl > HF",
+      "HF > HCl > HBr > HI",
+      "HCl > HBr > HI > HF",
+      "HBr > HI > HCl > HF"
+    ],
+    "answer": 0,
+    "explanation": "The H-X bond becomes weaker from HF to HI, so HI gives its proton most easily to the double bond."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Hydrocarbons",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "1,2-Dibromopropane is warmed with zinc dust in methanol. The organic product is",
+    "options": [
+      "Propene",
+      "Propyne",
+      "Propane",
+      "Cyclopropane"
+    ],
+    "answer": 0,
+    "explanation": "Zinc removes the two bromine atoms from adjacent carbons (dehalogenation) and a double bond forms between them. Cyclopropane would come from the 1,3-dibromide."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Hydrocarbons",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of the following hydrocarbons liberates hydrogen when warmed with sodium metal?",
+    "options": [
+      "Ethene",
+      "Ethane",
+      "But-2-yne",
+      "Ethyne"
+    ],
+    "answer": 3,
+    "explanation": "Only an alkyne with a hydrogen on a triple-bonded carbon is acidic enough: $\\mathrm{2HC\\equiv CH + 2Na \\to 2HC\\equiv CNa + H_2}$. But-2-yne has no such hydrogen."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Hydrocarbons",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Silver acetylide precipitated from ammoniacal silver nitrate is warmed with dilute $\\mathrm{HNO_3}$. The organic product is",
+    "options": [
+      "Ethyne",
+      "Ethanal",
+      "Ethene",
+      "Ethanoic acid"
+    ],
+    "answer": 0,
+    "explanation": "The acid gives back the hydrocarbon from its metal salt, so terminal alkynes can be separated from other hydrocarbons and then recovered pure."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Hydrocarbons",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which alkyne gives an aldehyde, not a ketone, when warmed with dilute $\\mathrm{H_2SO_4}$ containing $\\mathrm{HgSO_4}$?",
+    "options": [
+      "Ethyne",
+      "Propyne",
+      "But-1-yne",
+      "But-2-yne"
+    ],
+    "answer": 0,
+    "explanation": "Hydration follows Markovnikov's rule; only ethyne puts the oxygen on a carbon that carries a hydrogen, giving ethanal. All higher alkynes give ketones."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Hydrocarbons",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "When ethyne is hydrated with dilute $\\mathrm{H_2SO_4}$ and $\\mathrm{HgSO_4}$, the unstable compound formed first, which then rearranges to the final product, is",
+    "options": [
+      "Ethanol",
+      "Ethenol (vinyl alcohol), $\\mathrm{CH_2=CHOH}$",
+      "Ethane-1,2-diol",
+      "Oxirane (ethylene oxide)"
+    ],
+    "answer": 1,
+    "explanation": "Water adds across one pi bond to give the enol, which at once tautomerises to the more stable keto form, ethanal."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Hydrocarbons",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "1,1,2,2-Tetrabromoethane is heated with excess zinc dust in ethanol. The hydrocarbon formed is",
+    "options": [
+      "Ethene",
+      "Ethane",
+      "Ethyne",
+      "Benzene"
+    ],
+    "answer": 2,
+    "explanation": "Zinc removes all four bromine atoms, two from each carbon, so a triple bond forms between them."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Hydrocarbons",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Ethyne is passed into a solution of $\\mathrm{Cu_2Cl_2}$ and $\\mathrm{NH_4Cl}$ and gives compound A. A adds one mole of HCl to give chloroprene, the monomer of neoprene. A is",
+    "options": [
+      "Buta-1,3-diene",
+      "Benzene",
+      "But-2-yne",
+      "Vinylacetylene, $\\mathrm{CH_2=CH-C\\equiv CH}$"
+    ],
+    "answer": 3,
+    "explanation": "Two ethyne molecules join linearly to give but-1-en-3-yne; HCl adds Markovnikov to its triple bond, giving 2-chlorobuta-1,3-diene."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Hydrocarbons",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The volume of ethyne, measured at STP, set free when 6.4 g of calcium carbide reacts completely with water is ($\\mathrm{CaC_2 + 2H_2O \\to Ca(OH)_2 + C_2H_2}$; Ca = 40, C = 12; molar volume 22.4 L)",
+    "options": [
+      "2.24 L",
+      "4.48 L",
+      "1.12 L",
+      "22.4 L"
+    ],
+    "answer": 0,
+    "explanation": "Molar mass of $\\mathrm{CaC_2}$ = 64, so 6.4 g is 0.1 mol, giving 0.1 mol of ethyne = 0.1 x 22.4 = 2.24 L."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Hydrocarbons",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Ethyne reacts with hydrogen cyanide in the presence of barium cyanide as catalyst. The product is",
+    "options": [
+      "Ethanenitrile, $\\mathrm{CH_3CN}$",
+      "Acrylonitrile, $\\mathrm{CH_2=CH-CN}$",
+      "Propanenitrile, $\\mathrm{CH_3CH_2CN}$",
+      "Ethyl isocyanide, $\\mathrm{C_2H_5NC}$"
+    ],
+    "answer": 1,
+    "explanation": "One molecule of HCN adds across the triple bond, leaving a C=C: the product is vinyl cyanide, used to make the fibre orlon."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Hydrocarbons",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The carbon-carbon bond length in ethyne is about",
+    "options": [
+      "154 pm",
+      "134 pm",
+      "139 pm",
+      "120 pm"
+    ],
+    "answer": 3,
+    "explanation": "The triple bond is the shortest carbon-carbon bond: about 154 pm in ethane, 134 pm in ethene, 139 pm in benzene and 120 pm in ethyne."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Hydrocarbons",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Lindlar's catalyst, used to stop the hydrogenation of an alkyne at the alkene stage, is",
+    "options": [
+      "Finely divided Raney nickel",
+      "Platinum black",
+      "Sodium dissolved in liquid ammonia",
+      "Palladium on $\\mathrm{CaCO_3}$ (or $\\mathrm{BaSO_4}$), partly poisoned with lead acetate or quinoline"
+    ],
+    "answer": 3,
+    "explanation": "The poisoned palladium is too weak to reduce the alkene further, so cis-alkenes are obtained; sodium in liquid ammonia is a reducing system that gives trans-alkenes."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Aromatic Hydrocarbons",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Hückel's rule needs $(4n + 2)$ $\\pi$ electrons in a planar cyclic conjugated system. Which species is aromatic with n = 0?",
+    "options": [
+      "Cyclopropenyl anion, $\\mathrm{C_3H_3^-}$",
+      "Cyclobutadiene, $\\mathrm{C_4H_4}$",
+      "Cyclopentadienyl cation, $\\mathrm{C_5H_5^+}$",
+      "Cyclopropenyl cation, $\\mathrm{C_3H_3^+}$"
+    ],
+    "answer": 3,
+    "explanation": "The cyclopropenyl cation has 2 $\\pi$ electrons (4n + 2 with n = 0). The anion, cyclobutadiene and the cyclopentadienyl cation each have 4 $\\pi$ electrons and are antiaromatic."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Aromatic Hydrocarbons",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The numbers of $\\sigma$ and $\\pi$ bonds in a molecule of benzene, $\\mathrm{C_6H_6}$, are",
+    "options": [
+      "6 $\\sigma$ and 3 $\\pi$",
+      "9 $\\sigma$ and 3 $\\pi$",
+      "12 $\\sigma$ and 3 $\\pi$",
+      "12 $\\sigma$ and 6 $\\pi$"
+    ],
+    "answer": 2,
+    "explanation": "There are 6 C-C and 6 C-H $\\sigma$ bonds, and three $\\pi$ bonds (6 delocalised $\\pi$ electrons)."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Aromatic Hydrocarbons",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Statement I: Benzene undergoes electrophilic substitution much more readily than addition. Statement II: In substitution the delocalised $\\pi$ system of the ring is kept, so the product keeps its aromatic stability. Which is correct?",
+    "options": [
+      "Both statements are true, but II is not the reason for I",
+      "Statement I is true but statement II is false",
+      "Both statements are true, and II is the reason for I",
+      "Statement I is false but statement II is true"
+    ],
+    "answer": 2,
+    "explanation": "Addition would destroy the aromatic sextet and lose the resonance energy, whereas substitution restores it after the electrophile attaches."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Aromatic Hydrocarbons",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In the chlorination of benzene with $\\mathrm{Cl_2}$ in the presence of anhydrous $\\mathrm{FeCl_3}$, the electrophile is",
+    "options": [
+      "$\\mathrm{Cl^-}$",
+      "$\\mathrm{Cl\\cdot}$",
+      "$\\mathrm{Cl^+}$",
+      "$\\mathrm{FeCl_4^-}$"
+    ],
+    "answer": 2,
+    "explanation": "The Lewis acid takes chloride from $\\mathrm{Cl_2}$: $\\mathrm{Cl_2 + FeCl_3 \\to Cl^+ + FeCl_4^-}$, and $\\mathrm{Cl^+}$ attacks the ring."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Aromatic Hydrocarbons",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Benzene is treated with $\\mathrm{CH_3Cl}$ and anhydrous $\\mathrm{AlCl_3}$ to give A. A is boiled with alkaline $\\mathrm{KMnO_4}$ and then acidified to give B. B is warmed with concentrated $\\mathrm{HNO_3}$ and $\\mathrm{H_2SO_4}$ to give C. C is",
+    "options": [
+      "4-Nitrobenzoic acid",
+      "3-Nitrobenzoic acid",
+      "2-Nitrotoluene",
+      "4-Nitrotoluene"
+    ],
+    "answer": 1,
+    "explanation": "A is toluene and B is benzoic acid. The -COOH group is a meta director, so nitration of B gives 3-nitrobenzoic acid."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Aromatic Hydrocarbons",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "How many isomers of molecular formula $\\mathrm{C_7H_7Cl}$ contain a benzene ring?",
+    "options": [
+      "3",
+      "5",
+      "4",
+      "2"
+    ],
+    "answer": 2,
+    "explanation": "Three ring-substituted chlorotoluenes (2-, 3- and 4-) and benzyl chloride, $\\mathrm{C_6H_5CH_2Cl}$: 3 + 1 = 4."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Aromatic Hydrocarbons",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Friedel-Crafts alkylation of benzene often gives polysubstituted products, but acylation stops after one group enters. This is because",
+    "options": [
+      "The acyl group withdraws electrons and deactivates the ring, while an alkyl group activates it",
+      "The acyl chloride is used in excess",
+      "The acylium ion cannot be formed a second time",
+      "AlCl3 is destroyed in alkylation but not in acylation"
+    ],
+    "answer": 0,
+    "explanation": "An alkyl group (+I) makes the product more reactive than benzene, inviting further attack; an acyl group (-R) makes the product less reactive."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Aromatic Hydrocarbons",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of the following is NOT a condition a compound must meet to be aromatic?",
+    "options": [
+      "Its ring must be made of carbon atoms only",
+      "It must be cyclic and planar",
+      "Every ring atom must have a p orbital in conjugation",
+      "It must have $(4n + 2)$ $\\pi$ electrons"
+    ],
+    "answer": 0,
+    "explanation": "Heterocycles such as pyridine, furan and thiophene are aromatic, so ring atoms other than carbon are allowed."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Aromatic Hydrocarbons",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of the following gives mainly the meta product on nitration?",
+    "options": [
+      "Benzaldehyde",
+      "Phenol",
+      "Toluene",
+      "Chlorobenzene"
+    ],
+    "answer": 0,
+    "explanation": "The -CHO group withdraws electrons by resonance and directs to meta. -OH, -CH3 and -Cl are ortho-para directors."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Aromatic Hydrocarbons",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which group makes the benzene ring the most reactive towards electrophilic substitution?",
+    "options": [
+      "$\\mathrm{-CH_3}$",
+      "$\\mathrm{-OH}$",
+      "$\\mathrm{-Cl}$",
+      "$\\mathrm{-CHO}$"
+    ],
+    "answer": 1,
+    "explanation": "-OH donates its lone pair strongly into the ring (+R), a much larger effect than the +I and hyperconjugation of -CH3; -Cl and -CHO deactivate."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Haloalkanes and Haloarenes",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Statement I: 2-Bromo-2-methylpropane, $\\mathrm{(CH_3)_3CBr}$, reacts faster than bromomethane by the $\\mathrm{S_N2}$ mechanism. Statement II: In an $\\mathrm{S_N2}$ reaction the nucleophile attacks the carbon from the side opposite the leaving group. Which is correct?",
+    "options": [
+      "Statement I is false but statement II is true",
+      "Both statements are true, and II is the reason for I",
+      "Both statements are true, but II is not the reason for I",
+      "Statement I is true but statement II is false"
+    ],
+    "answer": 0,
+    "explanation": "Backside attack is the true SN2 path, and the three methyl groups of the tertiary bromide block it, so the tertiary bromide is the slowest, not the fastest."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Haloalkanes and Haloarenes",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The $\\mathrm{S_N1}$ reaction of a haloalkane is favoured by",
+    "options": [
+      "Non-polar solvents such as hexane",
+      "Polar aprotic solvents such as acetone",
+      "The complete absence of any solvent",
+      "Polar protic solvents such as water and alcohols"
+    ],
+    "answer": 3,
+    "explanation": "Polar protic solvents solvate and stabilise both the carbocation and the halide ion formed in the slow ionisation step."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Haloalkanes and Haloarenes",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Methylmagnesium iodide in dry ether is poured onto solid carbon dioxide (dry ice), and the product is hydrolysed with dilute acid. The organic product is",
+    "options": [
+      "Methanoic acid",
+      "Propanoic acid",
+      "Ethanoic acid",
+      "Ethanal"
+    ],
+    "answer": 2,
+    "explanation": "The Grignard reagent adds to $\\mathrm{CO_2}$ to give $\\mathrm{CH_3COOMgI}$, and acid then gives $\\mathrm{CH_3COOH}$: one carbon is added to the chain."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Haloalkanes and Haloarenes",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Very pure chloroform is obtained by warming chloral hydrate with",
+    "options": [
+      "Aqueous sodium hydroxide",
+      "Bleaching powder",
+      "Zinc and hydrochloric acid",
+      "Concentrated sulphuric acid"
+    ],
+    "answer": 0,
+    "explanation": "$\\mathrm{CCl_3CH(OH)_2 + NaOH \\to CHCl_3 + HCOONa + H_2O}$; since chloral hydrate can be crystallised pure, the chloroform obtained is pure."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Haloalkanes and Haloarenes",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "The use of DDT as an insecticide has been banned in many countries mainly because it",
+    "options": [
+      "Explodes easily on storage",
+      "Is not biodegradable and builds up in the fatty tissues of animals along food chains",
+      "Reacts with water to give phosgene",
+      "Kills only a few kinds of insects"
+    ],
+    "answer": 1,
+    "explanation": "DDT breaks down very slowly and dissolves in fat, so its concentration rises at each step of a food chain and harms birds and fish."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Haloalkanes and Haloarenes",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Chlorobenzene is treated with chloromethane in the presence of anhydrous $\\mathrm{AlCl_3}$. The main products are",
+    "options": [
+      "3-Chlorotoluene",
+      "2-Chlorotoluene and 4-chlorotoluene",
+      "Toluene and chlorine",
+      "Benzyl chloride"
+    ],
+    "answer": 1,
+    "explanation": "This is Friedel-Crafts alkylation; chlorine, though deactivating, directs the methyl group to the ortho and para positions."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Haloalkanes and Haloarenes",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Chlorobenzene is heated with sodium metal in dry ether (Fittig reaction). The main product is",
+    "options": [
+      "Benzene",
+      "Phenol",
+      "Diphenyl ether, $\\mathrm{C_6H_5OC_6H_5}$",
+      "Biphenyl, $\\mathrm{C_6H_5-C_6H_5}$"
+    ],
+    "answer": 3,
+    "explanation": "Two aryl groups are joined as sodium removes the chlorine: $\\mathrm{2C_6H_5Cl + 2Na \\to C_6H_5-C_6H_5 + 2NaCl}$."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Haloalkanes and Haloarenes",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The dipole moment of chlorobenzene (about 1.7 D) is smaller than that of chloroethane (about 2.0 D). The reason is that in chlorobenzene",
+    "options": [
+      "The chlorine atom is larger than in chloroethane",
+      "The benzene ring withdraws electrons from chlorine by the inductive effect",
+      "The molecule is perfectly symmetrical",
+      "The C-Cl bond has partial double-bond character and the $sp^2$ carbon is more electronegative, so the bond is less polar"
+    ],
+    "answer": 3,
+    "explanation": "Resonance pushes some of chlorine's lone-pair density back into the ring, and the $sp^2$ carbon holds its electrons more tightly than an $sp^3$ carbon; both reduce the C-Cl bond polarity."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Haloalkanes and Haloarenes",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "The ease of dehydrohalogenation of haloalkanes by alcoholic KOH follows the order",
+    "options": [
+      "Primary > secondary > tertiary",
+      "Secondary > tertiary > primary",
+      "Primary > tertiary > secondary",
+      "Tertiary > secondary > primary"
+    ],
+    "answer": 3,
+    "explanation": "A tertiary halide has the most beta-hydrogens and gives the most substituted, most stable alkene, so it eliminates most easily."
+  },
+  {
+    "subject": "chemistry",
+    "topic": "Haloalkanes and Haloarenes",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of the following is the LEAST reactive towards nucleophilic substitution by aqueous NaOH?",
+    "options": [
+      "Allyl chloride, $\\mathrm{CH_2=CHCH_2Cl}$",
+      "Benzyl chloride, $\\mathrm{C_6H_5CH_2Cl}$",
+      "Vinyl chloride, $\\mathrm{CH_2=CHCl}$",
+      "Chloroethane, $\\mathrm{C_2H_5Cl}$"
+    ],
+    "answer": 2,
+    "explanation": "In vinyl chloride the chlorine's lone pair is in resonance with the C=C, giving the C-Cl bond partial double-bond character, as in chlorobenzene. Allyl and benzyl chlorides react readily."
+  }
+]

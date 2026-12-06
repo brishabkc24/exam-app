@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "aptitude",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "What is the next term in the series 2, 4, 10, 28, 82, ...?",
+    "options": [
+      "244",
+      "246",
+      "164",
+      "242"
+    ],
+    "answer": 0,
+    "explanation": "Each term is three times the previous term minus 2: 82 × 3 − 2 = 244. (The gaps 2, 6, 18, 54 also triple, giving 82 + 162 = 244.)"
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Find the next number: 5, 10, 8, 16, 14, 28, ?",
+    "options": [
+      "56",
+      "30",
+      "26",
+      "24"
+    ],
+    "answer": 2,
+    "explanation": "The steps alternate: × 2, then − 2. After 28 comes 28 − 2 = 26."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which number comes next in 10, 12, 15, 20, 27, 38, ...?",
+    "options": [
+      "49",
+      "53",
+      "52",
+      "51"
+    ],
+    "answer": 3,
+    "explanation": "The gaps are the prime numbers 2, 3, 5, 7, 11; the next gap is 13, so 38 + 13 = 51."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In the series 1, 2, 6, 15, 30, 56, 92, one number is wrong. Which one?",
+    "options": [
+      "30",
+      "56",
+      "15",
+      "92"
+    ],
+    "answer": 0,
+    "explanation": "The gaps should be the squares 1, 4, 9, 16, 25, 36. After 15 the next term must be 15 + 16 = 31, not 30; then 31 + 25 = 56 and 56 + 36 = 92 fit."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "The series 2, 3, 8, 27, 112, ... is built by multiplying by 1, 2, 3, ... and then adding the same number. What is the next term?",
+    "options": [
+      "565",
+      "560",
+      "561",
+      "570"
+    ],
+    "answer": 0,
+    "explanation": "2 × 1 + 1 = 3, 3 × 2 + 2 = 8, 8 × 3 + 3 = 27, 27 × 4 + 4 = 112, so the next term is 112 × 5 + 5 = 565."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What should replace the question mark? 8, 4, 4, 6, 12, ?",
+    "options": [
+      "24",
+      "36",
+      "20",
+      "30"
+    ],
+    "answer": 3,
+    "explanation": "The multipliers rise by one-half each time: × 0.5, × 1, × 1.5, × 2, and next × 2.5. So 12 × 2.5 = 30."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Number Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Complete the series: 12, 15, 21, 24, 30, 33, ?",
+    "options": [
+      "39",
+      "36",
+      "42",
+      "40"
+    ],
+    "answer": 0,
+    "explanation": "Each term adds the sum of its own digits: 33 + (3 + 3) = 39. The gaps also alternate +3, +6, which gives the same 39."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Letter Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which letter comes next? B, E, H, K, N, ...",
+    "options": [
+      "P",
+      "Q",
+      "R",
+      "O"
+    ],
+    "answer": 1,
+    "explanation": "Each letter is 3 places after the one before it: N (14) + 3 = Q (17)."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Letter Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Find the next letter in Z, X, U, Q, L, ...",
+    "options": [
+      "G",
+      "E",
+      "F",
+      "H"
+    ],
+    "answer": 2,
+    "explanation": "The letters go back by 2, 3, 4, 5 places; the next step back is 6, so L (12) − 6 = F (6)."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Letter Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "What comes next in AZ, BY, CX, ...?",
+    "options": [
+      "DV",
+      "DW",
+      "EW",
+      "CW"
+    ],
+    "answer": 1,
+    "explanation": "The first letter moves forward one place and the second moves back one place: D and W."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Letter Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which group comes next? BDF, HJL, NPR, ...",
+    "options": [
+      "TVX",
+      "SUW",
+      "TUV",
+      "UWY"
+    ],
+    "answer": 0,
+    "explanation": "Every letter skips one letter of the alphabet, and each group continues from where the last ended: after R come T, V, X."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Letter Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Find the next term: A2, C6, E10, G14, ...",
+    "options": [
+      "H16",
+      "I16",
+      "J18",
+      "I18"
+    ],
+    "answer": 3,
+    "explanation": "The letters skip one (A, C, E, G, I), and each number is twice the letter's position: I is 9th, so I18."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Letter Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which group of letters fills the blanks in order? pq_sp_rs_qr_",
+    "options": [
+      "rpqs",
+      "rqps",
+      "qrps",
+      "rqsp"
+    ],
+    "answer": 1,
+    "explanation": "The block pqrs repeats three times: pq(r)s p(q)rs (p)qr(s), so the blanks are r, q, p, s."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Letter Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "What comes next in K1, M4, O9, Q16, ...?",
+    "options": [
+      "S25",
+      "R25",
+      "S24",
+      "T36"
+    ],
+    "answer": 0,
+    "explanation": "The letters skip one (K, M, O, Q, S) and the numbers are the squares 1, 4, 9, 16, 25."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Letter Series",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which letter comes next? A, Z, C, X, E, V, ...",
+    "options": [
+      "T",
+      "F",
+      "G",
+      "U"
+    ],
+    "answer": 2,
+    "explanation": "Two series are mixed: A, C, E, ... moves forward by 2, and Z, X, V moves back by 2. The next term belongs to the first series, so G."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Analogies",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Carpenter : Saw :: Surgeon : ?",
+    "options": [
+      "Scalpel",
+      "Operation",
+      "Patient",
+      "Theatre"
+    ],
+    "answer": 0,
+    "explanation": "A carpenter cuts wood with a saw; a surgeon cuts with a scalpel. The pair is worker and the cutting tool he uses."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Analogies",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Cub is to lion as calf is to:",
+    "options": [
+      "Goat",
+      "Cow",
+      "Horse",
+      "Sheep"
+    ],
+    "answer": 1,
+    "explanation": "A cub is a young lion and a calf is a young cow. The young of a goat, horse and sheep are a kid, foal and lamb."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Analogies",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Thermometer : Temperature :: Barometer : ?",
+    "options": [
+      "Humidity",
+      "Wind speed",
+      "Atmospheric pressure",
+      "Rainfall"
+    ],
+    "answer": 2,
+    "explanation": "A thermometer measures temperature and a barometer measures atmospheric pressure. Humidity, wind speed and rainfall are measured by a hygrometer, an anemometer and a rain gauge."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Analogies",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Chapter is to book as act is to:",
+    "options": [
+      "Novel",
+      "Stage",
+      "Actor",
+      "Play"
+    ],
+    "answer": 3,
+    "explanation": "A book is divided into chapters and a play is divided into acts; the pair is part and the whole it belongs to."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Analogies",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Choose the number that completes the analogy: 7 : 42 :: 11 : ?",
+    "options": [
+      "121",
+      "132",
+      "110",
+      "99"
+    ],
+    "answer": 2,
+    "explanation": "42 = 7 × 6, a number times one less than itself. So 11 × 10 = 110."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Analogies",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "DEF : WVU :: KLM : ?",
+    "options": [
+      "PON",
+      "NOP",
+      "QPO",
+      "POQ"
+    ],
+    "answer": 0,
+    "explanation": "Each letter is replaced by its opposite letter in the alphabet (positions add up to 27): K-P, L-O, M-N, giving PON."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Analogies",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "BAT : CCW :: PEN : ?",
+    "options": [
+      "QFP",
+      "OCK",
+      "QGQ",
+      "QGP"
+    ],
+    "answer": 2,
+    "explanation": "The letters move forward by 1, 2 and 3 places: B→C, A→C, T→W. So P→Q, E→G, N→Q, giving QGQ."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Analogies",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Ornithology : Birds :: Entomology : ?",
+    "options": [
+      "Words",
+      "Fossils",
+      "Insects",
+      "Fish"
+    ],
+    "answer": 2,
+    "explanation": "Ornithology is the study of birds and entomology is the study of insects. The study of the origin of words is etymology, a word often confused with it."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Classification",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which is the odd one out: Tokyo, Paris, Sydney, Ottawa?",
+    "options": [
+      "Tokyo",
+      "Sydney",
+      "Paris",
+      "Ottawa"
+    ],
+    "answer": 1,
+    "explanation": "Tokyo, Paris and Ottawa are national capitals (of Japan, France and Canada). Sydney is not; Australia's capital is Canberra."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Classification",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Three of these numbers share a property. Which one does not: 27, 125, 729, 361?",
+    "options": [
+      "27",
+      "125",
+      "729",
+      "361"
+    ],
+    "answer": 3,
+    "explanation": "27, 125 and 729 are perfect cubes (3³, 5³ and 9³). 361 is 19², not a cube."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Classification",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Find the odd group: BDF, JLN, PRT, VWX",
+    "options": [
+      "BDF",
+      "VWX",
+      "JLN",
+      "PRT"
+    ],
+    "answer": 1,
+    "explanation": "In BDF, JLN and PRT one letter is skipped between each pair. VWX has consecutive letters."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Classification",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which one is different from the others: Copper, Zinc, Tin, Brass?",
+    "options": [
+      "Brass",
+      "Copper",
+      "Zinc",
+      "Tin"
+    ],
+    "answer": 0,
+    "explanation": "Copper, zinc and tin are chemical elements. Brass is an alloy, made mainly of copper and zinc."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Classification",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Three number pairs follow one rule. Which pair is the odd one out: 3 – 10, 5 – 26, 8 – 65, 6 – 35?",
+    "options": [
+      "3 – 10",
+      "5 – 26",
+      "8 – 65",
+      "6 – 35"
+    ],
+    "answer": 3,
+    "explanation": "In the others the second number is the square of the first plus 1 (9 + 1, 25 + 1, 64 + 1). For 6 it should be 37, but 35 is 36 − 1."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Classification",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which shape does not belong: Square, Rectangle, Rhombus, Triangle?",
+    "options": [
+      "Triangle",
+      "Square",
+      "Rectangle",
+      "Rhombus"
+    ],
+    "answer": 0,
+    "explanation": "A square, a rectangle and a rhombus all have four sides. A triangle has three."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Classification",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which number is the odd one out: 23, 29, 37, 51?",
+    "options": [
+      "23",
+      "29",
+      "37",
+      "51"
+    ],
+    "answer": 3,
+    "explanation": "23, 29 and 37 are prime. 51 = 3 × 17, so it is not prime."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Classification",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Three of these words are made of the same four letters. Which word is the odd one out: MEAT, MATE, TAME, TEAL?",
+    "options": [
+      "TEAL",
+      "MEAT",
+      "MATE",
+      "TAME"
+    ],
+    "answer": 0,
+    "explanation": "MEAT, MATE and TAME all use the letters A, E, M and T. TEAL has an L in place of the M."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Coding-Decoding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a code, LAMP is written as SPDO. How is DESK written in that code?",
+    "options": [
+      "GHVN",
+      "NVHG",
+      "NUHG",
+      "MVHG"
+    ],
+    "answer": 1,
+    "explanation": "Each letter moves 3 places forward (L→O, A→D, M→P, P→S) and the result is written backwards. DESK → GHVN → NVHG."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Coding-Decoding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a code, BED is written as 40 and CAB as 6. What is the code for FAD?",
+    "options": [
+      "11",
+      "24",
+      "36",
+      "16"
+    ],
+    "answer": 1,
+    "explanation": "The code is the product of the letters' positions: B × E × D = 2 × 5 × 4 = 40. So FAD = 6 × 1 × 4 = 24."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Coding-Decoding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If PLANET is coded as LPNATE, how is MARKET coded?",
+    "options": [
+      "AMRKTE",
+      "MAKRTE",
+      "AMKRTE",
+      "AMKRET"
+    ],
+    "answer": 2,
+    "explanation": "The letters are swapped in pairs: PL→LP, AN→NA, ET→TE. So MA→AM, RK→KR, ET→TE gives AMKRTE."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Coding-Decoding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a code language, 'mo pa ri' means 'rice is cheap', 'ri lo nu' means 'cheap and fresh' and 'pa nu ka' means 'is fresh fruit'. Which code stands for 'and'?",
+    "options": [
+      "lo",
+      "nu",
+      "ri",
+      "ka"
+    ],
+    "answer": 0,
+    "explanation": "'ri' is common to the two sentences with 'cheap', and 'nu' to the two with 'fresh'. In 'ri lo nu' the code left over, 'lo', means 'and'."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Coding-Decoding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If SPOT is written as 5913 and TOPS as 3195, how is POTS written?",
+    "options": [
+      "9153",
+      "9135",
+      "1935",
+      "9315"
+    ],
+    "answer": 1,
+    "explanation": "Each letter has a fixed digit: S = 5, P = 9, O = 1, T = 3. So POTS = 9135."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Coding-Decoding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a code, CHAIR is written as DGBHS. How is STONE written in that code?",
+    "options": [
+      "TUPOF",
+      "RSPMF",
+      "TSPMD",
+      "TSPMF"
+    ],
+    "answer": 3,
+    "explanation": "The letters move +1 and −1 in turn: C+1, H−1, A+1, I−1, R+1. So S→T, T→S, O→P, N→M, E→F gives TSPMF."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Coding-Decoding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a code, each letter is written as its position counted from Z (Z = 1, Y = 2, ..., A = 26). Which word is written as 20-18-21-7?",
+    "options": [
+      "GIST",
+      "SIFT",
+      "GIFT",
+      "LIFT"
+    ],
+    "answer": 2,
+    "explanation": "Position from Z = 27 − position from A. 20, 18, 21, 7 give 7, 9, 6, 20, which are G, I, F, T."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Coding-Decoding",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a code, ROSE is written as 6821, CHAIR as 73456 and PREACH as 961473. How is SEARCH written?",
+    "options": [
+      "241673",
+      "214673",
+      "214763",
+      "214637"
+    ],
+    "answer": 1,
+    "explanation": "From the three words: S = 2, E = 1, A = 4, R = 6, C = 7, H = 3. So SEARCH = 214673."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Blood Relations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Ramesh is the son of Suresh. Meena is Suresh's sister, and Nisha is Meena's daughter. How is Nisha related to Ramesh?",
+    "options": [
+      "Sister",
+      "Niece",
+      "Aunt",
+      "Cousin"
+    ],
+    "answer": 3,
+    "explanation": "Nisha's mother Meena is the sister of Ramesh's father Suresh, so Nisha and Ramesh are first cousins."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Blood Relations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Pointing to a man, Sunita says, \"He is the only son of my mother's father.\" How is the man related to Sunita?",
+    "options": [
+      "Father",
+      "Maternal uncle",
+      "Grandfather",
+      "Brother"
+    ],
+    "answer": 1,
+    "explanation": "The only son of Sunita's mother's father is her mother's brother, that is, Sunita's maternal uncle."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Blood Relations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a code, A # B means A is the mother of B, A & B means A is the brother of B, and A * B means A is the husband of B. If P & Q # R * S, how is P related to R?",
+    "options": [
+      "Maternal uncle",
+      "Father",
+      "Brother",
+      "Paternal uncle"
+    ],
+    "answer": 0,
+    "explanation": "P is Q's brother and Q is R's mother, so P is the brother of R's mother: R's maternal uncle. (R * S only tells us R is S's husband.)"
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Blood Relations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a code, P × Q means P is the son of Q, P ÷ Q means P is the sister of Q, and P + Q means P is the wife of Q. Which expression shows that L is the grandson of N?",
+    "options": [
+      "L × M + N",
+      "L ÷ M × N",
+      "L × M × N",
+      "L + M × N"
+    ],
+    "answer": 2,
+    "explanation": "L × M × N: L is M's son and M is N's son, so L is N's grandson. The others make L N's son, daughter and daughter-in-law."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Blood Relations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Introducing a young woman, Bimal (a man) says, \"She is the wife of the grandson of my father's only son.\" How is she related to Bimal?",
+    "options": [
+      "Daughter-in-law",
+      "Granddaughter-in-law",
+      "Granddaughter",
+      "Niece"
+    ],
+    "answer": 1,
+    "explanation": "Bimal's father's only son is Bimal himself. The wife of Bimal's grandson is his granddaughter-in-law."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Blood Relations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Asha is the sister of Binod. Binod is the son of Chandra, and Chandra is the only daughter of Durga, a woman. How is Durga related to Asha?",
+    "options": [
+      "Paternal grandmother",
+      "Mother",
+      "Aunt",
+      "Maternal grandmother"
+    ],
+    "answer": 3,
+    "explanation": "Chandra is a daughter, so she is the mother of Binod and Asha. Durga is Chandra's mother, so she is Asha's maternal grandmother."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Blood Relations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Mohan's son Rohit is married to Priya. How is Mohan related to Priya?",
+    "options": [
+      "Father-in-law",
+      "Father",
+      "Uncle",
+      "Brother-in-law"
+    ],
+    "answer": 0,
+    "explanation": "Mohan is the father of Priya's husband, so he is her father-in-law."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Blood Relations",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "X and Y are brothers. Z is the father of X, and W is Z's sister. How is Y related to W?",
+    "options": [
+      "Son",
+      "Brother",
+      "Nephew",
+      "Cousin"
+    ],
+    "answer": 2,
+    "explanation": "Z is also Y's father, so W is Y's paternal aunt. Y is a boy, so Y is W's nephew."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Direction Sense",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Ravi stands facing north. He turns right and walks 10 m, turns right and walks 6 m, turns left and walks 5 m, and turns left again and walks 14 m. Where is he now from his starting point?",
+    "options": [
+      "17 m South-East",
+      "23 m North-East",
+      "13 m North-East",
+      "17 m North-East"
+    ],
+    "answer": 3,
+    "explanation": "He ends 10 + 5 = 15 m east and 14 − 6 = 8 m north of the start. Distance = √(15² + 8²) = 17 m, towards the north-east."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Direction Sense",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "A clock lies flat on a table with its 12 pointing north and its 3 pointing east. At 7:30, in which direction does the hour hand point?",
+    "options": [
+      "South",
+      "South-West",
+      "West",
+      "North-East"
+    ],
+    "answer": 1,
+    "explanation": "At 7:30 the hour hand is halfway between 7 and 8, that is 7.5 × 30° = 225° clockwise from north, which is exactly south-west."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Direction Sense",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Two friends start from the same gate. Anu walks 8 km north and then 4 km west. Bina walks 4 km south and then 5 km east. How far apart are they now?",
+    "options": [
+      "21 km",
+      "15 km",
+      "13 km",
+      "17 km"
+    ],
+    "answer": 1,
+    "explanation": "Anu is at (−4, 8) and Bina at (5, −4). The gaps are 9 km east-west and 12 km north-south, so the distance is √(81 + 144) = 15 km."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Direction Sense",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Town P is 12 km north of town Q, and town R is 5 km east of Q. How far is R from P, and in which direction?",
+    "options": [
+      "13 km, North-East",
+      "17 km, South-East",
+      "13 km, South-East",
+      "13 km, South-West"
+    ],
+    "answer": 2,
+    "explanation": "From P, R lies 12 km south and 5 km east, so it is √(144 + 25) = 13 km away towards the south-east."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Direction Sense",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Mina is facing west. She turns left, then left again, and then right. Which direction is she facing now?",
+    "options": [
+      "North",
+      "South",
+      "East",
+      "West"
+    ],
+    "answer": 1,
+    "explanation": "West → left → south → left → east → right → south."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Direction Sense",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Just before sunset, Gopal and Hira stand facing each other. Hira's shadow falls exactly to her left. Which direction is Gopal facing?",
+    "options": [
+      "North",
+      "South",
+      "East",
+      "West"
+    ],
+    "answer": 0,
+    "explanation": "In the evening the sun is in the west, so shadows fall to the east. Hira's left is east, so she faces south, and Gopal, facing her, faces north."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Direction Sense",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Nirmala walks 6 km east, turns right and walks 6 km, then turns right again and walks 12 km. In which direction must she walk to go straight back to her starting point?",
+    "options": [
+      "South-West",
+      "North-West",
+      "South-East",
+      "North-East"
+    ],
+    "answer": 3,
+    "explanation": "She ends 6 km west and 6 km south of the start, so the start lies to her north-east."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Order and Ranking",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "In a queue at a bank counter, Anil is 9th from the front and 17th from the back. How many people are in the queue?",
+    "options": [
+      "26",
+      "25",
+      "24",
+      "27"
+    ],
+    "answer": 1,
+    "explanation": "Total = 9 + 17 − 1 = 25, because Anil is counted from both ends."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Order and Ranking",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In a row, Ram is 12th from the left and Shyam is 15th from the right. When they swap places, Ram becomes 20th from the left. How many people are in the row?",
+    "options": [
+      "35",
+      "33",
+      "27",
+      "34"
+    ],
+    "answer": 3,
+    "explanation": "Ram takes Shyam's old place, which is 20th from the left and 15th from the right, so the row has 20 + 15 − 1 = 34 people."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Order and Ranking",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a row of 30 children, Pooja is 11th from the left and Arjun is 8th from the right. How many children stand between them?",
+    "options": [
+      "12",
+      "10",
+      "13",
+      "11"
+    ],
+    "answer": 3,
+    "explanation": "Arjun is 30 − 8 + 1 = 23rd from the left, so 23 − 11 − 1 = 11 children stand between them."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Order and Ranking",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "P, Q, R, S and T each have a different number of pens. Q has more pens than R only. T has fewer pens than P but more than S. Who has the most pens?",
+    "options": [
+      "T",
+      "P",
+      "S",
+      "Q"
+    ],
+    "answer": 1,
+    "explanation": "Q beats only R, so R is last and Q fourth. With S < T < P, the order from most to least is P, T, S, Q, R."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Order and Ranking",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Boys stand in a row. Kamal is 10th from the left and Rohan is 6th from the right. Rohan stands to the right of Kamal, with 4 boys between them. How many boys are in the row?",
+    "options": [
+      "20",
+      "19",
+      "21",
+      "10"
+    ],
+    "answer": 0,
+    "explanation": "Rohan is 10 + 4 + 1 = 15th from the left and 6th from the right, so the row has 15 + 6 − 1 = 20 boys."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Order and Ranking",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Five friends reached a party one after another. Kiran came first. Gita came after Hari but before Ishan, and Jaya came just after Ishan. Who came third?",
+    "options": [
+      "Hari",
+      "Gita",
+      "Ishan",
+      "Jaya"
+    ],
+    "answer": 1,
+    "explanation": "Hari, Gita and Ishan come in that order, with Jaya right behind Ishan, so the order is Kiran, Hari, Gita, Ishan, Jaya."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Order and Ranking",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "In a line of students, Nabin is 13th from the front. Sabin stands 5 places behind Nabin and is 21st from the back. How many students are in the line?",
+    "options": [
+      "39",
+      "37",
+      "34",
+      "38"
+    ],
+    "answer": 3,
+    "explanation": "Sabin is 13 + 5 = 18th from the front and 21st from the back, so there are 18 + 21 − 1 = 38 students."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Alphabet Test",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which letter is 7th to the right of the 15th letter from the left of the English alphabet?",
+    "options": [
+      "W",
+      "V",
+      "U",
+      "H"
+    ],
+    "answer": 1,
+    "explanation": "The 15th letter is O; 7 places to its right is the 22nd letter, V."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Alphabet Test",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which letter is 4th to the left of the 10th letter from the right end of the English alphabet?",
+    "options": [
+      "U",
+      "N",
+      "M",
+      "L"
+    ],
+    "answer": 2,
+    "explanation": "The 10th letter from the right is the 17th from the left, Q. Four places to its left is the 13th letter, M."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Alphabet Test",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If these words are arranged as in a dictionary, which comes third: Pledge, Plead, Plaster, Please, Plenty?",
+    "options": [
+      "Plead",
+      "Pledge",
+      "Please",
+      "Plenty"
+    ],
+    "answer": 2,
+    "explanation": "Dictionary order is Plaster, Plead, Please, Pledge, Plenty, so Please is third."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Alphabet Test",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which word cannot be made from the letters of CONVERSATION, using each letter no more times than it appears?",
+    "options": [
+      "NATION",
+      "VOTERS",
+      "CONSERVE",
+      "CARTOON"
+    ],
+    "answer": 2,
+    "explanation": "CONVERSATION has only one E, but CONSERVE needs two."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Alphabet Test",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "If the letters of MOBILE are arranged in alphabetical order, which letter will be fourth from the left?",
+    "options": [
+      "M",
+      "I",
+      "L",
+      "E"
+    ],
+    "answer": 2,
+    "explanation": "In alphabetical order the letters are B, E, I, L, M, O; the fourth is L."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Alphabet Test",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If every second letter of the alphabet (B, D, F, ...) is removed, which letter will be 10th from the left?",
+    "options": [
+      "T",
+      "S",
+      "J",
+      "R"
+    ],
+    "answer": 1,
+    "explanation": "Only the odd-numbered letters A, C, E, ... remain; the 10th of them is the 19th letter, S."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Alphabet Test",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "In the word PERSONAL, the first and second letters change places, the third and fourth change places, and so on. Which letter is then 5th from the right?",
+    "options": [
+      "S",
+      "N",
+      "O",
+      "R"
+    ],
+    "answer": 3,
+    "explanation": "PERSONAL becomes EPSRNOLA. In an 8-letter word the 5th from the right is the 4th from the left, R."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Alphabet Test",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which letter lies exactly midway between K and S in the English alphabet?",
+    "options": [
+      "P",
+      "N",
+      "M",
+      "O"
+    ],
+    "answer": 3,
+    "explanation": "K is 11th and S is 19th; the middle position is (11 + 19) ÷ 2 = 15, which is O."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Symbols and Operators",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "If + means ×, − means ÷, × means − and ÷ means +, what is the value of 18 − 3 + 4 ÷ 6 × 5 (working in the usual order of operations)?",
+    "options": [
+      "29",
+      "25",
+      "19",
+      "31"
+    ],
+    "answer": 1,
+    "explanation": "The expression becomes 18 ÷ 3 × 4 + 6 − 5 = 24 + 6 − 5 = 25."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Symbols and Operators",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which two signs must be interchanged to make this statement true? 12 + 6 ÷ 3 − 4 × 2 = 18",
+    "options": [
+      "+ and −",
+      "+ and ×",
+      "− and ÷",
+      "× and ÷"
+    ],
+    "answer": 0,
+    "explanation": "Swapping + and − gives 12 − 6 ÷ 3 + 4 × 2 = 12 − 2 + 8 = 18. The other swaps give 22, 16.5 and 28."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Symbols and Operators",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Here A @ B means A > B, A # B means A < B, A ~ B means A = B, A % B means A ≥ B and A & B means A ≤ B. Statements: P @ Q, Q ~ R, R % S. Conclusions: I. P @ S  II. S & Q. Which conclusion follows?",
+    "options": [
+      "Only I follows",
+      "Only II follows",
+      "Neither I nor II follows",
+      "Both I and II follow"
+    ],
+    "answer": 3,
+    "explanation": "The statements give P > Q = R ≥ S. So P > S (I is true) and S ≤ Q (II is true)."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Symbols and Operators",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Statements: J < K ≤ L, M > L, N ≥ K. Conclusions: I. M > J  II. N > L. Which conclusion follows?",
+    "options": [
+      "Only I follows",
+      "Only II follows",
+      "Both I and II follow",
+      "Neither I nor II follows"
+    ],
+    "answer": 0,
+    "explanation": "M > L ≥ K > J, so M > J. N and L are both at least K, but nothing fixes which of them is larger, so II need not hold."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Symbols and Operators",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which pair of signs, in order, fills the blanks to make 8 _ 5 _ 3 = 37 true?",
+    "options": [
+      "+ and ×",
+      "× and +",
+      "− and ×",
+      "× and −"
+    ],
+    "answer": 3,
+    "explanation": "8 × 5 − 3 = 40 − 3 = 37. The others give 23, 43 and −7."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Symbols and Operators",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Let P stand for ÷, Q for ×, R for + and S for −. What is 48 P 6 Q 3 R 9 S 4?",
+    "options": [
+      "29",
+      "25",
+      "33",
+      "23"
+    ],
+    "answer": 0,
+    "explanation": "It reads 48 ÷ 6 × 3 + 9 − 4 = 24 + 9 − 4 = 29."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Symbols and Operators",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which of these makes the statement 'X > Z' definitely true?",
+    "options": [
+      "X > Y ≥ Z",
+      "X ≥ Y ≤ Z",
+      "Y > X ≥ Z",
+      "X < Y > Z"
+    ],
+    "answer": 0,
+    "explanation": "From X > Y and Y ≥ Z we get X > Z. In 'Y > X ≥ Z' X could equal Z, and the other two do not compare X and Z at all."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Symbols and Operators",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "If a # b means (a × b) + (a − b), what is the value of (4 # 2) # 1?",
+    "options": [
+      "17",
+      "21",
+      "19",
+      "20"
+    ],
+    "answer": 2,
+    "explanation": "4 # 2 = 8 + 2 = 10. Then 10 # 1 = 10 + 9 = 19."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Venn Diagrams",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which arrangement of circles shows the relation between Kathmandu, Nepal and Asia?",
+    "options": [
+      "Three circles, each inside the next",
+      "Two separate circles, both inside a third circle",
+      "Three separate circles",
+      "Three circles that all overlap one another"
+    ],
+    "answer": 0,
+    "explanation": "Kathmandu is a part of Nepal and Nepal is a part of Asia, so each circle lies inside the next."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Venn Diagrams",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 3,
+    "text": "Which arrangement of circles best shows Teachers, Men and Fathers?",
+    "options": [
+      "Three circles, each inside the next",
+      "Three circles that all overlap one another",
+      "Fathers inside Men, with Teachers overlapping both",
+      "Fathers inside Men, with Teachers apart from both"
+    ],
+    "answer": 2,
+    "explanation": "Every father is a man, so Fathers lies inside Men. Some teachers are men, some are fathers and some are women, so Teachers overlaps both and also reaches outside Men."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Venn Diagrams",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which arrangement of circles best shows Men, Women and Teachers?",
+    "options": [
+      "Two separate circles, each partly overlapping a third circle",
+      "Two separate circles, both inside a third circle",
+      "Three circles that all overlap one another",
+      "Three separate circles"
+    ],
+    "answer": 0,
+    "explanation": "No one is both a man and a woman here, so those two circles stay apart. Some men are teachers and some women are teachers, but not all, so each of the two circles partly overlaps the Teachers circle."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Venn Diagrams",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Which arrangement of circles shows Pens, Pencils and Stationery?",
+    "options": [
+      "Three circles, each inside the next",
+      "Two separate circles, each partly overlapping a third circle",
+      "Two separate circles, both inside a third circle",
+      "Three separate circles"
+    ],
+    "answer": 2,
+    "explanation": "Pens and pencils are both kinds of stationery, and no pen is a pencil, so two separate circles sit inside the Stationery circle."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Venn Diagrams",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which arrangement of circles best shows Students, Singers and Voters?",
+    "options": [
+      "Three circles, each inside the next",
+      "Two separate circles, each partly overlapping a third circle",
+      "Three circles that all overlap one another",
+      "Three separate circles"
+    ],
+    "answer": 2,
+    "explanation": "A person can be any combination of a student, a singer and a voter, and none of these groups contains another, so all three circles overlap."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Venn Diagrams",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Which arrangement of circles shows Mammals, Whales and Fish?",
+    "options": [
+      "Three circles, each inside the next",
+      "Two separate circles, both inside a third circle",
+      "One circle inside a second, with a third circle apart from both",
+      "Three circles that all overlap one another"
+    ],
+    "answer": 2,
+    "explanation": "Whales are mammals, so Whales lies inside Mammals. Fish are not mammals, so the Fish circle stands apart from both."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Logical Sequence of Words",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Arrange these words in a meaningful order: 1. Seed  2. Plant  3. Flower  4. Fruit  5. Sapling",
+    "options": [
+      "1, 2, 5, 3, 4",
+      "1, 5, 2, 3, 4",
+      "1, 5, 2, 4, 3",
+      "5, 1, 2, 3, 4"
+    ],
+    "answer": 1,
+    "explanation": "A seed grows into a sapling, the sapling into a plant, the plant flowers, and the flower turns into fruit."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Logical Sequence of Words",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Arrange these units from the smallest to the largest: 1. Kilometre  2. Centimetre  3. Millimetre  4. Metre  5. Decimetre",
+    "options": [
+      "3, 2, 4, 5, 1",
+      "3, 2, 5, 4, 1",
+      "2, 3, 5, 4, 1",
+      "3, 5, 2, 4, 1"
+    ],
+    "answer": 1,
+    "explanation": "1 mm < 1 cm (10 mm) < 1 dm (10 cm) < 1 m (10 dm) < 1 km (1,000 m)."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Logical Sequence of Words",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Arrange these steps of a student's course in a logical order: 1. Admission  2. Examination  3. Result  4. Study  5. Application",
+    "options": [
+      "1, 5, 4, 2, 3",
+      "5, 1, 2, 4, 3",
+      "5, 4, 1, 2, 3",
+      "5, 1, 4, 2, 3"
+    ],
+    "answer": 3,
+    "explanation": "A student applies, is admitted, studies, sits the examination and then gets the result."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Logical Sequence of Words",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 1,
+    "text": "Arrange these periods of time from the shortest to the longest: 1. Year  2. Day  3. Month  4. Decade  5. Week",
+    "options": [
+      "2, 3, 5, 1, 4",
+      "2, 5, 3, 4, 1",
+      "5, 2, 3, 1, 4",
+      "2, 5, 3, 1, 4"
+    ],
+    "answer": 3,
+    "explanation": "Day (1) < week (7 days) < month (about 30 days) < year (12 months) < decade (10 years)."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Logical Sequence of Words",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Arrange these steps of a recruitment in a logical order: 1. Interview  2. Advertisement  3. Application  4. Selection  5. Appointment",
+    "options": [
+      "3, 2, 1, 4, 5",
+      "2, 3, 1, 5, 4",
+      "2, 1, 3, 4, 5",
+      "2, 3, 1, 4, 5"
+    ],
+    "answer": 3,
+    "explanation": "A post is advertised, candidates apply, they are interviewed, some are selected, and the selected are appointed."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Logical Sequence of Words",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Arrange these units of Nepal's administration from the smallest to the largest: 1. Country  2. District  3. Province  4. Ward  5. Municipality",
+    "options": [
+      "4, 5, 2, 3, 1",
+      "4, 5, 3, 2, 1",
+      "4, 2, 5, 3, 1",
+      "5, 4, 2, 3, 1"
+    ],
+    "answer": 0,
+    "explanation": "A ward is part of a municipality, a municipality lies in a district, districts make up a province, and the provinces make up the country."
+  },
+  {
+    "subject": "aptitude",
+    "topic": "Logical Sequence of Words",
+    "kind": "mcq",
+    "lang": "en",
+    "difficulty": 2,
+    "text": "Arrange these words in a meaningful order: 1. Infection  2. Recovery  3. Treatment  4. Diagnosis  5. Symptoms",
+    "options": [
+      "1, 4, 5, 3, 2",
+      "5, 1, 4, 3, 2",
+      "1, 5, 4, 3, 2",
+      "1, 5, 3, 4, 2"
+    ],
+    "answer": 2,
+    "explanation": "A person is infected, symptoms appear, the doctor makes a diagnosis, treatment follows, and then the patient recovers."
+  }
+]
